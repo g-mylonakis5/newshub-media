@@ -11,10 +11,17 @@
         "facebook",
         "x"
       ],
-      "status": "pending",
+      "status": "done",
       "at": "2026-11-28T18:02:13.824Z",
       "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/kinimatografiki-listeia-sto-peroy-koykoyloforoi-estisan-enedra-se-ochima-kai-arpaxan-valitses-me-chryso"
+      "link": "https://www.newshub.gr/el/kosmos/kinimatografiki-listeia-sto-peroy-koykoyloforoi-estisan-enedra-se-ochima-kai-arpaxan-valitses-me-chryso",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291151440156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291151440156174",
+          "at": "2026-11-28T18:02:33.912Z"
+        }
+      }
     },
     {
       "id": "20261128161901-news-irakleio-sto-nosokomeio-9chroni-meta-apo-katanalosi-alkool",
