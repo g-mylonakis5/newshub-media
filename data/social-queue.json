@@ -11,10 +11,17 @@
         "facebook",
         "x"
       ],
-      "status": "pending",
+      "status": "done",
       "at": "2026-11-28T22:23:29.888Z",
       "by": "",
-      "link": "https://www.newshub.gr/el/politiki/kontra-nd-elas-me-milon-tis-eridos-tis-epaggelmatikes-drastiriotites-toy-miltoy-chatzigiannaki"
+      "link": "https://www.newshub.gr/el/politiki/kontra-nd-elas-me-milon-tis-eridos-tis-epaggelmatikes-drastiriotites-toy-miltoy-chatzigiannaki",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291179652156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291179652156174",
+          "at": "2026-11-28T22:23:45.811Z"
+        }
+      }
     },
     {
       "id": "20261128222158-news-to-neo-topio-gia-toys-syntaxioychoys-to-2027-oi-treis-paremvaseis-gia-enischysi-sta-eisodimata",
