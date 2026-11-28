@@ -11,10 +11,17 @@
         "facebook",
         "x"
       ],
-      "status": "pending",
+      "status": "done",
       "at": "2026-11-28T12:51:38.862Z",
       "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/kairos-broches-kataigides-kai-thyellodeis-anemoi-sto-aigaio-mikri-ptosi-tis-thermokrasias"
+      "link": "https://www.newshub.gr/el/ellada/kairos-broches-kataigides-kai-thyellodeis-anemoi-sto-aigaio-mikri-ptosi-tis-thermokrasias",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291122898156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291122898156174",
+          "at": "2026-11-28T12:51:55.925Z"
+        }
+      }
     },
     {
       "id": "20261128121940-news-spitakia-anakyklosis-i-apeili-toy-logariasmoy-ton-17-ekat-eyro-poy-apeilei-ton-esdak-kai-toys-dimoys-toy-nisioy",
