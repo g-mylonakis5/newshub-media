@@ -1,5 +1,41 @@
 [
   {
+    "id": "sto-irakleio-tin-tetarti-o-giorgos-floridis-erchetai-gia-tis-ergasies-apokatastasis-toy-dikastikoy-megaroy-irakleioy",
+    "title": "Στο Ηράκλειο την Τετάρτη ο Γιώργος Φλωρίδης - Έρχεται για τις εργασίες αποκατάστασης του Δικαστικού Μεγάρου Ηρακλείου",
+    "url": "https://www.newshub.gr/el/kriti/sto-irakleio-tin-tetarti-o-giorgos-floridis-erchetai-gia-tis-ergasies-apokatastasis-toy-dikastikoy-megaroy-irakleioy",
+    "date": "2026-11-28T19:30:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/floridis.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/29-11/floridis.jpg",
+    "summary": "Την ερχόμενη εβδομάδα θα πραγματοποιηθεί η τελετή υπογραφής της προγραμματικής σύμβασης, για τις εργασίες αποκατάστασης του Δικαστικού Μεγάρου Ηρακλείου. Μια...",
+    "author": null,
+    "featured": false
+  },
+  {
+    "id": "synantisi-oikoymenikoy-patriarchi-me-tasoyla-sto-fanari-emfasi-stin-ellinotoyrkiki-proseggisi-kai-ti-diafylaxi-tis-romiosynis",
+    "title": "Συνάντηση Οικουμενικού Πατριάρχη  με Τασούλα στο Φανάρι: Έμφαση στην ελληνοτουρκική προσέγγιση και τη διαφύλαξη της Ρωμιοσύνης",
+    "url": "https://www.newshub.gr/el/politiki/synantisi-oikoymenikoy-patriarchi-me-tasoyla-sto-fanari-emfasi-stin-ellinotoyrkiki-proseggisi-kai-ti-diafylaxi-tis-romiosynis",
+    "date": "2026-11-28T19:16:00.000Z",
+    "category": "Πολιτική",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/tasoulas-bartholomaios-ape.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/28-11/tasoulas-bartholomaios-ape.jpg",
+    "summary": "Μήνυμα για την ενίσχυση των σχέσεων Ελλάδας και Τουρκίας, την επαναλειτουργία της Θεολογικής Σχολής της Χάλκης και την ενότητα της Ορθοδοξίας απηύθυνε ο Οικο...",
+    "author": null,
+    "featured": false
+  },
+  {
+    "id": "kriti-efyge-apo-ti-zoi-sta-24-toy-o-konstantinos-i-sygkinitiki-apofasi-tis-oikogeneias-na-stirixei-dyo-paidia-me-sarkoma-ewing",
+    "title": "Κρήτη: Έφυγε από τη ζωή στα 24 του ο Κωνσταντίνος – Η συγκινητική απόφαση της οικογένειας να στηρίξει δύο παιδιά με σάρκωμα Ewing",
+    "url": "https://www.newshub.gr/el/kriti/kriti-efyge-apo-ti-zoi-sta-24-toy-o-konstantinos-i-sygkinitiki-apofasi-tis-oikogeneias-na-stirixei-dyo-paidia-me-sarkoma-ewing",
+    "date": "2026-11-28T19:05:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/nosokomeio-genike-kale.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/28-11/nosokomeio-genike-kale.jpg",
+    "summary": "Βαρύ πένθος έχει σκορπίσει στα Χανιά η είδηση του θανάτου του 24χρονου Κωνσταντίνου Δασκαλάκη, ο οποίος έδωσε μια δύσκολη μάχη με το σάρκωμα Ewing, χωρίς δυσ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "synarpastikes-christoygenniatikes-agores-kai-paramythenia-skinika-gia-tis-fetines-giortes",
     "title": "Συναρπαστικές χριστουγεννιάτικες αγορές και παραμυθένια σκηνικά για τις φετινές γιορτές",
     "url": "https://www.newshub.gr/el/exodos/synarpastikes-christoygenniatikes-agores-kai-paramythenia-skinika-gia-tis-fetines-giortes",
@@ -105,7 +141,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/29-11/kasidiaris-1296x864.jpg",
     "summary": "Εξελίξεις στο θέμα της παρουσίας του Ηλία Κασιδιάρη στο Ηράκλειο έφεραν οι αντιδράσεις από τους αυτοδιοικητικούς εκπροσώπους του Ηρακλείου, από τους τοπικούς...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "mathe-pos-na-soseis-mia-zoi-dorean-seminario-proton-voitheion-ston-agio-nikolao",
@@ -7192,18 +7228,6 @@
     "featured": false
   },
   {
-    "id": "nvidia-ta-erotimata-ap-tin-epistrofi-toy-tzensen-choyangk-o-rolos-toy-tramp-kai-ta-anoichta-metopa",
-    "title": "Nvidia: Τα ερωτήματα απ’ την επιστροφή του Τζένσεν Χουάνγκ-Ο ρόλος του Τραμπ και τα ανοιχτά μέτωπα",
-    "url": "https://www.newshub.gr/el/kosmos/nvidia-ta-erotimata-ap-tin-epistrofi-toy-tzensen-choyangk-o-rolos-toy-tramp-kai-ta-anoichta-metopa",
-    "date": "2026-11-24T06:40:00.000Z",
-    "category": "Κόσμος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/24-11/huang_trump_mk.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/24-11/huang_trump_mk.jpg",
-    "summary": "Με συνοπτικές διαδικασίες και εντολές μέσα από την κυβέρνηση των ΗΠΑ, επέστρεψε ο Τζένσεν Χουάνγκ στην ηγεσία της Nvidia τη Δευτέρα (23.11.2026) παρά το σκάν...",
-    "author": null,
-    "featured": false
-  },
-  {
     "id": "i-kentro-dexia-simera",
     "title": "Η Κεντρο-Δεξιά σήμερα",
     "url": "https://www.newshub.gr/el/apopseis/i-kentro-dexia-simera",
@@ -7217,18 +7241,6 @@
       "url": "https://www.newshub.gr/el/grigoris-paspatis",
       "photo": "https://static.newshub.gr/files/images-1.jpg"
     },
-    "featured": false
-  },
-  {
-    "id": "nea-ionia-ischyri-ekrixi-se-kafeteria-prokalese-megales-zimies-stin-epicheirisi",
-    "title": "Νέα Ιωνία: Ισχυρή έκρηξη σε καφετέρια προκάλεσε μεγάλες ζημιές στην επιχείρηση",
-    "url": "https://www.newshub.gr/el/ellada/nea-ionia-ischyri-ekrixi-se-kafeteria-prokalese-megales-zimies-stin-epicheirisi",
-    "date": "2026-11-24T06:20:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/24-11/kafeteria-ionia3.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/24-11/kafeteria-ionia3.jpg",
-    "summary": "Εκρηκτικό μηχανισμό σε καφετέρια στη Νέα Ιωνία που εξερράγη λίγο μετά τις 4 τα ξημερώματα τοποθέτησαν άγνωστοι σήμερα Δευτέρα.\r\n\r\nΟ εκρηκτικός μηχανισμό...",
-    "author": null,
     "featured": false
   },
   {
