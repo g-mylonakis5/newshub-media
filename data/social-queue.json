@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261128222329-news-kontra-nd-elas-me-milon-tis-eridos-tis-epaggelmatikes-drastiriotites-toy-miltoy-chatzigiannaki",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/politiki/kontra-nd-elas-me-milon-tis-eridos-tis-epaggelmatikes-drastiriotites-toy-miltoy-chatzigiannaki",
+      "title": "Κόντρα ΝΔ – ΕΛΑΣ με \"μήλον της έριδος\" τις επαγγελματικές δραστηριότητες του Μίλτου Χατζηγιαννάκη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/chatzegiannakes-miltos.jpg",
+      "text": "Κόντρα ΝΔ – ΕΛΑΣ με \"μήλον της έριδος\" τις επαγγελματικές δραστηριότητες του Μίλτου Χατζηγιαννάκη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-28T22:23:29.888Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/politiki/kontra-nd-elas-me-milon-tis-eridos-tis-epaggelmatikes-drastiriotites-toy-miltoy-chatzigiannaki"
+    },
+    {
       "id": "20261128222158-news-to-neo-topio-gia-toys-syntaxioychoys-to-2027-oi-treis-paremvaseis-gia-enischysi-sta-eisodimata",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/oikonomia/to-neo-topio-gia-toys-syntaxioychoys-to-2027-oi-treis-paremvaseis-gia-enischysi-sta-eisodimata",
