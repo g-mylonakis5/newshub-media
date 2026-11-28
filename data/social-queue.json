@@ -11,10 +11,17 @@
         "facebook",
         "x"
       ],
-      "status": "pending",
+      "status": "done",
       "at": "2026-11-28T22:21:58.412Z",
       "by": "",
-      "link": "https://www.newshub.gr/el/oikonomia/to-neo-topio-gia-toys-syntaxioychoys-to-2027-oi-treis-paremvaseis-gia-enischysi-sta-eisodimata"
+      "link": "https://www.newshub.gr/el/oikonomia/to-neo-topio-gia-toys-syntaxioychoys-to-2027-oi-treis-paremvaseis-gia-enischysi-sta-eisodimata",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291179514156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291179514156174",
+          "at": "2026-11-28T22:22:12.859Z"
+        }
+      }
     },
     {
       "id": "20261128215121-news-synantisi-oikoymenikoy-patriarchi-me-tasoyla-sto-fanari-emfasi-stin-ellinotoyrkiki-proseggisi-kai-ti-diafylaxi-tis-romiosynis",
