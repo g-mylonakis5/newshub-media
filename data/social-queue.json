@@ -11,10 +11,17 @@
         "facebook",
         "x"
       ],
-      "status": "pending",
+      "status": "done",
       "at": "2026-11-28T16:15:13.086Z",
       "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/ekrixi-metanasteytikon-roon-stin-kriti-synechizontai-me-ameioti-entasi-oi-afixeis"
+      "link": "https://www.newshub.gr/el/kriti/ekrixi-metanasteytikon-roon-stin-kriti-synechizontai-me-ameioti-entasi-oi-afixeis",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291139854156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291139854156174",
+          "at": "2026-11-28T16:15:36.416Z"
+        }
+      }
     },
     {
       "id": "20261128161429-news-kakokairia-argos-neo-ektakto-deltio-tis-emy-sto-kokkino-i-kriti-tin-deytera",
