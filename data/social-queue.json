@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261128211026-news-ta-trofima-poy-trome-kathimerina-kai-ayxanoyn-eos-47-ton-kindyno-emfragmatos",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ygeia/ta-trofima-poy-trome-kathimerina-kai-ayxanoyn-eos-47-ton-kindyno-emfragmatos",
+      "title": "Τα τρόφιμα που τρώμε καθημερινά και αυξάνουν έως 47% τον κίνδυνο εμφράγματος",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/hd-wallpaper-1487599_1280-1024x727.jpg",
+      "text": "Τα τρόφιμα που τρώμε καθημερινά και αυξάνουν έως 47% τον κίνδυνο εμφράγματος",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-28T21:10:26.574Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ygeia/ta-trofima-poy-trome-kathimerina-kai-ayxanoyn-eos-47-ton-kindyno-emfragmatos"
+    },
+    {
       "id": "20261128202100-news-desmeyetai-i-perioysia-toy-proin-synidioktiti-tis-spilias-sti-mykono-pano-apo-8-5-ekat-eyro-stoys-logariasmoys-toy-apo-ton-choriatiko",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/ellada/desmeyetai-i-perioysia-toy-proin-synidioktiti-tis-spilias-sti-mykono-pano-apo-8-5-ekat-eyro-stoys-logariasmoys-toy-apo-ton-choriatiko",
