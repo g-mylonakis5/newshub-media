@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261128125531-news-zochran-mamntani-traymatistike-sovara-eno-epaize-podosfairo-cheiroyrgithike-sto-podi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/zochran-mamntani-traymatistike-sovara-eno-epaize-podosfairo-cheiroyrgithike-sto-podi",
+      "title": "Ζοχράν Μαμντάνι: Τραυματίστηκε σοβαρά ενώ έπαιζε ποδόσφαιρο - Χειρουργήθηκε στο πόδι",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/97ea1b6c-ap26328056187829.jpg",
+      "text": "Ζοχράν Μαμντάνι: Τραυματίστηκε σοβαρά ενώ έπαιζε ποδόσφαιρο - Χειρουργήθηκε στο πόδι",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-28T12:55:31.442Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/zochran-mamntani-traymatistike-sovara-eno-epaize-podosfairo-cheiroyrgithike-sto-podi"
+    },
+    {
       "id": "20261128125138-news-kairos-broches-kataigides-kai-thyellodeis-anemoi-sto-aigaio-mikri-ptosi-tis-thermokrasias",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/ellada/kairos-broches-kataigides-kai-thyellodeis-anemoi-sto-aigaio-mikri-ptosi-tis-thermokrasias",
