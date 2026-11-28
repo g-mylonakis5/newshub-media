@@ -11,10 +11,17 @@
         "facebook",
         "x"
       ],
-      "status": "pending",
+      "status": "done",
       "at": "2026-11-28T17:48:17.019Z",
       "by": "",
-      "link": "https://www.newshub.gr/el/sugar/keit-mintleton-ta-paidia-moy-edosan-enan-logo-na-vgo-apo-to-nosokomeio"
+      "link": "https://www.newshub.gr/el/sugar/keit-mintleton-ta-paidia-moy-edosan-enan-logo-na-vgo-apo-to-nosokomeio",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291149820156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291149820156174",
+          "at": "2026-11-28T17:48:37.364Z"
+        }
+      }
     },
     {
       "id": "20261128172041-news-i-dikografia-gia-ta-spitakia-anakyklosis-oi-emplekomenes-etaireies-oi-yperkostologiseis-kai-oi-pieseis-ston-eoan",
