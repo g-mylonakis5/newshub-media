@@ -11,10 +11,17 @@
         "facebook",
         "x"
       ],
-      "status": "pending",
+      "status": "done",
       "at": "2026-11-28T16:19:01.270Z",
       "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/irakleio-sto-nosokomeio-9chroni-meta-apo-katanalosi-alkool"
+      "link": "https://www.newshub.gr/el/kriti/irakleio-sto-nosokomeio-9chroni-meta-apo-katanalosi-alkool",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291140112156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291140112156174",
+          "at": "2026-11-28T16:19:20.006Z"
+        }
+      }
     },
     {
       "id": "20261128161513-news-ekrixi-metanasteytikon-roon-stin-kriti-synechizontai-me-ameioti-entasi-oi-afixeis",
