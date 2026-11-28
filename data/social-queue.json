@@ -10,10 +10,17 @@
       "targets": [
         "facebook"
       ],
-      "status": "pending",
+      "status": "done",
       "at": "2026-11-28T20:21:00.728Z",
       "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/desmeyetai-i-perioysia-toy-proin-synidioktiti-tis-spilias-sti-mykono-pano-apo-8-5-ekat-eyro-stoys-logariasmoys-toy-apo-ton-choriatiko"
+      "link": "https://www.newshub.gr/el/ellada/desmeyetai-i-perioysia-toy-proin-synidioktiti-tis-spilias-sti-mykono-pano-apo-8-5-ekat-eyro-stoys-logariasmoys-toy-apo-ton-choriatiko",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291166692156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291166692156174",
+          "at": "2026-11-28T20:21:15.265Z"
+        }
+      }
     },
     {
       "id": "20261128202025-news-diavitis-ti-mporei-na-voithisei-sti-meiosi-ton-epipedon-sakcharoy-sto-aima",
