@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261128125138-news-kairos-broches-kataigides-kai-thyellodeis-anemoi-sto-aigaio-mikri-ptosi-tis-thermokrasias",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/kairos-broches-kataigides-kai-thyellodeis-anemoi-sto-aigaio-mikri-ptosi-tis-thermokrasias",
+      "title": "Καιρός: Bροχές, καταιγίδες και θυελλώδεις ανέμοι στο Αιγαίο-Μικρή πτώση της θερμοκρασίας",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/1.jpg",
+      "text": "Καιρός: Bροχές, καταιγίδες και θυελλώδεις ανέμοι στο Αιγαίο-Μικρή πτώση της θερμοκρασίας",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-28T12:51:38.862Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/kairos-broches-kataigides-kai-thyellodeis-anemoi-sto-aigaio-mikri-ptosi-tis-thermokrasias"
+    },
+    {
       "id": "20261128121940-news-spitakia-anakyklosis-i-apeili-toy-logariasmoy-ton-17-ekat-eyro-poy-apeilei-ton-esdak-kai-toys-dimoys-toy-nisioy",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/kriti/spitakia-anakyklosis-i-apeili-toy-logariasmoy-ton-17-ekat-eyro-poy-apeilei-ton-esdak-kai-toys-dimoys-toy-nisioy",
