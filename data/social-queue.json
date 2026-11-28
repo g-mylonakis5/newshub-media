@@ -11,10 +11,17 @@
         "facebook",
         "x"
       ],
-      "status": "pending",
+      "status": "done",
       "at": "2026-11-28T12:19:40.772Z",
       "by": "",
-      "link": "https://www.newshub.gr/el/kriti/spitakia-anakyklosis-i-apeili-toy-logariasmoy-ton-17-ekat-eyro-poy-apeilei-ton-esdak-kai-toys-dimoys-toy-nisioy"
+      "link": "https://www.newshub.gr/el/kriti/spitakia-anakyklosis-i-apeili-toy-logariasmoy-ton-17-ekat-eyro-poy-apeilei-ton-esdak-kai-toys-dimoys-toy-nisioy",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291119808156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291119808156174",
+          "at": "2026-11-28T12:19:55.973Z"
+        }
+      }
     },
     {
       "id": "20261128121856-news-ft-oi-amerikanikes-enoples-dynameis-apothisan-drones-se-vasi-tis-raf-stin-vretania",
