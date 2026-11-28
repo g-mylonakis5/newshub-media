@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261128161429-news-kakokairia-argos-neo-ektakto-deltio-tis-emy-sto-kokkino-i-kriti-tin-deytera",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/kakokairia-argos-neo-ektakto-deltio-tis-emy-sto-kokkino-i-kriti-tin-deytera",
+      "title": "Κακοκαιρία «ΑΡΓΟΣ»: Νέο έκτακτο δελτίο της ΕΜΥ-Στο «κόκκινο» η Κρήτη την Δευτέρα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/broches.jpg",
+      "text": "Κακοκαιρία «ΑΡΓΟΣ»: Νέο έκτακτο δελτίο της ΕΜΥ-Στο «κόκκινο» η Κρήτη την Δευτέρα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-28T16:14:29.320Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/kakokairia-argos-neo-ektakto-deltio-tis-emy-sto-kokkino-i-kriti-tin-deytera"
+    },
+    {
       "id": "20261128153107-news-santseth-den-mporo-na-fantasto-oti-tha-chasoyme-tis-ekloges-min-epistrepsoyme-sto-parelthon",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/kosmos/santseth-den-mporo-na-fantasto-oti-tha-chasoyme-tis-ekloges-min-epistrepsoyme-sto-parelthon",
