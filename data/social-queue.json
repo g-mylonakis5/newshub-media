@@ -11,10 +11,17 @@
         "facebook",
         "x"
       ],
-      "status": "pending",
+      "status": "done",
       "at": "2026-11-28T21:49:03.725Z",
       "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/misthoi-syntaxeis-kai-epidomata-ti-allazei-stin-tsepi-mas-eos-ton-ioynio-toy-2027"
+      "link": "https://www.newshub.gr/el/oikonomia/misthoi-syntaxeis-kai-epidomata-ti-allazei-stin-tsepi-mas-eos-ton-ioynio-toy-2027",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291175026156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291175026156174",
+          "at": "2026-11-28T21:49:19.219Z"
+        }
+      }
     },
     {
       "id": "20261128214208-news-pos-na-xefloydizontai-eykola-ta-ayga-ta-pio-sychna-lathi",
