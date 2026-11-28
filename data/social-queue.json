@@ -11,10 +11,17 @@
         "facebook",
         "x"
       ],
-      "status": "pending",
+      "status": "done",
       "at": "2026-11-28T15:31:07.624Z",
       "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/santseth-den-mporo-na-fantasto-oti-tha-chasoyme-tis-ekloges-min-epistrepsoyme-sto-parelthon"
+      "link": "https://www.newshub.gr/el/kosmos/santseth-den-mporo-na-fantasto-oti-tha-chasoyme-tis-ekloges-min-epistrepsoyme-sto-parelthon",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291137100156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291137100156174",
+          "at": "2026-11-28T15:31:25.868Z"
+        }
+      }
     },
     {
       "id": "20261128153020-news-mnimeio-papoyras-spilaioseis-kai-egkoila-simeia-kato-apo-to-mnimeio-o-kindynos-poy-yparchei-gia-tin-katastrofi-toy",
