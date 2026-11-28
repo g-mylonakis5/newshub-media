@@ -11,10 +11,17 @@
         "facebook",
         "x"
       ],
-      "status": "pending",
+      "status": "done",
       "at": "2026-11-28T11:35:22.528Z",
       "by": "",
-      "link": "https://www.newshub.gr/el/ellada/synelifthi-o-43chronos-kinezos-tis-greek-mafia-poy-katigoreitai-gia-tin-ektelesi-zampoyni"
+      "link": "https://www.newshub.gr/el/ellada/synelifthi-o-43chronos-kinezos-tis-greek-mafia-poy-katigoreitai-gia-tin-ektelesi-zampoyni",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291115596156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291115596156174",
+          "at": "2026-11-28T11:35:37.720Z"
+        }
+      }
     },
     {
       "id": "20261128102947-news-klimatiki-krisi-protofanis-meiosi-toy-neroy-se-potamia-kai-limnes-se-olo-ton-kosmo",
@@ -50,11 +57,17 @@
         "facebook",
         "x"
       ],
-      "status": "pending",
+      "status": "done",
       "at": "2026-11-28T10:29:05.675Z",
       "by": "",
       "link": "https://www.newshub.gr/el/kriti/otan-i-agapi-ginetai-fylaki-i-atheati-pleyra-tis-psychologikis-kakopoiisis",
-      "note": "Η σελίδα του άρθρου δεν είναι ακόμα στον αέρα. Μένει στην ουρά και φεύγει μόλις χτιστεί."
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291115608156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291115608156174",
+          "at": "2026-11-28T11:35:41.560Z"
+        }
+      }
     },
     {
       "id": "20261128093016-news-ipa-ektinachthike-kata-10-7-to-emporiko-elleimma-ton-oktovrio",
