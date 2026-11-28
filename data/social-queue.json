@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261128214208-news-pos-na-xefloydizontai-eykola-ta-ayga-ta-pio-sychna-lathi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/sugar/pos-na-xefloydizontai-eykola-ta-ayga-ta-pio-sychna-lathi",
+      "title": "Πώς να ξεφλουδίζονται εύκολα τα αυγά  - Τα πιο συχνά λάθη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/auga-pexels.-ok.jpg",
+      "text": "Πώς να ξεφλουδίζονται εύκολα τα αυγά  - Τα πιο συχνά λάθη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-28T21:42:08.051Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/sugar/pos-na-xefloydizontai-eykola-ta-ayga-ta-pio-sychna-lathi"
+    },
+    {
       "id": "20261128211625-news-ipa-senario-gia-mia-maziki-kyvernoepithesi-ikani-na-prokalesei-genikeymeno-mplakaoyt-oi-exi-vathmides-synagermoy",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/tech-hub/ipa-senario-gia-mia-maziki-kyvernoepithesi-ikani-na-prokalesei-genikeymeno-mplakaoyt-oi-exi-vathmides-synagermoy",
