@@ -11,10 +11,17 @@
         "facebook",
         "x"
       ],
-      "status": "pending",
+      "status": "done",
       "at": "2026-11-28T17:20:41.564Z",
       "by": "",
-      "link": "https://www.newshub.gr/el/ellada/i-dikografia-gia-ta-spitakia-anakyklosis-oi-emplekomenes-etaireies-oi-yperkostologiseis-kai-oi-pieseis-ston-eoan"
+      "link": "https://www.newshub.gr/el/ellada/i-dikografia-gia-ta-spitakia-anakyklosis-oi-emplekomenes-etaireies-oi-yperkostologiseis-kai-oi-pieseis-ston-eoan",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291146874156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291146874156174",
+          "at": "2026-11-28T17:20:58.844Z"
+        }
+      }
     },
     {
       "id": "20261128161901-news-irakleio-sto-nosokomeio-9chroni-meta-apo-katanalosi-alkool",
