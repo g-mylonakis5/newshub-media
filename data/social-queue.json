@@ -11,10 +11,17 @@
         "facebook",
         "x"
       ],
-      "status": "pending",
+      "status": "done",
       "at": "2026-11-28T19:59:59.610Z",
       "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/rosia-apo-anatoli-ischyros-seismos-6-7-richter"
+      "link": "https://www.newshub.gr/el/kosmos/rosia-apo-anatoli-ischyros-seismos-6-7-richter",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291164412156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291164412156174",
+          "at": "2026-11-28T20:00:17.479Z"
+        }
+      }
     },
     {
       "id": "20261128183007-news-elas-me-geysi-apo-pasok-epipleon-14-nea-meli-sto-ethniko-symvoylio-toy-kommatos-tsipra",
