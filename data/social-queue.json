@@ -11,10 +11,17 @@
         "facebook",
         "x"
       ],
-      "status": "pending",
+      "status": "done",
       "at": "2026-11-28T15:30:20.458Z",
       "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/mnimeio-papoyras-spilaioseis-kai-egkoila-simeia-kato-apo-to-mnimeio-o-kindynos-poy-yparchei-gia-tin-katastrofi-toy"
+      "link": "https://www.newshub.gr/el/kriti/mnimeio-papoyras-spilaioseis-kai-egkoila-simeia-kato-apo-to-mnimeio-o-kindynos-poy-yparchei-gia-tin-katastrofi-toy",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291137046156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291137046156174",
+          "at": "2026-11-28T15:30:37.442Z"
+        }
+      }
     },
     {
       "id": "20261128151257-news-i-tripoli-anevale-aifnidiastika-ti-synodo-koryfis-afrikis-toyrkias",
