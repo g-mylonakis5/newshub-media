@@ -1,50 +1,20 @@
 {
   "posts": [
     {
-      "id": "20261128174817-news-keit-mintleton-ta-paidia-moy-edosan-enan-logo-na-vgo-apo-to-nosokomeio",
+      "id": "20261128180213-news-kinimatografiki-listeia-sto-peroy-koykoyloforoi-estisan-enedra-se-ochima-kai-arpaxan-valitses-me-chryso",
       "kind": "news",
-      "ref": "https://www.newshub.gr/el/sugar/keit-mintleton-ta-paidia-moy-edosan-enan-logo-na-vgo-apo-to-nosokomeio",
-      "title": "Κέιτ Μίντλετον: «Τα παιδιά μού έδωσαν έναν λόγο να βγω από το νοσοκομείο»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/kate_midlenton.jpg",
-      "text": "Κέιτ Μίντλετον: «Τα παιδιά μού έδωσαν έναν λόγο να βγω από το νοσοκομείο»",
+      "ref": "https://www.newshub.gr/el/kosmos/kinimatografiki-listeia-sto-peroy-koykoyloforoi-estisan-enedra-se-ochima-kai-arpaxan-valitses-me-chryso",
+      "title": "Κινηματογραφική ληστεία στο Περού: Κουκουλοφόροι έστησαν ενέδρα σε όχημα και άρπαξαν βαλίτσες με χρυσό",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/peru1-1200x675.jpg",
+      "text": "Κινηματογραφική ληστεία στο Περού: Κουκουλοφόροι έστησαν ενέδρα σε όχημα και άρπαξαν βαλίτσες με χρυσό",
       "targets": [
         "facebook",
         "x"
       ],
-      "status": "done",
-      "at": "2026-11-28T17:48:17.019Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/sugar/keit-mintleton-ta-paidia-moy-edosan-enan-logo-na-vgo-apo-to-nosokomeio",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291149820156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291149820156174",
-          "at": "2026-11-28T17:48:37.364Z"
-        }
-      }
-    },
-    {
-      "id": "20261128172041-news-i-dikografia-gia-ta-spitakia-anakyklosis-oi-emplekomenes-etaireies-oi-yperkostologiseis-kai-oi-pieseis-ston-eoan",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/i-dikografia-gia-ta-spitakia-anakyklosis-oi-emplekomenes-etaireies-oi-yperkostologiseis-kai-oi-pieseis-ston-eoan",
-      "title": "Η δικογραφία για τα «σπιτάκια ανακύκλωσης»: Οι εμπλεκόμενες εταιρείες, οι υπερκοστολογήσεις και οι πιέσεις στον ΕΟΑΝ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/spitakia_anakykloseis1111th8.jpg",
-      "text": "Η δικογραφία για τα «σπιτάκια ανακύκλωσης»: Οι εμπλεκόμενες εταιρείες, οι υπερκοστολογήσεις και οι πιέσεις στον ΕΟΑΝ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-28T17:20:41.564Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/ellada/i-dikografia-gia-ta-spitakia-anakyklosis-oi-emplekomenes-etaireies-oi-yperkostologiseis-kai-oi-pieseis-ston-eoan",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291146874156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291146874156174",
-          "at": "2026-11-28T17:20:58.844Z"
-        }
-      }
+      "status": "pending",
+      "at": "2026-11-28T18:02:13.824Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/kinimatografiki-listeia-sto-peroy-koykoyloforoi-estisan-enedra-se-ochima-kai-arpaxan-valitses-me-chryso"
     },
     {
       "id": "20261128161901-news-irakleio-sto-nosokomeio-9chroni-meta-apo-katanalosi-alkool",
