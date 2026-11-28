@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261128214903-news-misthoi-syntaxeis-kai-epidomata-ti-allazei-stin-tsepi-mas-eos-ton-ioynio-toy-2027",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/misthoi-syntaxeis-kai-epidomata-ti-allazei-stin-tsepi-mas-eos-ton-ioynio-toy-2027",
+      "title": "Μισθοί, συντάξεις και επιδόματα: Τι αλλάζει στην τσέπη μας έως τον Ιούνιο του 2027",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/chremata-kompiouteraki-psila.jpg",
+      "text": "Μισθοί, συντάξεις και επιδόματα: Τι αλλάζει στην τσέπη μας έως τον Ιούνιο του 2027",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-28T21:49:03.725Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/misthoi-syntaxeis-kai-epidomata-ti-allazei-stin-tsepi-mas-eos-ton-ioynio-toy-2027"
+    },
+    {
       "id": "20261128214208-news-pos-na-xefloydizontai-eykola-ta-ayga-ta-pio-sychna-lathi",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/sugar/pos-na-xefloydizontai-eykola-ta-ayga-ta-pio-sychna-lathi",
