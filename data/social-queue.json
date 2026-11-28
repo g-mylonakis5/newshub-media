@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261128113522-news-synelifthi-o-43chronos-kinezos-tis-greek-mafia-poy-katigoreitai-gia-tin-ektelesi-zampoyni",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/synelifthi-o-43chronos-kinezos-tis-greek-mafia-poy-katigoreitai-gia-tin-ektelesi-zampoyni",
+      "title": "Συνελήφθη ο 43χρονος «Κινέζος» της Greek Mafia που κατηγορείται για την εκτέλεση Ζαμπούνη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/astynomia-peripoliii.jpg",
+      "text": "Συνελήφθη ο 43χρονος «Κινέζος» της Greek Mafia που κατηγορείται για την εκτέλεση Ζαμπούνη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-28T11:35:22.528Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ellada/synelifthi-o-43chronos-kinezos-tis-greek-mafia-poy-katigoreitai-gia-tin-ektelesi-zampoyni"
+    },
+    {
       "id": "20261128102947-news-klimatiki-krisi-protofanis-meiosi-toy-neroy-se-potamia-kai-limnes-se-olo-ton-kosmo",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/perivallon/klimatiki-krisi-protofanis-meiosi-toy-neroy-se-potamia-kai-limnes-se-olo-ton-kosmo",
