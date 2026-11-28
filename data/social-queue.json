@@ -11,10 +11,17 @@
         "facebook",
         "x"
       ],
-      "status": "pending",
+      "status": "done",
       "at": "2026-11-28T16:14:29.320Z",
       "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/kakokairia-argos-neo-ektakto-deltio-tis-emy-sto-kokkino-i-kriti-tin-deytera"
+      "link": "https://www.newshub.gr/el/kriti/kakokairia-argos-neo-ektakto-deltio-tis-emy-sto-kokkino-i-kriti-tin-deytera",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291139794156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291139794156174",
+          "at": "2026-11-28T16:14:44.743Z"
+        }
+      }
     },
     {
       "id": "20261128153107-news-santseth-den-mporo-na-fantasto-oti-tha-chasoyme-tis-ekloges-min-epistrepsoyme-sto-parelthon",
