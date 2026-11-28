@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261128180611-news-alvania-viaies-sygkroyseis-foititon-me-tin-astynomia-diadilotes-stoys-dromoys-zitontas-tin-paraitisi-rama",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/alvania-viaies-sygkroyseis-foititon-me-tin-astynomia-diadilotes-stoys-dromoys-zitontas-tin-paraitisi-rama",
+      "title": "Αλβανία: Βίαιες συγκρούσεις φοιτητών με την αστυνομία - Διαδηλωτές στους δρόμους ζητώντας την παραίτηση Ράμα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/albania-epeisodia-katarama-reuters.jpg",
+      "text": "Αλβανία: Βίαιες συγκρούσεις φοιτητών με την αστυνομία - Διαδηλωτές στους δρόμους ζητώντας την παραίτηση Ράμα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-28T18:06:11.309Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/alvania-viaies-sygkroyseis-foititon-me-tin-astynomia-diadilotes-stoys-dromoys-zitontas-tin-paraitisi-rama"
+    },
+    {
       "id": "20261128180213-news-kinimatografiki-listeia-sto-peroy-koykoyloforoi-estisan-enedra-se-ochima-kai-arpaxan-valitses-me-chryso",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/kosmos/kinimatografiki-listeia-sto-peroy-koykoyloforoi-estisan-enedra-se-ochima-kai-arpaxan-valitses-me-chryso",
