@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261128121856-news-ft-oi-amerikanikes-enoples-dynameis-apothisan-drones-se-vasi-tis-raf-stin-vretania",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/ft-oi-amerikanikes-enoples-dynameis-apothisan-drones-se-vasi-tis-raf-stin-vretania",
+      "title": "Ft: Οι αμερικανικές ένοπλες δυνάμεις απώθησαν Drones σε βάση της Raf στην Βρετανία",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/raf-new-1.jpg",
+      "text": "Ft: Οι αμερικανικές ένοπλες δυνάμεις απώθησαν Drones σε βάση της Raf στην Βρετανία",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-28T12:18:56.630Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kosmos/ft-oi-amerikanikes-enoples-dynameis-apothisan-drones-se-vasi-tis-raf-stin-vretania"
+    },
+    {
       "id": "20261128113522-news-synelifthi-o-43chronos-kinezos-tis-greek-mafia-poy-katigoreitai-gia-tin-ektelesi-zampoyni",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/ellada/synelifthi-o-43chronos-kinezos-tis-greek-mafia-poy-katigoreitai-gia-tin-ektelesi-zampoyni",
