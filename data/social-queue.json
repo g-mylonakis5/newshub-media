@@ -11,10 +11,17 @@
         "facebook",
         "x"
       ],
-      "status": "pending",
+      "status": "done",
       "at": "2026-11-28T12:55:31.442Z",
       "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/zochran-mamntani-traymatistike-sovara-eno-epaize-podosfairo-cheiroyrgithike-sto-podi"
+      "link": "https://www.newshub.gr/el/kosmos/zochran-mamntani-traymatistike-sovara-eno-epaize-podosfairo-cheiroyrgithike-sto-podi",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291123180156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291123180156174",
+          "at": "2026-11-28T12:55:46.529Z"
+        }
+      }
     },
     {
       "id": "20261128125138-news-kairos-broches-kataigides-kai-thyellodeis-anemoi-sto-aigaio-mikri-ptosi-tis-thermokrasias",
