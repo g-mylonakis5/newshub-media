@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261128151257-news-i-tripoli-anevale-aifnidiastika-ti-synodo-koryfis-afrikis-toyrkias",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/i-tripoli-anevale-aifnidiastika-ti-synodo-koryfis-afrikis-toyrkias",
+      "title": "Η Τρίπολη ανέβαλε αιφνιδιαστικά τη Σύνοδο Κορυφής Αφρικής – Τουρκίας",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/erdogan-e1795858675890.jpg",
+      "text": "Η Τρίπολη ανέβαλε αιφνιδιαστικά τη Σύνοδο Κορυφής Αφρικής – Τουρκίας",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-28T15:12:57.779Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/i-tripoli-anevale-aifnidiastika-ti-synodo-koryfis-afrikis-toyrkias"
+    },
+    {
       "id": "20261128150849-news-i-rosia-anakoinose-oti-i-moscha-dechthike-epithesi-apo-462-oykranika-drones",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/i-rosia-anakoinose-oti-i-moscha-dechthike-epithesi-apo-462-oykranika-drones",
