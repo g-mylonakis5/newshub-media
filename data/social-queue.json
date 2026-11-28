@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261128195959-news-rosia-apo-anatoli-ischyros-seismos-6-7-richter",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/rosia-apo-anatoli-ischyros-seismos-6-7-richter",
+      "title": "Ρωσία – Άπω Ανατολή: Ισχυρός σεισμός  6,7 Ρίχτερ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/seismographos-1.jpg",
+      "text": "Ρωσία – Άπω Ανατολή: Ισχυρός σεισμός  6,7 Ρίχτερ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-28T19:59:59.610Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/rosia-apo-anatoli-ischyros-seismos-6-7-richter"
+    },
+    {
       "id": "20261128183007-news-elas-me-geysi-apo-pasok-epipleon-14-nea-meli-sto-ethniko-symvoylio-toy-kommatos-tsipra",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/politiki/elas-me-geysi-apo-pasok-epipleon-14-nea-meli-sto-ethniko-symvoylio-toy-kommatos-tsipra",
