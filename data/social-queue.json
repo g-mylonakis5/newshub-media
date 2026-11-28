@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261128172041-news-i-dikografia-gia-ta-spitakia-anakyklosis-oi-emplekomenes-etaireies-oi-yperkostologiseis-kai-oi-pieseis-ston-eoan",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/i-dikografia-gia-ta-spitakia-anakyklosis-oi-emplekomenes-etaireies-oi-yperkostologiseis-kai-oi-pieseis-ston-eoan",
+      "title": "Η δικογραφία για τα «σπιτάκια ανακύκλωσης»: Οι εμπλεκόμενες εταιρείες, οι υπερκοστολογήσεις και οι πιέσεις στον ΕΟΑΝ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/spitakia_anakykloseis1111th8.jpg",
+      "text": "Η δικογραφία για τα «σπιτάκια ανακύκλωσης»: Οι εμπλεκόμενες εταιρείες, οι υπερκοστολογήσεις και οι πιέσεις στον ΕΟΑΝ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-28T17:20:41.564Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ellada/i-dikografia-gia-ta-spitakia-anakyklosis-oi-emplekomenes-etaireies-oi-yperkostologiseis-kai-oi-pieseis-ston-eoan"
+    },
+    {
       "id": "20261128161901-news-irakleio-sto-nosokomeio-9chroni-meta-apo-katanalosi-alkool",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/kriti/irakleio-sto-nosokomeio-9chroni-meta-apo-katanalosi-alkool",
