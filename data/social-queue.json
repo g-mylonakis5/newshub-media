@@ -11,10 +11,17 @@
         "facebook",
         "x"
       ],
-      "status": "pending",
+      "status": "done",
       "at": "2026-11-28T18:06:11.309Z",
       "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/alvania-viaies-sygkroyseis-foititon-me-tin-astynomia-diadilotes-stoys-dromoys-zitontas-tin-paraitisi-rama"
+      "link": "https://www.newshub.gr/el/kosmos/alvania-viaies-sygkroyseis-foititon-me-tin-astynomia-diadilotes-stoys-dromoys-zitontas-tin-paraitisi-rama",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291151824156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291151824156174",
+          "at": "2026-11-28T18:06:27.220Z"
+        }
+      }
     },
     {
       "id": "20261128180213-news-kinimatografiki-listeia-sto-peroy-koykoyloforoi-estisan-enedra-se-ochima-kai-arpaxan-valitses-me-chryso",
