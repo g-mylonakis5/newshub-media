@@ -11,10 +11,17 @@
         "facebook",
         "x"
       ],
-      "status": "pending",
+      "status": "done",
       "at": "2026-11-28T21:16:25.401Z",
       "by": "",
-      "link": "https://www.newshub.gr/el/tech-hub/ipa-senario-gia-mia-maziki-kyvernoepithesi-ikani-na-prokalesei-genikeymeno-mplakaoyt-oi-exi-vathmides-synagermoy"
+      "link": "https://www.newshub.gr/el/tech-hub/ipa-senario-gia-mia-maziki-kyvernoepithesi-ikani-na-prokalesei-genikeymeno-mplakaoyt-oi-exi-vathmides-synagermoy",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291171654156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291171654156174",
+          "at": "2026-11-28T21:16:44.575Z"
+        }
+      }
     },
     {
       "id": "20261128211026-news-ta-trofima-poy-trome-kathimerina-kai-ayxanoyn-eos-47-ton-kindyno-emfragmatos",
