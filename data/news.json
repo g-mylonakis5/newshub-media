@@ -9,7 +9,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/28-11/black-friday-1024x683-1.jpg",
     "summary": "Σε ρυθμούς Black Friday κινήθηκε η αγορά του Ηρακλείου την τελευταία Παρασκευή του Νοεμβρίου, με τους καταναλωτές, έχοντας σύμμαχο τον καλό καιρό, να κατακλύ...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "i-dikografia-gia-ta-spitakia-anakyklosis-oi-emplekomenes-etaireies-oi-yperkostologiseis-kai-oi-pieseis-ston-eoan",
@@ -81,7 +81,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/28-11/metanastes-barka3nngphe4.jpg",
     "summary": "Αδιάκοπες παραμένουν οι μεταναστευτικές ροές προς την Κρήτη, με τις αφίξεις να συνεχίζονται με αμείωτη ένταση και περισσότερους από 1000 μετανάστες να έ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "alexis-tsipras-protoi-apo-tin-proti-kyriaki-pliris-stirixi-ston-milto-chatzigiannaki",
