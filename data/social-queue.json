@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261128202025-news-diavitis-ti-mporei-na-voithisei-sti-meiosi-ton-epipedon-sakcharoy-sto-aima",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ygeia/diavitis-ti-mporei-na-voithisei-sti-meiosi-ton-epipedon-sakcharoy-sto-aima",
+      "title": "Διαβήτης: Τι μπορεί να βοηθήσει στη μείωση των επιπέδων σακχάρου στο αίμα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/perpatema-pexels.jpg",
+      "text": "Διαβήτης: Τι μπορεί να βοηθήσει στη μείωση των επιπέδων σακχάρου στο αίμα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-28T20:20:25.011Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ygeia/diavitis-ti-mporei-na-voithisei-sti-meiosi-ton-epipedon-sakcharoy-sto-aima"
+    },
+    {
       "id": "20261128195959-news-rosia-apo-anatoli-ischyros-seismos-6-7-richter",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/kosmos/rosia-apo-anatoli-ischyros-seismos-6-7-richter",
