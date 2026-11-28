@@ -11,10 +11,17 @@
         "facebook",
         "x"
       ],
-      "status": "pending",
+      "status": "done",
       "at": "2026-11-28T18:30:07.028Z",
       "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/politiki/elas-me-geysi-apo-pasok-epipleon-14-nea-meli-sto-ethniko-symvoylio-toy-kommatos-tsipra"
+      "link": "https://www.newshub.gr/el/politiki/elas-me-geysi-apo-pasok-epipleon-14-nea-meli-sto-ethniko-symvoylio-toy-kommatos-tsipra",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291156438156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291156438156174",
+          "at": "2026-11-28T18:30:22.856Z"
+        }
+      }
     },
     {
       "id": "20261128180611-news-alvania-viaies-sygkroyseis-foititon-me-tin-astynomia-diadilotes-stoys-dromoys-zitontas-tin-paraitisi-rama",
