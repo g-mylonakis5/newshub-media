@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261128161901-news-irakleio-sto-nosokomeio-9chroni-meta-apo-katanalosi-alkool",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/irakleio-sto-nosokomeio-9chroni-meta-apo-katanalosi-alkool",
+      "title": "Ηράκλειο: Στο νοσοκομείο 9χρονη μετά από κατανάλωση αλκοόλ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/pagne.jpg",
+      "text": "Ηράκλειο: Στο νοσοκομείο 9χρονη μετά από κατανάλωση αλκοόλ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-28T16:19:01.270Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/irakleio-sto-nosokomeio-9chroni-meta-apo-katanalosi-alkool"
+    },
+    {
       "id": "20261128161513-news-ekrixi-metanasteytikon-roon-stin-kriti-synechizontai-me-ameioti-entasi-oi-afixeis",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/kriti/ekrixi-metanasteytikon-roon-stin-kriti-synechizontai-me-ameioti-entasi-oi-afixeis",
