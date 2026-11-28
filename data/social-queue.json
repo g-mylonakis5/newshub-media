@@ -11,10 +11,17 @@
         "facebook",
         "x"
       ],
-      "status": "pending",
+      "status": "done",
       "at": "2026-11-28T15:08:49.161Z",
       "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/i-rosia-anakoinose-oti-i-moscha-dechthike-epithesi-apo-462-oykranika-drones"
+      "link": "https://www.newshub.gr/el/geopolitiki/i-rosia-anakoinose-oti-i-moscha-dechthike-epithesi-apo-462-oykranika-drones",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291134880156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291134880156174",
+          "at": "2026-11-28T15:09:11.348Z"
+        }
+      }
     },
     {
       "id": "20261128125531-news-zochran-mamntani-traymatistike-sovara-eno-epaize-podosfairo-cheiroyrgithike-sto-podi",
