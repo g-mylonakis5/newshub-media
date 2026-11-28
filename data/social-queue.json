@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261128183007-news-elas-me-geysi-apo-pasok-epipleon-14-nea-meli-sto-ethniko-symvoylio-toy-kommatos-tsipra",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/politiki/elas-me-geysi-apo-pasok-epipleon-14-nea-meli-sto-ethniko-symvoylio-toy-kommatos-tsipra",
+      "title": "ΕΛΑΣ με… «γεύση» από ΠΑΣΟΚ: Επιπλέον 14 νέα μέλη στο Εθνικό Συμβούλιο του κόμματος Τσίπρα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/tsipras-elas.jpg",
+      "text": "ΕΛΑΣ με… «γεύση» από ΠΑΣΟΚ: Επιπλέον 14 νέα μέλη στο Εθνικό Συμβούλιο του κόμματος Τσίπρα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-28T18:30:07.028Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/politiki/elas-me-geysi-apo-pasok-epipleon-14-nea-meli-sto-ethniko-symvoylio-toy-kommatos-tsipra"
+    },
+    {
       "id": "20261128180611-news-alvania-viaies-sygkroyseis-foititon-me-tin-astynomia-diadilotes-stoys-dromoys-zitontas-tin-paraitisi-rama",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/kosmos/alvania-viaies-sygkroyseis-foititon-me-tin-astynomia-diadilotes-stoys-dromoys-zitontas-tin-paraitisi-rama",
