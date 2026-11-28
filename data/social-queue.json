@@ -11,10 +11,17 @@
         "facebook",
         "x"
       ],
-      "status": "pending",
+      "status": "done",
       "at": "2026-11-28T12:18:56.630Z",
       "by": "",
-      "link": "https://www.newshub.gr/el/kosmos/ft-oi-amerikanikes-enoples-dynameis-apothisan-drones-se-vasi-tis-raf-stin-vretania"
+      "link": "https://www.newshub.gr/el/kosmos/ft-oi-amerikanikes-enoples-dynameis-apothisan-drones-se-vasi-tis-raf-stin-vretania",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291119700156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291119700156174",
+          "at": "2026-11-28T12:19:15.475Z"
+        }
+      }
     },
     {
       "id": "20261128113522-news-synelifthi-o-43chronos-kinezos-tis-greek-mafia-poy-katigoreitai-gia-tin-ektelesi-zampoyni",
