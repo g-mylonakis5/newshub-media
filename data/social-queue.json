@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261128121940-news-spitakia-anakyklosis-i-apeili-toy-logariasmoy-ton-17-ekat-eyro-poy-apeilei-ton-esdak-kai-toys-dimoys-toy-nisioy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/spitakia-anakyklosis-i-apeili-toy-logariasmoy-ton-17-ekat-eyro-poy-apeilei-ton-esdak-kai-toys-dimoys-toy-nisioy",
+      "title": "Σπιτάκια Ανακύκλωσης: Η απειλή του... λογαριασμού των 17 εκατ. ευρώ που απειλεί τον ΕΣΔΑΚ και τους Δήμους του νησιού",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/735847f13f17c81970ae284f1db92a6.jpg",
+      "text": "Σπιτάκια Ανακύκλωσης: Η απειλή του... λογαριασμού των 17 εκατ. ευρώ που απειλεί τον ΕΣΔΑΚ και τους Δήμους του νησιού",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-28T12:19:40.772Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kriti/spitakia-anakyklosis-i-apeili-toy-logariasmoy-ton-17-ekat-eyro-poy-apeilei-ton-esdak-kai-toys-dimoys-toy-nisioy"
+    },
+    {
       "id": "20261128121856-news-ft-oi-amerikanikes-enoples-dynameis-apothisan-drones-se-vasi-tis-raf-stin-vretania",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/kosmos/ft-oi-amerikanikes-enoples-dynameis-apothisan-drones-se-vasi-tis-raf-stin-vretania",
