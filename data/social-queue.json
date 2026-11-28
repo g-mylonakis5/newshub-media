@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261128174817-news-keit-mintleton-ta-paidia-moy-edosan-enan-logo-na-vgo-apo-to-nosokomeio",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/sugar/keit-mintleton-ta-paidia-moy-edosan-enan-logo-na-vgo-apo-to-nosokomeio",
+      "title": "Κέιτ Μίντλετον: «Τα παιδιά μού έδωσαν έναν λόγο να βγω από το νοσοκομείο»",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/kate_midlenton.jpg",
+      "text": "Κέιτ Μίντλετον: «Τα παιδιά μού έδωσαν έναν λόγο να βγω από το νοσοκομείο»",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-28T17:48:17.019Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/sugar/keit-mintleton-ta-paidia-moy-edosan-enan-logo-na-vgo-apo-to-nosokomeio"
+    },
+    {
       "id": "20261128172041-news-i-dikografia-gia-ta-spitakia-anakyklosis-oi-emplekomenes-etaireies-oi-yperkostologiseis-kai-oi-pieseis-ston-eoan",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/ellada/i-dikografia-gia-ta-spitakia-anakyklosis-oi-emplekomenes-etaireies-oi-yperkostologiseis-kai-oi-pieseis-ston-eoan",
