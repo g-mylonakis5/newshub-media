@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261128153020-news-mnimeio-papoyras-spilaioseis-kai-egkoila-simeia-kato-apo-to-mnimeio-o-kindynos-poy-yparchei-gia-tin-katastrofi-toy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/mnimeio-papoyras-spilaioseis-kai-egkoila-simeia-kato-apo-to-mnimeio-o-kindynos-poy-yparchei-gia-tin-katastrofi-toy",
+      "title": "Μνημείο Παπούρας: Σπηλαιώσεις και έγκοιλα σημεία κάτω από το μνημείο - Ο κίνδυνος που υπάρχει για την καταστροφή του",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/vevev.jpg",
+      "text": "Μνημείο Παπούρας: Σπηλαιώσεις και έγκοιλα σημεία κάτω από το μνημείο - Ο κίνδυνος που υπάρχει για την καταστροφή του",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-28T15:30:20.458Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/mnimeio-papoyras-spilaioseis-kai-egkoila-simeia-kato-apo-to-mnimeio-o-kindynos-poy-yparchei-gia-tin-katastrofi-toy"
+    },
+    {
       "id": "20261128151257-news-i-tripoli-anevale-aifnidiastika-ti-synodo-koryfis-afrikis-toyrkias",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/kosmos/i-tripoli-anevale-aifnidiastika-ti-synodo-koryfis-afrikis-toyrkias",
