@@ -11,10 +11,17 @@
         "facebook",
         "x"
       ],
-      "status": "pending",
+      "status": "done",
       "at": "2026-11-28T21:51:21.760Z",
       "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/politiki/synantisi-oikoymenikoy-patriarchi-me-tasoyla-sto-fanari-emfasi-stin-ellinotoyrkiki-proseggisi-kai-ti-diafylaxi-tis-romiosynis"
+      "link": "https://www.newshub.gr/el/politiki/synantisi-oikoymenikoy-patriarchi-me-tasoyla-sto-fanari-emfasi-stin-ellinotoyrkiki-proseggisi-kai-ti-diafylaxi-tis-romiosynis",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291175488156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291175488156174",
+          "at": "2026-11-28T21:51:37.765Z"
+        }
+      }
     },
     {
       "id": "20261128214903-news-misthoi-syntaxeis-kai-epidomata-ti-allazei-stin-tsepi-mas-eos-ton-ioynio-toy-2027",
