@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261128211625-news-ipa-senario-gia-mia-maziki-kyvernoepithesi-ikani-na-prokalesei-genikeymeno-mplakaoyt-oi-exi-vathmides-synagermoy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/tech-hub/ipa-senario-gia-mia-maziki-kyvernoepithesi-ikani-na-prokalesei-genikeymeno-mplakaoyt-oi-exi-vathmides-synagermoy",
+      "title": "ΗΠΑ - Σενάριο για μια μαζική κυβερνοεπίθεση ικανή να προκαλέσει γενικευμένο μπλακάουτ: Οι έξι βαθμίδες συναγερμού",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/apate-pexels.jpg",
+      "text": "ΗΠΑ - Σενάριο για μια μαζική κυβερνοεπίθεση ικανή να προκαλέσει γενικευμένο μπλακάουτ: Οι έξι βαθμίδες συναγερμού",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-28T21:16:25.401Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/tech-hub/ipa-senario-gia-mia-maziki-kyvernoepithesi-ikani-na-prokalesei-genikeymeno-mplakaoyt-oi-exi-vathmides-synagermoy"
+    },
+    {
       "id": "20261128211026-news-ta-trofima-poy-trome-kathimerina-kai-ayxanoyn-eos-47-ton-kindyno-emfragmatos",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/ygeia/ta-trofima-poy-trome-kathimerina-kai-ayxanoyn-eos-47-ton-kindyno-emfragmatos",
