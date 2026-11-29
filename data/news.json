@@ -1,5 +1,17 @@
 [
   {
+    "id": "kafes-ti-lene-oi-neoteres-ereynes-gia-tin-ygeia-mas",
+    "title": "Καφές: Τι λένε οι νεότερες έρευνες για την υγεία μας",
+    "url": "https://www.newshub.gr/el/ygeia/kafes-ti-lene-oi-neoteres-ereynes-gia-tin-ygeia-mas",
+    "date": "2026-11-29T15:03:00.000Z",
+    "category": "Υγεία",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/gynaika-kaphes.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/29-11/gynaika-kaphes.jpg",
+    "summary": "Για πολλούς από εμάς, ο καφές είναι η πρώτη μικρή απόλαυση της ημέρας. Για χρόνια, όμως, η κατανάλωσή του συνοδευόταν από προειδοποιήσεις για την καφεΐνη και...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "kykloma-eikonikon-apodeixeon-apologoyntai-16-apo-toys-enstoloys-o-rolos-tis-markellas",
     "title": "Κύκλωμα εικονικών αποδείξεων: Απολογούνται 16 από τους ένστολους - Ο ρόλος της «Μαρκέλλας»",
     "url": "https://www.newshub.gr/el/ellada/kykloma-eikonikon-apodeixeon-apologoyntai-16-apo-toys-enstoloys-o-rolos-tis-markellas",
@@ -7228,18 +7240,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/24-11/plasta_erga_texnis__2_.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/24-11/plasta_erga_texnis__2_.jpg",
     "summary": "Απολογία για σειρά κακουργηματικών κατηγοριών όπως εγκληματική οργάνωση, διακεκριμένη απάτη και παράβαση της νομοθεσίας περί πνευματικής ιδιοκτησίας, έδωσε σ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "drasi-eyaisthitopoiisis-kata-tis-emfylis-vias-apo-to-dimo-irakleioy-kai-to-el-me-pa",
-    "title": "Δράση ευαισθητοποίησης κατά της έμφυλης βίας από το Δήμο Ηρακλείου και το ΕΛ.ΜΕ.ΠΑ",
-    "url": "https://www.newshub.gr/el/exodos/drasi-eyaisthitopoiisis-kata-tis-emfylis-vias-apo-to-dimo-irakleioy-kai-to-el-me-pa",
-    "date": "2026-11-24T16:29:00.000Z",
-    "category": "Έξοδος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/24-11/kakopoihsh.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/24-11/kakopoihsh.jpg",
-    "summary": "Με αφορμή την Παγκόσμια Ημέρα για την Εξάλειψη της Βίας κατά των Γυναικών, ο Ξενώνας Φιλοξενίας Γυναικών του Δήμου Ηρακλείου και το Εργαστήριο Υγείας και Ασφ...",
     "author": null,
     "featured": false
   },
