@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261129153716-news-klimakonetai-i-entasi-stin-erythra-thalassa-oi-choythi-apeiloyn-na-plixoyn-limania-tis-saoydikis-aravias",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/klimakonetai-i-entasi-stin-erythra-thalassa-oi-choythi-apeiloyn-na-plixoyn-limania-tis-saoydikis-aravias",
+      "title": "Κλιμακώνεται η ένταση στην Ερυθρά Θάλασσα: Οι Χούθι απειλούν να πλήξουν λιμάνια της Σαουδικής Αραβίας",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/screenshot-2026-11-29-144641.jpg",
+      "text": "Κλιμακώνεται η ένταση στην Ερυθρά Θάλασσα: Οι Χούθι απειλούν να πλήξουν λιμάνια της Σαουδικής Αραβίας",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-29T15:37:16.366Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/klimakonetai-i-entasi-stin-erythra-thalassa-oi-choythi-apeiloyn-na-plixoyn-limania-tis-saoydikis-aravias"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
