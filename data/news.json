@@ -1,5 +1,17 @@
 [
   {
+    "id": "synedriase-i-epitropi-ektimisis-kindynoy-gia-tin-kakokairia-prosochi-stoys-anemoys-poy-tha-fthasoyn-ta-10-mpofor",
+    "title": "Συνεδρίασε η Επιτροπή Εκτίμησης Κινδύνου για την κακοκαιρία-Προσοχή στους ανέμους που θα φθάσουν τα 10 μποφόρ",
+    "url": "https://www.newshub.gr/el/ellada/synedriase-i-epitropi-ektimisis-kindynoy-gia-tin-kakokairia-prosochi-stoys-anemoys-poy-tha-fthasoyn-ta-10-mpofor",
+    "date": "2026-11-29T11:10:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/windy-1-768x432.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/29-11/windy-1-768x432.jpg",
+    "summary": "Την προσοχή στους θυελλώδεις ανέμους που μπορεί να φτάσουν έως και τα 8-10 μποφόρ καθώς η κακοκαιρία «Αργός» σαρώνει το χώρα, εφιστά η Επιτροπή Ε...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "kriti-pano-apo-2-000-metanastes-ta-teleytaia-24ora-pleyris-monima-ploio-sto-nisi-gia-ti-metafora-toys-enischysi-ypodomon-se-irakleio-ierapetra",
     "title": "Κρήτη: Πάνω από 2.000 μετανάστες τα τελευταία 24ωρα-Πλεύρης: Μόνιμα πλοίο στο νησί για τη μεταφορά τους, ενίσχυση υποδομών σε Ηράκλειο & Ιεράπετρα",
     "url": "https://www.newshub.gr/el/kriti/kriti-pano-apo-2-000-metanastes-ta-teleytaia-24ora-pleyris-monima-ploio-sto-nisi-gia-ti-metafora-toys-enischysi-ypodomon-se-irakleio-ierapetra",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/29-11/metasssss.jpg",
     "summary": "Ιδιαίτερα αυξημένες είναι τις τελευταίες ημέρες οι μεταναστευτικές ροές προς την Κρήτη, όπου, το τελευταίο 24ωρο έχουν φτάσει 2.027 άνθρωποι, ενώ, σύμφωνα με...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "mesologgi-ta-dyo-adelfia-tis-katiggeile-gia-viasmo-i-18chroni-amea",
@@ -105,7 +117,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/29-11/kasid.jpg",
     "summary": "Μπορεί το ξενοδοχείο όπου ήταν προγραμματισμένη η σημερινή εκδήλωση του Ηλία Κασιδιάρη να σφραγίστηκε όμως οι οπαδοί του στην Κρήτη δεν φαίνεται να...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "tin-tetarti-i-fotagogisi-toy-christoygenniatikoy-dentroy-sto-dimo-malevizioy-me-to-grigori-samoli",
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/25-11/kalpe.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/25-11/kalpe.jpg",
     "summary": "Στις κάλπες προσέρχονται αύριο Τετάρτη οι σεισμόπληκτοι του Δήμου Μινώα Πεδιάδας με στοχο την ανάδειξη νέου Διοικητικού Συμβουλίου.\r\n\r\nΓια τη διαδικασία έχει...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "irakleio-thlipsi-gia-ton-thanato-toy-agapitoy-xenodochoy-ioanni-tzoanoy",
-    "title": "Ηράκλειο: Θλίψη για τον θάνατο του αγαπητού ξενοδόχου Ιωάννη Τζοάνου",
-    "url": "https://www.newshub.gr/el/kriti/irakleio-thlipsi-gia-ton-thanato-toy-agapitoy-xenodochoy-ioanni-tzoanoy",
-    "date": "2026-11-24T12:16:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/24-11/keri.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/24-11/keri.jpg",
-    "summary": "Θλίψη σκόρπισε στο Ηράκλειο η είδηση του θανάτου του ξενοδόχου Γιάννη Τζοάνου, ο οποίος έφυγε από τη ζωή σε ηλικία 92 ετών.\r\n\r\nΤο Διοικητικό Συμβούλιο της Έν...",
     "author": null,
     "featured": false
   },
