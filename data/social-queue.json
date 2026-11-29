@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261129183556-news-i-ellada-tetarti-pagkosmios-stoys-koryfaioys-proorismoys-gia-psifiakoys-nomades",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/i-ellada-tetarti-pagkosmios-stoys-koryfaioys-proorismoys-gia-psifiakoys-nomades",
+      "title": "Η Ελλάδα τέταρτη παγκοσμίως στους κορυφαίους προορισμούς για ψηφιακούς νομάδες",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/psephiakoi-nomades.jpg",
+      "text": "Η Ελλάδα τέταρτη παγκοσμίως στους κορυφαίους προορισμούς για ψηφιακούς νομάδες",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-29T18:35:56.071Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/i-ellada-tetarti-pagkosmios-stoys-koryfaioys-proorismoys-gia-psifiakoys-nomades"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
