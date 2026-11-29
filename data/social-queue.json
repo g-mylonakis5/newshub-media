@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261129145507-news-veggazi-otan-ena-fthino-drone-apeilei-ena-akrivo-ploio-kai-ti-simainei-gia-tis-ellinikes-fregates",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/apopseis/veggazi-otan-ena-fthino-drone-apeilei-ena-akrivo-ploio-kai-ti-simainei-gia-tis-ellinikes-fregates",
-      "title": "Βεγγάζη: Όταν ένα φθηνό Drone απειλεί ένα ακριβό πλοίο. Και τι σημαίνει για τις ελληνικές φρεγάτες",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/4296b03fc6102289.jpg",
-      "text": "Βεγγάζη: Όταν ένα φθηνό Drone απειλεί ένα ακριβό πλοίο. Και τι σημαίνει για τις ελληνικές φρεγάτες",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-11-29T14:55:07.568Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/apopseis/veggazi-otan-ena-fthino-drone-apeilei-ena-akrivo-ploio-kai-ti-simainei-gia-tis-ellinikes-fregates"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261129145507-news-veggazi-otan-ena-fthino-drone-apeilei-ena-akrivo-ploio-kai-ti-simainei-gia-tis-ellinikes-fregates",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/apopseis/veggazi-otan-ena-fthino-drone-apeilei-ena-akrivo-ploio-kai-ti-simainei-gia-tis-ellinikes-fregates",
+      "title": "Βεγγάζη: Όταν ένα φθηνό Drone απειλεί ένα ακριβό πλοίο. Και τι σημαίνει για τις ελληνικές φρεγάτες",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/4296b03fc6102289.jpg",
+      "text": "Βεγγάζη: Όταν ένα φθηνό Drone απειλεί ένα ακριβό πλοίο. Και τι σημαίνει για τις ελληνικές φρεγάτες",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-11-29T14:55:07.568Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/apopseis/veggazi-otan-ena-fthino-drone-apeilei-ena-akrivo-ploio-kai-ti-simainei-gia-tis-ellinikes-fregates",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291264792156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291264792156174",
+          "at": "2026-11-29T14:55:24.328Z"
+        }
+      }
     },
     {
       "id": "20261129141624-news-reuters-opek-ametavliti-i-paragogi-petrelaioy-synechizontai-oi-entaseis-me-to-iran",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122290096100156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290096100156174",
           "at": "2026-11-20T12:44:51.704Z"
-        }
-      }
-    },
-    {
-      "id": "20261120103544-news-katatethike-sti-voyli-o-kratikos-proypologismos-toy-2027",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/katatethike-sti-voyli-o-kratikos-proypologismos-toy-2027",
-      "title": "Κατατέθηκε στη Βουλή ο κρατικός προϋπολογισμός του 2027",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/20-11/opekepe-vouli-1200x700.jpg",
-      "text": "Κατατέθηκε στη Βουλή ο κρατικός προϋπολογισμός του 2027",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-20T10:35:44.785Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/oikonomia/katatethike-sti-voyli-o-kratikos-proypologismos-toy-2027",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290079246156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290079246156174",
-          "at": "2026-11-20T10:36:01.765Z"
         }
       }
     }
