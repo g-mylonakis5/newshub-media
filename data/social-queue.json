@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261129154250-news-lamia-pelatis-venzinadikoy-epitethike-me-koytoylia-se-allon-odigo-epeidi-kathysterise",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/lamia-pelatis-venzinadikoy-epitethike-me-koytoylia-se-allon-odigo-epeidi-kathysterise",
+      "title": "Λαμία: Πελάτης βενζινάδικου επιτέθηκε με κουτουλιά σε άλλον οδηγό επειδή καθυστέρησε",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/kausima3.jpg",
+      "text": "Λαμία: Πελάτης βενζινάδικου επιτέθηκε με κουτουλιά σε άλλον οδηγό επειδή καθυστέρησε",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-29T15:42:50.483Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/lamia-pelatis-venzinadikoy-epitethike-me-koytoylia-se-allon-odigo-epeidi-kathysterise"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
