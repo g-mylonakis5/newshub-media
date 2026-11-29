@@ -13,7 +13,7 @@
       "url": "https://www.newshub.gr/el/christoforos-papadakis",
       "photo": "https://static.newshub.gr/files/2020/arthrografoi/437541844_1861797820927193_3188064257127102048_n.jpg"
     },
-    "featured": false
+    "featured": true
   },
   {
     "id": "irakleio-omilos-gia-tin-unesco-knosos-mathe-na-xechorizeis-to-alithino-i-techniti-noimosyni-kai-oi-diadiktyakes-apates-se-imerida",
@@ -85,7 +85,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/28-11/metanastes-kataulismos.jpg",
     "summary": "Περισσότεροι από 1.260 αλλοδαποί περισυνελέγησαν μέσα σε λίγες ώρες στη θαλάσσια περιοχή νότια της Κρήτης, καθώς οι επιχειρήσεις του Λιμενικού Σώματος και τη...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "kakokairia-akraia-fainomena-tin-kyriaki-kataigides-chionia-kai-ripes-anemon-eos-120-chlm-ora-1",
