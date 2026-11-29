@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261129110505-news-giannis-spanakis-to-chronografima-einai-apantisi-stin-alazoneia-tis-exoysias-podcast",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/giannis-spanakis-to-chronografima-einai-apantisi-stin-alazoneia-tis-exoysias-podcast",
+      "title": "Γιάννης Σπανάκης: «Το χρονογράφημα είναι απάντηση στην αλαζονεία της εξουσίας!» (podcast)",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/anonymo-2048-x-1152-px-binteo-3.jpg",
+      "text": "Γιάννης Σπανάκης: «Το χρονογράφημα είναι απάντηση στην αλαζονεία της εξουσίας!» (podcast)",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-29T11:05:05.753Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/giannis-spanakis-to-chronografima-einai-apantisi-stin-alazoneia-tis-exoysias-podcast"
+    },
+    {
       "id": "20261129105358-news-symfonia-tis-mekkas-to-pakistan-stelnei-strato-sti-saoydiki-aravia-gia-amyna-enanti-ton-choythi",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/symfonia-tis-mekkas-to-pakistan-stelnei-strato-sti-saoydiki-aravia-gia-amyna-enanti-ton-choythi",
