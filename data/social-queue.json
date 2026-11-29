@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261129131826-news-kifisia-influencer-synelifthi-gia-katadikastikes-apofaseis-se-varos-tis-efage-apo-voyleyti-50-000",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/kifisia-influencer-synelifthi-gia-katadikastikes-apofaseis-se-varos-tis-efage-apo-voyleyti-50-000",
-      "title": "Κηφισιά: Influencer συνελήφθη για καταδικαστικές αποφάσεις σε βάρος της-Έφαγε από βουλευτή €50.000",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/influencer-.jpg",
-      "text": "Κηφισιά: Influencer συνελήφθη για καταδικαστικές αποφάσεις σε βάρος της-Έφαγε από βουλευτή €50.000",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-11-29T13:18:26.082Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/ellada/kifisia-influencer-synelifthi-gia-katadikastikes-apofaseis-se-varos-tis-efage-apo-voyleyti-50-000"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261129131826-news-kifisia-influencer-synelifthi-gia-katadikastikes-apofaseis-se-varos-tis-efage-apo-voyleyti-50-000",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/kifisia-influencer-synelifthi-gia-katadikastikes-apofaseis-se-varos-tis-efage-apo-voyleyti-50-000",
+      "title": "Κηφισιά: Influencer συνελήφθη για καταδικαστικές αποφάσεις σε βάρος της-Έφαγε από βουλευτή €50.000",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/influencer-.jpg",
+      "text": "Κηφισιά: Influencer συνελήφθη για καταδικαστικές αποφάσεις σε βάρος της-Έφαγε από βουλευτή €50.000",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-11-29T13:18:26.082Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ellada/kifisia-influencer-synelifthi-gia-katadikastikes-apofaseis-se-varos-tis-efage-apo-voyleyti-50-000",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291254166156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291254166156174",
+          "at": "2026-11-29T13:18:48.446Z"
+        }
+      }
     },
     {
       "id": "20261129110505-news-giannis-spanakis-to-chronografima-einai-apantisi-stin-alazoneia-tis-exoysias-podcast",
@@ -4566,22 +4573,6 @@
       "status": "done",
       "note": "Άνοιξε X με το ποστ έτοιμο. Δεν επιβεβαιώνεται από εδώ ότι πατήθηκε η δημοσίευση.",
       "at": "2026-11-19T12:15:03.961Z",
-      "by": "g.mylonakis5@outlook.com"
-    },
-    {
-      "id": "20261119121341-news-chania-2-15-ekat-eyro-gia-nea-diktya-ydreysis-se-oikismoys-toy-dimoy-platania",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/chania-2-15-ekat-eyro-gia-nea-diktya-ydreysis-se-oikismoys-toy-dimoy-platania",
-      "link": "https://www.newshub.gr/el/kriti/chania-2-15-ekat-eyro-gia-nea-diktya-ydreysis-se-oikismoys-toy-dimoy-platania",
-      "title": "Χανιά: 2,15 εκατ. ευρώ για νέα δίκτυα ύδρευσης σε οικισμούς του Δήμου Πλατανιά",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/19-11/ydrometra.jpg",
-      "text": "Χανιά: 2,15 εκατ. ευρώ για νέα δίκτυα ύδρευσης σε οικισμούς του Δήμου Πλατανιά",
-      "targets": [
-        "x"
-      ],
-      "status": "done",
-      "note": "Άνοιξε X με το ποστ έτοιμο. Δεν επιβεβαιώνεται από εδώ ότι πατήθηκε η δημοσίευση.",
-      "at": "2026-11-19T12:13:41.705Z",
       "by": "g.mylonakis5@outlook.com"
     }
   ],
