@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261129140904-news-synedriase-i-epitropi-ektimisis-kindynoy-gia-tin-kakokairia-prosochi-stoys-anemoys-poy-tha-fthasoyn-ta-10-mpofor",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/synedriase-i-epitropi-ektimisis-kindynoy-gia-tin-kakokairia-prosochi-stoys-anemoys-poy-tha-fthasoyn-ta-10-mpofor",
+      "title": "Συνεδρίασε η Επιτροπή Εκτίμησης Κινδύνου για την κακοκαιρία-Προσοχή στους ανέμους που θα φθάσουν τα 10 μποφόρ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/windy-1-768x432.jpg",
+      "text": "Συνεδρίασε η Επιτροπή Εκτίμησης Κινδύνου για την κακοκαιρία-Προσοχή στους ανέμους που θα φθάσουν τα 10 μποφόρ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-29T14:09:04.460Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ellada/synedriase-i-epitropi-ektimisis-kindynoy-gia-tin-kakokairia-prosochi-stoys-anemoys-poy-tha-fthasoyn-ta-10-mpofor"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
