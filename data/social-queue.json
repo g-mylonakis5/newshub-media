@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
+      "title": "Βρετανία: Αναζωπυρώνεται η μάχη για το Brexit – Νέα εκστρατεία κατά της επιστροφής στην ΕΕ, το 71% θέλει στενότερους δεσμούς",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/18-11/brexit.jpg",
+      "text": "Βρετανία: Αναζωπυρώνεται η μάχη για το Brexit – Νέα εκστρατεία κατά της επιστροφής στην ΕΕ, το 71% θέλει στενότερους δεσμούς",
+      "targets": [
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-18T21:42:56.733Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
+      "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
       "id": "20261129110505-news-giannis-spanakis-to-chronografima-einai-apantisi-stin-alazoneia-tis-exoysias-podcast",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/kriti/giannis-spanakis-to-chronografima-einai-apantisi-stin-alazoneia-tis-exoysias-podcast",
@@ -11,10 +27,17 @@
         "facebook",
         "x"
       ],
-      "status": "pending",
+      "status": "done",
       "at": "2026-11-29T11:05:05.753Z",
       "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/giannis-spanakis-to-chronografima-einai-apantisi-stin-alazoneia-tis-exoysias-podcast"
+      "link": "https://www.newshub.gr/el/kriti/giannis-spanakis-to-chronografima-einai-apantisi-stin-alazoneia-tis-exoysias-podcast",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291242412156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291242412156174",
+          "at": "2026-11-29T11:05:24.757Z"
+        }
+      }
     },
     {
       "id": "20261129105358-news-symfonia-tis-mekkas-to-pakistan-stelnei-strato-sti-saoydiki-aravia-gia-amyna-enanti-ton-choythi",
@@ -4544,44 +4567,6 @@
       "note": "Άνοιξε X με το ποστ έτοιμο. Δεν επιβεβαιώνεται από εδώ ότι πατήθηκε η δημοσίευση.",
       "at": "2026-11-19T12:13:41.705Z",
       "by": "g.mylonakis5@outlook.com"
-    },
-    {
-      "id": "20261119120851-news-fasoylas-theoro-oti-mas-eklepsan-stis-dyo-ekloges-poy-eginan-emeis-eimaste-edo-kai-oi-nikites-sti-fylaki",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/athlitika/fasoylas-theoro-oti-mas-eklepsan-stis-dyo-ekloges-poy-eginan-emeis-eimaste-edo-kai-oi-nikites-sti-fylaki",
-      "title": "Φασούλας: «Θεωρώ ότι μας έκλεψαν στις δύο εκλογές που έγιναν, εμείς είμαστε εδώ και οι νικητές στη φυλακή»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/18-11/fasoylas.jpg",
-      "text": "Φασούλας: «Θεωρώ ότι μας έκλεψαν στις δύο εκλογές που έγιναν, εμείς είμαστε εδώ και οι νικητές στη φυλακή»",
-      "targets": [
-        "x"
-      ],
-      "status": "error",
-      "at": "2026-11-19T12:08:51.530Z",
-      "by": "g.mylonakis5@outlook.com",
-      "link": "https://www.newshub.gr/el/athlitika/fasoylas-theoro-oti-mas-eklepsan-stis-dyo-ekloges-poy-eginan-emeis-eimaste-edo-kai-oi-nikites-sti-fylaki",
-      "results": {
-        "x": {
-          "error": "X: credits depleted",
-          "at": "2026-11-19T12:09:13.013Z"
-        }
-      },
-      "error": "X: credits depleted"
-    },
-    {
-      "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
-      "title": "Βρετανία: Αναζωπυρώνεται η μάχη για το Brexit – Νέα εκστρατεία κατά της επιστροφής στην ΕΕ, το 71% θέλει στενότερους δεσμούς",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/18-11/brexit.jpg",
-      "text": "Βρετανία: Αναζωπυρώνεται η μάχη για το Brexit – Νέα εκστρατεία κατά της επιστροφής στην ΕΕ, το 71% θέλει στενότερους δεσμούς",
-      "targets": [
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-11-18T21:42:56.733Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
-      "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
     }
   ],
   "ready": {
