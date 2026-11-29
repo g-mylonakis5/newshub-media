@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261129185440-news-ierapetra-se-palio-ergostasio-ston-peristera-metaferontai-750-metanastes",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/ierapetra-se-palio-ergostasio-ston-peristera-metaferontai-750-metanastes",
-      "title": "Ιεράπετρα: Σε παλιό εργοστάσιο στον Περιστερά μεταφέρονται 750 μετανάστες",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/tebogex.jpg",
-      "text": "Ιεράπετρα: Σε παλιό εργοστάσιο στον Περιστερά μεταφέρονται 750 μετανάστες",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-11-29T18:54:40.999Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/ierapetra-se-palio-ergostasio-ston-peristera-metaferontai-750-metanastes"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261129185440-news-ierapetra-se-palio-ergostasio-ston-peristera-metaferontai-750-metanastes",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/ierapetra-se-palio-ergostasio-ston-peristera-metaferontai-750-metanastes",
+      "title": "Ιεράπετρα: Σε παλιό εργοστάσιο στον Περιστερά μεταφέρονται 750 μετανάστες",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/tebogex.jpg",
+      "text": "Ιεράπετρα: Σε παλιό εργοστάσιο στον Περιστερά μεταφέρονται 750 μετανάστες",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-11-29T18:54:40.999Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/ierapetra-se-palio-ergostasio-ston-peristera-metaferontai-750-metanastes",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291288690156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291288690156174",
+          "at": "2026-11-29T18:55:01.265Z"
+        }
+      }
     },
     {
       "id": "20261129183556-news-i-ellada-tetarti-pagkosmios-stoys-koryfaioys-proorismoys-gia-psifiakoys-nomades",
@@ -4578,29 +4585,6 @@
           "id": "202690759587075_122290398692156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290398692156174",
           "at": "2026-11-22T22:39:42.581Z"
-        }
-      }
-    },
-    {
-      "id": "20261122223834-news-panathinaikos-ofi-2-0-astochi-i-kritiki-omada-o-penia-esose-ton-pao-livai-kai-giagkoysits-katharisan-kai-ton-apomakrynan-stin-koryfi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/athlitika/panathinaikos-ofi-2-0-astochi-i-kritiki-omada-o-penia-esose-ton-pao-livai-kai-giagkoysits-katharisan-kai-ton-apomakrynan-stin-koryfi",
-      "title": "Παναθηναϊκός – ΟΦΗ 2-0: Άστοχη η κρητική ομάδα, ο Πένια «έσωσε» τον ΠΑΟ, Λιβάι και Γιάγκουσιτς “καθάρισαν” και τον απομάκρυναν στην κορυφή",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/22-11/pao-5.jpg",
-      "text": "Παναθηναϊκός – ΟΦΗ 2-0: Άστοχη η κρητική ομάδα, ο Πένια «έσωσε» τον ΠΑΟ, Λιβάι και Γιάγκουσιτς “καθάρισαν” και τον απομάκρυναν στην κορυφή",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-22T22:38:34.615Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/athlitika/panathinaikos-ofi-2-0-astochi-i-kritiki-omada-o-penia-esose-ton-pao-livai-kai-giagkoysits-katharisan-kai-ton-apomakrynan-stin-koryfi",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290398602156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290398602156174",
-          "at": "2026-11-22T22:38:55.828Z"
         }
       }
     }
