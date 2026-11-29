@@ -11,10 +11,17 @@
         "facebook",
         "x"
       ],
-      "status": "pending",
+      "status": "done",
       "at": "2026-11-29T07:45:26.186Z",
       "by": "",
-      "link": "https://www.newshub.gr/el/oikonomia/ipa-terasties-elleipseis-se-technites-gia-tin-kataskeyi-data-centers"
+      "link": "https://www.newshub.gr/el/oikonomia/ipa-terasties-elleipseis-se-technites-gia-tin-kataskeyi-data-centers",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291227520156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291227520156174",
+          "at": "2026-11-29T07:45:42.419Z"
+        }
+      }
     },
     {
       "id": "20261129072902-news-golgothas-i-metavivasi-akiniton-kai-me-to-ktimatologio",
