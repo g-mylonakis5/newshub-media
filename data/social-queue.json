@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261129202035-news-gaydos-epicheirisi-tis-emak-gia-ton-apegklovismo-40-metanaston-se-apokrimni-akti",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/gaydos-epicheirisi-tis-emak-gia-ton-apegklovismo-40-metanaston-se-apokrimni-akti",
-      "title": "Γαύδος: Επιχείρηση της ΕΜΑΚ για τον απεγκλωβισμό 40 μεταναστών σε απόκρημνη ακτή",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/gaudos.jpg",
-      "text": "Γαύδος: Επιχείρηση της ΕΜΑΚ για τον απεγκλωβισμό 40 μεταναστών σε απόκρημνη ακτή",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-11-29T20:20:35.186Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/gaydos-epicheirisi-tis-emak-gia-ton-apegklovismo-40-metanaston-se-apokrimni-akti"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261129202035-news-gaydos-epicheirisi-tis-emak-gia-ton-apegklovismo-40-metanaston-se-apokrimni-akti",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/gaydos-epicheirisi-tis-emak-gia-ton-apegklovismo-40-metanaston-se-apokrimni-akti",
+      "title": "Γαύδος: Επιχείρηση της ΕΜΑΚ για τον απεγκλωβισμό 40 μεταναστών σε απόκρημνη ακτή",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/gaudos.jpg",
+      "text": "Γαύδος: Επιχείρηση της ΕΜΑΚ για τον απεγκλωβισμό 40 μεταναστών σε απόκρημνη ακτή",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-11-29T20:20:35.186Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/gaydos-epicheirisi-tis-emak-gia-ton-apegklovismo-40-metanaston-se-apokrimni-akti",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291297402156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291297402156174",
+          "at": "2026-11-29T20:20:49.818Z"
+        }
+      }
     },
     {
       "id": "20261129185440-news-ierapetra-se-palio-ergostasio-ston-peristera-metaferontai-750-metanastes",
@@ -4578,29 +4585,6 @@
           "id": "202690759587075_122290480634156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290480634156174",
           "at": "2026-11-23T14:59:53.693Z"
-        }
-      }
-    },
-    {
-      "id": "20261122223925-news-insete-sto-9-1-i-toyristiki-empeiria-stin-ellada-pano-apo-ton-eyropaiko-meso-oro-poso-sygkentrose-i-kriti",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/insete-sto-9-1-i-toyristiki-empeiria-stin-ellada-pano-apo-ton-eyropaiko-meso-oro-poso-sygkentrose-i-kriti",
-      "title": "ΙΝΣΕΤΕ: Στο 9,1 η τουριστική εμπειρία στην Ελλάδα, πάνω από τον ευρωπαϊκό μέσο όρο – Πόσο συγκέντρωσε η Κρήτη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/22-11/toyrismos-krhth-exo-1200ch.jpg",
-      "text": "ΙΝΣΕΤΕ: Στο 9,1 η τουριστική εμπειρία στην Ελλάδα, πάνω από τον ευρωπαϊκό μέσο όρο – Πόσο συγκέντρωσε η Κρήτη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-22T22:39:25.630Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kriti/insete-sto-9-1-i-toyristiki-empeiria-stin-ellada-pano-apo-ton-eyropaiko-meso-oro-poso-sygkentrose-i-kriti",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290398692156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290398692156174",
-          "at": "2026-11-22T22:39:42.581Z"
         }
       }
     }
