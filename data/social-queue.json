@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261129150918-news-cholisteroli-giati-den-peftei-akomi-ki-otan-prosechoyme-ti-diatrofi-mas-o-rolos-ton-gonidion",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ygeia/cholisteroli-giati-den-peftei-akomi-ki-otan-prosechoyme-ti-diatrofi-mas-o-rolos-ton-gonidion",
-      "title": "Χοληστερόλη: Γιατί δεν πέφτει ακόμη κι όταν προσέχουμε τη διατροφή μας – Ο ρόλος των γονιδίων",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/cholest.jpg",
-      "text": "Χοληστερόλη: Γιατί δεν πέφτει ακόμη κι όταν προσέχουμε τη διατροφή μας – Ο ρόλος των γονιδίων",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-11-29T15:09:18.967Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ygeia/cholisteroli-giati-den-peftei-akomi-ki-otan-prosechoyme-ti-diatrofi-mas-o-rolos-ton-gonidion"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261129150918-news-cholisteroli-giati-den-peftei-akomi-ki-otan-prosechoyme-ti-diatrofi-mas-o-rolos-ton-gonidion",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ygeia/cholisteroli-giati-den-peftei-akomi-ki-otan-prosechoyme-ti-diatrofi-mas-o-rolos-ton-gonidion",
+      "title": "Χοληστερόλη: Γιατί δεν πέφτει ακόμη κι όταν προσέχουμε τη διατροφή μας – Ο ρόλος των γονιδίων",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/cholest.jpg",
+      "text": "Χοληστερόλη: Γιατί δεν πέφτει ακόμη κι όταν προσέχουμε τη διατροφή μας – Ο ρόλος των γονιδίων",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-11-29T15:09:18.967Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ygeia/cholisteroli-giati-den-peftei-akomi-ki-otan-prosechoyme-ti-diatrofi-mas-o-rolos-ton-gonidion",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291266256156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291266256156174",
+          "at": "2026-11-29T15:09:34.582Z"
+        }
+      }
     },
     {
       "id": "20261129150836-news-elas-oi-protoi-120-ypopsifioi-voyleytes-poy-anakoinose-to-komma-ta-onomata-se-irakleio-kai-chania",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122290103552156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290103552156174",
           "at": "2026-11-20T13:52:43.248Z"
-        }
-      }
-    },
-    {
-      "id": "20261120135106-news-irakleio-ioannina-me-gemata-aeroplana-i-proti-pilotiki-syndesi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/irakleio-ioannina-me-gemata-aeroplana-i-proti-pilotiki-syndesi",
-      "title": "Ηράκλειο- Ιωάννινα: Με γεμάτα αεροπλάνα η πρώτη πιλοτική σύνδεση",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/20-11/ptisi-irakleio-2-768x576.jpg",
-      "text": "Ηράκλειο- Ιωάννινα: Με γεμάτα αεροπλάνα η πρώτη πιλοτική σύνδεση",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-20T13:51:06.659Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kriti/irakleio-ioannina-me-gemata-aeroplana-i-proti-pilotiki-syndesi",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290103570156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290103570156174",
-          "at": "2026-11-20T13:52:45.289Z"
         }
       }
     }
