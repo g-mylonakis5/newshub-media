@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261129211418-news-geminides-2026-ta-perissotera-peftasteria-tis-chronias-stis-13-pros-14-dekemvrioy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/perivallon/geminides-2026-ta-perissotera-peftasteria-tis-chronias-stis-13-pros-14-dekemvrioy",
-      "title": "Γεμινίδες 2026: Τα περισσότερα πεφταστέρια της χρονιάς στις 13 προς 14 Δεκεμβρίου",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/pephtasteria.jpg",
-      "text": "Γεμινίδες 2026: Τα περισσότερα πεφταστέρια της χρονιάς στις 13 προς 14 Δεκεμβρίου",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-11-29T21:14:18.799Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/perivallon/geminides-2026-ta-perissotera-peftasteria-tis-chronias-stis-13-pros-14-dekemvrioy"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261129211418-news-geminides-2026-ta-perissotera-peftasteria-tis-chronias-stis-13-pros-14-dekemvrioy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/perivallon/geminides-2026-ta-perissotera-peftasteria-tis-chronias-stis-13-pros-14-dekemvrioy",
+      "title": "Γεμινίδες 2026: Τα περισσότερα πεφταστέρια της χρονιάς στις 13 προς 14 Δεκεμβρίου",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/pephtasteria.jpg",
+      "text": "Γεμινίδες 2026: Τα περισσότερα πεφταστέρια της χρονιάς στις 13 προς 14 Δεκεμβρίου",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-11-29T21:14:18.799Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/perivallon/geminides-2026-ta-perissotera-peftasteria-tis-chronias-stis-13-pros-14-dekemvrioy",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291302712156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291302712156174",
+          "at": "2026-11-29T21:14:32.593Z"
+        }
+      }
     },
     {
       "id": "20261129210905-news-kriti-entona-kairika-fainomena-kai-ti-deytera-sto-nisi-me-thyellodeis-anemoys-kai-vrochoptoseis",
@@ -4578,29 +4585,6 @@
           "id": "202690759587075_122290490354156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290490354156174",
           "at": "2026-11-23T16:32:33.559Z"
-        }
-      }
-    },
-    {
-      "id": "20261123162019-news-osteoporosi-6-trofes-poy-dynamonoyn-ta-osta-kai-meionoyn-ton-kindyno-katagmaton",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ygeia/osteoporosi-6-trofes-poy-dynamonoyn-ta-osta-kai-meionoyn-ton-kindyno-katagmaton",
-      "title": "Οστεοπόρωση: 6 τροφές που δυναμώνουν τα οστά και μειώνουν τον κίνδυνο καταγμάτων",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/23-11/osteoporose-trophe.jpg",
-      "text": "Οστεοπόρωση: 6 τροφές που δυναμώνουν τα οστά και μειώνουν τον κίνδυνο καταγμάτων",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-23T16:20:19.887Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/ygeia/osteoporosi-6-trofes-poy-dynamonoyn-ta-osta-kai-meionoyn-ton-kindyno-katagmaton",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290488086156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290488086156174",
-          "at": "2026-11-23T16:20:38.076Z"
         }
       }
     }
