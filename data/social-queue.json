@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261129154203-news-epidoma-thermansis-perissoteres-apo-1-1-ekat-oi-aitiseis-stis-4-12-ligei-i-prothesmia",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/epidoma-thermansis-perissoteres-apo-1-1-ekat-oi-aitiseis-stis-4-12-ligei-i-prothesmia",
-      "title": "Επίδομα θέρμανσης: Περισσότερες από 1,1 εκατ. οι αιτήσεις – Στις 4/12 λήγει η προθεσμία",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/epidoma-thermanses.jpg",
-      "text": "Επίδομα θέρμανσης: Περισσότερες από 1,1 εκατ. οι αιτήσεις – Στις 4/12 λήγει η προθεσμία",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-11-29T15:42:03.900Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/epidoma-thermansis-perissoteres-apo-1-1-ekat-oi-aitiseis-stis-4-12-ligei-i-prothesmia"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261129154203-news-epidoma-thermansis-perissoteres-apo-1-1-ekat-oi-aitiseis-stis-4-12-ligei-i-prothesmia",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/epidoma-thermansis-perissoteres-apo-1-1-ekat-oi-aitiseis-stis-4-12-ligei-i-prothesmia",
+      "title": "Επίδομα θέρμανσης: Περισσότερες από 1,1 εκατ. οι αιτήσεις – Στις 4/12 λήγει η προθεσμία",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/epidoma-thermanses.jpg",
+      "text": "Επίδομα θέρμανσης: Περισσότερες από 1,1 εκατ. οι αιτήσεις – Στις 4/12 λήγει η προθεσμία",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-11-29T15:42:03.900Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/epidoma-thermansis-perissoteres-apo-1-1-ekat-oi-aitiseis-stis-4-12-ligei-i-prothesmia",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291269580156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291269580156174",
+          "at": "2026-11-29T15:42:23.562Z"
+        }
+      }
     },
     {
       "id": "20261129154035-news-spitakia-anakyklosis-ti-leei-to-katigoritirio-gia-toys-4-syllifthentes-kai-ti-roi-chrimatos",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122290195574156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290195574156174",
           "at": "2026-11-21T08:23:22.387Z"
-        }
-      }
-    },
-    {
-      "id": "20261120230426-news-kalodio-kritis-kyproy-ti-apanta-o-giorgos-gerapetritis-stis-kataggelies-peri-mystikis-diplomatias",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/kalodio-kritis-kyproy-ti-apanta-o-giorgos-gerapetritis-stis-kataggelies-peri-mystikis-diplomatias",
-      "title": "Καλώδιο Κρήτης – Κύπρου: Τι απαντά ο Γιώργος Γεραπετρίτης στις καταγγελίες περί «μυστικής διπλωματίας»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/20-11/abeille-marengo-ploio-arxeio-1024x635.jpg",
-      "text": "Καλώδιο Κρήτης – Κύπρου: Τι απαντά ο Γιώργος Γεραπετρίτης στις καταγγελίες περί «μυστικής διπλωματίας»",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-20T23:04:26.510Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kriti/kalodio-kritis-kyproy-ti-apanta-o-giorgos-gerapetritis-stis-kataggelies-peri-mystikis-diplomatias",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290152596156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290152596156174",
-          "at": "2026-11-20T23:04:44.610Z"
         }
       }
     }
