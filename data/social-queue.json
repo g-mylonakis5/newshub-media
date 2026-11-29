@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261129153622-news-kakokairia-argos-demena-ta-ploia-ston-peiraia-apagoreytiko-apoploy-se-polles-aktoploikes-grammes",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/kakokairia-argos-demena-ta-ploia-ston-peiraia-apagoreytiko-apoploy-se-polles-aktoploikes-grammes",
-      "title": "Κακοκαιρία ΑΡΓΟΣ: Δεμένα τα πλοία στον Πειραιά – Απαγορευτικό απόπλου σε πολλές ακτοπλοϊκές γραμμές",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/kairos-boriades.jpg",
-      "text": "Κακοκαιρία ΑΡΓΟΣ: Δεμένα τα πλοία στον Πειραιά – Απαγορευτικό απόπλου σε πολλές ακτοπλοϊκές γραμμές",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-11-29T15:36:22.017Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/kakokairia-argos-demena-ta-ploia-ston-peiraia-apagoreytiko-apoploy-se-polles-aktoploikes-grammes"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261129153622-news-kakokairia-argos-demena-ta-ploia-ston-peiraia-apagoreytiko-apoploy-se-polles-aktoploikes-grammes",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/kakokairia-argos-demena-ta-ploia-ston-peiraia-apagoreytiko-apoploy-se-polles-aktoploikes-grammes",
+      "title": "Κακοκαιρία ΑΡΓΟΣ: Δεμένα τα πλοία στον Πειραιά – Απαγορευτικό απόπλου σε πολλές ακτοπλοϊκές γραμμές",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/kairos-boriades.jpg",
+      "text": "Κακοκαιρία ΑΡΓΟΣ: Δεμένα τα πλοία στον Πειραιά – Απαγορευτικό απόπλου σε πολλές ακτοπλοϊκές γραμμές",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-11-29T15:36:22.017Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/kakokairia-argos-demena-ta-ploia-ston-peiraia-apagoreytiko-apoploy-se-polles-aktoploikes-grammes",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291269034156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291269034156174",
+          "at": "2026-11-29T15:36:38.315Z"
+        }
+      }
     },
     {
       "id": "20261129153457-news-israil-choris-symfonia-i-synantisi-netaniachoy-aizenkot-gia-kyvernisi-enotitas",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122290152476156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290152476156174",
           "at": "2026-11-20T23:03:35.555Z"
-        }
-      }
-    },
-    {
-      "id": "20261120152220-news-ypoik-i-ellada-aporrofise-to-100-ton-poron-toy-tameioy-anakampsis-prasino-fos-komision-gia-ektamieysi-11-32-dis-eyro",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/ypoik-i-ellada-aporrofise-to-100-ton-poron-toy-tameioy-anakampsis-prasino-fos-komision-gia-ektamieysi-11-32-dis-eyro",
-      "title": "ΥΠΟΙΚ: Η Ελλάδα απορρόφησε το 100% των πόρων του Ταμείου Ανάκαμψης – «Πράσινο φως» Κομισιόν για εκταμίευση 11,32 δισ. ευρώ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/20-11/ellada-euro.jpg",
-      "text": "ΥΠΟΙΚ: Η Ελλάδα απορρόφησε το 100% των πόρων του Ταμείου Ανάκαμψης – «Πράσινο φως» Κομισιόν για εκταμίευση 11,32 δισ. ευρώ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-20T15:22:20.908Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/oikonomia/ypoik-i-ellada-aporrofise-to-100-ton-poron-toy-tameioy-anakampsis-prasino-fos-komision-gia-ektamieysi-11-32-dis-eyro",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290113050156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290113050156174",
-          "at": "2026-11-20T15:22:40.351Z"
         }
       }
     }
