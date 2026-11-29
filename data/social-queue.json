@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261129202225-news-epestrepse-stis-nikes-o-ofi-1-0-ton-levadeiako",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/athlitika/epestrepse-stis-nikes-o-ofi-1-0-ton-levadeiako",
-      "title": "Επέστρεψε στις νίκες ο ΟΦΗ, 1-0 τον Λεβαδειακό",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/ofi-leva-asos-1200x800-e1795972989.jpg",
-      "text": "Επέστρεψε στις νίκες ο ΟΦΗ, 1-0 τον Λεβαδειακό",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-11-29T20:22:25.036Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/athlitika/epestrepse-stis-nikes-o-ofi-1-0-ton-levadeiako"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261129202225-news-epestrepse-stis-nikes-o-ofi-1-0-ton-levadeiako",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/athlitika/epestrepse-stis-nikes-o-ofi-1-0-ton-levadeiako",
+      "title": "Επέστρεψε στις νίκες ο ΟΦΗ, 1-0 τον Λεβαδειακό",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/ofi-leva-asos-1200x800-e1795972989.jpg",
+      "text": "Επέστρεψε στις νίκες ο ΟΦΗ, 1-0 τον Λεβαδειακό",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-11-29T20:22:25.036Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/athlitika/epestrepse-stis-nikes-o-ofi-1-0-ton-levadeiako",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291297666156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291297666156174",
+          "at": "2026-11-29T20:22:40.251Z"
+        }
+      }
     },
     {
       "id": "20261129202146-news-india-arkoydes-katasparaxan-fylaka-zoologikoy-kipoy-eichan-apodrasei-skavontas-kato-apo-ton-frachti",
@@ -4578,29 +4585,6 @@
           "id": "202690759587075_122290482170156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290482170156174",
           "at": "2026-11-23T15:19:14.564Z"
-        }
-      }
-    },
-    {
-      "id": "20261123151038-news-chania-to-programma-eortasmoy-tis-113is-epeteioy-enosis-tis-kritis-me-tin-ellada",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/chania-to-programma-eortasmoy-tis-113is-epeteioy-enosis-tis-kritis-me-tin-ellada",
-      "title": "Χανιά: Το πρόγραμμα εορτασμού της 113ης Επετείου Ένωσης της Κρήτης με την Ελλάδα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/23-11/krhth.jpg",
-      "text": "Χανιά: Το πρόγραμμα εορτασμού της 113ης Επετείου Ένωσης της Κρήτης με την Ελλάδα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-23T15:10:38.584Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kriti/chania-to-programma-eortasmoy-tis-113is-epeteioy-enosis-tis-kritis-me-tin-ellada",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290481534156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290481534156174",
-          "at": "2026-11-23T15:10:58.651Z"
         }
       }
     }
