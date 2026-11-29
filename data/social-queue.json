@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261129172224-news-ispania-se-exelixi-i-krisimoteri-eklogiki-diadikasia-ton-teleytaion-dekaetion-provadisma-sto-laiko-komma-dinoyn-oi-dimoskopiseis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/ispania-se-exelixi-i-krisimoteri-eklogiki-diadikasia-ton-teleytaion-dekaetion-provadisma-sto-laiko-komma-dinoyn-oi-dimoskopiseis",
+      "title": "Ισπανία: Σε εξέλιξη η κρισιμότερη εκλογική διαδικασία των τελευταίων δεκαετιών – Προβάδισμα στο «Λαϊκό Κόμμα» δίνουν οι δημοσκοπήσεις",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/ispania-sanchez-ekloges.jpg",
+      "text": "Ισπανία: Σε εξέλιξη η κρισιμότερη εκλογική διαδικασία των τελευταίων δεκαετιών – Προβάδισμα στο «Λαϊκό Κόμμα» δίνουν οι δημοσκοπήσεις",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-29T17:22:24.619Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kosmos/ispania-se-exelixi-i-krisimoteri-eklogiki-diadikasia-ton-teleytaion-dekaetion-provadisma-sto-laiko-komma-dinoyn-oi-dimoskopiseis"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
