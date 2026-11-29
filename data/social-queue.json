@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261129141420-news-i-fregata-nearchos-ftanei-sto-faliro-ti-deytera-opoy-tha-tis-ginei-teleti-ypodochis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/i-fregata-nearchos-ftanei-sto-faliro-ti-deytera-opoy-tha-tis-ginei-teleti-ypodochis",
+      "title": "Η φρεγάτα «Νέαρχος» φτάνει στο Φάληρο τη Δευτέρα όπου θα της γίνει τελετή υποδοχής",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/nerrrr.jpg",
+      "text": "Η φρεγάτα «Νέαρχος» φτάνει στο Φάληρο τη Δευτέρα όπου θα της γίνει τελετή υποδοχής",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-29T14:14:20.845Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ellada/i-fregata-nearchos-ftanei-sto-faliro-ti-deytera-opoy-tha-tis-ginei-teleti-ypodochis"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
