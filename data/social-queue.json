@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261129070633-news-irakleio-omilos-gia-tin-unesco-knosos-mathe-na-xechorizeis-to-alithino-i-techniti-noimosyni-kai-oi-diadiktyakes-apates-se-imerida",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/tech-hub/irakleio-omilos-gia-tin-unesco-knosos-mathe-na-xechorizeis-to-alithino-i-techniti-noimosyni-kai-oi-diadiktyakes-apates-se-imerida",
+      "title": "Ηράκλειο - Όμιλος για την Unesco «Κνωσός»: \"Μάθε να ξεχωρίζεις το αληθινό\", η τεχνητή νοημοσύνη και οι διαδικτυακές απάτες σε ημερίδα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/technete-noemosyne-ai-rompot-shutterstock.jpg",
+      "text": "Ηράκλειο - Όμιλος για την Unesco «Κνωσός»: \"Μάθε να ξεχωρίζεις το αληθινό\", η τεχνητή νοημοσύνη και οι διαδικτυακές απάτες σε ημερίδα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-29T07:06:33.518Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/tech-hub/irakleio-omilos-gia-tin-unesco-knosos-mathe-na-xechorizeis-to-alithino-i-techniti-noimosyni-kai-oi-diadiktyakes-apates-se-imerida"
+    },
+    {
       "id": "20261129065519-news-diasyrmos-tis-mantsester-g-me-itta-4-0-apo-tin-mprentfornt",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/athlitika/diasyrmos-tis-mantsester-g-me-itta-4-0-apo-tin-mprentfornt",
