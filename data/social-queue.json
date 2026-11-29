@@ -1,38 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261129141003-news-i-fifa-exetazei-tin-katargisi-toy-vraveioy-eirinis-poy-apeneime-ston-ntonalnt-tramp",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/i-fifa-exetazei-tin-katargisi-toy-vraveioy-eirinis-poy-apeneime-ston-ntonalnt-tramp",
-      "title": "Η Fifa εξετάζει την κατάργηση του Βραβείου Ειρήνης που απένειμε στον Ντόναλντ Τραμπ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/tra.jpg",
-      "text": "Η Fifa εξετάζει την κατάργηση του Βραβείου Ειρήνης που απένειμε στον Ντόναλντ Τραμπ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-11-29T14:10:03.680Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kosmos/i-fifa-exetazei-tin-katargisi-toy-vraveioy-eirinis-poy-apeneime-ston-ntonalnt-tramp"
-    },
-    {
-      "id": "20261129140947-news-poioi-kai-pote-tha-doyn-ayxiseis-eisodimatos-kai-foroelafrynseis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/poioi-kai-pote-tha-doyn-ayxiseis-eisodimatos-kai-foroelafrynseis",
-      "title": "Ποιοι και πότε θα δουν αυξήσεις εισοδήματος και φοροελαφρύνσεις",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/foroelafrinseis.jpg",
-      "text": "Ποιοι και πότε θα δουν αυξήσεις εισοδήματος και φοροελαφρύνσεις",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-11-29T14:09:47.079Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/oikonomia/poioi-kai-pote-tha-doyn-ayxiseis-eisodimatos-kai-foroelafrynseis"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -47,6 +15,52 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261129141003-news-i-fifa-exetazei-tin-katargisi-toy-vraveioy-eirinis-poy-apeneime-ston-ntonalnt-tramp",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/i-fifa-exetazei-tin-katargisi-toy-vraveioy-eirinis-poy-apeneime-ston-ntonalnt-tramp",
+      "title": "Η Fifa εξετάζει την κατάργηση του Βραβείου Ειρήνης που απένειμε στον Ντόναλντ Τραμπ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/tra.jpg",
+      "text": "Η Fifa εξετάζει την κατάργηση του Βραβείου Ειρήνης που απένειμε στον Ντόναλντ Τραμπ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-11-29T14:10:03.680Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kosmos/i-fifa-exetazei-tin-katargisi-toy-vraveioy-eirinis-poy-apeneime-ston-ntonalnt-tramp",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291259698156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291259698156174",
+          "at": "2026-11-29T14:10:20.628Z"
+        }
+      }
+    },
+    {
+      "id": "20261129140947-news-poioi-kai-pote-tha-doyn-ayxiseis-eisodimatos-kai-foroelafrynseis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/poioi-kai-pote-tha-doyn-ayxiseis-eisodimatos-kai-foroelafrynseis",
+      "title": "Ποιοι και πότε θα δουν αυξήσεις εισοδήματος και φοροελαφρύνσεις",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/foroelafrinseis.jpg",
+      "text": "Ποιοι και πότε θα δουν αυξήσεις εισοδήματος και φοροελαφρύνσεις",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-11-29T14:09:47.079Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/oikonomia/poioi-kai-pote-tha-doyn-ayxiseis-eisodimatos-kai-foroelafrynseis",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291259716156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291259716156174",
+          "at": "2026-11-29T14:10:23.307Z"
+        }
+      }
     },
     {
       "id": "20261129140904-news-synedriase-i-epitropi-ektimisis-kindynoy-gia-tin-kakokairia-prosochi-stoys-anemoys-poy-tha-fthasoyn-ta-10-mpofor",
@@ -4574,45 +4588,6 @@
           "at": "2026-11-19T23:09:54.563Z"
         }
       }
-    },
-    {
-      "id": "20261119212314-news-zalgkiris-panathinaikos-72-87-terastio-diplo-gia-toys-prasinoys-sto-kaoynas",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/athlitika/zalgkiris-panathinaikos-72-87-terastio-diplo-gia-toys-prasinoys-sto-kaoynas",
-      "title": "Ζαλγκίρις - Παναθηναϊκός 72-87: Τεράστιο διπλό για τους Πράσινους στο Κάουνας",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/19-11/d6d5c268-5454190.jpg",
-      "text": "Ζαλγκίρις - Παναθηναϊκός 72-87: Τεράστιο διπλό για τους Πράσινους στο Κάουνας",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-19T21:23:14.491Z",
-      "by": "g.mylonakis5@outlook.com",
-      "link": "https://www.newshub.gr/el/athlitika/zalgkiris-panathinaikos-72-87-terastio-diplo-gia-toys-prasinoys-sto-kaoynas",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290014530156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290014530156174",
-          "at": "2026-11-19T21:23:29.751Z"
-        }
-      }
-    },
-    {
-      "id": "20261119121530-news-chania-2-15-ekat-eyro-gia-nea-diktya-ydreysis-se-oikismoys-toy-dimoy-platania",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/chania-2-15-ekat-eyro-gia-nea-diktya-ydreysis-se-oikismoys-toy-dimoy-platania",
-      "link": "https://www.newshub.gr/el/kriti/chania-2-15-ekat-eyro-gia-nea-diktya-ydreysis-se-oikismoys-toy-dimoy-platania",
-      "title": "Χανιά: 2,15 εκατ. ευρώ για νέα δίκτυα ύδρευσης σε οικισμούς του Δήμου Πλατανιά",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/19-11/ydrometra.jpg",
-      "text": "Χανιά: 2,15 εκατ. ευρώ για νέα δίκτυα ύδρευσης σε οικισμούς του Δήμου Πλατανιά",
-      "targets": [
-        "x"
-      ],
-      "status": "done",
-      "note": "Άνοιξε X με το ποστ έτοιμο. Δεν επιβεβαιώνεται από εδώ ότι πατήθηκε η δημοσίευση.",
-      "at": "2026-11-19T12:15:30.327Z",
-      "by": "g.mylonakis5@outlook.com"
     }
   ],
   "ready": {
