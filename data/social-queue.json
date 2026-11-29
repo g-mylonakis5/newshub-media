@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261129065414-news-openai-kai-apple-allilokatigoroyntai-gia-klopi-emporikon-mystikon",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/tech-hub/openai-kai-apple-allilokatigoroyntai-gia-klopi-emporikon-mystikon",
+      "title": "Openai και Apple: Αλληλοκατηγορούνται για κλοπή εμπορικών μυστικών",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/technete-noemosyne.jpg",
+      "text": "Openai και Apple: Αλληλοκατηγορούνται για κλοπή εμπορικών μυστικών",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-29T06:54:14.630Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/tech-hub/openai-kai-apple-allilokatigoroyntai-gia-klopi-emporikon-mystikon"
+    },
+    {
       "id": "20261129065236-news-kakokairia-akraia-fainomena-tin-kyriaki-kataigides-chionia-kai-ripes-anemon-eos-120-chlm-ora-1",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/ellada/kakokairia-akraia-fainomena-tin-kyriaki-kataigides-chionia-kai-ripes-anemon-eos-120-chlm-ora-1",
