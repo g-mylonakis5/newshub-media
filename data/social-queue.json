@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261129141045-news-mechri-tis-30-noemvrioy-to-70-tis-enischysis-se-500-000-agrotes-teli-dekemvrioy-i-exoflisi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/agronews/mechri-tis-30-noemvrioy-to-70-tis-enischysis-se-500-000-agrotes-teli-dekemvrioy-i-exoflisi",
+      "title": "Μέχρι τις 30 Νοεμβρίου το 70% της ενίσχυσης σε 500.000 αγρότες - Τέλη Δεκεμβρίου η εξόφληση",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/gbphphph.jpg",
+      "text": "Μέχρι τις 30 Νοεμβρίου το 70% της ενίσχυσης σε 500.000 αγρότες - Τέλη Δεκεμβρίου η εξόφληση",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-29T14:10:45.094Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/agronews/mechri-tis-30-noemvrioy-to-70-tis-enischysis-se-500-000-agrotes-teli-dekemvrioy-i-exoflisi"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
