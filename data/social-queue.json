@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261129145507-news-veggazi-otan-ena-fthino-drone-apeilei-ena-akrivo-ploio-kai-ti-simainei-gia-tis-ellinikes-fregates",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/apopseis/veggazi-otan-ena-fthino-drone-apeilei-ena-akrivo-ploio-kai-ti-simainei-gia-tis-ellinikes-fregates",
+      "title": "Βεγγάζη: Όταν ένα φθηνό Drone απειλεί ένα ακριβό πλοίο. Και τι σημαίνει για τις ελληνικές φρεγάτες",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/4296b03fc6102289.jpg",
+      "text": "Βεγγάζη: Όταν ένα φθηνό Drone απειλεί ένα ακριβό πλοίο. Και τι σημαίνει για τις ελληνικές φρεγάτες",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-29T14:55:07.568Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/apopseis/veggazi-otan-ena-fthino-drone-apeilei-ena-akrivo-ploio-kai-ti-simainei-gia-tis-ellinikes-fregates"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
