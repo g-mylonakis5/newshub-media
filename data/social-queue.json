@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261129202553-news-fanari-o-patriarchis-ierosolymon-arnithike-na-metaschei-ston-esperino-me-ton-oikoymeniko-patriarchi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/fanari-o-patriarchis-ierosolymon-arnithike-na-metaschei-ston-esperino-me-ton-oikoymeniko-patriarchi",
+      "title": "Φανάρι: Ο Πατριάρχης Ιεροσολύμων αρνήθηκε να μετάσχει στον εσπερινό με τον Οικουμενικό Πατριάρχη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/maketa-bartholomaios-theofilos.jpg",
+      "text": "Φανάρι: Ο Πατριάρχης Ιεροσολύμων αρνήθηκε να μετάσχει στον εσπερινό με τον Οικουμενικό Πατριάρχη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-29T20:25:53.036Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/fanari-o-patriarchis-ierosolymon-arnithike-na-metaschei-ston-esperino-me-ton-oikoymeniko-patriarchi"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
