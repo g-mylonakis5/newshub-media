@@ -11,10 +11,17 @@
         "facebook",
         "x"
       ],
-      "status": "pending",
+      "status": "done",
       "at": "2026-11-29T06:52:36.194Z",
       "by": "",
-      "link": "https://www.newshub.gr/el/ellada/kakokairia-akraia-fainomena-tin-kyriaki-kataigides-chionia-kai-ripes-anemon-eos-120-chlm-ora-1"
+      "link": "https://www.newshub.gr/el/ellada/kakokairia-akraia-fainomena-tin-kyriaki-kataigides-chionia-kai-ripes-anemon-eos-120-chlm-ora-1",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291222276156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291222276156174",
+          "at": "2026-11-29T06:52:59.488Z"
+        }
+      }
     },
     {
       "id": "20261128222329-news-kontra-nd-elas-me-milon-tis-eridos-tis-epaggelmatikes-drastiriotites-toy-miltoy-chatzigiannaki",
