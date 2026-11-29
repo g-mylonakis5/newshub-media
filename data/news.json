@@ -1,5 +1,17 @@
 [
   {
+    "id": "italia-tragikos-thanatos-14chronis-apo-ena-kommati-pitsas",
+    "title": "Ιταλία: Τραγικός θάνατος 14χρονης από ένα κομμάτι πίτσας",
+    "url": "https://www.newshub.gr/el/kosmos/italia-tragikos-thanatos-14chronis-apo-ena-kommati-pitsas",
+    "date": "2026-11-29T20:29:00.000Z",
+    "category": "Κόσμος",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/screenshot-2026-11-29-220733.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/29-11/screenshot-2026-11-29-220733.jpg",
+    "summary": "Τραγική κατάληξη είχε η έξοδος για φαγητό με φίλους για μια 14χρονη στην Ιταλία, η οποία έχασε τη ζωή της έπειτα από σοβαρή αλλεργική αντίδραση, που προκλήθη...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "nees-kataggelies-kaine-tin-36chroni-influencer-apo-tin-ekali-giatros-echase-37-000",
     "title": "Νέες καταγγελίες «καίνε» την 36χρονη Influencer από την Εκάλη - Γιατρός έχασε €37.000",
     "url": "https://www.newshub.gr/el/ellada/nees-kataggelies-kaine-tin-36chroni-influencer-apo-tin-ekali-giatros-echase-37-000",
@@ -7229,18 +7241,6 @@
       "url": "https://www.newshub.gr/el/eleni-vasilaki",
       "photo": "https://static.newshub.gr/files/2020/arthrografoi/basilake.jpg"
     },
-    "featured": false
-  },
-  {
-    "id": "apergia-25-noemvrioy-paralyei-simera-i-chora-stoys-dromoys-ergazomenoi-ekpaideytikoi-kai-mathites-stin-kriti",
-    "title": "Απεργία 25 Νοεμβρίου: «Παραλύει» σήμερα η χώρα-Στους δρόμους εργαζόμενοι, εκπαιδευτικοί και μαθητές στην Κρήτη",
-    "url": "https://www.newshub.gr/el/kriti/apergia-25-noemvrioy-paralyei-simera-i-chora-stoys-dromoys-ergazomenoi-ekpaideytikoi-kai-mathites-stin-kriti",
-    "date": "2026-11-25T05:00:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/25-11/apergia-1-768x431-1-kikix.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/25-11/apergia-1-768x431-1-kikix.jpg",
-    "summary": "Σε απεργιακό κλοιό βρίσκεται σήμερα η χώρα, λόγω της 24ωρης πανελλαδικής απεργίας, με εργαζόμενους στον δημόσιο και ιδιωτικό τομέα, εκπαιδευτικούς, μαθητές κ...",
-    "author": null,
     "featured": false
   },
   {
