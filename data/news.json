@@ -1,5 +1,17 @@
 [
   {
+    "id": "kriti-den-ptooyntai-oi-opadoi-kasidiari-kai-dilonoyn-pos-tha-vrethoyn-sto-pleyro-toy-simera-akoma-kai-sto-dromo",
+    "title": "Κρήτη: Δεν πτοούνται οι οπαδοί Κασιδιάρη και δηλώνουν πως θα βρεθούν στο πλευρό του σήμερα ακόμα και στο δρόμο",
+    "url": "https://www.newshub.gr/el/kriti/kriti-den-ptooyntai-oi-opadoi-kasidiari-kai-dilonoyn-pos-tha-vrethoyn-sto-pleyro-toy-simera-akoma-kai-sto-dromo",
+    "date": "2026-11-29T09:40:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/kasid.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/29-11/kasid.jpg",
+    "summary": "Μπορεί το ξενοδοχείο όπου ήταν προγραμματισμένη η σημερινή εκδήλωση του Ηλία Κασιδιάρη να σφραγίστηκε όμως οι οπαδοί του στην Κρήτη δεν φαίνεται να...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "tin-tetarti-i-fotagogisi-toy-christoygenniatikoy-dentroy-sto-dimo-malevizioy-me-to-grigori-samoli",
     "title": "Την Τετάρτη η φωταγώγηση του Χριστουγεννιάτικου Δέντρου στο Δήμο Μαλεβιζίου με το Γρηγόρη Σαμόλη",
     "url": "https://www.newshub.gr/el/kriti/tin-tetarti-i-fotagogisi-toy-christoygenniatikoy-dentroy-sto-dimo-malevizioy-me-to-grigori-samoli",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/29-11/samoles.jpg",
     "summary": "Με τα παιδιά στο επίκεντρο και με στόχο να γεμίσει το Μαλεβίζι με χαμόγελα, δημιουργία και τη μαγεία των Χριστουγέννων, ο Δήμος Μαλεβιζίου διοργανώ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "ispania-ekloges-psifise-o-pedro-santseth-echo-kalo-proaisthima-dilose",
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/24-11/demos-chersonesou.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/24-11/demos-chersonesou.jpg",
     "summary": "Σημαντικά ζητήματα που αφορούν μεταξύ άλλων, έργα υποδομής, τη λειτουργία των δημοτικών υπηρεσιών, τη στήριξη των σχολικών μονάδων και τον προγραμματισμό δρά...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "dimos-agioy-nikolaoy-dromologei-tin-anadeixi-kai-axiopoiisi-tis-stoas-tis-limnis-voylismenis-se-synergasia-me-to-emp",
-    "title": "Δήμος Αγίου Νικολάου: Δρομολογεί την ανάδειξη και αξιοποίηση της Στοάς της Λίμνης Βουλισμένης σε συνεργασία με το ΕΜΠ",
-    "url": "https://www.newshub.gr/el/kriti/dimos-agioy-nikolaoy-dromologei-tin-anadeixi-kai-axiopoiisi-tis-stoas-tis-limnis-voylismenis-se-synergasia-me-to-emp",
-    "date": "2026-11-24T11:20:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/24-11/1-1-18.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/24-11/1-1-18.jpg",
-    "summary": "Τις επιστημονικές βάσεις για την προστασία, την ανάδειξη και τη διερεύνηση της δυνατότητας επισκεψιμότητας της Στοάς της Λίμνης Βουλισμένης θέτει ο Δήμος Αγί...",
     "author": null,
     "featured": false
   },
