@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261129104925-news-pleyris-gia-metanasteytiko-stin-kriti-to-teleytaio-48oro-itan-to-pio-dyskolo-olis-tis-chronias",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/pleyris-gia-metanasteytiko-stin-kriti-to-teleytaio-48oro-itan-to-pio-dyskolo-olis-tis-chronias",
+      "title": "Πλεύρης για μεταναστευτικό στην Κρήτη: Το τελευταίο 48ωρο ήταν το πιο δύσκολο όλης της χρονιάς",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/iera.jpg",
+      "text": "Πλεύρης για μεταναστευτικό στην Κρήτη: Το τελευταίο 48ωρο ήταν το πιο δύσκολο όλης της χρονιάς",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-29T10:49:25.740Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/pleyris-gia-metanasteytiko-stin-kriti-to-teleytaio-48oro-itan-to-pio-dyskolo-olis-tis-chronias"
+    },
+    {
       "id": "20261129075051-news-simera-i-pio-dyskoli-imera-tis-kakokairias-argos-oi-perioches-poy-einai-sto-kokkino-apo-deytera-ta-fainomena-katevainoyn-kriti",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/ellada/simera-i-pio-dyskoli-imera-tis-kakokairias-argos-oi-perioches-poy-einai-sto-kokkino-apo-deytera-ta-fainomena-katevainoyn-kriti",
