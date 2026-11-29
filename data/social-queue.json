@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261129202900-news-kykloma-enstolon-profylakistea-i-markella-kai-i-mitera-tis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/kykloma-enstolon-profylakistea-i-markella-kai-i-mitera-tis",
+      "title": "Κύκλωμα ενστόλων: Προφυλακιστέα η «Μαρκέλλα» και η μητέρα της",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/screenshot-2026-11-29-205025.jpg",
+      "text": "Κύκλωμα ενστόλων: Προφυλακιστέα η «Μαρκέλλα» και η μητέρα της",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-29T20:29:00.251Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/kykloma-enstolon-profylakistea-i-markella-kai-i-mitera-tis"
+    },
+    {
       "id": "20261129202853-news-antidraseis-gia-tin-episkepsi-kasidiari-sto-vrachasi",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/kriti/antidraseis-gia-tin-episkepsi-kasidiari-sto-vrachasi",
