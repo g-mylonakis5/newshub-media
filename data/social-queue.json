@@ -11,10 +11,17 @@
         "facebook",
         "x"
       ],
-      "status": "pending",
+      "status": "done",
       "at": "2026-11-29T10:49:25.740Z",
       "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/pleyris-gia-metanasteytiko-stin-kriti-to-teleytaio-48oro-itan-to-pio-dyskolo-olis-tis-chronias"
+      "link": "https://www.newshub.gr/el/kriti/pleyris-gia-metanasteytiko-stin-kriti-to-teleytaio-48oro-itan-to-pio-dyskolo-olis-tis-chronias",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291240864156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291240864156174",
+          "at": "2026-11-29T10:49:43.002Z"
+        }
+      }
     },
     {
       "id": "20261129075051-news-simera-i-pio-dyskoli-imera-tis-kakokairias-argos-oi-perioches-poy-einai-sto-kokkino-apo-deytera-ta-fainomena-katevainoyn-kriti",
