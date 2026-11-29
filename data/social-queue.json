@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261129154203-news-epidoma-thermansis-perissoteres-apo-1-1-ekat-oi-aitiseis-stis-4-12-ligei-i-prothesmia",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/epidoma-thermansis-perissoteres-apo-1-1-ekat-oi-aitiseis-stis-4-12-ligei-i-prothesmia",
+      "title": "Επίδομα θέρμανσης: Περισσότερες από 1,1 εκατ. οι αιτήσεις – Στις 4/12 λήγει η προθεσμία",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/epidoma-thermanses.jpg",
+      "text": "Επίδομα θέρμανσης: Περισσότερες από 1,1 εκατ. οι αιτήσεις – Στις 4/12 λήγει η προθεσμία",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-29T15:42:03.900Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/epidoma-thermansis-perissoteres-apo-1-1-ekat-oi-aitiseis-stis-4-12-ligei-i-prothesmia"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
