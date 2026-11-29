@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261129174222-news-eurostat-stin-teleytaia-thesi-tis-ee-i-ellada-se-agorastiki-dynami-se-apognosi-ta-noikokyria",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/eurostat-stin-teleytaia-thesi-tis-ee-i-ellada-se-agorastiki-dynami-se-apognosi-ta-noikokyria",
-      "title": "Eurostat: Στην τελευταία θέση της ΕΕ η Ελλάδα σε αγοραστική δύναμη – Σε απόγνωση τα νοικοκυριά",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/souper-market.jpg",
-      "text": "Eurostat: Στην τελευταία θέση της ΕΕ η Ελλάδα σε αγοραστική δύναμη – Σε απόγνωση τα νοικοκυριά",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-11-29T17:42:22.659Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/eurostat-stin-teleytaia-thesi-tis-ee-i-ellada-se-agorastiki-dynami-se-apognosi-ta-noikokyria"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261129174222-news-eurostat-stin-teleytaia-thesi-tis-ee-i-ellada-se-agorastiki-dynami-se-apognosi-ta-noikokyria",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/eurostat-stin-teleytaia-thesi-tis-ee-i-ellada-se-agorastiki-dynami-se-apognosi-ta-noikokyria",
+      "title": "Eurostat: Στην τελευταία θέση της ΕΕ η Ελλάδα σε αγοραστική δύναμη – Σε απόγνωση τα νοικοκυριά",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/souper-market.jpg",
+      "text": "Eurostat: Στην τελευταία θέση της ΕΕ η Ελλάδα σε αγοραστική δύναμη – Σε απόγνωση τα νοικοκυριά",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-11-29T17:42:22.659Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/eurostat-stin-teleytaia-thesi-tis-ee-i-ellada-se-agorastiki-dynami-se-apognosi-ta-noikokyria",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291281430156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291281430156174",
+          "at": "2026-11-29T17:42:38.630Z"
+        }
+      }
     },
     {
       "id": "20261129172333-news-kafes-ti-lene-oi-neoteres-ereynes-gia-tin-ygeia-mas",
@@ -4578,29 +4585,6 @@
           "id": "202690759587075_122290398500156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290398500156174",
           "at": "2026-11-22T22:37:58.243Z"
-        }
-      }
-    },
-    {
-      "id": "20261122180154-news-kyvernoasfaleia-stis-epicheiriseis-ta-vasika-vimata-prostasias",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/tech-hub/kyvernoasfaleia-stis-epicheiriseis-ta-vasika-vimata-prostasias",
-      "title": "Κυβερνοασφάλεια στις επιχειρήσεις: Τα βασικά βήματα προστασίας",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/22-11/ypologistes-ape.jpg",
-      "text": "Κυβερνοασφάλεια στις επιχειρήσεις: Τα βασικά βήματα προστασίας",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-22T18:01:54.245Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/tech-hub/kyvernoasfaleia-stis-epicheiriseis-ta-vasika-vimata-prostasias",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290377602156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290377602156174",
-          "at": "2026-11-22T18:02:11.541Z"
         }
       }
     }
