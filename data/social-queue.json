@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261129202828-news-konstantinoypoli-chiliades-diadilotes-diamartyrithikan-gia-ftocheia-diafthora-kai-katastoli",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/konstantinoypoli-chiliades-diadilotes-diamartyrithikan-gia-ftocheia-diafthora-kai-katastoli",
+      "title": "Κωνσταντινούπολη: Χιλιάδες διαδηλωτές διαμαρτυρήθηκαν για φτώχεια, διαφθορά και καταστολή",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/birlesik-metal-is-1536x1152.jpg",
+      "text": "Κωνσταντινούπολη: Χιλιάδες διαδηλωτές διαμαρτυρήθηκαν για φτώχεια, διαφθορά και καταστολή",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-29T20:28:28.452Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/konstantinoypoli-chiliades-diadilotes-diamartyrithikan-gia-ftocheia-diafthora-kai-katastoli"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
