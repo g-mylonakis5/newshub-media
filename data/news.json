@@ -1,5 +1,29 @@
 [
   {
+    "id": "kykloma-enstolon-profylakistea-i-markella-kai-i-mitera-tis",
+    "title": "Κύκλωμα ενστόλων: Προφυλακιστέα η «Μαρκέλλα» και η μητέρα της",
+    "url": "https://www.newshub.gr/el/ellada/kykloma-enstolon-profylakistea-i-markella-kai-i-mitera-tis",
+    "date": "2026-11-29T19:42:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/screenshot-2026-11-29-205025.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/29-11/screenshot-2026-11-29-205025.jpg",
+    "summary": "Τρεις κατηγορούμενοι στη φυλακή και άλλοι δεκατρείς ελεύθεροι με περιοριστικούς όρους είναι ο ποινικός απολογισμός της πολύωρης ανακριτικής διαδικασίας για τ...",
+    "author": null,
+    "featured": true
+  },
+  {
+    "id": "antidraseis-gia-tin-episkepsi-kasidiari-sto-vrachasi",
+    "title": "Αντιδράσεις για την επίσκεψη Κασιδιάρη στο Βραχάσι",
+    "url": "https://www.newshub.gr/el/kriti/antidraseis-gia-tin-episkepsi-kasidiari-sto-vrachasi",
+    "date": "2026-11-29T19:23:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/kasd.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/29-11/kasd.jpg",
+    "summary": "Την αντίδρασή τους για την επίσκεψη Κασιδιάρη στο Βραχάσι, εκφράζουν με ανακοινώσεις τους, ο πρόεδρος της Δημοτικής Κοινότητας Βραχασίου και ο Πολιτιστικός Σ...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "ispania-ellada-83-74-i-ethniki-palepse-oso-mporoyse-alla-den-ta-katafere",
     "title": "Ισπανία-Ελλάδα 83-74: Η Εθνική πάλεψε όσο μπορούσε αλλά δεν τα κατάφερε",
     "url": "https://www.newshub.gr/el/athlitika/ispania-ellada-83-74-i-ethniki-palepse-oso-mporoyse-alla-den-ta-katafere",
@@ -261,7 +285,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/30-11/935559398-1014436631129952-7190507932134112473-n-1024x768.jpg",
     "summary": "Στους 3.300 ανέρχονται οι μετανάστες που βρίσκονται πλέον στην Κρήτη προκαλώντας μια κατάσταση ασφυκτική. Από το πρωί της Κυριακής έχουν καταγραφεί αρκετα νέ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "floisvos-agnoeitai-i-tychi-naytikoy-poy-epese-sti-thalassa-eno-prospathoyse-na-desei-tis-thalamigoys",
@@ -7216,30 +7240,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/24-11/andrianos-golemis.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/24-11/andrianos-golemis.jpg",
     "summary": "Μετρώντας αντίστροφα για το ιστορικό ταξίδι του στον Διεθνή Διαστημικό Σταθμό το καλοκαίρι του 2027, ο Αδριανός Γολέμης, ο πρώτος Έλληνας αστροναύτης που θα ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "se-politiko-adiexodo-odigeitai-i-soyidia-ston-aera-i-prothypoyrgia-kristerson-anoichto-to-endechomeno-prooron-eklogon",
-    "title": "Σε πολιτικό αδιέξοδο οδηγείται η Σουηδία: Στον αέρα η πρωθυπουργία Κρίστερσον -Ανοιχτό το ενδεχόμενο πρόωρων εκλογών",
-    "url": "https://www.newshub.gr/el/geopolitiki/se-politiko-adiexodo-odigeitai-i-soyidia-ston-aera-i-prothypoyrgia-kristerson-anoichto-to-endechomeno-prooron-eklogon",
-    "date": "2026-11-24T21:26:00.000Z",
-    "category": "Γεωπολιτική",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/24-11/souhdia.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/24-11/souhdia.jpg",
-    "summary": "Το πολιτικό αδιέξοδο στη Σουηδία παραμένει, με τη Βουλή με τη Βουλή να καλείται να αποφασίσει αν ο απερχόμενος πρωθυπουργός Ουλφ Κρίστερσον θα εξασφαλίσει νέ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "alexandreia-elliniki-archaiologiki-apostoli-anakalypse-ta-themelia-lithoktistoy-oikodomimatos-endechetai-na-einai-o-vasilikos-tafos-ton-ptolemaion",
-    "title": "Αλεξάνδρεια: Ελληνική αρχαιολογική αποστολή ανακάλυψε τα θεμέλια λιθόκτιστου οικοδομήματος – Ενδέχεται να είναι ο «Βασιλικός Τάφος» των Πτολεμαίων",
-    "url": "https://www.newshub.gr/el/istoria-politismos/alexandreia-elliniki-archaiologiki-apostoli-anakalypse-ta-themelia-lithoktistoy-oikodomimatos-endechetai-na-einai-o-vasilikos-tafos-ton-ptolemaion",
-    "date": "2026-11-24T21:15:00.000Z",
-    "category": "Ιστορία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/24-11/232715b5-4552-48d0-b527-099bf51c7e73-1024x768a.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/24-11/232715b5-4552-48d0-b527-099bf51c7e73-1024x768a.jpg",
-    "summary": "Σε μία σημαντική ανακάλυψη προχώρησε ελληνική αρχαιολογική αποστολή καθώς εντόπισε τα θεμέλια μεγάλου λιθόκτιστου οικοδομήματος μέσα στη Βασιλική Συνοικία, σ...",
     "author": null,
     "featured": false
   },
