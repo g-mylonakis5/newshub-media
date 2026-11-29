@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261129150836-news-elas-oi-protoi-120-ypopsifioi-voyleytes-poy-anakoinose-to-komma-ta-onomata-se-irakleio-kai-chania",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/elas-oi-protoi-120-ypopsifioi-voyleytes-poy-anakoinose-to-komma-ta-onomata-se-irakleio-kai-chania",
+      "title": "ΕΛΑΣ: Οι πρώτοι 120 υποψήφιοι βουλευτές που ανακοίνωσε το κόμμα-Τα ονόματα σε Ηράκλειο και Χανιά",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/ddddmmmmmmmmmmmmmmmmmm.jpg",
+      "text": "ΕΛΑΣ: Οι πρώτοι 120 υποψήφιοι βουλευτές που ανακοίνωσε το κόμμα-Τα ονόματα σε Ηράκλειο και Χανιά",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-29T15:08:36.037Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/elas-oi-protoi-120-ypopsifioi-voyleytes-poy-anakoinose-to-komma-ta-onomata-se-irakleio-kai-chania"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
