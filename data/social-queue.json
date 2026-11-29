@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261129210905-news-kriti-entona-kairika-fainomena-kai-ti-deytera-sto-nisi-me-thyellodeis-anemoys-kai-vrochoptoseis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/kriti-entona-kairika-fainomena-kai-ti-deytera-sto-nisi-me-thyellodeis-anemoys-kai-vrochoptoseis",
+      "title": "Κρήτη: Έντονα καιρικά φαινόμενα και τη Δευτέρα στο νησί, με θυελλώδεις ανέμους και βροχοπτώσεις",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/anemoi_kairos.jpg",
+      "text": "Κρήτη: Έντονα καιρικά φαινόμενα και τη Δευτέρα στο νησί, με θυελλώδεις ανέμους και βροχοπτώσεις",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-29T21:09:05.381Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/kriti-entona-kairika-fainomena-kai-ti-deytera-sto-nisi-me-thyellodeis-anemoys-kai-vrochoptoseis"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
