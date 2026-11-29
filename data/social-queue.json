@@ -1,27 +1,20 @@
 {
   "posts": [
     {
-      "id": "20261129074526-news-ipa-terasties-elleipseis-se-technites-gia-tin-kataskeyi-data-centers",
+      "id": "20261129075032-news-india-i-anaptyxi-diatirei-ti-dynamiki-tis-anisychia-gia-tis-times",
       "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/ipa-terasties-elleipseis-se-technites-gia-tin-kataskeyi-data-centers",
-      "title": "ΗΠΑ: Τεράστιες ελλείψεις σε τεχνίτες για την κατασκευή Data Centers",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/data_center_shutterstock_-768x480.jpg",
-      "text": "ΗΠΑ: Τεράστιες ελλείψεις σε τεχνίτες για την κατασκευή Data Centers",
+      "ref": "https://www.newshub.gr/el/oikonomia/india-i-anaptyxi-diatirei-ti-dynamiki-tis-anisychia-gia-tis-times",
+      "title": "Ινδία: Η ανάπτυξη διατηρεί τη δυναμική της, ανησυχία για τις τιμές",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/india_shutterstock-1-768x480.jpg",
+      "text": "Ινδία: Η ανάπτυξη διατηρεί τη δυναμική της, ανησυχία για τις τιμές",
       "targets": [
         "facebook",
         "x"
       ],
-      "status": "done",
-      "at": "2026-11-29T07:45:26.186Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/oikonomia/ipa-terasties-elleipseis-se-technites-gia-tin-kataskeyi-data-centers",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291227520156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291227520156174",
-          "at": "2026-11-29T07:45:42.419Z"
-        }
-      }
+      "status": "pending",
+      "at": "2026-11-29T07:50:32.481Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/india-i-anaptyxi-diatirei-ti-dynamiki-tis-anisychia-gia-tis-times"
     },
     {
       "id": "20261129072902-news-golgothas-i-metavivasi-akiniton-kai-me-to-ktimatologio",
