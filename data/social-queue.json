@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261129141624-news-reuters-opek-ametavliti-i-paragogi-petrelaioy-synechizontai-oi-entaseis-me-to-iran",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/reuters-opek-ametavliti-i-paragogi-petrelaioy-synechizontai-oi-entaseis-me-to-iran",
+      "title": "Reuters: ΟΠΕΚ-Αμετάβλητη η παραγωγή πετρελαίου-Συνεχίζονται οι εντάσεις με το Ιράν",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/2a87eda1d19f400590472fa5b2633d2d.jpg",
+      "text": "Reuters: ΟΠΕΚ-Αμετάβλητη η παραγωγή πετρελαίου-Συνεχίζονται οι εντάσεις με το Ιράν",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-29T14:16:24.786Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/oikonomia/reuters-opek-ametavliti-i-paragogi-petrelaioy-synechizontai-oi-entaseis-me-to-iran"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
