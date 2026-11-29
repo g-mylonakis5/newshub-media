@@ -11,10 +11,17 @@
         "facebook",
         "x"
       ],
-      "status": "pending",
+      "status": "done",
       "at": "2026-11-29T07:50:32.481Z",
       "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/india-i-anaptyxi-diatirei-ti-dynamiki-tis-anisychia-gia-tis-times"
+      "link": "https://www.newshub.gr/el/oikonomia/india-i-anaptyxi-diatirei-ti-dynamiki-tis-anisychia-gia-tis-times",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291227874156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291227874156174",
+          "at": "2026-11-29T07:50:51.889Z"
+        }
+      }
     },
     {
       "id": "20261129072902-news-golgothas-i-metavivasi-akiniton-kai-me-to-ktimatologio",
