@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261129153622-news-kakokairia-argos-demena-ta-ploia-ston-peiraia-apagoreytiko-apoploy-se-polles-aktoploikes-grammes",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/kakokairia-argos-demena-ta-ploia-ston-peiraia-apagoreytiko-apoploy-se-polles-aktoploikes-grammes",
+      "title": "Κακοκαιρία ΑΡΓΟΣ: Δεμένα τα πλοία στον Πειραιά – Απαγορευτικό απόπλου σε πολλές ακτοπλοϊκές γραμμές",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/kairos-boriades.jpg",
+      "text": "Κακοκαιρία ΑΡΓΟΣ: Δεμένα τα πλοία στον Πειραιά – Απαγορευτικό απόπλου σε πολλές ακτοπλοϊκές γραμμές",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-29T15:36:22.017Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/kakokairia-argos-demena-ta-ploia-ston-peiraia-apagoreytiko-apoploy-se-polles-aktoploikes-grammes"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
