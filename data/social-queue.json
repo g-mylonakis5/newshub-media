@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261129154035-news-spitakia-anakyklosis-ti-leei-to-katigoritirio-gia-toys-4-syllifthentes-kai-ti-roi-chrimatos",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/spitakia-anakyklosis-ti-leei-to-katigoritirio-gia-toys-4-syllifthentes-kai-ti-roi-chrimatos",
-      "title": "Σπιτάκια Ανακύκλωσης: Τι λέει το κατηγορητήριο για τους 4 συλληφθέντες και τη ροή χρήματος",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/spitaki-anakykloses.jpg",
-      "text": "Σπιτάκια Ανακύκλωσης: Τι λέει το κατηγορητήριο για τους 4 συλληφθέντες και τη ροή χρήματος",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-11-29T15:40:35.420Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/spitakia-anakyklosis-ti-leei-to-katigoritirio-gia-toys-4-syllifthentes-kai-ti-roi-chrimatos"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261129154035-news-spitakia-anakyklosis-ti-leei-to-katigoritirio-gia-toys-4-syllifthentes-kai-ti-roi-chrimatos",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/spitakia-anakyklosis-ti-leei-to-katigoritirio-gia-toys-4-syllifthentes-kai-ti-roi-chrimatos",
+      "title": "Σπιτάκια Ανακύκλωσης: Τι λέει το κατηγορητήριο για τους 4 συλληφθέντες και τη ροή χρήματος",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/spitaki-anakykloses.jpg",
+      "text": "Σπιτάκια Ανακύκλωσης: Τι λέει το κατηγορητήριο για τους 4 συλληφθέντες και τη ροή χρήματος",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-11-29T15:40:35.420Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/spitakia-anakyklosis-ti-leei-to-katigoritirio-gia-toys-4-syllifthentes-kai-ti-roi-chrimatos",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291269478156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291269478156174",
+          "at": "2026-11-29T15:40:57.564Z"
+        }
+      }
     },
     {
       "id": "20261129153716-news-klimakonetai-i-entasi-stin-erythra-thalassa-oi-choythi-apeiloyn-na-plixoyn-limania-tis-saoydikis-aravias",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122290152596156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290152596156174",
           "at": "2026-11-20T23:04:44.610Z"
-        }
-      }
-    },
-    {
-      "id": "20261120230313-news-synagermos-gia-technologiko-sell-off-sti-wall-street-ola-ta-kerdi-toy-2026-echase-o-nasdaq",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/synagermos-gia-technologiko-sell-off-sti-wall-street-ola-ta-kerdi-toy-2026-echase-o-nasdaq",
-      "title": "Συναγερμός για τεχνολογικό Sell Off στη Wall Street – Ολα τα κέρδη του 2026 έχασε ο Nasdaq",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/20-11/maketa-wall-street.jpg",
-      "text": "Συναγερμός για τεχνολογικό Sell Off στη Wall Street – Ολα τα κέρδη του 2026 έχασε ο Nasdaq",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-20T23:03:13.629Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/oikonomia/synagermos-gia-technologiko-sell-off-sti-wall-street-ola-ta-kerdi-toy-2026-echase-o-nasdaq",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290152446156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290152446156174",
-          "at": "2026-11-20T23:03:31.332Z"
         }
       }
     }
