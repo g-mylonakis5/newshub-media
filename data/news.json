@@ -1,5 +1,21 @@
 [
   {
+    "id": "apokalypsi-newshub-gr-orgio-me-ellinopoiiseis-roychon-kai-allon-toyristikon-eidon-stin-kriti",
+    "title": "Αποκάλυψη Newshub.gr: «Όργιο» με ελληνοποιήσεις ρούχων και άλλων τουριστικών ειδών στην Κρήτη",
+    "url": "https://www.newshub.gr/el/kriti/apokalypsi-newshub-gr-orgio-me-ellinopoiiseis-roychon-kai-allon-toyristikon-eidon-stin-kriti",
+    "date": "2026-11-29T05:00:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/1795693649412.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/29-11/1795693649412.jpg",
+    "summary": "Η συνέντευξη μίας παλιάς βιοτέχνιδας ρούχων φέρνει στο φως τη δράση εμπόρων και βιοτεχνών που βαφτίζουν «ελληνικά» ρούχα Κίνας, Τουρκίας ή Μπαγκλ...",
+    "author": {
+      "name": "Χριστόφορος Παπαδάκης",
+      "url": "https://www.newshub.gr/el/christoforos-papadakis",
+      "photo": "https://static.newshub.gr/files/2020/arthrografoi/437541844_1861797820927193_3188064257127102048_n.jpg"
+    },
+    "featured": false
+  },
+  {
     "id": "irakleio-omilos-gia-tin-unesco-knosos-mathe-na-xechorizeis-to-alithino-i-techniti-noimosyni-kai-oi-diadiktyakes-apates-se-imerida",
     "title": "Ηράκλειο - Όμιλος για την Unesco «Κνωσός»: \"Μάθε να ξεχωρίζεις το αληθινό\", η τεχνητή νοημοσύνη και οι διαδικτυακές απάτες σε ημερίδα",
     "url": "https://www.newshub.gr/el/tech-hub/irakleio-omilos-gia-tin-unesco-knosos-mathe-na-xechorizeis-to-alithino-i-techniti-noimosyni-kai-oi-diadiktyakes-apates-se-imerida",
@@ -7212,18 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/24-11/rrrphph.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/24-11/rrrphph.jpg",
     "summary": "Το Πανεπιστήμιο Κρήτης  προσκαλεί τους πολίτες να συμμετάσχουν σε μια κοινή προσπάθεια για ένα καθαρότερο και πιο βιώσιμο περιβάλλον, με ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "partira-afise-tin-teleytaia-toy-pnoi-sto-chorafi-ton-vrike-i-kori-toy-egklovismeno-se-kormoys-dentron",
-    "title": "Πάρτιρα: Άφησε την τελευταία του πνοή στο χωράφι-Τον βρήκε η κόρη του εγκλωβισμένο σε κορμούς δέντρων",
-    "url": "https://www.newshub.gr/el/kriti/partira-afise-tin-teleytaia-toy-pnoi-sto-chorafi-ton-vrike-i-kori-toy-egklovismeno-se-kormoys-dentron",
-    "date": "2026-11-24T07:55:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/24-11/oil-grove-1.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/24-11/oil-grove-1.jpg",
-    "summary": "Νεκρός στο χωράφι του εγκλωβισμένος ανάμεσα στους κορμούς των δέντρων του εντοπίστηκε ένας 72χρονος σε περιοχή του Δήμου Μινώα Πεδιάδας.\r\n\r\nΤον αναζήτησε η κ...",
     "author": null,
     "featured": false
   },
