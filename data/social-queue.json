@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261129202225-news-epestrepse-stis-nikes-o-ofi-1-0-ton-levadeiako",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/athlitika/epestrepse-stis-nikes-o-ofi-1-0-ton-levadeiako",
+      "title": "Επέστρεψε στις νίκες ο ΟΦΗ, 1-0 τον Λεβαδειακό",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/ofi-leva-asos-1200x800-e1795972989.jpg",
+      "text": "Επέστρεψε στις νίκες ο ΟΦΗ, 1-0 τον Λεβαδειακό",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-29T20:22:25.036Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/athlitika/epestrepse-stis-nikes-o-ofi-1-0-ton-levadeiako"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
