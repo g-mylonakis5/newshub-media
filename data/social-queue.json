@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261129140904-news-synedriase-i-epitropi-ektimisis-kindynoy-gia-tin-kakokairia-prosochi-stoys-anemoys-poy-tha-fthasoyn-ta-10-mpofor",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/synedriase-i-epitropi-ektimisis-kindynoy-gia-tin-kakokairia-prosochi-stoys-anemoys-poy-tha-fthasoyn-ta-10-mpofor",
-      "title": "Συνεδρίασε η Επιτροπή Εκτίμησης Κινδύνου για την κακοκαιρία-Προσοχή στους ανέμους που θα φθάσουν τα 10 μποφόρ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/windy-1-768x432.jpg",
-      "text": "Συνεδρίασε η Επιτροπή Εκτίμησης Κινδύνου για την κακοκαιρία-Προσοχή στους ανέμους που θα φθάσουν τα 10 μποφόρ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-11-29T14:09:04.460Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/ellada/synedriase-i-epitropi-ektimisis-kindynoy-gia-tin-kakokairia-prosochi-stoys-anemoys-poy-tha-fthasoyn-ta-10-mpofor"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261129140904-news-synedriase-i-epitropi-ektimisis-kindynoy-gia-tin-kakokairia-prosochi-stoys-anemoys-poy-tha-fthasoyn-ta-10-mpofor",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/synedriase-i-epitropi-ektimisis-kindynoy-gia-tin-kakokairia-prosochi-stoys-anemoys-poy-tha-fthasoyn-ta-10-mpofor",
+      "title": "Συνεδρίασε η Επιτροπή Εκτίμησης Κινδύνου για την κακοκαιρία-Προσοχή στους ανέμους που θα φθάσουν τα 10 μποφόρ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/windy-1-768x432.jpg",
+      "text": "Συνεδρίασε η Επιτροπή Εκτίμησης Κινδύνου για την κακοκαιρία-Προσοχή στους ανέμους που θα φθάσουν τα 10 μποφόρ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-11-29T14:09:04.460Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ellada/synedriase-i-epitropi-ektimisis-kindynoy-gia-tin-kakokairia-prosochi-stoys-anemoys-poy-tha-fthasoyn-ta-10-mpofor",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291259584156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291259584156174",
+          "at": "2026-11-29T14:09:25.443Z"
+        }
+      }
     },
     {
       "id": "20261129131826-news-kifisia-influencer-synelifthi-gia-katadikastikes-apofaseis-se-varos-tis-efage-apo-voyleyti-50-000",
@@ -4573,22 +4580,6 @@
       "status": "done",
       "note": "Άνοιξε X με το ποστ έτοιμο. Δεν επιβεβαιώνεται από εδώ ότι πατήθηκε η δημοσίευση.",
       "at": "2026-11-19T12:15:30.327Z",
-      "by": "g.mylonakis5@outlook.com"
-    },
-    {
-      "id": "20261119121503-video-VKbnuIwUluk",
-      "kind": "video",
-      "ref": "VKbnuIwUluk",
-      "link": "https://newshubmedia.gr/video/VKbnuIwUluk-petros-ioannou-ta-simerina-antiviotika-einai-daneika",
-      "title": "Πέτρος Ιωάννου: Τα σημερινά αντιβιοτικά είναι δανεικά απ'το μέλλον! Γιατί γίνονται επιβλαβή σε ίωση",
-      "image": "https://i.ytimg.com/vi/VKbnuIwUluk/maxresdefault.jpg",
-      "text": "Πέτρος Ιωάννου: Τα σημερινά αντιβιοτικά είναι δανεικά απ'το μέλλον! Γιατί γίνονται επιβλαβή σε ίωση",
-      "targets": [
-        "x"
-      ],
-      "status": "done",
-      "note": "Άνοιξε X με το ποστ έτοιμο. Δεν επιβεβαιώνεται από εδώ ότι πατήθηκε η δημοσίευση.",
-      "at": "2026-11-19T12:15:03.961Z",
       "by": "g.mylonakis5@outlook.com"
     }
   ],
