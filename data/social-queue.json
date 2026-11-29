@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261129150918-news-cholisteroli-giati-den-peftei-akomi-ki-otan-prosechoyme-ti-diatrofi-mas-o-rolos-ton-gonidion",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ygeia/cholisteroli-giati-den-peftei-akomi-ki-otan-prosechoyme-ti-diatrofi-mas-o-rolos-ton-gonidion",
+      "title": "Χοληστερόλη: Γιατί δεν πέφτει ακόμη κι όταν προσέχουμε τη διατροφή μας – Ο ρόλος των γονιδίων",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/cholest.jpg",
+      "text": "Χοληστερόλη: Γιατί δεν πέφτει ακόμη κι όταν προσέχουμε τη διατροφή μας – Ο ρόλος των γονιδίων",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-29T15:09:18.967Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ygeia/cholisteroli-giati-den-peftei-akomi-ki-otan-prosechoyme-ti-diatrofi-mas-o-rolos-ton-gonidion"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
