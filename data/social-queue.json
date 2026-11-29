@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261129150836-news-elas-oi-protoi-120-ypopsifioi-voyleytes-poy-anakoinose-to-komma-ta-onomata-se-irakleio-kai-chania",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/elas-oi-protoi-120-ypopsifioi-voyleytes-poy-anakoinose-to-komma-ta-onomata-se-irakleio-kai-chania",
-      "title": "ΕΛΑΣ: Οι πρώτοι 120 υποψήφιοι βουλευτές που ανακοίνωσε το κόμμα-Τα ονόματα σε Ηράκλειο και Χανιά",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/ddddmmmmmmmmmmmmmmmmmm.jpg",
-      "text": "ΕΛΑΣ: Οι πρώτοι 120 υποψήφιοι βουλευτές που ανακοίνωσε το κόμμα-Τα ονόματα σε Ηράκλειο και Χανιά",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-11-29T15:08:36.037Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/elas-oi-protoi-120-ypopsifioi-voyleytes-poy-anakoinose-to-komma-ta-onomata-se-irakleio-kai-chania"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261129150836-news-elas-oi-protoi-120-ypopsifioi-voyleytes-poy-anakoinose-to-komma-ta-onomata-se-irakleio-kai-chania",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/elas-oi-protoi-120-ypopsifioi-voyleytes-poy-anakoinose-to-komma-ta-onomata-se-irakleio-kai-chania",
+      "title": "ΕΛΑΣ: Οι πρώτοι 120 υποψήφιοι βουλευτές που ανακοίνωσε το κόμμα-Τα ονόματα σε Ηράκλειο και Χανιά",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/ddddmmmmmmmmmmmmmmmmmm.jpg",
+      "text": "ΕΛΑΣ: Οι πρώτοι 120 υποψήφιοι βουλευτές που ανακοίνωσε το κόμμα-Τα ονόματα σε Ηράκλειο και Χανιά",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-11-29T15:08:36.037Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/elas-oi-protoi-120-ypopsifioi-voyleytes-poy-anakoinose-to-komma-ta-onomata-se-irakleio-kai-chania",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291266172156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291266172156174",
+          "at": "2026-11-29T15:08:52.744Z"
+        }
+      }
     },
     {
       "id": "20261129145622-news-kon-tasoylas-elpida-gia-syntomi-epanaleitoyrgia-tis-theologikis-scholis-tis-chalkis",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122290103570156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290103570156174",
           "at": "2026-11-20T13:52:45.289Z"
-        }
-      }
-    },
-    {
-      "id": "20261120131452-news-ee-proeidopoiitiki-epistoli-stin-ellada-gia-mi-symmorfosi-me-ton-kanonismo-kata-tis-apopsilosis-ton-dason",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/perivallon/ee-proeidopoiitiki-epistoli-stin-ellada-gia-mi-symmorfosi-me-ton-kanonismo-kata-tis-apopsilosis-ton-dason",
-      "title": "ΕΕ: Προειδοποιητική επιστολή στην Ελλάδα για μη συμμόρφωση με τον κανονισμό κατά της αποψίλωσης των δασών",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/19-11/ymittos1-1000x800.jpg",
-      "text": "ΕΕ: Προειδοποιητική επιστολή στην Ελλάδα για μη συμμόρφωση με τον κανονισμό κατά της αποψίλωσης των δασών",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-20T13:14:52.145Z",
-      "by": "g.mylonakis5@outlook.com",
-      "link": "https://www.newshub.gr/el/perivallon/ee-proeidopoiitiki-epistoli-stin-ellada-gia-mi-symmorfosi-me-ton-kanonismo-kata-tis-apopsilosis-ton-dason",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290098848156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290098848156174",
-          "at": "2026-11-20T13:15:18.054Z"
         }
       }
     }
