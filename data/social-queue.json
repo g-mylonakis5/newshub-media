@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261129105358-news-symfonia-tis-mekkas-to-pakistan-stelnei-strato-sti-saoydiki-aravia-gia-amyna-enanti-ton-choythi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/symfonia-tis-mekkas-to-pakistan-stelnei-strato-sti-saoydiki-aravia-gia-amyna-enanti-ton-choythi",
+      "title": "Συμφωνία της Μέκκας: Το Πακιστάν στέλνει στρατό στη Σαουδική Αραβία για άμυνα έναντι των Χούθι",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/ap25260707546229.jpg",
+      "text": "Συμφωνία της Μέκκας: Το Πακιστάν στέλνει στρατό στη Σαουδική Αραβία για άμυνα έναντι των Χούθι",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-29T10:53:58.837Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/symfonia-tis-mekkas-to-pakistan-stelnei-strato-sti-saoydiki-aravia-gia-amyna-enanti-ton-choythi"
+    },
+    {
       "id": "20261129104925-news-pleyris-gia-metanasteytiko-stin-kriti-to-teleytaio-48oro-itan-to-pio-dyskolo-olis-tis-chronias",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/kriti/pleyris-gia-metanasteytiko-stin-kriti-to-teleytaio-48oro-itan-to-pio-dyskolo-olis-tis-chronias",
