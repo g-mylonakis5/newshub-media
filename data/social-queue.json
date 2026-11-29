@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261129072902-news-golgothas-i-metavivasi-akiniton-kai-me-to-ktimatologio",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/golgothas-i-metavivasi-akiniton-kai-me-to-ktimatologio",
+      "title": "Γολγοθάς η μεταβίβαση ακινήτων και με το Κτηματολόγιο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/akineta-polle.jpg",
+      "text": "Γολγοθάς η μεταβίβαση ακινήτων και με το Κτηματολόγιο",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-29T07:29:02.315Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/golgothas-i-metavivasi-akiniton-kai-me-to-ktimatologio"
+    },
+    {
       "id": "20261129070633-news-irakleio-omilos-gia-tin-unesco-knosos-mathe-na-xechorizeis-to-alithino-i-techniti-noimosyni-kai-oi-diadiktyakes-apates-se-imerida",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/tech-hub/irakleio-omilos-gia-tin-unesco-knosos-mathe-na-xechorizeis-to-alithino-i-techniti-noimosyni-kai-oi-diadiktyakes-apates-se-imerida",
