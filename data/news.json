@@ -9,6 +9,18 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/29-11/screenshot-2026-11-29-205025.jpg",
     "summary": "Τρεις κατηγορούμενοι στη φυλακή και άλλοι δεκατρείς ελεύθεροι με περιοριστικούς όρους είναι ο ποινικός απολογισμός της πολύωρης ανακριτικής διαδικασίας για τ...",
     "author": null,
+    "featured": false
+  },
+  {
+    "id": "hrakleio-o-paidikos-podosfairikos-agonas-katelixe-se-symploki-anamesa-stoys-goneis",
+    "title": "Hράκλειο: Ο παιδικός ποδοσφαιρικός αγώνας κατέληξε σε... συμπλοκή ανάμεσα στους γονείς",
+    "url": "https://www.newshub.gr/el/kriti/hrakleio-o-paidikos-podosfairikos-agonas-katelixe-se-symploki-anamesa-stoys-goneis",
+    "date": "2026-11-29T19:33:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/paidiko-podosphairo.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/29-11/paidiko-podosphairo.jpg",
+    "summary": "Ένα «θερμό» επεισόδιο που είχαμε σε ένα από τα γήπεδα όπου διεξάγονται κάθε σαββατοκύριακο παιδικοί αγώνες ποδοσφαίρου, έχει γίνει θέμα συζήτησης...",
+    "author": null,
     "featured": true
   },
   {
@@ -7228,18 +7240,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/25-11/eikona_viber_2026-11-24_20-10-08-602.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/25-11/eikona_viber_2026-11-24_20-10-08-602.jpg",
     "summary": "Η Αγία Αικατερίνη γιορτάζει στις 25 Νοεμβρίου και πάρα πολλοι πιστοί, έσπευσαν στον Ιερό Ναό που είναι στο κέντρο της πόλης για να προσκυνήσουν.\r\n\r\nΑρκετοί π...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "o-ellinas-astronaytis-adrianos-golemis-mporoyme-na-kanoyme-ti-diafora-stin-oikogeneia-mas-stin-koinotita-sti-chora",
-    "title": "Ο Έλληνας αστροναύτης Αδριανός Γολέμης: «Μπορούμε να κάνουμε τη διαφορά, στην οικογένειά μας, στην κοινότητα, στη χώρα»",
-    "url": "https://www.newshub.gr/el/ellada/o-ellinas-astronaytis-adrianos-golemis-mporoyme-na-kanoyme-ti-diafora-stin-oikogeneia-mas-stin-koinotita-sti-chora",
-    "date": "2026-11-24T21:37:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/24-11/andrianos-golemis.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/24-11/andrianos-golemis.jpg",
-    "summary": "Μετρώντας αντίστροφα για το ιστορικό ταξίδι του στον Διεθνή Διαστημικό Σταθμό το καλοκαίρι του 2027, ο Αδριανός Γολέμης, ο πρώτος Έλληνας αστροναύτης που θα ...",
     "author": null,
     "featured": false
   },
