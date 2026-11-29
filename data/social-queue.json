@@ -11,10 +11,17 @@
         "facebook",
         "x"
       ],
-      "status": "pending",
+      "status": "done",
       "at": "2026-11-29T07:29:02.315Z",
       "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/golgothas-i-metavivasi-akiniton-kai-me-to-ktimatologio"
+      "link": "https://www.newshub.gr/el/ellada/golgothas-i-metavivasi-akiniton-kai-me-to-ktimatologio",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291226290156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291226290156174",
+          "at": "2026-11-29T07:29:23.854Z"
+        }
+      }
     },
     {
       "id": "20261129070633-news-irakleio-omilos-gia-tin-unesco-knosos-mathe-na-xechorizeis-to-alithino-i-techniti-noimosyni-kai-oi-diadiktyakes-apates-se-imerida",
