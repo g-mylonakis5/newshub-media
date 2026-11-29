@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261129172224-news-ispania-se-exelixi-i-krisimoteri-eklogiki-diadikasia-ton-teleytaion-dekaetion-provadisma-sto-laiko-komma-dinoyn-oi-dimoskopiseis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/ispania-se-exelixi-i-krisimoteri-eklogiki-diadikasia-ton-teleytaion-dekaetion-provadisma-sto-laiko-komma-dinoyn-oi-dimoskopiseis",
-      "title": "Ισπανία: Σε εξέλιξη η κρισιμότερη εκλογική διαδικασία των τελευταίων δεκαετιών – Προβάδισμα στο «Λαϊκό Κόμμα» δίνουν οι δημοσκοπήσεις",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/ispania-sanchez-ekloges.jpg",
-      "text": "Ισπανία: Σε εξέλιξη η κρισιμότερη εκλογική διαδικασία των τελευταίων δεκαετιών – Προβάδισμα στο «Λαϊκό Κόμμα» δίνουν οι δημοσκοπήσεις",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-11-29T17:22:24.619Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kosmos/ispania-se-exelixi-i-krisimoteri-eklogiki-diadikasia-ton-teleytaion-dekaetion-provadisma-sto-laiko-komma-dinoyn-oi-dimoskopiseis"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261129172224-news-ispania-se-exelixi-i-krisimoteri-eklogiki-diadikasia-ton-teleytaion-dekaetion-provadisma-sto-laiko-komma-dinoyn-oi-dimoskopiseis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/ispania-se-exelixi-i-krisimoteri-eklogiki-diadikasia-ton-teleytaion-dekaetion-provadisma-sto-laiko-komma-dinoyn-oi-dimoskopiseis",
+      "title": "Ισπανία: Σε εξέλιξη η κρισιμότερη εκλογική διαδικασία των τελευταίων δεκαετιών – Προβάδισμα στο «Λαϊκό Κόμμα» δίνουν οι δημοσκοπήσεις",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/ispania-sanchez-ekloges.jpg",
+      "text": "Ισπανία: Σε εξέλιξη η κρισιμότερη εκλογική διαδικασία των τελευταίων δεκαετιών – Προβάδισμα στο «Λαϊκό Κόμμα» δίνουν οι δημοσκοπήσεις",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-11-29T17:22:24.619Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kosmos/ispania-se-exelixi-i-krisimoteri-eklogiki-diadikasia-ton-teleytaion-dekaetion-provadisma-sto-laiko-komma-dinoyn-oi-dimoskopiseis",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291279354156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291279354156174",
+          "at": "2026-11-29T17:22:39.048Z"
+        }
+      }
     },
     {
       "id": "20261129154250-news-lamia-pelatis-venzinadikoy-epitethike-me-koytoylia-se-allon-odigo-epeidi-kathysterise",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122290256954156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290256954156174",
           "at": "2026-11-21T20:23:33.497Z"
-        }
-      }
-    },
-    {
-      "id": "20261121142204-news-stis-30-noemvrioy-anamenetai-sti-chora-mas-i-fregata-nearchos-ta-charaktiristika-tis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/stis-30-noemvrioy-anamenetai-sti-chora-mas-i-fregata-nearchos-ta-charaktiristika-tis",
-      "title": "Στις 30 Νοεμβρίου αναμένεται στη χώρα μας η φρεγάτα «Νέαρχος» -Τα χαρακτηριστικά της",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/21-11/knnk.jpg",
-      "text": "Στις 30 Νοεμβρίου αναμένεται στη χώρα μας η φρεγάτα «Νέαρχος» -Τα χαρακτηριστικά της",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-21T14:22:04.968Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/geopolitiki/stis-30-noemvrioy-anamenetai-sti-chora-mas-i-fregata-nearchos-ta-charaktiristika-tis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290223252156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290223252156174",
-          "at": "2026-11-21T14:22:24.154Z"
         }
       }
     }
