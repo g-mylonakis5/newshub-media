@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261129174222-news-eurostat-stin-teleytaia-thesi-tis-ee-i-ellada-se-agorastiki-dynami-se-apognosi-ta-noikokyria",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/eurostat-stin-teleytaia-thesi-tis-ee-i-ellada-se-agorastiki-dynami-se-apognosi-ta-noikokyria",
+      "title": "Eurostat: Στην τελευταία θέση της ΕΕ η Ελλάδα σε αγοραστική δύναμη – Σε απόγνωση τα νοικοκυριά",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/souper-market.jpg",
+      "text": "Eurostat: Στην τελευταία θέση της ΕΕ η Ελλάδα σε αγοραστική δύναμη – Σε απόγνωση τα νοικοκυριά",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-29T17:42:22.659Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/eurostat-stin-teleytaia-thesi-tis-ee-i-ellada-se-agorastiki-dynami-se-apognosi-ta-noikokyria"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
