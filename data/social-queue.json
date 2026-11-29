@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261129202146-news-india-arkoydes-katasparaxan-fylaka-zoologikoy-kipoy-eichan-apodrasei-skavontas-kato-apo-ton-frachti",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/india-arkoydes-katasparaxan-fylaka-zoologikoy-kipoy-eichan-apodrasei-skavontas-kato-apo-ton-frachti",
-      "title": "Ινδία: Αρκούδες κατασπάραξαν φύλακα ζωολογικού κήπου – Είχαν αποδράσει σκάβοντας κάτω από τον φράχτη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/screenshot-2026-11-29-175031.jpg",
-      "text": "Ινδία: Αρκούδες κατασπάραξαν φύλακα ζωολογικού κήπου – Είχαν αποδράσει σκάβοντας κάτω από τον φράχτη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-11-29T20:21:46.386Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/india-arkoydes-katasparaxan-fylaka-zoologikoy-kipoy-eichan-apodrasei-skavontas-kato-apo-ton-frachti"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261129202146-news-india-arkoydes-katasparaxan-fylaka-zoologikoy-kipoy-eichan-apodrasei-skavontas-kato-apo-ton-frachti",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/india-arkoydes-katasparaxan-fylaka-zoologikoy-kipoy-eichan-apodrasei-skavontas-kato-apo-ton-frachti",
+      "title": "Ινδία: Αρκούδες κατασπάραξαν φύλακα ζωολογικού κήπου – Είχαν αποδράσει σκάβοντας κάτω από τον φράχτη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/screenshot-2026-11-29-175031.jpg",
+      "text": "Ινδία: Αρκούδες κατασπάραξαν φύλακα ζωολογικού κήπου – Είχαν αποδράσει σκάβοντας κάτω από τον φράχτη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-11-29T20:21:46.386Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/india-arkoydes-katasparaxan-fylaka-zoologikoy-kipoy-eichan-apodrasei-skavontas-kato-apo-ton-frachti",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291297588156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291297588156174",
+          "at": "2026-11-29T20:22:01.258Z"
+        }
+      }
     },
     {
       "id": "20261129202035-news-gaydos-epicheirisi-tis-emak-gia-ton-apegklovismo-40-metanaston-se-apokrimni-akti",
@@ -4578,29 +4585,6 @@
           "id": "202690759587075_122290481534156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290481534156174",
           "at": "2026-11-23T15:10:58.651Z"
-        }
-      }
-    },
-    {
-      "id": "20261123145935-news-voles-sto-kentro-tis-deyteras-156",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ta-en-oiko/voles-sto-kentro-tis-deyteras-156",
-      "title": "Βολές στο κέντρο... της Δευτέρας!",
-      "image": "https://static.newshub.gr/765x435/img_8831.jpg",
-      "text": "Βολές στο κέντρο... της Δευτέρας!",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-23T14:59:35.923Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/ta-en-oiko/voles-sto-kentro-tis-deyteras-156",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290480634156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290480634156174",
-          "at": "2026-11-23T14:59:53.693Z"
         }
       }
     }
