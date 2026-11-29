@@ -11,10 +11,17 @@
         "facebook",
         "x"
       ],
-      "status": "pending",
+      "status": "done",
       "at": "2026-11-29T06:54:14.630Z",
       "by": "",
-      "link": "https://www.newshub.gr/el/tech-hub/openai-kai-apple-allilokatigoroyntai-gia-klopi-emporikon-mystikon"
+      "link": "https://www.newshub.gr/el/tech-hub/openai-kai-apple-allilokatigoroyntai-gia-klopi-emporikon-mystikon",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291222396156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291222396156174",
+          "at": "2026-11-29T06:54:30.279Z"
+        }
+      }
     },
     {
       "id": "20261129065236-news-kakokairia-akraia-fainomena-tin-kyriaki-kataigides-chionia-kai-ripes-anemon-eos-120-chlm-ora-1",
