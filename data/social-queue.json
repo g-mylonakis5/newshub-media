@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261129065236-news-kakokairia-akraia-fainomena-tin-kyriaki-kataigides-chionia-kai-ripes-anemon-eos-120-chlm-ora-1",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/kakokairia-akraia-fainomena-tin-kyriaki-kataigides-chionia-kai-ripes-anemon-eos-120-chlm-ora-1",
+      "title": "Κακοκαιρία: Ακραία φαινόμενα την Κυριακή – Καταιγίδες, χιόνια και ριπές ανέμων έως 120 χλμ./ώρα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/broche-pexels.jpg",
+      "text": "Κακοκαιρία: Ακραία φαινόμενα την Κυριακή – Καταιγίδες, χιόνια και ριπές ανέμων έως 120 χλμ./ώρα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-29T06:52:36.194Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ellada/kakokairia-akraia-fainomena-tin-kyriaki-kataigides-chionia-kai-ripes-anemon-eos-120-chlm-ora-1"
+    },
+    {
       "id": "20261128222329-news-kontra-nd-elas-me-milon-tis-eridos-tis-epaggelmatikes-drastiriotites-toy-miltoy-chatzigiannaki",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/politiki/kontra-nd-elas-me-milon-tis-eridos-tis-epaggelmatikes-drastiriotites-toy-miltoy-chatzigiannaki",
