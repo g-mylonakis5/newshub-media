@@ -11,10 +11,17 @@
         "facebook",
         "x"
       ],
-      "status": "pending",
+      "status": "done",
       "at": "2026-11-29T06:55:19.160Z",
       "by": "",
-      "link": "https://www.newshub.gr/el/athlitika/diasyrmos-tis-mantsester-g-me-itta-4-0-apo-tin-mprentfornt"
+      "link": "https://www.newshub.gr/el/athlitika/diasyrmos-tis-mantsester-g-me-itta-4-0-apo-tin-mprentfornt",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291222486156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291222486156174",
+          "at": "2026-11-29T06:55:34.097Z"
+        }
+      }
     },
     {
       "id": "20261129065414-news-openai-kai-apple-allilokatigoroyntai-gia-klopi-emporikon-mystikon",
