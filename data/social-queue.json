@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261130195544-news-reyma-ayxiseis-sta-prasina-timologia-ton-dekemvrio-6os-synechomenos-minas-ayxiseon",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/reyma-ayxiseis-sta-prasina-timologia-ton-dekemvrio-6os-synechomenos-minas-ayxiseon",
-      "title": "Ρεύμα: Αυξήσεις στα «πράσινα» τιμολόγια τον Δεκέμβριο-6ος συνεχόμενος μήνας αυξήσεων",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/phphphph.jpg",
-      "text": "Ρεύμα: Αυξήσεις στα «πράσινα» τιμολόγια τον Δεκέμβριο-6ος συνεχόμενος μήνας αυξήσεων",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-11-30T19:55:44.842Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/reyma-ayxiseis-sta-prasina-timologia-ton-dekemvrio-6os-synechomenos-minas-ayxiseon"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261130195544-news-reyma-ayxiseis-sta-prasina-timologia-ton-dekemvrio-6os-synechomenos-minas-ayxiseon",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/reyma-ayxiseis-sta-prasina-timologia-ton-dekemvrio-6os-synechomenos-minas-ayxiseon",
+      "title": "Ρεύμα: Αυξήσεις στα «πράσινα» τιμολόγια τον Δεκέμβριο-6ος συνεχόμενος μήνας αυξήσεων",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/phphphph.jpg",
+      "text": "Ρεύμα: Αυξήσεις στα «πράσινα» τιμολόγια τον Δεκέμβριο-6ος συνεχόμενος μήνας αυξήσεων",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-11-30T19:55:44.842Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/reyma-ayxiseis-sta-prasina-timologia-ton-dekemvrio-6os-synechomenos-minas-ayxiseon",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291414252156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291414252156174",
+          "at": "2026-11-30T19:56:02.984Z"
+        }
+      }
     },
     {
       "id": "20261130190728-news-kaysima-epesan-oi-times-sto-litro-se-venzini-petrelaio-anamenetai-i-apofasi-gia-synechisi-ton-epidotiseon",
@@ -4578,29 +4585,6 @@
           "id": "202690759587075_122290748750156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290748750156174",
           "at": "2026-11-25T18:38:09.119Z"
-        }
-      }
-    },
-    {
-      "id": "20261125182441-news-i-kentro-dexia-simera",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/apopseis/i-kentro-dexia-simera",
-      "title": "Η Κεντρο-Δεξιά σήμερα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/24-11/d3lrko7cccjpqf4f4stt_3.jpg",
-      "text": "Η Κεντρο-Δεξιά σήμερα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-25T18:24:41.834Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/apopseis/i-kentro-dexia-simera",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290747268156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290747268156174",
-          "at": "2026-11-25T18:24:57.945Z"
         }
       }
     }
