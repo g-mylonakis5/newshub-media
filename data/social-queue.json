@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261130053322-news-faidon-karaiosifidis-opla-kai-technologies-tis-naytikis-kyriarchias-to-naytiko-apo-tis-fdi-sta-drones-podcast",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/faidon-karaiosifidis-opla-kai-technologies-tis-naytikis-kyriarchias-to-naytiko-apo-tis-fdi-sta-drones-podcast",
-      "title": "Φαίδων Καραϊωσηφίδης: Όπλα και τεχνολογίες της ναυτικής κυριαρχίας - Το Ναυτικό από τις Fdi στα Drones! (podcast)",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/analyseis.jpg",
-      "text": "Φαίδων Καραϊωσηφίδης: Όπλα και τεχνολογίες της ναυτικής κυριαρχίας - Το Ναυτικό από τις Fdi στα Drones! (podcast)",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-11-30T05:33:22.959Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/geopolitiki/faidon-karaiosifidis-opla-kai-technologies-tis-naytikis-kyriarchias-to-naytiko-apo-tis-fdi-sta-drones-podcast"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261130053322-news-faidon-karaiosifidis-opla-kai-technologies-tis-naytikis-kyriarchias-to-naytiko-apo-tis-fdi-sta-drones-podcast",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/faidon-karaiosifidis-opla-kai-technologies-tis-naytikis-kyriarchias-to-naytiko-apo-tis-fdi-sta-drones-podcast",
+      "title": "Φαίδων Καραϊωσηφίδης: Όπλα και τεχνολογίες της ναυτικής κυριαρχίας - Το Ναυτικό από τις Fdi στα Drones! (podcast)",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/analyseis.jpg",
+      "text": "Φαίδων Καραϊωσηφίδης: Όπλα και τεχνολογίες της ναυτικής κυριαρχίας - Το Ναυτικό από τις Fdi στα Drones! (podcast)",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-11-30T05:33:22.959Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/geopolitiki/faidon-karaiosifidis-opla-kai-technologies-tis-naytikis-kyriarchias-to-naytiko-apo-tis-fdi-sta-drones-podcast",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291340296156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291340296156174",
+          "at": "2026-11-30T05:33:39.067Z"
+        }
+      }
     },
     {
       "id": "20261130053144-news-metanasteytiko-epta-nearoi-synelifthisan-os-diakinites-allodapon",
@@ -4578,29 +4585,6 @@
           "id": "202690759587075_122290574480156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290574480156174",
           "at": "2026-11-24T08:16:31.327Z"
-        }
-      }
-    },
-    {
-      "id": "20261123212130-news-karkinos-toy-mastoy-megali-meleti-exetazei-ton-rolo-tis-ai-stin-egkairi-diagnosi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ygeia/karkinos-toy-mastoy-megali-meleti-exetazei-ton-rolo-tis-ai-stin-egkairi-diagnosi",
-      "title": "Καρκίνος του μαστού: Μεγάλη μελέτη εξετάζει τον ρόλο της ΑΙ στην έγκαιρη διάγνωση",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/23-11/pexels-cottonbro-5701007-1024x682.jpg",
-      "text": "Καρκίνος του μαστού: Μεγάλη μελέτη εξετάζει τον ρόλο της ΑΙ στην έγκαιρη διάγνωση",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-23T21:21:30.197Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/ygeia/karkinos-toy-mastoy-megali-meleti-exetazei-ton-rolo-tis-ai-stin-egkairi-diagnosi",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290519832156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290519832156174",
-          "at": "2026-11-23T21:21:46.784Z"
         }
       }
     }
