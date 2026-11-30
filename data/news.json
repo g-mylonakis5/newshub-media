@@ -9,7 +9,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/30-11/scholeio-pexels.jpg",
     "summary": "Κλειστά θα παραμείνουν τα σχολεία σήμερα Δευτέρα (30.11.2026) στην Αττική και στην περιφέρεια, καθώς η κακοκαιρία Άργος συνεχίζει να προκαλεί σοβαρ...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "kriti-nea-afixi-37-metanaston-konta-stin-arvi-exi-syllipseis-gia-diakinisi-se-gaydo-kai-notia-paralia",
@@ -93,7 +93,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/30-11/broche-meto.jpg",
     "summary": "Η Πολιτική Προστασία Περιφέρειας Κρήτης ενημερώνει ότι όλες οι Υπηρεσίες του Μηχανισμού Πολιτικής Προστασίας έχουν τεθεί σε κατάσταση επιφυλακής, σύμφωνα με ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "to-anthropino-dynamiko-os-pollaplasiastis-ethnikis-ischyos",
