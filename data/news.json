@@ -1,5 +1,17 @@
 [
   {
+    "id": "kriti-se-kloio-kakokairias-me-vroches-kataigides-kai-anemoys-eos-10-mpofor-se-etoimotita-to-limenarcheio",
+    "title": "Κρήτη: Σε κλοιό κακοκαιρίας με βροχές, καταιγίδες και ανέμους έως 10 μποφόρ –  Σε ετοιμότητα το Λιμεναρχείο",
+    "url": "https://www.newshub.gr/el/kriti/kriti-se-kloio-kakokairias-me-vroches-kataigides-kai-anemoys-eos-10-mpofor-se-etoimotita-to-limenarcheio",
+    "date": "2026-11-30T07:31:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/koules-kymata-poly-kale-.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/30-11/koules-kymata-poly-kale-.jpg",
+    "summary": "Σε κατάσταση αυξημένης επιφυλακής βρίσκεται η Κρήτη λόγω της κακοκαιρίας «ΑΡΓΟΣ», με ισχυρές βροχές, καταιγίδες και θυελλώδεις ανέμους να πλήττου...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "ekloges-stin-ispania-niki-gia-to-laiko-komma-poy-me-tis-eylogies-tis-akrodexias-etoimazetai-na-kyvernisei",
     "title": "Εκλογές στην Ισπανία: Νίκη για το Λαϊκό Κόμμα που με τις ευλογίες της ακροδεξιάς ετοιμάζεται να κυβερνήσει",
     "url": "https://www.newshub.gr/el/kosmos/ekloges-stin-ispania-niki-gia-to-laiko-komma-poy-me-tis-eylogies-tis-akrodexias-etoimazetai-na-kyvernisei",
@@ -69,7 +81,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/30-11/limeniko.jpg",
     "summary": "Σε εξέλιξη βρίσκεται μεγάλη επιχείρηση απεγκλωβισμού μεταναστών από απόκρημνες ακτές της Γαύδου, με τους ισχυρούς ανέμους και τη βροχή να δυσχεραίνουν σημαντ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "kriti-nea-afixi-37-metanaston-konta-stin-arvi-exi-syllipseis-gia-diakinisi-se-gaydo-kai-notia-paralia",
@@ -7228,18 +7240,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/25-11/komision2.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/25-11/komision2.jpg",
     "summary": "Η Ευρωπαϊκή Ένωση καταρτίζει σχέδια για την συγκέντρωση έως και 50 δισ. ευρώ σε ένα νέο ταμείο, το οποίο θα πραγματοποιεί μακροπρόθεσμες επενδύσεις υψηλού ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "omofono-ochi-toy-perifereiakoy-symvoylioy-kritis-sti-chorothetisi-tis-monadas-stin-agia-triada-zita-anastoli-energeion-kai-exetasi-enallaktikon-akiniton",
-    "title": "Ομόφωνο «όχι» του Περιφερειακού Συμβουλίου Κρήτης στη χωροθέτηση της μονάδας στην Αγία Τριάδα - Ζητά αναστολή ενεργειών και εξέταση εναλλακτικών ακινήτων",
-    "url": "https://www.newshub.gr/el/kriti/omofono-ochi-toy-perifereiakoy-symvoylioy-kritis-sti-chorothetisi-tis-monadas-stin-agia-triada-zita-anastoli-energeion-kai-exetasi-enallaktikon-akiniton",
-    "date": "2026-11-25T08:04:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/25-11/20261124_perifereiako_2.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/25-11/20261124_perifereiako_2.jpg",
-    "summary": "Ομόφωνα αποφάσισε το Περιφερειακό Συμβούλιο Κρήτης να μην αποδεχτεί τη χωροθέτηση και εγκατάσταση της μονάδας αντιμετώπισης εξαρτήσεων του Ε.Ο.Π.Α.Ε. στην πε...",
     "author": null,
     "featured": false
   },
