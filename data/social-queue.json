@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261130163558-news-ierapetra-plimmyrise-o-choros-filoxenias-750-metanaston-dyskoli-nychta-gia-gynaikes-kai-paidia",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/ierapetra-plimmyrise-o-choros-filoxenias-750-metanaston-dyskoli-nychta-gia-gynaikes-kai-paidia",
-      "title": "Ιεράπετρα: Πλημμύρισε ο χώρος φιλοξενίας 750 μεταναστών – Δύσκολη νύχτα για γυναίκες και παιδιά",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/metanastes-kontine-doulemporiko.jpg",
-      "text": "Ιεράπετρα: Πλημμύρισε ο χώρος φιλοξενίας 750 μεταναστών – Δύσκολη νύχτα για γυναίκες και παιδιά",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-11-30T16:35:58.103Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/ierapetra-plimmyrise-o-choros-filoxenias-750-metanaston-dyskoli-nychta-gia-gynaikes-kai-paidia"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261130163558-news-ierapetra-plimmyrise-o-choros-filoxenias-750-metanaston-dyskoli-nychta-gia-gynaikes-kai-paidia",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/ierapetra-plimmyrise-o-choros-filoxenias-750-metanaston-dyskoli-nychta-gia-gynaikes-kai-paidia",
+      "title": "Ιεράπετρα: Πλημμύρισε ο χώρος φιλοξενίας 750 μεταναστών – Δύσκολη νύχτα για γυναίκες και παιδιά",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/metanastes-kontine-doulemporiko.jpg",
+      "text": "Ιεράπετρα: Πλημμύρισε ο χώρος φιλοξενίας 750 μεταναστών – Δύσκολη νύχτα για γυναίκες και παιδιά",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-11-30T16:35:58.103Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/ierapetra-plimmyrise-o-choros-filoxenias-750-metanaston-dyskoli-nychta-gia-gynaikes-kai-paidia",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291397296156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291397296156174",
+          "at": "2026-11-30T16:36:15.514Z"
+        }
+      }
     },
     {
       "id": "20261130161940-news-cyber-monday-i-imera-ton-online-prosforon-poy-na-einai-prosektikoi-oi-katanalotes",
@@ -4578,29 +4585,6 @@
           "id": "202690759587075_122290744976156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290744976156174",
           "at": "2026-11-25T18:01:43.960Z"
-        }
-      }
-    },
-    {
-      "id": "20261125172007-news-deka-stathmoi-gia-tin-egkairi-proeidopoiisi-gia-plimmyres-apo-tin-perifereia-kritis-kai-to-elkethe",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/deka-stathmoi-gia-tin-egkairi-proeidopoiisi-gia-plimmyres-apo-tin-perifereia-kritis-kai-to-elkethe",
-      "title": "Δέκα σταθμοί για την έγκαιρη προειδοποίηση για πλημμύρες από την Περιφέρεια Κρήτης και το ΕΛΚΕΘΕ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/25-11/plemmyres.jpg",
-      "text": "Δέκα σταθμοί για την έγκαιρη προειδοποίηση για πλημμύρες από την Περιφέρεια Κρήτης και το ΕΛΚΕΘΕ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-25T17:20:07.176Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/deka-stathmoi-gia-tin-egkairi-proeidopoiisi-gia-plimmyres-apo-tin-perifereia-kritis-kai-to-elkethe",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290741322156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290741322156174",
-          "at": "2026-11-25T17:20:25.874Z"
         }
       }
     }
