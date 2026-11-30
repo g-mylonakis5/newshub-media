@@ -9,6 +9,18 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/30-11/scholeio-pexels.jpg",
     "summary": "Κλειστά θα παραμείνουν τα σχολεία σήμερα Δευτέρα (30.11.2026) στην Αττική και στην περιφέρεια, καθώς η κακοκαιρία Άργος συνεχίζει να προκαλεί σοβαρ...",
     "author": null,
+    "featured": false
+  },
+  {
+    "id": "gaydos-thriler-me-egklovismenoys-metanastes-se-apokrimnoys-vrachoys-epicheirisi-diasosis-me-tin-emak",
+    "title": "Γαύδος: Θρίλερ με εγκλωβισμένους μετανάστες σε απόκρημνους βράχους – Επιχείρηση διάσωσης με την ΕΜΑΚ",
+    "url": "https://www.newshub.gr/el/kriti/gaydos-thriler-me-egklovismenoys-metanastes-se-apokrimnoys-vrachoys-epicheirisi-diasosis-me-tin-emak",
+    "date": "2026-11-30T06:36:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/limeniko.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/30-11/limeniko.jpg",
+    "summary": "Σε εξέλιξη βρίσκεται μεγάλη επιχείρηση απεγκλωβισμού μεταναστών από απόκρημνες ακτές της Γαύδου, με τους ισχυρούς ανέμους και τη βροχή να δυσχεραίνουν σημαντ...",
+    "author": null,
     "featured": true
   },
   {
@@ -7228,18 +7240,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/25-11/thessaloniki_paidakia_arthrou.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/25-11/thessaloniki_paidakia_arthrou.jpg",
     "summary": "Ενώπιον των δικαστικών αρχών αναμένεται να βρεθούν σήμερα η μητέρα των δύο ανήλικων παιδιών και ο σύντροφός της, οι οποίοι φέρονται να άφησαν τα παιδιά, ηλικ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "elstat-anodos-5-8-ston-tziro-ton-katalymaton-ayxisi-8-1-sto-irakleio-to-g-trimino-ptosi-stin-estiasi",
-    "title": "ΕΛΣΤΑΤ: Άνοδος 5,8% στον τζίρο των καταλυμάτων-Αύξηση 8,1% στο Ηράκλειο το γ΄ τρίμηνο, πτώση στην εστίαση",
-    "url": "https://www.newshub.gr/el/oikonomia/elstat-anodos-5-8-ston-tziro-ton-katalymaton-ayxisi-8-1-sto-irakleio-to-g-trimino-ptosi-stin-estiasi",
-    "date": "2026-11-25T07:25:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/25-11/xenodocheio-domatio-kale.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/25-11/xenodocheio-domatio-kale.jpg",
-    "summary": "Μικτή εικόνα για την πορεία της τουριστικής αγοράς και της εστίασης στην Ελλάδα κατά το γ&rsquo; τρίμηνο του 2026 καταγράφουν τα στοιχεία της Ελληνικής Στατι...",
     "author": null,
     "featured": false
   },
