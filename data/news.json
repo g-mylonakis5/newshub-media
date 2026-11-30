@@ -9,6 +9,18 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/30-11/seismographos.jpg",
     "summary": "Ισχυρή σεισμική δόνηση μεγέθους 7,4 βαθμών της κλίμακας Ρίχτερ σημειώθηκε το απόγευμα της Κυριακής (29/11) στα νησιά Ρατ, στη νοτιοδυτική Αλάσκα, χωρίς ωστόσ...",
     "author": null,
+    "featured": false
+  },
+  {
+    "id": "chania-katerreyse-tmima-pseydorofis-sto-9o-dimotiko-scholeio-dyo-mathites-metaferthikan-sto-nosokomeio-fotografia",
+    "title": "Χανιά: Κατέρρευσε τμήμα ψευδοροφής στο 9ο Δημοτικό Σχολείο – Δύο μαθητές μεταφέρθηκαν στο Νοσοκομείο (φωτογραφία)",
+    "url": "https://www.newshub.gr/el/kriti/chania-katerreyse-tmima-pseydorofis-sto-9o-dimotiko-scholeio-dyo-mathites-metaferthikan-sto-nosokomeio-fotografia",
+    "date": "2026-11-30T09:19:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/nosokomeio-chanion-kale.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/30-11/nosokomeio-chanion-kale.jpg",
+    "summary": "Αναστάτωση προκλήθηκε το πρωί της Δευτέρας 30 Νοεμβρίου στο 9ο Δημοτικό Σχολείο Χανίων, στη Χαλέπα, όταν τμήμα της ψευδοροφής αίθουσας κατέρρευσε, με αποτέλε...",
+    "author": null,
     "featured": true
   },
   {
@@ -7228,18 +7240,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/25-11/gambros-apo-to-parathyro_afisa.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/25-11/gambros-apo-to-parathyro_afisa.jpg",
     "summary": "Ο Καραγκιόζης επιστρέφει στο Μουσείο Μουσικών Οργάνων «Θύραθεν» με την παράσταση «Γαμπρός απ' το παράθυρο», την Κυριακή 29 Νοεμβρ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "o-panathinaikos-anakoinose-ton-kovalefski-sti-thesi-tis-erntem",
-    "title": "Ο Παναθηναϊκός ανακοίνωσε τον Κοβαλέφσκι στη θέση της Ερντέμ",
-    "url": "https://www.newshub.gr/el/athlitika/o-panathinaikos-anakoinose-ton-kovalefski-sti-thesi-tis-erntem",
-    "date": "2026-11-25T09:48:00.000Z",
-    "category": "Αθλητικά",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/25-11/erdem_pao.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/25-11/erdem_pao.jpg",
-    "summary": "Nέα σελίδα γύρισε το τμήμα μπάσκετ γυναικών του Παναθηναϊκού, μετά τη λύση της συνεργασίας με την Σελέν Ερντέμ. Οι «πράσινοι» ανακοίνωσαν πως ο Κ...",
     "author": null,
     "featured": false
   },
