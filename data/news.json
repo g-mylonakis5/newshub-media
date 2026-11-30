@@ -1,5 +1,21 @@
 [
   {
+    "id": "to-anthropino-dynamiko-os-pollaplasiastis-ethnikis-ischyos",
+    "title": "«Το ανθρώπινο δυναμικό ως πολλαπλασιαστής εθνικής ισχύος»",
+    "url": "https://www.newshub.gr/el/apopseis/to-anthropino-dynamiko-os-pollaplasiastis-ethnikis-ischyos",
+    "date": "2026-11-30T05:20:00.000Z",
+    "category": "Απόψεις",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/ph1-skaki-archike.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/30-11/ph1-skaki-archike.jpg",
+    "summary": "Η ισχύς των κρατών αποτιμάται συχνά με βάση το μέγεθος της οικονομίας τους, τον πληθυσμό, τις στρατιωτικές δυνατότητες και τη βιομηχανική τους βάση. Στο περι...",
+    "author": {
+      "name": "Ευτύχιος Δαμηλάκης",
+      "url": "https://www.newshub.gr/el/eytychios-damilakis",
+      "photo": "https://static.newshub.gr/files/2020/arthrografoi/cv-picture.jpg"
+    },
+    "featured": false
+  },
+  {
     "id": "faidon-karaiosifidis-opla-kai-technologies-tis-naytikis-kyriarchias-to-naytiko-apo-tis-fdi-sta-drones-podcast",
     "title": "Φαίδων Καραϊωσηφίδης: Όπλα και τεχνολογίες της ναυτικής κυριαρχίας - Το Ναυτικό από τις Fdi στα Drones! (podcast)",
     "url": "https://www.newshub.gr/el/geopolitiki/faidon-karaiosifidis-opla-kai-technologies-tis-naytikis-kyriarchias-to-naytiko-apo-tis-fdi-sta-drones-podcast",
@@ -7224,18 +7240,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/25-11/agora-erakleio-brady.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/25-11/agora-erakleio-brady.jpg",
     "summary": "Στις 31 Δεκεμβρίου λήγει το πλαφόν 3% στις αυξήσεις των επαγγελματικών ενοικίων και η διαφωνία για το 2027 έχει φτάσει στο υπουργείο Ανάπτυξης. Οι έμποροι κα...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "valenthia-panathinaikos-83-86-adianoito-buzzer-beater-toy-cheiz-nteivis",
-    "title": "Βαλένθια – Παναθηναϊκός 83-86: Αδιανόητο Buzzer-beater του Χέιζ-Ντέιβις",
-    "url": "https://www.newshub.gr/el/athlitika/valenthia-panathinaikos-83-86-adianoito-buzzer-beater-toy-cheiz-nteivis",
-    "date": "2026-11-25T06:14:00.000Z",
-    "category": "Αθλητικά",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/25-11/7179359_235435.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/25-11/7179359_235435.jpg",
-    "summary": "Με ένα ασύλληπτο buzzer-beater τρίποντο του Νάιτζελ Χέιζ-Ντέιβις, ο Παναθηναϊκός πανηγύρισε τεράστια νίκη με 86-83 σε βάρος της Βαλένθια, έπειτα από ένα σπου...",
     "author": null,
     "featured": false
   },
