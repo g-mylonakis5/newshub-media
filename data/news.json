@@ -1,5 +1,17 @@
 [
   {
+    "id": "xana-sta-dikastiria-oi-idioktites-akiniton-gia-perioysies-poy-diekdikei-to-dimosio",
+    "title": "Ξανά στα δικαστήρια οι ιδιοκτήτες ακινήτων για περιουσίες που διεκδικεί το Δημόσιο",
+    "url": "https://www.newshub.gr/el/ellada/xana-sta-dikastiria-oi-idioktites-akiniton-gia-perioysies-poy-diekdikei-to-dimosio",
+    "date": "2026-11-30T12:40:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/dasika-akinita-768x431.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/30-11/dasika-akinita-768x431.jpg",
+    "summary": "Μπορεί ένας ιδιοκτήτης να έχει συμβόλαιο, να εμφανίζεται στο Κτηματολόγιο ως κύριος του οικοπέδου του και παρ&rsquo; όλα αυτά να χρειαστεί να υπερασπιστεί τη...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "tramp-ochi-se-nea-israilina-pligmata-kata-toy-iran-prin-apo-ton-schimatismo-kyvernisis",
     "title": "Τραμπ: \"Όχι\" σε νέα ισραηλινά πλήγματα κατά του Ιράν πριν από τον σχηματισμό κυβέρνησης",
     "url": "https://www.newshub.gr/el/geopolitiki/tramp-ochi-se-nea-israilina-pligmata-kata-toy-iran-prin-apo-ton-schimatismo-kyvernisis",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/30-11/6e103edbe3c34b2799cb4ba9904cf5b3.jpg",
     "summary": "Την αντίθεσή του στο ενδεχόμενο εξαπόλυσης νέων ισραηλινών πληγμάτων κατά του Ιράν, προτού διαμορφωθεί μια σταθερή κυβέρνηση με σαφή πολιτική εντολή, εξέφρασ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "irakleio-paremvasi-sto-ds-gia-toys-aplirotoys-moysikoys-poy-zitoyn-ta-dedoyleymena-toys-ti-lene-gia-depanal-kai-christoygenniatiko-stolismo",
@@ -7228,18 +7240,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/25-11/lepen.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/25-11/lepen.jpg",
     "summary": "Μια υπόθεση πιθανής διαρροής εμπιστευτικών πληροφοριών από το γαλλικό υπουργείο Εσωτερικών προς την ακροδεξιά Εθνική Συσπείρωση της Μαρίν Λεπέν βρίσκεται στο...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "neoi-dasmoi-tramp-se-14-emporikoys-etairoys-ton-ipa-anamesa-toys-kai-i-ee-sto-stochastro-i-kina-me-epipleon-20",
-    "title": "Νέοι δασμοί Τραμπ σε 14 εμπορικούς εταίρους των ΗΠΑ, ανάμεσά τους και η ΕΕ: Στο στόχαστρο η Κίνα με επιπλέον 20%",
-    "url": "https://www.newshub.gr/el/geopolitiki/neoi-dasmoi-tramp-se-14-emporikoys-etairoys-ton-ipa-anamesa-toys-kai-i-ee-sto-stochastro-i-kina-me-epipleon-20",
-    "date": "2026-11-25T14:36:00.000Z",
-    "category": "Γεωπολιτική",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/25-11/tramp_dasmoi_xr.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/25-11/tramp_dasmoi_xr.jpg",
-    "summary": "Νέο γύρο εμπορικών εντάσεων με σημαντικούς εταίρους των Ηνωμένων Πολιτειών ανοίγει η κυβέρνηση του Ντόναλντ Τραμπ, ανακοινώνοντας την Τετάρτη σχέδιο επιβολής...",
     "author": null,
     "featured": false
   },
