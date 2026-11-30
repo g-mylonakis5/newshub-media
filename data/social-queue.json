@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261130195544-news-reyma-ayxiseis-sta-prasina-timologia-ton-dekemvrio-6os-synechomenos-minas-ayxiseon",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/reyma-ayxiseis-sta-prasina-timologia-ton-dekemvrio-6os-synechomenos-minas-ayxiseon",
+      "title": "Ρεύμα: Αυξήσεις στα «πράσινα» τιμολόγια τον Δεκέμβριο-6ος συνεχόμενος μήνας αυξήσεων",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/phphphph.jpg",
+      "text": "Ρεύμα: Αυξήσεις στα «πράσινα» τιμολόγια τον Δεκέμβριο-6ος συνεχόμενος μήνας αυξήσεων",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-30T19:55:44.842Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/reyma-ayxiseis-sta-prasina-timologia-ton-dekemvrio-6os-synechomenos-minas-ayxiseon"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
