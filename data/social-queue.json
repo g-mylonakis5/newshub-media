@@ -1,6 +1,54 @@
 {
   "posts": [
     {
+      "id": "20261130091050-news-saab-paraggelia-450-ekat-eyro-apo-tin-oykrania-gia-systimata-rantar",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/saab-paraggelia-450-ekat-eyro-apo-tin-oykrania-gia-systimata-rantar",
+      "title": "Saab: Παραγγελία 450 εκατ. ευρώ από την Ουκρανία για συστήματα ραντάρ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/nnt.jpg",
+      "text": "Saab: Παραγγελία 450 εκατ. ευρώ από την Ουκρανία για συστήματα ραντάρ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-30T09:10:50.975Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/saab-paraggelia-450-ekat-eyro-apo-tin-oykrania-gia-systimata-rantar"
+    },
+    {
+      "id": "20261130091020-news-oie-simera-i-10i-atypi-psifoforia-gia-ton-neo-geniko-grammatea",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/oie-simera-i-10i-atypi-psifoforia-gia-ton-neo-geniko-grammatea",
+      "title": "ΟΗΕ: Σήμερα η 10η άτυπη ψηφοφορία για τον νέο Γενικό Γραμματέα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/ertt.jpg",
+      "text": "ΟΗΕ: Σήμερα η 10η άτυπη ψηφοφορία για τον νέο Γενικό Γραμματέα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-30T09:10:20.774Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/oie-simera-i-10i-atypi-psifoforia-gia-ton-neo-geniko-grammatea"
+    },
+    {
+      "id": "20261130090953-news-oi-ayxiseis-se-misthoys-kai-syntaxeis-to-2027",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/oi-ayxiseis-se-misthoys-kai-syntaxeis-to-2027",
+      "title": "Οι αυξήσεις σε μισθούς και συντάξεις το 2027",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/euro-epidoma.jpg",
+      "text": "Οι αυξήσεις σε μισθούς και συντάξεις το 2027",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-30T09:09:53.409Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/oi-ayxiseis-se-misthoys-kai-syntaxeis-to-2027"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -15,52 +63,6 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
-    },
-    {
-      "id": "20261130091020-news-oie-simera-i-10i-atypi-psifoforia-gia-ton-neo-geniko-grammatea",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/oie-simera-i-10i-atypi-psifoforia-gia-ton-neo-geniko-grammatea",
-      "title": "ΟΗΕ: Σήμερα η 10η άτυπη ψηφοφορία για τον νέο Γενικό Γραμματέα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/ertt.jpg",
-      "text": "ΟΗΕ: Σήμερα η 10η άτυπη ψηφοφορία για τον νέο Γενικό Γραμματέα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-30T09:10:20.774Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/oie-simera-i-10i-atypi-psifoforia-gia-ton-neo-geniko-grammatea",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291359112156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291359112156174",
-          "at": "2026-11-30T09:10:36.836Z"
-        }
-      }
-    },
-    {
-      "id": "20261130090953-news-oi-ayxiseis-se-misthoys-kai-syntaxeis-to-2027",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/oi-ayxiseis-se-misthoys-kai-syntaxeis-to-2027",
-      "title": "Οι αυξήσεις σε μισθούς και συντάξεις το 2027",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/euro-epidoma.jpg",
-      "text": "Οι αυξήσεις σε μισθούς και συντάξεις το 2027",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-30T09:09:53.409Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/oi-ayxiseis-se-misthoys-kai-syntaxeis-to-2027",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291359130156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291359130156174",
-          "at": "2026-11-30T09:10:39.605Z"
-        }
-      }
     },
     {
       "id": "20261130053735-news-to-anthropino-dynamiko-os-pollaplasiastis-ethnikis-ischyos",
@@ -4585,6 +4587,52 @@
           "id": "202690759587075_122290600670156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290600670156174",
           "at": "2026-11-24T13:17:38.288Z"
+        }
+      }
+    },
+    {
+      "id": "20261124100650-news-bbc-gia-epithesi-sti-rosiki-korveta-sti-livyi-o-polemos-stin-oykrania-exaplonetai-stin-eyropi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/bbc-gia-epithesi-sti-rosiki-korveta-sti-livyi-o-polemos-stin-oykrania-exaplonetai-stin-eyropi",
+      "title": "Bbc για επίθεση στη ρωσική κορβέτα στη Λιβύη: Ο πόλεμος στην Ουκρανία εξαπλώνεται στην Ευρώπη;",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/24-11/2d4680f8707e4843b5dc772443a3155d.jpg",
+      "text": "Bbc για επίθεση στη ρωσική κορβέτα στη Λιβύη: Ο πόλεμος στην Ουκρανία εξαπλώνεται στην Ευρώπη;",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-11-24T10:06:50.968Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/geopolitiki/bbc-gia-epithesi-sti-rosiki-korveta-sti-livyi-o-polemos-stin-oykrania-exaplonetai-stin-eyropi",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122290583996156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122290583996156174",
+          "at": "2026-11-24T10:07:10.936Z"
+        }
+      }
+    },
+    {
+      "id": "20261124084258-news-spania-agalmatidia-10-000-eton-epistrefoyn-apo-ti-dania-stin-iordania",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/istoria-politismos/spania-agalmatidia-10-000-eton-epistrefoyn-apo-ti-dania-stin-iordania",
+      "title": "Σπάνια αγαλματίδια 10.000 ετών επιστρέφουν από τη Δανία στην Ιορδανία",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/23-11/agalmata-768x406.jpg",
+      "text": "Σπάνια αγαλματίδια 10.000 ετών επιστρέφουν από τη Δανία στην Ιορδανία",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-11-24T08:42:58.584Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/istoria-politismos/spania-agalmatidia-10-000-eton-epistrefoyn-apo-ti-dania-stin-iordania",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122290576622156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122290576622156174",
+          "at": "2026-11-24T08:43:24.971Z"
         }
       }
     }
