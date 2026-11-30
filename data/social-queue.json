@@ -1,6 +1,54 @@
 {
   "posts": [
     {
+      "id": "20261130195637-news-ispania-paraitithike-apo-tin-igesia-ton-sosialiston-o-santseth-meta-tin-itta-stis-ekloges",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/ispania-paraitithike-apo-tin-igesia-ton-sosialiston-o-santseth-meta-tin-itta-stis-ekloges",
+      "title": "Ισπανία: Παραιτήθηκε από την ηγεσία των Σοσιαλιστών ο Σάντσεθ μετά την ήττα στις εκλογές",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/2026-11-30t102919z_2134308345_rc2ayoaddia7_rtrmadp_3_spain-election-psoe-scaled-1.jpg",
+      "text": "Ισπανία: Παραιτήθηκε από την ηγεσία των Σοσιαλιστών ο Σάντσεθ μετά την ήττα στις εκλογές",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-30T19:56:37.342Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/ispania-paraitithike-apo-tin-igesia-ton-sosialiston-o-santseth-meta-tin-itta-stis-ekloges"
+    },
+    {
+      "id": "20261130195609-news-xekinisan-oi-pliromes-tis-prokatavolis-toy-tsek-se-agrotes-kai-ktinotrofoys-afora-500-000-dikaioychoys",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/agronews/xekinisan-oi-pliromes-tis-prokatavolis-toy-tsek-se-agrotes-kai-ktinotrofoys-afora-500-000-dikaioychoys",
+      "title": "Ξεκίνησαν οι πληρωμές της προκαταβολής του τσεκ σε αγρότες και κτηνοτρόφους-Αφορά 500.000 δικαιούχους",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/epidote.jpg",
+      "text": "Ξεκίνησαν οι πληρωμές της προκαταβολής του τσεκ σε αγρότες και κτηνοτρόφους-Αφορά 500.000 δικαιούχους",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-30T19:56:09.475Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/agronews/xekinisan-oi-pliromes-tis-prokatavolis-toy-tsek-se-agrotes-kai-ktinotrofoys-afora-500-000-dikaioychoys"
+    },
+    {
+      "id": "20261130195544-news-reyma-ayxiseis-sta-prasina-timologia-ton-dekemvrio-6os-synechomenos-minas-ayxiseon",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/reyma-ayxiseis-sta-prasina-timologia-ton-dekemvrio-6os-synechomenos-minas-ayxiseon",
+      "title": "Ρεύμα: Αυξήσεις στα «πράσινα» τιμολόγια τον Δεκέμβριο-6ος συνεχόμενος μήνας αυξήσεων",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/phphphph.jpg",
+      "text": "Ρεύμα: Αυξήσεις στα «πράσινα» τιμολόγια τον Δεκέμβριο-6ος συνεχόμενος μήνας αυξήσεων",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-30T19:55:44.842Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/reyma-ayxiseis-sta-prasina-timologia-ton-dekemvrio-6os-synechomenos-minas-ayxiseon"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -15,52 +63,6 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
-    },
-    {
-      "id": "20261130195609-news-xekinisan-oi-pliromes-tis-prokatavolis-toy-tsek-se-agrotes-kai-ktinotrofoys-afora-500-000-dikaioychoys",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/agronews/xekinisan-oi-pliromes-tis-prokatavolis-toy-tsek-se-agrotes-kai-ktinotrofoys-afora-500-000-dikaioychoys",
-      "title": "Ξεκίνησαν οι πληρωμές της προκαταβολής του τσεκ σε αγρότες και κτηνοτρόφους-Αφορά 500.000 δικαιούχους",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/epidote.jpg",
-      "text": "Ξεκίνησαν οι πληρωμές της προκαταβολής του τσεκ σε αγρότες και κτηνοτρόφους-Αφορά 500.000 δικαιούχους",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-30T19:56:09.475Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/agronews/xekinisan-oi-pliromes-tis-prokatavolis-toy-tsek-se-agrotes-kai-ktinotrofoys-afora-500-000-dikaioychoys",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291414366156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291414366156174",
-          "at": "2026-11-30T19:56:26.767Z"
-        }
-      }
-    },
-    {
-      "id": "20261130195544-news-reyma-ayxiseis-sta-prasina-timologia-ton-dekemvrio-6os-synechomenos-minas-ayxiseon",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/reyma-ayxiseis-sta-prasina-timologia-ton-dekemvrio-6os-synechomenos-minas-ayxiseon",
-      "title": "Ρεύμα: Αυξήσεις στα «πράσινα» τιμολόγια τον Δεκέμβριο-6ος συνεχόμενος μήνας αυξήσεων",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/phphphph.jpg",
-      "text": "Ρεύμα: Αυξήσεις στα «πράσινα» τιμολόγια τον Δεκέμβριο-6ος συνεχόμενος μήνας αυξήσεων",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-30T19:55:44.842Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/reyma-ayxiseis-sta-prasina-timologia-ton-dekemvrio-6os-synechomenos-minas-ayxiseon",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291414384156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291414384156174",
-          "at": "2026-11-30T19:56:30.012Z"
-        }
-      }
     },
     {
       "id": "20261130190728-news-kaysima-epesan-oi-times-sto-litro-se-venzini-petrelaio-anamenetai-i-apofasi-gia-synechisi-ton-epidotiseon",
@@ -4585,6 +4587,52 @@
           "id": "202690759587075_122290749884156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290749884156174",
           "at": "2026-11-25T18:44:23.548Z"
+        }
+      }
+    },
+    {
+      "id": "20261125183753-news-eikosi-nea-kentra-imeras-gia-atoma-me-anoia-kai-altschaimer-se-oli-ti-chora-ena-stin-kriti",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/eikosi-nea-kentra-imeras-gia-atoma-me-anoia-kai-altschaimer-se-oli-ti-chora-ena-stin-kriti",
+      "title": "Είκοσι νέα Κέντρα Ημέρας για άτομα με άνοια και Αλτσχάιμερ σε όλη τη χώρα – Ένα στην Κρήτη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/25-11/hlikiomenos.jpg",
+      "text": "Είκοσι νέα Κέντρα Ημέρας για άτομα με άνοια και Αλτσχάιμερ σε όλη τη χώρα – Ένα στην Κρήτη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-11-25T18:37:53.499Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/eikosi-nea-kentra-imeras-gia-atoma-me-anoia-kai-altschaimer-se-oli-ti-chora-ena-stin-kriti",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122290748750156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122290748750156174",
+          "at": "2026-11-25T18:38:09.119Z"
+        }
+      }
+    },
+    {
+      "id": "20261125182441-news-i-kentro-dexia-simera",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/apopseis/i-kentro-dexia-simera",
+      "title": "Η Κεντρο-Δεξιά σήμερα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/24-11/d3lrko7cccjpqf4f4stt_3.jpg",
+      "text": "Η Κεντρο-Δεξιά σήμερα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-11-25T18:24:41.834Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/apopseis/i-kentro-dexia-simera",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122290747268156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122290747268156174",
+          "at": "2026-11-25T18:24:57.945Z"
         }
       }
     }
