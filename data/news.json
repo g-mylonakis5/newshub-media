@@ -1,5 +1,17 @@
 [
   {
+    "id": "se-exelixi-i-metafora-metanaston-stin-domi-stoys-athanatoys-synodeia-ischyron-astynomikon-dynameon",
+    "title": "Σε εξέλιξη η μεταφορά μεταναστών στην Δομή στους Αθανάτους, συνοδεία ισχυρών αστυνομικών δυνάμεων",
+    "url": "https://www.newshub.gr/el/kriti/se-exelixi-i-metafora-metanaston-stin-domi-stoys-athanatoys-synodeia-ischyron-astynomikon-dynameon",
+    "date": "2026-11-30T19:29:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/dome-athanaton.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/30-11/dome-athanaton.jpg",
+    "summary": "Κάτω από δρακόντεια μέτρα ασφαλείας και παρουσία ισχυρής αστυνομικής δύναμης, ξεκίνησε το βράδυ της Δευτέρας η σταδιακή μετακίνηση μεταναστών από τον χώρο το...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "oykrania-pano-apo-38-000-paidia-echoyn-metaferthei-me-tin-via-sti-rosia-kai-tin-krimaia",
     "title": "Ουκρανία: Πάνω από 38.000 παιδιά έχουν μεταφερθεί με την βία στη Ρωσία και την Κριμαία",
     "url": "https://www.newshub.gr/el/kosmos/oykrania-pano-apo-38-000-paidia-echoyn-metaferthei-me-tin-via-sti-rosia-kai-tin-krimaia",
@@ -117,7 +129,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/30-11/aaaaa.jpg",
     "summary": "Στο κλειστό γήπεδο στα «Δύο Αοράκια», έχει μεταφερθεί το βάρος της φιλοξενίας των μεταναστών που έχουν περισυλλεγεί τα τελευταία 24ωρα στο νησί, ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "neyrokopi-profylakisteos-o-kath-omologian-dolofonos-toy-24chronoy-voylgaroy-ti-ypostirixe-stin-apologia-toy",
