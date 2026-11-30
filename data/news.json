@@ -1,5 +1,17 @@
 [
   {
+    "id": "cyber-monday-i-imera-ton-online-prosforon-poy-na-einai-prosektikoi-oi-katanalotes",
+    "title": "Cyber Monday: Η ημέρα των Online προσφορών – Που να είναι προσεκτικοί οι καταναλωτές",
+    "url": "https://www.newshub.gr/el/oikonomia/cyber-monday-i-imera-ton-online-prosforon-poy-na-einai-prosektikoi-oi-katanalotes",
+    "date": "2026-11-30T09:17:00.000Z",
+    "category": "Οικονομία",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/cyber-momday-pexels-.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/30-11/cyber-momday-pexels-.jpg",
+    "summary": "Σήμερα, Δευτέρα 30 Νοεμβρίου, πραγματοποιείται η Cyber Monday, η ημέρα που είναι αφιερωμένη στις αγορές μέσω διαδικτύου. Πολλά ηλεκτρονικά καταστήματα προβάλ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "irakleio-sto-pleyro-tis-syllogikotitas-save-papoura-o-perivallontikos-syllogos-agias-triadas",
     "title": "Ηράκλειο: Στο πλευρό της συλλογικότητας Save Papoura ο Περιβαλλοντικός Σύλλογος Αγίας Τριάδας",
     "url": "https://www.newshub.gr/el/kriti/irakleio-sto-pleyro-tis-syllogikotitas-save-papoura-o-perivallontikos-syllogos-agias-triadas",
@@ -117,7 +129,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/30-11/dyo-aorakia-metanastes.jpg",
     "summary": "Την απουσία προηγούμενης ενημέρωσης για την απόφαση προσωρινής φιλοξενίας μεταναστών στο Κλειστό Γυμναστήριο στα Δύο Αοράκια επισημαίνει ο πρόεδρος της Δημοτ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "kairos-chionia-se-polles-perioches-tis-voreias-elladas-6-sto-seli-imathias",
@@ -7228,18 +7240,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/25-11/nnnnnn.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/25-11/nnnnnn.jpg",
     "summary": "Ένα απρόοπτο περιστατικό σημειώθηκε κατά τη διάρκεια της απεργιακής συγκέντρωσης στην πλατεία Ελευθερίας .\r\n\r\nΟ Ανδρέας Κριαράς, πρώην πρόεδρος Συνταξιούχων ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "volos-diamartyria-agroton-petaxan-proionta-exo-apo-tin-apokentromeni-dioikisi",
-    "title": "Βόλος: Διαμαρτυρία αγροτών – Πέταξαν προϊόντα έξω από την Αποκεντρωμένη Διοίκηση",
-    "url": "https://www.newshub.gr/el/ellada/volos-diamartyria-agroton-petaxan-proionta-exo-apo-tin-apokentromeni-dioikisi",
-    "date": "2026-11-25T09:38:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/25-11/agrotes5-1024x578.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/25-11/agrotes5-1024x578.jpg",
-    "summary": "Αφήνοντας αγροτικά προϊόντα έξω από την Αποκεντρωμένη Διοίκηση Θεσσαλίας και Στερεάς Ελλάδας, παραγωγοί από τη Μαγνησία διαμαρτυρήθηκαν για μία ακόμη φορά το...",
     "author": null,
     "featured": false
   },
