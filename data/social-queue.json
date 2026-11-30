@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261130103926-news-tempi-me-tin-exetasi-pente-martyron-synechizetai-simera-i-diki-gia-to-sidirodromiko-dystychima",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/tempi-me-tin-exetasi-pente-martyron-synechizetai-simera-i-diki-gia-to-sidirodromiko-dystychima",
+      "title": "Τέμπη: Με την εξέταση πέντε μαρτύρων συνεχίζεται σήμερα η δίκη για το σιδηροδρομικό δυστύχημα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/tempe-ape.jpg",
+      "text": "Τέμπη: Με την εξέταση πέντε μαρτύρων συνεχίζεται σήμερα η δίκη για το σιδηροδρομικό δυστύχημα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-11-30T10:39:26.601Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/tempi-me-tin-exetasi-pente-martyron-synechizetai-simera-i-diki-gia-to-sidirodromiko-dystychima"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
