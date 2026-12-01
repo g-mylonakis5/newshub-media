@@ -9,7 +9,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/1-12/exoikonomo.jpg",
     "summary": "&lsquo;Εως τις 31 Μαρτίου 2027 παρατείνεται η προθεσμία για την ολοκλήρωση των εγκεκριμένων παρεμβάσεων ενεργειακής αναβάθμισης κατοικιών και επιχειρήσεων γι...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "chania-gia-tin-kathysterisi-stin-kataskeyi-limnodexamenis-eloys-zita-apantiseis-i-laiki-syspeirosi",
@@ -177,7 +177,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/1-12/peripoliko-tzip.jpg",
     "summary": "Άσχημες εικόνες εκτυλίχθηκαν μπροστά στα μάτια δυο ανήλικων παιδιών σε περιοχή του δήμου Αρχανών Αστερουσίων, όταν μια μητέρα απείλησε με μαχαίρι τον σύζυγό ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "exodikastikos-michanismos-meiomenes-doseis-apo-simera-gia-17-000-ofeiletes",
