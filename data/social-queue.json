@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261201150154-news-eyropi-kleinoyn-to-ena-meta-to-allo-ta-synora-me-ti-rosia",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/eyropi-kleinoyn-to-ena-meta-to-allo-ta-synora-me-ti-rosia",
+      "title": "Ευρώπη: Κλείνουν το ένα μετά το άλλο τα σύνορα με τη Ρωσία",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/cheimerina-synora-ston-narba.jpg",
+      "text": "Ευρώπη: Κλείνουν το ένα μετά το άλλο τα σύνορα με τη Ρωσία",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-01T15:01:54.933Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/eyropi-kleinoyn-to-ena-meta-to-allo-ta-synora-me-ti-rosia"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
