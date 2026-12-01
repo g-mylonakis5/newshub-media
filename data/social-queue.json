@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261201163617-news-teli-kykloforias-2027-antistrofi-metrisi-gia-tin-pliromi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/teli-kykloforias-2027-antistrofi-metrisi-gia-tin-pliromi",
+      "title": "Τέλη κυκλοφορίας 2027: Αντίστροφη μέτρηση για την πληρωμή",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/autokineta2.jpg",
+      "text": "Τέλη κυκλοφορίας 2027: Αντίστροφη μέτρηση για την πληρωμή",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-01T16:36:17.099Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/teli-kykloforias-2027-antistrofi-metrisi-gia-tin-pliromi"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
