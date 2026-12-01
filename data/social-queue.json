@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261201150154-news-eyropi-kleinoyn-to-ena-meta-to-allo-ta-synora-me-ti-rosia",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/eyropi-kleinoyn-to-ena-meta-to-allo-ta-synora-me-ti-rosia",
-      "title": "Ευρώπη: Κλείνουν το ένα μετά το άλλο τα σύνορα με τη Ρωσία",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/cheimerina-synora-ston-narba.jpg",
-      "text": "Ευρώπη: Κλείνουν το ένα μετά το άλλο τα σύνορα με τη Ρωσία",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-01T15:01:54.933Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/eyropi-kleinoyn-to-ena-meta-to-allo-ta-synora-me-ti-rosia"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261201150154-news-eyropi-kleinoyn-to-ena-meta-to-allo-ta-synora-me-ti-rosia",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/eyropi-kleinoyn-to-ena-meta-to-allo-ta-synora-me-ti-rosia",
+      "title": "Ευρώπη: Κλείνουν το ένα μετά το άλλο τα σύνορα με τη Ρωσία",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/cheimerina-synora-ston-narba.jpg",
+      "text": "Ευρώπη: Κλείνουν το ένα μετά το άλλο τα σύνορα με τη Ρωσία",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-01T15:01:54.933Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/eyropi-kleinoyn-to-ena-meta-to-allo-ta-synora-me-ti-rosia",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291514698156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291514698156174",
+          "at": "2026-12-01T15:02:11.679Z"
+        }
+      }
     },
     {
       "id": "20261201150045-news-adilota-tetragonika-stoys-dimoys-nea-rythmisi-gia-diorthoseis-choris-prostima",
@@ -4578,29 +4585,6 @@
           "id": "202690759587075_122290806686156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290806686156174",
           "at": "2026-11-26T05:26:28.356Z"
-        }
-      }
-    },
-    {
-      "id": "20261126052342-news-wsj-aporriti-enimerosi-toy-kogkresoy-gia-tin-eromeni-toy-choyangk-kai-ta-senaria-kataskopeias",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/wsj-aporriti-enimerosi-toy-kogkresoy-gia-tin-eromeni-toy-choyangk-kai-ta-senaria-kataskopeias",
-      "title": "Wsj: Απόρρητη ενημέρωση του Κογκρέσου για την ερωμένη του Χουάνγκ και τα σενάρια κατασκοπείας",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/25-11/jensen-huang-alice-huang-2-768x449-1.jpg",
-      "text": "Wsj: Απόρρητη ενημέρωση του Κογκρέσου για την ερωμένη του Χουάνγκ και τα σενάρια κατασκοπείας",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-26T05:23:42.975Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/wsj-aporriti-enimerosi-toy-kogkresoy-gia-tin-eromeni-toy-choyangk-kai-ta-senaria-kataskopeias",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290806500156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290806500156174",
-          "at": "2026-11-26T05:23:58.564Z"
         }
       }
     }
