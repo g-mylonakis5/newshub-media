@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261201161819-news-travel-tuesday-simera-i-black-friday-ton-aeroporikon-eisitirion",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/travel-tuesday-simera-i-black-friday-ton-aeroporikon-eisitirion",
-      "title": "Travel Tuesday: Σήμερα η Black Friday των αεροπορικών εισιτηρίων",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/tourismos.jpg",
-      "text": "Travel Tuesday: Σήμερα η Black Friday των αεροπορικών εισιτηρίων",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-01T16:18:19.451Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/travel-tuesday-simera-i-black-friday-ton-aeroporikon-eisitirion"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261201161819-news-travel-tuesday-simera-i-black-friday-ton-aeroporikon-eisitirion",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/travel-tuesday-simera-i-black-friday-ton-aeroporikon-eisitirion",
+      "title": "Travel Tuesday: Σήμερα η Black Friday των αεροπορικών εισιτηρίων",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/tourismos.jpg",
+      "text": "Travel Tuesday: Σήμερα η Black Friday των αεροπορικών εισιτηρίων",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-01T16:18:19.451Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/travel-tuesday-simera-i-black-friday-ton-aeroporikon-eisitirion",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291520866156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291520866156174",
+          "at": "2026-12-01T16:18:37.631Z"
+        }
+      }
     },
     {
       "id": "20261201161719-news-epikefalis-ethnikis-archis-kyvernoasfaleias-gnosti-omada-kinezon-chaker-piso-apo-tin-epithesi-sto-ypoyrgeio-exoterikon",
@@ -4578,29 +4585,6 @@
           "id": "202690759587075_122290813322156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290813322156174",
           "at": "2026-11-26T06:35:03.235Z"
-        }
-      }
-    },
-    {
-      "id": "20261126053410-news-i-liverpoyl-proetoimazetai-gia-to-antio-toy-tsimika-eno-kalovlepei-goyentel",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/athlitika/i-liverpoyl-proetoimazetai-gia-to-antio-toy-tsimika-eno-kalovlepei-goyentel",
-      "title": "Η Λίβερπουλ προετοιμάζεται για το «αντίο» του Τσιμίκα ενώ καλοβλέπει Γουέντελ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/25-11/tsim.jpg",
-      "text": "Η Λίβερπουλ προετοιμάζεται για το «αντίο» του Τσιμίκα ενώ καλοβλέπει Γουέντελ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-26T05:34:10.307Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/athlitika/i-liverpoyl-proetoimazetai-gia-to-antio-toy-tsimika-eno-kalovlepei-goyentel",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290807532156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290807532156174",
-          "at": "2026-11-26T05:34:26.353Z"
         }
       }
     }
