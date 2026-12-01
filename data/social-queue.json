@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261201204102-news-mark-royte-i-oykrania-na-lamvanei-ypopsi-tin-asfaleia-se-mesogeio-kai-valtiki",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/mark-royte-i-oykrania-na-lamvanei-ypopsi-tin-asfaleia-se-mesogeio-kai-valtiki",
-      "title": "Μαρκ Ρούτε: «Η Ουκρανία να λαμβάνει υπόψη την ασφάλεια σε Μεσόγειο και Βαλτική»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/rutte-nato-3.jpg",
-      "text": "Μαρκ Ρούτε: «Η Ουκρανία να λαμβάνει υπόψη την ασφάλεια σε Μεσόγειο και Βαλτική»",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-01T20:41:02.282Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/mark-royte-i-oykrania-na-lamvanei-ypopsi-tin-asfaleia-se-mesogeio-kai-valtiki"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261201204102-news-mark-royte-i-oykrania-na-lamvanei-ypopsi-tin-asfaleia-se-mesogeio-kai-valtiki",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/mark-royte-i-oykrania-na-lamvanei-ypopsi-tin-asfaleia-se-mesogeio-kai-valtiki",
+      "title": "Μαρκ Ρούτε: «Η Ουκρανία να λαμβάνει υπόψη την ασφάλεια σε Μεσόγειο και Βαλτική»",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/rutte-nato-3.jpg",
+      "text": "Μαρκ Ρούτε: «Η Ουκρανία να λαμβάνει υπόψη την ασφάλεια σε Μεσόγειο και Βαλτική»",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-01T20:41:02.282Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/mark-royte-i-oykrania-na-lamvanei-ypopsi-tin-asfaleia-se-mesogeio-kai-valtiki",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291544860156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291544860156174",
+          "at": "2026-12-01T20:41:29.870Z"
+        }
+      }
     },
     {
       "id": "20261201203050-news-gallia-rekor-yperplithysmoy-stis-fylakes-me-91-151kratoymenoys-koimoyntai-sto-patoma",
@@ -4579,28 +4586,6 @@
           "id": "202690759587075_122290820300156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290820300156174",
           "at": "2026-11-26T07:54:53.426Z"
-        }
-      }
-    },
-    {
-      "id": "20261126074433-news-emma-dobigny-i-moysa-tis-monmartris-poy-kryvotan-kato-apo-enan-degas",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/apopseis/emma-dobigny-i-moysa-tis-monmartris-poy-kryvotan-kato-apo-enan-degas",
-      "title": "Emma Dobigny: Η μούσα της Μονμάρτρης που «κρυβόταν» κάτω από έναν Degas",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/26-11/anonymo-schedio-15.jpg",
-      "text": "Emma Dobigny: Η μούσα της Μονμάρτρης που «κρυβόταν» κάτω από έναν Degas",
-      "targets": [
-        "facebook"
-      ],
-      "status": "done",
-      "at": "2026-11-26T07:44:33.593Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/apopseis/emma-dobigny-i-moysa-tis-monmartris-poy-kryvotan-kato-apo-enan-degas",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290818776156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290818776156174",
-          "at": "2026-11-26T07:44:47.812Z"
         }
       }
     }
