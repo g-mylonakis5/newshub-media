@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261201114650-news-nosos-altschaimer-neo-chapi-epivradynei-tin-exelixi-tis-nosoy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ygeia/nosos-altschaimer-neo-chapi-epivradynei-tin-exelixi-tis-nosoy",
+      "title": "Νόσος Αλτσχάιμερ: Νέο χάπι επιβραδύνει την εξέλιξη της νόσου",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/altschaimer3.jpg",
+      "text": "Νόσος Αλτσχάιμερ: Νέο χάπι επιβραδύνει την εξέλιξη της νόσου",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-01T11:46:50.846Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ygeia/nosos-altschaimer-neo-chapi-epivradynei-tin-exelixi-tis-nosoy"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
