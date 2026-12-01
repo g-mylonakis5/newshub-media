@@ -1,5 +1,17 @@
 [
   {
+    "id": "alexis-kalokairinos-istoriki-lysi-gia-ta-klirotemachia-tis-n-alikarnassoy-anoigei-o-dromos-gia-taktopoiisi",
+    "title": "Αλέξης Καλοκαιρινός: Ιστορική λύση για τα κληροτεμάχια της Ν. Αλικαρνασσού-Ανοίγει ο δρόμος για τακτοποίηση",
+    "url": "https://www.newshub.gr/el/kriti/alexis-kalokairinos-istoriki-lysi-gia-ta-klirotemachia-tis-n-alikarnassoy-anoigei-o-dromos-gia-taktopoiisi",
+    "date": "2026-12-01T11:10:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/nea-alikarnassos.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/1-12/nea-alikarnassos.jpg",
+    "summary": "Για την ιστορική λύση που δρομολογήθηκε έπειτα από επίπονη και μεθοδική δουλειά για ένα χρόνιο πρόβλημα, την ιδιοκτησιακή και πολεοδομική τακτοποίη...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "stena-toy-ormoyz-epithesi-me-drone-se-dexamenoploio-toy-giorgoy-prokopioy",
     "title": "Στενά του Ορμούζ: Επίθεση με Drone σε δεξαμενόπλοιο του Γιώργου Προκοπίου",
     "url": "https://www.newshub.gr/el/geopolitiki/stena-toy-ormoyz-epithesi-me-drone-se-dexamenoploio-toy-giorgoy-prokopioy",
@@ -153,7 +165,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/1-12/dome-skouloude.jpg",
     "summary": "Κανονικά λειτουργεί πλέον η δομή κράτησης μεταναστών στο Ηράκλειο Κρήτης, με τον υπουργό Μετανάστευσης και Ασύλου, Θάνο Πλεύρη, να υπογραμμίζει ότι είναι προ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "festival-kinimatografoy-chanion-ta-paidia-miloyn-gia-tin-anapiria-mia-xechoristi-enotita-tainion",
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/26-11/eikonikes-apodeixeis-mkt.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/26-11/eikonikes-apodeixeis-mkt.jpg",
     "summary": "Στη δέσμευση των περιουσιακών στοιχείων 33 φυσικών προσώπων και 25 εταιρειών που περιλαμβάνονται στη δικογραφία για τη μεγάλη απάτη με τις εικονικές αποδείξε...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "ston-areio-pago-prosefyge-i-olga-kefalogianni-gia-to-zitima-tis-synepimeleias-ton-paidion-tis-me-ton-minoa-matsa",
-    "title": "Στον Άρειο Πάγο προσέφυγε η Όλγα Κεφαλογιάννη για το ζήτημα της συνεπιμέλειας των παιδιών της με τον Μίνωα Μάτσα",
-    "url": "https://www.newshub.gr/el/ta-en-oiko/ston-areio-pago-prosefyge-i-olga-kefalogianni-gia-to-zitima-tis-synepimeleias-ton-paidion-tis-me-ton-minoa-matsa",
-    "date": "2026-11-26T15:11:00.000Z",
-    "category": "Τα εν οίκω",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/26-11/kefalogianni_matsas.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/26-11/kefalogianni_matsas.jpg",
-    "summary": "Στον Άρειο Πάγο μεταφέρεται η διαμάχη της υπουργού Τουρισμού Όλγας Κεφαλογιάννη με τον πρώην σύζυγό της, γνωστό μουσικοσυνθέτη Μίνωα Μάτσα, αναφορικά με τη...",
     "author": null,
     "featured": false
   },
