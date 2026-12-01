@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261201220649-news-eyropaiki-epitropi-prasino-fos-gia-tin-pliri-entaxi-tis-kyproy-sti-zoni-sengken",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/eyropaiki-epitropi-prasino-fos-gia-tin-pliri-entaxi-tis-kyproy-sti-zoni-sengken",
-      "title": "Ευρωπαϊκή Επιτροπή: «Πράσινο φως» για την πλήρη ένταξη της Κύπρου στη ζώνη Σένγκεν",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/4cypruseu.jpg",
-      "text": "Ευρωπαϊκή Επιτροπή: «Πράσινο φως» για την πλήρη ένταξη της Κύπρου στη ζώνη Σένγκεν",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-01T22:06:49.061Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/eyropaiki-epitropi-prasino-fos-gia-tin-pliri-entaxi-tis-kyproy-sti-zoni-sengken"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261201220649-news-eyropaiki-epitropi-prasino-fos-gia-tin-pliri-entaxi-tis-kyproy-sti-zoni-sengken",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/eyropaiki-epitropi-prasino-fos-gia-tin-pliri-entaxi-tis-kyproy-sti-zoni-sengken",
+      "title": "Ευρωπαϊκή Επιτροπή: «Πράσινο φως» για την πλήρη ένταξη της Κύπρου στη ζώνη Σένγκεν",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/4cypruseu.jpg",
+      "text": "Ευρωπαϊκή Επιτροπή: «Πράσινο φως» για την πλήρη ένταξη της Κύπρου στη ζώνη Σένγκεν",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-01T22:06:49.061Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/eyropaiki-epitropi-prasino-fos-gia-tin-pliri-entaxi-tis-kyproy-sti-zoni-sengken",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291550182156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291550182156174",
+          "at": "2026-12-01T22:07:05.437Z"
+        }
+      }
     },
     {
       "id": "20261201204102-news-mark-royte-i-oykrania-na-lamvanei-ypopsi-tin-asfaleia-se-mesogeio-kai-valtiki",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122290822334156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290822334156174",
           "at": "2026-11-26T08:19:22.390Z"
-        }
-      }
-    },
-    {
-      "id": "20261126075431-news-kykloma-eikonikon-apodeixeon-se-enstoloys-mechri-kai-stin-italia-eikonikes-diamones-kai-ta-173-spitia-fantasmata",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/kykloma-eikonikon-apodeixeon-se-enstoloys-mechri-kai-stin-italia-eikonikes-diamones-kai-ta-173-spitia-fantasmata",
-      "title": "Κύκλωμα εικονικών αποδείξεων σε ένστολους: Μέχρι και στην Ιταλία εικονικές διαμονές και τα 173 σπίτια «φαντάσματα»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/26-11/kykloma-apodeixeis.jpg",
-      "text": "Κύκλωμα εικονικών αποδείξεων σε ένστολους: Μέχρι και στην Ιταλία εικονικές διαμονές και τα 173 σπίτια «φαντάσματα»",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-26T07:54:31.409Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/kykloma-eikonikon-apodeixeon-se-enstoloys-mechri-kai-stin-italia-eikonikes-diamones-kai-ta-173-spitia-fantasmata",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290820300156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290820300156174",
-          "at": "2026-11-26T07:54:53.426Z"
         }
       }
     }
