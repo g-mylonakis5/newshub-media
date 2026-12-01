@@ -9,7 +9,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/1-12/maketa-netanyahu-eisenkot.jpg",
     "summary": "Πιέσεις και στον Γκάντι Άιζενκοτ για την εξαπόλυση στρατιωτικής επίθεσης κατά του Ιράν εντός της εβδομάδας φέρεται να άσκησε ο Μπενιαμίν Νετανιάχου κατά τη σ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "elstat-sto-7-7-i-anergia-ton-oktovrio",
@@ -181,7 +181,7 @@
       "url": "https://www.newshub.gr/el/eleni-vasilaki",
       "photo": "https://static.newshub.gr/files/2020/arthrografoi/basilake.jpg"
     },
-    "featured": false
+    "featured": true
   },
   {
     "id": "stis-ekdiloseis-gia-tin-113i-epeteio-tis-enosis-tis-kritis-me-tin-ellada-o-perifereiarchis-kritis-foto-kai-vinteo",
