@@ -1,5 +1,17 @@
 [
   {
+    "id": "domi-metanaston-sto-irakleio-anavoli-enos-mina-stin-exetasi-tis-prosfygis-toy-ypoyrgeioy-sto-sypotha",
+    "title": "Δομή μεταναστών στο Ηράκλειο: Αναβολή ενός μήνα στην εξέταση της προσφυγής του Υπουργείου στο ΣΥΠΟΘΑ",
+    "url": "https://www.newshub.gr/el/kriti/domi-metanaston-sto-irakleio-anavoli-enos-mina-stin-exetasi-tis-prosfygis-toy-ypoyrgeioy-sto-sypotha",
+    "date": "2026-12-01T15:10:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/dome-athanaton-nnbt.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/1-12/dome-athanaton-nnbt.jpg",
+    "summary": "Για έναν ακόμη μήνα παραμένει σε εκκρεμότητα η εξέταση από το Β΄ ΣΥ.ΠΟ.Θ.Α. Ηρακλείου της προσφυγής του Υπουργού Μετανάστευσης και Ασύλου, Θάνου Πλεύρη, κατά...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "mesologgi-18chroni-amea-kakopoioyntan-sexoyalika-apo-ta-aderfia-tis",
     "title": "Μεσολόγγι: 18χρονη ΑμΕΑ κακοποιούνταν σεξουαλικά από τα αδέρφια της",
     "url": "https://www.newshub.gr/el/ellada/mesologgi-18chroni-amea-kakopoioyntan-sexoyalika-apo-ta-aderfia-tis",
@@ -129,7 +141,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/1-12/metaaa.jpg",
     "summary": "Τις πιο δύσκολες ώρες από την έναρξη του μεταναστευτικού ζητήματος στο νησί βιώνει η Κρήτη. 3.300 μετανάστες έφτασαν στο νησί εν μέσω κάκιστων καιρικών συνθη...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "eurostat-frenare-sto-4-5-o-plithorismos-to-noemvrio-sto-3-7-stin-eyrozoni",
@@ -7228,18 +7240,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/26-11/af.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/26-11/af.jpg",
     "summary": "Παρουσιάζεται το βιβλίο του Κώστα Μελά «Μετά τη «μετά &ndash; εποχή» τι;» την Δευτέρα 30 Νοεμβρίου, στις 6:30 το απόγευμα, στην ΕΣΗΕΑ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "agrotikes-enischyseis-ti-deytera-i-proti-pliromi-meso-tis-neas-platformas-ti-allazei-apo-to-2027",
-    "title": "Αγροτικές ενισχύσεις: Τη Δευτέρα η πρώτη πληρωμή μέσω της νέας πλατφόρμας -Τι αλλάζει από το 2027",
-    "url": "https://www.newshub.gr/el/oikonomia/agrotikes-enischyseis-ti-deytera-i-proti-pliromi-meso-tis-neas-platformas-ti-allazei-apo-to-2027",
-    "date": "2026-11-26T19:51:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/26-11/agrotis-xorafi-trakter1.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/26-11/agrotis-xorafi-trakter1.jpg",
-    "summary": "Την ερχόμενη Δευτέρα θα πραγματοποιηθεί η πρώτη πληρωμή αγροτικών ενισχύσεων μέσω της νέας πλατφόρμας, μετά τη μεταφορά του ΟΠΕΚΕΠΕ στην Ανεξάρτητη Αρχή Δημο...",
     "author": null,
     "featured": false
   },
