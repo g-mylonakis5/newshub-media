@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261201174935-news-kontra-kefalogianni-doyka-gia-ta-spitakia-anakyklosis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/kontra-kefalogianni-doyka-gia-ta-spitakia-anakyklosis",
-      "title": "Κόντρα Κεφαλογιάννη-Δούκα για  τα “Σπιτάκια Ανακύκλωσης”",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/ddd.jpg",
-      "text": "Κόντρα Κεφαλογιάννη-Δούκα για  τα “Σπιτάκια Ανακύκλωσης”",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-01T17:49:35.166Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/kontra-kefalogianni-doyka-gia-ta-spitakia-anakyklosis"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261201174935-news-kontra-kefalogianni-doyka-gia-ta-spitakia-anakyklosis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/kontra-kefalogianni-doyka-gia-ta-spitakia-anakyklosis",
+      "title": "Κόντρα Κεφαλογιάννη-Δούκα για  τα “Σπιτάκια Ανακύκλωσης”",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/ddd.jpg",
+      "text": "Κόντρα Κεφαλογιάννη-Δούκα για  τα “Σπιτάκια Ανακύκλωσης”",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-01T17:49:35.166Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/kontra-kefalogianni-doyka-gia-ta-spitakia-anakyklosis",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291528696156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291528696156174",
+          "at": "2026-12-01T17:49:58.264Z"
+        }
+      }
     },
     {
       "id": "20261201163617-news-teli-kykloforias-2027-antistrofi-metrisi-gia-tin-pliromi",
@@ -4578,29 +4585,6 @@
           "id": "202690759587075_122290815272156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290815272156174",
           "at": "2026-11-26T06:54:53.058Z"
-        }
-      }
-    },
-    {
-      "id": "20261126063537-news-aplirotoi-dekades-ergazomenoi-sta-spitakia-anakyklosis-stin-kriti-kai-se-oli-tin-ellada",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/aplirotoi-dekades-ergazomenoi-sta-spitakia-anakyklosis-stin-kriti-kai-se-oli-tin-ellada",
-      "title": "Απλήρωτοι δεκάδες εργαζόμενοι στα «σπιτάκια ανακύκλωσης» στην Κρήτη και σε όλη την Ελλάδα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/25-11/spitakia-anakykloses.jpg",
-      "text": "Απλήρωτοι δεκάδες εργαζόμενοι στα «σπιτάκια ανακύκλωσης» στην Κρήτη και σε όλη την Ελλάδα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-26T06:35:37.943Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/aplirotoi-dekades-ergazomenoi-sta-spitakia-anakyklosis-stin-kriti-kai-se-oli-tin-ellada",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290815314156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290815314156174",
-          "at": "2026-11-26T06:54:56.703Z"
         }
       }
     }
