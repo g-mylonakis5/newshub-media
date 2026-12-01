@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261201190236-news-elstat-sto-7-7-i-anergia-ton-oktovrio",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/elstat-sto-7-7-i-anergia-ton-oktovrio",
-      "title": "ΕΛΣΤΑΤ: Στο 7,7% η ανεργία τον Οκτώβριο",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/elstat.jpg",
-      "text": "ΕΛΣΤΑΤ: Στο 7,7% η ανεργία τον Οκτώβριο",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-01T19:02:36.903Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/elstat-sto-7-7-i-anergia-ton-oktovrio"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261201190236-news-elstat-sto-7-7-i-anergia-ton-oktovrio",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/elstat-sto-7-7-i-anergia-ton-oktovrio",
+      "title": "ΕΛΣΤΑΤ: Στο 7,7% η ανεργία τον Οκτώβριο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/elstat.jpg",
+      "text": "ΕΛΣΤΑΤ: Στο 7,7% η ανεργία τον Οκτώβριο",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-01T19:02:36.903Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/elstat-sto-7-7-i-anergia-ton-oktovrio",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291536010156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291536010156174",
+          "at": "2026-12-01T19:02:55.443Z"
+        }
+      }
     },
     {
       "id": "20261201175044-news-to-kryo-irthe-gia-na-meinei-chamiles-thermokrasies-kai-chionia-os-tis-9-dekemvrioy-entona-fainomena-stin-kriti-tin-pempti",
@@ -4578,29 +4585,6 @@
           "id": "202690759587075_122290818656156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290818656156174",
           "at": "2026-11-26T07:42:47.765Z"
-        }
-      }
-    },
-    {
-      "id": "20261126070009-news-alma-5-9-stis-times-ton-oikodomikon-ylikon-ton-oktovrio-me-pieseis-apo-tin-energeia",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/alma-5-9-stis-times-ton-oikodomikon-ylikon-ton-oktovrio-me-pieseis-apo-tin-energeia",
-      "title": "Άλμα 5,9% στις τιμές των οικοδομικών υλικών τον Οκτώβριο με πιέσεις από την ενέργεια",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/26-11/34141504fe234da89740da8b125f6c48.jpg",
-      "text": "Άλμα 5,9% στις τιμές των οικοδομικών υλικών τον Οκτώβριο με πιέσεις από την ενέργεια",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-26T07:00:09.287Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/alma-5-9-stis-times-ton-oikodomikon-ylikon-ton-oktovrio-me-pieseis-apo-tin-energeia",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290816046156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290816046156174",
-          "at": "2026-11-26T07:00:34.999Z"
         }
       }
     }
