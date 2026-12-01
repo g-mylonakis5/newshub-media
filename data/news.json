@@ -1,5 +1,17 @@
 [
   {
+    "id": "simera-to-teleytaio-antio-ston-24chrono-georgio-karni-thlipsi-ston-toyristiko-kosmo",
+    "title": "Σήμερα το τελευταίο αντίο στον 24χρονο Γεώργιο Καρνή - Θλίψη στον τουριστικό κόσμο",
+    "url": "https://www.newshub.gr/el/kriti/simera-to-teleytaio-antio-ston-24chrono-georgio-karni-thlipsi-ston-toyristiko-kosmo",
+    "date": "2026-12-01T07:09:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/karness.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/1-12/karness.jpg",
+    "summary": "Σήμερα Τρίτη θα οδηγηθεί στην τελευταία του κατοικία ο 24χρονος Γιώργος Καρνής που βρέθηκε νεκρός στο διαμέρισμα όπου διέμενε στην Αθήνα.\r\n\r\nΠρόκειται για το...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "sfagi-me-tis-epidotiseis-oi-agrotes-eidan-poly-ligotera-chrimata-stoys-logariasmoys",
     "title": "«Σφαγή» με τις επιδοτήσεις - Οι αγρότες είδαν πολύ λιγότερα χρήματα στους λογαριασμούς",
     "url": "https://www.newshub.gr/el/kriti/sfagi-me-tis-epidotiseis-oi-agrotes-eidan-poly-ligotera-chrimata-stoys-logariasmoys",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/1-12/euro-cheri.jpg",
     "summary": "«Πετσοκομμένα» είδαν τα χρήματα της προκαταβολής της βασικής ενίσχυσης του 2026 στους τραπεζικούς λογαριασμούς τους οι αγρότες.\r\n\r\nΜιλάμε για χρή...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "irakleio-marathonios-syllogis-trofimon-eidon-protis-anagkis-toy-ellinikoy-erythroy-stayroy",
@@ -209,7 +221,7 @@
       "url": "https://www.newshub.gr/el/christoforos-papadakis",
       "photo": "https://static.newshub.gr/files/2020/arthrografoi/437541844_1861797820927193_3188064257127102048_n.jpg"
     },
-    "featured": true
+    "featured": false
   },
   {
     "id": "chorismos-vomva-gia-giorgo-papageorgioy-kai-danai-michalaki",
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/26-11/w26-105425doc.20260829.32285757.13199223.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/26-11/w26-105425doc.20260829.32285757.13199223.jpg",
     "summary": "Πλοίο που μετέφερε έως 7.000 τόνους ντίζελ βυθίστηκε σήμερα στα ανοικτά του ισπανικού νησιού Ίμπιζα, στη Μεσόγειο, ενώ ένα μέλος του πληρώματός του έχασε τη ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "aimatiro-epeisodio-me-dyo-15chrones-mathitries-stin-patra-metaferthikan-se-nosokomeio",
-    "title": "Αιματηρό επεισόδιο με δύο 15χρονες μαθήτριες στην Πάτρα-Μεταφέρθηκαν σε νοσοκομείο",
-    "url": "https://www.newshub.gr/el/ellada/aimatiro-epeisodio-me-dyo-15chrones-mathitries-stin-patra-metaferthikan-se-nosokomeio",
-    "date": "2026-11-26T10:54:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/26-11/5877866-2yeg.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/26-11/5877866-2yeg.jpg",
-    "summary": "Στη σύλληψη δύο μαθητριών ηλικίας 15 ετών για καβγά που είχαν έξω από σχολείο και είχε αποτέλεσμα τον αλληλοτραυματισμό τους προχώρησαν αστυνομικοί στην Πάτρ...",
     "author": null,
     "featured": false
   },
