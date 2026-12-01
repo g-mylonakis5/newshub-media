@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261201054104-news-vretania-o-anti-mpernam-paradechtike-oti-i-kyvernoepithesi-sto-ypoyrgeio-ergasias-egine-me-ti-voitheia-ai",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/vretania-o-anti-mpernam-paradechtike-oti-i-kyvernoepithesi-sto-ypoyrgeio-ergasias-egine-me-ti-voitheia-ai",
-      "title": "Βρετανία: Ο Άντι Μπέρναμ παραδέχτηκε ότι η κυβερνοεπίθεση στο υπουργείο Εργασίας έγινε με τη βοήθεια AΙ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/bernam.jpg",
-      "text": "Βρετανία: Ο Άντι Μπέρναμ παραδέχτηκε ότι η κυβερνοεπίθεση στο υπουργείο Εργασίας έγινε με τη βοήθεια AΙ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-01T05:41:04.867Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/vretania-o-anti-mpernam-paradechtike-oti-i-kyvernoepithesi-sto-ypoyrgeio-ergasias-egine-me-ti-voitheia-ai"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261201054104-news-vretania-o-anti-mpernam-paradechtike-oti-i-kyvernoepithesi-sto-ypoyrgeio-ergasias-egine-me-ti-voitheia-ai",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/vretania-o-anti-mpernam-paradechtike-oti-i-kyvernoepithesi-sto-ypoyrgeio-ergasias-egine-me-ti-voitheia-ai",
+      "title": "Βρετανία: Ο Άντι Μπέρναμ παραδέχτηκε ότι η κυβερνοεπίθεση στο υπουργείο Εργασίας έγινε με τη βοήθεια AΙ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/bernam.jpg",
+      "text": "Βρετανία: Ο Άντι Μπέρναμ παραδέχτηκε ότι η κυβερνοεπίθεση στο υπουργείο Εργασίας έγινε με τη βοήθεια AΙ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-01T05:41:04.867Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/vretania-o-anti-mpernam-paradechtike-oti-i-kyvernoepithesi-sto-ypoyrgeio-ergasias-egine-me-ti-voitheia-ai",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291464508156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291464508156174",
+          "at": "2026-12-01T05:41:20.413Z"
+        }
+      }
     },
     {
       "id": "20261201052909-news-xana-sta-dikastiria-oi-idioktites-akiniton-gia-perioysies-poy-diekdikei-to-dimosio",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122290760798156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290760798156174",
           "at": "2026-11-25T20:36:23.756Z"
-        }
-      }
-    },
-    {
-      "id": "20261125202058-podcast-Buzzsprout-20181611",
-      "kind": "podcast",
-      "ref": "Buzzsprout-20181611",
-      "title": "Η Κυβέρνηση εκποιεί το εθνικό συμφέρον! Η διαφθορά και η ακρίβεια πνίγουν την κοινωνία»!",
-      "image": "https://storage.buzzsprout.com/idv59kbncxsa2tzzcw1t1saj96ae?.jpg",
-      "text": "Η Κυβέρνηση εκποιεί το εθνικό συμφέρον! Η διαφθορά και η ακρίβεια πνίγουν την κοινωνία»!",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-25T20:20:58.390Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://newshubmedia.gr/episode/20181611-i-kyvernisi-ekpoiei-to-ethniko-symferon-i-diafthora",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290759136156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290759136156174",
-          "at": "2026-11-25T20:21:16.349Z"
         }
       }
     }
