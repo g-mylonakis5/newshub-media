@@ -1,5 +1,21 @@
 [
   {
+    "id": "o-kasidiaris-to-vrachasi-kai-i-ypokrisia-tis-dimokratias",
+    "title": "Ο Κασιδιάρης, το Βραχάσι και η υποκρισία της δημοκρατίας",
+    "url": "https://www.newshub.gr/el/apopseis/o-kasidiaris-to-vrachasi-kai-i-ypokrisia-tis-dimokratias",
+    "date": "2026-12-01T05:20:00.000Z",
+    "category": "Απόψεις",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/dphbdphbphphd.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/1-12/dphbdphbphphd.jpg",
+    "summary": "Ξεκινώ από το αυτονόητο. Καταδικάζω τον φασισμό. Και όταν το ίδιο το κράτος αυθαιρετεί απέναντι στον πολίτη, όταν χρησιμοποιεί την εξουσία του για να τον εκφ...",
+    "author": {
+      "name": "Ευαγγελία Φανουράκη",
+      "url": "https://www.newshub.gr/el/eyaggelia-fanoyraki",
+      "photo": "https://static.newshub.gr/files/2020/arthrografoi/php_27661-scaled-e1653562106369.jpg"
+    },
+    "featured": false
+  },
+  {
     "id": "spitakia-anakyklosis-simera-oi-apologies-ton-tessaron-katigoroymenon",
     "title": "«Σπιτάκια» ανακύκλωσης: Σήμερα οι απολογίες των τεσσάρων κατηγορουμένων",
     "url": "https://www.newshub.gr/el/ellada/spitakia-anakyklosis-simera-oi-apologies-ton-tessaron-katigoroymenon",
@@ -7220,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/26-11/elon-mask-reyters.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/26-11/elon-mask-reyters.jpg",
     "summary": "Τη δωρεά δύο μετοχών της SpaceX σε κάθε παιδί στις Ηνωμένες Πολιτείες ανακοίνωσε ο Έλον Μασκ, με τη συνολική αξία της πρωτοβουλίας να υπολογίζεται σε περίπου...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "irakleio-ayxisi-17-246-tonon-sta-aporrimmata-mesa-se-enan-chrono-16-erotimata-karamalaki-gia-tis-zygiseis-kai-to-kostos",
-    "title": "Ηράκλειο: Αύξηση 17.246 τόνων στα απορρίμματα μέσα σε έναν χρόνο – 16 ερωτήματα Καραμαλάκη για τις ζυγίσεις και το κόστος",
-    "url": "https://www.newshub.gr/el/kriti/irakleio-ayxisi-17-246-tonon-sta-aporrimmata-mesa-se-enan-chrono-16-erotimata-karamalaki-gia-tis-zygiseis-kai-to-kostos",
-    "date": "2026-11-26T09:10:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/26-11/karamalakes.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/26-11/karamalakes.jpg",
-    "summary": "Αύξηση κατά 17.246,59 τόνους, δηλαδή 24,15%, κατέγραψαν οι ποσότητες απορριμμάτων του Δήμου Ηρακλείου το 2025 σε σχέση με το 2024, σύμφωνα με τους εγκεκριμέν...",
     "author": null,
     "featured": false
   },
