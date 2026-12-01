@@ -1,38 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261201150045-news-adilota-tetragonika-stoys-dimoys-nea-rythmisi-gia-diorthoseis-choris-prostima",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/adilota-tetragonika-stoys-dimoys-nea-rythmisi-gia-diorthoseis-choris-prostima",
-      "title": "Αδήλωτα τετραγωνικά στους δήμους: Νέα ρύθμιση για διορθώσεις χωρίς πρόστιμα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/ktiria.jpg",
-      "text": "Αδήλωτα τετραγωνικά στους δήμους: Νέα ρύθμιση για διορθώσεις χωρίς πρόστιμα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-01T15:00:45.133Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/adilota-tetragonika-stoys-dimoys-nea-rythmisi-gia-diorthoseis-choris-prostima"
-    },
-    {
-      "id": "20261201150013-news-epidoma-thermansis-mechri-tin-paraskeyi-oi-aitiseis-pote-tha-plirothei-i-a-dosi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/epidoma-thermansis-mechri-tin-paraskeyi-oi-aitiseis-pote-tha-plirothei-i-a-dosi",
-      "title": "Επίδομα θέρμανσης: Μέχρι την Παρασκευή οι αιτήσεις - Πότε θα πληρωθεί η α' δόση",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/epidoma-thermanses-kaloripher.jpg",
-      "text": "Επίδομα θέρμανσης: Μέχρι την Παρασκευή οι αιτήσεις - Πότε θα πληρωθεί η α' δόση",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-01T15:00:13.567Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/epidoma-thermansis-mechri-tin-paraskeyi-oi-aitiseis-pote-tha-plirothei-i-a-dosi"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -47,6 +15,52 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261201150045-news-adilota-tetragonika-stoys-dimoys-nea-rythmisi-gia-diorthoseis-choris-prostima",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/adilota-tetragonika-stoys-dimoys-nea-rythmisi-gia-diorthoseis-choris-prostima",
+      "title": "Αδήλωτα τετραγωνικά στους δήμους: Νέα ρύθμιση για διορθώσεις χωρίς πρόστιμα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/ktiria.jpg",
+      "text": "Αδήλωτα τετραγωνικά στους δήμους: Νέα ρύθμιση για διορθώσεις χωρίς πρόστιμα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-01T15:00:45.133Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/adilota-tetragonika-stoys-dimoys-nea-rythmisi-gia-diorthoseis-choris-prostima",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291514476156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291514476156174",
+          "at": "2026-12-01T15:01:03.006Z"
+        }
+      }
+    },
+    {
+      "id": "20261201150013-news-epidoma-thermansis-mechri-tin-paraskeyi-oi-aitiseis-pote-tha-plirothei-i-a-dosi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/epidoma-thermansis-mechri-tin-paraskeyi-oi-aitiseis-pote-tha-plirothei-i-a-dosi",
+      "title": "Επίδομα θέρμανσης: Μέχρι την Παρασκευή οι αιτήσεις - Πότε θα πληρωθεί η α' δόση",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/epidoma-thermanses-kaloripher.jpg",
+      "text": "Επίδομα θέρμανσης: Μέχρι την Παρασκευή οι αιτήσεις - Πότε θα πληρωθεί η α' δόση",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-01T15:00:13.567Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/epidoma-thermansis-mechri-tin-paraskeyi-oi-aitiseis-pote-tha-plirothei-i-a-dosi",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291514494156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291514494156174",
+          "at": "2026-12-01T15:01:06.452Z"
+        }
+      }
     },
     {
       "id": "20261201122319-news-chorismos-vomva-gia-giorgo-papageorgioy-kai-danai-michalaki",
@@ -4571,52 +4585,6 @@
           "id": "202690759587075_122290806500156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290806500156174",
           "at": "2026-11-26T05:23:58.564Z"
-        }
-      }
-    },
-    {
-      "id": "20261125220315-news-deka-fores-akrivotero-to-fysiko-aerio-stin-eyropi-apo-tis-ipa",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/deka-fores-akrivotero-to-fysiko-aerio-stin-eyropi-apo-tis-ipa",
-      "title": "Δέκα φορές ακριβότερο το φυσικό αέριο στην Ευρώπη από τις ΗΠΑ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/25-11/8e3ef79ce5de4d6c8133e04b6091e91d.jpg",
-      "text": "Δέκα φορές ακριβότερο το φυσικό αέριο στην Ευρώπη από τις ΗΠΑ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-25T22:03:15.877Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/deka-fores-akrivotero-to-fysiko-aerio-stin-eyropi-apo-tis-ipa",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290766996156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290766996156174",
-          "at": "2026-11-25T22:03:34.825Z"
-        }
-      }
-    },
-    {
-      "id": "20261125220247-news-oi-protoi-klimatikoi-prosfyges-stin-ellada-oi-katoikoi-apo-ti-metamorfosi-karditsas-poy-katastrafike-apo-ton-daniel",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/oi-protoi-klimatikoi-prosfyges-stin-ellada-oi-katoikoi-apo-ti-metamorfosi-karditsas-poy-katastrafike-apo-ton-daniel",
-      "title": "Oι πρώτοι κλιματικοί πρόσφυγες στην Ελλάδα οι κάτοικοι από τη Μεταμόρφωση Καρδίτσας που καταστράφηκε από τον Daniel",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/25-11/kard.jpg",
-      "text": "Oι πρώτοι κλιματικοί πρόσφυγες στην Ελλάδα οι κάτοικοι από τη Μεταμόρφωση Καρδίτσας που καταστράφηκε από τον Daniel",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-25T22:02:47.432Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/oi-protoi-klimatikoi-prosfyges-stin-ellada-oi-katoikoi-apo-ti-metamorfosi-karditsas-poy-katastrafike-apo-ton-daniel",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290767008156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290767008156174",
-          "at": "2026-11-25T22:03:37.313Z"
         }
       }
     }
