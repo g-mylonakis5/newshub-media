@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261201111259-news-soyidia-telos-sto-politiko-adiexodo-deyteri-thiteia-gia-ton-oylf-kristerson",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/soyidia-telos-sto-politiko-adiexodo-deyteri-thiteia-gia-ton-oylf-kristerson",
-      "title": "Σουηδία: Τέλος στο πολιτικό αδιέξοδο – Δεύτερη θητεία για τον Ουλφ Κρίστερσον",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/screenshot-2026-11-30-223254.jpg",
-      "text": "Σουηδία: Τέλος στο πολιτικό αδιέξοδο – Δεύτερη θητεία για τον Ουλφ Κρίστερσον",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-01T11:12:59.481Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kosmos/soyidia-telos-sto-politiko-adiexodo-deyteri-thiteia-gia-ton-oylf-kristerson"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261201111259-news-soyidia-telos-sto-politiko-adiexodo-deyteri-thiteia-gia-ton-oylf-kristerson",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/soyidia-telos-sto-politiko-adiexodo-deyteri-thiteia-gia-ton-oylf-kristerson",
+      "title": "Σουηδία: Τέλος στο πολιτικό αδιέξοδο – Δεύτερη θητεία για τον Ουλφ Κρίστερσον",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/screenshot-2026-11-30-223254.jpg",
+      "text": "Σουηδία: Τέλος στο πολιτικό αδιέξοδο – Δεύτερη θητεία για τον Ουλφ Κρίστερσον",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-01T11:12:59.481Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kosmos/soyidia-telos-sto-politiko-adiexodo-deyteri-thiteia-gia-ton-oylf-kristerson",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291494394156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291494394156174",
+          "at": "2026-12-01T11:13:16.958Z"
+        }
+      }
     },
     {
       "id": "20261201111204-news-world-athletics-i-masai-rasel-stin-koryfi-toy-pagkosmioy-stivoy-gia-to-2026",
@@ -4578,29 +4585,6 @@
           "id": "202690759587075_122290806524156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290806524156174",
           "at": "2026-11-26T05:24:02.041Z"
-        }
-      }
-    },
-    {
-      "id": "20261125211306-news-efialtis-stin-aigypto-meta-apo-ekrixi-vytioforoy-pano-apo-20-nekroi-dekades-ochimata-stis-floges",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/efialtis-stin-aigypto-meta-apo-ekrixi-vytioforoy-pano-apo-20-nekroi-dekades-ochimata-stis-floges",
-      "title": "Εφιάλτης στην Αίγυπτο μετά από έκρηξη βυτιοφόρου: 30 νεκροί, δεκάδες οχήματα στις φλόγες",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/25-11/aigy.jpg",
-      "text": "Εφιάλτης στην Αίγυπτο μετά από έκρηξη βυτιοφόρου: 30 νεκροί, δεκάδες οχήματα στις φλόγες",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-25T21:13:06.833Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/efialtis-stin-aigypto-meta-apo-ekrixi-vytioforoy-pano-apo-20-nekroi-dekades-ochimata-stis-floges",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290763708156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290763708156174",
-          "at": "2026-11-25T21:13:32.675Z"
         }
       }
     }
