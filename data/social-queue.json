@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261201155920-news-scholeia-pote-kleinoyn-gia-christoygenna-pote-anoigoyn-xana",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/scholeia-pote-kleinoyn-gia-christoygenna-pote-anoigoyn-xana",
-      "title": "Σχολεία: Πότε κλείνουν για Χριστούγεννα - Πότε ανοίγουν ξανά",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/scholeio.jpg",
-      "text": "Σχολεία: Πότε κλείνουν για Χριστούγεννα - Πότε ανοίγουν ξανά",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-01T15:59:20.687Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/scholeia-pote-kleinoyn-gia-christoygenna-pote-anoigoyn-xana"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261201155920-news-scholeia-pote-kleinoyn-gia-christoygenna-pote-anoigoyn-xana",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/scholeia-pote-kleinoyn-gia-christoygenna-pote-anoigoyn-xana",
+      "title": "Σχολεία: Πότε κλείνουν για Χριστούγεννα - Πότε ανοίγουν ξανά",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/scholeio.jpg",
+      "text": "Σχολεία: Πότε κλείνουν για Χριστούγεννα - Πότε ανοίγουν ξανά",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-01T15:59:20.687Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/scholeia-pote-kleinoyn-gia-christoygenna-pote-anoigoyn-xana",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291519078156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291519078156174",
+          "at": "2026-12-01T15:59:41.472Z"
+        }
+      }
     },
     {
       "id": "20261201154330-news-kriti-kraygi-agonias-apo-toys-astynomikoys-gia-tin-asfyktiki-piesi-poy-dechontai-logo-ton-metanasteytikon-roon",
@@ -4578,29 +4585,6 @@
           "id": "202690759587075_122290806938156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290806938156174",
           "at": "2026-11-26T05:28:49.668Z"
-        }
-      }
-    },
-    {
-      "id": "20261126052733-news-germania-galopoyla-anoixe-ti-vrysi-kai-plimmyrise-olokliri-polykatoikia",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/germania-galopoyla-anoixe-ti-vrysi-kai-plimmyrise-olokliri-polykatoikia",
-      "title": "Γερμανία: Γαλοπούλα άνοιξε τη βρύση και πλημμύρισε ολόκληρη πολυκατοικία",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/25-11/galop.jpg",
-      "text": "Γερμανία: Γαλοπούλα άνοιξε τη βρύση και πλημμύρισε ολόκληρη πολυκατοικία",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-26T05:27:33.942Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/germania-galopoyla-anoixe-ti-vrysi-kai-plimmyrise-olokliri-polykatoikia",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290806836156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290806836156174",
-          "at": "2026-11-26T05:27:55.947Z"
         }
       }
     }
