@@ -9,7 +9,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/1-12/nea-alikarnassos.jpg",
     "summary": "Για την ιστορική λύση που δρομολογήθηκε έπειτα από επίπονη και μεθοδική δουλειά για ένα χρόνιο πρόβλημα, την ιδιοκτησιακή και πολεοδομική τακτοποίη...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "stena-toy-ormoyz-epithesi-me-drone-se-dexamenoploio-toy-giorgoy-prokopioy",
@@ -22,6 +22,22 @@
     "summary": "Στόχος επίθεσης με drone στα Στενά του Ορμούζ έγινε δεξαμενόπλοιο του Γιώργου Προκοπίου, με αποτέλεσμα την εκδήλωση πυρκαγιάς στο πλοίο, χωρίς ωστόσο να αναφ...",
     "author": null,
     "featured": false
+  },
+  {
+    "id": "kriti-pros-kinitopoiiseis-oi-ktinotrofoi-meta-tin-koroidia-pliromis-tis-vasikis-enischysis-kazani-poy-vrazei-o-agrotoktinotrofikos-klados",
+    "title": "Κρήτη: Προς κινητοποιήσεις οι κτηνοτρόφοι μετά την κοροϊδία πληρωμής της βασικής ενίσχυσης-Καζάνι που βράζει ο αγροτοκτηνοτροφικός κλάδος",
+    "url": "https://www.newshub.gr/el/kriti/kriti-pros-kinitopoiiseis-oi-ktinotrofoi-meta-tin-koroidia-pliromis-tis-vasikis-enischysis-kazani-poy-vrazei-o-agrotoktinotrofikos-klados",
+    "date": "2026-12-01T11:00:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/psthiikkkm.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/1-12/psthiikkkm.jpg",
+    "summary": "Πάνω από 375 εκ ευρώ, λέει, η ΑΑΔΕ πως μοίρασε ως προκαταβολή βασικής ενίσχυσης σε 395 χιλιάδες αγρότες και κτηνοτρόφους της χώρας.\r\n\r\nΠως γίνεται όμως οι δι...",
+    "author": {
+      "name": "Ελένη Βασιλάκη",
+      "url": "https://www.newshub.gr/el/eleni-vasilaki",
+      "photo": "https://static.newshub.gr/files/2020/arthrografoi/basilake.jpg"
+    },
+    "featured": true
   },
   {
     "id": "stis-ekdiloseis-gia-tin-113i-epeteio-tis-enosis-tis-kritis-me-tin-ellada-o-perifereiarchis-kritis-foto-kai-vinteo",
@@ -7224,18 +7240,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/26-11/chania.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/26-11/chania.jpg",
     "summary": "Με νέο ωράριο λειτουργίας υποδέχονται το κοινό το Μουσείο Σχολικής Ζωής του Δήμου Χανίων, στα Νεροκούρου, και η Οικία Γιάννη και Μίκη Θεοδωράκη, στον Γαλατά....",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "kykloma-eikonikon-diamonon-desmeyontai-oi-perioysies-33-prosopon-kai-25-etaireion",
-    "title": "Κύκλωμα εικονικών διαμονών: Δεσμεύονται οι περιουσίες 33 προσώπων και 25 εταιρειών",
-    "url": "https://www.newshub.gr/el/ellada/kykloma-eikonikon-diamonon-desmeyontai-oi-perioysies-33-prosopon-kai-25-etaireion",
-    "date": "2026-11-26T15:19:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/26-11/eikonikes-apodeixeis-mkt.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/26-11/eikonikes-apodeixeis-mkt.jpg",
-    "summary": "Στη δέσμευση των περιουσιακών στοιχείων 33 φυσικών προσώπων και 25 εταιρειών που περιλαμβάνονται στη δικογραφία για τη μεγάλη απάτη με τις εικονικές αποδείξε...",
     "author": null,
     "featured": false
   },
