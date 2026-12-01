@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261201114650-news-nosos-altschaimer-neo-chapi-epivradynei-tin-exelixi-tis-nosoy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ygeia/nosos-altschaimer-neo-chapi-epivradynei-tin-exelixi-tis-nosoy",
-      "title": "Νόσος Αλτσχάιμερ: Νέο χάπι επιβραδύνει την εξέλιξη της νόσου",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/altschaimer3.jpg",
-      "text": "Νόσος Αλτσχάιμερ: Νέο χάπι επιβραδύνει την εξέλιξη της νόσου",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-01T11:46:50.846Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ygeia/nosos-altschaimer-neo-chapi-epivradynei-tin-exelixi-tis-nosoy"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261201114650-news-nosos-altschaimer-neo-chapi-epivradynei-tin-exelixi-tis-nosoy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ygeia/nosos-altschaimer-neo-chapi-epivradynei-tin-exelixi-tis-nosoy",
+      "title": "Νόσος Αλτσχάιμερ: Νέο χάπι επιβραδύνει την εξέλιξη της νόσου",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/altschaimer3.jpg",
+      "text": "Νόσος Αλτσχάιμερ: Νέο χάπι επιβραδύνει την εξέλιξη της νόσου",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-01T11:46:50.846Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ygeia/nosos-altschaimer-neo-chapi-epivradynei-tin-exelixi-tis-nosoy",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291496962156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291496962156174",
+          "at": "2026-12-01T11:47:06.573Z"
+        }
+      }
     },
     {
       "id": "20261201111259-news-soyidia-telos-sto-politiko-adiexodo-deyteri-thiteia-gia-ton-oylf-kristerson",
@@ -4578,29 +4585,6 @@
           "id": "202690759587075_122290765922156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290765922156174",
           "at": "2026-11-25T21:46:16.469Z"
-        }
-      }
-    },
-    {
-      "id": "20261125214328-news-kriti-athoos-36chronos-poy-eiche-katigorithei-apo-24chroni-gia-viasmo-emeine-pano-apo-chrono-sti-fylaki",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/kriti-athoos-36chronos-poy-eiche-katigorithei-apo-24chroni-gia-viasmo-emeine-pano-apo-chrono-sti-fylaki",
-      "title": "Κρήτη: Αθώος 36χρονος που είχε κατηγορηθεί από 24χρονη για βιασμό-Έμεινε πάνω από χρόνο στη φυλακή",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/25-11/dikasterio-erakleio-1.jpg",
-      "text": "Κρήτη: Αθώος 36χρονος που είχε κατηγορηθεί από 24χρονη για βιασμό-Έμεινε πάνω από χρόνο στη φυλακή",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-25T21:43:28.780Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/kriti-athoos-36chronos-poy-eiche-katigorithei-apo-24chroni-gia-viasmo-emeine-pano-apo-chrono-sti-fylaki",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290806524156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290806524156174",
-          "at": "2026-11-26T05:24:02.041Z"
         }
       }
     }
