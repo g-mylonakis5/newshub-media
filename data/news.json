@@ -1,5 +1,21 @@
 [
   {
+    "id": "elaioyrgeia-stin-kriti-echei-xekinisei-i-antistrofi-metrisi-arketa-den-anoixan-katholoy-kai-polla-alla-kindyneyoyn-me-loyketo",
+    "title": "Ελαιουργεία στην Κρήτη: Έχει ξεκινήσει η αντίστροφη μέτρηση – Αρκετά δεν άνοιξαν καθόλου και πολλά άλλα κινδυνεύουν με λουκέτο!",
+    "url": "https://www.newshub.gr/el/kriti/elaioyrgeia-stin-kriti-echei-xekinisei-i-antistrofi-metrisi-arketa-den-anoixan-katholoy-kai-polla-alla-kindyneyoyn-me-loyketo",
+    "date": "2026-12-01T05:00:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/elaiotribeiooo.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/1-12/elaiotribeiooo.jpg",
+    "summary": "Τραγική είναι η εικόνα των ελαιουργείων της Κρήτης όπως τονίζει στο newshub.gr ο πρόεδρος του κλάδου στο νομό Ηρακλείου Μάκης Αφθονίδης, λέγοντας πως το μέλλ...",
+    "author": {
+      "name": "Χριστόφορος Παπαδάκης",
+      "url": "https://www.newshub.gr/el/christoforos-papadakis",
+      "photo": "https://static.newshub.gr/files/2020/arthrografoi/437541844_1861797820927193_3188064257127102048_n.jpg"
+    },
+    "featured": true
+  },
+  {
     "id": "chorismos-vomva-gia-giorgo-papageorgioy-kai-danai-michalaki",
     "title": "Χωρισμός “βόμβα” για Γιώργο Παπαγεωργίου και Δανάη Μιχαλάκη",
     "url": "https://www.newshub.gr/el/sugar/chorismos-vomva-gia-giorgo-papageorgioy-kai-danai-michalaki",
@@ -225,7 +241,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/30-11/dome-athanaton.jpg",
     "summary": "Κάτω από δρακόντεια μέτρα ασφαλείας και παρουσία ισχυρής αστυνομικής δύναμης, ξεκίνησε το βράδυ της Δευτέρας η σταδιακή μετακίνηση μεταναστών από τον χώρο το...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "oykrania-pano-apo-38-000-paidia-echoyn-metaferthei-me-tin-via-sti-rosia-kai-tin-krimaia",
@@ -7216,18 +7232,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/26-11/07.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/26-11/07.jpg",
     "summary": "Στο πλαίσιο των 16ήμερων δράσεων για την πρόληψη και την αντιμετώπιση της βίας κατά των γυναικών και των κοριτσιών, η Περιφέρεια Κρήτης, με αφορμή την Παγκόσ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "ariadni-i-nea-psifiaki-voithos-toy-ktel-irakleioy-lasithioy-fernei-tin-exypiretisi-epivaton-sti-nea-epochi",
-    "title": "«Αριάδνη»: Η νέα ψηφιακή βοηθός του ΚΤΕΛ Ηρακλείου – Λασιθίου φέρνει την εξυπηρέτηση επιβατών στη νέα εποχή!",
-    "url": "https://www.newshub.gr/el/kriti/ariadni-i-nea-psifiaki-voithos-toy-ktel-irakleioy-lasithioy-fernei-tin-exypiretisi-epivaton-sti-nea-epochi",
-    "date": "2026-11-26T08:50:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/26-11/ariadne-site.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/26-11/ariadne-site.jpg",
-    "summary": "Η τεχνητή νοημοσύνη στην υπηρεσία του επιβάτη - Άμεση ενημέρωση για δρομολόγια, στάσεις, ώρες διέλευσης λεωφορείων και εύκολη πρόσβαση στην ηλεκτρονική έκδοσ...",
     "author": null,
     "featured": false
   },
