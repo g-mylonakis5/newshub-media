@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261201122319-news-chorismos-vomva-gia-giorgo-papageorgioy-kai-danai-michalaki",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/sugar/chorismos-vomva-gia-giorgo-papageorgioy-kai-danai-michalaki",
-      "title": "Χωρισμός “βόμβα” για Γιώργο Παπαγεωργίου και Δανάη Μιχαλάκη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/papageorgiou-mixalaki.jpg",
-      "text": "Χωρισμός “βόμβα” για Γιώργο Παπαγεωργίου και Δανάη Μιχαλάκη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-01T12:23:19.946Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/sugar/chorismos-vomva-gia-giorgo-papageorgioy-kai-danai-michalaki"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261201122319-news-chorismos-vomva-gia-giorgo-papageorgioy-kai-danai-michalaki",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/sugar/chorismos-vomva-gia-giorgo-papageorgioy-kai-danai-michalaki",
+      "title": "Χωρισμός “βόμβα” για Γιώργο Παπαγεωργίου και Δανάη Μιχαλάκη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/papageorgiou-mixalaki.jpg",
+      "text": "Χωρισμός “βόμβα” για Γιώργο Παπαγεωργίου και Δανάη Μιχαλάκη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-01T12:23:19.946Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/sugar/chorismos-vomva-gia-giorgo-papageorgioy-kai-danai-michalaki",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291499728156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291499728156174",
+          "at": "2026-12-01T12:23:38.584Z"
+        }
+      }
     },
     {
       "id": "20261201114650-news-nosos-altschaimer-neo-chapi-epivradynei-tin-exelixi-tis-nosoy",
@@ -4578,29 +4585,6 @@
           "id": "202690759587075_122290767008156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290767008156174",
           "at": "2026-11-25T22:03:37.313Z"
-        }
-      }
-    },
-    {
-      "id": "20261125214558-podcast-Buzzsprout-20182249",
-      "kind": "podcast",
-      "ref": "Buzzsprout-20182249",
-      "title": "Το Ισραήλ στο φάσμα της ακυβερνησίας!Τι αλλάζει χωρίς Νετανιάχου και τι όχι!",
-      "image": "https://storage.buzzsprout.com/t5rsu45qwbz5wrrlhungfrm7fkxl?.jpg",
-      "text": "Το Ισραήλ στο φάσμα της ακυβερνησίας!Τι αλλάζει χωρίς Νετανιάχου και τι όχι!",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-25T21:45:58.196Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://newshubmedia.gr/episode/20182249-to-israil-sto-fasma-tis-akyvernisias-ti-allazei-choris",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290765922156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290765922156174",
-          "at": "2026-11-25T21:46:16.469Z"
         }
       }
     }
