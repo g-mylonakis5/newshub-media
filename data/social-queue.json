@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261201054140-news-irakleio-se-epifylaki-el-as-kai-limeniko-sto-kleisto-gipedo-ypo-to-fovo-epeisodion-anamesa-stoys-metanastes",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/irakleio-se-epifylaki-el-as-kai-limeniko-sto-kleisto-gipedo-ypo-to-fovo-epeisodion-anamesa-stoys-metanastes",
-      "title": "Ηράκλειο: Σε επιφυλακή ΕΛ.ΑΣ. και Λιμενικό στο κλειστό γήπεδο υπό το φόβο επεισοδίων ανάμεσα στους μετανάστες",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/aaaaa.jpg",
-      "text": "Ηράκλειο: Σε επιφυλακή ΕΛ.ΑΣ. και Λιμενικό στο κλειστό γήπεδο υπό το φόβο επεισοδίων ανάμεσα στους μετανάστες",
-      "targets": [
-        "facebook"
-      ],
-      "status": "pending",
-      "at": "2026-12-01T05:41:40.697Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/irakleio-se-epifylaki-el-as-kai-limeniko-sto-kleisto-gipedo-ypo-to-fovo-epeisodion-anamesa-stoys-metanastes"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -30,6 +15,28 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261201054140-news-irakleio-se-epifylaki-el-as-kai-limeniko-sto-kleisto-gipedo-ypo-to-fovo-epeisodion-anamesa-stoys-metanastes",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/irakleio-se-epifylaki-el-as-kai-limeniko-sto-kleisto-gipedo-ypo-to-fovo-epeisodion-anamesa-stoys-metanastes",
+      "title": "Ηράκλειο: Σε επιφυλακή ΕΛ.ΑΣ. και Λιμενικό στο κλειστό γήπεδο υπό το φόβο επεισοδίων ανάμεσα στους μετανάστες",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/aaaaa.jpg",
+      "text": "Ηράκλειο: Σε επιφυλακή ΕΛ.ΑΣ. και Λιμενικό στο κλειστό γήπεδο υπό το φόβο επεισοδίων ανάμεσα στους μετανάστες",
+      "targets": [
+        "facebook"
+      ],
+      "status": "done",
+      "at": "2026-12-01T05:41:40.697Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/irakleio-se-epifylaki-el-as-kai-limeniko-sto-kleisto-gipedo-ypo-to-fovo-epeisodion-anamesa-stoys-metanastes",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291464748156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291464748156174",
+          "at": "2026-12-01T05:41:57.980Z"
+        }
+      }
     },
     {
       "id": "20261201054104-news-vretania-o-anti-mpernam-paradechtike-oti-i-kyvernoepithesi-sto-ypoyrgeio-ergasias-egine-me-ti-voitheia-ai",
@@ -4578,29 +4585,6 @@
           "id": "202690759587075_122290761506156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290761506156174",
           "at": "2026-11-25T20:46:58.131Z"
-        }
-      }
-    },
-    {
-      "id": "20261125203606-news-ofi-anterlecht-o-kontis-kontra-stin-omada-toy-agapimenoy-toy-filoy-zetermpergk",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/athlitika/ofi-anterlecht-o-kontis-kontra-stin-omada-toy-agapimenoy-toy-filoy-zetermpergk",
-      "title": "ΟΦΗ-Άντερλεχτ: Ο Κόντης κόντρα στην ομάδα του αγαπημένου του φίλου Ζέτερμπεργκ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/25-11/2852779-1200x796.jpg",
-      "text": "ΟΦΗ-Άντερλεχτ: Ο Κόντης κόντρα στην ομάδα του αγαπημένου του φίλου Ζέτερμπεργκ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-25T20:36:06.773Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/athlitika/ofi-anterlecht-o-kontis-kontra-stin-omada-toy-agapimenoy-toy-filoy-zetermpergk",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290760798156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290760798156174",
-          "at": "2026-11-25T20:36:23.756Z"
         }
       }
     }
