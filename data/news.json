@@ -9,6 +9,18 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/1-12/screenshot-2026-12-01-080922.jpg",
     "summary": "Μεγάλες διαστάσεις παίρνει η υπόθεση της 36χρονης influencer, η οποία οδηγήθηκε στις γυναικείες φυλακές του Ελαιώνα Θηβών, καθώς οι καταγγελίες σε βάρος της ...",
     "author": null,
+    "featured": false
+  },
+  {
+    "id": "irakleio-gynaika-apeilise-ton-syzygo-tis-me-machairi-mprosta-sta-anilika-paidia-toys",
+    "title": "Ηράκλειο: Γυναίκα απείλησε τον σύζυγό της με μαχαίρι, μπροστά στα ανήλικα παιδιά τους",
+    "url": "https://www.newshub.gr/el/kriti/irakleio-gynaika-apeilise-ton-syzygo-tis-me-machairi-mprosta-sta-anilika-paidia-toys",
+    "date": "2026-12-01T07:51:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/peripoliko-tzip.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/1-12/peripoliko-tzip.jpg",
+    "summary": "Άσχημες εικόνες εκτυλίχθηκαν μπροστά στα μάτια δυο ανήλικων παιδιών σε περιοχή του δήμου Αρχανών Αστερουσίων, όταν μια μητέρα απείλησε με μαχαίρι τον σύζυγό ...",
+    "author": null,
     "featured": true
   },
   {
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/26-11/1-62.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/26-11/1-62.jpg",
     "summary": "Στην υλοποίηση της πρώτης φάσης πεζοδρόμησης του μεγαλύτερου μέρους της κεντρικής πλατείας Αγίου Νικολάου (πλατείας Ελευθερίου Βενιζέλου) και των γύρω οδών π...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "drama-pos-apokalyfthike-i-dolofonia-toy-24chronoy-o-kath-omologian-drastis-ton-skotose-kai-ton-ethapse-se-chorafi",
-    "title": "Δράμα: Πώς αποκαλύφθηκε η δολοφονία του 24χρονου-Ο καθ’ ομολογίαν δράστης τον σκότωσε και τον έθαψε σε χωράφι",
-    "url": "https://www.newshub.gr/el/ellada/drama-pos-apokalyfthike-i-dolofonia-toy-24chronoy-o-kath-omologian-drastis-ton-skotose-kai-ton-ethapse-se-chorafi",
-    "date": "2026-11-26T11:43:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/26-11/astynomia-2.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/26-11/astynomia-2.jpg",
-    "summary": "Δολοφονία αποδείχτηκε τελικά πως ήταν η εξαφάνιση ενός 24χρονου στην Δράμα από τις 21 Νοεμβρίου. Από την αρχή τα βλέμματα των Αρχών είχαν στραφεί στον 50χρον...",
     "author": null,
     "featured": false
   },
