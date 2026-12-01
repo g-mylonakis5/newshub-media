@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261201174935-news-kontra-kefalogianni-doyka-gia-ta-spitakia-anakyklosis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/kontra-kefalogianni-doyka-gia-ta-spitakia-anakyklosis",
+      "title": "Κόντρα Κεφαλογιάννη-Δούκα για  τα “Σπιτάκια Ανακύκλωσης”",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/ddd.jpg",
+      "text": "Κόντρα Κεφαλογιάννη-Δούκα για  τα “Σπιτάκια Ανακύκλωσης”",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-01T17:49:35.166Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/kontra-kefalogianni-doyka-gia-ta-spitakia-anakyklosis"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
