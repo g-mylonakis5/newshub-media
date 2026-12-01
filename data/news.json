@@ -9,7 +9,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/1-12/christougenna-dentro.jpg",
     "summary": "Έως και τη Δευτέρα 21 Δεκεμβρίου θα πρέπει να έχει καταβληθεί στους τραπεζικούς λογαριασμούς των εργαζομένων του ιδιωτικού τομέα το Δώρο Χριστουγέννων 2026...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "festival-kinimatografoy-chanion-ta-paidia-miloyn-gia-tin-anapiria-mia-xechoristi-enotita-tainion",
@@ -69,7 +69,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/1-12/exoikonomo.jpg",
     "summary": "&lsquo;Εως τις 31 Μαρτίου 2027 παρατείνεται η προθεσμία για την ολοκλήρωση των εγκεκριμένων παρεμβάσεων ενεργειακής αναβάθμισης κατοικιών και επιχειρήσεων γι...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "chania-gia-tin-kathysterisi-stin-kataskeyi-limnodexamenis-eloys-zita-apantiseis-i-laiki-syspeirosi",
