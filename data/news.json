@@ -9,7 +9,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/1-12/6997565.jpg",
     "summary": "Σε τροχιά ανάπτυξης κοντά στο 2% για την τριετία 2026-2028 εκτιμά ότι θα κινηθεί η ελληνική οικονομία ο διοικητής της Τράπεζας της Ελλάδος, Γιάννης Στουρνάρα...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "christoygenna-ston-dimo-faistoy-fotagogiseis-christoygenniatikon-dentron-se-moires-zaro-kai-tympaki",
@@ -45,7 +45,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/1-12/domh-katoikoi-athanatoi.jpg",
     "summary": "Για μια ακόμη βραδιά οι κάτοικοι της περιοχής Ηρακλείου Μοιρών βρέθηκαν έξω από τη Δομή των Αθανατων.\r\n\r\nΑιτία η νέα κινητικότητα που παρατηρείται έξω από τη...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "nikos-androylakis-i-diafthora-sas-stoichizei-panakriva-ston-elliniko-lao",
