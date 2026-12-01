@@ -9,7 +9,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/1-12/dikaiosini.jpg",
     "summary": "Ανεπίτρεπτη παρέμβαση στο έργο της Δικαιοσύνης, συνιστούν οι δημόσιες τοποθετήσεις υπουργών σχετικά με το ένταλμα σύλληψης σε βάρος εκδότη εφημερίδας, αναφέρ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "travel-tuesday-simera-i-black-friday-ton-aeroporikon-eisitirion",
@@ -34,6 +34,18 @@
     "summary": "Έως και τη Δευτέρα 21 Δεκεμβρίου θα πρέπει να έχει καταβληθεί στους τραπεζικούς λογαριασμούς των εργαζομένων του ιδιωτικού τομέα το Δώρο Χριστουγέννων 2026...",
     "author": null,
     "featured": false
+  },
+  {
+    "id": "domi-metanaston-pleyris-i-domi-kratisis-sto-irakleio-leitoyrgei-kanonika-i-aitisi-anastolis-aporrifthike",
+    "title": "Δομή Μεταναστών: Πλεύρης- Η δομή κράτησης στο Ηράκλειο λειτουργεί κανονικά- Η αίτηση αναστολής απορρίφθηκε",
+    "url": "https://www.newshub.gr/el/kriti/domi-metanaston-pleyris-i-domi-kratisis-sto-irakleio-leitoyrgei-kanonika-i-aitisi-anastolis-aporrifthike",
+    "date": "2026-12-01T10:00:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/dome-skouloude.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/1-12/dome-skouloude.jpg",
+    "summary": "Κανονικά λειτουργεί πλέον η δομή κράτησης μεταναστών στο Ηράκλειο Κρήτης, με τον υπουργό Μετανάστευσης και Ασύλου, Θάνο Πλεύρη, να υπογραμμίζει ότι είναι προ...",
+    "author": null,
+    "featured": true
   },
   {
     "id": "festival-kinimatografoy-chanion-ta-paidia-miloyn-gia-tin-anapiria-mia-xechoristi-enotita-tainion",
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/26-11/narkotika-thess.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/26-11/narkotika-thess.jpg",
     "summary": "Περισσότερα από 66 κιλά ακατέργαστης κάνναβης εντόπισαν και κατέσχεσαν αστυνομικοί σε περιοχή της Θεσπρωτίας, στο πλαίσιο επιχείρησης για την αντιμετώπιση τη...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "synaylia-me-to-moysiko-synolo-giagkini-apo-tin-perifereia-kritis-sta-peza",
-    "title": "Συναυλία με το μουσικό σύνολο «Γιαγκίνι» από την Περιφέρεια Κρήτης στα Πεζά",
-    "url": "https://www.newshub.gr/el/kriti/synaylia-me-to-moysiko-synolo-giagkini-apo-tin-perifereia-kritis-sta-peza",
-    "date": "2026-11-26T14:04:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/26-11/giagini_nov2026_story.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/26-11/giagini_nov2026_story.jpg",
-    "summary": "Η Περιφέρεια Κρήτης, συνεχίζοντας τις 16ήμερες δράσεις της για την πρόληψη και την αντιμετώπιση της βίας κατά των γυναικών και των κοριτσιών, διοργανώνει σήμ...",
     "author": null,
     "featured": false
   },
