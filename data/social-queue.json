@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261201052909-news-xana-sta-dikastiria-oi-idioktites-akiniton-gia-perioysies-poy-diekdikei-to-dimosio",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/xana-sta-dikastiria-oi-idioktites-akiniton-gia-perioysies-poy-diekdikei-to-dimosio",
-      "title": "Ξανά στα δικαστήρια οι ιδιοκτήτες ακινήτων για περιουσίες που διεκδικεί το Δημόσιο",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/dasika-akinita-768x431.jpg",
-      "text": "Ξανά στα δικαστήρια οι ιδιοκτήτες ακινήτων για περιουσίες που διεκδικεί το Δημόσιο",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-01T05:29:09.519Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/xana-sta-dikastiria-oi-idioktites-akiniton-gia-perioysies-poy-diekdikei-to-dimosio"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261201052909-news-xana-sta-dikastiria-oi-idioktites-akiniton-gia-perioysies-poy-diekdikei-to-dimosio",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/xana-sta-dikastiria-oi-idioktites-akiniton-gia-perioysies-poy-diekdikei-to-dimosio",
+      "title": "Ξανά στα δικαστήρια οι ιδιοκτήτες ακινήτων για περιουσίες που διεκδικεί το Δημόσιο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/dasika-akinita-768x431.jpg",
+      "text": "Ξανά στα δικαστήρια οι ιδιοκτήτες ακινήτων για περιουσίες που διεκδικεί το Δημόσιο",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-01T05:29:09.519Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/xana-sta-dikastiria-oi-idioktites-akiniton-gia-perioysies-poy-diekdikei-to-dimosio",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291462792156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291462792156174",
+          "at": "2026-12-01T05:29:27.413Z"
+        }
+      }
     },
     {
       "id": "20261130224906-news-sta-kagkela-agrotes-kai-ktinotrofoi-gia-to-neo-fiasko-pliromis-tis-prokatavolis-ton-epidotiseon",
@@ -4579,28 +4586,6 @@
           "id": "202690759587075_122290759136156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290759136156174",
           "at": "2026-11-25T20:21:16.349Z"
-        }
-      }
-    },
-    {
-      "id": "20261125201242-news-aerodromia-mia-anasa-apo-ta-80-ekat-epivates-sto-dekamino-toy-2026-neo-istoriko-rekor-sto-nikos-kazantzakis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/aerodromia-mia-anasa-apo-ta-80-ekat-epivates-sto-dekamino-toy-2026-neo-istoriko-rekor-sto-nikos-kazantzakis",
-      "title": "Αεροδρόμια: Μια ανάσα από τα 80 εκατ. επιβάτες στο δεκάμηνο του 2026 – Νέο ιστορικό ρεκόρ στο «Νίκος Καζαντζάκης»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/25-11/aerodromio-hrakleioy2.jpg",
-      "text": "Αεροδρόμια: Μια ανάσα από τα 80 εκατ. επιβάτες στο δεκάμηνο του 2026 – Νέο ιστορικό ρεκόρ στο «Νίκος Καζαντζάκης»",
-      "targets": [
-        "facebook"
-      ],
-      "status": "done",
-      "at": "2026-11-25T20:12:42.690Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/aerodromia-mia-anasa-apo-ta-80-ekat-epivates-sto-dekamino-toy-2026-neo-istoriko-rekor-sto-nikos-kazantzakis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290758338156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290758338156174",
-          "at": "2026-11-25T20:13:06.833Z"
         }
       }
     }
