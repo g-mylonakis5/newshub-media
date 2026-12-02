@@ -982,7 +982,7 @@ function newsletterForm(pou, up = ''){
       </p>
       <p class="nl-mark">Δύο με τρεις φορές την εβδομάδα</p>
       <p class="nl-sub">Οι ειδήσεις της Κρήτης Τρίτη και Πέμπτη, τα επεισόδια
-        και τα βίντεο κάθε Παρασκευή. Καμία διαφήμιση.</p>
+        και τα βίντεο κάθε Παρασκευή.</p>
     </div>
 
     <form class="nl-form" method="post" action="/newsletter/engrafi">
@@ -6358,6 +6358,11 @@ ${/* Straight after the lead story, before the flow. The most valuable
      second. */ ''}
 ${adSlot('home-hero', 'leaderboard')}
 
+${/* Πάνω από τα «Τελευταία» — ρητή επιλογή του αφεντικού. Ψηλότερα από
+     εδώ δεν πάει: η αρχική ανοίγει με ΜΙΑ είδηση σε όλο το πλάτος και
+     τίποτα δεν μπαίνει πάνω από αυτήν. */ ''}
+${newsletterForm('home')}
+
   <section class="band band--latest">
 ${/* Just "Τελευταία", not "Τελευταία επεισόδια": the flow carries
      articles and videos too. The heading has to be true about what is
@@ -6385,12 +6390,6 @@ ${/* Must read sits between the shows and the topics: our own material
      has been shown, and the reader gets a pause with news before the deep
      part of the page. */ ''}
 ${mustReadSection(articles, curation, onTop)}
-
-${/* Η φόρμα εδώ, αμέσως μετά τα must read. Ήταν στο τέλος της σελίδας,
-     δίπλα στη φόρμα του υποσέλιδου — οι δύο έμοιαζαν με μία και κανείς
-     δεν έφτανε ως εκεί. Εδώ ο αναγνώστης μόλις είδε ακριβώς τα άρθρα
-     που υπόσχεται το δελτίο της Τρίτης και της Πέμπτης. */ ''}
-${newsletterForm('home')}
 
 ${/* Opinions right below: same source, same box, different kind of
      reading. News says what happened, opinion says who claims it — hence
