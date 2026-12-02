@@ -942,15 +942,17 @@ ${p(2, '</div>')}
 ${pad}</div>`;
 }
 
-// OFF until the sending side works. The form must not appear before a
-// confirmation email can actually go out: someone would sign up, wait for
-// a message that never arrives, and write us off. Everything behind it —
-// the four endpoints in functions/newsletter/, the KV namespace — is
-// already in place. One line back to true shows it in both places.
+// ΑΝΟΙΧΤΟ από τις 2 Δεκ 2026. Έμεινε κλειστό όσο δεν υπήρχε αποστολή:
+// κάποιος θα γραφόταν, θα περίμενε email επιβεβαίωσης που δεν θα ερχόταν
+// ποτέ, και θα μας έγραφε στα παλιά του τα παπούτσια.
 //
-// Before flipping it: a Brevo account, BREVO_KLEIDI and NEWSLETTER_FROM in
-// the Pages settings, and SPF/DKIM/DMARC on newshubmedia.gr.
-const NEWSLETTER_ON = false;
+// Δοκιμάστηκαν πριν ανοίξει: εγγραφή, επιβεβαίωση, διαγραφή, το δελτίο
+// των podcast και το δελτίο των ειδήσεων — όλα με αληθινά μηνύματα.
+//
+// Αν ποτέ χρειαστεί να κλείσει, αυτή η μία γραμμή σβήνει τη φόρμα και
+// από τις δύο θέσεις. Τα endpoints μένουν ζωντανά, οπότε οι σύνδεσμοι
+// διαγραφής στα ήδη σταλμένα email συνεχίζουν να δουλεύουν.
+const NEWSLETTER_ON = true;
 
 // The signup form. Two places (footer, homepage) off one function, so the
 // wording and the markup cannot drift apart.
