@@ -1,5 +1,17 @@
 [
   {
+    "id": "rethymno-i-paradosiaki-keramiki-tis-kritis-sto-epikentro-ekdilosis-ta-tessera-istorika-aggeioplastika-kentra",
+    "title": "Ρέθυμνο: Η παραδοσιακή κεραμική της Κρήτης στο επίκεντρο εκδήλωσης – Τα τέσσερα ιστορικά αγγειοπλαστικά κέντρα",
+    "url": "https://www.newshub.gr/el/istoria-politismos/rethymno-i-paradosiaki-keramiki-tis-kritis-sto-epikentro-ekdilosis-ta-tessera-istorika-aggeioplastika-kentra",
+    "date": "2026-12-02T12:29:00.000Z",
+    "category": "Ιστορία",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/dt-5.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/2-12/dt-5.jpg",
+    "summary": "Την ιστορία, την εξέλιξη αλλά και το μέλλον της παραδοσιακής κεραμικής στην Κρήτη ανέδειξε η διάλεξη της αρχαιολόγου και συγγραφέα Ειρήνης Γαβριλάκη, που πρα...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "roympio-gia-ton-polemo-stin-oykrania-o-kindynos-exaplosis-tis-sygkroysis-echei-ayxithei-anisychitika",
     "title": "Ρούμπιο για τον πόλεμο στην Ουκρανία: Ο  κίνδυνος εξάπλωσης της σύγκρουσης έχει αυξηθεί ανησυχητικά",
     "url": "https://www.newshub.gr/el/geopolitiki/roympio-gia-ton-polemo-stin-oykrania-o-kindynos-exaplosis-tis-sygkroysis-echei-ayxithei-anisychitika",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/2-12/oukrania-stratioes-ape.jpg",
     "summary": "Την ανησυχία του για την εξάπλωση του πολέμου στην Ουκρανία σε άλλες χώρες συμπεριλαμβανομένων κρατών-μελών του ΝΑΤΟ, εξέφρασε σήμερα (02.12.2026) ο Μάρκο Ρο...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "kate-middleton-ypodechetai-ta-christoygenna-me-entyposiaki-mple-emfanisi",
@@ -7232,18 +7244,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/27-11/kynegi-thesaurou-1.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/27-11/kynegi-thesaurou-1.jpg",
     "summary": "Μια πρόωρη, αλλά ζωογόνα αποκριάτικη αύρα διαχύθηκε σήμερα το μεσημέρι στο Δημαρχείο Ρεθύμνης με την ευκαιρία της εθιμοτυπικής, αλλά και ουσιαστικής επίσκεψη...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "germania-enekrine-proypologismo-556-dis-gia-to-2027-me-neo-daneismo-ano-ton-210-dis-gia-amyna-kai-koinoniki-politiki",
-    "title": "Γερμανία: Ενέκρινε προϋπολογισμό €556 δισ. για το 2027, με νέο δανεισμό άνω των 210 δισ. για άμυνα και κοινωνική πολιτική",
-    "url": "https://www.newshub.gr/el/kosmos/germania-enekrine-proypologismo-556-dis-gia-to-2027-me-neo-daneismo-ano-ton-210-dis-gia-amyna-kai-koinoniki-politiki",
-    "date": "2026-11-27T16:02:00.000Z",
-    "category": "Κόσμος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/27-11/maketa-merz-2.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/27-11/maketa-merz-2.jpg",
-    "summary": "Προϋπολογισμό ύψους 556 δισ. ευρώ ενέκρινε το γερμανικό κοινοβούλιο για το 2027, ο οποίος προβλέπει σημαντική αύξηση των δαπανών για την άμυνα και τις υποδομ...",
     "author": null,
     "featured": false
   },
