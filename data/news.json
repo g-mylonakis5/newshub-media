@@ -1,5 +1,17 @@
 [
   {
+    "id": "rythmisi-120-doseon-poies-ofeiles-entassontai-kai-poies-einai-oi-proypotheseis",
+    "title": "Ρύθμιση 120 δόσεων: Ποιες οφειλές εντάσσονται και ποιες είναι οι προϋποθέσεις",
+    "url": "https://www.newshub.gr/el/oikonomia/rythmisi-120-doseon-poies-ofeiles-entassontai-kai-poies-einai-oi-proypotheseis",
+    "date": "2026-12-02T12:47:00.000Z",
+    "category": "Οικονομία",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/chrema-euro.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/2-12/chrema-euro.jpg",
+    "summary": "Δημοσιεύτηκε την Τρίτη 01/12/2026 στην ιστοσελίδα του e-ΕΦΚΑ η εγκύκλιος 25/2026 για τη νέα ρύθμιση οφειλών προς τα ασφαλιστικά ταμεία σε έως 120 μηνιαίες δό...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "o-pyrros-dimas-gia-katigories-poy-varainoyn-ton-aderfo-toy-echo-empistosyni-sti-dikaiosyni",
     "title": "Ο Πύρρος Δήμας για κατηγορίες που βαραίνουν τον  αδερφό του: «Έχω εμπιστοσύνη στη δικαιοσύνη»",
     "url": "https://www.newshub.gr/el/ellada/o-pyrros-dimas-gia-katigories-poy-varainoyn-ton-aderfo-toy-echo-empistosyni-sti-dikaiosyni",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/2-12/pyrros-demas.jpg",
     "summary": "Ο Πύρρος Δήμας μίλησε στο podcast της Χρίσλας Γεωργακοπούλου για τις κατηγορίες που βαραίνουν τον αδερφό του, Οδυσσέα Δήμα, εκφράζοντας την εμπιστοσύνη του π...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "rethymno-i-paradosiaki-keramiki-tis-kritis-sto-epikentro-ekdilosis-ta-tessera-istorika-aggeioplastika-kentra",
@@ -7232,18 +7244,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/27-11/809b9120-ap18234738705587.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/27-11/809b9120-ap18234738705587.jpg",
     "summary": "Εκτός λειτουργίας τέθηκαν σήμερα Παρασκευή (27/11) ορισμένες υπηρεσίες του βρετανικού υπουργείου Εργασίας και Συντάξεων λόγω ενός «κυβερνοπεριστατικού ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "spitakia-anakyklosis-kakoyrgimatikes-dioxeis-stoys-tesseris-syllifthentes",
-    "title": "Σπιτάκια Ανακύκλωσης: Κακουργηματικές διώξεις στους τέσσερις συλληφθέντες",
-    "url": "https://www.newshub.gr/el/ellada/spitakia-anakyklosis-kakoyrgimatikes-dioxeis-stoys-tesseris-syllifthentes",
-    "date": "2026-11-27T16:18:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/27-11/spitakia_anakiklosis_1yhhtnjt.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/27-11/spitakia_anakiklosis_1yhhtnjt.jpg",
-    "summary": "Στην άσκηση ποινικής δίωξης σε βάρος των συλληφθέντων για τα «Σπιτάκια Ανακύκλωσης» προχώρησε η Ευρωπαϊκή Εισαγγελία.\r\n\r\nΣύμφωνα πληροφορίες του ...",
     "author": null,
     "featured": false
   },
