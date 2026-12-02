@@ -1,5 +1,17 @@
 [
   {
+    "id": "irakleio-christoygenna-anakoinothike-to-eortastiko-orario-ton-katastimaton-poies-kyriakes-tha-einai-anoichta",
+    "title": "Ηράκλειο - Χριστούγεννα: Ανακοινώθηκε το εορταστικό ωράριο των καταστημάτων, ποιες Κυριακές θα είναι ανοιχτά",
+    "url": "https://www.newshub.gr/el/kriti/irakleio-christoygenna-anakoinothike-to-eortastiko-orario-ton-katastimaton-poies-kyriakes-tha-einai-anoichta",
+    "date": "2026-12-02T12:56:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/agora-christougenna.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/2-12/agora-christougenna.jpg",
+    "summary": "Το εορταστικό ωράριο λειτουργίας των εμπορικών καταστημάτων για την περίοδο των Χριστουγέννων και της Πρωτοχρονιάς ανακοίνωσε ο Εμπορικός Σύλλογος Ηρακλείου....",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "rythmisi-120-doseon-poies-ofeiles-entassontai-kai-poies-einai-oi-proypotheseis",
     "title": "Ρύθμιση 120 δόσεων: Ποιες οφειλές εντάσσονται και ποιες είναι οι προϋποθέσεις",
     "url": "https://www.newshub.gr/el/oikonomia/rythmisi-120-doseon-poies-ofeiles-entassontai-kai-poies-einai-oi-proypotheseis",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/2-12/chrema-euro.jpg",
     "summary": "Δημοσιεύτηκε την Τρίτη 01/12/2026 στην ιστοσελίδα του e-ΕΦΚΑ η εγκύκλιος 25/2026 για τη νέα ρύθμιση οφειλών προς τα ασφαλιστικά ταμεία σε έως 120 μηνιαίες δό...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "o-pyrros-dimas-gia-katigories-poy-varainoyn-ton-aderfo-toy-echo-empistosyni-sti-dikaiosyni",
@@ -7232,18 +7244,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/27-11/b62b7376-fortigo.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/27-11/b62b7376-fortigo.jpg",
     "summary": "Δικογραφία για έκθεση ανηλίκου σε κίνδυνο, η οποία υποβλήθηκε στον αρμόδιο εισαγγελέα σχηματίσθηκε σε βάρος ενός 53χρονου οποίος φέρεται να έβαλε τον 7χρονο ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "in-vasileio-pithani-kakovoyli-kyvernoepithesi-sto-ypoyrgeio-ergasias-leei-i-ntaoyningk-strit",
-    "title": "Ην. Βασίλειο: Πιθανή κακόβουλη κυβερνοεπίθεση στο υπουργείο Εργασίας λέει η Ντάουνινγκ Στριτ",
-    "url": "https://www.newshub.gr/el/kosmos/in-vasileio-pithani-kakovoyli-kyvernoepithesi-sto-ypoyrgeio-ergasias-leei-i-ntaoyningk-strit",
-    "date": "2026-11-27T16:26:00.000Z",
-    "category": "Κόσμος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/27-11/809b9120-ap18234738705587.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/27-11/809b9120-ap18234738705587.jpg",
-    "summary": "Εκτός λειτουργίας τέθηκαν σήμερα Παρασκευή (27/11) ορισμένες υπηρεσίες του βρετανικού υπουργείου Εργασίας και Συντάξεων λόγω ενός «κυβερνοπεριστατικού ...",
     "author": null,
     "featured": false
   },
