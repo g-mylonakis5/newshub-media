@@ -1,5 +1,17 @@
 [
   {
+    "id": "sto-irakleio-o-giorgos-floridis-gia-tis-ypografes-misthosis-toy-ktirioy-ote-kai-tis-ergasies-apokatastasis-sto-dikastiko-megaro",
+    "title": "Στο Ηράκλειο ο Γιώργος Φλωρίδης για τις υπογραφές μίσθωσης του κτιρίου ΟΤΕ και τις εργασίες αποκατάστασης στο Δικαστικό Μέγαρο",
+    "url": "https://www.newshub.gr/el/kriti/sto-irakleio-o-giorgos-floridis-gia-tis-ypografes-misthosis-toy-ktirioy-ote-kai-tis-ergasies-apokatastasis-sto-dikastiko-megaro",
+    "date": "2026-12-02T07:20:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/floridis.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/2-12/floridis.jpg",
+    "summary": "Σημερα θα πραγματοποιηθεί η τελετή υπογραφής της προγραμματικής σύμβασης, για τις εργασίες αποκατάστασης του Δικαστικού Μεγάρου Ηρακλείου παρουσία του Υ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "egkainiazetai-simera-i-monada-tritovathmias-epexergasias-lymaton-tis-deyai",
     "title": "Εγκαινιάζεται σήμερα η Μονάδα Τριτοβάθμιας Επεξεργασίας Λυμάτων της ΔΕΥΑΗ",
     "url": "https://www.newshub.gr/el/kriti/egkainiazetai-simera-i-monada-tritovathmias-epexergasias-lymaton-tis-deyai",
@@ -229,7 +241,7 @@
       "url": "https://www.newshub.gr/el/christoforos-papadakis",
       "photo": "https://static.newshub.gr/files/2020/arthrografoi/437541844_1861797820927193_3188064257127102048_n.jpg"
     },
-    "featured": true
+    "featured": false
   },
   {
     "id": "ypothesi-techan-oloklirothikan-oi-dyo-protes-apologies-gia-ta-spitakia-anakyklosis",
@@ -7232,18 +7244,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/27-11/rosi.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/27-11/rosi.jpg",
     "summary": "Έναν ακήρυχτο πόλεμο κατά της Ευρώπης διεξάγει η Ρωσία, σύμφωνα με ανάλυση του Διεθνούς Ινστιτούτου Στρατηγικών Μελετών (IISS), το οποίο προειδοποιεί για τον...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "politiki-ekdilosi-tis-k-o-irakleioy-toy-kke-to-savvato-me-omiliti-ton-kyrillo-papastayroy",
-    "title": "Πολιτική εκδήλωση της Κ.Ο. Ηρακλείου του ΚΚΕ το Σάββατο με ομιλητή τον Κύριλλο Παπασταύρου",
-    "url": "https://www.newshub.gr/el/kriti/politiki-ekdilosi-tis-k-o-irakleioy-toy-kke-to-savvato-me-omiliti-ton-kyrillo-papastayroy",
-    "date": "2026-11-27T12:30:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/27-11/gorgopotamos-05.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/27-11/gorgopotamos-05.jpg",
-    "summary": "Η Κομματική Οργάνωση Ηρακλείου του ΚΚΕ διοργανώνει πολιτική εκδήλωση με θέμα: «Απεμπλοκή από τους ενεργειακούς σχεδιασμούς και τους πολέμους ...",
     "author": null,
     "featured": false
   },
