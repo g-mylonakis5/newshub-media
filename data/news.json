@@ -1,5 +1,21 @@
 [
   {
+    "id": "emparos-esoteriki-metanasteysi-elaioparagogon-pane-na-doylepsoyn-sto-aerodromio-kastelioy-kai-paratoyn-amazeytes-tis-elies-toys",
+    "title": "Έμπαρος: Εσωτερική μετανάστευση ελαιοπαραγωγών – Πάνε να δουλέψουν στο αεροδρόμιο Καστελίου και παρατούν αμάζευτες τις ελιές τους!",
+    "url": "https://www.newshub.gr/el/kriti/emparos-esoteriki-metanasteysi-elaioparagogon-pane-na-doylepsoyn-sto-aerodromio-kastelioy-kai-paratoyn-amazeytes-tis-elies-toys",
+    "date": "2026-12-02T05:00:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/perogiannakes-giorgos.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/2-12/perogiannakes-giorgos.jpg",
+    "summary": "Εγκαταλείπουν τις ελιές τους και πάνε να δουλέψουν στις οικοδομικές εργασίες του νέου αεροδρομίου στο Καστέλι, για να μην πεινάσουν τα παιδιά τους. Ποιοι; Ελ...",
+    "author": {
+      "name": "Χριστόφορος Παπαδάκης",
+      "url": "https://www.newshub.gr/el/christoforos-papadakis",
+      "photo": "https://static.newshub.gr/files/2020/arthrografoi/437541844_1861797820927193_3188064257127102048_n.jpg"
+    },
+    "featured": true
+  },
+  {
     "id": "ypothesi-techan-oloklirothikan-oi-dyo-protes-apologies-gia-ta-spitakia-anakyklosis",
     "title": "Υπόθεση ΤΕΧΑΝ: Ολοκληρώθηκαν οι δύο πρώτες απολογίες για τα σπιτάκια ανακύκλωσης",
     "url": "https://www.newshub.gr/el/ellada/ypothesi-techan-oloklirothikan-oi-dyo-protes-apologies-gia-ta-spitakia-anakyklosis",
@@ -153,7 +169,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/1-12/dikasthrio-hrakleioy.jpg",
     "summary": "Ομόφωνα αθώος κρίθηκε σήμερα 1/12 από το Μικτό Ορκωτό Δικαστήριο Ηρακλείου ένας 52χρονος συντοπίτης μας ο οποίος το Νοέμβριο του 2024, είχε κατηγορηθεί από τ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "christoygenna-ston-dimo-faistoy-fotagogiseis-christoygenniatikon-dentron-se-moires-zaro-kai-tympaki",
@@ -7228,18 +7244,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/27-11/nea-aristera-ape-mpe.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/27-11/nea-aristera-ape-mpe.jpg",
     "summary": "Την αντίθεσή της στην προγραμματισμένη παρουσία του Ηλία Κασιδιάρη σε πολιτική εκδήλωση στη Χερσόνησο εκφράζει η Νέα Αριστερά, με ανακοίνωσή της.\r\n\r\nΤο κόμμα...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "irakleio-se-exelixi-oi-ergasies-apokatastasi-stin-krini-morozini-pote-tha-trexei-xana-nero-apo-ta-istorika-liontaria",
-    "title": "Ηράκλειο: Σε εξέλιξη οι εργασίες αποκατάσταση στην Κρήνη Μοροζίνι – Πότε θα τρέξει ξανά νερό από τα ιστορικά \"Λιοντάρια\"",
-    "url": "https://www.newshub.gr/el/kriti/irakleio-se-exelixi-oi-ergasies-apokatastasi-stin-krini-morozini-pote-tha-trexei-xana-nero-apo-ta-istorika-liontaria",
-    "date": "2026-11-27T09:50:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/27-11/liontaria-krene-morozini-.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/27-11/liontaria-krene-morozini-.jpg",
-    "summary": "Έως τα τέλη Μαρτίου 2027 αναμένεται να ολοκληρωθούν οι εργασίες συντήρησης και αποκατάστασης στην Κρήνη Μοροζίνι, με στόχο να επανέλθει η λειτουργία της και ...",
     "author": null,
     "featured": false
   },
