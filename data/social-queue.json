@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261202143918-news-marathonia-akroasi-11-oron-gia-ton-choyangk-sto-kogkreso-arneitai-oti-edose-empisteytikes-plirofories-stin-eromeni-toy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/marathonia-akroasi-11-oron-gia-ton-choyangk-sto-kogkreso-arneitai-oti-edose-empisteytikes-plirofories-stin-eromeni-toy",
+      "title": "Μαραθώνια ακρόαση 11 ωρών για τον Χουάνγκ στο Κογκρέσο: Αρνείται ότι έδωσε εμπιστευτικές πληροφορίες στην ερωμένη του",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/huang_nvidia_congress.jpg",
+      "text": "Μαραθώνια ακρόαση 11 ωρών για τον Χουάνγκ στο Κογκρέσο: Αρνείται ότι έδωσε εμπιστευτικές πληροφορίες στην ερωμένη του",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-02T14:39:18.003Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/marathonia-akroasi-11-oron-gia-ton-choyangk-sto-kogkreso-arneitai-oti-edose-empisteytikes-plirofories-stin-eromeni-toy"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
