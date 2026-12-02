@@ -513,7 +513,10 @@ function ldBlock(nodes){
 // σελίδας. Δες cardFor().
 function page({ title, body, depth = 0, scripts = [], description = '', image = '', share = '', url = '', type = 'website', prev = '', next = '', canonical = '', jsonld = null }){
   const up = depth === 0 ? '' : '../';
+  // newsletter.js rides along with the form: it is in the footer, so it
+  // is on every page. Nothing loads while the form is switched off.
   const vasika = (GA4 || ADSENSE) ? ['player.js', 'synainesi.js'] : ['player.js'];
+  if (NEWSLETTER_ON) vasika.push('newsletter.js');
 
   const tags = vasika.concat(scripts.filter((s) => vasika.indexOf(s) === -1))
     .map((s) => `  <script src="${up}${s}${assetVersion(s)}" defer></script>`)
@@ -939,6 +942,54 @@ ${p(2, '</div>')}
 ${pad}</div>`;
 }
 
+// OFF until the sending side works. The form must not appear before a
+// confirmation email can actually go out: someone would sign up, wait for
+// a message that never arrives, and write us off. Everything behind it —
+// the four endpoints in functions/newsletter/, the KV namespace — is
+// already in place. One line back to true shows it in both places.
+//
+// Before flipping it: a Brevo account, BREVO_KLEIDI and NEWSLETTER_FROM in
+// the Pages settings, and SPF/DKIM/DMARC on newshubmedia.gr.
+const NEWSLETTER_ON = false;
+
+// The signup form. Two places (footer, homepage) off one function, so the
+// wording and the markup cannot drift apart.
+//
+// Works without JavaScript: it is a real <form> with method="post", so a
+// browser with JS off still posts it and lands on the endpoint's own
+// answer. newsletter.js upgrades it in place — see public/newsletter.js.
+function newsletterForm(pou){
+  if (!NEWSLETTER_ON) return '';
+
+  const id = `nl-${pou}`;
+
+  return `  <section class="nl nl--${pou}" data-newsletter>
+    <div class="nl-text">
+      <p class="nl-mark">Κάθε Παρασκευή στο email σου</p>
+      <p class="nl-sub">Τα καλύτερα από την εβδομάδα — επεισόδια, βίντεο και
+        οι ειδήσεις της Κρήτης. Ένα μήνυμα, καμία διαφήμιση.</p>
+    </div>
+
+    <form class="nl-form" method="post" action="/newsletter/engrafi">
+      <label class="nl-label" for="${id}">Η διεύθυνση email σου</label>
+      <input class="nl-input" id="${id}" type="email" name="email" required
+             autocomplete="email" inputmode="email" placeholder="email@example.gr">
+
+      ${/* The honeypot. Hidden from eyes AND from screen readers, and
+           tabindex="-1" keeps the keyboard out of it — otherwise someone
+           tabbing through the page would fill it and be silently dropped.
+           Bots fill whatever they find. */ ''}
+      <div class="nl-trap" aria-hidden="true">
+        <label for="${id}-w">Μην συμπληρώσεις αυτό το πεδίο</label>
+        <input id="${id}-w" type="text" name="website" tabindex="-1" autocomplete="off">
+      </div>
+
+      <button class="nl-go" type="submit">Εγγραφή</button>
+      <p class="nl-note" data-nl-note role="status" aria-live="polite"></p>
+    </form>
+  </section>`;
+}
+
 function siteFooter(depth = 0){
   const up = depth === 0 ? '' : '../';
   const year = new Date().getFullYear();
@@ -956,6 +1007,7 @@ function siteFooter(depth = 0){
     .join('\n      ');
 
   return `  <footer class="site-footer">
+${newsletterForm('foot')}
     <nav class="foot-nav">
       ${nav}
     </nav>
@@ -6328,6 +6380,11 @@ ${adSlot('home-side', 'mpu')}
 ${newsTicker(articles)}
     </div>
   </div>
+
+${/* After the content, before the closing slogan. The reader who got this
+     far is the one worth asking — and the hero area stays untouched, the
+     way it was signed off. */ ''}
+${newsletterForm('home')}
 
 ${intro(episodes[0], videos[0])}`,
     // Site identity, once, here. Every other page refers to the same

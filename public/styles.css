@@ -6714,3 +6714,148 @@ body:has(.synainesi:not([hidden])) #page{ padding-bottom: 7rem; }
   .synainesi-btns{ width: 100%; }
   .synainesi-btn{ flex: 1; }
 }
+
+
+/* =====================================================================
+   NEWSLETTER — η φόρμα εγγραφής
+
+   Δύο θέσεις, ένα στυλ: .nl--home (λωρίδα στην αρχική, πριν το κλείσιμο)
+   και .nl--foot (μέσα στο υποσέλιδο, σε κάθε σελίδα).
+
+   Η φόρμα ΔΕΝ είναι διαφήμιση και δεν συμπεριφέρεται σαν διαφήμιση: δεν
+   σκεπάζει τίποτα, δεν κολλάει, δεν πετάγεται. Κρατάει το ύψος της από
+   την αρχή, όπως κάθε θέση στη σελίδα.
+   ===================================================================== */
+
+.nl{
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem 2.5rem;
+}
+
+.nl--home{
+  width: calc(100% - 2 * var(--edge));
+  max-width: calc(var(--wrap) - 2 * var(--edge));
+  margin: 4rem auto 0;
+  padding: 2rem 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+/* Στο υποσέλιδο η στοίβα είναι κατακόρυφη και κεντραρισμένη, όπως τα
+   υπόλοιπα παιδιά του .site-footer. */
+.nl--foot{
+  width: 100%;
+  max-width: 34rem;
+  flex-direction: column;
+  text-align: center;
+  gap: 1rem;
+}
+
+.nl-text{ flex: 1 1 18rem; }
+
+.nl-mark{
+  margin: 0 0 0.35rem;
+  font-family: var(--sans);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--audio);
+}
+
+.nl-sub{
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 1.05rem;
+  line-height: 1.5;
+  color: var(--read);
+}
+
+.nl-form{
+  flex: 1 1 22rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  align-items: center;
+}
+
+/* Η ετικέτα υπάρχει για τους αναγνώστες οθόνης. Δεν χρησιμοποιούμε
+   display:none — αυτό τη βγάζει και από εκείνους. */
+.nl-label{
+  position: absolute;
+  width: 1px; height: 1px;
+  margin: -1px; padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.nl-input{
+  flex: 1 1 14rem;
+  min-width: 0;
+  padding: 0.8rem 1rem;
+  font: inherit;
+  font-size: 0.95rem;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+
+.nl-input::placeholder{ color: var(--muted); }
+
+.nl-input:focus-visible{
+  outline: 2px solid var(--audio);
+  outline-offset: 1px;
+  border-color: transparent;
+}
+
+.nl-go{
+  flex: 0 0 auto;
+  padding: 0.8rem 1.6rem;
+  font-family: var(--sans);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--bg);
+  background: var(--audio);
+  border: 1px solid var(--audio);
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.nl-go:hover{ filter: brightness(1.08); }
+.nl-go:disabled{ opacity: 0.6; cursor: default; filter: none; }
+
+/* Η παγίδα για τα bots. Εκτός οθόνης αντί για display:none — κάποια
+   bots προσπερνούν ό,τι είναι κρυμμένο με display. */
+.nl-trap{
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+/* Το μήνυμα απάντησης. Κρατάει τη γραμμή του ακόμα και άδειο, ώστε να
+   μην πηδάει η σελίδα όταν εμφανιστεί. */
+.nl-note{
+  flex: 1 0 100%;
+  margin: 0;
+  min-height: 1.3em;
+  font-size: 0.85rem;
+  line-height: 1.3;
+  color: var(--muted);
+}
+
+.nl-note--ok{ color: var(--audio); }
+.nl-note--bad{ color: var(--news); }
+
+@media (max-width: 620px){
+  .nl--home{ margin-top: 3rem; padding: 1.5rem 0; }
+  .nl-go{ flex: 1 1 100%; }
+}
