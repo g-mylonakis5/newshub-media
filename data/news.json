@@ -1,5 +1,17 @@
 [
   {
+    "id": "o-pyrros-dimas-gia-katigories-poy-varainoyn-ton-aderfo-toy-echo-empistosyni-sti-dikaiosyni",
+    "title": "Ο Πύρρος Δήμας για κατηγορίες που βαραίνουν τον  αδερφό του: «Έχω εμπιστοσύνη στη δικαιοσύνη»",
+    "url": "https://www.newshub.gr/el/ellada/o-pyrros-dimas-gia-katigories-poy-varainoyn-ton-aderfo-toy-echo-empistosyni-sti-dikaiosyni",
+    "date": "2026-12-02T12:38:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/pyrros-demas.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/2-12/pyrros-demas.jpg",
+    "summary": "Ο Πύρρος Δήμας μίλησε στο podcast της Χρίσλας Γεωργακοπούλου για τις κατηγορίες που βαραίνουν τον αδερφό του, Οδυσσέα Δήμα, εκφράζοντας την εμπιστοσύνη του π...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "rethymno-i-paradosiaki-keramiki-tis-kritis-sto-epikentro-ekdilosis-ta-tessera-istorika-aggeioplastika-kentra",
     "title": "Ρέθυμνο: Η παραδοσιακή κεραμική της Κρήτης στο επίκεντρο εκδήλωσης – Τα τέσσερα ιστορικά αγγειοπλαστικά κέντρα",
     "url": "https://www.newshub.gr/el/istoria-politismos/rethymno-i-paradosiaki-keramiki-tis-kritis-sto-epikentro-ekdilosis-ta-tessera-istorika-aggeioplastika-kentra",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/2-12/dt-5.jpg",
     "summary": "Την ιστορία, την εξέλιξη αλλά και το μέλλον της παραδοσιακής κεραμικής στην Κρήτη ανέδειξε η διάλεξη της αρχαιολόγου και συγγραφέα Ειρήνης Γαβριλάκη, που πρα...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "roympio-gia-ton-polemo-stin-oykrania-o-kindynos-exaplosis-tis-sygkroysis-echei-ayxithei-anisychitika",
@@ -7232,18 +7244,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/27-11/spitakia_anakiklosis_1yhhtnjt.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/27-11/spitakia_anakiklosis_1yhhtnjt.jpg",
     "summary": "Στην άσκηση ποινικής δίωξης σε βάρος των συλληφθέντων για τα «Σπιτάκια Ανακύκλωσης» προχώρησε η Ευρωπαϊκή Εισαγγελία.\r\n\r\nΣύμφωνα πληροφορίες του ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "rethymno-anepisimi-premiera-sto-37o-kynigi-toy-thisayroy",
-    "title": "Ρέθυμνο: Ανεπίσημη πρεμιέρα στο 37ο Κυνήγι του Θησαυρού",
-    "url": "https://www.newshub.gr/el/kriti/rethymno-anepisimi-premiera-sto-37o-kynigi-toy-thisayroy",
-    "date": "2026-11-27T16:10:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/27-11/kynegi-thesaurou-1.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/27-11/kynegi-thesaurou-1.jpg",
-    "summary": "Μια πρόωρη, αλλά ζωογόνα αποκριάτικη αύρα διαχύθηκε σήμερα το μεσημέρι στο Δημαρχείο Ρεθύμνης με την ευκαιρία της εθιμοτυπικής, αλλά και ουσιαστικής επίσκεψη...",
     "author": null,
     "featured": false
   },
