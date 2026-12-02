@@ -1,5 +1,17 @@
 [
   {
+    "id": "stoyrnaras-anthektiki-i-elliniki-oikonomia-alla-i-energeiaki-krisi-diatirei-psila-ton-plithorismo",
+    "title": "Στουρνάρας: Ανθεκτική η ελληνική οικονομία, αλλά η ενεργειακή κρίση διατηρεί ψηλά τον πληθωρισμό",
+    "url": "https://www.newshub.gr/el/oikonomia/stoyrnaras-anthektiki-i-elliniki-oikonomia-alla-i-energeiaki-krisi-diatirei-psila-ton-plithorismo",
+    "date": "2026-12-02T15:42:00.000Z",
+    "category": "Οικονομία",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/stournaras.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/2-12/stournaras.jpg",
+    "summary": "Ανθεκτική παραμένει η ελληνική οικονομία, αλλά η νέα άνοδος των ενεργειακών τιμών ανακόπτει την αποκλιμάκωση του πληθωρισμού και επιβαρύνει τις προοπτικές, α...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "egkainiastike-i-monada-tritovathmias-epexergasias-tis-eel-irakleioy",
     "title": "Εγκαινιάστηκε η μονάδα τριτοβάθμιας επεξεργασίας της ΕΕΛ Ηρακλείου",
     "url": "https://www.newshub.gr/el/kriti/egkainiastike-i-monada-tritovathmias-epexergasias-tis-eel-irakleioy",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/2-12/942921723_1447905920723461_1444508225371230666_n.jpg",
     "summary": "Στην τελετή εγκαινίων του έργου «Προσθήκη τριτοβάθμιας επεξεργασίας στην ΕΕΛ Ηρακλείου και αξιοποίηση της εκροής για άρδευση», που πραγματοποιήθη...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "dexamenoploio-me-fortio-lng-chtypithike-apo-pyraylo-sta-stena-toy-ormoyz",
@@ -225,7 +237,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/2-12/kosmadake-dikegoros.jpg",
     "summary": "Στην υπογραφή δύο σημαντικών συμβάσεων, που διασφαλίζουν αξιοπρεπείς συνθήκες απονομής της Δικαιοσύνης στο Ηράκλειο και δρομολογούν την αποκατάσταση των υφισ...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "dimos-platania-protasi-gia-programma-dimotikis-odopoiias-400-ekat-eyro-kai-apodosi-poron-apo-to-telos-anthektikotitas-stoys-dimoys-1",
@@ -7232,18 +7244,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/27-11/screenshot-2026-11-27-192315.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/27-11/screenshot-2026-11-27-192315.jpg",
     "summary": "Ο Μάκης Δελαπόρτας βρέθηκε καλεσμένος στην εκπομπή &ldquo;Super Κατερίνα&rdquo; με αφορμή την κυκλοφορία του βιβλίου με ανέκδοτες φωτογραφίες της Αλίκης Βουγ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "fortigo-ploio-me-208-emporeymatokivotia-vythistike-anoichta-tis-koyvas-enas-nekros-kai-treis-agnooymenoi",
-    "title": "Φορτηγό πλοίο με 208 εμπορευματοκιβώτια βυθίστηκε ανοιχτά της Κούβας, ένας νεκρός και τρεις αγνοούμενοι",
-    "url": "https://www.newshub.gr/el/kosmos/fortigo-ploio-me-208-emporeymatokivotia-vythistike-anoichta-tis-koyvas-enas-nekros-kai-treis-agnooymenoi",
-    "date": "2026-11-27T19:22:00.000Z",
-    "category": "Κόσμος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/27-11/halima-mkt.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/27-11/halima-mkt.jpg",
-    "summary": "Ένας ναυτικός έχασε τη ζωή του και άλλοι τρεις αγνοούνται μετά τη βύθιση φορτηγού πλοίου υπό σημαία Παναμά, το οποίο μετέφερε 208 εμπορευματοκιβώτια, νωρίς τ...",
     "author": null,
     "featured": false
   },
