@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261202142021-news-pethane-o-goyoren-mpafet-o-anthropos-thrylos-tis-wall-street",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/pethane-o-goyoren-mpafet-o-anthropos-thrylos-tis-wall-street",
+      "title": "Πέθανε ο Γουόρεν Μπάφετ O άνθρωπος θρύλος της Wall Street",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/4ed5f5d983e6445db2936f3e1420f93b.jpg",
+      "text": "Πέθανε ο Γουόρεν Μπάφετ O άνθρωπος θρύλος της Wall Street",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-02T14:20:21.772Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/pethane-o-goyoren-mpafet-o-anthropos-thrylos-tis-wall-street"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
