@@ -9,7 +9,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/2-12/s-400-f-35-mak.jpg",
     "summary": "Η πολιτική βούληση του Λευκού Οίκου, οι νομοθετικοί περιορισμοί, η τύχη των ρωσικών S-400 και τα εμπόδια που καλείται να ξεπεράσει η Άγκυρα προτού αποκτήσει ...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "sta-leyka-ntythikan-ta-oreina-ton-anogeion-prosferontas-monadikes-eikones-foto-kai-vinteo",
@@ -141,7 +141,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/2-12/floridis.jpg",
     "summary": "Σημερα θα πραγματοποιηθεί η τελετή υπογραφής της προγραμματικής σύμβασης, για τις εργασίες αποκατάστασης του Δικαστικού Μεγάρου Ηρακλείου παρουσία του Υ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "egkainiazetai-simera-i-monada-tritovathmias-epexergasias-lymaton-tis-deyai",
