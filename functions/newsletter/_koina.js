@@ -47,6 +47,10 @@ export function selida(status, titlos, keimeno, extra = '') {
     font:400 1rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   }
   .box{ max-width:30rem; text-align:center; }
+  /* Το πλάτος και το ύψος είναι γραμμένα και στην ετικέτα: έτσι ο
+     φυλλομετρητής κρατά τη θέση πριν κατέβει η εικόνα και η σελίδα δεν
+     πηδάει. Η εικόνα είναι διάφανη, φτιαγμένη για σκούρο φόντο. */
+  .mark{ width:220px; max-width:65%; height:auto; margin:0 0 1.5rem; }
   h1{ font-weight:500; font-size:1.6rem; margin:0 0 0.75rem; }
   p{ color:#8A95A6; margin:0 0 1.5rem; }
   a{ color:#D9A441; }
@@ -59,6 +63,8 @@ export function selida(status, titlos, keimeno, extra = '') {
 </head>
 <body>
   <div class="box">
+    <img class="mark" src="/shows/logo-full-dark.png" alt="Newshub Media"
+         width="220" height="73">
     <h1>${esc(titlos)}</h1>
     <p>${esc(keimeno)}</p>
     ${extra}

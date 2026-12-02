@@ -965,9 +965,9 @@ function newsletterForm(pou){
 
   return `  <section class="nl nl--${pou}" data-newsletter>
     <div class="nl-text">
-      <p class="nl-mark">Κάθε Παρασκευή στο email σου</p>
-      <p class="nl-sub">Τα καλύτερα από την εβδομάδα — επεισόδια, βίντεο και
-        οι ειδήσεις της Κρήτης. Ένα μήνυμα, καμία διαφήμιση.</p>
+      <p class="nl-mark">Δύο με τρεις φορές την εβδομάδα</p>
+      <p class="nl-sub">Οι ειδήσεις της Κρήτης Τρίτη και Πέμπτη, τα επεισόδια
+        και τα βίντεο κάθε Παρασκευή. Καμία διαφήμιση.</p>
     </div>
 
     <form class="nl-form" method="post" action="/newsletter/engrafi">

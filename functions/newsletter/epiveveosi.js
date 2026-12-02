@@ -54,7 +54,9 @@ export async function onRequestGet(context) {
   const url = `${new URL(request.url).origin}/newsletter/diagrafi?t=${encodeURIComponent(diagrafi)}`;
 
   return selida(200, 'Γράφτηκες',
-    'Κάθε Παρασκευή θα έχεις στο email σου τα καλύτερα από το Newshub Media.',
+    'Δύο με τρεις φορές την εβδομάδα θα έχεις στο email σου τα καλύτερα '
+    + 'από το Newshub Media: τις ειδήσεις της Κρήτης Τρίτη και Πέμπτη, τα '
+    + 'επεισόδια και τα βίντεο κάθε Παρασκευή.',
     `<p style="font-size:0.85rem;color:#6E7889;margin:-0.75rem 0 1.5rem;">`
     + `Αν αλλάξεις γνώμη, <a href="${esc(url)}">διαγράψου εδώ</a>.</p>`);
 }

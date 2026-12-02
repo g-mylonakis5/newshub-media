@@ -82,7 +82,7 @@ export async function onRequest(context) {
       + syndesmos
       + '\n\nΟ σύνδεσμος ισχύει για δύο μέρες.\n'
       + 'Αν δεν ζήτησες εσύ την εγγραφή, αγνόησε αυτό το μήνυμα — δεν θα γραφτείς.',
-    html: emailEpiveveosis(syndesmos),
+    html: emailEpiveveosis(syndesmos, vasi),
   });
 
   if (!apotelesma.ok) {
@@ -102,7 +102,7 @@ export async function onRequest(context) {
   });
 }
 
-function emailEpiveveosis(syndesmos) {
+function emailEpiveveosis(syndesmos, vasi) {
   // Πίνακες και ενσωματωμένα στυλ: οι εφαρμογές email δεν υποστηρίζουν
   // flexbox ούτε <style> στην κεφαλίδα με βεβαιότητα.
   return `<!doctype html>
@@ -110,6 +110,11 @@ function emailEpiveveosis(syndesmos) {
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#0A1322;padding:32px 16px;">
   <tr><td align="center">
     <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:480px;">
+      <tr><td style="padding-bottom:24px;">
+        <img src="${esc(vasi)}/shows/logo-full-dark.png"
+             alt="Newshub Media" width="200" height="67"
+             style="display:block;border:0;width:200px;height:auto;">
+      </td></tr>
       <tr><td style="font:400 20px/1.4 Georgia,serif;color:#EDF1F6;padding-bottom:16px;">
         Ένα κλικ ακόμα
       </td></tr>
