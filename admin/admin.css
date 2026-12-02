@@ -110,6 +110,20 @@ body{
 .tab:hover{ background: var(--raise); color: var(--text); }
 .tab.is-on{ background: var(--raise); color: var(--text); }
 
+/* A list that has gone fully automatic: nobody should have to open the
+   panel to find out. A dot, not a colour change — the tab still has to
+   read as a tab. */
+.tab--prosoxi{ display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; }
+
+.tab--prosoxi::after{
+  content: '';
+  width: 0.45rem;
+  height: 0.45rem;
+  flex: none;
+  border-radius: 50%;
+  background: var(--news);
+}
+
 .work{ padding: 1.5rem 1.75rem 5rem; max-width: 1100px; }
 
 .panel{ display: none; }
@@ -1133,6 +1147,8 @@ video.adpic-thumb{ background: var(--bg); }
 .pill--draft{ background: rgba(138,149,166,0.2); color: var(--muted); }
 .pill--later{ background: rgba(217,164,65,0.18); color: var(--audio); }
 .pill--live{ background: rgba(46,158,107,0.18); color: #7BD9AC; }
+/* An expired pick: still saved here, but the homepage replaced it. */
+.pill--lixe{ background: rgba(207,34,51,0.16); color: #E8707C; }
 
 /* ---- the text blocks ---- */
 
@@ -1444,10 +1460,13 @@ video.adpic-thumb{ background: var(--bg); }
   line-height: 2;
 }
 
-/* An expired pick: the site no longer shows it. It dims like the
-   automatic slots, otherwise the "01" numbering claims it is first on
-   the homepage while something else sits there. */
-.slot--lixe{ opacity: 0.5; border-style: dashed; }
+/* An expired pick: the site no longer shows it. It used to be dimmed to
+   0.5 because it still sat in a numbered slot and the "01" would have
+   claimed a place on the homepage that something else held. It no longer
+   sits in a slot — mrPreview() moves it below the four and the "εκτός
+   site" pill says so — and it carries a renew button, so it has to stay
+   readable. Dashed, slightly back, not faded out. */
+.slot--lixe{ opacity: 0.85; border-style: dashed; }
 .slot--lixe .slot-no{ color: var(--muted); }
 
 

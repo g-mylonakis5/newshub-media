@@ -2501,11 +2501,27 @@ function mrList(){
 // What the homepage shows in each slot: manual picks first, then the
 // automatic fill. Mirrors pickMustRead in build.js — one per category,
 // so four "Οικονομία" do not come out.
+//
+// Expired picks are NOT part of that. freshPins() in build.js drops them
+// before the fill runs, so the site has already replaced them with
+// something else. Keeping them in slots 01-04 here showed the editor four
+// articles the homepage no longer carried — which is how the band ran on
+// automatic for twelve days with nobody noticing. They now come after the
+// four, flagged, and the numbered slots say what is really up there.
 function mrPreview(){
-  var chosen = mrList().map(function (ref) {
+  var chosen = [];
+  var lixan = [];
+
+  mrList().forEach(function (ref) {
     var hit = null;
     newsItems().forEach(function (it) { if (!hit && isChosen(it, ref)) hit = it; });
-    return { ref: ref, item: hit, auto: false };
+    var row = { ref: ref, item: hit, auto: false };
+    if (pinLixe('mustRead', 'mustRead', ref)) {
+      row.lixe = true;
+      lixan.push(row);
+    } else {
+      chosen.push(row);
+    }
   });
 
   var taken = {};
@@ -2528,7 +2544,52 @@ function mrPreview(){
     }
   }
 
-  return chosen.slice(0, MUST);
+  // The four that are really on the homepage, then the expired ones so
+  // they can be renewed or dropped. mrSlots() tells the two apart.
+  return chosen.slice(0, MUST).concat(lixan);
+}
+
+// How many of the four are a live manual pick, and for how long the band
+// has been filling itself. Both come from the same stamps the build reads.
+function mrEnerga(){
+  return mrList().filter(function (ref) {
+    return !pinLixe('mustRead', 'mustRead', ref);
+  }).length;
+}
+
+// Days since the newest pick expired. null = there is nothing to measure,
+// either because no pick was ever stamped or because one is still live.
+function mrAutoMeres(){
+  if (!mrList().length || mrEnerga()) return null;
+
+  var neo = null;
+  mrList().forEach(function (ref) {
+    var t = Date.parse(pinStamps('mustRead')[ref] || '');
+    if (!isNaN(t) && (neo === null || t > neo)) neo = t;
+  });
+  if (neo === null) return null;
+
+  var lixi = neo + pin.life.mustRead * 864e5;
+  return Math.max(0, Math.floor((Date.now() - lixi) / 864e5));
+}
+
+// The red dot on the sidebar tab. The band going automatic is not an
+// error, but nobody should have to open the panel to find out.
+function mrTabSima(){
+  var tab = $('.tab[data-tab="mustread"]');
+  if (!tab) return;
+
+  var meres = mrAutoMeres();
+  var auto = mrEnerga() === 0;
+
+  tab.classList.toggle('tab--prosoxi', auto);
+  if (auto) {
+    tab.title = meres === null
+      ? 'Καμία χειροκίνητη επιλογή — η αρχική βάζει μόνη της τα 4'
+      : 'Σε αυτόματη λειτουργία ' + meres + (meres === 1 ? ' μέρα' : ' μέρες');
+  } else {
+    tab.removeAttribute('title');
+  }
 }
 
 function drawMustRead(){
@@ -2547,29 +2608,54 @@ function drawMustRead(){
       : '<img alt=""><div class="slot-text"><p class="slot-title">' + esc(r.ref) + '</p>'
         + '<p class="slot-meta">Δεν βρέθηκε — μπορεί να είναι παλιό. Το site θα βάλει άλλο.</p></div>';
 
+    // The expired ones are no longer in a slot, so they get no number and
+    // no ↑ — moving them would move nothing. pinSima() gives them the
+    // "έληξε" label and the renew button.
     return '<div class="slot' + (r.auto ? ' slot--auto' : '')
-      + (!r.auto && pinLixe('mustRead', 'mustRead', r.ref) ? ' slot--lixe' : '') + '">'
-      + '<span class="slot-no">' + String(i + 1).padStart(2, '0') + '</span>'
+      + (r.lixe ? ' slot--lixe' : '') + '">'
+      + '<span class="slot-no">' + (r.lixe ? '—' : String(i + 1).padStart(2, '0')) + '</span>'
       + body
       + '<span class="slot-acts">'
       + (r.auto ? '' : pinSima('mustRead', 'mustRead', r.ref))
       + (r.auto
         ? '<span class="pill pill--draft">αυτόματο</span>'
-        : '<button type="button" data-mr-up="' + i + '" aria-label="Πάνω"'
-          + (i === 0 ? ' disabled' : '') + '>↑</button>')
+        : r.lixe
+          ? '<span class="pill pill--lixe">εκτός site</span>'
+          // Reorder by ref, not by index: the expired rows sit after the
+          // four, so a row's position here is no longer its position in
+          // state.curation.mustRead.
+          : '<button type="button" data-mr-up="' + esc(r.ref) + '" aria-label="Πάνω"'
+            + (i === 0 ? ' disabled' : '') + '>↑</button>')
       // ✕ on the automatic ones TOO: "not this one" is the commonest
       // move, and before, the other three had to be pinned first.
       + '<button type="button" data-mr-del="' + esc(r.ref) + '" aria-label="Αφαίρεση">✕</button>'
       + '</span></div>';
   }).join('');
 
-  var n = mrList().length;
-  $('[data-mr-note]').textContent = n === 0
-    ? 'Καμία χειροκίνητη επιλογή — το site βάζει μόνο του τα 4 πιο πρόσφατα, ένα από κάθε κατηγορία.'
-    : n + ' από 4 διαλεγμένα με το χέρι· τις υπόλοιπες θέσεις τις γεμίζει το site.';
+  // Counts only the LIVE picks. It used to count every saved one, so with
+  // four expired picks it read "4 από 4 διαλεγμένα με το χέρι" while the
+  // homepage was filling all four by itself.
+  var n = mrEnerga();
+  var meres = mrAutoMeres();
+  var palia = mrList().length - n;
+
+  var note;
+  if (n === 0 && meres !== null) {
+    note = 'Σε αυτόματη λειτουργία ' + (meres === 0 ? 'από σήμερα' : meres + (meres === 1 ? ' μέρα' : ' μέρες'))
+      + ' — η αρχική βάζει μόνη της τα 4 πιο πρόσφατα, ένα από κάθε κατηγορία.'
+      + ' Οι παλιές επιλογές είναι πιο κάτω· πάτα «Ξανακράτα το» ή διάλεξε νέα.';
+  } else if (n === 0) {
+    note = 'Καμία χειροκίνητη επιλογή — το site βάζει μόνο του τα 4 πιο πρόσφατα, ένα από κάθε κατηγορία.';
+  } else {
+    note = n + ' από 4 ενεργά διαλεγμένα με το χέρι· τις υπόλοιπες θέσεις τις γεμίζει το site.'
+      + (palia ? ' Άλλα ' + palia + ' έληξαν και είναι εκτός site.' : '')
+      + ' Κάθε επιλογή κρατάει ' + pin.life.mustRead + ' μέρες.';
+  }
+  $('[data-mr-note]').textContent = note;
 
   kryfaMeta(box, 'mustRead', 'mustRead', 'mustRead');
   autoAllButton('mustread');
+  mrTabSima();
 }
 
 function drawMrPicks(){
@@ -2611,9 +2697,26 @@ function mrToggle(ref){
     list.splice(at, 1);                 // it was in — it comes out
     kryvo('mustRead', ref);
   } else {
+    // An expired pick holds no slot on the homepage, so it must not hold
+    // one here either. Without this, four expired picks made the panel
+    // say "pick a new one" and then refuse to take it.
     if (list.length >= MUST) {
-      say('Οι τέσσερις θέσεις είναι γεμάτες. Αφαίρεσε μία πρώτα.', 'bad');
-      return;
+      var palio = null;
+      list.forEach(function (r) {
+        if (!pinLixe('mustRead', 'mustRead', r)) return;
+        if (palio === null) palio = r;
+        var a = Date.parse(pinStamps('mustRead')[r] || '');
+        var b = Date.parse(pinStamps('mustRead')[palio] || '');
+        if (!isNaN(a) && !isNaN(b) && a < b) palio = r;
+      });
+
+      if (palio === null) {
+        say('Οι τέσσερις θέσεις είναι γεμάτες. Αφαίρεσε μία πρώτα.', 'bad');
+        return;
+      }
+      list.splice(list.indexOf(palio), 1);
+      kryvo('mustRead', palio);
+      say('Η παλαιότερη ληγμένη επιλογή βγήκε για να χωρέσει η νέα.');
     }
     kryXanaOles('mustRead', ref);       // they picked it themselves, they mean it
     list.push(ref);
@@ -4575,9 +4678,11 @@ function wireMustRead(){
 
     var up = e.target.closest('[data-mr-up]');
     if (up) {
-      var i = Number(up.dataset.mrUp);
+      // By ref, not by row: expired picks are drawn after the four, so a
+      // row's position on screen is not its position in the saved list.
       var list = state.curation.mustRead || [];
-      if (i <= 0 || i >= list.length) return;
+      var i = list.indexOf(up.dataset.mrUp);
+      if (i <= 0) return;
       var tmp = list[i]; list[i] = list[i - 1]; list[i - 1] = tmp;
       drawMustRead();
       mrDirty(true);
