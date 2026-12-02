@@ -9,7 +9,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/2-12/dee-pylonas.jpg",
     "summary": "Σταθερή διατηρεί η ΔΕΗ την τιμή του πράσινου τιμολογίου ηλεκτρικής ενέργειας για τον Δεκέμβριο, απορροφώντας, σύμφωνα με την επιχείρηση, τη νέα αύξηση που κα...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "ptosi-11-2-stis-exagoges-farmakon-pros-ti-germania-to-2025",
@@ -133,7 +133,7 @@
       "url": "https://www.newshub.gr/el/christoforos-papadakis",
       "photo": "https://static.newshub.gr/files/2020/arthrografoi/437541844_1861797820927193_3188064257127102048_n.jpg"
     },
-    "featured": false
+    "featured": true
   },
   {
     "id": "ypothesi-techan-oloklirothikan-oi-dyo-protes-apologies-gia-ta-spitakia-anakyklosis",
