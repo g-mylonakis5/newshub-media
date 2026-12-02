@@ -1,38 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261202143947-news-polemos-elas-pasok-me-fonto-ton-syllifthenta-gia-ta-spitakia-anakyklosis-paylo-ravani",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/polemos-elas-pasok-me-fonto-ton-syllifthenta-gia-ta-spitakia-anakyklosis-paylo-ravani",
-      "title": "Πόλεμος ΕΛΑΣ-ΠΑΣΟΚ με φόντο τον συλληφθέντα για τα «Σπιτάκια Ανακύκλωσης», Παύλο Ραβάνη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/spitakia-anakyklwsis-mak2.jpg",
-      "text": "Πόλεμος ΕΛΑΣ-ΠΑΣΟΚ με φόντο τον συλληφθέντα για τα «Σπιτάκια Ανακύκλωσης», Παύλο Ραβάνη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-02T14:39:47.119Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/polemos-elas-pasok-me-fonto-ton-syllifthenta-gia-ta-spitakia-anakyklosis-paylo-ravani"
-    },
-    {
-      "id": "20261202143918-news-marathonia-akroasi-11-oron-gia-ton-choyangk-sto-kogkreso-arneitai-oti-edose-empisteytikes-plirofories-stin-eromeni-toy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/marathonia-akroasi-11-oron-gia-ton-choyangk-sto-kogkreso-arneitai-oti-edose-empisteytikes-plirofories-stin-eromeni-toy",
-      "title": "Μαραθώνια ακρόαση 11 ωρών για τον Χουάνγκ στο Κογκρέσο: Αρνείται ότι έδωσε εμπιστευτικές πληροφορίες στην ερωμένη του",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/huang_nvidia_congress.jpg",
-      "text": "Μαραθώνια ακρόαση 11 ωρών για τον Χουάνγκ στο Κογκρέσο: Αρνείται ότι έδωσε εμπιστευτικές πληροφορίες στην ερωμένη του",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-02T14:39:18.003Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/marathonia-akroasi-11-oron-gia-ton-choyangk-sto-kogkreso-arneitai-oti-edose-empisteytikes-plirofories-stin-eromeni-toy"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -47,6 +15,52 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261202143947-news-polemos-elas-pasok-me-fonto-ton-syllifthenta-gia-ta-spitakia-anakyklosis-paylo-ravani",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/polemos-elas-pasok-me-fonto-ton-syllifthenta-gia-ta-spitakia-anakyklosis-paylo-ravani",
+      "title": "Πόλεμος ΕΛΑΣ-ΠΑΣΟΚ με φόντο τον συλληφθέντα για τα «Σπιτάκια Ανακύκλωσης», Παύλο Ραβάνη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/spitakia-anakyklwsis-mak2.jpg",
+      "text": "Πόλεμος ΕΛΑΣ-ΠΑΣΟΚ με φόντο τον συλληφθέντα για τα «Σπιτάκια Ανακύκλωσης», Παύλο Ραβάνη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-02T14:39:47.119Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/polemos-elas-pasok-me-fonto-ton-syllifthenta-gia-ta-spitakia-anakyklosis-paylo-ravani",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291633072156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291633072156174",
+          "at": "2026-12-02T14:40:19.727Z"
+        }
+      }
+    },
+    {
+      "id": "20261202143918-news-marathonia-akroasi-11-oron-gia-ton-choyangk-sto-kogkreso-arneitai-oti-edose-empisteytikes-plirofories-stin-eromeni-toy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/marathonia-akroasi-11-oron-gia-ton-choyangk-sto-kogkreso-arneitai-oti-edose-empisteytikes-plirofories-stin-eromeni-toy",
+      "title": "Μαραθώνια ακρόαση 11 ωρών για τον Χουάνγκ στο Κογκρέσο: Αρνείται ότι έδωσε εμπιστευτικές πληροφορίες στην ερωμένη του",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/huang_nvidia_congress.jpg",
+      "text": "Μαραθώνια ακρόαση 11 ωρών για τον Χουάνγκ στο Κογκρέσο: Αρνείται ότι έδωσε εμπιστευτικές πληροφορίες στην ερωμένη του",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-02T14:39:18.003Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/marathonia-akroasi-11-oron-gia-ton-choyangk-sto-kogkreso-arneitai-oti-edose-empisteytikes-plirofories-stin-eromeni-toy",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291633084156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291633084156174",
+          "at": "2026-12-02T14:40:23.092Z"
+        }
+      }
     },
     {
       "id": "20261202143753-news-dimitrios-trichopoylos-o-idrytis-tis-sygchronis-epidimiologias-stin-ellada-1",
@@ -4572,52 +4586,6 @@
           "id": "202690759587075_122290862528156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290862528156174",
           "at": "2026-11-26T15:12:13.143Z"
-        }
-      }
-    },
-    {
-      "id": "20261126150058-news-astynomiki-epicheirisi-sti-mesara-tesseris-syllipseis-gia-paranomi-voskisi-katapatisi-agrotemachion-kai-agrozimies",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/astynomiki-epicheirisi-sti-mesara-tesseris-syllipseis-gia-paranomi-voskisi-katapatisi-agrotemachion-kai-agrozimies",
-      "title": "Αστυνομική επιχείρηση στη Μεσαρά: Τέσσερις συλλήψεις για παράνομη βόσκηση, καταπάτηση αγροτεμαχίων και αγροζημιές",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/26-11/astuynomia111222yik.jpg",
-      "text": "Αστυνομική επιχείρηση στη Μεσαρά: Τέσσερις συλλήψεις για παράνομη βόσκηση, καταπάτηση αγροτεμαχίων και αγροζημιές",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-26T15:00:58.120Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/astynomiki-epicheirisi-sti-mesara-tesseris-syllipseis-gia-paranomi-voskisi-katapatisi-agrotemachion-kai-agrozimies",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290861556156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290861556156174",
-          "at": "2026-11-26T15:01:17.318Z"
-        }
-      }
-    },
-    {
-      "id": "20261126145913-news-i-crediabank-dieyrynei-tis-chrimatodotikes-lyseis-gia-tis-epicheiriseis-me-ti-nea-credialeasing",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/i-crediabank-dieyrynei-tis-chrimatodotikes-lyseis-gia-tis-epicheiriseis-me-ti-nea-credialeasing",
-      "title": "Η Crediabank διευρύνει τις χρηματοδοτικές λύσεις για τις επιχειρήσεις με τη  νέα Credialeasing",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/26-11/50cbe9c3-cr.jpg",
-      "text": "Η Crediabank διευρύνει τις χρηματοδοτικές λύσεις για τις επιχειρήσεις με τη  νέα Credialeasing",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-26T14:59:13.570Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/i-crediabank-dieyrynei-tis-chrimatodotikes-lyseis-gia-tis-epicheiriseis-me-ti-nea-credialeasing",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290861106156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290861106156174",
-          "at": "2026-11-26T14:59:29.635Z"
         }
       }
     }
