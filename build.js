@@ -77,6 +77,46 @@ function esc(text){
     .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 }
 
+// ---------------------------------------------------------------------
+// Pagefind: ένα γνώρισμα ανά στοιχείο
+// ---------------------------------------------------------------------
+//
+// Η γραφή data-pagefind-meta="a:1,b:2" ΔΕΝ δουλεύει. Το pagefind κόβει
+// στο πρώτο άνω-κάτω τελεία και παίρνει ΟΛΗ την υπόλοιπη συμβολοσειρά
+// ως τιμή. Μια διεύθυνση εικόνας κατάπινε έτσι τον τύπο, την ημερομηνία
+// και τη διάρκεια:
+//
+//   image: https://static.newshub.gr/....jpg,type:Είδηση,date:11 Νοε 2026
+//
+// Αποτέλεσμα: σπασμένη εικόνα στα αποτελέσματα, χαμένος τύπος και
+// ημερομηνία, και φίλτρα «Εκπομπή» και «Κατηγορία» που δεν υπήρξαν
+// ΠΟΤΕ — μόνο ένα «Είδος» με τιμές σαν "Podcast,Εκπομπή:Συνεντεύξεις".
+//
+// Η σωστή γραφή είναι ένα γνώρισμα ανά στοιχείο, και η τιμή να έρχεται
+// από γνώρισμα με τη μορφή key[attr]: έτσι αντέχει τελείες, κόμματα και
+// ό,τι άλλο κρύβει μια διεύθυνση ή ένα όνομα εκπομπής. Το ίδιο κλειδί
+// επιτρέπεται πολλές φορές — έτσι μπαίνουν πολλές κατηγορίες.
+//
+// Δοκιμασμένο με pagefind σε ξεχωριστό σάιτ δύο σελίδων, 2 Δεκ 2026.
+//
+// meta:    { image, type, date, duration } — όσα είναι κενά παραλείπονται
+// filters: [['Είδος','Podcast'], ['Κατηγορία','Κρήτη'], ...]
+function pagefindTags(meta, filters){
+  const rows = [];
+
+  for (const [key, value] of Object.entries(meta || {})) {
+    if (!value) continue;
+    rows.push(`<span hidden data-pagefind-meta="${key}[data-v]" data-v="${esc(value)}"></span>`);
+  }
+
+  for (const [name, value] of (filters || [])) {
+    if (!value) continue;
+    rows.push(`<span hidden data-pagefind-filter="${esc(name)}[data-v]" data-v="${esc(value)}"></span>`);
+  }
+
+  return rows.map((row) => `    ${row}`).join('\n');
+}
+
 // Text -> URL slug. decode first, or a title's &quot; becomes the word
 // "quot" inside the link.
 function slugify(text){
@@ -1875,9 +1915,11 @@ function videoPage(v, category){
 
 ${breadcrumb(crumbs, 1)}
 
-  <main class="episode" data-pagefind-body
-        data-pagefind-meta="image:${v.image || ''},type:Βίντεο,date:${formatDate(v.date)}"
-        data-pagefind-filter="Είδος:Βίντεο,Εκπομπή:${esc(showLabel(v.show))}${cats.map((c) => `,Κατηγορία:${esc(c)}`).join('')}">
+  <main class="episode" data-pagefind-body>
+${pagefindTags(
+    { image: v.image || '', type: 'Βίντεο', date: formatDate(v.date) },
+    [['Είδος', 'Βίντεο'], ['Εκπομπή', showLabel(v.show)], ...cats.map((c) => ['Κατηγορία', c])],
+  )}
     <div class="episode-grid">
       <div class="episode-main">
         <div class="stage-media" data-embed="${v.embed}">
@@ -2088,9 +2130,11 @@ function articlePage(a, body, hasCat = false){
 
 ${breadcrumb(crumbs, 1)}
 
-  <main class="art" data-pagefind-body
-        data-pagefind-meta="image:${img},type:Είδηση,date:${formatDate(a.date)}"
-        data-pagefind-filter="Είδος:Είδηση${a.category ? `,Κατηγορία:${esc(a.category)}` : ''}">
+  <main class="art" data-pagefind-body>
+${pagefindTags(
+    { image: img, type: 'Είδηση', date: formatDate(a.date) },
+    [['Είδος', 'Είδηση'], ['Κατηγορία', a.category]],
+  )}
     <article class="art-wrap">
       <header class="art-head">
         ${a.category ? `<p class="card-label">${esc(a.category)}</p>` : ''}
@@ -2188,9 +2232,11 @@ ${breadcrumb([
     { label: name },
   ], 1)}
 
-  <main class="bio" data-pagefind-body
-        data-pagefind-meta="image:${esc(face)},type:Δημοσιογράφος"
-        data-pagefind-filter="Είδος:Δημοσιογράφος">
+  <main class="bio" data-pagefind-body>
+${pagefindTags(
+    { image: face, type: 'Δημοσιογράφος' },
+    [['Είδος', 'Δημοσιογράφος']],
+  )}
     <header class="bio-head${face ? ' bio-head--face' : ''}">
 ${face ? `      <span class="bio-face"><img src="${esc(face)}" alt="${safe}" loading="eager"></span>` : ''}
       <p class="page-label">Υπογράφει</p>
@@ -2267,9 +2313,11 @@ function ownArticlePage(a, hasCat = false){
 
 ${breadcrumb(crumbs, 1)}
 
-  <main class="art" data-pagefind-body
-        data-pagefind-meta="image:${a.image || ''},type:Άρθρο,date:${formatDate(a.date)}"
-        data-pagefind-filter="Είδος:Άρθρο${a.category ? `,Κατηγορία:${esc(a.category)}` : ''}">
+  <main class="art" data-pagefind-body>
+${pagefindTags(
+    { image: a.image || '', type: 'Άρθρο', date: formatDate(a.date) },
+    [['Είδος', 'Άρθρο'], ['Κατηγορία', a.category]],
+  )}
     <article class="art-wrap">
       <header class="art-head">
         ${a.category ? `<p class="card-label">${esc(a.category)}</p>` : ''}
@@ -5428,9 +5476,11 @@ ${breadcrumb([
     { label: name },
   ], 1)}
 
-  <main class="bio" data-pagefind-body
-        data-pagefind-meta="image:${face || (pic ? pic.image : '')},type:Πρόσωπο"
-        data-pagefind-filter="Είδος:Πρόσωπο">
+  <main class="bio" data-pagefind-body>
+${pagefindTags(
+    { image: face || (pic ? pic.image : ''), type: 'Πρόσωπο' },
+    [['Είδος', 'Πρόσωπο']],
+  )}
     <header class="bio-head${face ? ' bio-head--face' : ''}">
 ${face ? `      <span class="bio-face"><img src="${esc(face)}" alt="${safe}" loading="eager"></span>` : ''}
       <p class="page-label">Πρόσωπο</p>
@@ -5880,9 +5930,20 @@ ${pageHero(art)}
 
 ${breadcrumb(crumbs, 1)}
 
-  <main class="episode" data-pagefind-body
-        data-pagefind-meta="image:${art},type:Podcast,date:${formatDate(ep.date)},duration:${formatDuration(ep.seconds)}"
-        data-pagefind-filter="Είδος:Podcast${show ? `,Εκπομπή:${esc(showLabel(show))}` : ''}${cats.map((c) => `,Κατηγορία:${esc(c)}`).join('')}">
+  <main class="episode" data-pagefind-body>
+${pagefindTags(
+    {
+      image: art,
+      type: 'Podcast',
+      date: formatDate(ep.date),
+      duration: formatDuration(ep.seconds),
+    },
+    [
+      ['Είδος', 'Podcast'],
+      ['Εκπομπή', show ? showLabel(show) : ''],
+      ...cats.map((c) => ['Κατηγορία', c]),
+    ],
+  )}
     <div class="episode-grid">
       <div class="episode-main">
 ${stage}
