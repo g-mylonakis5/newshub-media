@@ -1,0 +1,503 @@
+'use strict';
+
+// Το δελτίο της Παρασκευής: τα επεισόδια και τα βίντεο της εβδομάδας.
+//
+//   node send-newsletter.js --dry          — τυπώνει, δεν στέλνει τίποτα
+//   node send-newsletter.js --dry --html   — τυπώνει ΟΛΟ το HTML
+//   node send-newsletter.js --se a@b.gr    — στέλνει μόνο σε μία διεύθυνση
+//   node send-newsletter.js --tora         — αγνοεί τον έλεγχο ώρας
+//   node send-newsletter.js                — στέλνει αληθινά
+//
+// Ρυθμίσεις (GitHub Secrets):
+//   NEWSLETTER_KLEIDI — ΤΟ ΙΔΙΟ μυστικό με το Cloudflare Pages. Με αυτό
+//                       διαβάζουμε τη λίστα ΚΑΙ υπογράφουμε τους
+//                       συνδέσμους διαγραφής. Αν διαφέρει έστω κατά ένα
+//                       γράμμα, οι σύνδεσμοι διαγραφής δεν θα δουλεύουν.
+//   BREVO_KLEIDI      — το API key του Brevo
+//   NEWSLETTER_FROM   — η διεύθυνση αποστολής
+//
+// ΓΙΑΤΙ ΕΝΑ ΜΗΝΥΜΑ ΑΝΑ ΣΥΝΔΡΟΜΗΤΗ: ο σύνδεσμος διαγραφής είναι
+// υπογεγραμμένος για τον καθένα χωριστά. Ένα ομαδικό μήνυμα θα έδινε
+// στον έναν τον σύνδεσμο του άλλου.
+
+const fs = require('fs');
+const path = require('path');
+const crypto = require('crypto');
+
+const { episodeUrl, videoUrl } = require('./build.js');
+
+const SITE_URL = process.env.SITE_URL || 'https://newshubmedia.gr';
+const ARXEIO = path.join(__dirname, 'data/newsletter-stalmena.json');
+
+// Πόσα μπαίνουν στο δελτίο. Αποφασίστηκε 2 Δεκ 2026.
+const POSA_EPEISODIA = 5;
+const POSA_VINTEO = 3;
+
+// Το παράθυρο: ό,τι βγήκε τις τελευταίες επτά μέρες. Λίγο παραπάνω από
+// εβδομάδα, ώστε ένα επεισόδιο που βγήκε Παρασκευή πρωί να μη χαθεί
+// ανάμεσα σε δύο δελτία.
+const MERES = 7.5;
+
+// Το δωρεάν Brevo δίνει 300 μηνύματα την ημέρα. Σταματάμε λίγο πριν:
+// τα email επιβεβαίωσης από το site φεύγουν από τον ίδιο λογαριασμό και
+// δεν θέλουμε να τα φάει το δελτίο.
+const ORIO_IMERAS = 280;
+
+// Όσο κρατάμε ότι κάτι στάλθηκε. Μετά δεν έχει νόημα: δεν πρόκειται να
+// ξαναμπεί σε δελτίο επεισόδιο τριών μηνών.
+const ZOI_ISTORIKOU = 120 * 24 * 60 * 60 * 1000;
+
+const DRY = process.argv.includes('--dry');
+const DEIXE_HTML = process.argv.includes('--html');
+const TORA = process.argv.includes('--tora');
+const MONO_SE = (() => {
+  const i = process.argv.indexOf('--se');
+  return i >= 0 ? process.argv[i + 1] : '';
+})();
+
+// ---------------------------------------------------------------------
+// Μικρά εργαλεία
+// ---------------------------------------------------------------------
+
+function esc(s) {
+  return String(s == null ? '' : s)
+    .replace(/&/g, '&amp;').replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
+// Οι τίτλοι από το feed έρχονται με οντότητες HTML μέσα τους.
+function decode(s) {
+  return String(s == null ? '' : s)
+    .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(Number(n)))
+    .replace(/&quot;/g, '"').replace(/&apos;/g, "'")
+    .replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+    .replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&');
+}
+
+const MINES = ['Ιανουαρίου', 'Φεβρουαρίου', 'Μαρτίου', 'Απριλίου', 'Μαΐου',
+  'Ιουνίου', 'Ιουλίου', 'Αυγούστου', 'Σεπτεμβρίου', 'Οκτωβρίου',
+  'Νοεμβρίου', 'Δεκεμβρίου'];
+
+function imerominia(iso) {
+  const d = new Date(iso);
+  if (Number.isNaN(d.getTime())) return '';
+  const meros = new Intl.DateTimeFormat('en-GB', {
+    timeZone: 'Europe/Athens', day: 'numeric', month: 'numeric',
+  }).formatToParts(d);
+  // Το en-GB δίνει «02». Το μηδέν μπροστά δεν λέγεται στα ελληνικά.
+  const mera = String(Number(meros.find((p) => p.type === 'day').value));
+  const minas = Number(meros.find((p) => p.type === 'month').value) - 1;
+  return `${mera} ${MINES[minas]}`;
+}
+
+function diarkeia(seconds) {
+  const s = Number(seconds);
+  if (!Number.isFinite(s) || s <= 0) return '';
+  const lepta = Math.round(s / 60);
+  if (lepta < 60) return `${lepta}′`;
+  return `${Math.floor(lepta / 60)}ω ${lepta % 60}′`;
+}
+
+function kopse(keimeno, orio) {
+  const t = decode(keimeno).trim();
+  if (t.length <= orio) return t;
+  return `${t.slice(0, orio).replace(/\s+\S*$/, '')}…`;
+}
+
+// Το Cloudflare Pages σερβίρει τις σελίδες ΧΩΡΙΣ την κατάληξη και
+// ανακατευθύνει όποιον τη γράψει. Αυτή χωρίς την κατάληξη είναι και η
+// canonical του site, άρα βάζουμε κατευθείαν αυτήν: ένα άλμα λιγότερο
+// και ο ίδιος σύνδεσμος με εκείνον που μοιράζονται οι αναγνώστες.
+function apoluti(diadromi) {
+  return `${SITE_URL}/${diadromi.replace(/\.html$/, '')}`;
+}
+
+// Η ώρα στην Αθήνα. Το cron των Actions μετράει σε UTC και η διαφορά
+// αλλάζει δύο φορές τον χρόνο — χωρίς αυτό το δελτίο θα έφευγε 13:00
+// το καλοκαίρι.
+function oraAthinas() {
+  const f = new Intl.DateTimeFormat('en-GB', {
+    timeZone: 'Europe/Athens', weekday: 'short', hour: 'numeric', hour12: false,
+  }).formatToParts(new Date());
+  return {
+    mera: f.find((p) => p.type === 'weekday').value,
+    ora: Number(f.find((p) => p.type === 'hour').value),
+  };
+}
+
+// ---------------------------------------------------------------------
+// Τα κουπόνια διαγραφής
+//
+// ΙΔΙΟΣ αλγόριθμος με το functions/newsletter/_koina.js. Δεν μπορούμε να
+// μοιραστούμε τον κώδικα: εκείνο τρέχει σε Cloudflare Worker με
+// WebCrypto, αυτό σε Node. Αν αλλάξει εκεί, αλλάζει και εδώ — αλλιώς
+// κανένας σύνδεσμος διαγραφής δεν θα ανοίγει.
+// ---------------------------------------------------------------------
+
+function b64url(buf) {
+  return Buffer.from(buf).toString('base64')
+    .replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+}
+
+function kouponiDiagrafis(kleidi, email) {
+  const soma = b64url(Buffer.from(`d.${email}.0`, 'utf8'));
+  const sig = crypto.createHmac('sha256', kleidi).update(soma).digest();
+  return `${soma}.${b64url(sig)}`;
+}
+
+// ---------------------------------------------------------------------
+// Η λίστα των συνδρομητών
+// ---------------------------------------------------------------------
+
+async function syndromites(kleidi) {
+  const url = `${SITE_URL}/newsletter/lista?kleidi=${encodeURIComponent(kleidi)}`;
+  const res = await fetch(url, { headers: { Accept: 'application/json' } });
+
+  if (res.status === 403) {
+    throw new Error('Η λίστα απάντησε 403. Το NEWSLETTER_KLEIDI εδώ δεν '
+      + 'είναι το ίδιο με εκείνο στο Cloudflare Pages.');
+  }
+  if (!res.ok) {
+    throw new Error(`Η λίστα απάντησε ${res.status}.`);
+  }
+
+  const data = await res.json();
+  return (data.syndromites || []).map((s) => s.email).filter(Boolean);
+}
+
+// ---------------------------------------------------------------------
+// Τι μπαίνει στο δελτίο
+// ---------------------------------------------------------------------
+
+function diavaseArxeio() {
+  try {
+    const x = JSON.parse(fs.readFileSync(ARXEIO, 'utf8'));
+    return {
+      stalmena: x.stalmena || {},
+      imera: x.imera || '',
+      posaSimera: Number(x.posaSimera) || 0,
+      istoriko: Array.isArray(x.istoriko) ? x.istoriko : [],
+    };
+  } catch (err) {
+    // Πρώτη φορά, ή χαλασμένο αρχείο. Ξεκινάμε καθαρά — το χειρότερο που
+    // μπορεί να γίνει είναι να ξαναμπεί κάτι που είχε ήδη σταλεί.
+    return { stalmena: {}, imera: '', posaSimera: 0, istoriko: [] };
+  }
+}
+
+function dialexe(stalmena) {
+  const episodes = JSON.parse(fs.readFileSync(path.join(__dirname, 'data/episodes.json'), 'utf8'));
+  const videos = JSON.parse(fs.readFileSync(path.join(__dirname, 'data/videos.json'), 'utf8'));
+
+  const apo = Date.now() - MERES * 24 * 60 * 60 * 1000;
+  const fresko = (d) => {
+    const t = new Date(d).getTime();
+    return Number.isFinite(t) && t >= apo && t <= Date.now() + 60 * 60 * 1000;
+  };
+
+  const ep = episodes
+    .filter((e) => fresko(e.date) && !stalmena[`ep:${e.id}`])
+    .sort((a, b) => new Date(b.date) - new Date(a.date))
+    .slice(0, POSA_EPEISODIA)
+    .map((e) => ({
+      kleidi: `ep:${e.id}`,
+      eidos: 'ep',
+      titlos: decode(e.headline || e.title),
+      ypo: [e.guest, diarkeia(e.seconds)].filter(Boolean).join(' · '),
+      pote: imerominia(e.date),
+      eikona: e.image,
+      url: apoluti(episodeUrl(e)),
+    }));
+
+  const vid = videos
+    .filter((v) => fresko(v.date) && !stalmena[`vid:${v.id}`])
+    .sort((a, b) => new Date(b.date) - new Date(a.date))
+    .slice(0, POSA_VINTEO)
+    .map((v) => ({
+      kleidi: `vid:${v.id}`,
+      eidos: 'vid',
+      titlos: decode(v.title),
+      ypo: v.show || '',
+      pote: imerominia(v.date),
+      eikona: v.image,
+      url: apoluti(videoUrl(v)),
+    }));
+
+  return { ep, vid };
+}
+
+// ---------------------------------------------------------------------
+// Το μήνυμα
+// ---------------------------------------------------------------------
+
+// Πίνακες και ενσωματωμένα στυλ: οι εφαρμογές email δεν υποστηρίζουν
+// flexbox, grid, ούτε <style> στην κεφαλίδα με βεβαιότητα.
+const FONDO = '#0A1322';
+const KEIMENO = '#EDF1F6';
+const SVISMENO = '#8A95A6';
+const GRAMMI = '#1D2D44';
+const KITRINO = '#D9A441';
+
+function kommati(it) {
+  const sima = it.eidos === 'ep' ? 'ΕΠΕΙΣΟΔΙΟ' : 'ΒΙΝΤΕΟ';
+  const ypo = [sima, it.ypo, it.pote].filter(Boolean).join(' · ');
+
+  return `
+      <tr><td style="padding:0 0 28px;">
+        <a href="${esc(it.url)}" style="text-decoration:none;color:${KEIMENO};">
+          ${it.eikona ? `<img src="${esc(it.eikona)}" alt="" width="480" height="270"
+               style="display:block;border:0;width:100%;max-width:480px;height:auto;border-radius:4px;">` : ''}
+          <div style="font:400 12px/1.4 Arial,sans-serif;color:${KITRINO};
+                      letter-spacing:0.14em;padding:12px 0 6px;">${esc(ypo)}</div>
+          <div style="font:400 18px/1.35 Georgia,serif;color:${KEIMENO};">${esc(it.titlos)}</div>
+        </a>
+      </td></tr>`;
+}
+
+function htmlDeltiou(items, diagrafiUrl) {
+  const ep = items.filter((i) => i.eidos === 'ep');
+  const vid = items.filter((i) => i.eidos === 'vid');
+
+  const enotita = (titlos, lista) => (lista.length ? `
+      <tr><td style="font:400 13px/1.4 Arial,sans-serif;color:${SVISMENO};
+                     letter-spacing:0.2em;border-top:1px solid ${GRAMMI};
+                     padding:28px 0 20px;">${titlos}</td></tr>
+      ${lista.map(kommati).join('')}` : '');
+
+  return `<!doctype html>
+<html lang="el"><body style="margin:0;padding:0;background:${FONDO};">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0"
+       style="background:${FONDO};padding:32px 16px;">
+  <tr><td align="center">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:480px;">
+
+      <tr><td style="padding-bottom:8px;">
+        <a href="${SITE_URL}/"><img src="${SITE_URL}/shows/logo-full-dark.png"
+             alt="Newshub Media" width="200" height="67"
+             style="display:block;border:0;width:200px;height:auto;"></a>
+      </td></tr>
+      <tr><td style="font:400 13px/1.6 Arial,sans-serif;color:${SVISMENO};padding-bottom:24px;">
+        Η εβδομάδα σε ήχο και εικόνα
+      </td></tr>
+
+      ${enotita('ΤΑ ΕΠΕΙΣΟΔΙΑ', ep)}
+      ${enotita('ΤΑ ΒΙΝΤΕΟ', vid)}
+
+      <tr><td style="border-top:1px solid ${GRAMMI};padding:24px 0 0;
+                     font:400 12px/1.7 Arial,sans-serif;color:#6E7889;">
+        Το λαμβάνεις επειδή γράφτηκες στο newsletter του Newshub Media.<br>
+        <a href="${esc(diagrafiUrl)}" style="color:${SVISMENO};">Διαγραφή με ένα κλικ</a>
+        &nbsp;·&nbsp;
+        <a href="${SITE_URL}/" style="color:${SVISMENO};">newshubmedia.gr</a>
+      </td></tr>
+
+    </table>
+  </td></tr>
+</table>
+</body></html>`;
+}
+
+// Η σκέτη εκδοχή. Δεν είναι διακοσμητική: χωρίς αυτήν τα φίλτρα
+// ανεπιθύμητων βαθμολογούν χειρότερα ένα μήνυμα που είναι μόνο HTML.
+function keimenoDeltiou(items, diagrafiUrl) {
+  const grammes = items.map((it) => {
+    const sima = it.eidos === 'ep' ? 'ΕΠΕΙΣΟΔΙΟ' : 'ΒΙΝΤΕΟ';
+    return `${sima} · ${[it.ypo, it.pote].filter(Boolean).join(' · ')}\n`
+      + `${it.titlos}\n${it.url}\n`;
+  });
+
+  return `Η εβδομάδα στο Newshub Media\n\n${grammes.join('\n')}\n`
+    + `---\nΤο λαμβάνεις επειδή γράφτηκες στο newsletter του Newshub Media.\n`
+    + `Διαγραφή: ${diagrafiUrl}\n`;
+}
+
+function thema(items) {
+  const proto = items[0];
+  if (!proto) return 'Η εβδομάδα στο Newshub Media';
+  return `Newshub Media: ${kopse(proto.titlos, 60)}`;
+}
+
+// ---------------------------------------------------------------------
+// Η αποστολή
+// ---------------------------------------------------------------------
+
+async function steile(env, { pros, thema: th, html, keimeno, listUnsub }) {
+  let res;
+  try {
+    res = await fetch('https://api.brevo.com/v3/smtp/email', {
+      method: 'POST',
+      headers: {
+        'api-key': env.BREVO_KLEIDI,
+        'Content-Type': 'application/json',
+        Accept: 'application/json',
+      },
+      body: JSON.stringify({
+        sender: { name: env.NEWSLETTER_ONOMA || 'Newshub Media', email: env.NEWSLETTER_FROM },
+        to: [{ email: pros }],
+        subject: th,
+        htmlContent: html,
+        textContent: keimeno,
+        headers: {
+          'List-Unsubscribe': `<${listUnsub}>`,
+          'List-Unsubscribe-Post': 'List-Unsubscribe=One-Click',
+        },
+      }),
+    });
+  } catch (err) {
+    return { ok: false, error: `δεν απάντησε ο πάροχος — ${err.message}` };
+  }
+
+  if (res.ok) return { ok: true };
+
+  const detail = (await res.text()).slice(0, 200);
+
+  // Το κλειδί του Brevo λήγει 2 Δεκεμβρίου 2027. Όταν λήξει, η απάντηση
+  // είναι 401 και το μήνυμα από μόνο του δεν το λέει καθαρά.
+  if (res.status === 401) {
+    return {
+      ok: false,
+      error: 'ο πάροχος απάντησε 401 — το BREVO_KLEIDI είναι λάθος ή ΕΛΗΞΕ. '
+        + 'Φτιάξε καινούργιο στο Brevo (SMTP & API → API keys) και άλλαξέ το '
+        + 'ΚΑΙ στα GitHub Secrets ΚΑΙ στο Cloudflare Pages.',
+    };
+  }
+  if (res.status === 429) {
+    return { ok: false, error: 'εξαντλήθηκε το ημερήσιο όριο του Brevo.', orio: true };
+  }
+  return { ok: false, error: `ο πάροχος απάντησε ${res.status}: ${detail}` };
+}
+
+// ---------------------------------------------------------------------
+
+async function main() {
+  const env = process.env;
+
+  if (!env.NEWSLETTER_KLEIDI) {
+    console.error('Λείπει το NEWSLETTER_KLEIDI.');
+    process.exit(1);
+  }
+  if (!DRY && (!env.BREVO_KLEIDI || !env.NEWSLETTER_FROM)) {
+    console.error('Λείπει το BREVO_KLEIDI ή το NEWSLETTER_FROM.');
+    process.exit(1);
+  }
+
+  if (!TORA) {
+    const { mera, ora } = oraAthinas();
+    if (mera !== 'Fri' || ora !== 12) {
+      console.log(`Δεν είναι Παρασκευή 12:00 στην Αθήνα (${mera} ${ora}:00). Τέλος.`);
+      return;
+    }
+  }
+
+  const arxeio = diavaseArxeio();
+  const { ep, vid } = dialexe(arxeio.stalmena);
+  const items = [...ep, ...vid];
+
+  if (!items.length) {
+    console.log('Τίποτα καινούργιο αυτή την εβδομάδα. Δεν στέλνω άδειο δελτίο.');
+    return;
+  }
+
+  console.log(`Το δελτίο: ${ep.length} επεισόδια, ${vid.length} βίντεο.`);
+  items.forEach((it) => console.log(`  · ${it.titlos}`));
+
+  const lista = MONO_SE
+    ? [MONO_SE]
+    : await syndromites(env.NEWSLETTER_KLEIDI);
+
+  if (!lista.length) {
+    console.log('Κανένας συνδρομητής ακόμα. Δεν σημειώνω τίποτα ως σταλμένο.');
+    return;
+  }
+
+  // Το ημερήσιο όριο μετριέται ανά ημέρα Αθήνας, όπως και η αποστολή.
+  const simera = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Athens' })
+    .format(new Date());
+  const idiStalthikan = arxeio.imera === simera ? arxeio.posaSimera : 0;
+  const perithorio = ORIO_IMERAS - idiStalthikan;
+
+  if (lista.length > perithorio) {
+    console.error(`Οι συνδρομητές είναι ${lista.length} και σήμερα μένουν `
+      + `${perithorio} μηνύματα από το όριο του Brevo. Δεν στέλνω τίποτα — `
+      + 'μισό δελτίο είναι χειρότερο από κανένα. Χρειάζεται πληρωμένο πλάνο.');
+    process.exit(1);
+  }
+
+  if (DRY) {
+    const dokimi = htmlDeltiou(items, `${SITE_URL}/newsletter/diagrafi?t=DOKIMI`);
+    console.log(`\nΔΟΚΙΜΗ — δεν στάλθηκε τίποτα.`);
+    console.log(`Θέμα: ${thema(items)}`);
+    console.log(`Παραλήπτες: ${lista.length}`);
+    if (DEIXE_HTML) console.log(`\n${dokimi}`);
+    else console.log(`\n${keimenoDeltiou(items, `${SITE_URL}/newsletter/diagrafi?t=DOKIMI`)}`);
+    return;
+  }
+
+  const th = thema(items);
+  let estalisan = 0;
+  const apotixies = [];
+
+  for (const email of lista) {
+    const kouponi = kouponiDiagrafis(env.NEWSLETTER_KLEIDI, email);
+    const diagrafi = `${SITE_URL}/newsletter/diagrafi?t=${encodeURIComponent(kouponi)}`;
+
+    const r = await steile(env, {
+      pros: email,
+      thema: th,
+      html: htmlDeltiou(items, diagrafi),
+      keimeno: keimenoDeltiou(items, diagrafi),
+      listUnsub: diagrafi,
+    });
+
+    if (r.ok) {
+      estalisan++;
+    } else {
+      apotixies.push(`${email}: ${r.error}`);
+      // Στο ημερήσιο όριο δεν έχει νόημα να συνεχίσουμε.
+      if (r.orio) break;
+    }
+
+    // Μικρή ανάσα. Το Brevo δεν ζητά ρυθμό, αλλά 300 αιτήματα στη σειρά
+    // χωρίς παύση μοιάζουν με επίθεση.
+    await new Promise((r2) => setTimeout(r2, 120));
+  }
+
+  console.log(`Στάλθηκαν ${estalisan} από ${lista.length}.`);
+  apotixies.forEach((a) => console.error(`  ✗ ${a}`));
+
+  if (!estalisan) {
+    console.error('Δεν έφυγε κανένα μήνυμα — ΔΕΝ σημειώνω τίποτα ως σταλμένο.');
+    process.exit(1);
+  }
+
+  // Σημειώνουμε ΜΟΝΟ αν έφυγε τουλάχιστον ένα. Αλλιώς μια αποτυχία θα
+  // έκαιγε τα επεισόδια της εβδομάδας και δεν θα τα ξανάβλεπε κανείς.
+  if (MONO_SE) {
+    console.log('Δοκιμή σε μία διεύθυνση — δεν σημειώνω τίποτα ως σταλμένο.');
+    return;
+  }
+
+  const tora = new Date().toISOString();
+  items.forEach((it) => { arxeio.stalmena[it.kleidi] = tora; });
+
+  // Καθάρισμα: ό,τι είναι παλιότερο από τη ζωή του ιστορικού φεύγει.
+  const palaiotera = Date.now() - ZOI_ISTORIKOU;
+  for (const [k, v] of Object.entries(arxeio.stalmena)) {
+    if (new Date(v).getTime() < palaiotera) delete arxeio.stalmena[k];
+  }
+
+  arxeio.imera = simera;
+  arxeio.posaSimera = idiStalthikan + estalisan;
+  arxeio.istoriko.unshift({
+    pote: tora, thema: th, kommatia: items.length, paralipes: estalisan,
+  });
+  arxeio.istoriko = arxeio.istoriko.slice(0, 60);
+
+  fs.writeFileSync(ARXEIO, `${JSON.stringify(arxeio, null, 2)}\n`);
+  console.log(`Γράφτηκε το ${path.relative(__dirname, ARXEIO)}.`);
+}
+
+main().catch((err) => {
+  console.error(`Το δελτίο δεν έφυγε: ${err.message}`);
+  process.exit(1);
+});

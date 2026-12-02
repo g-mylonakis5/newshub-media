@@ -1,0 +1,79 @@
+name: Newsletter — το δελτίο της Παρασκευής
+
+# Το cron μετράει σε UTC και η Ελλάδα αλλάζει ώρα δύο φορές τον χρόνο.
+# Γι' αυτό ξυπνάει ΔΥΟ φορές, 09:00 και 10:00 UTC, και το ίδιο το script
+# κοιτάζει τι ώρα είναι στην Αθήνα: φεύγει μόνο στις 12:00, η άλλη φορά
+# τερματίζει αμέσως χωρίς να στείλει τίποτα.
+on:
+  workflow_dispatch:
+    inputs:
+      dokimi:
+        description: 'Δοκιμή — τυπώνει το δελτίο, δεν στέλνει σε κανέναν'
+        type: boolean
+        default: true
+      se:
+        description: 'Στείλε ΜΟΝΟ σε αυτή τη διεύθυνση (αφήνει τη λίστα ήσυχη)'
+        type: string
+        default: ''
+  schedule:
+    - cron: '0 9,10 * * 5'
+
+permissions:
+  contents: write
+
+# Δύο τρεξίματα μαζί θα έστελναν το δελτίο δύο φορές στον καθένα.
+concurrency:
+  group: newsletter
+  cancel-in-progress: false
+
+jobs:
+  deltio:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+
+      - name: Το δελτίο
+        env:
+          NEWSLETTER_KLEIDI: ${{ secrets.NEWSLETTER_KLEIDI }}
+          BREVO_KLEIDI: ${{ secrets.BREVO_KLEIDI }}
+          NEWSLETTER_FROM: ${{ secrets.NEWSLETTER_FROM }}
+          # Περνούν ως μεταβλητές, ΟΧΙ μέσα στο κείμενο της εντολής: ό,τι
+          # γράψει κανείς στο «se» θα γινόταν αλλιώς εντολή του shell.
+          POTE: ${{ github.event_name }}
+          DOKIMI: ${{ inputs.dokimi }}
+          SE: ${{ inputs.se }}
+        run: |
+          args=()
+          if [ "$POTE" = 'workflow_dispatch' ]; then
+            # Με το χέρι σημαίνει «τώρα», όποια ώρα κι αν είναι.
+            args+=(--tora)
+            if [ "$DOKIMI" = 'true' ]; then args+=(--dry); fi
+            if [ -n "$SE" ]; then args+=(--se "$SE"); fi
+          fi
+          echo "node send-newsletter.js ${args[*]}"
+          node send-newsletter.js "${args[@]}"
+
+      # Χωρίς αυτό το commit το επόμενο δελτίο θα ξανάστελνε τα ίδια
+      # επεισόδια: το αρχείο με τα σταλμένα ζει στο git, όχι στον runner.
+      - name: Commit και push
+        if: success()
+        run: |
+          git config user.name  'newshub-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add data/newsletter-stalmena.json
+          if git diff --cached --quiet; then
+            echo 'Δεν στάλθηκε δελτίο — τίποτα να γράψω.'
+            exit 0
+          fi
+          git commit -m "Newsletter: εστάλη — $(date -u '+%Y-%m-%d %H:%M UTC')"
+
+          for i in 1 2 3; do
+            if git push; then exit 0; fi
+            echo "Το push απορρίφθηκε ($i από 3) — τραβάω και ξαναδοκιμάζω."
+            git pull --rebase --autostash origin main || git rebase --abort || true
+          done
+          git push

@@ -6951,5 +6951,9 @@ console.log(`Σελίδες καλεσμένων: ${guestsWritten} γράφτη�
 if (require.main === module) {
   main();
 } else {
-  module.exports = { main };
+  // Το send-newsletter.js χρειάζεται τις διευθύνσεις των σελίδων. Τις
+  // παίρνει από εδώ και δεν τις ξαναγράφει: δύο αντίγραφα του slugify
+  // θα χώριζαν δρόμους και το newsletter θα έστελνε σπασμένους
+  // συνδέσμους χωρίς να το πάρει κανείς είδηση.
+  module.exports = { main, slugify, episodeUrl, videoUrl };
 }
