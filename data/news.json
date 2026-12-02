@@ -1,5 +1,17 @@
 [
   {
+    "id": "dimos-platania-protasi-gia-programma-dimotikis-odopoiias-400-ekat-eyro-kai-apodosi-poron-apo-to-telos-anthektikotitas-stoys-dimoys-1",
+    "title": "Δήμος Πλατανιά: Πρόταση για πρόγραμμα δημοτικής οδοποιίας 400 εκατ. ευρώ και απόδοση πόρων από το Τέλος Ανθεκτικότητας στους Δήμους",
+    "url": "https://www.newshub.gr/el/kriti/dimos-platania-protasi-gia-programma-dimotikis-odopoiias-400-ekat-eyro-kai-apodosi-poron-apo-to-telos-anthektikotitas-stoys-dimoys-1",
+    "date": "2026-12-02T13:11:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/malandrakes-platanias.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/2-12/malandrakes-platanias.jpg",
+    "summary": "Ο Δήμαρχος Πλατανιά, κ. Ιωάννης Μαλανδράκης, με νέα παρέμβασή του προς τον Πρωθυπουργό, τους αρμόδιους Υπουργούς, το Πράσινο Ταμείο, το Ταμείο Παρακαταθηκών ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "chamili-i-emvoliastiki-kalypsi-kata-tis-epochikis-gripis-metaxy-ton-foititon-iatrikis-kai-nosileytikis",
     "title": "Χαμηλή η εμβολιαστική κάλυψη κατά της εποχικής γρίπης μεταξύ των φοιτητών Ιατρικής και Νοσηλευτικής",
     "url": "https://www.newshub.gr/el/ygeia/chamili-i-emvoliastiki-kalypsi-kata-tis-epochikis-gripis-metaxy-ton-foititon-iatrikis-kai-nosileytikis",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/2-12/emboli.jpg",
     "summary": "Χαμηλή παραμένει η εμβολιαστική κάλυψη κατά της εποχικής γρίπης μεταξύ των μελλοντικών επαγγελματιών υγείας στην Ελλάδα, παρά τη σχετικά καλή γνώση και τη θε...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "irakleio-christoygenna-anakoinothike-to-eortastiko-orario-ton-katastimaton-poies-kyriakes-tha-einai-anoichta",
@@ -7232,18 +7244,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/27-11/norse-atlantic1-1200x737.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/27-11/norse-atlantic1-1200x737.jpg",
     "summary": "Η νορβηγική αεροπορική εταιρεία χαμηλού κόστους Norse Atlantic, η οποία επλήγη από την εκτόξευση των τιμών της κηροζίνης εξαιτίας του πολέμου στην Μέση Ανατο...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "to-koyveit-kalei-ton-irano-presveyti",
-    "title": "Το Κουβέιτ καλεί τον Ιρανό πρεσβευτή",
-    "url": "https://www.newshub.gr/el/kosmos/to-koyveit-kalei-ton-irano-presveyti",
-    "date": "2026-11-27T16:42:00.000Z",
-    "category": "Κόσμος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/27-11/kuwait-attack-1.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/27-11/kuwait-attack-1.jpg",
-    "summary": "Το Υπουργείο Εξωτερικών του Κουβέιτ ανακοίνωσε ότι κάλεσε τον Ιρανό πρεσβευτή, μετά από μια επίθεση με drones εναντίον της μοναρχίας του Κόλπου που προκάλεσε...",
     "author": null,
     "featured": false
   },
