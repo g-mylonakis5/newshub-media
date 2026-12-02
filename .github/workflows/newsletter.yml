@@ -1,12 +1,21 @@
-name: Newsletter — το δελτίο της Παρασκευής
+name: Newsletter — τα δελτία
 
+# Δύο δελτία, ένα script:
+#   podcast   — Παρασκευή 12:00 Αθήνας
+#   eidiseis  — Τρίτη και Πέμπτη 13:00 Αθήνας
+#
 # Το cron μετράει σε UTC και η Ελλάδα αλλάζει ώρα δύο φορές τον χρόνο.
-# Γι' αυτό ξυπνάει ΔΥΟ φορές, 09:00 και 10:00 UTC, και το ίδιο το script
-# κοιτάζει τι ώρα είναι στην Αθήνα: φεύγει μόνο στις 12:00, η άλλη φορά
-# τερματίζει αμέσως χωρίς να στείλει τίποτα.
+# Γι' αυτό κάθε δελτίο ξυπνάει ΔΥΟ φορές, με μία ώρα διαφορά, και το ίδιο
+# το script κοιτάζει τι ώρα είναι στην Αθήνα: φεύγει μόνο στη σωστή, η
+# άλλη φορά τερματίζει αμέσως χωρίς να στείλει τίποτα.
 on:
   workflow_dispatch:
     inputs:
+      eidos:
+        description: 'Ποιο δελτίο'
+        type: choice
+        options: [podcast, eidiseis]
+        default: podcast
       dokimi:
         description: 'Δοκιμή — τυπώνει το δελτίο, δεν στέλνει σε κανέναν'
         type: boolean
@@ -16,7 +25,8 @@ on:
         type: string
         default: ''
   schedule:
-    - cron: '0 9,10 * * 5'
+    - cron: '0 9,10 * * 5'     # podcast  — Παρασκευή
+    - cron: '0 10,11 * * 2,4'  # eidiseis — Τρίτη και Πέμπτη
 
 permissions:
   contents: write
@@ -44,15 +54,24 @@ jobs:
           # Περνούν ως μεταβλητές, ΟΧΙ μέσα στο κείμενο της εντολής: ό,τι
           # γράψει κανείς στο «se» θα γινόταν αλλιώς εντολή του shell.
           POTE: ${{ github.event_name }}
+          CRON: ${{ github.event.schedule }}
+          EIDOS: ${{ inputs.eidos }}
           DOKIMI: ${{ inputs.dokimi }}
           SE: ${{ inputs.se }}
         run: |
           args=()
           if [ "$POTE" = 'workflow_dispatch' ]; then
             # Με το χέρι σημαίνει «τώρα», όποια ώρα κι αν είναι.
-            args+=(--tora)
+            args+=(--tora --eidos "$EIDOS")
             if [ "$DOKIMI" = 'true' ]; then args+=(--dry); fi
             if [ -n "$SE" ]; then args+=(--se "$SE"); fi
+          else
+            # Ποιο δελτίο είναι, το λέει η μέρα του cron που μας ξύπνησε:
+            # «* * 5» είναι Παρασκευή, οτιδήποτε άλλο Τρίτη ή Πέμπτη.
+            case "$CRON" in
+              *' 5') args+=(--eidos podcast) ;;
+              *)     args+=(--eidos eidiseis) ;;
+            esac
           fi
           echo "node send-newsletter.js ${args[*]}"
           node send-newsletter.js "${args[@]}"

@@ -1,7 +1,10 @@
 'use strict';
 
-// Το δελτίο της Παρασκευής: τα επεισόδια και τα βίντεο της εβδομάδας.
+// Τα δύο δελτία:
+//   podcast   — Παρασκευή 12:00, τα επεισόδια και τα βίντεο της εβδομάδας
+//   eidiseis  — Τρίτη και Πέμπτη 13:00, τα must read
 //
+//   node send-newsletter.js --eidos eidiseis --dry
 //   node send-newsletter.js --dry          — τυπώνει, δεν στέλνει τίποτα
 //   node send-newsletter.js --dry --html   — τυπώνει ΟΛΟ το HTML
 //   node send-newsletter.js --se a@b.gr    — στέλνει μόνο σε μία διεύθυνση
@@ -24,7 +27,7 @@ const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 
-const { episodeUrl, videoUrl } = require('./build.js');
+const { episodeUrl, videoUrl, mustReadGiaDeltio } = require('./build.js');
 
 const SITE_URL = process.env.SITE_URL || 'https://newshubmedia.gr';
 const ARXEIO = path.join(__dirname, 'data/newsletter-stalmena.json');
@@ -53,6 +56,24 @@ const TORA = process.argv.includes('--tora');
 const MONO_SE = (() => {
   const i = process.argv.indexOf('--se');
   return i >= 0 ? process.argv[i + 1] : '';
+})();
+
+// Τα δύο δελτία. Ίδιος μηχανισμός αποστολής, άλλο περιεχόμενο και άλλη
+// μέρα — γι' αυτό ζουν στο ίδιο αρχείο: ό,τι αλλάξει στην αποστολή, στη
+// διαγραφή ή στο όριο της ημέρας ισχύει αυτόματα και για τα δύο.
+const EIDI = {
+  podcast: { meres: ['Fri'], ora: 12 },
+  eidiseis: { meres: ['Tue', 'Thu'], ora: 13 },
+};
+
+const EIDOS = (() => {
+  const i = process.argv.indexOf('--eidos');
+  const x = i >= 0 ? process.argv[i + 1] : 'podcast';
+  if (!EIDI[x]) {
+    console.error(`Άγνωστο είδος «${x}». Δέχομαι: ${Object.keys(EIDI).join(', ')}.`);
+    process.exit(1);
+  }
+  return x;
 })();
 
 // ---------------------------------------------------------------------
@@ -226,6 +247,50 @@ function dialexe(stalmena) {
   return { ep, vid };
 }
 
+// Το δελτίο των ειδήσεων. Η επιλογή γίνεται στο build.js, με την ίδια
+// συνάρτηση που γεμίζει τη λωρίδα της αρχικής: αλλιώς ο συνδρομητής θα
+// έπαιρνε άλλα άρθρα από αυτά που βλέπει ο επισκέπτης.
+function dialexeEidiseis(stalmena) {
+  const { cheirokinita, ola } = mustReadGiaDeltio();
+
+  // ΑΠΟΦΑΣΗ 2 Δεκ 2026: αν έστω ένα είναι φρέσκια χειροκίνητη επιλογή,
+  // το δελτίο λέγεται «Must read». Αλλιώς λέει καθαρά ότι είναι οι
+  // τελευταίες ειδήσεις. Δεν αποδίδουμε σε άνθρωπο επιλογή που έκανε
+  // μόνος του ο κώδικας.
+  const dikoTous = cheirokinita.length > 0;
+  const arthra = ola
+    .filter((a) => !stalmena[a.kleidi])
+    .map((a) => ({ ...a, pote: imerominia(a.pote) }));
+
+  return {
+    arthra,
+    titlos: dikoTous ? 'MUST READ' : 'ΟΙ ΕΙΔΗΣΕΙΣ ΤΩΝ ΤΕΛΕΥΤΑΙΩΝ ΗΜΕΡΩΝ',
+    ypotitlos: dikoTous
+      ? 'Τα άρθρα που ξεχώρισε η σύνταξη'
+      : 'Οι πιο πρόσφατες ειδήσεις από το newshub.gr',
+  };
+}
+
+// Το δελτίο, όποιο κι αν είναι: ενότητες με όνομα, και από κάτω η ίδια
+// πλακέτα για το καθένα. Το «items» είναι όλα μαζί — το χρειάζονται το
+// θέμα του μηνύματος και το αρχείο των σταλμένων.
+function ftiaxeDeltio(stalmena) {
+  if (EIDOS === 'eidiseis') {
+    const { arthra, titlos, ypotitlos } = dialexeEidiseis(stalmena);
+    return { ypotitlos, enotites: [{ titlos, items: arthra }], items: arthra };
+  }
+
+  const { ep, vid } = dialexe(stalmena);
+  return {
+    ypotitlos: 'Η εβδομάδα σε ήχο και εικόνα',
+    enotites: [
+      { titlos: 'ΤΑ ΕΠΕΙΣΟΔΙΑ', items: ep },
+      { titlos: 'ΤΑ ΒΙΝΤΕΟ', items: vid },
+    ],
+    items: [...ep, ...vid],
+  };
+}
+
 // ---------------------------------------------------------------------
 // Το μήνυμα
 // ---------------------------------------------------------------------
@@ -238,9 +303,12 @@ const SVISMENO = '#8A95A6';
 const GRAMMI = '#1D2D44';
 const KITRINO = '#D9A441';
 
+const SIMATA = { ep: 'ΕΠΕΙΣΟΔΙΟ', vid: 'ΒΙΝΤΕΟ', arthro: '' };
+
 function kommati(it) {
-  const sima = it.eidos === 'ep' ? 'ΕΠΕΙΣΟΔΙΟ' : 'ΒΙΝΤΕΟ';
-  const ypo = [sima, it.ypo, it.pote].filter(Boolean).join(' · ');
+  // Στα άρθρα η κατηγορία («Κρήτη», «Υγεία») λέει ήδη τι είναι. Μια
+  // ετικέτα «ΑΡΘΡΟ» από πάνω δεν προσθέτει τίποτα.
+  const ypo = [SIMATA[it.eidos], it.ypo, it.pote].filter(Boolean).join(' · ');
 
   return `
       <tr><td style="padding:0 0 28px;">
@@ -254,11 +322,8 @@ function kommati(it) {
       </td></tr>`;
 }
 
-function htmlDeltiou(items, diagrafiUrl) {
-  const ep = items.filter((i) => i.eidos === 'ep');
-  const vid = items.filter((i) => i.eidos === 'vid');
-
-  const enotita = (titlos, lista) => (lista.length ? `
+function htmlDeltiou(deltio, diagrafiUrl) {
+  const enotita = ({ titlos, items: lista }) => (lista.length ? `
       <tr><td style="font:400 13px/1.4 Arial,sans-serif;color:${SVISMENO};
                      letter-spacing:0.2em;border-top:1px solid ${GRAMMI};
                      padding:28px 0 20px;">${titlos}</td></tr>
@@ -277,11 +342,10 @@ function htmlDeltiou(items, diagrafiUrl) {
              style="display:block;border:0;width:200px;height:auto;"></a>
       </td></tr>
       <tr><td style="font:400 13px/1.6 Arial,sans-serif;color:${SVISMENO};padding-bottom:24px;">
-        Η εβδομάδα σε ήχο και εικόνα
+        ${esc(deltio.ypotitlos)}
       </td></tr>
 
-      ${enotita('ΤΑ ΕΠΕΙΣΟΔΙΑ', ep)}
-      ${enotita('ΤΑ ΒΙΝΤΕΟ', vid)}
+      ${deltio.enotites.map(enotita).join('')}
 
       <tr><td style="border-top:1px solid ${GRAMMI};padding:24px 0 0;
                      font:400 12px/1.7 Arial,sans-serif;color:#6E7889;">
@@ -299,21 +363,25 @@ function htmlDeltiou(items, diagrafiUrl) {
 
 // Η σκέτη εκδοχή. Δεν είναι διακοσμητική: χωρίς αυτήν τα φίλτρα
 // ανεπιθύμητων βαθμολογούν χειρότερα ένα μήνυμα που είναι μόνο HTML.
-function keimenoDeltiou(items, diagrafiUrl) {
-  const grammes = items.map((it) => {
-    const sima = it.eidos === 'ep' ? 'ΕΠΕΙΣΟΔΙΟ' : 'ΒΙΝΤΕΟ';
-    return `${sima} · ${[it.ypo, it.pote].filter(Boolean).join(' · ')}\n`
-      + `${it.titlos}\n${it.url}\n`;
+function keimenoDeltiou(deltio, diagrafiUrl) {
+  const enotites = deltio.enotites.filter((e) => e.items.length).map((e) => {
+    const grammes = e.items.map((it) => (
+      `${[SIMATA[it.eidos], it.ypo, it.pote].filter(Boolean).join(' · ')}\n`
+      + `${it.titlos}\n${it.url}\n`
+    ));
+    return `${e.titlos}\n\n${grammes.join('\n')}`;
   });
 
-  return `Η εβδομάδα στο Newshub Media\n\n${grammes.join('\n')}\n`
+  return `${deltio.ypotitlos}\n\n${enotites.join('\n')}\n`
     + `---\nΤο λαμβάνεις επειδή γράφτηκες στο newsletter του Newshub Media.\n`
     + `Διαγραφή: ${diagrafiUrl}\n`;
 }
 
-function thema(items) {
-  const proto = items[0];
-  if (!proto) return 'Η εβδομάδα στο Newshub Media';
+// Το θέμα βγαίνει από τον πρώτο τίτλο, όχι από σταθερό κείμενο: ένα
+// «Newsletter #12» δεν λέει τίποτα στα εισερχόμενα και δεν ανοίγεται.
+function thema(deltio) {
+  const proto = deltio.items[0];
+  if (!proto) return 'Newshub Media';
   return `Newshub Media: ${kopse(proto.titlos, 60)}`;
 }
 
@@ -381,25 +449,30 @@ async function main() {
     process.exit(1);
   }
 
+  const programma = EIDI[EIDOS];
+
   if (!TORA) {
     const { mera, ora } = oraAthinas();
-    if (mera !== 'Fri' || ora !== 12) {
-      console.log(`Δεν είναι Παρασκευή 12:00 στην Αθήνα (${mera} ${ora}:00). Τέλος.`);
+    if (!programma.meres.includes(mera) || ora !== programma.ora) {
+      console.log(`Το «${EIDOS}» φεύγει ${programma.meres.join('/')} στις `
+        + `${programma.ora}:00 Αθήνας. Τώρα είναι ${mera} ${ora}:00. Τέλος.`);
       return;
     }
   }
 
   const arxeio = diavaseArxeio();
-  const { ep, vid } = dialexe(arxeio.stalmena);
-  const items = [...ep, ...vid];
+  const deltio = ftiaxeDeltio(arxeio.stalmena);
 
-  if (!items.length) {
-    console.log('Τίποτα καινούργιο αυτή την εβδομάδα. Δεν στέλνω άδειο δελτίο.');
+  if (!deltio.items.length) {
+    console.log('Τίποτα καινούργιο. Δεν στέλνω άδειο δελτίο.');
     return;
   }
 
-  console.log(`Το δελτίο: ${ep.length} επεισόδια, ${vid.length} βίντεο.`);
-  items.forEach((it) => console.log(`  · ${it.titlos}`));
+  console.log(`Δελτίο «${EIDOS}» — ${deltio.ypotitlos}`);
+  deltio.enotites.filter((e) => e.items.length).forEach((e) => {
+    console.log(`  ${e.titlos}`);
+    e.items.forEach((it) => console.log(`    · ${it.titlos}`));
+  });
 
   const lista = MONO_SE
     ? [MONO_SE]
@@ -424,16 +497,16 @@ async function main() {
   }
 
   if (DRY) {
-    const dokimi = htmlDeltiou(items, `${SITE_URL}/newsletter/diagrafi?t=DOKIMI`);
+    const dokimi = htmlDeltiou(deltio, `${SITE_URL}/newsletter/diagrafi?t=DOKIMI`);
     console.log(`\nΔΟΚΙΜΗ — δεν στάλθηκε τίποτα.`);
-    console.log(`Θέμα: ${thema(items)}`);
+    console.log(`Θέμα: ${thema(deltio)}`);
     console.log(`Παραλήπτες: ${lista.length}`);
     if (DEIXE_HTML) console.log(`\n${dokimi}`);
-    else console.log(`\n${keimenoDeltiou(items, `${SITE_URL}/newsletter/diagrafi?t=DOKIMI`)}`);
+    else console.log(`\n${keimenoDeltiou(deltio, `${SITE_URL}/newsletter/diagrafi?t=DOKIMI`)}`);
     return;
   }
 
-  const th = thema(items);
+  const th = thema(deltio);
   let estalisan = 0;
   const apotixies = [];
 
@@ -444,8 +517,8 @@ async function main() {
     const r = await steile(env, {
       pros: email,
       thema: th,
-      html: htmlDeltiou(items, diagrafi),
-      keimeno: keimenoDeltiou(items, diagrafi),
+      html: htmlDeltiou(deltio, diagrafi),
+      keimeno: keimenoDeltiou(deltio, diagrafi),
       listUnsub: diagrafi,
     });
 
@@ -478,7 +551,7 @@ async function main() {
   }
 
   const tora = new Date().toISOString();
-  items.forEach((it) => { arxeio.stalmena[it.kleidi] = tora; });
+  deltio.items.forEach((it) => { arxeio.stalmena[it.kleidi] = tora; });
 
   // Καθάρισμα: ό,τι είναι παλιότερο από τη ζωή του ιστορικού φεύγει.
   const palaiotera = Date.now() - ZOI_ISTORIKOU;
@@ -489,7 +562,8 @@ async function main() {
   arxeio.imera = simera;
   arxeio.posaSimera = idiStalthikan + estalisan;
   arxeio.istoriko.unshift({
-    pote: tora, thema: th, kommatia: items.length, paralipes: estalisan,
+    pote: tora, eidos: EIDOS, thema: th,
+    kommatia: deltio.items.length, paralipes: estalisan,
   });
   arxeio.istoriko = arxeio.istoriko.slice(0, 60);
 

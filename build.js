@@ -3999,6 +3999,47 @@ function pickMustRead(articles, curation, taken = new Set()){
   return chosen.slice(0, MUST_COUNT);
 }
 
+// Τα must read, όπως τα βλέπει η αρχική, για το δελτίο των ειδήσεων.
+//
+// Γυρίζει ΔΥΟ λίστες. Το send-newsletter.js χρειάζεται να ξέρει τη
+// διαφορά: αν υπάρχουν φρέσκες χειροκίνητες επιλογές το δελτίο λέγεται
+// «Must read», αλλιώς «Οι ειδήσεις των τελευταίων ημερών». Δεν λέμε ποτέ
+// «το διάλεξε η σύνταξη» για κάτι που συμπλήρωσε μόνος του ο κώδικας.
+function mustReadGiaDeltio(){
+  const curation = loadCuration();
+  const articles = loadNews();
+
+  const refs = freshPins('mustRead',
+    (curation.mustRead || []).map((s) => String(s).trim()).filter(Boolean));
+
+  const cheirokinita = refs
+    .map((w) => articles.find((a) => sameItem({ id: a.id, href: a.url }, w)))
+    .filter(Boolean);
+
+  // Το ίδιο ντύσιμο και για τα δύο, ώστε το δελτίο να μην ξέρει από πού
+  // ήρθε το καθένα — το μόνο που αλλάζει είναι ο τίτλος της ενότητας.
+  const ntyse = (a) => {
+    // Ανοίγει σε εμάς μόνο αν έχουμε το κείμενο. Αλλιώς πάει στο
+    // newshub.gr, ακριβώς όπως στην αρχική.
+    const diko = !!articleBody(a.id);
+    return {
+      kleidi: `arthro:${a.id}`,
+      eidos: 'arthro',
+      titlos: a.title,
+      ypo: a.category || '',
+      pote: a.date,
+      eikona: a.image_large || a.image_thumb || '',
+      url: diko ? `${SITE_URL}/${articleUrl(a).replace(/\.html$/, '')}` : a.url,
+      diko,
+    };
+  };
+
+  return {
+    cheirokinita: cheirokinita.map(ntyse),
+    ola: pickMustRead(articles, curation).map(ntyse),
+  };
+}
+
 function resumeSection(){
   return `  <section class="syn" data-synexeia hidden aria-labelledby="syn-head">
     <div class="syn-head">
@@ -6955,5 +6996,5 @@ if (require.main === module) {
   // παίρνει από εδώ και δεν τις ξαναγράφει: δύο αντίγραφα του slugify
   // θα χώριζαν δρόμους και το newsletter θα έστελνε σπασμένους
   // συνδέσμους χωρίς να το πάρει κανείς είδηση.
-  module.exports = { main, slugify, episodeUrl, videoUrl };
+  module.exports = { main, slugify, episodeUrl, videoUrl, mustReadGiaDeltio };
 }
