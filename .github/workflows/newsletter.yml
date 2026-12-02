@@ -64,6 +64,12 @@ jobs:
         run: |
           git config user.name  'newshub-bot'
           git config user.email 'actions@users.noreply.github.com'
+          # Σε δοκιμή το αρχείο δεν γράφεται ποτέ, και την πρώτη φορά δεν
+          # υπάρχει καν. Το git add θα σκότωνε το βήμα με «did not match».
+          if [ ! -f data/newsletter-stalmena.json ]; then
+            echo 'Δεν στάλθηκε δελτίο — τίποτα να γράψω.'
+            exit 0
+          fi
           git add data/newsletter-stalmena.json
           if git diff --cached --quiet; then
             echo 'Δεν στάλθηκε δελτίο — τίποτα να γράψω.'
