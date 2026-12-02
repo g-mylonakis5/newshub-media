@@ -6750,8 +6750,56 @@ body:has(.synainesi:not([hidden])) #page{ padding-bottom: 7rem; }
   width: 100%;
   max-width: 34rem;
   flex-direction: column;
+  align-items: center;
   text-align: center;
-  gap: 1rem;
+  gap: 1.25rem;
+}
+
+/* ΠΡΟΣΟΧΗ — εδώ η στοίβα είναι ΚΑΤΑΚΟΡΥΦΗ, άρα το flex-basis που τα
+   παιδιά έχουν για την οριζόντια διάταξη (18rem, 22rem) μετριέται σε
+   ΥΨΟΣ και τα τεντώνει. Τα ξεκλειδώνουμε να πάρουν το ύψος τους. */
+.nl--foot > *{
+  flex: 0 0 auto;
+  width: 100%;
+}
+
+.nl--foot .nl-form{ justify-content: center; }
+
+/* Το σήμα. ΓΡΑΦΙΚΟ, όχι επικεφαλίδα: δουλειά του είναι να σταματήσει το
+   μάτι. Ίδια γραμματική με το «Mustread» της λωρίδας ειδήσεων — όλα τα
+   μέρη μετριούνται σε em πάνω σε αυτό το ένα μέγεθος, άρα το clamp εδώ
+   τα μεγαλώνει όλα μαζί. */
+.nl-sign{
+  display: flex;
+  align-items: center;
+  gap: 0.3em;
+  margin: 0 0 0.6rem;
+  font-size: clamp(1.1rem, 2.2vw, 1.5rem);
+  line-height: 1;
+}
+
+.nl--foot .nl-sign{ justify-content: center; }
+
+.nl-icon{
+  height: 1.5em;
+  width: auto;
+  display: block;
+}
+
+.nl-word{
+  font-family: var(--sans);
+  font-size: 1em;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  line-height: 1;
+}
+
+/* Το em δεν γέρνει — αλλάζει μόνο χρώμα, όπως στο .must-word. Κίτρινο
+   και όχι κόκκινο: το κόκκινο λέει «επείγον» και το δελτίο δεν είναι. */
+.nl-word em{
+  font-style: normal;
+  color: var(--audio);
 }
 
 .nl-text{ flex: 1 1 18rem; }

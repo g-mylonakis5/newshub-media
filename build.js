@@ -960,13 +960,26 @@ const NEWSLETTER_ON = true;
 // Works without JavaScript: it is a real <form> with method="post", so a
 // browser with JS off still posts it and lands on the endpoint's own
 // answer. newsletter.js upgrades it in place — see public/newsletter.js.
-function newsletterForm(pou){
+function newsletterForm(pou, up = ''){
   if (!NEWSLETTER_ON) return '';
 
   const id = `nl-${pou}`;
 
+  // Το σήμα. Ίδιο λεξιλόγιο με το «Mustread» της λωρίδας ειδήσεων:
+  // εικονίδιο, μία λέξη, και το δεύτερο μισό σε χρώμα. Το εικονίδιο
+  // αντί για ολόκληρο το λογότυπο — στο υποσέλιδο υπάρχει ήδη ένα
+  // λογότυπο λίγο πιο κάτω και δύο στη σειρά μοιάζουν με λάθος.
+  //
+  // Το κίτρινο είναι του ήχου. Το δελτίο κουβαλάει και ειδήσεις και
+  // podcast, αλλά το κόκκινο εδώ θα φώναζε «επείγον» για κάτι που
+  // φεύγει δυο φορές την εβδομάδα.
   return `  <section class="nl nl--${pou}" data-newsletter>
     <div class="nl-text">
+      <p class="nl-sign">
+        <img class="nl-icon" src="${up}shows/logo-icon.png" alt=""
+             aria-hidden="true" width="512" height="512" loading="lazy">
+        <span class="nl-word">Newshub<em>newsletter</em></span>
+      </p>
       <p class="nl-mark">Δύο με τρεις φορές την εβδομάδα</p>
       <p class="nl-sub">Οι ειδήσεις της Κρήτης Τρίτη και Πέμπτη, τα επεισόδια
         και τα βίντεο κάθε Παρασκευή. Καμία διαφήμιση.</p>
@@ -1009,7 +1022,7 @@ function siteFooter(depth = 0){
     .join('\n      ');
 
   return `  <footer class="site-footer">
-${newsletterForm('foot')}
+${newsletterForm('foot', up)}
     <nav class="foot-nav">
       ${nav}
     </nav>
@@ -6373,6 +6386,12 @@ ${/* Must read sits between the shows and the topics: our own material
      part of the page. */ ''}
 ${mustReadSection(articles, curation, onTop)}
 
+${/* Η φόρμα εδώ, αμέσως μετά τα must read. Ήταν στο τέλος της σελίδας,
+     δίπλα στη φόρμα του υποσέλιδου — οι δύο έμοιαζαν με μία και κανείς
+     δεν έφτανε ως εκεί. Εδώ ο αναγνώστης μόλις είδε ακριβώς τα άρθρα
+     που υπόσχεται το δελτίο της Τρίτης και της Πέμπτης. */ ''}
+${newsletterForm('home')}
+
 ${/* Opinions right below: same source, same box, different kind of
      reading. News says what happened, opinion says who claims it — hence
      the article photo there and the face here. */ ''}
@@ -6423,11 +6442,6 @@ ${adSlot('home-side', 'mpu')}
 ${newsTicker(articles)}
     </div>
   </div>
-
-${/* After the content, before the closing slogan. The reader who got this
-     far is the one worth asking — and the hero area stays untouched, the
-     way it was signed off. */ ''}
-${newsletterForm('home')}
 
 ${intro(episodes[0], videos[0])}`,
     // Site identity, once, here. Every other page refers to the same
