@@ -1,5 +1,17 @@
 [
   {
+    "id": "epitropi-perivallontos-omofono-ochi-gia-toys-perivallontikoys-oroys-anaforika-me-ti-leitoyrgia-neoy-daneiothalamoy-sto-mocho",
+    "title": "Επιτροπή Περιβάλλοντος: Ομόφωνο «όχι» για τους περιβαλλοντικούς όρους αναφορικά με τη λειτουργία νέου δανειοθαλάμου στο «Μοχό»",
+    "url": "https://www.newshub.gr/el/kriti/epitropi-perivallontos-omofono-ochi-gia-toys-perivallontikoys-oroys-anaforika-me-ti-leitoyrgia-neoy-daneiothalamoy-sto-mocho",
+    "date": "2026-12-02T16:00:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/agro_daneiothalamos026.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/3-12/agro_daneiothalamos026.jpg",
+    "summary": "Υπό την προεδρία του Αντιπεριφερειάρχη Περιβάλλοντος Νίκου Ξυλούρη συνεδρίασε η Επιτροπή Περιβάλλοντος και Χωροταξίας της Περιφέρειας Κρήτης. Κατά τη διάρκει...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "metanasteytiko-ekriktiki-ayxisi-ton-roon-apo-ti-livyi-pros-tin-kriti-analytika-stoicheia-peristatikon",
     "title": "Μεταναστευτικό: Εκρηκτική αύξηση των ροών από τη Λιβύη προς την Κρήτη - Αναλυτικά στοιχεία περιστατικών",
     "url": "https://www.newshub.gr/el/kriti/metanasteytiko-ekriktiki-ayxisi-ton-roon-apo-ti-livyi-pros-tin-kriti-analytika-stoicheia-peristatikon",
@@ -249,7 +261,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/2-12/kosmadake-dikegoros.jpg",
     "summary": "Στην υπογραφή δύο σημαντικών συμβάσεων, που διασφαλίζουν αξιοπρεπείς συνθήκες απονομής της Δικαιοσύνης στο Ηράκλειο και δρομολογούν την αποκατάσταση των υφισ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "dimos-platania-protasi-gia-programma-dimotikis-odopoiias-400-ekat-eyro-kai-apodosi-poron-apo-to-telos-anthektikotitas-stoys-dimoys-1",
@@ -7232,18 +7244,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/27-11/papoura.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/27-11/papoura.jpg",
     "summary": "Με τη συμμετοχή αρχαιολόγων, τοπικών βουλευτών και εκπροσώπων τους, αυτοδιοικητικών στελεχών, επιστημόνων και πολιτών, πραγματοποιήθηκε η σύσκεψη για την Π...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "diplo-metagrafiko-chtypima-tis-aek-me-tseivis-kai-kalaitzaki",
-    "title": "Διπλό μεταγραφικό «χτύπημα» της ΑΕΚ με Τσέιβις και Καλαϊτζάκη",
-    "url": "https://www.newshub.gr/el/athlitika/diplo-metagrafiko-chtypima-tis-aek-me-tseivis-kai-kalaitzaki",
-    "date": "2026-11-27T19:39:00.000Z",
-    "category": "Αθλητικά",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/27-11/chavis-karl-welcome-2026-768x508.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/27-11/chavis-karl-welcome-2026-768x508.jpg",
-    "summary": "Την απόκτηση του Καρλ Τσέιβις έως το καλοκαίρι του 2028 ανακοίνωσε η ΚΑΕ ΑΕΚ. Ο 25χρονος Αμερικανός φόργουορντ (1,98μ.), ο οποίος αγωνιζόταν στη φινλανδική Σ...",
     "author": null,
     "featured": false
   },
