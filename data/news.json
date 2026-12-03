@@ -1,5 +1,17 @@
 [
   {
+    "id": "chania-ekdiloseis-mnimis-gia-to-nayagio-toy-irakleion",
+    "title": "Χανιά: Εκδηλώσεις μνήμης για το ναυάγιο του «Ηράκλειον»",
+    "url": "https://www.newshub.gr/el/kriti/chania-ekdiloseis-mnimis-gia-to-nayagio-toy-irakleion",
+    "date": "2026-12-03T09:55:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/falk5353.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/3-12/falk5353.jpg",
+    "summary": "Με τη συμπλήρωση 60 χρόνων από το πολύνεκρο ναυάγιο του πλοίου «Ηράκλειον» στις 8 Δεκεμβρίου 1966, που σημάδεψε ανεξίτηλα την ιστορία κ...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "elvetia-soros-vrethike-se-pagetona-stis-alpeis-70-chronia-meta-anazitoyn-tin-taytotita-toy",
     "title": "Ελβετία: Σορός βρέθηκε σε παγετώνα στις Άλπεις 70 χρόνια μετά-Αναζητούν την ταυτότητα του",
     "url": "https://www.newshub.gr/el/kosmos/elvetia-soros-vrethike-se-pagetona-stis-alpeis-70-chronia-meta-anazitoyn-tin-taytotita-toy",
@@ -7228,18 +7240,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/exetaseis-genike-kale-pexels.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/28-11/exetaseis-genike-kale-pexels.jpg",
     "summary": "Στην ενιαία πλατφόρμα ηλεκτρονικών ραντεβού του ΕΣΥ εντάσσονται από την 1η Ιανουαρίου 2027 και οι διαγνωστικές εξετάσεις, όπως ανακοίνωσε με ανάρτησή του ο υ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "rosia-apo-anatoli-ischyros-seismos-6-7-richter",
-    "title": "Ρωσία – Άπω Ανατολή: Ισχυρός σεισμός  6,7 Ρίχτερ",
-    "url": "https://www.newshub.gr/el/kosmos/rosia-apo-anatoli-ischyros-seismos-6-7-richter",
-    "date": "2026-11-28T15:42:00.000Z",
-    "category": "Κόσμος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/seismographos-1.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/28-11/seismographos-1.jpg",
-    "summary": "Σεισμός μεγέθους 6,7 Ρίχτερ έπληξε την ανατολική ακτή της περιοχής Καμτσάτκα της Ρωσίας το Σάββατο (28/11), σύμφωνα με το Ευρωπαϊκό Μεσογειακό Σεισμολογικό Κ...",
     "author": null,
     "featured": false
   },
