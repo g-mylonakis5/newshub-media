@@ -2056,6 +2056,7 @@ ${showBannerBox(v.show, 1)}
         </div>
       </aside>
     </div>
+${videoMore(v)}
   </main>`;
 
   return page({
@@ -6022,15 +6023,15 @@ function moreHead(label, note = ''){
 
 // Κι άλλα με τον ίδιο άνθρωπο. Το guestItems κρατά και επεισόδια και
 // βίντεο, γι' αυτό η κάρτα φτιάχνεται ανάλογα με το τι είναι.
-function moreFromGuest(ep){
-  const name = guestOf(ep);
-  if (!name) return '';
+//
+// Παίρνει έτοιμη την εγγραφή του guestIndex, όχι το επεισόδιο: η σελίδα
+// βίντεο βρίσκει τον άνθρωπό της αλλιώς (videoGuest), και οι ζώνες
+// πρέπει να δουλεύουν και για τις δύο.
+function moreFromGuest(g, selfId){
+  if (!g) return '';
 
-  const key = guestKey(name);
-  const g = guestIndex.find((x) => x.key === key);
-
-  const list = (guestItems[key] || [])
-    .filter((x) => String(x.id) !== String(ep.id))
+  const list = (guestItems[g.key] || [])
+    .filter((x) => String(x.id) !== String(selfId))
     .slice(0, MORE_GUEST);
   if (!list.length) return '';
 
@@ -6041,25 +6042,24 @@ function moreFromGuest(ep){
   // Σκέτο το όνομα ως τίτλος, χωρίς πρόθεση. «Κι άλλα με Σταύρος Τζίμας»
   // δεν είναι ελληνικά, και η κλίση του ονόματος δεν βγαίνει αυτόματα —
   // ούτε καν το γένος. Οι κάρτες από κάτω λένε μόνες τους τι είναι αυτό.
-  const nice = g ? g.name : name;
-  const note = g && g.count
+  const note = g.count
     ? (g.count === 1 ? '1 εμφάνιση στο αρχείο' : `${g.count} εμφανίσεις στο αρχείο`)
     : '';
 
   return `      <section class="more-block">
-${moreHead(nice, note)}
+${moreHead(g.name, note)}
         <div class="grid grid--more">
 ${cards}
         </div>
-        <a class="more-all" href="${guestHref(ep, 1)}">Όλες οι εμφανίσεις →</a>
+        <a class="more-all" href="../guest/${g.slug}.html">Όλες οι εμφανίσεις →</a>
       </section>`;
 }
 
 // Την ίδια ημερομηνία, άλλη χρονιά. Μηδέν νέα δεδομένα: 1.092
 // ημερομηνίες τις έχουμε ήδη. Η χρονιά τυπώνεται μεγάλη δίπλα στον
 // τίτλο — αυτή είναι η είδηση εδώ, όχι ο μήνας.
-function moreArchive(ep){
-  const a = athens(ep.date);
+function moreArchive(dateIso, selfId){
+  const a = athens(dateIso);
   if (!a) return '';
 
   // Μία χρονιά ανά γραμμή. Αλλιώς η ίδια μέρα του 2026 έβγαζε τρεις
@@ -6069,7 +6069,7 @@ function moreArchive(ep){
   const seenYear = new Set();
   for (const x of relatedIndex.all || []) {
     if (list.length >= MORE_ARCHIVE) break;
-    if (String(x.id) === String(ep.id)) continue;
+    if (String(x.id) === String(selfId)) continue;
     const b = athens(x.date);
     if (!b || b.day !== a.day || b.month !== a.month || b.year === a.year) continue;
     if (seenYear.has(b.year)) continue;
@@ -6082,7 +6082,7 @@ function moreArchive(ep){
     const sh = episodeShow(x);
     const meta = [sh ? showLabel(sh) : '', formatDuration(x.seconds)]
       .filter(Boolean).join(' · ');
-    return `          <a class="arow" href="${path.basename(episodeUrl(x))}">
+    return `          <a class="arow" href="../${episodeUrl(x)}">
             <span class="arow-year">${athensYear(x.date)}</span>
             <span class="arow-text">
               <span class="arow-title">${esc(decode(x.headline))}</span>
@@ -6102,11 +6102,10 @@ ${rows}
 // Πρόσωπα που μιλούν για τα ίδια θέματα. Στρογγυλά, σε σειρά — δεν
 // έχουμε φωτογραφίες για κανέναν από τους 435, οπότε μένουν τα αρχικά
 // πάνω στο σταθερό χρώμα του καθενός (δες colorFor).
-function morePeople(ep){
-  const name = guestOf(ep);
-  if (!name) return '';
+function morePeople(g){
+  if (!g) return '';
 
-  const list = nearbyPeople(guestKey(name), MORE_PEOPLE);
+  const list = nearbyPeople(g.key, MORE_PEOPLE);
   if (!list.length) return '';
 
   const faces = list.map((p) => `          <a class="face" href="../guest/${p.slug}.html">
@@ -6148,9 +6147,12 @@ ${rows}
         </section>`;
 }
 
-function episodeMore(ep){
-  const wide = [moreFromGuest(ep), moreArchive(ep)].filter(Boolean);
-  const half = [morePeople(ep), moreNews()].filter(Boolean);
+// Η ίδια ζώνη για τις σελίδες επεισοδίου ΚΑΙ βίντεο. Τα βίντεο είναι
+// 3.182 και ακόμα πιο αδύναμα: ένα embed και μια παράγραφος, χωρίς
+// καμία απομαγνητοφώνηση ποτέ.
+function moreZone(g, dateIso, selfId){
+  const wide = [moreFromGuest(g, selfId), moreArchive(dateIso, selfId)].filter(Boolean);
+  const half = [morePeople(g), moreNews()].filter(Boolean);
   if (!wide.length && !half.length) return '';
 
   const duo = half.length
@@ -6167,6 +6169,16 @@ function episodeMore(ep){
 ${[...wide, duo].filter(Boolean).join('\n\n')}
     </div>
   </aside>`;
+}
+
+function episodeMore(ep){
+  const name = guestOf(ep);
+  const g = name ? guestIndex.find((x) => x.key === guestKey(name)) : null;
+  return moreZone(g, ep.date, ep.id);
+}
+
+function videoMore(v){
+  return moreZone(videoGuest(v), v.date, v.id);
 }
 
 function episodePage(ep){
