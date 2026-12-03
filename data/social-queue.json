@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261203154613-news-katanalosi-glykopatatas-kathimerina-poia-ofeli-kai-poioys-kindynoys-anaferoyn-oi-eidikoi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ygeia/katanalosi-glykopatatas-kathimerina-poia-ofeli-kai-poioys-kindynoys-anaferoyn-oi-eidikoi",
-      "title": "Κατανάλωση γλυκοπατάτας καθημερινά -Ποια οφέλη και ποιους κινδύνους αναφέρουν οι ειδικοί",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/glukopatates.jpg",
-      "text": "Κατανάλωση γλυκοπατάτας καθημερινά -Ποια οφέλη και ποιους κινδύνους αναφέρουν οι ειδικοί",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-03T15:46:13.555Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ygeia/katanalosi-glykopatatas-kathimerina-poia-ofeli-kai-poioys-kindynoys-anaferoyn-oi-eidikoi"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261203154613-news-katanalosi-glykopatatas-kathimerina-poia-ofeli-kai-poioys-kindynoys-anaferoyn-oi-eidikoi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ygeia/katanalosi-glykopatatas-kathimerina-poia-ofeli-kai-poioys-kindynoys-anaferoyn-oi-eidikoi",
+      "title": "Κατανάλωση γλυκοπατάτας καθημερινά -Ποια οφέλη και ποιους κινδύνους αναφέρουν οι ειδικοί",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/glukopatates.jpg",
+      "text": "Κατανάλωση γλυκοπατάτας καθημερινά -Ποια οφέλη και ποιους κινδύνους αναφέρουν οι ειδικοί",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-03T15:46:13.555Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ygeia/katanalosi-glykopatatas-kathimerina-poia-ofeli-kai-poioys-kindynoys-anaferoyn-oi-eidikoi",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291759342156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291759342156174",
+          "at": "2026-12-03T15:46:34.875Z"
+        }
+      }
     },
     {
       "id": "20261203132601-news-vrethike-tilegrafima-85-chronia-meta-tin-epithesi-sto-perl-charmpor-to-minyma-poy-eftase-stin-oyasigkton",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122290883432156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290883432156174",
           "at": "2026-11-26T18:35:13.005Z"
-        }
-      }
-    },
-    {
-      "id": "20261126183116-news-dyo-nees-epicheiriseis-diasosis-metanaston-se-notia-kriti-kai-gaydo",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/dyo-nees-epicheiriseis-diasosis-metanaston-se-notia-kriti-kai-gaydo",
-      "title": "Δύο νέες επιχειρήσεις διάσωσης μεταναστών σε νότια Κρήτη και Γαύδο",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/26-11/metanastes-barka3nng.jpg",
-      "text": "Δύο νέες επιχειρήσεις διάσωσης μεταναστών σε νότια Κρήτη και Γαύδο",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-26T18:31:16.903Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/dyo-nees-epicheiriseis-diasosis-metanaston-se-notia-kriti-kai-gaydo",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290882898156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290882898156174",
-          "at": "2026-11-26T18:31:33.929Z"
         }
       }
     }
