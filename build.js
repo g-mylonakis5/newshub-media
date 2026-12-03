@@ -6000,6 +6000,7 @@ function platformsRow(){
 // καλεσμένο απλώς δεν παίρνει τις δύο ζώνες που τον χρειάζονται.
 
 const MORE_GUEST = 4;      // κάρτες από τον ίδιο καλεσμένο
+const MORE_CAT = 4;        // κάρτες από την ίδια κατηγορία
 const MORE_ARCHIVE = 3;    // ίδια μέρα, άλλες χρονιές
 const MORE_PEOPLE = 6;     // πρόσωπα στα ίδια θέματα
 const MORE_NEWS = 6;       // γραμμές από τη ροή
@@ -6009,6 +6010,36 @@ let moreNewsCache;
 function moreNewsItems(){
   if (!moreNewsCache) moreNewsCache = loadNews().slice(0, MORE_NEWS).map(itemFromArticle);
   return moreNewsCache;
+}
+
+// Τι υπάρχει σε κάθε κατηγορία — επεισόδια ΚΑΙ βίντεο μαζί, νεότερα
+// πρώτα. Το relatedIndex.byCategory κρατά μόνο επεισόδια· εδώ η ζώνη
+// πρέπει να βγάζει ό,τι καλύτερο έχει η κατηγορία, ήχο ή εικόνα.
+// Χτίζεται μία φορά για όλο το build, όχι 4.300.
+let moreCatCache;
+function moreCatItems(){
+  if (moreCatCache) return moreCatCache;
+
+  moreCatCache = {};
+  const push = (cat, x) => {
+    if (cat) (moreCatCache[cat] = moreCatCache[cat] || []).push(x);
+  };
+
+  for (const ep of relatedIndex.all || []) {
+    for (const c of episodeCategories(ep)) push(c, ep);
+  }
+  for (const v of videosOnce()) {
+    // Το βίντεο που έχει δίδυμο επεισόδιο το εκπροσωπεί ήδη το
+    // επεισόδιο. Χωρίς αυτό η κατηγορία έβγαζε την ίδια συζήτηση δύο
+    // φορές, με δύο σχεδόν ίδιους τίτλους δίπλα-δίπλα.
+    if (videoHasTwin(v)) continue;
+    for (const c of categoriesFor(v.id, v.title)) push(c, v);
+  }
+
+  for (const c of Object.keys(moreCatCache)) {
+    moreCatCache[c].sort((a, b) => new Date(b.date) - new Date(a.date));
+  }
+  return moreCatCache;
 }
 
 // Επικεφαλίδα ζώνης: τίτλος αριστερά, μια μικρή σημείωση δεξιά, και η
@@ -6027,13 +6058,15 @@ function moreHead(label, note = ''){
 // Παίρνει έτοιμη την εγγραφή του guestIndex, όχι το επεισόδιο: η σελίδα
 // βίντεο βρίσκει τον άνθρωπό της αλλιώς (videoGuest), και οι ζώνες
 // πρέπει να δουλεύουν και για τις δύο.
-function moreFromGuest(g, selfId){
+function moreFromGuest(g, selfId, idiHtan){
   if (!g) return '';
 
   const list = (guestItems[g.key] || [])
     .filter((x) => String(x.id) !== String(selfId))
     .slice(0, MORE_GUEST);
   if (!list.length) return '';
+
+  for (const x of list) idiHtan.add(String(x.id));
 
   const cards = list
     .map((x) => card(einaiVideo(x) ? itemFromVideo(x) : itemFromEpisode(x), 1))
@@ -6052,6 +6085,32 @@ ${moreHead(g.name, note)}
 ${cards}
         </div>
         <a class="more-all" href="../guest/${g.slug}.html">Όλες οι εμφανίσεις →</a>
+      </section>`;
+}
+
+// Κι άλλα από την ίδια κατηγορία. Το idiHtan κρατά ό,τι έδειξε ήδη η
+// ζώνη του καλεσμένου: χωρίς αυτό, ένας άνθρωπος που μιλά πάντα για το
+// ίδιο θέμα έβγαζε δύο φορές τις ίδιες τέσσερις κάρτες.
+function moreCategory(cats, selfId, idiHtan){
+  const cat = (cats || [])[0];
+  if (!cat) return '';
+
+  const ola = moreCatItems()[cat] || [];
+  const list = ola
+    .filter((x) => String(x.id) !== String(selfId) && !idiHtan.has(String(x.id)))
+    .slice(0, MORE_CAT);
+  if (!list.length) return '';
+
+  const cards = list
+    .map((x) => card(einaiVideo(x) ? itemFromVideo(x) : itemFromEpisode(x), 1))
+    .join('\n');
+
+  return `      <section class="more-block">
+${moreHead(cat, `${ola.length} στην κατηγορία`)}
+        <div class="grid grid--more">
+${cards}
+        </div>
+        <a class="more-all" href="../${categoryUrl(cat)}">Όλη η κατηγορία →</a>
       </section>`;
 }
 
@@ -6150,8 +6209,13 @@ ${rows}
 // Η ίδια ζώνη για τις σελίδες επεισοδίου ΚΑΙ βίντεο. Τα βίντεο είναι
 // 3.182 και ακόμα πιο αδύναμα: ένα embed και μια παράγραφος, χωρίς
 // καμία απομαγνητοφώνηση ποτέ.
-function moreZone(g, dateIso, selfId){
-  const wide = [moreFromGuest(g, selfId), moreArchive(dateIso, selfId)].filter(Boolean);
+function moreZone(g, dateIso, selfId, cats){
+  const idiHtan = new Set();
+  const wide = [
+    moreFromGuest(g, selfId, idiHtan),
+    moreCategory(cats, selfId, idiHtan),
+    moreArchive(dateIso, selfId),
+  ].filter(Boolean);
   const half = [morePeople(g), moreNews()].filter(Boolean);
   if (!wide.length && !half.length) return '';
 
@@ -6174,11 +6238,11 @@ ${[...wide, duo].filter(Boolean).join('\n\n')}
 function episodeMore(ep){
   const name = guestOf(ep);
   const g = name ? guestIndex.find((x) => x.key === guestKey(name)) : null;
-  return moreZone(g, ep.date, ep.id);
+  return moreZone(g, ep.date, ep.id, episodeCategories(ep));
 }
 
 function videoMore(v){
-  return moreZone(videoGuest(v), v.date, v.id);
+  return moreZone(videoGuest(v), v.date, v.id, categoriesFor(v.id, v.title));
 }
 
 function episodePage(ep){
