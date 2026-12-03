@@ -1,5 +1,17 @@
 [
   {
+    "id": "kairos-nea-psychri-eisvoli-apo-tin-kyriaki-me-chionia-kai-se-chamila-ypsometra-sto-epikentro-kai-i-kriti",
+    "title": "Καιρός: Νέα ψυχρή εισβολή από την Κυριακή με χιόνια και σε χαμηλά υψόμετρα – Στο επίκεντρο και η Κρήτη",
+    "url": "https://www.newshub.gr/el/kriti/kairos-nea-psychri-eisvoli-apo-tin-kyriaki-me-chionia-kai-se-chamila-ypsometra-sto-epikentro-kai-i-kriti",
+    "date": "2026-12-03T10:10:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/chionia-krete.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/3-12/chionia-krete.jpg",
+    "summary": "Νέα επιδείνωση του καιρού αναμένεται από το Σαββατοκύριακο, καθώς ψυχρές αέριες μάζες από την Ουκρανία θα φέρουν αισθητή πτώση της θερμοκρασίας, ισχυρούς βορ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "koinos-vimatismos-dimoy-agioy-nikolaoy-elmepa-gia-tin-anavathmisi-toy-tmimatos-dioikitikis-epistimis-kai-technologias",
     "title": "Κοινός βηματισμός Δήμου Αγίου Νικολάου-ΕΛΜΕΠΑ για την αναβάθμιση του Τμήματος Διοικητικής Επιστήμης και Τεχνολογίας",
     "url": "https://www.newshub.gr/el/kriti/koinos-vimatismos-dimoy-agioy-nikolaoy-elmepa-gia-tin-anavathmisi-toy-tmimatos-dioikitikis-epistimis-kai-technologias",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/3-12/1-2-4.jpg",
     "summary": "Η κοινή βούληση της Δημοτικής Αρχής του Αγίου Νικολάου και της νέας Πρυτανικής Αρχής του Ελληνικού Μεσογειακού Πανεπιστημίου για τη διαμόρφωση εν...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "chania-ekdiloseis-mnimis-gia-to-nayagio-toy-irakleion",
@@ -7228,18 +7240,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/metanastes-ierapetra-podia.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/28-11/metanastes-ierapetra-podia.jpg",
     "summary": "Η Κρήτη βρίσκεται αντιμέτωπη με μια πρωτοφανή πίεση από το κύμα μεταναστευτικών αφίξεων, καθώς εκατοντάδες άνθρωποι παραμένουν σε υπαίθριους χώρους στο Ηράκλ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "terma-sti-via-mazi-mporoyme-i-ekklisia-tis-kritis-esteile-minyma-enantia-sti-via-apo-tin-orthodoxi-akadimia-kritis-fotografies",
-    "title": "«Τέρμα στη βία: Μαζί μπορούμε» – Η Εκκλησία της Κρήτης έστειλε μήνυμα ενάντια στη βία από την Ορθόδοξη Ακαδημία Κρήτης (φωτογραφίες)",
-    "url": "https://www.newshub.gr/el/kriti/terma-sti-via-mazi-mporoyme-i-ekklisia-tis-kritis-esteile-minyma-enantia-sti-via-apo-tin-orthodoxi-akadimia-kritis-fotografies",
-    "date": "2026-11-28T16:06:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/img_0558.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/28-11/img_0558.jpg",
-    "summary": "Με κεντρικό μήνυμα «Τέρμα στη βία: ΜΑΖΙ μπορούμε», πραγματοποιήθηκε το Σάββατο 28 Νοεμβρίου, στην Ορθόδοξη Ακαδημία Κρήτης, μεγάλο Συνέδριο για τ...",
     "author": null,
     "featured": false
   },
