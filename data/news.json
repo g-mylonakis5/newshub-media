@@ -9,7 +9,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/3-12/gaydos-arthro.jpg",
     "summary": "Ενοχος κρίθηκε την Τετάρτη ο 45χρονος -σήμερα- κατηγορούμενος για το τροχαίο δυστύχημα το 2021 στη Γαύδο, στο οποίο έχασε τη ζωή της η 25χρονη φοιτήτρια Κορί...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "epidoma-thermansis-stis-4-dekemvrioy-kleinei-i-platforma-pano-apo-1-24-ekat-oi-aitiseis",
@@ -185,7 +185,7 @@
       "url": "https://www.newshub.gr/el/andreas-kritsotakis",
       "photo": "https://static.newshub.gr/files/2020/arthrografoi/kritsotakis.jpg"
     },
-    "featured": true
+    "featured": false
   },
   {
     "id": "proeidopoiei-o-dimarchos-ierapetras-gia-toys-metanastes-i-katastasi-echei-xeperasei-kathe-orio-anochis",
