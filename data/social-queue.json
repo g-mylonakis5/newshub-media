@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261203205227-news-giorgos-lykokapis-to-kathestos-chaftar-apokomizei-ofeli-apo-tin-paranomi-metanasteysi-podcast",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/giorgos-lykokapis-to-kathestos-chaftar-apokomizei-ofeli-apo-tin-paranomi-metanasteysi-podcast",
-      "title": "Γιώργος Λυκοκάπης: Το καθεστώς Χαφτάρ αποκομίζει οφέλη από την παράνομη μετανάστευση! (podcast)",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/analyseis-4.jpg",
-      "text": "Γιώργος Λυκοκάπης: Το καθεστώς Χαφτάρ αποκομίζει οφέλη από την παράνομη μετανάστευση! (podcast)",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-03T20:52:27.098Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/giorgos-lykokapis-to-kathestos-chaftar-apokomizei-ofeli-apo-tin-paranomi-metanasteysi-podcast"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261203205227-news-giorgos-lykokapis-to-kathestos-chaftar-apokomizei-ofeli-apo-tin-paranomi-metanasteysi-podcast",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/giorgos-lykokapis-to-kathestos-chaftar-apokomizei-ofeli-apo-tin-paranomi-metanasteysi-podcast",
+      "title": "Γιώργος Λυκοκάπης: Το καθεστώς Χαφτάρ αποκομίζει οφέλη από την παράνομη μετανάστευση! (podcast)",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/analyseis-4.jpg",
+      "text": "Γιώργος Λυκοκάπης: Το καθεστώς Χαφτάρ αποκομίζει οφέλη από την παράνομη μετανάστευση! (podcast)",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-03T20:52:27.098Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/giorgos-lykokapis-to-kathestos-chaftar-apokomizei-ofeli-apo-tin-paranomi-metanasteysi-podcast",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291783792156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291783792156174",
+          "at": "2026-12-03T20:52:45.405Z"
+        }
+      }
     },
     {
       "id": "20261203204947-news-kairos-nea-psychri-eisvoli-apo-tin-kyriaki-me-chionia-kai-se-chamila-ypsometra-sto-epikentro-kai-i-kriti",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122290909244156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290909244156174",
           "at": "2026-11-26T21:43:28.724Z"
-        }
-      }
-    },
-    {
-      "id": "20261126212036-news-epistrofi-enoikioy-gia-932-652-polites-xekinisan-oi-pliromes",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/epistrofi-enoikioy-gia-932-652-polites-xekinisan-oi-pliromes",
-      "title": "Eπιστροφή ενοικίου για 932.652 πολίτες: Ξεκίνησαν οι πληρωμές",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/26-11/ktiria.jpg",
-      "text": "Eπιστροφή ενοικίου για 932.652 πολίτες: Ξεκίνησαν οι πληρωμές",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-26T21:20:36.663Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/epistrofi-enoikioy-gia-932-652-polites-xekinisan-oi-pliromes",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290899686156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290899686156174",
-          "at": "2026-11-26T21:20:51.347Z"
         }
       }
     }
