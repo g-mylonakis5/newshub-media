@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261203204856-news-osde-xekinise-i-diadikasia-gia-epikalypsi-agrotemachion-posoi-kai-poioi-den-piran-prokatavoli",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/agronews/osde-xekinise-i-diadikasia-gia-epikalypsi-agrotemachion-posoi-kai-poioi-den-piran-prokatavoli",
-      "title": "ΟΣΔΕ: Ξεκίνησε η διαδικασία για επικάλυψη αγροτεμαχίων-Πόσοι και ποιοι δεν πήραν προκαταβολή",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/osde.jpg",
-      "text": "ΟΣΔΕ: Ξεκίνησε η διαδικασία για επικάλυψη αγροτεμαχίων-Πόσοι και ποιοι δεν πήραν προκαταβολή",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-03T20:48:56.249Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/agronews/osde-xekinise-i-diadikasia-gia-epikalypsi-agrotemachion-posoi-kai-poioi-den-piran-prokatavoli"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261203204856-news-osde-xekinise-i-diadikasia-gia-epikalypsi-agrotemachion-posoi-kai-poioi-den-piran-prokatavoli",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/agronews/osde-xekinise-i-diadikasia-gia-epikalypsi-agrotemachion-posoi-kai-poioi-den-piran-prokatavoli",
+      "title": "ΟΣΔΕ: Ξεκίνησε η διαδικασία για επικάλυψη αγροτεμαχίων-Πόσοι και ποιοι δεν πήραν προκαταβολή",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/osde.jpg",
+      "text": "ΟΣΔΕ: Ξεκίνησε η διαδικασία για επικάλυψη αγροτεμαχίων-Πόσοι και ποιοι δεν πήραν προκαταβολή",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-03T20:48:56.249Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/agronews/osde-xekinise-i-diadikasia-gia-epikalypsi-agrotemachion-posoi-kai-poioi-den-piran-prokatavoli",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291783354156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291783354156174",
+          "at": "2026-12-03T20:49:16.177Z"
+        }
+      }
     },
     {
       "id": "20261203161029-news-apo-tis-megalyteres-ayxiseis-paneyropaika-simeiose-toys-teleytaioys-mines-to-fysiko-aerio-sti-chora-mas",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122290897640156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290897640156174",
           "at": "2026-11-26T20:57:25.450Z"
-        }
-      }
-    },
-    {
-      "id": "20261126201143-news-kleidose-o-diadochos-tis-lagkarnt-poios-tha-einai-o-neos-proedros-tis-ekt",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/kleidose-o-diadochos-tis-lagkarnt-poios-tha-einai-o-neos-proedros-tis-ekt",
-      "title": "«Κλείδωσε» ο διάδοχος της Λαγκάρντ - Ποιος θα είναι ο νέος πρόεδρος της ΕΚΤ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/26-11/screenshot-2026-11-26-183340.jpg",
-      "text": "«Κλείδωσε» ο διάδοχος της Λαγκάρντ - Ποιος θα είναι ο νέος πρόεδρος της ΕΚΤ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-26T20:11:43.008Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/kleidose-o-diadochos-tis-lagkarnt-poios-tha-einai-o-neos-proedros-tis-ekt",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290894130156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290894130156174",
-          "at": "2026-11-26T20:11:57.466Z"
         }
       }
     }
