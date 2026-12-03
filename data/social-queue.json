@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261203204856-news-osde-xekinise-i-diadikasia-gia-epikalypsi-agrotemachion-posoi-kai-poioi-den-piran-prokatavoli",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/agronews/osde-xekinise-i-diadikasia-gia-epikalypsi-agrotemachion-posoi-kai-poioi-den-piran-prokatavoli",
+      "title": "ΟΣΔΕ: Ξεκίνησε η διαδικασία για επικάλυψη αγροτεμαχίων-Πόσοι και ποιοι δεν πήραν προκαταβολή",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/osde.jpg",
+      "text": "ΟΣΔΕ: Ξεκίνησε η διαδικασία για επικάλυψη αγροτεμαχίων-Πόσοι και ποιοι δεν πήραν προκαταβολή",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-03T20:48:56.249Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/agronews/osde-xekinise-i-diadikasia-gia-epikalypsi-agrotemachion-posoi-kai-poioi-den-piran-prokatavoli"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
