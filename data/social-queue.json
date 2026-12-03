@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261203053402-news-m-manoysakis-admie-epitachynsi-ependyseon-se-diktya-kai-diasyndeseis-gia-tin-energeiaki-aytonomia-tis-eyropis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/m-manoysakis-admie-epitachynsi-ependyseon-se-diktya-kai-diasyndeseis-gia-tin-energeiaki-aytonomia-tis-eyropis",
+      "title": "Μ. Μανουσάκης - ΑΔΜΗΕ: Επιτάχυνση επενδύσεων σε δίκτυα και διασυνδέσεις για την ενεργειακή αυτονομία της Ευρώπης",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/mm_morgan-stanley.jpg",
+      "text": "Μ. Μανουσάκης - ΑΔΜΗΕ: Επιτάχυνση επενδύσεων σε δίκτυα και διασυνδέσεις για την ενεργειακή αυτονομία της Ευρώπης",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-03T05:34:02.797Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/oikonomia/m-manoysakis-admie-epitachynsi-ependyseon-se-diktya-kai-diasyndeseis-gia-tin-energeiaki-aytonomia-tis-eyropis"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
