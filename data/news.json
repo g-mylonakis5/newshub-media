@@ -1,5 +1,17 @@
 [
   {
+    "id": "kairos-48ori-anasa-apo-to-kryo-prin-ti-nea-psychri-eisvoli-kataigides-stin-kriti",
+    "title": "Καιρός: 48ωρη «ανάσα» από το κρύο πριν τη νέα ψυχρή εισβολή-Καταιγίδες στην Κρήτη",
+    "url": "https://www.newshub.gr/el/ellada/kairos-48ori-anasa-apo-to-kryo-prin-ti-nea-psychri-eisvoli-kataigides-stin-kriti",
+    "date": "2026-12-03T06:05:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/kryo.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/3-12/kryo.jpg",
+    "summary": "Πρόσκαιρη βελτίωση θα παρουσιάσει ο καιρός σήμερα και αύριο, με μικρή άνοδο της θερμοκρασίας και σταδιακή εξασθένηση των βοριάδων, έπειτα από τις συνθήκες βα...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "timologia-reymatos-apo-ta-13-sta-40-lepta-i-kilovatora-ton-dekemvrio",
     "title": "Τιμολόγια ρεύματος: Από τα 13 στα 40 λεπτά η κιλοβατώρα τον Δεκέμβριο",
     "url": "https://www.newshub.gr/el/ellada/timologia-reymatos-apo-ta-13-sta-40-lepta-i-kilovatora-ton-dekemvrio",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/3-12/dee-lonko.jpg",
     "summary": "Με υψηλές χρεώσεις ηλεκτρικής ενέργειας μπαίνουν στον χειμώνα τα νοικοκυριά, καθώς η μέση τιμή της κιλοβατώρας στα πράσινα τιμολόγια διαμορφώνεται τον Δεκέμβ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "volvo-ptosi-ton-poliseon-kata-17-to-fthinoporo",
@@ -113,7 +125,7 @@
       "url": "https://www.newshub.gr/el/andreas-kritsotakis",
       "photo": "https://static.newshub.gr/files/2020/arthrografoi/kritsotakis.jpg"
     },
-    "featured": false
+    "featured": true
   },
   {
     "id": "proeidopoiei-o-dimarchos-ierapetras-gia-toys-metanastes-i-katastasi-echei-xeperasei-kathe-orio-anochis",
@@ -7228,18 +7240,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/apate-telephono-cheri-kale.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/28-11/apate-telephono-cheri-kale.jpg",
     "summary": "Δικογραφία σε βάρος δύο 19χρονων νεαρών και μιας 18χρονης, σχηματίστηκε από το Αστυνομικό Τμήμα Βόλβης, για περίπτωση απάτης, στο πλαίσιο συνεχιζόμενων ερευν...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "magiki-vradia-sto-irakleio-plithos-kosmoy-sti-fotagogisi-toy-christoygenniatikoy-dentroy-foto",
-    "title": "Μαγική βραδιά στο Ηράκλειο: Πλήθος κόσμου στη φωταγώγηση του χριστουγεννιάτικου δέντρου (Φωτο)",
-    "url": "https://www.newshub.gr/el/kriti/magiki-vradia-sto-irakleio-plithos-kosmoy-sti-fotagogisi-toy-christoygenniatikoy-dentroy-foto",
-    "date": "2026-11-28T10:40:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/photagogese_9-1.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/28-11/photagogese_9-1.jpg",
-    "summary": "Μέσα σε μια ζεστή και άκρως γιορτινή ατμόσφαιρα, ο Δήμαρχος Ηρακλείου Αλέξης Καλοκαιρινός μαζί με Αντιδημάρχους, Πρόεδρους Δημοτικών Οργανισμών και Δημοτικού...",
     "author": null,
     "featured": false
   },
