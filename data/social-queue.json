@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261203053402-news-m-manoysakis-admie-epitachynsi-ependyseon-se-diktya-kai-diasyndeseis-gia-tin-energeiaki-aytonomia-tis-eyropis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/m-manoysakis-admie-epitachynsi-ependyseon-se-diktya-kai-diasyndeseis-gia-tin-energeiaki-aytonomia-tis-eyropis",
-      "title": "Μ. Μανουσάκης - ΑΔΜΗΕ: Επιτάχυνση επενδύσεων σε δίκτυα και διασυνδέσεις για την ενεργειακή αυτονομία της Ευρώπης",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/mm_morgan-stanley.jpg",
-      "text": "Μ. Μανουσάκης - ΑΔΜΗΕ: Επιτάχυνση επενδύσεων σε δίκτυα και διασυνδέσεις για την ενεργειακή αυτονομία της Ευρώπης",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-03T05:34:02.797Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/oikonomia/m-manoysakis-admie-epitachynsi-ependyseon-se-diktya-kai-diasyndeseis-gia-tin-energeiaki-aytonomia-tis-eyropis"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261203053402-news-m-manoysakis-admie-epitachynsi-ependyseon-se-diktya-kai-diasyndeseis-gia-tin-energeiaki-aytonomia-tis-eyropis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/m-manoysakis-admie-epitachynsi-ependyseon-se-diktya-kai-diasyndeseis-gia-tin-energeiaki-aytonomia-tis-eyropis",
+      "title": "Μ. Μανουσάκης - ΑΔΜΗΕ: Επιτάχυνση επενδύσεων σε δίκτυα και διασυνδέσεις για την ενεργειακή αυτονομία της Ευρώπης",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/mm_morgan-stanley.jpg",
+      "text": "Μ. Μανουσάκης - ΑΔΜΗΕ: Επιτάχυνση επενδύσεων σε δίκτυα και διασυνδέσεις για την ενεργειακή αυτονομία της Ευρώπης",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-03T05:34:02.797Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/oikonomia/m-manoysakis-admie-epitachynsi-ependyseon-se-diktya-kai-diasyndeseis-gia-tin-energeiaki-aytonomia-tis-eyropis",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291706518156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291706518156174",
+          "at": "2026-12-03T05:34:20.930Z"
+        }
+      }
     },
     {
       "id": "20261203051303-news-i-prada-allazei-onoma-giati-o-omilos-ginetai-1913-group",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122290864442156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290864442156174",
           "at": "2026-11-26T15:24:20.006Z"
-        }
-      }
-    },
-    {
-      "id": "20261126151842-news-kairos-ektakto-deltio-epideinosis-apo-tin-emy-pote-erchontai-ischyres-vroches-kai-kataigides-stin-kriti",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/kairos-ektakto-deltio-epideinosis-apo-tin-emy-pote-erchontai-ischyres-vroches-kai-kataigides-stin-kriti",
-      "title": "Καιρός: Έκτακτο δελτίο επιδείνωσης από την ΕΜΥ-Πότε έρχονται ισχυρές βροχές και καταιγίδες στην Κρήτη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/26-11/broche-omprela-kaleschd.jpg",
-      "text": "Καιρός: Έκτακτο δελτίο επιδείνωσης από την ΕΜΥ-Πότε έρχονται ισχυρές βροχές και καταιγίδες στην Κρήτη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-26T15:18:42.267Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/kairos-ektakto-deltio-epideinosis-apo-tin-emy-pote-erchontai-ischyres-vroches-kai-kataigides-stin-kriti",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290863350156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290863350156174",
-          "at": "2026-11-26T15:19:05.256Z"
         }
       }
     }
