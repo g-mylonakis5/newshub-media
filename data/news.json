@@ -9,7 +9,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/3-12/dee-lonko.jpg",
     "summary": "Με υψηλές χρεώσεις ηλεκτρικής ενέργειας μπαίνουν στον χειμώνα τα νοικοκυριά, καθώς η μέση τιμή της κιλοβατώρας στα πράσινα τιμολόγια διαμορφώνεται τον Δεκέμβ...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "volvo-ptosi-ton-poliseon-kata-17-to-fthinoporo",
@@ -113,7 +113,7 @@
       "url": "https://www.newshub.gr/el/andreas-kritsotakis",
       "photo": "https://static.newshub.gr/files/2020/arthrografoi/kritsotakis.jpg"
     },
-    "featured": true
+    "featured": false
   },
   {
     "id": "proeidopoiei-o-dimarchos-ierapetras-gia-toys-metanastes-i-katastasi-echei-xeperasei-kathe-orio-anochis",
