@@ -1,5 +1,17 @@
 [
   {
+    "id": "moires-synelifthi-o-ergodotis-toy-28chronoy-poy-epese-apo-taratsa-kai-traymatistike",
+    "title": "Μοίρες: Συνελήφθη ο εργοδότης του 28χρονου που έπεσε από ταράτσα και τραυματίστηκε",
+    "url": "https://www.newshub.gr/el/kriti/moires-synelifthi-o-ergodotis-toy-28chronoy-poy-epese-apo-taratsa-kai-traymatistike",
+    "date": "2026-12-03T08:50:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/oooobbeb.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/3-12/oooobbeb.jpg",
+    "summary": "Ένας 46χρονος συνελήφθη από την ΕΛΑΣ, και στη συνέχεια αφέθηκε ελεύθερος, για την πτώση και τον τραυματισμό 28χρονου που εργαζόταν για λογαριασμό του σε...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "protovoylia-toy-proedroy-toy-sedik-gia-diekdikisi-oysiastikon-metron-stirixis-ton-elaioparagogon-kai-toy-protogenoys-tomea",
     "title": "Πρωτοβουλία του Προέδρου του ΣΕΔΗΚ για διεκδίκηση ουσιαστικών μέτρων στήριξης των ελαιοπαραγωγών και του πρωτογενούς τομέα",
     "url": "https://www.newshub.gr/el/kriti/protovoylia-toy-proedroy-toy-sedik-gia-diekdikisi-oysiastikon-metron-stirixis-ton-elaioparagogon-kai-toy-protogenoys-tomea",
@@ -165,7 +177,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/3-12/gaydos-arthro.jpg",
     "summary": "Ενοχος κρίθηκε την Τετάρτη ο 45χρονος -σήμερα- κατηγορούμενος για το τροχαίο δυστύχημα το 2021 στη Γαύδο, στο οποίο έχασε τη ζωή της η 25χρονη φοιτήτρια Κορί...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "epidoma-thermansis-stis-4-dekemvrioy-kleinei-i-platforma-pano-apo-1-24-ekat-oi-aitiseis",
@@ -7228,18 +7240,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/5877866-2ey.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/28-11/5877866-2ey.jpg",
     "summary": "Συνελήφθη 34χρονος στο αεροδόμιο της Θεσσαλονίκης, σε βάρος του οποίου εκκρεμούσαν πολυάριθμα διωκτικά έγγραφα.\r\n\r\nΣυναγερμός έχει σημάνει στις Αρχές της Θεσ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "pligma-gia-tis-mikromesaies-epicheiriseis-i-black-friday-pos-kinithike-i-agora-toy-irakleioy",
-    "title": "Πλήγμα για τις μικρομεσαίες επιχειρήσεις η Black Friday-Πως κινήθηκε η αγορά του Ηρακλείου",
-    "url": "https://www.newshub.gr/el/kriti/pligma-gia-tis-mikromesaies-epicheiriseis-i-black-friday-pos-kinithike-i-agora-toy-irakleioy",
-    "date": "2026-11-28T13:30:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/black-friday-1024x683-1.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/28-11/black-friday-1024x683-1.jpg",
-    "summary": "Σε ρυθμούς Black Friday κινήθηκε η αγορά του Ηρακλείου την τελευταία Παρασκευή του Νοεμβρίου, με τους καταναλωτές, έχοντας σύμμαχο τον καλό καιρό, να κατακλύ...",
     "author": null,
     "featured": false
   },
