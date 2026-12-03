@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261203132601-news-vrethike-tilegrafima-85-chronia-meta-tin-epithesi-sto-perl-charmpor-to-minyma-poy-eftase-stin-oyasigkton",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/vrethike-tilegrafima-85-chronia-meta-tin-epithesi-sto-perl-charmpor-to-minyma-poy-eftase-stin-oyasigkton",
-      "title": "Βρέθηκε τηλεγράφημα 85 χρόνια μετά την επίθεση στο Περλ Χάρμπορ -Το μήνυμα που έφτασε στην Ουάσιγκτον",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/pearl-harbor-vasi1.jpg",
-      "text": "Βρέθηκε τηλεγράφημα 85 χρόνια μετά την επίθεση στο Περλ Χάρμπορ -Το μήνυμα που έφτασε στην Ουάσιγκτον",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-03T13:26:01.042Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kosmos/vrethike-tilegrafima-85-chronia-meta-tin-epithesi-sto-perl-charmpor-to-minyma-poy-eftase-stin-oyasigkton"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261203132601-news-vrethike-tilegrafima-85-chronia-meta-tin-epithesi-sto-perl-charmpor-to-minyma-poy-eftase-stin-oyasigkton",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/vrethike-tilegrafima-85-chronia-meta-tin-epithesi-sto-perl-charmpor-to-minyma-poy-eftase-stin-oyasigkton",
+      "title": "Βρέθηκε τηλεγράφημα 85 χρόνια μετά την επίθεση στο Περλ Χάρμπορ -Το μήνυμα που έφτασε στην Ουάσιγκτον",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/pearl-harbor-vasi1.jpg",
+      "text": "Βρέθηκε τηλεγράφημα 85 χρόνια μετά την επίθεση στο Περλ Χάρμπορ -Το μήνυμα που έφτασε στην Ουάσιγκτον",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-03T13:26:01.042Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kosmos/vrethike-tilegrafima-85-chronia-meta-tin-epithesi-sto-perl-charmpor-to-minyma-poy-eftase-stin-oyasigkton",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291746670156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291746670156174",
+          "at": "2026-12-03T13:26:28.460Z"
+        }
+      }
     },
     {
       "id": "20261203081959-news-gallia-o-makron-afise-anoichto-parathyro-epistrofis-stin-proedria-to-2032-den-apokleiei-triti-thiteia",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122290882898156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290882898156174",
           "at": "2026-11-26T18:31:33.929Z"
-        }
-      }
-    },
-    {
-      "id": "20261126182701-news-papoyra-ora-miden-agonas-dromoy-gia-ti-diasosi-toy-minoikoy-mnimeioy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/papoyra-ora-miden-agonas-dromoy-gia-ti-diasosi-toy-minoikoy-mnimeioy",
-      "title": "«Παπούρα: Ώρα μηδέν» – Αγώνας δρόμου για τη διάσωση του μινωικού μνημείου",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/26-11/papoyra.jpg",
-      "text": "«Παπούρα: Ώρα μηδέν» – Αγώνας δρόμου για τη διάσωση του μινωικού μνημείου",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-26T18:27:01.704Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/papoyra-ora-miden-agonas-dromoy-gia-ti-diasosi-toy-minoikoy-mnimeioy",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290882676156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290882676156174",
-          "at": "2026-11-26T18:27:15.888Z"
         }
       }
     }
