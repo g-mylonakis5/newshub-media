@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261203160620-news-epidoma-paidioy-paysi-tis-platformas-tin-paraskeyi-entos-dekemvrioy-oi-pliromes",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/epidoma-paidioy-paysi-tis-platformas-tin-paraskeyi-entos-dekemvrioy-oi-pliromes",
+      "title": "Επίδομα παιδιού: Παύση της πλατφόρμας την Παρασκευή – Εντός Δεκεμβρίου οι πληρωμές",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/oikogeneia-tetra.jpg",
+      "text": "Επίδομα παιδιού: Παύση της πλατφόρμας την Παρασκευή – Εντός Δεκεμβρίου οι πληρωμές",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-03T16:06:20.819Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/epidoma-paidioy-paysi-tis-platformas-tin-paraskeyi-entos-dekemvrioy-oi-pliromes"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
