@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261203081959-news-gallia-o-makron-afise-anoichto-parathyro-epistrofis-stin-proedria-to-2032-den-apokleiei-triti-thiteia",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/gallia-o-makron-afise-anoichto-parathyro-epistrofis-stin-proedria-to-2032-den-apokleiei-triti-thiteia",
+      "title": "Γαλλία: Ο Μακρόν άφησε ανοιχτό παράθυρο επιστροφής στην προεδρία το 2032 -Δεν αποκλείει τρίτη θητεία",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/makron.jpg",
+      "text": "Γαλλία: Ο Μακρόν άφησε ανοιχτό παράθυρο επιστροφής στην προεδρία το 2032 -Δεν αποκλείει τρίτη θητεία",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-03T08:19:59.751Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/gallia-o-makron-afise-anoichto-parathyro-epistrofis-stin-proedria-to-2032-den-apokleiei-triti-thiteia"
+    },
+    {
       "id": "20261203074711-news-italia-skandalo-se-akadimia-kataggelies-gia-viasmoys-teletes-kai-sexoyaliki-ekmetalleysi-pente-syllipseis",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/kosmos/italia-skandalo-se-akadimia-kataggelies-gia-viasmoys-teletes-kai-sexoyaliki-ekmetalleysi-pente-syllipseis",
