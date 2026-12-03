@@ -1,5 +1,17 @@
 [
   {
+    "id": "thessaloniki-revenge-porn-me-thyma-15chroni-13chronos-diakinise-fotografia-tis-sto-diadiktyo-kai-i-efivi-ekane-apopeira-aytoktonias",
+    "title": "Θεσσαλονίκη: Revenge Porn με θύμα 15χρονη, 13χρονος διακίνησε φωτογραφία της στο διαδίκτυο και η έφηβη έκανε απόπειρα αυτοκτονίας",
+    "url": "https://www.newshub.gr/el/ellada/thessaloniki-revenge-porn-me-thyma-15chroni-13chronos-diakinise-fotografia-tis-sto-diadiktyo-kai-i-efivi-ekane-apopeira-aytoktonias",
+    "date": "2026-12-03T14:54:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/revenge-porn.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/3-12/revenge-porn.jpg",
+    "summary": "Μια προσωπική φωτογραφία που διακινήθηκε χωρίς τη συναίνεσή της και μια απόπειρα αυτοκτονίας, συνθέτουν το σκηνικό μιας υπόθεσης που έφτασε στη Δικαιοσύνη, μ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "techniti-noimosyni-ti-fovoyntai-oi-dimioyrgoi-tis-i-aporriti-enimerosi-tis-oyasigkton-kai-o-kindynos-gia-trapezes-kai-kyverniseis",
     "title": "Τεχνητή Νοημοσύνη: Τι φοβούνται οι δημιουργοί της; Η απόρρητη ενημέρωση της Ουάσιγκτον και ο κίνδυνος για τράπεζες και κυβερνήσεις",
     "url": "https://www.newshub.gr/el/kosmos/techniti-noimosyni-ti-fovoyntai-oi-dimioyrgoi-tis-i-aporriti-enimerosi-tis-oyasigkton-kai-o-kindynos-gia-trapezes-kai-kyverniseis",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/3-12/hacker2-mkt.jpg",
     "summary": "Οκτώ από τις μεγαλύτερες εταιρείες τεχνολογίας στον κόσμο, ανάμεσά τους η Apple, η Google, η Microsoft και η OpenAI, υπέγραψαν το βράδυ της Τετάρτης μια ασυν...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "mitsotakis-se-tasoyla-kratame-tis-epidotiseis-sta-kaysima-proti-proteraiotita-i-antimetopisi-tis-akriveias-to-grafima-poy-edeixe",
@@ -7224,22 +7236,6 @@
       "name": "Ελένη Βασιλάκη",
       "url": "https://www.newshub.gr/el/eleni-vasilaki",
       "photo": "https://static.newshub.gr/files/2020/arthrografoi/basilake.jpg"
-    },
-    "featured": false
-  },
-  {
-    "id": "apokalypsi-newshub-gr-orgio-me-ellinopoiiseis-roychon-kai-allon-toyristikon-eidon-stin-kriti",
-    "title": "Αποκάλυψη Newshub.gr: «Όργιο» με ελληνοποιήσεις ρούχων και άλλων τουριστικών ειδών στην Κρήτη",
-    "url": "https://www.newshub.gr/el/kriti/apokalypsi-newshub-gr-orgio-me-ellinopoiiseis-roychon-kai-allon-toyristikon-eidon-stin-kriti",
-    "date": "2026-11-29T05:00:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/1795693649412.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/29-11/1795693649412.jpg",
-    "summary": "Η συνέντευξη μίας παλιάς βιοτέχνιδας ρούχων φέρνει στο φως τη δράση εμπόρων και βιοτεχνών που βαφτίζουν «ελληνικά» ρούχα Κίνας, Τουρκίας ή Μπαγκλ...",
-    "author": {
-      "name": "Χριστόφορος Παπαδάκης",
-      "url": "https://www.newshub.gr/el/christoforos-papadakis",
-      "photo": "https://static.newshub.gr/files/2020/arthrografoi/437541844_1861797820927193_3188064257127102048_n.jpg"
     },
     "featured": false
   },
