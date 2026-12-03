@@ -1,5 +1,17 @@
 [
   {
+    "id": "kairos-pro-ton-pylon-i-nea-psychri-eisvoli-pos-tha-epireastei-i-kriti",
+    "title": "Καιρός: Προ των πυλών η νέα ψυχρή εισβολή-Πώς θα επηρεαστεί η Κρήτη",
+    "url": "https://www.newshub.gr/el/kriti/kairos-pro-ton-pylon-i-nea-psychri-eisvoli-pos-tha-epireastei-i-kriti",
+    "date": "2026-12-03T18:16:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/chionia.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/3-12/chionia.jpg",
+    "summary": "Νέα επιδείνωση θα έχει ο καιρός από το Σάββατο (05.12.2026). Ψυχρές αέριες μάζες από τη Ρωσία φτάνουν στην Ελλάδα, μέσω Ουκρανίας και Βαλκανίων, φέρνοντας νέ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "pyrgos-diakoptetai-i-kyisi-tis-14chronis-egkyoy-eimai-poly-chalia-leei-i-66chroni-theti-mitera-tis",
     "title": "Πύργος: Διακόπτεται η κύηση της 14χρονης εγκύου-«Είμαι πολύ χάλια» λέει η 66χρονη θετή μητέρα της",
     "url": "https://www.newshub.gr/el/ellada/pyrgos-diakoptetai-i-kyisi-tis-14chronis-egkyoy-eimai-poly-chalia-leei-i-66chroni-theti-mitera-tis",
@@ -93,7 +105,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/3-12/dikasterio-apo-plai.jpg",
     "summary": "Το κατώφλι του ανακριτή αναμένεται να περάσουν αύριο ο 28χρονος κι ο ανήλικος συγγενής του που συνελήφθησαν καθώς φέρονται να εμπλέκονται σε υπόθεση τοκογλυφ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "ti-na-kanete-an-sas-tilefonisoyn-kai-zitisoyn-chrimata-i-kosmimata-to-minyma-tis-el-as-pros-toys-polites",
@@ -7216,18 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/mitsotakis-grafeio-mak.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/29-11/mitsotakis-grafeio-mak.jpg",
     "summary": "Η Ελλάδα δεν αποδέχεται τη χρηματοδότηση των νέων ευρωπαϊκών προτεραιοτήτων μέσω περικοπών στα κονδύλια για την ΚΑΠ και την πολιτική Συνοχής, τόνισε ο πρωθυπ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "seismos-5-richter-sto-los-antzeles-pano-apo-100-metaseismoi",
-    "title": "Σεισμός 5 Ρίχτερ στο Λος Άντζελες: Πάνω από 100 μετασεισμοί",
-    "url": "https://www.newshub.gr/el/kosmos/seismos-5-richter-sto-los-antzeles-pano-apo-100-metaseismoi",
-    "date": "2026-11-29T08:20:00.000Z",
-    "category": "Κόσμος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/los.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/29-11/los.jpg",
-    "summary": "Ανυπολόγιστες ζημιές σε υποδομές, επιχειρήσεις και σπίτια προκάλεσε ο σεισμός 5 Ρίχτερ που σημειώθηκε το Σάββατο (28.11.2026) στο Λος Άντζελες.\r\n\r\nΑπό εκείνη...",
     "author": null,
     "featured": false
   },
