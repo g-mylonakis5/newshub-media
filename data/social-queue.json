@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261203205518-news-dendias-anakoinose-metra-prostasias-toy-amachoy-plithysmoy-alla-kai-stratigikon-naytikon-ypodomon",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/dendias-anakoinose-metra-prostasias-toy-amachoy-plithysmoy-alla-kai-stratigikon-naytikon-ypodomon",
-      "title": "Δένδιας: Ανακοίνωσε μέτρα προστασίας του άμαχου πληθυσμού, αλλά και στρατηγικών ναυτικών υποδομών",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/dendias-kret.jpg",
-      "text": "Δένδιας: Ανακοίνωσε μέτρα προστασίας του άμαχου πληθυσμού, αλλά και στρατηγικών ναυτικών υποδομών",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-03T20:55:18.482Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/dendias-anakoinose-metra-prostasias-toy-amachoy-plithysmoy-alla-kai-stratigikon-naytikon-ypodomon"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261203205518-news-dendias-anakoinose-metra-prostasias-toy-amachoy-plithysmoy-alla-kai-stratigikon-naytikon-ypodomon",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/dendias-anakoinose-metra-prostasias-toy-amachoy-plithysmoy-alla-kai-stratigikon-naytikon-ypodomon",
+      "title": "Δένδιας: Ανακοίνωσε μέτρα προστασίας του άμαχου πληθυσμού, αλλά και στρατηγικών ναυτικών υποδομών",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/dendias-kret.jpg",
+      "text": "Δένδιας: Ανακοίνωσε μέτρα προστασίας του άμαχου πληθυσμού, αλλά και στρατηγικών ναυτικών υποδομών",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-03T20:55:18.482Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/dendias-anakoinose-metra-prostasias-toy-amachoy-plithysmoy-alla-kai-stratigikon-naytikon-ypodomon",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291784092156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291784092156174",
+          "at": "2026-12-03T20:55:43.872Z"
+        }
+      }
     },
     {
       "id": "20261203205258-news-ite-dyo-ereynites-sti-lista-ton-epistimonon-me-tin-ypsiloteri-epidrasi-pagkosmios-ston-tomea-toys-fotografia",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122290913942156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290913942156174",
           "at": "2026-11-26T22:14:07.057Z"
-        }
-      }
-    },
-    {
-      "id": "20261126220905-news-orgi-toyrkias-kata-toy-eyrokoinovoylioy-gia-to-toyrkolivyko-mnimonio",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/orgi-toyrkias-kata-toy-eyrokoinovoylioy-gia-to-toyrkolivyko-mnimonio",
-      "title": "Οργή Τουρκίας κατά του Ευρωκοινοβουλίου για το τουρκολιβυκό μνημόνιο",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/26-11/tourkia-semaia-bosporos.jpg",
-      "text": "Οργή Τουρκίας κατά του Ευρωκοινοβουλίου για το τουρκολιβυκό μνημόνιο",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-26T22:09:05.577Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/orgi-toyrkias-kata-toy-eyrokoinovoylioy-gia-to-toyrkolivyko-mnimonio",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290913618156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290913618156174",
-          "at": "2026-11-26T22:09:28.070Z"
         }
       }
     }
