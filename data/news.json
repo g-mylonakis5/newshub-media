@@ -1,5 +1,17 @@
 [
   {
+    "id": "elstat-1-48-ekat-astheneis-sta-ellinika-nosokomeia-mesa-se-enan-chrono-to-2024-stin-proti-thesi-ton-aition-nosileias-ta-kardiaggeiaka",
+    "title": "ΕΛΣΤΑΤ: 1,48 εκατ. ασθενείς στα ελληνικά νοσοκομεία μέσα σε έναν χρόνο το 2024 - Στην πρώτη θέση των αιτιών νοσηλείας τα καρδιαγγειακά",
+    "url": "https://www.newshub.gr/el/ygeia/elstat-1-48-ekat-astheneis-sta-ellinika-nosokomeia-mesa-se-enan-chrono-to-2024-stin-proti-thesi-ton-aition-nosileias-ta-kardiaggeiaka",
+    "date": "2026-12-03T16:22:00.000Z",
+    "category": "Υγεία",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/nosokomeio.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/3-12/nosokomeio.jpg",
+    "summary": "Μια αποκαλυπτική ακτινογραφία της νοσοκομειακής περίθαλψης στην Ελλάδα παρουσιάζει η νέα έρευνα της ΕΛΣΤΑΤ για το 2024.\r\n\r\nΣτην έρευνά της καταγράφει την έκτ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "i-zoi-moy-echei-allaxei-rizika-i-kopela-poy-zei-tessera-chronia-me-tin-kardia-tis-emmas-karyotaki-mila-gia-ti-deyteri-eykairia-sti-zoi",
     "title": "«Η ζωή μου έχει αλλάξει ριζικά»: Η κοπέλα που ζει τέσσερα χρόνια με την καρδιά της Έμμας Καρυωτάκη μιλά για τη δεύτερη ευκαιρία στη ζωή",
     "url": "https://www.newshub.gr/el/kriti/i-zoi-moy-echei-allaxei-rizika-i-kopela-poy-zei-tessera-chronia-me-tin-kardia-tis-emmas-karyotaki-mila-gia-ti-deyteri-eykairia-sti-zoi",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/3-12/emma.jpg",
     "summary": "Για τη μία, ο χρόνος σταμάτησε στα 21 της χρόνια. Για την άλλη, ο χρόνος άρχισε να μετρά ξανά στις 29 Νοεμβρίου 2022. Τέσσερα χρόνια μετά, η Χρυσάνθη (Σάντυ)...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "stin-agkyra-7-8-dekemvrioy-o-10os-gyros-synomilion-tis-thetikis-atzentas-metaxy-elladas-kai-toyrkias-i-anakoinosi-toy-ypex",
@@ -7216,18 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/patriot_missile.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/29-11/patriot_missile.jpg",
     "summary": "Την αναχαίτιση βαλλιστικού πυραύλου που εκτοξεύτηκε από τους Χούθι της Υεμένης με στόχο το Ριάντ ανακοίνωσε σήμερα, Κυριακή (29/11), ο στρατιωτικός συνασπισμ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "tasoyla-markomichelaki-to-irakleio-ton-polemon-kai-ton-katochon-1898-1948-podcast",
-    "title": "Τασούλα Μαρκομιχελάκη: Το Ηράκλειο των πολέμων και των κατοχών (1898-1948)! (podcast)",
-    "url": "https://www.newshub.gr/el/kriti/tasoyla-markomichelaki-to-irakleio-ton-polemon-kai-ton-katochon-1898-1948-podcast",
-    "date": "2026-11-29T06:15:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/istories-erakleiou.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/29-11/istories-erakleiou.jpg",
-    "summary": "Η Τασούλα Μαρκομιχελάκη, Αναπληρώτρια Καθηγήτρια Νεοελληνικής Φιλολογίας στο Αριστοτέλειο Πανεπιστήμιο Θεσσαλονίκης, πρόεδρος της Επιτροπής Εποπτείας τη...",
     "author": null,
     "featured": false
   },
