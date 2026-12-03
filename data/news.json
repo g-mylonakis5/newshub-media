@@ -9,6 +9,18 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/3-12/nosokomeio.jpg",
     "summary": "Μια αποκαλυπτική ακτινογραφία της νοσοκομειακής περίθαλψης στην Ελλάδα παρουσιάζει η νέα έρευνα της ΕΛΣΤΑΤ για το 2024.\r\n\r\nΣτην έρευνά της καταγράφει την έκτ...",
     "author": null,
+    "featured": false
+  },
+  {
+    "id": "sta-chania-ayrio-o-kyriakos-mitsotakis-analytika-to-programma-toy",
+    "title": "Στα Χανιά αύριο ο Κυριάκος Μητσοτάκης – Αναλυτικά το πρόγραμμά του",
+    "url": "https://www.newshub.gr/el/kriti/sta-chania-ayrio-o-kyriakos-mitsotakis-analytika-to-programma-toy",
+    "date": "2026-12-03T16:18:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/mhtsotakhs.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/3-12/mhtsotakhs.jpg",
+    "summary": "Στην Κρήτη και συγκεκριμένα στα Χανιά αναμένεται να βρεθεί αύριο ο πρωθυπουργός Κυριάκος Μητσοτάκης.\r\n\r\nΠιο συγκεκριμένα ο πρωθυπουργός στις 4:15 το απόγευμα...",
+    "author": null,
     "featured": true
   },
   {
@@ -7216,18 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/7041077-768x511.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/29-11/7041077-768x511.jpg",
     "summary": "Επελαύνει η κακοκαιρία «Άργος»! Επιδείνωση παρουσιάζει ήδη ο καιρός αφού σε αρκετές περιοχές της χώρας σημειώνονται ισχυρές βροχές, καταιγίδες, θ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "i-saoydiki-aravia-katerripse-vallistiko-pyraylo-ton-choythi-me-stocho-to-riant",
-    "title": "Η Σαουδική Αραβία κατέρριψε βαλλιστικό πύραυλο των Χούθι με στόχο το Ριάντ",
-    "url": "https://www.newshub.gr/el/geopolitiki/i-saoydiki-aravia-katerripse-vallistiko-pyraylo-ton-choythi-me-stocho-to-riant",
-    "date": "2026-11-29T06:20:00.000Z",
-    "category": "Γεωπολιτική",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/patriot_missile.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/29-11/patriot_missile.jpg",
-    "summary": "Την αναχαίτιση βαλλιστικού πυραύλου που εκτοξεύτηκε από τους Χούθι της Υεμένης με στόχο το Ριάντ ανακοίνωσε σήμερα, Κυριακή (29/11), ο στρατιωτικός συνασπισμ...",
     "author": null,
     "featured": false
   },
