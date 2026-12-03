@@ -6005,11 +6005,32 @@ const MORE_ARCHIVE = 3;    // ίδια μέρα, άλλες χρονιές
 const MORE_PEOPLE = 6;     // πρόσωπα στα ίδια θέματα
 const MORE_NEWS = 6;       // γραμμές από τη ροή
 
-// Η ροή διαβάζεται μία φορά για όλο το build, όχι 1.092 φορές.
+// Η ροή διαβάζεται μία φορά για όλο το build, όχι 4.300 φορές.
+let moreRoiCache;
+function moreRoi(){
+  if (!moreRoiCache) moreRoiCache = loadNews();
+  return moreRoiCache;
+}
+
 let moreNewsCache;
 function moreNewsItems(){
-  if (!moreNewsCache) moreNewsCache = loadNews().slice(0, MORE_NEWS).map(itemFromArticle);
+  if (!moreNewsCache) moreNewsCache = moreRoi().slice(0, MORE_NEWS).map(itemFromArticle);
   return moreNewsCache;
+}
+
+// Οι ειδήσεις ανά κατηγορία. Οι κατηγορίες τους γράφονται με τα ίδια
+// ονόματα που χρησιμοποιούμε κι εμείς — Κρήτη, Ελλάδα, Κόσμος — οπότε
+// ταιριάζουν χωρίς μετάφραση.
+let moreCatNewsCache;
+function moreCatNews(){
+  if (moreCatNewsCache) return moreCatNewsCache;
+
+  moreCatNewsCache = {};
+  for (const a of moreRoi()) {
+    if (!a.category) continue;
+    (moreCatNewsCache[a.category] = moreCatNewsCache[a.category] || []).push(a);
+  }
+  return moreCatNewsCache;
 }
 
 // Τι υπάρχει σε κάθε κατηγορία — επεισόδια ΚΑΙ βίντεο μαζί, νεότερα
@@ -6096,17 +6117,33 @@ function moreCategory(cats, selfId, idiHtan){
   if (!cat) return '';
 
   const ola = moreCatItems()[cat] || [];
-  const list = ola
-    .filter((x) => String(x.id) !== String(selfId) && !idiHtan.has(String(x.id)))
-    .slice(0, MORE_CAT);
-  if (!list.length) return '';
+  const roi = moreCatNews()[cat] || [];
 
-  const cards = list
-    .map((x) => card(einaiVideo(x) ? itemFromVideo(x) : itemFromEpisode(x), 1))
-    .join('\n');
+  // Ήχος και εικόνα πρώτα — αυτό είναι το σπίτι τους.
+  const items = ola
+    .filter((x) => String(x.id) !== String(selfId) && !idiHtan.has(String(x.id)))
+    .slice(0, MORE_CAT)
+    .map((x) => (einaiVideo(x) ? itemFromVideo(x) : itemFromEpisode(x)));
+
+  // Αν δεν συμπληρώνονται τέσσερα, η σειρά γεμίζει με ειδήσεις της
+  // ΙΔΙΑΣ κατηγορίας. Μισοάδεια σειρά καρτών φαίνεται για σφάλμα.
+  if (items.length < MORE_CAT) {
+    for (const a of roi.slice(0, MORE_CAT - items.length)) {
+      items.push(itemFromArticle(a));
+    }
+  }
+  if (!items.length) return '';
+
+  // ΠΡΟΣΟΧΗ — inTopic. Χωρίς αυτό η κάρτα τύπωνε τη ΔΙΚΗ της πρώτη
+  // κατηγορία: κάτω από τον τίτλο «Κόσμος» έβγαιναν ετικέτες
+  // «ΠΟΛΙΤΙΚΗ» και «ΓΕΩΠΟΛΙΤΙΚΗ», γιατί ένα επεισόδιο ανήκει σε
+  // περισσότερες από μία. Εδώ μετράει η κατηγορία της ζώνης.
+  const cards = items.map((it) => card(inTopic(it, cat), 1)).join('\n');
+
+  const posa = ola.length + roi.length;
 
   return `      <section class="more-block">
-${moreHead(cat, `${ola.length} στην κατηγορία`)}
+${moreHead(cat, `${posa} στην κατηγορία`)}
         <div class="grid grid--more">
 ${cards}
         </div>
