@@ -4840,15 +4840,23 @@ function groupByGuest(items){
 
 let guestSlugIndex = {};
 let guestIndex = [];
+
+// Τι έχει πει ο καθένας, με το κλειδί του. Το guestIndex κρατά μόνο
+// μετρητές· η σελίδα επεισοδίου θέλει τα ίδια τα επεισόδια, για τη ζώνη
+// «κι άλλα με τον/την Χ».
+let guestItems = {};
+
 function indexGuestSlugs(groups){
   guestSlugIndex = {};
   guestIndex = [];
+  guestItems = {};
 
   for (const key of Object.keys(groups)) {
     const name = mostCommon(groups[key].names);
     const withImage = groups[key].items.find((e) => e.image);
 
     guestSlugIndex[key] = slugify(name);
+    guestItems[key] = groups[key].items;
     guestIndex.push({
       key,
       name,
@@ -5978,6 +5986,189 @@ function platformsRow(){
     .join('\n        ');
 }
 
+// ---------------------------------------------------------------------
+// Το κάτω μέρος της σελίδας επεισοδίου — «η σελίδα δεν τελειώνει»
+// ---------------------------------------------------------------------
+//
+// Στα 2 από τα 3 επεισόδια δεν υπάρχει ούτε δίδυμο βίντεο ούτε
+// απομαγνητοφώνηση: η σελίδα τελείωνε λίγο μετά τον player και ο
+// επισκέπτης έφευγε. Από κάτω μπαίνουν ζώνες φτιαγμένες ΜΟΝΟ από
+// δεδομένα που ήδη έχουμε — καλεσμένος, ημερομηνία, θέματα, ροή.
+//
+// Κανόνας: καμία ζώνη δεν τυπώνεται άδεια. Ένα επεισόδιο χωρίς
+// καλεσμένο απλώς δεν παίρνει τις δύο ζώνες που τον χρειάζονται.
+
+const MORE_GUEST = 4;      // κάρτες από τον ίδιο καλεσμένο
+const MORE_ARCHIVE = 3;    // ίδια μέρα, άλλες χρονιές
+const MORE_PEOPLE = 6;     // πρόσωπα στα ίδια θέματα
+const MORE_NEWS = 6;       // γραμμές από τη ροή
+
+// Η ροή διαβάζεται μία φορά για όλο το build, όχι 1.092 φορές.
+let moreNewsCache;
+function moreNewsItems(){
+  if (!moreNewsCache) moreNewsCache = loadNews().slice(0, MORE_NEWS).map(itemFromArticle);
+  return moreNewsCache;
+}
+
+// Επικεφαλίδα ζώνης: τίτλος αριστερά, μια μικρή σημείωση δεξιά, και η
+// διπλή γραμμή ανάμεσά τους — το ίδιο τυπογραφικό κόλπο με τη
+// .section-head, σε μικρότερο μέγεθος.
+function moreHead(label, note = ''){
+  return `        <div class="more-head">
+          <h2 class="more-title">${esc(label)}</h2>
+          ${note ? `<span class="more-note">${esc(note)}</span>` : ''}
+        </div>`;
+}
+
+// Κι άλλα με τον ίδιο άνθρωπο. Το guestItems κρατά και επεισόδια και
+// βίντεο, γι' αυτό η κάρτα φτιάχνεται ανάλογα με το τι είναι.
+function moreFromGuest(ep){
+  const name = guestOf(ep);
+  if (!name) return '';
+
+  const key = guestKey(name);
+  const g = guestIndex.find((x) => x.key === key);
+
+  const list = (guestItems[key] || [])
+    .filter((x) => String(x.id) !== String(ep.id))
+    .slice(0, MORE_GUEST);
+  if (!list.length) return '';
+
+  const cards = list
+    .map((x) => card(einaiVideo(x) ? itemFromVideo(x) : itemFromEpisode(x), 1))
+    .join('\n');
+
+  // Σκέτο το όνομα ως τίτλος, χωρίς πρόθεση. «Κι άλλα με Σταύρος Τζίμας»
+  // δεν είναι ελληνικά, και η κλίση του ονόματος δεν βγαίνει αυτόματα —
+  // ούτε καν το γένος. Οι κάρτες από κάτω λένε μόνες τους τι είναι αυτό.
+  const nice = g ? g.name : name;
+  const note = g && g.count
+    ? (g.count === 1 ? '1 εμφάνιση στο αρχείο' : `${g.count} εμφανίσεις στο αρχείο`)
+    : '';
+
+  return `      <section class="more-block">
+${moreHead(nice, note)}
+        <div class="grid grid--more">
+${cards}
+        </div>
+        <a class="more-all" href="${guestHref(ep, 1)}">Όλες οι εμφανίσεις →</a>
+      </section>`;
+}
+
+// Την ίδια ημερομηνία, άλλη χρονιά. Μηδέν νέα δεδομένα: 1.092
+// ημερομηνίες τις έχουμε ήδη. Η χρονιά τυπώνεται μεγάλη δίπλα στον
+// τίτλο — αυτή είναι η είδηση εδώ, όχι ο μήνας.
+function moreArchive(ep){
+  const a = athens(ep.date);
+  if (!a) return '';
+
+  // Μία χρονιά ανά γραμμή. Αλλιώς η ίδια μέρα του 2026 έβγαζε τρεις
+  // σειρές με το ίδιο μεγάλο «2026» η μία κάτω από την άλλη, και ο
+  // αριθμός — που είναι όλο το νόημα της ζώνης — έχανε τη δύναμή του.
+  const list = [];
+  const seenYear = new Set();
+  for (const x of relatedIndex.all || []) {
+    if (list.length >= MORE_ARCHIVE) break;
+    if (String(x.id) === String(ep.id)) continue;
+    const b = athens(x.date);
+    if (!b || b.day !== a.day || b.month !== a.month || b.year === a.year) continue;
+    if (seenYear.has(b.year)) continue;
+    seenYear.add(b.year);
+    list.push(x);
+  }
+  if (!list.length) return '';
+
+  const rows = list.map((x) => {
+    const sh = episodeShow(x);
+    const meta = [sh ? showLabel(sh) : '', formatDuration(x.seconds)]
+      .filter(Boolean).join(' · ');
+    return `          <a class="arow" href="${path.basename(episodeUrl(x))}">
+            <span class="arow-year">${athensYear(x.date)}</span>
+            <span class="arow-text">
+              <span class="arow-title">${esc(decode(x.headline))}</span>
+              ${meta ? `<span class="arow-meta">${esc(meta)}</span>` : ''}
+            </span>
+          </a>`;
+  }).join('\n');
+
+  return `      <section class="more-block">
+${moreHead('Την ίδια μέρα, άλλες χρονιές', `${a.day} ${MONTHS[a.month]}`)}
+        <div class="arows">
+${rows}
+        </div>
+      </section>`;
+}
+
+// Πρόσωπα που μιλούν για τα ίδια θέματα. Στρογγυλά, σε σειρά — δεν
+// έχουμε φωτογραφίες για κανέναν από τους 435, οπότε μένουν τα αρχικά
+// πάνω στο σταθερό χρώμα του καθενός (δες colorFor).
+function morePeople(ep){
+  const name = guestOf(ep);
+  if (!name) return '';
+
+  const list = nearbyPeople(guestKey(name), MORE_PEOPLE);
+  if (!list.length) return '';
+
+  const faces = list.map((p) => `          <a class="face" href="../guest/${p.slug}.html">
+            ${avatar(p.name, 'avatar--round avatar--face')}
+            <span class="face-name">${esc(p.name)}</span>
+            <span class="face-sub">${p.count === 1 ? '1 εμφάνιση' : `${p.count} εμφανίσεις`}</span>
+          </a>`).join('\n');
+
+  return `        <section class="more-block more-block--half">
+${moreHead('Μιλούν για τα ίδια')}
+          <div class="faces">
+${faces}
+          </div>
+          <a class="more-all" href="../guests.html">Όλοι οι καλεσμένοι →</a>
+        </section>`;
+}
+
+// Η ροή των ειδήσεων. Η ώρα μπροστά και σε χρώμα: το μάτι την πιάνει
+// πρώτη και καταλαβαίνει ότι εδώ κάτι κινείται.
+function moreNews(){
+  const list = moreNewsItems();
+  if (!list.length) return '';
+
+  const rows = list.map((it) => {
+    const href = it.external ? it.href : `../${it.href}`;
+    const out = it.external ? ' target="_blank" rel="noopener"' : '';
+    return `          <a class="nrow" href="${href}"${out}>
+            <span class="nrow-time">${esc(it.meta)}</span>
+            <span class="nrow-title">${esc(it.title)}</span>
+          </a>`;
+  }).join('\n');
+
+  return `        <section class="more-block more-block--half">
+${moreHead('Τελευταίες ειδήσεις')}
+          <div class="nrows">
+${rows}
+          </div>
+          <a class="more-all" href="../index.html">Όλη η ροή →</a>
+        </section>`;
+}
+
+function episodeMore(ep){
+  const wide = [moreFromGuest(ep), moreArchive(ep)].filter(Boolean);
+  const half = [morePeople(ep), moreNews()].filter(Boolean);
+  if (!wide.length && !half.length) return '';
+
+  const duo = half.length
+    ? `      <div class="more-duo">\n${half.join('\n\n')}\n      </div>`
+    : '';
+
+  // data-pagefind-ignore: η ζώνη κάθεται ΜΕΣΑ στο data-pagefind-body της
+  // σελίδας. Χωρίς αυτό, οι τίτλοι της ροής θα γράφονταν στο ευρετήριο
+  // και των 1.121 επεισοδίων — μια αναζήτηση για μια είδηση θα έβγαζε
+  // χίλια επεισόδια που δεν την αφορούν.
+  return `
+  <aside class="more" aria-label="Συνέχισε από εδώ" data-pagefind-ignore>
+    <div class="more-wrap">
+${[...wide, duo].filter(Boolean).join('\n\n')}
+    </div>
+  </aside>`;
+}
+
 function episodePage(ep){
   const title = esc(decode(ep.headline));
   const season = ep.season ? `Σεζόν ${ep.season}` : '';
@@ -6135,6 +6326,7 @@ ${showBannerBox(show, 1)}
         </div>
       </aside>
     </div>
+${episodeMore(ep)}
   </main>`;
 
   return page({
