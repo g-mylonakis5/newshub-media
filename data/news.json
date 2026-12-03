@@ -1,5 +1,17 @@
 [
   {
+    "id": "techniti-noimosyni-ti-fovoyntai-oi-dimioyrgoi-tis-i-aporriti-enimerosi-tis-oyasigkton-kai-o-kindynos-gia-trapezes-kai-kyverniseis",
+    "title": "Τεχνητή Νοημοσύνη: Τι φοβούνται οι δημιουργοί της; Η απόρρητη ενημέρωση της Ουάσιγκτον και ο κίνδυνος για τράπεζες και κυβερνήσεις",
+    "url": "https://www.newshub.gr/el/kosmos/techniti-noimosyni-ti-fovoyntai-oi-dimioyrgoi-tis-i-aporriti-enimerosi-tis-oyasigkton-kai-o-kindynos-gia-trapezes-kai-kyverniseis",
+    "date": "2026-12-03T14:43:00.000Z",
+    "category": "Κόσμος",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/hacker2-mkt.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/3-12/hacker2-mkt.jpg",
+    "summary": "Οκτώ από τις μεγαλύτερες εταιρείες τεχνολογίας στον κόσμο, ανάμεσά τους η Apple, η Google, η Microsoft και η OpenAI, υπέγραψαν το βράδυ της Τετάρτης μια ασυν...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "mitsotakis-se-tasoyla-kratame-tis-epidotiseis-sta-kaysima-proti-proteraiotita-i-antimetopisi-tis-akriveias-to-grafima-poy-edeixe",
     "title": "Μητσοτάκης σε Τασούλα: «Κρατάμε τις επιδοτήσεις στα καύσιμα, πρώτη προτεραιότητα η αντιμετώπιση της ακρίβειας» - Το γράφημα που έδειξε",
     "url": "https://www.newshub.gr/el/ellada/mitsotakis-se-tasoyla-kratame-tis-epidotiseis-sta-kaysima-proti-proteraiotita-i-antimetopisi-tis-akriveias-to-grafima-poy-edeixe",
@@ -129,7 +141,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/3-12/narkotika-pexels.jpg",
     "summary": "Η εντυπωσιακή αύξηση στις κατασχέσεις κοκαΐνης αποτελεί το σημαντικότερο εύρημα της ετήσιας έκθεσης του Συντονιστικού Οργάνου Δίωξης Ναρκωτικών &ndash; Εθνικ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "orkomosia-ypallilon-stin-perifereia-kritis",
@@ -7229,18 +7241,6 @@
       "url": "https://www.newshub.gr/el/christoforos-papadakis",
       "photo": "https://static.newshub.gr/files/2020/arthrografoi/437541844_1861797820927193_3188064257127102048_n.jpg"
     },
-    "featured": false
-  },
-  {
-    "id": "irakleio-omilos-gia-tin-unesco-knosos-mathe-na-xechorizeis-to-alithino-i-techniti-noimosyni-kai-oi-diadiktyakes-apates-se-imerida",
-    "title": "Ηράκλειο - Όμιλος για την Unesco «Κνωσός»: \"Μάθε να ξεχωρίζεις το αληθινό\", η τεχνητή νοημοσύνη και οι διαδικτυακές απάτες σε ημερίδα",
-    "url": "https://www.newshub.gr/el/tech-hub/irakleio-omilos-gia-tin-unesco-knosos-mathe-na-xechorizeis-to-alithino-i-techniti-noimosyni-kai-oi-diadiktyakes-apates-se-imerida",
-    "date": "2026-11-28T21:00:00.000Z",
-    "category": "Tech-Hub",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/technete-noemosyne-ai-rompot-shutterstock.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/28-11/technete-noemosyne-ai-rompot-shutterstock.jpg",
-    "summary": "Πώς ξεχωρίζουμε ένα ψεύτικο βίντεο από ένα αληθινό; Πώς αναγνωρίζουμε μια τηλεφωνική απάτη με τη χρήση τεχνητής νοημοσύνης και πώς προστατεύουμε τα προσωπικά...",
-    "author": null,
     "featured": false
   },
   {
