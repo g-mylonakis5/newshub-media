@@ -4269,8 +4269,46 @@ function reelEmbed(item){
   return '';
 }
 
+// Το ίδιο βίντεο ανεβαίνει και στα δύο: Shorts και Reels. Ταυτότητες και
+// μικρογραφίες διαφέρουν (ytimg εναντίον fbcdn), άρα το μόνο κοινό είναι
+// ο τίτλος. Πεζά, χωρίς σημεία στίξης, για να πιάνει και τις μικροδιαφορές.
+// Μόνο η αρχή μετράει: το Facebook βάζει κάτω από τον ίδιο τίτλο και μια
+// συνέχεια («…ο πρέσβης ε.τ. Γιώργος Αϋφαντής εξηγεί»), το YouTube όχι.
+const REEL_KEY_LEN = 40;
+function reelKey(title){
+  return decode(title || '')
+    .toLowerCase()
+    .replace(/[^\p{L}\p{N}]+/gu, ' ')
+    .trim()
+    .slice(0, REEL_KEY_LEN);
+}
+
+function reelsPicks(){
+  const seen = new Set();
+  const out = [];
+
+  // Πρώτα το YouTube: καθαρό nocookie embed, όχι plugin του Facebook.
+  const seira = loadSocial()
+    .filter((x) => x && x.url && x.image && reelEmbed(x))
+    .map((x, i) => ({ x, i }))
+    .sort((a, b) => (a.x.platform === b.x.platform ? a.i - b.i
+      : a.x.platform === 'youtube' ? -1 : 1));
+
+  for (const { x, i } of seira) {
+    const key = reelKey(x.title);
+    // Χωρίς τίτλο δεν μπαίνει: η κάρτα θα έγραφε σκέτο «Βίντεο της…»,
+    // που δεν λέει τίποτα, και δεν ξεχωρίζει ούτε από διπλό ανέβασμα.
+    if (!key || seen.has(key)) continue;
+    seen.add(key);
+    out.push({ x, i });
+  }
+
+  // Πίσω στη χρονική σειρά — το ταξινόμημα ήταν μόνο για την προτεραιότητα.
+  return out.sort((a, b) => a.i - b.i).map(({ x }) => x).slice(0, REELS_SHOWN);
+}
+
 function socialSection(){
-  const picks = loadSocial().filter((x) => x && x.url && x.image && reelEmbed(x)).slice(0, REELS_SHOWN);
+  const picks = reelsPicks();
 
   // Κάτω από τέσσερα η λωρίδα δεν στέκει — ίδιος κανόνας με τις Απόψεις.
   if (picks.length < 4) return '';
