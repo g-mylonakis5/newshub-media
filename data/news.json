@@ -1,5 +1,21 @@
 [
   {
+    "id": "giorgos-skordilis-sto-newshub-gr-vimata-proodoy-stin-politiki-prostasia-tis-kritis",
+    "title": "Γιώργος Σκορδίλης στο Newshub.gr: Βήματα προόδου στην Πολιτική Προστασία της Κρήτης",
+    "url": "https://www.newshub.gr/el/kriti/giorgos-skordilis-sto-newshub-gr-vimata-proodoy-stin-politiki-prostasia-tis-kritis",
+    "date": "2026-12-03T05:06:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/skordiles-giorgos.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/2-12/skordiles-giorgos.jpg",
+    "summary": "Σημαντικά βήματα προόδου έχουν γίνει τα τελευταία χρόνια στον τομέα της Πολιτικής Προστασίας, τόσο σε επίπεδο Δήμου Ρεθύμνης όσο και σε παγκρήτιο επίπεδο, ωσ...",
+    "author": {
+      "name": "Ανδρέας Κριτσωτάκης",
+      "url": "https://www.newshub.gr/el/andreas-kritsotakis",
+      "photo": "https://static.newshub.gr/files/2020/arthrografoi/kritsotakis.jpg"
+    },
+    "featured": true
+  },
+  {
     "id": "proeidopoiei-o-dimarchos-ierapetras-gia-toys-metanastes-i-katastasi-echei-xeperasei-kathe-orio-anochis",
     "title": "Προειδοποιεί ο Δήμαρχος Ιεράπετρας για τους μετανάστες:«Η κατάσταση έχει ξεπεράσει κάθε όριο ανοχής»",
     "url": "https://www.newshub.gr/el/kriti/proeidopoiei-o-dimarchos-ierapetras-gia-toys-metanastes-i-katastasi-echei-xeperasei-kathe-orio-anochis",
@@ -93,7 +109,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/3-12/dikasterio-erakleiooo.jpg",
     "summary": "Με κακουργηματικές διώξεις βαρύνονται ο 28χρονος άνδρας κι ο ανήλικος συγγενής του που συνελήφθησαν χθες, καθώς φέρονται να εμπλέκονται σε υπόθεση τοκογλυφία...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "kallithea-na-sapisei-sti-fylaki-zita-o-gios-toy-62chronoy-an-itan-paiderastis-tha-akoympage-kai-emas-leei-i-kori-toy",
@@ -7224,18 +7240,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/sillipsi-1-1200x824-1-e1736951816458-768x480.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/28-11/sillipsi-1-1200x824-1-e1736951816458-768x480.jpg",
     "summary": "Στα δικαστήρια της πρώην Σχολής Ευελπίδων οδηγήθηκε το πρωί του Σαββάτου (28.11.2026) ο 43χρονος Αλεξέι Σόπκα, γνωστός με το προσωνύμιο «Κινέζος»...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "kriti-fylagan-epicheiriseis-choris-adeia-deka-syllipseis-ston-agio-nikolao",
-    "title": "Κρήτη: Φύλαγαν επιχειρήσεις χωρίς άδεια - Δέκα συλλήψεις στον Άγιο Νικόλαο",
-    "url": "https://www.newshub.gr/el/kriti/kriti-fylagan-epicheiriseis-choris-adeia-deka-syllipseis-ston-agio-nikolao",
-    "date": "2026-11-28T09:20:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/astynomiag.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/28-11/astynomiag.jpg",
-    "summary": "Στη σύλληψη δέκα ατόμων, έξι ανδρών και τεσσάρων γυναικών, τα οποία φέρονται να παρείχαν υπηρεσίες φύλαξης χωρίς να διαθέτουν την προβλεπόμενη από τον νόμο ά...",
     "author": null,
     "featured": false
   },
