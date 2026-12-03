@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261203155832-news-petros-papakonstantinoy-ta-cheirotera-einai-mprosta-mas-yparchei-kindynos-oi-eyropaikes-chores-na-metatrapoyn-se-akyvernites-politeies-podcast",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/petros-papakonstantinoy-ta-cheirotera-einai-mprosta-mas-yparchei-kindynos-oi-eyropaikes-chores-na-metatrapoyn-se-akyvernites-politeies-podcast",
+      "title": "Πέτρος Παπακωνσταντίνου: Τα χειρότερα είναι μπροστά μας! Υπάρχει κίνδυνος οι ευρωπαϊκές χώρες να μετατραπούν σε ακυβέρνητες πολιτείες! (podcast)",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/papakvmnstantinou.jpg",
+      "text": "Πέτρος Παπακωνσταντίνου: Τα χειρότερα είναι μπροστά μας! Υπάρχει κίνδυνος οι ευρωπαϊκές χώρες να μετατραπούν σε ακυβέρνητες πολιτείες! (podcast)",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-03T15:58:32.707Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/petros-papakonstantinoy-ta-cheirotera-einai-mprosta-mas-yparchei-kindynos-oi-eyropaikes-chores-na-metatrapoyn-se-akyvernites-politeies-podcast"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
