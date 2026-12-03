@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261203160807-news-ipa-mpilirakis-antithetos-ypo-opoiesdipote-synthikes-stin-parachorisi-f-35-stin-toyrkia",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/ipa-mpilirakis-antithetos-ypo-opoiesdipote-synthikes-stin-parachorisi-f-35-stin-toyrkia",
+      "title": "ΗΠΑ-Μπιλιράκης: «Αντίθετος υπό οποιεσδήποτε συνθήκες στην παραχώρηση F-35 στην Τουρκία»",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/ng.jpg",
+      "text": "ΗΠΑ-Μπιλιράκης: «Αντίθετος υπό οποιεσδήποτε συνθήκες στην παραχώρηση F-35 στην Τουρκία»",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-03T16:08:07.234Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/ipa-mpilirakis-antithetos-ypo-opoiesdipote-synthikes-stin-parachorisi-f-35-stin-toyrkia"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
