@@ -1,5 +1,21 @@
 [
   {
+    "id": "mia-poli-opoy-kaneis-den-perisseyei-dyo-chronia-leitoyrgias-toy-dimotikoy-kdap-amea-chanion",
+    "title": "Μια πόλη όπου κανείς δεν περισσεύει - Δύο χρόνια λειτουργίας του δημοτικού ΚΔΑΠ ΑμεΑ Χανίων",
+    "url": "https://www.newshub.gr/el/apopseis/mia-poli-opoy-kaneis-den-perisseyei-dyo-chronia-leitoyrgias-toy-dimotikoy-kdap-amea-chanion",
+    "date": "2026-12-03T05:27:00.000Z",
+    "category": "Απόψεις",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/chania-palia-pole.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/3-12/chania-palia-pole.jpg",
+    "summary": "Όταν αναλάβαμε την ευθύνη του Δήμου, ένα από τα αιτήματα που με συγκίνησαν περισσότερο ήρθε από γονείς ατόμων με αναπηρία. Ζητούσαν να αποκτήσει ο Δήμος Χανί...",
+    "author": {
+      "name": "Ελένη Ζερβουδάκη",
+      "url": "https://www.newshub.gr/el/eleni-zervoydaki",
+      "photo": "https://static.newshub.gr/files/2020/arthrografoi/eleni_zerboydaki.jpg"
+    },
+    "featured": false
+  },
+  {
     "id": "ametavlita-ta-epitokia-katatheseon-meiosi-sta-nea-daneia",
     "title": "Αμετάβλητα τα επιτόκια καταθέσεων – Μείωση στα νέα δάνεια",
     "url": "https://www.newshub.gr/el/oikonomia/ametavlita-ta-epitokia-katatheseon-meiosi-sta-nea-daneia",
@@ -7229,18 +7245,6 @@
       "url": "https://www.newshub.gr/el/andreas-kritsotakis",
       "photo": "https://static.newshub.gr/files/2020/arthrografoi/kritsotakis.jpg"
     },
-    "featured": false
-  },
-  {
-    "id": "i-tripoli-anevale-aifnidiastika-ti-synodo-koryfis-afrikis-toyrkias",
-    "title": "Η Τρίπολη ανέβαλε αιφνιδιαστικά τη Σύνοδο Κορυφής Αφρικής – Τουρκίας",
-    "url": "https://www.newshub.gr/el/kosmos/i-tripoli-anevale-aifnidiastika-ti-synodo-koryfis-afrikis-toyrkias",
-    "date": "2026-11-28T09:50:00.000Z",
-    "category": "Κόσμος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/erdogan-e1795858675890.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/28-11/erdogan-e1795858675890.jpg",
-    "summary": "Ο πρόεδρος του Προεδρικού Συμβουλίου της Λιβύης, Μοχάμεντ αλ Μένφι, ανακοίνωσε την αναβολή της 4ης Συνόδου Κορυφής Εταιρικής Σχέσης Αφρικής &ndash; Τουρκίας,...",
-    "author": null,
     "featured": false
   },
   {
