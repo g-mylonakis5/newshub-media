@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261203205518-news-dendias-anakoinose-metra-prostasias-toy-amachoy-plithysmoy-alla-kai-stratigikon-naytikon-ypodomon",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/dendias-anakoinose-metra-prostasias-toy-amachoy-plithysmoy-alla-kai-stratigikon-naytikon-ypodomon",
+      "title": "Δένδιας: Ανακοίνωσε μέτρα προστασίας του άμαχου πληθυσμού, αλλά και στρατηγικών ναυτικών υποδομών",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/dendias-kret.jpg",
+      "text": "Δένδιας: Ανακοίνωσε μέτρα προστασίας του άμαχου πληθυσμού, αλλά και στρατηγικών ναυτικών υποδομών",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-03T20:55:18.482Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/dendias-anakoinose-metra-prostasias-toy-amachoy-plithysmoy-alla-kai-stratigikon-naytikon-ypodomon"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
