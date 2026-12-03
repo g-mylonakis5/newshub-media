@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261203075150-news-kypello-elladas-kyriarchos-kai-protos-olympiakos-3-0-ton-agnoristo-panathinaiko",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/athlitika/kypello-elladas-kyriarchos-kai-protos-olympiakos-3-0-ton-agnoristo-panathinaiko",
-      "title": "Κύπελλο Ελλάδας: Κυρίαρχος και πρώτος Ολυμπιακός, 3-0 τον αγνώριστο Παναθηναϊκό",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/olympiakos-panathinaikos-cup-2026.jpg",
-      "text": "Κύπελλο Ελλάδας: Κυρίαρχος και πρώτος Ολυμπιακός, 3-0 τον αγνώριστο Παναθηναϊκό",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-03T07:51:50.068Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/athlitika/kypello-elladas-kyriarchos-kai-protos-olympiakos-3-0-ton-agnoristo-panathinaiko"
-    },
-    {
       "id": "20261203074711-news-italia-skandalo-se-akadimia-kataggelies-gia-viasmoys-teletes-kai-sexoyaliki-ekmetalleysi-pente-syllipseis",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/kosmos/italia-skandalo-se-akadimia-kataggelies-gia-viasmoys-teletes-kai-sexoyaliki-ekmetalleysi-pente-syllipseis",
@@ -48,6 +32,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261203075150-news-kypello-elladas-kyriarchos-kai-protos-olympiakos-3-0-ton-agnoristo-panathinaiko",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/athlitika/kypello-elladas-kyriarchos-kai-protos-olympiakos-3-0-ton-agnoristo-panathinaiko",
+      "title": "Κύπελλο Ελλάδας: Κυρίαρχος και πρώτος Ολυμπιακός, 3-0 τον αγνώριστο Παναθηναϊκό",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/olympiakos-panathinaikos-cup-2026.jpg",
+      "text": "Κύπελλο Ελλάδας: Κυρίαρχος και πρώτος Ολυμπιακός, 3-0 τον αγνώριστο Παναθηναϊκό",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-03T07:51:50.068Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/athlitika/kypello-elladas-kyriarchos-kai-protos-olympiakos-3-0-ton-agnoristo-panathinaiko",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291718878156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291718878156174",
+          "at": "2026-12-03T07:52:07.760Z"
+        }
+      }
     },
     {
       "id": "20261203053402-news-m-manoysakis-admie-epitachynsi-ependyseon-se-diktya-kai-diasyndeseis-gia-tin-energeiaki-aytonomia-tis-eyropis",
@@ -4573,29 +4580,6 @@
           "id": "202690759587075_122290880900156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290880900156174",
           "at": "2026-11-26T18:14:33.300Z"
-        }
-      }
-    },
-    {
-      "id": "20261126152525-news-aigyptos-synelifthi-o-odigos-ich-gia-to-dystychima-me-to-vytioforo-kai-toys-31-nekroys",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/aigyptos-synelifthi-o-odigos-ich-gia-to-dystychima-me-to-vytioforo-kai-toys-31-nekroys",
-      "title": "Αίγυπτος: Συνελήφθη ο οδηγός ΙΧ για το δυστύχημα με το βυτιοφόρο και τους 31 νεκρούς",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/26-11/bef42700-egypt.jpg",
-      "text": "Αίγυπτος: Συνελήφθη ο οδηγός ΙΧ για το δυστύχημα με το βυτιοφόρο και τους 31 νεκρούς",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-26T15:25:25.900Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/aigyptos-synelifthi-o-odigos-ich-gia-to-dystychima-me-to-vytioforo-kai-toys-31-nekroys",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290864640156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290864640156174",
-          "at": "2026-11-26T15:25:46.111Z"
         }
       }
     }
