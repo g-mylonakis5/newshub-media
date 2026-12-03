@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261203075150-news-kypello-elladas-kyriarchos-kai-protos-olympiakos-3-0-ton-agnoristo-panathinaiko",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/athlitika/kypello-elladas-kyriarchos-kai-protos-olympiakos-3-0-ton-agnoristo-panathinaiko",
+      "title": "Κύπελλο Ελλάδας: Κυρίαρχος και πρώτος Ολυμπιακός, 3-0 τον αγνώριστο Παναθηναϊκό",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/olympiakos-panathinaikos-cup-2026.jpg",
+      "text": "Κύπελλο Ελλάδας: Κυρίαρχος και πρώτος Ολυμπιακός, 3-0 τον αγνώριστο Παναθηναϊκό",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-03T07:51:50.068Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/athlitika/kypello-elladas-kyriarchos-kai-protos-olympiakos-3-0-ton-agnoristo-panathinaiko"
+    },
+    {
       "id": "20261203074711-news-italia-skandalo-se-akadimia-kataggelies-gia-viasmoys-teletes-kai-sexoyaliki-ekmetalleysi-pente-syllipseis",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/kosmos/italia-skandalo-se-akadimia-kataggelies-gia-viasmoys-teletes-kai-sexoyaliki-ekmetalleysi-pente-syllipseis",
