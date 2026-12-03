@@ -1,39 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261203081959-news-gallia-o-makron-afise-anoichto-parathyro-epistrofis-stin-proedria-to-2032-den-apokleiei-triti-thiteia",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/gallia-o-makron-afise-anoichto-parathyro-epistrofis-stin-proedria-to-2032-den-apokleiei-triti-thiteia",
-      "title": "Γαλλία: Ο Μακρόν άφησε ανοιχτό παράθυρο επιστροφής στην προεδρία το 2032 -Δεν αποκλείει τρίτη θητεία",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/makron.jpg",
-      "text": "Γαλλία: Ο Μακρόν άφησε ανοιχτό παράθυρο επιστροφής στην προεδρία το 2032 -Δεν αποκλείει τρίτη θητεία",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-03T08:19:59.751Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/gallia-o-makron-afise-anoichto-parathyro-epistrofis-stin-proedria-to-2032-den-apokleiei-triti-thiteia"
-    },
-    {
-      "id": "20261203074711-news-italia-skandalo-se-akadimia-kataggelies-gia-viasmoys-teletes-kai-sexoyaliki-ekmetalleysi-pente-syllipseis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/italia-skandalo-se-akadimia-kataggelies-gia-viasmoys-teletes-kai-sexoyaliki-ekmetalleysi-pente-syllipseis",
-      "title": "Ιταλία: Σκάνδαλο σε ακαδημία, καταγγελίες για βιασμούς, τελετές και σεξουαλική εκμετάλλευση, πέντε συλλήψεις",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/italikisxolh2-xrm.jpg",
-      "text": "Ιταλία: Σκάνδαλο σε ακαδημία, καταγγελίες για βιασμούς, τελετές και σεξουαλική εκμετάλλευση, πέντε συλλήψεις",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-03T07:47:11.184Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/italia-skandalo-se-akadimia-kataggelies-gia-viasmoys-teletes-kai-sexoyaliki-ekmetalleysi-pente-syllipseis",
-      "note": "Η σελίδα του άρθρου δεν είναι ακόμα στον αέρα. Μένει στην ουρά και φεύγει μόλις χτιστεί."
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -48,6 +15,52 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261203081959-news-gallia-o-makron-afise-anoichto-parathyro-epistrofis-stin-proedria-to-2032-den-apokleiei-triti-thiteia",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/gallia-o-makron-afise-anoichto-parathyro-epistrofis-stin-proedria-to-2032-den-apokleiei-triti-thiteia",
+      "title": "Γαλλία: Ο Μακρόν άφησε ανοιχτό παράθυρο επιστροφής στην προεδρία το 2032 -Δεν αποκλείει τρίτη θητεία",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/makron.jpg",
+      "text": "Γαλλία: Ο Μακρόν άφησε ανοιχτό παράθυρο επιστροφής στην προεδρία το 2032 -Δεν αποκλείει τρίτη θητεία",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-03T08:19:59.751Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/gallia-o-makron-afise-anoichto-parathyro-epistrofis-stin-proedria-to-2032-den-apokleiei-triti-thiteia",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291720816156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291720816156174",
+          "at": "2026-12-03T08:20:18.773Z"
+        }
+      }
+    },
+    {
+      "id": "20261203074711-news-italia-skandalo-se-akadimia-kataggelies-gia-viasmoys-teletes-kai-sexoyaliki-ekmetalleysi-pente-syllipseis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/italia-skandalo-se-akadimia-kataggelies-gia-viasmoys-teletes-kai-sexoyaliki-ekmetalleysi-pente-syllipseis",
+      "title": "Ιταλία: Σκάνδαλο σε ακαδημία, καταγγελίες για βιασμούς, τελετές και σεξουαλική εκμετάλλευση, πέντε συλλήψεις",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/italikisxolh2-xrm.jpg",
+      "text": "Ιταλία: Σκάνδαλο σε ακαδημία, καταγγελίες για βιασμούς, τελετές και σεξουαλική εκμετάλλευση, πέντε συλλήψεις",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-03T07:47:11.184Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/italia-skandalo-se-akadimia-kataggelies-gia-viasmoys-teletes-kai-sexoyaliki-ekmetalleysi-pente-syllipseis",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291720828156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291720828156174",
+          "at": "2026-12-03T08:20:21.856Z"
+        }
+      }
     },
     {
       "id": "20261203075150-news-kypello-elladas-kyriarchos-kai-protos-olympiakos-3-0-ton-agnoristo-panathinaiko",
@@ -4573,29 +4586,6 @@
           "id": "202690759587075_122290882676156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290882676156174",
           "at": "2026-11-26T18:27:15.888Z"
-        }
-      }
-    },
-    {
-      "id": "20261126181413-news-i-fifa-epese-thyma-kyvernoepithesis-chaker-eklepsan-pano-apo-12gb-me-dedomena",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/i-fifa-epese-thyma-kyvernoepithesis-chaker-eklepsan-pano-apo-12gb-me-dedomena",
-      "title": "Η Fifa έπεσε θύμα κυβερνοεπίθεσης-Χάκερ έκλεψαν πάνω από 12gb με δεδομένα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/26-11/d8351bb1-ap19117420571122.jpg",
-      "text": "Η Fifa έπεσε θύμα κυβερνοεπίθεσης-Χάκερ έκλεψαν πάνω από 12gb με δεδομένα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-26T18:14:13.757Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/i-fifa-epese-thyma-kyvernoepithesis-chaker-eklepsan-pano-apo-12gb-me-dedomena",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290880900156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290880900156174",
-          "at": "2026-11-26T18:14:33.300Z"
         }
       }
     }
