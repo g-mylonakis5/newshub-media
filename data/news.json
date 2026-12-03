@@ -1,5 +1,17 @@
 [
   {
+    "id": "proeidopoiei-o-dimarchos-ierapetras-gia-toys-metanastes-i-katastasi-echei-xeperasei-kathe-orio-anochis",
+    "title": "Προειδοποιεί ο Δήμαρχος Ιεράπετρας για τους μετανάστες:«Η κατάσταση έχει ξεπεράσει κάθε όριο ανοχής»",
+    "url": "https://www.newshub.gr/el/kriti/proeidopoiei-o-dimarchos-ierapetras-gia-toys-metanastes-i-katastasi-echei-xeperasei-kathe-orio-anochis",
+    "date": "2026-12-03T05:00:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/metanastes-dome.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/3-12/metanastes-dome.jpg",
+    "summary": "Κραυγή γωνίας από το Δήμαρχο Ιεραπετρας Εμμανουήλ Φραγκούλης για την κατάσταση που επικρατεί στην πόλη της ανατολικής Κρήτης σε σχέση με τους παράτυπους μετα...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "kyriakos-mitsotakis-oi-ellines-tha-psifisoyn-kai-gia-ton-prothypoyrgo-poy-tha-igithei-tis-proedrias-tis-ee",
     "title": "Κυριάκος Μητσοτάκης: Οι Έλληνες θα ψηφίσουν και για τον πρωθυπουργό που θα ηγηθεί της προεδρίας της ΕΕ",
     "url": "https://www.newshub.gr/el/ellada/kyriakos-mitsotakis-oi-ellines-tha-psifisoyn-kai-gia-ton-prothypoyrgo-poy-tha-igithei-tis-proedrias-tis-ee",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/2-12/mitsotakis_amcham_new_mk.jpg",
     "summary": "Ένα ακόμη δίλημμα για την κάλπη του 2027 επανέφερε ο Κυριάκος Μητσοτάκης, συνδέοντας την εκλογική αναμέτρηση με την ελληνική προεδρία της ΕΕ και υπογραμμίζον...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "metanastes-vrethikan-oi-diakinites-ton-proigoymenon-karavanion-7",
@@ -81,7 +93,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/3-12/dikasterio-erakleiooo.jpg",
     "summary": "Με κακουργηματικές διώξεις βαρύνονται ο 28χρονος άνδρας κι ο ανήλικος συγγενής του που συνελήφθησαν χθες, καθώς φέρονται να εμπλέκονται σε υπόθεση τοκογλυφία...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "kallithea-na-sapisei-sti-fylaki-zita-o-gios-toy-62chronoy-an-itan-paiderastis-tha-akoympage-kai-emas-leei-i-kori-toy",
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/astynomiag.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/28-11/astynomiag.jpg",
     "summary": "Στη σύλληψη δέκα ατόμων, έξι ανδρών και τεσσάρων γυναικών, τα οποία φέρονται να παρείχαν υπηρεσίες φύλαξης χωρίς να διαθέτουν την προβλεπόμενη από τον νόμο ά...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "mia-xechoristi-christoygenniatiki-episkepsi-sto-1o-nipiagogeio-agias-marinas",
-    "title": "Μία ξεχωριστή Χριστουγεννιάτικη επίσκεψη στο 1ο Νηπιαγωγείο Αγίας Μαρίνας",
-    "url": "https://www.newshub.gr/el/kriti/mia-xechoristi-christoygenniatiki-episkepsi-sto-1o-nipiagogeio-agias-marinas",
-    "date": "2026-11-28T09:10:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/1o-demotiko-agias-marinas-1.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/28-11/1o-demotiko-agias-marinas-1.jpg",
-    "summary": "Μια ξεχωριστή συνάντηση γεμάτη χαμόγελα, αγάπη και χριστουγεννιάτικη ζεστασιά πραγματοποιήθηκε στο 1ο Νηπιαγωγείο Αγίας Μαρίνας, όπου μέλη του ΚΑΠΗ Γαζίου επ...",
     "author": null,
     "featured": false
   },
