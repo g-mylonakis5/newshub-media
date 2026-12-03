@@ -14,7 +14,8 @@
       "status": "pending",
       "at": "2026-12-03T07:47:11.184Z",
       "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/italia-skandalo-se-akadimia-kataggelies-gia-viasmoys-teletes-kai-sexoyaliki-ekmetalleysi-pente-syllipseis"
+      "link": "https://www.newshub.gr/el/kosmos/italia-skandalo-se-akadimia-kataggelies-gia-viasmoys-teletes-kai-sexoyaliki-ekmetalleysi-pente-syllipseis",
+      "note": "Η σελίδα του άρθρου δεν είναι ακόμα στον αέρα. Μένει στην ουρά και φεύγει μόλις χτιστεί."
     },
     {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -4579,29 +4580,6 @@
           "id": "202690759587075_122290864640156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290864640156174",
           "at": "2026-11-26T15:25:46.111Z"
-        }
-      }
-    },
-    {
-      "id": "20261126152355-news-94-mathites-toy-52oy-dimotikoy-scholeioy-irakleioy-sto-paraolympiako-panorama-toy-mellon-para-sports-center",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/94-mathites-toy-52oy-dimotikoy-scholeioy-irakleioy-sto-paraolympiako-panorama-toy-mellon-para-sports-center",
-      "title": "94 μαθητές του 52ου Δημοτικού Σχολείου Ηρακλείου στο Παραολυμπιακό Πανόραμα του ΜέλλΟΝ Para Sports Center",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/26-11/5-6.jpg",
-      "text": "94 μαθητές του 52ου Δημοτικού Σχολείου Ηρακλείου στο Παραολυμπιακό Πανόραμα του ΜέλλΟΝ Para Sports Center",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-26T15:23:55.500Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/94-mathites-toy-52oy-dimotikoy-scholeioy-irakleioy-sto-paraolympiako-panorama-toy-mellon-para-sports-center",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290864442156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290864442156174",
-          "at": "2026-11-26T15:24:20.006Z"
         }
       }
     }
