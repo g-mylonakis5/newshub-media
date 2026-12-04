@@ -1,5 +1,21 @@
 [
   {
+    "id": "pyrovoliko-i-pyrini-grothia-toy-ellinikoy-stratoy",
+    "title": "Πυροβολικό: Η πύρινη γροθιά του Ελληνικού Στρατού",
+    "url": "https://www.newshub.gr/el/ellada/pyrovoliko-i-pyrini-grothia-toy-ellinikoy-stratoy",
+    "date": "2026-12-04T05:00:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/volespetrota-8.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/3-12/volespetrota-8.jpg",
+    "summary": "Με ένα από τα μεγαλύτερα αποθέματα οπλικών συστημάτων στην Ευρώπη, σπουδαία ιστορία και παράδοση, σημαντική εμπειρία και την προοπτική ενσωμάτωσης νέων, προη...",
+    "author": {
+      "name": "Γιάννης Χαραλαμπίδης",
+      "url": "https://www.newshub.gr/el/giannis-charalampidis",
+      "photo": "https://static.newshub.gr/files/2020/arthrografoi/dedphnphgn.jpg"
+    },
+    "featured": false
+  },
+  {
     "id": "i-vasilissa-kamila-apeikonizetai-gia-proti-fora-se-vretaniko-nomisma-gia-ta-80a-genethlia-tis",
     "title": "Η βασίλισσα Καμίλα απεικονίζεται για πρώτη φορά σε βρετανικό νόμισμα, για τα 80ά γενέθλιά της",
     "url": "https://www.newshub.gr/el/kosmos/i-vasilissa-kamila-apeikonizetai-gia-proti-fora-se-vretaniko-nomisma-gia-ta-80a-genethlia-tis",
@@ -7216,18 +7232,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/2a87eda1d19f400590472fa5b2633d2d.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/29-11/2a87eda1d19f400590472fa5b2633d2d.jpg",
     "summary": "Ο ΟΠΕΚ+ αναμένεται να διατηρήσει αμετάβλητους τους στόχους παραγωγής πετρελαίου για το πρώτο τρίμηνο του 2027 κατά τη συνεδρίασή του την Κυριακή, σύμφωνα με ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "sta-voithitika-kleista-gipeda-sta-dyo-aorakia-metaferontai-logo-kairoy-oi-metanastes-apo-to-limani-toy-irakleioy",
-    "title": "Στα βοηθητικά κλειστά γήπεδα στα Δυο Αοράκια μεταφέρονται λόγω καιρού οι μετανάστες από το λιμάνι του Ηρακλείου",
-    "url": "https://www.newshub.gr/el/kriti/sta-voithitika-kleista-gipeda-sta-dyo-aorakia-metaferontai-logo-kairoy-oi-metanastes-apo-to-limani-toy-irakleioy",
-    "date": "2026-11-29T12:15:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/aorakia.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/29-11/aorakia.jpg",
-    "summary": "Ο Δήμος  Ηρακλείου, σε διαρκή επιφυλακή και συνεννόηση με την Περιφέρεια Κρήτης και το Λιμεναρχείο Ηρακλείου, προχώρησε στη διάθεση των βοηθητικών κλεισ...",
     "author": null,
     "featured": false
   },
