@@ -1,5 +1,17 @@
 [
   {
+    "id": "covid-exaplonetai-i-nea-parallagi-perijove-ta-symptomata",
+    "title": "Covid: Εξαπλώνεται η νέα παραλλαγή Perijove-Τα συμπτώματα",
+    "url": "https://www.newshub.gr/el/ygeia/covid-exaplonetai-i-nea-parallagi-perijove-ta-symptomata",
+    "date": "2026-12-04T17:30:00.000Z",
+    "category": "Υγεία",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/korvn.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/korvn.jpg",
+    "summary": "Οι λοιμώξεις του αναπνευστικού σαρώνουν τη Δύση. Η γρίπη έχει κάνει νωρίτερα εφέτος την εμφάνισή της και ο κορονοϊός προσβάλει ολοένα περισσότερους ανθρώπους...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "tsipras-epta-eyropaioi-prothypoyrgoi-paraitithikan-gia-ligotera-skandala",
     "title": "Τσίπρας: Επτά ευρωπαίοι πρωθυπουργοί παραιτήθηκαν για λιγότερα σκάνδαλα",
     "url": "https://www.newshub.gr/el/ellada/tsipras-epta-eyropaioi-prothypoyrgoi-paraitithikan-gia-ligotera-skandala",
@@ -7216,18 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/epidote.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/30-11/epidote.jpg",
     "summary": "Ξεκίνησε το πρωί της Δευτέρας η πίστωση της  προκαταβολής σε τσεκ και μαζί της προγράμματα που υπολογίζονται σε ένα ποσό περίπου 450 εκατ. με περίπου 50...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "neo-ektakto-deltio-apo-tin-emy-gia-tin-kakokairia-sto-kokkino-i-kriti",
-    "title": "Νέο έκτακτο δελτίο από την ΕΜΥ για την κακοκαιρία-Στο κόκκινο η Κρήτη",
-    "url": "https://www.newshub.gr/el/kriti/neo-ektakto-deltio-apo-tin-emy-gia-tin-kakokairia-sto-kokkino-i-kriti",
-    "date": "2026-11-30T10:30:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/21_020_20230328_tk_4554_sooc1680004370-1024x683.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/30-11/21_020_20230328_tk_4554_sooc1680004370-1024x683.jpg",
-    "summary": "Σε επικαιροποίηση του έκτακτου δελτίου επικίνδυνων καιρικών φαινομένων για την κακοκαιρία Argos προχώρησε η Εθνική Μετεωρολογική Υπηρεσία (ΕΜΥ), διατηρώντας ...",
     "author": null,
     "featured": false
   },
