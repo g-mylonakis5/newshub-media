@@ -1,5 +1,17 @@
 [
   {
+    "id": "me-ti-fotagogisi-toy-christoygenniatikoy-dendroy-anoigei-to-savvato-i-aylaia-ton-eortastikon-ekdiloseon",
+    "title": "Με τη φωταγώγηση του Χριστουγεννιάτικου Δένδρου ανοίγει, το Σάββατο, η αυλαία των εορταστικών εκδηλώσεων",
+    "url": "https://www.newshub.gr/el/kriti/me-ti-fotagogisi-toy-christoygenniatikoy-dendroy-anoigei-to-savvato-i-aylaia-ton-eortastikon-ekdiloseon",
+    "date": "2026-12-04T11:07:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/christmas20924rethymno7.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/christmas20924rethymno7.jpg",
+    "summary": "",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "preveza-syllipsi-gia-diakinisi-kokainis-kataschethikan-perissotera-apo-41-grammaria",
     "title": "Πρέβεζα: Σύλληψη για διακίνηση κοκαΐνης – Κατασχέθηκαν περισσότερα από 41 γραμμάρια",
     "url": "https://www.newshub.gr/el/ellada/preveza-syllipsi-gia-diakinisi-kokainis-kataschethikan-perissotera-apo-41-grammaria",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/xeiropedes.jpg",
     "summary": "Στη σύλληψη ενός ημεδαπού στην Πρέβεζα, με την κατηγορία της διακίνησης ναρκωτικών και της οπλοκατοχής, προχώρησαν αστυνομικοί της Ομάδας ΔΙ.ΑΣ. του Αστυνομι...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "se-ischy-apo-tis-10-dekemvrioy-to-eortastiko-orario-poies-kyriakes-tha-einai-anoichta-ta-katastimata",
@@ -7220,18 +7232,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/pleromes.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/29-11/pleromes.jpg",
     "summary": "Ο e-ΕΦΚΑ και η ΔΥΠΑ θα καταβάλουν συνολικά 102.950.000 ευρώ σε 120.390 δικαιούχους από τη Δευτέρα 30 Νοεμβρίου έως την Παρασκευή 4 Δεκεμβρίου 2026, σύμφωνα μ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "konstantinoypoli-chiliades-diadilotes-diamartyrithikan-gia-ftocheia-diafthora-kai-katastoli",
-    "title": "Κωνσταντινούπολη: Χιλιάδες διαδηλωτές διαμαρτυρήθηκαν για φτώχεια, διαφθορά και καταστολή",
-    "url": "https://www.newshub.gr/el/kosmos/konstantinoypoli-chiliades-diadilotes-diamartyrithikan-gia-ftocheia-diafthora-kai-katastoli",
-    "date": "2026-11-29T18:55:00.000Z",
-    "category": "Κόσμος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/birlesik-metal-is-1536x1152.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/29-11/birlesik-metal-is-1536x1152.jpg",
-    "summary": "Χιλιάδες άνθρωποι συγκεντρώθηκαν σήμερα στην Κωνσταντινούπολη, παρά τη βροχή, μετά από αίτημα πάνω από 100 οργανώσεων για να διαμαρτυρηθούν κατά της φτώχειας...",
     "author": null,
     "featured": false
   },
