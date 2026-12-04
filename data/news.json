@@ -1,5 +1,17 @@
 [
   {
+    "id": "sti-nea-alikarnasso-i-epomeni-synedriasi-toy-dimotikoy-symvoylioy-irakleioy-sto-epikentro-to-zitima-me-ta-klirotemachia",
+    "title": "Στη Νέα Αλικαρνασσό η επόμενη συνεδρίαση του Δημοτικού Συμβουλίου Ηρακλείου - Στο επίκεντρο το ζήτημα με τα κληροτεμάχια",
+    "url": "https://www.newshub.gr/el/kriti/sti-nea-alikarnasso-i-epomeni-synedriasi-toy-dimotikoy-symvoylioy-irakleioy-sto-epikentro-to-zitima-me-ta-klirotemachia",
+    "date": "2026-12-04T13:52:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/ds_30_11_2026.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/ds_30_11_2026.jpg",
+    "summary": "Στο Δημοτικό Κατάστημα της Νέας Αλικαρνασσού (πρώην Δημαρχείο) του Δήμου Ηρακλείου θα πραγματοποιηθεί με απόφαση του Δημάρχου Αλέξη Καλοκαιρινού, η επό...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "kyriakos-mitsotakis-apo-to-thriasio-gia-ti-symvasi-ton-700-ekat-eyro-apofasismenoi-na-xerizosoyme-tis-pathogeneies-toy-parelthontos",
     "title": "Κυριάκος Μητσοτάκης από το Θριάσιο για τη σύμβαση των 700 εκατ. ευρώ: Αποφασισμένοι να ξεριζώσουμε τις παθογένειες του παρελθόντος",
     "url": "https://www.newshub.gr/el/ellada/kyriakos-mitsotakis-apo-to-thriasio-gia-ti-symvasi-ton-700-ekat-eyro-apofasismenoi-na-xerizosoyme-tis-pathogeneies-toy-parelthontos",
@@ -93,7 +105,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/kryo.jpg",
     "summary": "Νέα ψυχρή εισβολή θα επηρεάσει τον καιρό της χώρας από το Σάββατο με τη θερμοκρασία να παρουσιάζει σημαντική σταδιακή πτώση η οποία θα γίνει περισσότερο αισθ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "irakleio-tin-deytera-oi-ypografes-gia-tin-kataskeyi-kentroy-koinotikis-frontidas-kai-anoiktis-prostasias-ilikiomenon-agias-aikaterinis",
@@ -7216,18 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/limeniko.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/30-11/limeniko.jpg",
     "summary": "Σε εξέλιξη βρίσκεται μεγάλη επιχείρηση απεγκλωβισμού μεταναστών από απόκρημνες ακτές της Γαύδου, με τους ισχυρούς ανέμους και τη βροχή να δυσχεραίνουν σημαντ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "kriti-nea-afixi-37-metanaston-konta-stin-arvi-exi-syllipseis-gia-diakinisi-se-gaydo-kai-notia-paralia",
-    "title": "Κρήτη: Νέα άφιξη 37 μεταναστών κοντά στην Άρβη – Έξι συλλήψεις για διακίνηση σε Γαύδο και νότια παράλια",
-    "url": "https://www.newshub.gr/el/kriti/kriti-nea-afixi-37-metanaston-konta-stin-arvi-exi-syllipseis-gia-diakinisi-se-gaydo-kai-notia-paralia",
-    "date": "2026-11-30T06:24:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/metanastes.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/30-11/metanastes.jpg",
-    "summary": "Νέο περιστατικό άφιξης μεταναστών καταγράφηκε στην Κρήτη, αυτή τη φορά στην Αρμενόπετρα, κοντά στην Άρβη, όπου εντοπίστηκαν 37 άτομα, εκ των οποίων επτά γυνα...",
     "author": null,
     "featured": false
   },
