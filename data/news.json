@@ -1,5 +1,17 @@
 [
   {
+    "id": "euroleague-na-dieyrynei-to-seri-toy-o-olympiakos",
+    "title": "Euroleague: Να διευρύνει το σερί του ο Ολυμπιακός",
+    "url": "https://www.newshub.gr/el/athlitika/euroleague-na-dieyrynei-to-seri-toy-o-olympiakos",
+    "date": "2026-12-04T10:25:00.000Z",
+    "category": "Αθλητικά",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/geebebrb.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/geebebrb.jpg",
+    "summary": "Ο Ολυμπιακός υποδέχεται απόψε (4/12, 21:15) τη Βιλερμπάν στη Sunel Arena, για τη 15η αγωνιστική της EuroLeague, με στόχο την πέμπτη διαδοχική νίκη του και τη...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "mia-syllipsi-gia-diakinisi-kokainis-stin-preveza-kataschethikan-perissotera-apo-41-grammaria",
     "title": "Μια σύλληψη για διακίνηση κοκαΐνης στην Πρέβεζα-Κατασχέθηκαν περισσότερα από 41 γραμμάρια",
     "url": "https://www.newshub.gr/el/ellada/mia-syllipsi-gia-diakinisi-kokainis-stin-preveza-kataschethikan-perissotera-apo-41-grammaria",
@@ -7220,18 +7232,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/kairos-thyellodeis.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/29-11/kairos-thyellodeis.jpg",
     "summary": "Για θυελλώδεις ανέμους που θα φτάσουν κατά τόπους ακόμη και τα 10 μποφόρ ενημερώνει η ΕΜΥ, με το Κεντρικό Λιμεναρχείο Ηρακλείου να εφιστά την προσοχή σε ιδιο...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "nees-toyrkikes-paraviaseis-sto-aigaio-apo-pente-uav",
-    "title": "Νέες τουρκικές παραβιάσεις στο Αιγαίο από πέντε Uav",
-    "url": "https://www.newshub.gr/el/geopolitiki/nees-toyrkikes-paraviaseis-sto-aigaio-apo-pente-uav",
-    "date": "2026-11-29T17:56:00.000Z",
-    "category": "Γεωπολιτική",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/tourkiko-ntrooun.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/29-11/tourkiko-ntrooun.jpg",
-    "summary": "Νέες τουρκικές παραβάσεις των Κανόνων Εναέριας Κυκλοφορίας (Κ.Ε.Κ.) στο FIR Αθηνών και παραβιάσεις του Εθνικού Εναέριου Χώρου (Ε.Ε.Χ.) καταγράφηκαν την Κυρια...",
     "author": null,
     "featured": false
   },
