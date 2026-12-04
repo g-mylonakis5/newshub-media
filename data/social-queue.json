@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261204175804-news-dimitris-kamoyzis-o-gnostos-kai-agnostos-ellinikos-mesopolemos-podcast",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/istoria-politismos/dimitris-kamoyzis-o-gnostos-kai-agnostos-ellinikos-mesopolemos-podcast",
+      "title": "Δημήτρης Καμούζης: Ο γνωστός και άγνωστος ελληνικός Μεσοπόλεμος (podcast)",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/kamoyzis.jpg",
+      "text": "Δημήτρης Καμούζης: Ο γνωστός και άγνωστος ελληνικός Μεσοπόλεμος (podcast)",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-04T17:58:04.781Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/istoria-politismos/dimitris-kamoyzis-o-gnostos-kai-agnostos-ellinikos-mesopolemos-podcast"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
