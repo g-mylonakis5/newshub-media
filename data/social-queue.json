@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261204053111-news-stin-agkyra-7-8-dekemvrioy-o-10os-gyros-synomilion-tis-thetikis-atzentas-metaxy-elladas-kai-toyrkias-i-anakoinosi-toy-ypex",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/stin-agkyra-7-8-dekemvrioy-o-10os-gyros-synomilion-tis-thetikis-atzentas-metaxy-elladas-kai-toyrkias-i-anakoinosi-toy-ypex",
-      "title": "Στην Άγκυρα 7-8 Δεκεμβρίου ο 10ος γύρος συνομιλιών της Θετικής Ατζέντας μεταξύ Ελλάδας και Τουρκίας - Η ανακοίνωση του ΥΠΕΞ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/ellada-tourkia-simaies1.jpg",
-      "text": "Στην Άγκυρα 7-8 Δεκεμβρίου ο 10ος γύρος συνομιλιών της Θετικής Ατζέντας μεταξύ Ελλάδας και Τουρκίας - Η ανακοίνωση του ΥΠΕΞ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-04T05:31:11.670Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/stin-agkyra-7-8-dekemvrioy-o-10os-gyros-synomilion-tis-thetikis-atzentas-metaxy-elladas-kai-toyrkias-i-anakoinosi-toy-ypex"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261204053111-news-stin-agkyra-7-8-dekemvrioy-o-10os-gyros-synomilion-tis-thetikis-atzentas-metaxy-elladas-kai-toyrkias-i-anakoinosi-toy-ypex",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/stin-agkyra-7-8-dekemvrioy-o-10os-gyros-synomilion-tis-thetikis-atzentas-metaxy-elladas-kai-toyrkias-i-anakoinosi-toy-ypex",
+      "title": "Στην Άγκυρα 7-8 Δεκεμβρίου ο 10ος γύρος συνομιλιών της Θετικής Ατζέντας μεταξύ Ελλάδας και Τουρκίας - Η ανακοίνωση του ΥΠΕΞ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/ellada-tourkia-simaies1.jpg",
+      "text": "Στην Άγκυρα 7-8 Δεκεμβρίου ο 10ος γύρος συνομιλιών της Θετικής Ατζέντας μεταξύ Ελλάδας και Τουρκίας - Η ανακοίνωση του ΥΠΕΞ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-04T05:31:11.670Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/stin-agkyra-7-8-dekemvrioy-o-10os-gyros-synomilion-tis-thetikis-atzentas-metaxy-elladas-kai-toyrkias-i-anakoinosi-toy-ypex",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291831450156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291831450156174",
+          "at": "2026-12-04T05:31:34.060Z"
+        }
+      }
     },
     {
       "id": "20261204051715-news-i-rosia-katigorei-tin-eyropi-oti-epidiokei-tin-paratasi-toy-polemoy-stin-oykrania",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122290914380156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290914380156174",
           "at": "2026-11-26T22:18:25.282Z"
-        }
-      }
-    },
-    {
-      "id": "20261126221601-news-olympiakos-milan-2-4-apo-ton-paradeiso-stin-kolasi-oi-erythroleykoi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/athlitika/olympiakos-milan-2-4-apo-ton-paradeiso-stin-kolasi-oi-erythroleykoi",
-      "title": "Ολυμπιακός – Μιλαν 2-4: Από τον παράδεισο στην… κόλαση οι “ερυθρόλευκοι”",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/26-11/5466884-1.jpg",
-      "text": "Ολυμπιακός – Μιλαν 2-4: Από τον παράδεισο στην… κόλαση οι “ερυθρόλευκοι”",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-26T22:16:01.226Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/athlitika/olympiakos-milan-2-4-apo-ton-paradeiso-stin-kolasi-oi-erythroleykoi",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290914164156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290914164156174",
-          "at": "2026-11-26T22:16:22.137Z"
         }
       }
     }
