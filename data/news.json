@@ -1,5 +1,17 @@
 [
   {
+    "id": "voyla-patoylidoy-o-voyleytis-prepei-na-pairnei-mistho-7-000-eyro-gia-na-mporei-na-kernaei",
+    "title": "Βούλα Πατουλίδου: Ο βουλευτής πρέπει να παίρνει μισθό 7.000 ευρώ για να μπορεί να κερνάει",
+    "url": "https://www.newshub.gr/el/ellada/voyla-patoylidoy-o-voyleytis-prepei-na-pairnei-mistho-7-000-eyro-gia-na-mporei-na-kernaei",
+    "date": "2026-12-04T14:40:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/pat.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/pat.jpg",
+    "summary": "Υπέρ της θεσμοθέτησης μισθού 7.000 ευρώ για τους βουλευτές τάχθηκε η Βούλα Πατουλίδου μιλώντας σε εκπομπή του Astra TV γιατί «μπορεί να βγει κάπου και ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "synantisi-tis-antiperifereiarchi-politismoy-me-tin-proedro-tis-ellinikis-ethnikis-epitropis-gia-tin-unesco",
     "title": "Συνάντηση της Αντιπεριφερειάρχη Πολιτισμού με την Πρόεδρο της Ελληνικής Εθνικής Επιτροπής για την Unesco",
     "url": "https://www.newshub.gr/el/kriti/synantisi-tis-antiperifereiarchi-politismoy-me-tin-proedro-tis-ellinikis-ethnikis-epitropis-gia-tin-unesco",
@@ -57,7 +69,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/ds_30_11_2026.jpg",
     "summary": "Στο Δημοτικό Κατάστημα της Νέας Αλικαρνασσού (πρώην Δημαρχείο) του Δήμου Ηρακλείου θα πραγματοποιηθεί με απόφαση του Δημάρχου Αλέξη Καλοκαιρινού, η επό...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "kyriakos-mitsotakis-apo-to-thriasio-gia-ti-symvasi-ton-700-ekat-eyro-apofasismenoi-na-xerizosoyme-tis-pathogeneies-toy-parelthontos",
@@ -7216,18 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/almperto-nounieth-pheich-ispania.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/30-11/almperto-nounieth-pheich-ispania.jpg",
     "summary": "Στις πρόωρες βουλευτικές εκλογές που διεξήχθησαν την Κυριακή (29.11.2026) στην Ισπανία, η παραδοσιακή δεξιά επικράτησε των σοσιαλιστών του Πέδρο Σάντσεθ. Tο ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "demena-ta-ploia-sta-limania-apagoreytiko-apoploy-apo-peiraia-rafina-kai-layrio-eos-10-mpofor-sto-aigaio",
-    "title": "Δεμένα τα πλοία στα λιμάνια: Απαγορευτικό απόπλου από Πειραιά, Ραφήνα και Λαύριο – Έως 10 μποφόρ στο Αιγαίο",
-    "url": "https://www.newshub.gr/el/ellada/demena-ta-ploia-sta-limania-apagoreytiko-apoploy-apo-peiraia-rafina-kai-layrio-eos-10-mpofor-sto-aigaio",
-    "date": "2026-11-30T07:10:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/ploio-kakokairia-ape.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/30-11/ploio-kakokairia-ape.jpg",
-    "summary": "Συνεχίζονται τα προβλήματα στις ακτοπλοϊκές συγκοινωνίες καθώς θυελλώδεις άνεμοι πνέουν σε πολλές θαλάσσιες περιοχές της χώρας, με αποτέλεσμα την αναστολή δρ...",
     "author": null,
     "featured": false
   },
