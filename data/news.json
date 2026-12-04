@@ -1,5 +1,17 @@
 [
   {
+    "id": "omada-gynaikon-moiron-kalesma-allileggyis-gia-toys-prosfyges-kai-metanastes",
+    "title": "Ομάδα Γυναικών Μοιρών: Κάλεσμα αλληλεγγύης για τους πρόσφυγες και μετανάστες",
+    "url": "https://www.newshub.gr/el/kriti/omada-gynaikon-moiron-kalesma-allileggyis-gia-toys-prosfyges-kai-metanastes",
+    "date": "2026-12-04T16:40:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/c4-12.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/c4-12.jpg",
+    "summary": "Η Ομάδα Γυναικών Μοιρών (μέλος ΟΓΕ) στηρίζει το κάλεσμα των σωματείων, των φορέων και των Ομάδων Γυναικών του Λασιθίου και συμμετέχει στην εκδήλωση...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "pasok-gia-kyvernoepitheseis-sto-dimosio-i-kyvernisi-na-logodotisei-gia-tin-asfaleia-ton-ypodomon",
     "title": "ΠΑΣΟΚ για κυβερνοεπιθέσεις στο Δημόσιο: Η κυβέρνηση να λογοδοτήσει για την ασφάλεια των υποδομών",
     "url": "https://www.newshub.gr/el/ellada/pasok-gia-kyvernoepitheseis-sto-dimosio-i-kyvernisi-na-logodotisei-gia-tin-asfaleia-ton-ypodomon",
@@ -45,7 +57,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/10.jpg",
     "summary": "Στην κυκλοφορία παραδόθηκε, σήμερα, παρουσία του Πρωθυπουργού Κυριάκου Μητσοτάκη η Παράκαμψη Χανίων, μήκους 8 χιλιομέτρων, από τον Ανισόπεδο Κόμβο Βαμβακόπου...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "ellada-senegali-0-1-itta-kai-apokleismos-gia-tin-ethniki-paidon-stoys-16-toy-moyntial-u17",
@@ -117,7 +129,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/da.jpg",
     "summary": "Εκατόν δεκατρία χρόνια ακριβώς από την ημέρα που λειτούργησε για πρώτη φορά, η Δημοτική Αγορά Χανίων παραδίδεται ξανά στην πόλη, με την ολοκλήρωση του έργου ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "oi-oykranoi-piran-piso-se-ena-dekamino-37-oikismoys-kai-875-t-chlm-se-treis-perifereies",
@@ -7216,18 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/elmepa.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/30-11/elmepa.jpg",
     "summary": "Το Ελληνικό Μεσογειακό Πανεπιστήμιο (ΕΛΜΕΠΑ) και η Μονάδα Ισότιμης Πρόσβασης διοργανώνουν την Τρίτη 1 Δεκεμβρίου 2026, στις 10:00, την εκδήλωση με ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "dimoskopisi-veritable-polls-kyvernisi-synergasias-an-den-yparxei-aytodynamia-zita-to-46-9-proti-i-nea-dimokratia-se-ektimisi-psifoy",
-    "title": "Δημοσκόπηση Veritable Polls: Κυβέρνηση συνεργασίας αν δεν υπάρξει αυτοδυναμία ζητά το 46,9% - Πρώτη η Νέα Δημοκρατία σε εκτίμηση ψήφου",
-    "url": "https://www.newshub.gr/el/politiki/dimoskopisi-veritable-polls-kyvernisi-synergasias-an-den-yparxei-aytodynamia-zita-to-46-9-proti-i-nea-dimokratia-se-ektimisi-psifoy",
-    "date": "2026-11-30T09:33:00.000Z",
-    "category": "Πολιτική",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/kalpe.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/30-11/kalpe.jpg",
-    "summary": "Πρώτη με ποσοστό 30,5% μετράει τη Νέα Δημοκρατία στην εκτίμηση ψήφου η πρώτη πανελλαδική δημοσκόπηση της Veritable Polls που δημοσιεύεται σήμερα, Δευτέρα, στ...",
     "author": null,
     "featured": false
   },
