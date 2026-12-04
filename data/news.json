@@ -1,5 +1,17 @@
 [
   {
+    "id": "agogi-kata-trapezon-gia-desmeyseis-akatascheton-logariasmon-etoimazei-i-enosi-ergazomenon-katanaloton-elladas",
+    "title": "Αγωγή κατά τραπεζών για δεσμεύσεις ακατάσχετων λογαριασμών ετοιμάζει η Ένωση Εργαζομένων Καταναλωτών Ελλάδας",
+    "url": "https://www.newshub.gr/el/oikonomia/agogi-kata-trapezon-gia-desmeyseis-akatascheton-logariasmon-etoimazei-i-enosi-ergazomenon-katanaloton-elladas",
+    "date": "2026-12-04T17:40:00.000Z",
+    "category": "Οικονομία",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/811dee6e377043c09c80ae329d4f9395.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/811dee6e377043c09c80ae329d4f9395.jpg",
+    "summary": "Αντιπροσωπευτική αγωγή κατά τραπεζών που δεσμεύουν ολόκληρα τα υπόλοιπα τραπεζικών λογαριασμών, ακόμη και όταν αυτοί έχουν δηλωθεί ως ακατάσχετοι, ανακοίνωσε...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "sygkrotithike-se-soma-to-neo-ds-toy-syllogoy-seismoplikton-i-elpida",
     "title": "Συγκροτήθηκε σε Σώμα το νέο ΔΣ του Συλλόγου Σεισμόπληκτων \"Η ΕΛΠΙΔΑ\"",
     "url": "https://www.newshub.gr/el/kriti/sygkrotithike-se-soma-to-neo-ds-toy-syllogoy-seismoplikton-i-elpida",
@@ -57,7 +69,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/balll.jpg",
     "summary": "Παρουσία του πρωθυπουργού Κυριάκου Μητσοτάκη και του υπουργού Νίκου Ταχιάου υπεγράφη στον Οργανισμό Ανάπτυξης Κρήτης η προγραμματική σύμβαση που αφορά στη στ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "irakleio-diethnis-synantisi-gia-ti-cheirotechnia-stin-eyropi-stin-ellada-stin-kriti",
@@ -261,7 +273,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/da.jpg",
     "summary": "Εκατόν δεκατρία χρόνια ακριβώς από την ημέρα που λειτούργησε για πρώτη φορά, η Δημοτική Αγορά Χανίων παραδίδεται ξανά στην πόλη, με την ολοκλήρωση του έργου ...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "oi-oykranoi-piran-piso-se-ena-dekamino-37-oikismoys-kai-875-t-chlm-se-treis-perifereies",
@@ -7216,18 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/vartholomaios_theofilos_maketa.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/30-11/vartholomaios_theofilos_maketa.jpg",
     "summary": "Στην Αθήνα μεταφέρεται σήμερα, το ενδιαφέρον γύρω από την ένταση, που εκδηλώθηκε στο Φανάρι μεταξύ του Οικουμενικού Πατριάρχη Βαρθολομαίου και του Πατριάρχη ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "ispania-paraitithike-apo-tin-igesia-ton-sosialiston-o-santseth-meta-tin-itta-stis-ekloges",
-    "title": "Ισπανία: Παραιτήθηκε από την ηγεσία των Σοσιαλιστών ο Σάντσεθ μετά την ήττα στις εκλογές",
-    "url": "https://www.newshub.gr/el/kosmos/ispania-paraitithike-apo-tin-igesia-ton-sosialiston-o-santseth-meta-tin-itta-stis-ekloges",
-    "date": "2026-11-30T10:42:00.000Z",
-    "category": "Κόσμος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/2026-11-30t102919z_2134308345_rc2ayoaddia7_rtrmadp_3_spain-election-psoe-scaled-1.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/30-11/2026-11-30t102919z_2134308345_rc2ayoaddia7_rtrmadp_3_spain-election-psoe-scaled-1.jpg",
-    "summary": "Ο Πέδρο Σάντσεθ ανακοίνωσε την παραίτησή του από την ηγεσία των Σοσιαλιστών στη συνεδρίαση του κόμματος τη Δευτέρα.\r\n\r\nΜια προσωρινή επιτροπή θα ηγηθεί του κ...",
     "author": null,
     "featured": false
   },
