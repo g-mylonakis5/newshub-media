@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261204215110-news-diereynontai-i-fysi-kai-i-ektasi-toy-peristatikoy-anaferei-to-ypoyrgeio-gia-tin-epithesi-epese-to-pothen-esches-den-yparchoyn-endeixeis-diarrois-eyaisthiton-dedomenon",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/diereynontai-i-fysi-kai-i-ektasi-toy-peristatikoy-anaferei-to-ypoyrgeio-gia-tin-epithesi-epese-to-pothen-esches-den-yparchoyn-endeixeis-diarrois-eyaisthiton-dedomenon",
+      "title": "«Διερευνώνται η φύση και η έκταση του περιστατικού», αναφέρει το υπουργείο για την επίθεση - Έπεσε το «Πόθεν Έσχες», δεν υπάρχουν ενδείξεις διαρροής ευαίσθητων δεδομένων",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/xaker1.jpg",
+      "text": "«Διερευνώνται η φύση και η έκταση του περιστατικού», αναφέρει το υπουργείο για την επίθεση - Έπεσε το «Πόθεν Έσχες», δεν υπάρχουν ενδείξεις διαρροής ευαίσθητων δεδομένων",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-04T21:51:10.424Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/diereynontai-i-fysi-kai-i-ektasi-toy-peristatikoy-anaferei-to-ypoyrgeio-gia-tin-epithesi-epese-to-pothen-esches-den-yparchoyn-endeixeis-diarrois-eyaisthiton-dedomenon"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
