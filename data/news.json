@@ -9,6 +9,18 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/news-logo-basket-1.jpg",
     "summary": "Με τρεις αγώνες σε επίπεδο Ανδρών, Παίδων και Εφήβων συνεχίζονται το Σαββατοκύριακο 5 και 6 Δεκεμβρίου οι αγωνιστικές υποχρεώσεις των τμημάτων μπάσκετ του Αγ...",
     "author": null,
+    "featured": false
+  },
+  {
+    "id": "diereynontai-i-fysi-kai-i-ektasi-toy-peristatikoy-anaferei-to-ypoyrgeio-gia-tin-epithesi-epese-to-pothen-esches-den-yparchoyn-endeixeis-diarrois-eyaisthiton-dedomenon",
+    "title": "«Διερευνώνται η φύση και η έκταση του περιστατικού», αναφέρει το υπουργείο για την επίθεση - Έπεσε το «Πόθεν Έσχες», δεν υπάρχουν ενδείξεις διαρροής ευαίσθητων δεδομένων",
+    "url": "https://www.newshub.gr/el/ellada/diereynontai-i-fysi-kai-i-ektasi-toy-peristatikoy-anaferei-to-ypoyrgeio-gia-tin-epithesi-epese-to-pothen-esches-den-yparchoyn-endeixeis-diarrois-eyaisthiton-dedomenon",
+    "date": "2026-12-04T12:19:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/xaker1.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/xaker1.jpg",
+    "summary": "Εκτός λειτουργίας βρίσκεται η ιστοσελίδα του Πόθεν Έσχες μετά την κυβερνοεπίθεση που δέχθηκαν τα πληροφοριακά συστήματα της Γενικής Γραμματείας Πληροφοριακών...",
+    "author": null,
     "featured": true
   },
   {
@@ -7220,18 +7232,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/screenshot-2026-11-29-143301.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/29-11/screenshot-2026-11-29-143301.jpg",
     "summary": "Ένα τεχνητά σχεδιασμένο «μοριακό συγκολλητικό» που συγκρατεί τα χρωμοσώματα ενωμένα στα ωάρια που γερνούν θα μπορούσε να βελτιώσει σημαντικά τις ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "klirosi-tzoker-29-11-2026-oi-tycheroi-arithmoi-tis-klirosis-gia-ta-2-3-ekat-eyro",
-    "title": "Κλήρωση Τζόκερ 29/11/2026: Οι τυχεροί αριθμοί της κλήρωσης για τα 2,3 εκατ. ευρώ",
-    "url": "https://www.newshub.gr/el/ellada/klirosi-tzoker-29-11-2026-oi-tycheroi-arithmoi-tis-klirosis-gia-ta-2-3-ekat-eyro",
-    "date": "2026-11-29T20:46:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/tzoker2.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/29-11/tzoker2.jpg",
-    "summary": "Πραγματοποιήθηκε το βράδυ της Κυριακής 29 Νοεμβρίου 2026, η κλήρωση του Τζόκερ που μοιράζει στην πρώτη κατηγορία τουλάχιστον 2.300.000 εκατ. ευρώ.\r\n\r\nΟι τυχε...",
     "author": null,
     "featured": false
   },
