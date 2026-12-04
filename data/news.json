@@ -1,5 +1,17 @@
 [
   {
+    "id": "treis-anametriseis-gia-ta-tmimata-toy-agioy-nikolaoy-europlan-ektos-edras-dokimasia-gia-to-andriko",
+    "title": "Τρεις αναμετρήσεις για τα τμήματα του Αγίου Νικολάου Europlan – Εκτός έδρας δοκιμασία για το ανδρικό",
+    "url": "https://www.newshub.gr/el/athlitika/treis-anametriseis-gia-ta-tmimata-toy-agioy-nikolaoy-europlan-ektos-edras-dokimasia-gia-to-andriko",
+    "date": "2026-12-04T12:20:00.000Z",
+    "category": "Αθλητικά",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/news-logo-basket-1.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/news-logo-basket-1.jpg",
+    "summary": "Με τρεις αγώνες σε επίπεδο Ανδρών, Παίδων και Εφήβων συνεχίζονται το Σαββατοκύριακο 5 και 6 Δεκεμβρίου οι αγωνιστικές υποχρεώσεις των τμημάτων μπάσκετ του Αγ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "i-gallia-epidiokei-tin-epivoli-kyroseon-apo-tin-ee-prokeimenoy-na-empodistei-i-rosia-na-promitheyetai-kaysima",
     "title": "Η Γαλλία επιδιώκει την επιβολή κυρώσεων από την ΕΕ προκειμένου «να εμποδιστεί η Ρωσία να προμηθεύεται» καύσιμα",
     "url": "https://www.newshub.gr/el/kosmos/i-gallia-epidiokei-tin-epivoli-kyroseon-apo-tin-ee-prokeimenoy-na-empodistei-i-rosia-na-promitheyetai-kaysima",
@@ -141,7 +153,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/pexels-tima-miroshnichenko-5380589.jpg",
     "summary": "Ύποπτη δραστηριότητα, που παραπέμπει σε κυβερνοεπίθεση, εντοπίστηκε σε υπηρεσίες της Γενικής Γραμματείας Πληροφοριακών Συστημάτων.\r\n\r\nΣύμφωνα με τις πρώτες π...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "preveza-syllipsi-gia-diakinisi-kokainis-kataschethikan-perissotera-apo-41-grammaria",
@@ -7220,18 +7232,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/tzoker2.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/29-11/tzoker2.jpg",
     "summary": "Πραγματοποιήθηκε το βράδυ της Κυριακής 29 Νοεμβρίου 2026, η κλήρωση του Τζόκερ που μοιράζει στην πρώτη κατηγορία τουλάχιστον 2.300.000 εκατ. ευρώ.\r\n\r\nΟι τυχε...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "i-spacex-schediazei-1-ekat-doryforoys-oi-fovoi-ton-astronomon-gia-ton-nychterino-oyrano",
-    "title": "Η Spacex σχεδιάζει 1 εκατ. δορυφόρους – Οι φόβοι των αστρονόμων για τον νυχτερινό ουρανό",
-    "url": "https://www.newshub.gr/el/tech-hub/i-spacex-schediazei-1-ekat-doryforoys-oi-fovoi-ton-astronomon-gia-ton-nychterino-oyrano",
-    "date": "2026-11-29T20:42:00.000Z",
-    "category": "Tech-Hub",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/screenshot-2026-11-29-180620.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/29-11/screenshot-2026-11-29-180620.jpg",
-    "summary": "Το Ευρωπαϊκό Νότιο Αστεροσκοπείο (ESO) εκφράζει έντονο προβληματισμό σχετικά με τις επιπτώσεις που θα έχει στην αστρονομική έρευνα και την εικόνα του νυχτερι...",
     "author": null,
     "featured": false
   },
