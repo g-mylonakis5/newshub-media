@@ -1,5 +1,17 @@
 [
   {
+    "id": "28-ekat-eyro-stoys-dimoys-gia-ta-scholeia-posa-chrimata-pairnei-i-kriti",
+    "title": "28 εκατ. ευρώ στους Δήμους για τα σχολεία – Πόσα χρήματα παίρνει η Κρήτη",
+    "url": "https://www.newshub.gr/el/kriti/28-ekat-eyro-stoys-dimoys-gia-ta-scholeia-posa-chrimata-pairnei-i-kriti",
+    "date": "2026-12-04T10:33:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/scholeio-aithousa-kale.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/scholeio-aithousa-kale.jpg",
+    "summary": "Σημαντική οικονομική ενίσχυση προς όλους τους Δήμους της χώρας αποφάσισε το Υπουργείο Εσωτερικών, προχωρώντας σε συμπληρωματική κατανομή συνολικού ύψους 28 ε...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "euroleague-na-dieyrynei-to-seri-toy-o-olympiakos",
     "title": "Euroleague: Να διευρύνει το σερί του ο Ολυμπιακός",
     "url": "https://www.newshub.gr/el/athlitika/euroleague-na-dieyrynei-to-seri-toy-o-olympiakos",
@@ -141,7 +153,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/scholeio-kale.jpg",
     "summary": "Η 30χρονη Ε.Π. διδάσκει για τέταρτη χρονιά ως αναπληρώτρια στην Παλαιόχωρα Χανίων. Κάθε Ιούνιο επιστρέφει στο Κιλκίς και κάθε Σεπτέμβριο γυρίζει στην Κρήτη. ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "epidoma-paidioy-a21-kleinei-prosorina-i-platforma-teleytaia-eykairia-gia-aitiseis",
@@ -7220,18 +7232,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/screenshot-2026-11-29-195231.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/29-11/screenshot-2026-11-29-195231.jpg",
     "summary": "Ο Παναθηναϊκός «απάντησε» μετά την προ τριών ημερών ήττα του στη Δανία, με ένα εμφατικό 4-0 επί του Ατρόμητου στο Περιστέρι στο πλαίσιο της 12ης ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "limenarcheio-irakleioy-thyellodeis-anemoi-eos-10-mpofor-prosochi-se-idioktites-skafon-kai-alieis",
-    "title": "Λιμεναρχείο Ηρακλείου: Θυελλώδεις άνεμοι έως 10 μποφόρ, προσοχή σε ιδιοκτήτες σκαφών και αλιείς",
-    "url": "https://www.newshub.gr/el/kriti/limenarcheio-irakleioy-thyellodeis-anemoi-eos-10-mpofor-prosochi-se-idioktites-skafon-kai-alieis",
-    "date": "2026-11-29T18:03:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/kairos-thyellodeis.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/29-11/kairos-thyellodeis.jpg",
-    "summary": "Για θυελλώδεις ανέμους που θα φτάσουν κατά τόπους ακόμη και τα 10 μποφόρ ενημερώνει η ΕΜΥ, με το Κεντρικό Λιμεναρχείο Ηρακλείου να εφιστά την προσοχή σε ιδιο...",
     "author": null,
     "featured": false
   },
