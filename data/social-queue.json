@@ -1,6 +1,38 @@
 {
   "posts": [
     {
+      "id": "20261204192337-news-voles-sto-kentro-tis-paraskeyis-148",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ta-en-oiko/voles-sto-kentro-tis-paraskeyis-148",
+      "title": "Βολές στο κέντρο.... της Παρασκευής!",
+      "image": "https://static.newshub.gr/765x435/img_8831.jpg",
+      "text": "Βολές στο κέντρο.... της Παρασκευής!",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-04T19:23:37.405Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ta-en-oiko/voles-sto-kentro-tis-paraskeyis-148"
+    },
+    {
+      "id": "20261204192303-news-tessera-chronia-eimai-edo-tessera-spitia-echo-allaxei-o-golgothas-mias-anaplirotrias-daskalas-stin-kriti",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/tessera-chronia-eimai-edo-tessera-spitia-echo-allaxei-o-golgothas-mias-anaplirotrias-daskalas-stin-kriti",
+      "title": "«Τέσσερα χρόνια είμαι εδώ, τέσσερα σπίτια έχω αλλάξει»-Ο \"Γολγοθάς\" μιας αναπληρώτριας δασκάλας στην Κρήτη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/scholeio-kale.jpg",
+      "text": "«Τέσσερα χρόνια είμαι εδώ, τέσσερα σπίτια έχω αλλάξει»-Ο \"Γολγοθάς\" μιας αναπληρώτριας δασκάλας στην Κρήτη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-04T19:23:03.756Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/tessera-chronia-eimai-edo-tessera-spitia-echo-allaxei-o-golgothas-mias-anaplirotrias-daskalas-stin-kriti"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -15,29 +47,6 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
-    },
-    {
-      "id": "20261204192303-news-tessera-chronia-eimai-edo-tessera-spitia-echo-allaxei-o-golgothas-mias-anaplirotrias-daskalas-stin-kriti",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/tessera-chronia-eimai-edo-tessera-spitia-echo-allaxei-o-golgothas-mias-anaplirotrias-daskalas-stin-kriti",
-      "title": "«Τέσσερα χρόνια είμαι εδώ, τέσσερα σπίτια έχω αλλάξει»-Ο \"Γολγοθάς\" μιας αναπληρώτριας δασκάλας στην Κρήτη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/scholeio-kale.jpg",
-      "text": "«Τέσσερα χρόνια είμαι εδώ, τέσσερα σπίτια έχω αλλάξει»-Ο \"Γολγοθάς\" μιας αναπληρώτριας δασκάλας στην Κρήτη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-04T19:23:03.756Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/tessera-chronia-eimai-edo-tessera-spitia-echo-allaxei-o-golgothas-mias-anaplirotrias-daskalas-stin-kriti",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291914232156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291914232156174",
-          "at": "2026-12-04T19:23:19.765Z"
-        }
-      }
     },
     {
       "id": "20261204183802-news-rosia-synagermos-se-pyriniko-ereynitiko-kentro-simeiothike-peristatiko-me-sovares-synepeies",
@@ -4586,6 +4595,29 @@
           "id": "202690759587075_122290961072156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290961072156174",
           "at": "2026-11-27T06:49:12.269Z"
+        }
+      }
+    },
+    {
+      "id": "20261127061057-news-kostas-karamanlis-apo-ti-thessaloniki-ischyri-ellada-choris-akmaia-paragogiki-kai-eyimeroysa-perifereia-den-mporei-na-yparxei",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/kostas-karamanlis-apo-ti-thessaloniki-ischyri-ellada-choris-akmaia-paragogiki-kai-eyimeroysa-perifereia-den-mporei-na-yparxei",
+      "title": "Κώστας Καραμανλής από τη Θεσσαλονίκη: Ισχυρή Ελλάδα χωρίς ακμαία, παραγωγική και ευημερούσα Περιφέρεια δεν μπορεί να υπάρξει",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/26-11/kostas-karamanlis-tehnopolis-thessalonikis-1024x681.jpg",
+      "text": "Κώστας Καραμανλής από τη Θεσσαλονίκη: Ισχυρή Ελλάδα χωρίς ακμαία, παραγωγική και ευημερούσα Περιφέρεια δεν μπορεί να υπάρξει",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-11-27T06:10:57.056Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ellada/kostas-karamanlis-apo-ti-thessaloniki-ischyri-ellada-choris-akmaia-paragogiki-kai-eyimeroysa-perifereia-den-mporei-na-yparxei",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122290957694156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122290957694156174",
+          "at": "2026-11-27T06:11:10.082Z"
         }
       }
     }
