@@ -1,5 +1,17 @@
 [
   {
+    "id": "tessera-chronia-eimai-edo-tessera-spitia-echo-allaxei-o-golgothas-mias-anaplirotrias-daskalas-stin-kriti",
+    "title": "«Τέσσερα χρόνια είμαι εδώ, τέσσερα σπίτια έχω αλλάξει»-Ο \"Γολγοθάς\" μιας αναπληρώτριας δασκάλας στην Κρήτη",
+    "url": "https://www.newshub.gr/el/kriti/tessera-chronia-eimai-edo-tessera-spitia-echo-allaxei-o-golgothas-mias-anaplirotrias-daskalas-stin-kriti",
+    "date": "2026-12-04T09:09:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/scholeio-kale.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/scholeio-kale.jpg",
+    "summary": "Η 30χρονη Ε.Π. διδάσκει για τέταρτη χρονιά ως αναπληρώτρια στην Παλαιόχωρα Χανίων. Κάθε Ιούνιο επιστρέφει στο Κιλκίς και κάθε Σεπτέμβριο γυρίζει στην Κρήτη. ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "epidoma-paidioy-a21-kleinei-prosorina-i-platforma-teleytaia-eykairia-gia-aitiseis",
     "title": "Επίδομα παιδιού Α21: Κλείνει προσωρινά η πλατφόρμα, τελευταία ευκαιρία για αιτήσεις",
     "url": "https://www.newshub.gr/el/oikonomia/epidoma-paidioy-a21-kleinei-prosorina-i-platforma-teleytaia-eykairia-gia-aitiseis",
@@ -201,7 +213,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/kyriakos-mitsotakis-larko.jpg",
     "summary": "Στην Κρήτη και συγκεκριμένα στα Χανιά θα βρεθεί σήμερα, Παρασκευή 4 Δεκεμβρίου, ο πρωθυπουργός Κυριάκος Μητσοτάκης.\r\n\r\nΣτο επίκεντρο της επίσκεψής του στο νο...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "epidoma-thermansis-ekpneei-simera-i-prothesmia-gia-tis-aitiseis-pote-plironontai-oi-dikaioychoi",
@@ -7220,18 +7232,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/psephiakoi-nomades.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/29-11/psephiakoi-nomades.jpg",
     "summary": "Στην τέταρτη θέση παγκοσμίως μεταξύ των πιο ελκυστικών προορισμών για ψηφιακούς νομάδες βρίσκεται η Ελλάδα, σύμφωνα με τον σχετικό δείκτη για το 2026.\r\n\r\nΣτη...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "kozani-sta-chionia-egklovistikan-20-ekdromeis-sto-katafygio-toy-mpoyrinoy",
-    "title": "Κοζάνη: Στα χιόνια εγκλωβίστηκαν 20 εκδρομείς στο καταφύγιο του Μπούρινου",
-    "url": "https://www.newshub.gr/el/ellada/kozani-sta-chionia-egklovistikan-20-ekdromeis-sto-katafygio-toy-mpoyrinoy",
-    "date": "2026-11-29T16:21:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/larisa-3-1-741x494.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/29-11/larisa-3-1-741x494.jpg",
-    "summary": "Επιχείρηση απεγκλωβισμού περίπου 20 εκδρομέων βρίσκεται σε εξέλιξη από την Πυροσβεστική στον Δήμο Βοΐου Κοζάνης, καθώς η έντονη χιονόπτωση, που ξεπέρασε τα 4...",
     "author": null,
     "featured": false
   },
