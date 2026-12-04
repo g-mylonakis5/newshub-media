@@ -1,5 +1,29 @@
 [
   {
+    "id": "demena-ta-ploia-stis-21-kai-22-dekemvrioy-logo-tis-48oris-panelladikis-apergias-tis-pno",
+    "title": "Δεμένα τα πλοία στις 21 και 22 Δεκεμβρίου λόγω της 48ωρης πανελλαδικής απεργίας της ΠΝΟ",
+    "url": "https://www.newshub.gr/el/ellada/demena-ta-ploia-stis-21-kai-22-dekemvrioy-logo-tis-48oris-panelladikis-apergias-tis-pno",
+    "date": "2026-12-04T13:15:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/ploio-apergia.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/ploio-apergia.jpg",
+    "summary": "Την κήρυξη 48ωρης προειδοποιητικής πανελλαδικής απεργίας σε όλες τις κατηγορίες πλοίων, στις 21 και 22 Δεκεμβρίου, με προοπτική κλιμάκωσης των κινητοποιήσεων...",
+    "author": null,
+    "featured": false
+  },
+  {
+    "id": "chania-stin-teliki-eytheia-gia-ti-leitoyrgia-toy-epicheirimatikoy-parkoy-anamenetai-na-filoxenisei-perissoteres-apo-150-epicheiriseis",
+    "title": "Χανιά: Στην τελική ευθεία για τη λειτουργία του Επιχειρηματικού Πάρκου– Αναμένεται να φιλοξενήσει περισσότερες από 150 επιχειρήσεις",
+    "url": "https://www.newshub.gr/el/kriti/chania-stin-teliki-eytheia-gia-ti-leitoyrgia-toy-epicheirimatikoy-parkoy-anamenetai-na-filoxenisei-perissoteres-apo-150-epicheiriseis",
+    "date": "2026-12-04T13:08:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/epixieirimatikoparkoxania.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/epixieirimatikoparkoxania.jpg",
+    "summary": "Ένα ιδιαίτερα σημαντικό έργο για την παραγωγική ανάπτυξη των Χανίων και ολόκληρης της Δυτικής Κρήτης, το Επιχειρηματικό Πάρκο Χανίων στη Μαλάξα, στη θέση Κοπ...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "o-dimos-rethymnis-timise-tis-axies-toy-ethelontismoy-tis-koinonikis-prosforas-kai-tis-ensynaisthisis",
     "title": "Ο Δήμος Ρεθύμνης τίμησε τις αξίες του εθελοντισμού, της κοινωνικής προσφοράς και της ενσυναίσθησης",
     "url": "https://www.newshub.gr/el/kriti/o-dimos-rethymnis-timise-tis-axies-toy-ethelontismoy-tis-koinonikis-prosforas-kai-tis-ensynaisthisis",
@@ -9,7 +33,31 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/ethelontismos-6.jpg",
     "summary": "Ανήμερα την εορτή της πολιούχου Ρεθύμνου Αγίας Βαρβάρας και παραμονή της Παγκόσμιας Ημέρας Εθελοντισμού -στο πλαίσιο μιας πρωτοβουλίας που καθίσταται πλέον θ...",
     "author": null,
+    "featured": false
+  },
+  {
+    "id": "kairos-erchetai-nea-psychri-eisvoli-me-chionoptoseis-kai-aisthiti-ptosi-tis-thermokrasias-pos-epireazetai-i-kriti-chartes",
+    "title": "Καιρός: Έρχεται νέα ψυχρή εισβολή με χιονοπτώσεις και αισθητή πτώση της θερμοκρασίας – Πως επηρεάζεται η Κρήτη (χάρτες)",
+    "url": "https://www.newshub.gr/el/kriti/kairos-erchetai-nea-psychri-eisvoli-me-chionoptoseis-kai-aisthiti-ptosi-tis-thermokrasias-pos-epireazetai-i-kriti-chartes",
+    "date": "2026-12-04T13:04:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/kryo.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/kryo.jpg",
+    "summary": "Νέα ψυχρή εισβολή θα επηρεάσει τον καιρό της χώρας από το Σάββατο με τη θερμοκρασία να παρουσιάζει σημαντική σταδιακή πτώση η οποία θα γίνει περισσότερο αισθ...",
+    "author": null,
     "featured": true
+  },
+  {
+    "id": "irakleio-tin-deytera-oi-ypografes-gia-tin-kataskeyi-kentroy-koinotikis-frontidas-kai-anoiktis-prostasias-ilikiomenon-agias-aikaterinis",
+    "title": "Ηράκλειο: Την Δευτέρα οι υπογραφές για την κατασκευή Κέντρου Κοινοτικής Φροντίδας και Ανοικτής Προστασίας Ηλικιωμένων Αγίας Αικατερίνης",
+    "url": "https://www.newshub.gr/el/kriti/irakleio-tin-deytera-oi-ypografes-gia-tin-kataskeyi-kentroy-koinotikis-frontidas-kai-anoiktis-prostasias-ilikiomenon-agias-aikaterinis",
+    "date": "2026-12-04T13:01:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/hlikiomenoi.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/hlikiomenoi.jpg",
+    "summary": "Την απόφαση ένταξης της πράξης «Κατασκευή Κέντρου Κοινοτικής Φροντίδας και Ανοικτής Προστασίας Ηλικιωμένων (ΚΕ.ΚΟΙ.Φ.Α.Π.Η.) Αγίας Αικατερίνης Δήμου Ηρ...",
+    "author": null,
+    "featured": false
   },
   {
     "id": "anavalletai-i-syzitisi-tis-prosfygis-toy-dimoy-irakleioy-sto-symvoylio-tis-epikrateias-gia-ton-voak",
@@ -7184,30 +7232,6 @@
     "featured": false
   },
   {
-    "id": "oi-ayxiseis-se-misthoys-kai-syntaxeis-to-2027",
-    "title": "Οι αυξήσεις σε μισθούς και συντάξεις το 2027",
-    "url": "https://www.newshub.gr/el/oikonomia/oi-ayxiseis-se-misthoys-kai-syntaxeis-to-2027",
-    "date": "2026-11-30T05:34:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/euro-epidoma.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/30-11/euro-epidoma.jpg",
-    "summary": "Με τον πληθωρισμό του 2027 να υπολογίζεται από την κυβέρνηση στο 2,8%, το ερώτημα για τα νοικοκυριά είναι αν οι αυξήσεις που δρομολογούνται αρκούν για να μη ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "epikindyna-kairika-fainomena-stin-kriti-se-epifylaki-i-politiki-prostasia-ichise-chthes-to-112-sto-rethymno",
-    "title": "Επικίνδυνα καιρικά φαινόμενα στην Κρήτη - Σε επιφυλακή η Πολιτική Προστασία - Ήχησε χθες το 112 στο Ρεθυμνο",
-    "url": "https://www.newshub.gr/el/kriti/epikindyna-kairika-fainomena-stin-kriti-se-epifylaki-i-politiki-prostasia-ichise-chthes-to-112-sto-rethymno",
-    "date": "2026-11-30T05:27:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/broche-meto.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/30-11/broche-meto.jpg",
-    "summary": "Η Πολιτική Προστασία Περιφέρειας Κρήτης ενημερώνει ότι όλες οι Υπηρεσίες του Μηχανισμού Πολιτικής Προστασίας έχουν τεθεί σε κατάσταση επιφυλακής, σύμφωνα με ...",
-    "author": null,
-    "featured": false
-  },
-  {
     "id": "to-anthropino-dynamiko-os-pollaplasiastis-ethnikis-ischyos",
     "title": "«Το ανθρώπινο δυναμικό ως πολλαπλασιαστής εθνικής ισχύος»",
     "url": "https://www.newshub.gr/el/apopseis/to-anthropino-dynamiko-os-pollaplasiastis-ethnikis-ischyos",
@@ -7221,18 +7245,6 @@
       "url": "https://www.newshub.gr/el/eytychios-damilakis",
       "photo": "https://static.newshub.gr/files/2020/arthrografoi/cv-picture.jpg"
     },
-    "featured": false
-  },
-  {
-    "id": "faidon-karaiosifidis-opla-kai-technologies-tis-naytikis-kyriarchias-to-naytiko-apo-tis-fdi-sta-drones-podcast",
-    "title": "Φαίδων Καραϊωσηφίδης: Όπλα και τεχνολογίες της ναυτικής κυριαρχίας - Το Ναυτικό από τις Fdi στα Drones! (podcast)",
-    "url": "https://www.newshub.gr/el/geopolitiki/faidon-karaiosifidis-opla-kai-technologies-tis-naytikis-kyriarchias-to-naytiko-apo-tis-fdi-sta-drones-podcast",
-    "date": "2026-11-30T05:15:00.000Z",
-    "category": "Γεωπολιτική",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/analyseis.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/30-11/analyseis.jpg",
-    "summary": "Ο Φαίδων Καραϊωσηφίδης, αεροναυπηγός και εκδότης-διευθυντής του περιοδικού \"Πτήση & Διάστημα\" και του flight.com.gr μίλησε με το...",
-    "author": null,
     "featured": false
   },
   {
