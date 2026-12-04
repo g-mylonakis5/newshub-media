@@ -1,5 +1,17 @@
 [
   {
+    "id": "i-nosos-x-chtypa-tin-porta-tis-eyropis",
+    "title": "Η «Νόσος X» χτυπά την πόρτα της Ευρώπης",
+    "url": "https://www.newshub.gr/el/ygeia/i-nosos-x-chtypa-tin-porta-tis-eyropis",
+    "date": "2026-12-04T15:00:00.000Z",
+    "category": "Υγεία",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/koronoios-rosia-embolio.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/koronoios-rosia-embolio.jpg",
+    "summary": "Κόβιντ, νοροϊός, ιός του Δυτικού Νείλου. Πολλοί ιοί φιγουράρουν στη ζωή μας τα τελευταία χρόνια και τώρα οι ειδικοί προειδοποιούν ότι η Ευρώπη παραμένει ανεπ...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "strofi-ton-katanaloton-sta-mple-timologia-reymatos-oi-taseis-sti-lianiki-reymatos-gia-to-2027",
     "title": "Στροφή των καταναλωτών στα μπλε τιμολόγια ρεύματος: Οι τάσεις στη λιανική ρεύματος για το 2027",
     "url": "https://www.newshub.gr/el/oikonomia/strofi-ton-katanaloton-sta-mple-timologia-reymatos-oi-taseis-sti-lianiki-reymatos-gia-to-2027",
@@ -8,6 +20,18 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/reuma-revma-reyma-rebma-shutterstock.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/reuma-revma-reyma-rebma-shutterstock.jpg",
     "summary": "Την τάση τα «πράσινα» να χάνουν και τα «μπλε» να κερδίζουν στις προτιμήσεις των καταναλωτών αναμένεται να αποτυπώσουν και να επιβεβαι...",
+    "author": null,
+    "featured": false
+  },
+  {
+    "id": "stin-parakampsi-ton-chanion-o-kyriakos-mitsotakis-o-voak-pairnei-sarka-kai-osta",
+    "title": "Στην παράκαμψη των Χανίων ο Κυριάκος Μητσοτάκης-\"Ο ΒΟΑΚ παίρνει σάρκα και οστά\"",
+    "url": "https://www.newshub.gr/el/kriti/stin-parakampsi-ton-chanion-o-kyriakos-mitsotakis-o-voak-pairnei-sarka-kai-osta",
+    "date": "2026-12-04T14:50:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/paraka.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/paraka.jpg",
+    "summary": "Στο ΒΟΑΚ και συγκεκριμένα στην παράκαμψη των Χανίων που δίνεται αύριο σε κυκλοφορία βρέθηκε το απόγευμα ο Πρωθυπουργός Κυριάκος Μητσοτάκης συνοδευόμενος από ...",
     "author": null,
     "featured": false
   },
@@ -7204,30 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/apodeixeis-eikonikes-kykloma-apates.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/30-11/apodeixeis-eikonikes-kykloma-apates.jpg",
     "summary": "Τρεις από τους συνολικά 16 κατηγορουμένους στην υπόθεση του κυκλώματος με τις εικονικές αποδείξεις διαμονής ενστόλων, μέσω των οποίων φέρεται να προκλήθηκε ζ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "nea-alikarnassos-choris-proigoymeni-enimerosi-i-dimotiki-koinotita-gia-ti-filoxenia-metanaston-sta-dyo-aorakia",
-    "title": "Νέα Αλικαρνασσός: Χωρίς προηγούμενη ενημέρωση η Δημοτική Κοινότητα για τη φιλοξενία μεταναστών στα Δύο Αοράκια",
-    "url": "https://www.newshub.gr/el/kriti/nea-alikarnassos-choris-proigoymeni-enimerosi-i-dimotiki-koinotita-gia-ti-filoxenia-metanaston-sta-dyo-aorakia",
-    "date": "2026-11-30T07:55:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/dyo-aorakia-metanastes.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/30-11/dyo-aorakia-metanastes.jpg",
-    "summary": "Την απουσία προηγούμενης ενημέρωσης για την απόφαση προσωρινής φιλοξενίας μεταναστών στο Κλειστό Γυμναστήριο στα Δύο Αοράκια επισημαίνει ο πρόεδρος της Δημοτ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "kairos-chionia-se-polles-perioches-tis-voreias-elladas-6-sto-seli-imathias",
-    "title": "Καιρός: Χιόνια σε πολλές περιοχές της βόρειας Ελλάδας, -6 στο Σέλι Ημαθίας",
-    "url": "https://www.newshub.gr/el/ellada/kairos-chionia-se-polles-perioches-tis-voreias-elladas-6-sto-seli-imathias",
-    "date": "2026-11-30T07:43:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/chionia2.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/30-11/chionia2.jpg",
-    "summary": "Με τον υδράργυρο να πέφτει κάτω από το μηδέν και το κρύο να είναι τσουχτερό ξύπνησαν, την τελευταία μέρα του φθινοπώρου, αρκετές περιοχές στη Βόρεια Ελλάδα. ...",
     "author": null,
     "featured": false
   },
