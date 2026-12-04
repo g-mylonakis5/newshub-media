@@ -1,5 +1,17 @@
 [
   {
+    "id": "ypografike-paroysia-mitsotaki-tachiaoy-i-symvasi-steganopoiisis-toy-fragmatos-valsamioti-poy-echane-nero",
+    "title": "Υπογράφηκε παρουσία Μητσοτάκη, Ταχιάου η σύμβαση στεγανοποίησης του φράγματος Βαλσαμιώτη που \"έχανε\" νερό",
+    "url": "https://www.newshub.gr/el/kriti/ypografike-paroysia-mitsotaki-tachiaoy-i-symvasi-steganopoiisis-toy-fragmatos-valsamioti-poy-echane-nero",
+    "date": "2026-12-04T17:15:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/balll.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/balll.jpg",
+    "summary": "Παρουσία του πρωθυπουργού Κυριάκου Μητσοτάκη και του υπουργού Νίκου Ταχιάου υπεγράφη στον Οργανισμό Ανάπτυξης Κρήτης η προγραμματική σύμβαση που αφορά στη στ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "irakleio-diethnis-synantisi-gia-ti-cheirotechnia-stin-eyropi-stin-ellada-stin-kriti",
     "title": "Ηράκλειο: Διεθνής συνάντηση για τη χειροτεχνία στην Ευρώπη, στην Ελλάδα, στην Κρήτη",
     "url": "https://www.newshub.gr/el/oikonomia/irakleio-diethnis-synantisi-gia-ti-cheirotechnia-stin-eyropi-stin-ellada-stin-kriti",
@@ -129,7 +141,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/10.jpg",
     "summary": "Στην κυκλοφορία παραδόθηκε, σήμερα, παρουσία του Πρωθυπουργού Κυριάκου Μητσοτάκη η Παράκαμψη Χανίων, μήκους 8 χιλιομέτρων, από τον Ανισόπεδο Κόμβο Βαμβακόπου...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "ellada-senegali-0-1-itta-kai-apokleismos-gia-tin-ethniki-paidon-stoys-16-toy-moyntial-u17",
@@ -7216,18 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/tritobathmia_5.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/30-11/tritobathmia_5.jpg",
     "summary": "Μια νέα εποχή για τη χρήση των υδάτινων πόρων και την αγροτική παραγωγή που τοποθετεί τον Δήμο Ηρακλείου στην πανευρωπαϊκή πρωτοπορία της περιβαλλο...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "kaysima-epesan-oi-times-sto-litro-se-venzini-petrelaio-anamenetai-i-apofasi-gia-synechisi-ton-epidotiseon",
-    "title": "Καύσιμα: Έπεσαν οι τιμές στο λίτρο σε βενζίνη, πετρέλαιο – Αναμένεται η απόφαση για συνέχιση των επιδοτήσεων",
-    "url": "https://www.newshub.gr/el/oikonomia/kaysima-epesan-oi-times-sto-litro-se-venzini-petrelaio-anamenetai-i-apofasi-gia-synechisi-ton-epidotiseon",
-    "date": "2026-11-30T10:05:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/kausimma.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/30-11/kausimma.jpg",
-    "summary": "Πτώση έως και 8 λεπτά το λίτρο καταγράφουν οι μέσες πανελλαδικές τιμές της βενζίνης και του πετρελαίου κίνησης, ενώ μειωμένη εμφανίζεται και η τιμή του πετρε...",
     "author": null,
     "featured": false
   },
