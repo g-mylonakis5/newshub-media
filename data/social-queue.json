@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261204133746-news-noemvrios-2026-gia-proti-fora-i-pagkosmia-thermokrasia-xeperase-toys-2-c-se-enan-mina",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/noemvrios-2026-gia-proti-fora-i-pagkosmia-thermokrasia-xeperase-toys-2-c-se-enan-mina",
-      "title": "Νοέμβριος 2026: Για πρώτη φορά η παγκόσμια θερμοκρασία ξεπέρασε τους +2 °c σε έναν μήνα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/rrrrrrrrrr.jpg",
-      "text": "Νοέμβριος 2026: Για πρώτη φορά η παγκόσμια θερμοκρασία ξεπέρασε τους +2 °c σε έναν μήνα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-04T13:37:46.860Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/noemvrios-2026-gia-proti-fora-i-pagkosmia-thermokrasia-xeperase-toys-2-c-se-enan-mina"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261204133746-news-noemvrios-2026-gia-proti-fora-i-pagkosmia-thermokrasia-xeperase-toys-2-c-se-enan-mina",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/noemvrios-2026-gia-proti-fora-i-pagkosmia-thermokrasia-xeperase-toys-2-c-se-enan-mina",
+      "title": "Νοέμβριος 2026: Για πρώτη φορά η παγκόσμια θερμοκρασία ξεπέρασε τους +2 °c σε έναν μήνα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/rrrrrrrrrr.jpg",
+      "text": "Νοέμβριος 2026: Για πρώτη φορά η παγκόσμια θερμοκρασία ξεπέρασε τους +2 °c σε έναν μήνα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-04T13:37:46.860Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/noemvrios-2026-gia-proti-fora-i-pagkosmia-thermokrasia-xeperase-toys-2-c-se-enan-mina",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291877296156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291877296156174",
+          "at": "2026-12-04T13:38:06.052Z"
+        }
+      }
     },
     {
       "id": "20261204132810-news-techniti-noimosyni-pos-allazei-ton-pagkosmio-charti-tis-ergasias-ti-apokalyptei-i-nea-ekthesi-toy-pagkosmioy-oikonomikoy-foroym",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122290916288156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290916288156174",
           "at": "2026-11-26T22:33:50.894Z"
-        }
-      }
-    },
-    {
-      "id": "20261126222555-news-ee-adiexodo-stis-vryxelles-gia-ton-proypologismo-o-notos-epimenei-na-mi-ginoyn-perikopes-o-merts-apeilei-me-veto",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/ee-adiexodo-stis-vryxelles-gia-ton-proypologismo-o-notos-epimenei-na-mi-ginoyn-perikopes-o-merts-apeilei-me-veto",
-      "title": "ΕΕ: Αδιέξοδο στις Βρυξέλλες για τον προϋπολογισμό -Ο Νότος επιμένει να μη γίνουν περικοπές, ο Μερτς απειλεί με βέτο",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/26-11/merts-oyrsoyla.jpg",
-      "text": "ΕΕ: Αδιέξοδο στις Βρυξέλλες για τον προϋπολογισμό -Ο Νότος επιμένει να μη γίνουν περικοπές, ο Μερτς απειλεί με βέτο",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-26T22:25:55.211Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/ee-adiexodo-stis-vryxelles-gia-ton-proypologismo-o-notos-epimenei-na-mi-ginoyn-perikopes-o-merts-apeilei-me-veto",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290915304156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290915304156174",
-          "at": "2026-11-26T22:26:10.515Z"
         }
       }
     }
