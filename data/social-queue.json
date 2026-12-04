@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261204214515-news-giorgos-karampelias-ellines-polites-sta-gkoylagk-einai-ena-vivlio-grothia-sto-stomachi-podcast",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/istoria-politismos/giorgos-karampelias-ellines-polites-sta-gkoylagk-einai-ena-vivlio-grothia-sto-stomachi-podcast",
-      "title": "Γιώργος Καραμπελιάς: “Έλληνες Πολίτες στα Γκουλάγκ”, είναι ένα βιβλίο «γροθιά στο στομάχι»! (podcast)",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/karampel.jpg",
-      "text": "Γιώργος Καραμπελιάς: “Έλληνες Πολίτες στα Γκουλάγκ”, είναι ένα βιβλίο «γροθιά στο στομάχι»! (podcast)",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-04T21:45:15.471Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/istoria-politismos/giorgos-karampelias-ellines-polites-sta-gkoylagk-einai-ena-vivlio-grothia-sto-stomachi-podcast"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261204214515-news-giorgos-karampelias-ellines-polites-sta-gkoylagk-einai-ena-vivlio-grothia-sto-stomachi-podcast",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/istoria-politismos/giorgos-karampelias-ellines-polites-sta-gkoylagk-einai-ena-vivlio-grothia-sto-stomachi-podcast",
+      "title": "Γιώργος Καραμπελιάς: “Έλληνες Πολίτες στα Γκουλάγκ”, είναι ένα βιβλίο «γροθιά στο στομάχι»! (podcast)",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/karampel.jpg",
+      "text": "Γιώργος Καραμπελιάς: “Έλληνες Πολίτες στα Γκουλάγκ”, είναι ένα βιβλίο «γροθιά στο στομάχι»! (podcast)",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-04T21:45:15.471Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/istoria-politismos/giorgos-karampelias-ellines-polites-sta-gkoylagk-einai-ena-vivlio-grothia-sto-stomachi-podcast",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291931050156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291931050156174",
+          "at": "2026-12-04T21:45:33.334Z"
+        }
+      }
     },
     {
       "id": "20261204192337-news-voles-sto-kentro-tis-paraskeyis-148",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122290961864156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290961864156174",
           "at": "2026-11-27T06:59:44.586Z"
-        }
-      }
-    },
-    {
-      "id": "20261127064854-news-ektakti-synodos-koryfis-choris-symfonia-gia-ton-neo-polyeti-proypologismo-poies-oi-diafonies-kai-poia-i-elliniki-kokkini-grammi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/ektakti-synodos-koryfis-choris-symfonia-gia-ton-neo-polyeti-proypologismo-poies-oi-diafonies-kai-poia-i-elliniki-kokkini-grammi",
-      "title": "Έκτακτη Σύνοδος Κορυφής : Χωρίς συμφωνία για τον νέο πολυετή προϋπολογισμό – Ποιες οι διαφωνίες και ποια η ελληνική κόκκινη γραμμή",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/27-11/syndos-koryphes.jpg",
-      "text": "Έκτακτη Σύνοδος Κορυφής : Χωρίς συμφωνία για τον νέο πολυετή προϋπολογισμό – Ποιες οι διαφωνίες και ποια η ελληνική κόκκινη γραμμή",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-27T06:48:54.731Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/ektakti-synodos-koryfis-choris-symfonia-gia-ton-neo-polyeti-proypologismo-poies-oi-diafonies-kai-poia-i-elliniki-kokkini-grammi",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290961060156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290961060156174",
-          "at": "2026-11-27T06:49:09.335Z"
         }
       }
     }
