@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261204051715-news-i-rosia-katigorei-tin-eyropi-oti-epidiokei-tin-paratasi-toy-polemoy-stin-oykrania",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/i-rosia-katigorei-tin-eyropi-oti-epidiokei-tin-paratasi-toy-polemoy-stin-oykrania",
-      "title": "Η Ρωσία κατηγορεί την Ευρώπη ότι επιδιώκει την παράταση του πολέμου στην Ουκρανία",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/oukrania-kievo-epithesi.jpg",
-      "text": "Η Ρωσία κατηγορεί την Ευρώπη ότι επιδιώκει την παράταση του πολέμου στην Ουκρανία",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-04T05:17:15.207Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/i-rosia-katigorei-tin-eyropi-oti-epidiokei-tin-paratasi-toy-polemoy-stin-oykrania"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261204051715-news-i-rosia-katigorei-tin-eyropi-oti-epidiokei-tin-paratasi-toy-polemoy-stin-oykrania",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/i-rosia-katigorei-tin-eyropi-oti-epidiokei-tin-paratasi-toy-polemoy-stin-oykrania",
+      "title": "Η Ρωσία κατηγορεί την Ευρώπη ότι επιδιώκει την παράταση του πολέμου στην Ουκρανία",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/oukrania-kievo-epithesi.jpg",
+      "text": "Η Ρωσία κατηγορεί την Ευρώπη ότι επιδιώκει την παράταση του πολέμου στην Ουκρανία",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-04T05:17:15.207Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/i-rosia-katigorei-tin-eyropi-oti-epidiokei-tin-paratasi-toy-polemoy-stin-oykrania",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291830532156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291830532156174",
+          "at": "2026-12-04T05:17:34.916Z"
+        }
+      }
     },
     {
       "id": "20261204051532-news-aade-ayximenes-kata-15-ekat-eyro-sta-idia-afm-oi-enischyseis-pros-toys-agrotes-perissotera-chrimata-stoys-ktinotrofoys-kerdismeni-kai-i-kriti",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122290914164156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290914164156174",
           "at": "2026-11-26T22:16:22.137Z"
-        }
-      }
-    },
-    {
-      "id": "20261126221454-news-plaka-i-oikia-kokovikoy-anakirychthike-thisayros-toy-eyropaikoy-kinimatografoy-paroysia-toy-antonaki",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/istoria-politismos/plaka-i-oikia-kokovikoy-anakirychthike-thisayros-toy-eyropaikoy-kinimatografoy-paroysia-toy-antonaki",
-      "title": "Πλάκα: Η «Οικία Κοκοβίκου» ανακηρύχθηκε θησαυρός του Ευρωπαϊκού Κινηματογράφου παρουσία του «Αντωνάκη»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/26-11/kokobikou.jpg",
-      "text": "Πλάκα: Η «Οικία Κοκοβίκου» ανακηρύχθηκε θησαυρός του Ευρωπαϊκού Κινηματογράφου παρουσία του «Αντωνάκη»",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-26T22:14:54.410Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/istoria-politismos/plaka-i-oikia-kokovikoy-anakirychthike-thisayros-toy-eyropaikoy-kinimatografoy-paroysia-toy-antonaki",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290914068156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290914068156174",
-          "at": "2026-11-26T22:15:11.134Z"
         }
       }
     }
