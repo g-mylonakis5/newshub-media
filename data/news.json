@@ -1,5 +1,17 @@
 [
   {
+    "id": "sta-chania-simera-o-kyriakos-mitsotakis-voak-fragma-valsamioti-kai-dimotiki-agora-sto-epikentro",
+    "title": "Στα Χανιά σήμερα ο Κυριάκος Μητσοτάκης-ΒΟΑΚ, Φράγμα Βαλσαμιώτη και Δημοτική Αγορά στο επίκεντρο",
+    "url": "https://www.newshub.gr/el/kriti/sta-chania-simera-o-kyriakos-mitsotakis-voak-fragma-valsamioti-kai-dimotiki-agora-sto-epikentro",
+    "date": "2026-12-04T07:07:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/kyriakos-mitsotakis-larko.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/kyriakos-mitsotakis-larko.jpg",
+    "summary": "Στην Κρήτη και συγκεκριμένα στα Χανιά θα βρεθεί σήμερα, Παρασκευή 4 Δεκεμβρίου, ο πρωθυπουργός Κυριάκος Μητσοτάκης.\r\n\r\nΣτο επίκεντρο της επίσκεψής του στο νο...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "epidoma-thermansis-ekpneei-simera-i-prothesmia-gia-tis-aitiseis-pote-plironontai-oi-dikaioychoi",
     "title": "Επίδομα θέρμανσης: Εκπνέει σήμερα η προθεσμία για τις αιτήσεις-Πότε πληρώνονται οι δικαιούχοι",
     "url": "https://www.newshub.gr/el/oikonomia/epidoma-thermansis-ekpneei-simera-i-prothesmia-gia-tis-aitiseis-pote-plironontai-oi-dikaioychoi",
@@ -193,7 +205,7 @@
       "url": "https://www.newshub.gr/el/christoforos-papadakis",
       "photo": "https://static.newshub.gr/files/2020/arthrografoi/437541844_1861797820927193_3188064257127102048_n.jpg"
     },
-    "featured": true
+    "featured": false
   },
   {
     "id": "pyrovoliko-i-pyrini-grothia-toy-ellinikoy-stratoy",
@@ -7220,18 +7232,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/epidoma-thermanses.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/29-11/epidoma-thermanses.jpg",
     "summary": "Αυξημένο ενδιαφέρον για τη χορήγηση επιδόματος θέρμανσης με ηλεκτρική ενέργεια καταγράφεται λίγα μόλις 24ωρα πριν από την εκπνοή της προθεσμίας υποβολής αιτή...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "spitakia-anakyklosis-ti-leei-to-katigoritirio-gia-toys-4-syllifthentes-kai-ti-roi-chrimatos",
-    "title": "Σπιτάκια Ανακύκλωσης: Τι λέει το κατηγορητήριο για τους 4 συλληφθέντες και τη ροή χρήματος",
-    "url": "https://www.newshub.gr/el/ellada/spitakia-anakyklosis-ti-leei-to-katigoritirio-gia-toys-4-syllifthentes-kai-ti-roi-chrimatos",
-    "date": "2026-11-29T14:00:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/spitaki-anakykloses.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/29-11/spitaki-anakykloses.jpg",
-    "summary": "Η ροή του χρήματος προς τις εταιρείες ΤΕΧΑΝ και Ανταποδοτική Ανακύκλωση, αλλά και προς εταιρείες συμφερόντων του εκδότη Γιάννη Κουρτάκη περιγράφεται αναλυτικ...",
     "author": null,
     "featured": false
   },
