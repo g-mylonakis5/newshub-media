@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261204132810-news-techniti-noimosyni-pos-allazei-ton-pagkosmio-charti-tis-ergasias-ti-apokalyptei-i-nea-ekthesi-toy-pagkosmioy-oikonomikoy-foroym",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/techniti-noimosyni-pos-allazei-ton-pagkosmio-charti-tis-ergasias-ti-apokalyptei-i-nea-ekthesi-toy-pagkosmioy-oikonomikoy-foroym",
+      "title": "Τεχνητή νοημοσύνη: Πώς αλλάζει τον παγκόσμιο «χάρτη» της εργασίας-Τι αποκαλύπτει η νέα έκθεση του Παγκόσμιου Οικονομικού Φόρουμ.",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/dhmosioi_ypallhloi.jpg",
+      "text": "Τεχνητή νοημοσύνη: Πώς αλλάζει τον παγκόσμιο «χάρτη» της εργασίας-Τι αποκαλύπτει η νέα έκθεση του Παγκόσμιου Οικονομικού Φόρουμ.",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-04T13:28:10.180Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/oikonomia/techniti-noimosyni-pos-allazei-ton-pagkosmio-charti-tis-ergasias-ti-apokalyptei-i-nea-ekthesi-toy-pagkosmioy-oikonomikoy-foroym"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
