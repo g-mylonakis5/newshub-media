@@ -1,5 +1,29 @@
 [
   {
+    "id": "gia-to-diplo-stin-konstantinoypoli-o-panathinaikos",
+    "title": "Για το διπλό στην Κωνσταντινούπολη ο Παναθηναϊκός",
+    "url": "https://www.newshub.gr/el/athlitika/gia-to-diplo-stin-konstantinoypoli-o-panathinaikos",
+    "date": "2026-12-04T11:15:00.000Z",
+    "category": "Αθλητικά",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/7179366_122127_203114.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/7179366_122127_203114.jpg",
+    "summary": "Ο Παναθηναϊκός αντιμετωπίζει απόψε (4/12, 19:00) την Μπεσίκτας στην Κωνσταντινούπολη, για τη 15η αγωνιστική της EuroLeague, με στόχο ένα σημαντικό εκτός έδρα...",
+    "author": null,
+    "featured": false
+  },
+  {
+    "id": "giorgos-karampelias-ellines-polites-sta-gkoylagk-einai-ena-vivlio-grothia-sto-stomachi-podcast",
+    "title": "Γιώργος Καραμπελιάς: “Έλληνες Πολίτες στα Γκουλάγκ”, είναι ένα βιβλίο «γροθιά στο στομάχι»! (podcast)",
+    "url": "https://www.newshub.gr/el/istoria-politismos/giorgos-karampelias-ellines-polites-sta-gkoylagk-einai-ena-vivlio-grothia-sto-stomachi-podcast",
+    "date": "2026-12-04T11:10:00.000Z",
+    "category": "Ιστορία",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/karampel.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/karampel.jpg",
+    "summary": "Ο συγγραφέας, εκδότης και επικεφαλής του κινήματος Άρδην Γιώργος Καραμπελιάς, είναι καλεσμένος μας σήμερα στο newshub.gr και μας μιλάει για το νέο ...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "me-ti-fotagogisi-toy-christoygenniatikoy-dendroy-anoigei-to-savvato-i-aylaia-ton-eortastikon-ekdiloseon",
     "title": "Με τη φωταγώγηση του Χριστουγεννιάτικου Δένδρου ανοίγει, το Σάββατο, η αυλαία των εορταστικών εκδηλώσεων",
     "url": "https://www.newshub.gr/el/kriti/me-ti-fotagogisi-toy-christoygenniatikoy-dendroy-anoigei-to-savvato-i-aylaia-ton-eortastikon-ekdiloseon",
@@ -8,6 +32,18 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/christmas20924rethymno7.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/christmas20924rethymno7.jpg",
     "summary": "",
+    "author": null,
+    "featured": false
+  },
+  {
+    "id": "epithesi-sti-g-g-pliroforiakon-systimaton-synagermos-se-eyp-kai-ethniki-archi-kyvernoasfaleias-kindyneyoyn-ta-prosopika-dedomena",
+    "title": "Επίθεση στη Γ.Γ. Πληροφοριακών Συστημάτων – Συναγερμός σε ΕΥΠ και Εθνική Αρχή Κυβερνοασφάλειας - Κινδυνεύουν τα προσωπικά δεδομένα;",
+    "url": "https://www.newshub.gr/el/ellada/epithesi-sti-g-g-pliroforiakon-systimaton-synagermos-se-eyp-kai-ethniki-archi-kyvernoasfaleias-kindyneyoyn-ta-prosopika-dedomena",
+    "date": "2026-12-04T11:04:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/pexels-tima-miroshnichenko-5380589.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/pexels-tima-miroshnichenko-5380589.jpg",
+    "summary": "Ύποπτη δραστηριότητα, που παραπέμπει σε κυβερνοεπίθεση, εντοπίστηκε σε υπηρεσίες της Γενικής Γραμματείας Πληροφοριακών Συστημάτων.\r\n\r\nΣύμφωνα με τις πρώτες π...",
     "author": null,
     "featured": true
   },
@@ -7196,42 +7232,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/paidiko-podosphairo.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/29-11/paidiko-podosphairo.jpg",
     "summary": "Ένα «θερμό» επεισόδιο που είχαμε σε ένα από τα γήπεδα όπου διεξάγονται κάθε σαββατοκύριακο παιδικοί αγώνες ποδοσφαίρου, έχει γίνει θέμα συζήτησης...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "antidraseis-gia-tin-episkepsi-kasidiari-sto-vrachasi",
-    "title": "Αντιδράσεις για την επίσκεψη Κασιδιάρη στο Βραχάσι",
-    "url": "https://www.newshub.gr/el/kriti/antidraseis-gia-tin-episkepsi-kasidiari-sto-vrachasi",
-    "date": "2026-11-29T19:23:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/kasd.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/29-11/kasd.jpg",
-    "summary": "Την αντίδρασή τους για την επίσκεψη Κασιδιάρη στο Βραχάσι, εκφράζουν με ανακοινώσεις τους, ο πρόεδρος της Δημοτικής Κοινότητας Βραχασίου και ο Πολιτιστικός Σ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "ispania-ellada-83-74-i-ethniki-palepse-oso-mporoyse-alla-den-ta-katafere",
-    "title": "Ισπανία-Ελλάδα 83-74: Η Εθνική πάλεψε όσο μπορούσε αλλά δεν τα κατάφερε",
-    "url": "https://www.newshub.gr/el/athlitika/ispania-ellada-83-74-i-ethniki-palepse-oso-mporoyse-alla-den-ta-katafere",
-    "date": "2026-11-29T19:14:00.000Z",
-    "category": "Αθλητικά",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/screenshot-2026-11-29-210006.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/29-11/screenshot-2026-11-29-210006.jpg",
-    "summary": "Η Εθνική πάλεψε για ένα ημίχρονο αλλά ηττήθηκε 83-74 στην Ισπανία και αποχαιρέτησε οριστικά το MundoBasket 2027 του Κατάρ.\r\n\r\nΌσο άντεξε το πάλεψε η Εθνική σ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "pliromes-e-efka-kai-dypa-eos-4-dekemvrioy-2026",
-    "title": "Πληρωμές E-ΕΦΚΑ και ΔΥΠΑ έως 4 Δεκεμβρίου 2026",
-    "url": "https://www.newshub.gr/el/oikonomia/pliromes-e-efka-kai-dypa-eos-4-dekemvrioy-2026",
-    "date": "2026-11-29T19:03:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/pleromes.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/29-11/pleromes.jpg",
-    "summary": "Ο e-ΕΦΚΑ και η ΔΥΠΑ θα καταβάλουν συνολικά 102.950.000 ευρώ σε 120.390 δικαιούχους από τη Δευτέρα 30 Νοεμβρίου έως την Παρασκευή 4 Δεκεμβρίου 2026, σύμφωνα μ...",
     "author": null,
     "featured": false
   },
