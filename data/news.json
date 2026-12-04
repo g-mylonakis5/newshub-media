@@ -1,5 +1,17 @@
 [
   {
+    "id": "o-dimos-rethymnis-timise-tis-axies-toy-ethelontismoy-tis-koinonikis-prosforas-kai-tis-ensynaisthisis",
+    "title": "Ο Δήμος Ρεθύμνης τίμησε τις αξίες του εθελοντισμού, της κοινωνικής προσφοράς και της ενσυναίσθησης",
+    "url": "https://www.newshub.gr/el/kriti/o-dimos-rethymnis-timise-tis-axies-toy-ethelontismoy-tis-koinonikis-prosforas-kai-tis-ensynaisthisis",
+    "date": "2026-12-04T13:04:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/ethelontismos-6.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/ethelontismos-6.jpg",
+    "summary": "Ανήμερα την εορτή της πολιούχου Ρεθύμνου Αγίας Βαρβάρας και παραμονή της Παγκόσμιας Ημέρας Εθελοντισμού -στο πλαίσιο μιας πρωτοβουλίας που καθίσταται πλέον θ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "anavalletai-i-syzitisi-tis-prosfygis-toy-dimoy-irakleioy-sto-symvoylio-tis-epikrateias-gia-ton-voak",
     "title": "Αναβάλλεται η συζήτηση της προσφυγής του Δήμου Ηρακλείου στο Συμβούλιο της Επικρατείας για τον ΒΟΑΚ",
     "url": "https://www.newshub.gr/el/kriti/anavalletai-i-syzitisi-tis-prosfygis-toy-dimoy-irakleioy-sto-symvoylio-tis-epikrateias-gia-ton-voak",
@@ -69,7 +81,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/xaker1.jpg",
     "summary": "Εκτός λειτουργίας βρίσκεται η ιστοσελίδα του Πόθεν Έσχες μετά την κυβερνοεπίθεση που δέχθηκαν τα πληροφοριακά συστήματα της Γενικής Γραμματείας Πληροφοριακών...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "i-gallia-epidiokei-tin-epivoli-kyroseon-apo-tin-ee-prokeimenoy-na-empodistei-i-rosia-na-promitheyetai-kaysima",
@@ -7220,18 +7232,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/analyseis.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/30-11/analyseis.jpg",
     "summary": "Ο Φαίδων Καραϊωσηφίδης, αεροναυπηγός και εκδότης-διευθυντής του περιοδικού \"Πτήση & Διάστημα\" και του flight.com.gr μίλησε με το...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "spitakia-anakyklosis-apologoyntai-oi-syllifthentes-ti-anaferei-to-katigoritirio-tis-eyropaikis-eisaggelias-sto-kadro-kai-i-kriti",
-    "title": "«Σπιτάκια ανακύκλωσης»: Απολογούνται οι συλληφθέντες – Τι αναφέρει το κατηγορητήριο της Ευρωπαϊκής Εισαγγελίας - Στο «κάδρο» και η Κρήτη",
-    "url": "https://www.newshub.gr/el/kriti/spitakia-anakyklosis-apologoyntai-oi-syllifthentes-ti-anaferei-to-katigoritirio-tis-eyropaikis-eisaggelias-sto-kadro-kai-i-kriti",
-    "date": "2026-11-30T05:06:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/texan_spitakia_anakyklosis_-_shutterstock-768x480.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/30-11/texan_spitakia_anakyklosis_-_shutterstock-768x480.jpg",
-    "summary": "Σημερα αναμένεται να απολογηθούν οι τέσσερις συλληφθέντες για την υπόθεση των «σπιτιών ανακύκλωσης», στο πλαίσιο της έρευνας που διενεργεί η Ευρω...",
     "author": null,
     "featured": false
   },
