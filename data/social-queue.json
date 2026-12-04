@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261204071044-news-anisychitika-stoicheia-gia-tin-ellada-exi-stoys-10-efivoys-pinoyn-alkool",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/anisychitika-stoicheia-gia-tin-ellada-exi-stoys-10-efivoys-pinoyn-alkool",
+      "title": "Ανησυχητικά στοιχεία για την Ελλάδα: Έξι στους 10 εφήβους πίνουν αλκοόλ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/efivoi-pota-1024x683.jpg",
+      "text": "Ανησυχητικά στοιχεία για την Ελλάδα: Έξι στους 10 εφήβους πίνουν αλκοόλ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-04T07:10:44.252Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/anisychitika-stoicheia-gia-tin-ellada-exi-stoys-10-efivoys-pinoyn-alkool"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
