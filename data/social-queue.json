@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261205100359-news-eos-tis-11-12-oi-aitiseis-gia-enischysi-ton-ktinotrofon-logo-eylogias-kai-afthodoys-pyretoy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/agronews/eos-tis-11-12-oi-aitiseis-gia-enischysi-ton-ktinotrofon-logo-eylogias-kai-afthodoys-pyretoy",
+      "title": "Έως τις 11/12 οι αιτήσεις για ενίσχυση των κτηνοτρόφων λόγω ευλογιάς και αφθώδους πυρετού",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/intimenews_provata-768x480.jpg",
+      "text": "Έως τις 11/12 οι αιτήσεις για ενίσχυση των κτηνοτρόφων λόγω ευλογιάς και αφθώδους πυρετού",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-05T10:03:59.761Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/agronews/eos-tis-11-12-oi-aitiseis-gia-enischysi-ton-ktinotrofon-logo-eylogias-kai-afthodoys-pyretoy"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
