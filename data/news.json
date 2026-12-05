@@ -1,5 +1,17 @@
 [
   {
+    "id": "aytopsia-sto-fragma-aposelemi-aitia-i-epikeimeni-ypercheilisi-toy",
+    "title": "Αυτοψία  στο φράγμα Αποσελέμη - Αιτία η επικείμενη υπερχείλιση του",
+    "url": "https://www.newshub.gr/el/kriti/aytopsia-sto-fragma-aposelemi-aitia-i-epikeimeni-ypercheilisi-toy",
+    "date": "2026-12-05T15:12:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/phragma-aposeleme-gemato.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/5-12/phragma-aposeleme-gemato.jpg",
+    "summary": "Ενόψει της επικείμενης διαδικασίας υπερχείλισης του Φράγματος Αποσελέμη, η οποία αναμένεται εντός των επόμενων ωρών, ο Διευθύνων Σύμβουλος του  Οργανισμ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "saoydiki-aravia-katarripsi-enos-drone-ton-choythi-apo-tin-yemeni",
     "title": "Σαουδική Αραβία: Κατάρριψη ενός Drone των Χούθι από την Υεμένη",
     "url": "https://www.newshub.gr/el/geopolitiki/saoydiki-aravia-katarripsi-enos-drone-ton-choythi-apo-tin-yemeni",
@@ -69,7 +81,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/5-12/65u3jtyjmyfumh.jpg",
     "summary": "Στο νοσοκομείο νοσηλεύεται ο οδηγός του ενός εκ των δύο αυτοκινήτων, τα οποία ενεπλάκησαν στο σοβαρό τροχαίο, το οποίο σημειώθηκε στο Σκαλάνι.\r\n\r\nΟ 53χρονος,...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "tragodia-sta-trikala-nekro-vrefos-38-imeron",
@@ -7212,18 +7224,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/eitz-pankosmia-mera.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/1-12/eitz-pankosmia-mera.jpg",
     "summary": "Στην Ελλάδα καταγράφηκαν 490 διαγνώσεις HIV κατά τους πρώτους δέκα μήνες του 2026, αριθμός χαμηλότερος σε σχέση με την αντίστοιχη περίοδο του προηγούμενου έτ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "moyntompasket-i-gallia-chreiastike-tin-triti-paratasi-gia-na-lygisei-130-126-ti-soyidia",
-    "title": "Μουντομπάσκετ: Η Γαλλία χρειάστηκε την τρίτη παράταση για να λυγίσει (130-126) τη Σουηδία",
-    "url": "https://www.newshub.gr/el/athlitika/moyntompasket-i-gallia-chreiastike-tin-triti-paratasi-gia-na-lygisei-130-126-ti-soyidia",
-    "date": "2026-12-01T06:27:00.000Z",
-    "category": "Αθλητικά",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/screenshot-2026-12-01-071039.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/1-12/screenshot-2026-12-01-071039.jpg",
-    "summary": "Με τον Σιλβέν Φρανσίσκο να κάνει απίστευτα πράγματα στο παρκέ η Γαλλία λύγισε την Σουηδία στην παράταση με 130-126 (κ.α. 102-102, α' παρ. 112-112, β'...",
     "author": null,
     "featured": false
   },
