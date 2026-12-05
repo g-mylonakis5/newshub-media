@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261205100534-news-o-chose-kareras-einai-enas-apo-toys-koryfaioys-tenoroys-toy-20oy-aiona",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/prosopografies/o-chose-kareras-einai-enas-apo-toys-koryfaioys-tenoroys-toy-20oy-aiona",
-      "title": "Ο Χοσέ Καρέρας είναι ένας από τους κορυφαίους τενόρους του 20ου αιώνα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/jose_carreras.jpg",
-      "text": "Ο Χοσέ Καρέρας είναι ένας από τους κορυφαίους τενόρους του 20ου αιώνα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-05T10:05:34.478Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/prosopografies/o-chose-kareras-einai-enas-apo-toys-koryfaioys-tenoroys-toy-20oy-aiona"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261205100534-news-o-chose-kareras-einai-enas-apo-toys-koryfaioys-tenoroys-toy-20oy-aiona",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/prosopografies/o-chose-kareras-einai-enas-apo-toys-koryfaioys-tenoroys-toy-20oy-aiona",
+      "title": "Ο Χοσέ Καρέρας είναι ένας από τους κορυφαίους τενόρους του 20ου αιώνα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/jose_carreras.jpg",
+      "text": "Ο Χοσέ Καρέρας είναι ένας από τους κορυφαίους τενόρους του 20ου αιώνα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-05T10:05:34.478Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/prosopografies/o-chose-kareras-einai-enas-apo-toys-koryfaioys-tenoroys-toy-20oy-aiona",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292002882156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292002882156174",
+          "at": "2026-12-05T10:05:50.296Z"
+        }
+      }
     },
     {
       "id": "20261205100359-news-eos-tis-11-12-oi-aitiseis-gia-enischysi-ton-ktinotrofon-logo-eylogias-kai-afthodoys-pyretoy",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122291002550156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291002550156174",
           "at": "2026-11-27T14:12:32.983Z"
-        }
-      }
-    },
-    {
-      "id": "20261127130722-news-symmetochi-tis-perifereias-kritis-sti-diethni-toyristiki-ekthesi-ittf-warsaw-2026",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/symmetochi-tis-perifereias-kritis-sti-diethni-toyristiki-ekthesi-ittf-warsaw-2026",
-      "title": "Συμμετοχή της Περιφέρειας Κρήτης στη Διεθνή Τουριστική Έκθεση Ittf Warsaw 2026",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/27-11/img_5111-1.jpg",
-      "text": "Συμμετοχή της Περιφέρειας Κρήτης στη Διεθνή Τουριστική Έκθεση Ittf Warsaw 2026",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-27T13:07:22.276Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kriti/symmetochi-tis-perifereias-kritis-sti-diethni-toyristiki-ekthesi-ittf-warsaw-2026",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290995434156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290995434156174",
-          "at": "2026-11-27T13:07:42.695Z"
         }
       }
     }
