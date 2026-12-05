@@ -56,7 +56,7 @@
     "",
     "Ό,τι αφήσεις κενό ή σβήσεις, το αποφασίζει μόνο του το build."
   ],
-  "featured": "https://www.newshub.gr/el/geopolitiki/petros-papakonstantinoy-ta-cheirotera-einai-mprosta-mas-yparchei-kindynos-oi-eyropaikes-chores-na-metatrapoyn-se-akyvernites-politeies-podcast",
+  "featured": "NWD8NC64qBg",
   "featuredUntil": "2026-12-11",
   "secondary": [],
   "latest": [
@@ -146,6 +146,10 @@
     ]
   },
   "featuredPrev": [
+    {
+      "ref": "https://www.newshub.gr/el/geopolitiki/petros-papakonstantinoy-ta-cheirotera-einai-mprosta-mas-yparchei-kindynos-oi-eyropaikes-chores-na-metatrapoyn-se-akyvernites-politeies-podcast",
+      "hero": ""
+    },
     {
       "ref": "Buzzsprout-20224268",
       "hero": ""
