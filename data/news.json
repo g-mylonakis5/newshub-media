@@ -1,5 +1,17 @@
 [
   {
+    "id": "kykloma-plaston-epitagon-axias-ano-ton-2-5-ekat-exi-syllipseis-plastes-epitages-kai-stin-kriti",
+    "title": "Κύκλωμα πλαστών επιταγών αξίας άνω των €2,5 εκατ. - Έξι συλλήψεις- Πλαστές επιταγές και στην Κρήτη",
+    "url": "https://www.newshub.gr/el/kriti/kykloma-plaston-epitagon-axias-ano-ton-2-5-ekat-exi-syllipseis-plastes-epitages-kai-stin-kriti",
+    "date": "2026-12-05T13:01:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/epitages.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/5-12/epitages.jpg",
+    "summary": "Εγκληματική οργάνωση που δραστηριοποιούνταν στην κατάρτιση, διακίνηση και ρευστοποίηση πλαστών επιταγών ανά την επικράτεια, συνολικής αναγραφόμενης αξίας άνω...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "christoygenna-pote-kleinoyn-ta-scholeia-kai-oi-paidikoi-stathmoi-pote-anoigoyn-poies-oi-argies-toy-2027",
     "title": "Χριστούγεννα: Πότε κλείνουν τα σχολεία και οι παιδικοί σταθμοί – Πότε ανοίγουν, ποιες οι αργίες του 2027",
     "url": "https://www.newshub.gr/el/ellada/christoygenna-pote-kleinoyn-ta-scholeia-kai-oi-paidikoi-stathmoi-pote-anoigoyn-poies-oi-argies-toy-2027",
@@ -177,7 +189,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/5-12/phragma-aposeleme.jpg",
     "summary": "Σε αυξημένη ετοιμότητα έχει τεθεί ο Ο.Α.Κ. με αφορμή τις επικρατούσες καιρικές συνθήκες και την επικείμενη υπερχείλιση του Φράγματος Αποσελέμη, η οποία αναμέ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "pagkosmio-protathlima-kolymvisis-o-vazaios-emeine-gia-ena-ekatosto-toy-deyteroleptoy-ektos-imitelikon-sta-50m-eleythero",
@@ -7221,18 +7233,6 @@
       "url": "https://www.newshub.gr/el/christoforos-papadakis",
       "photo": "https://static.newshub.gr/files/2020/arthrografoi/437541844_1861797820927193_3188064257127102048_n.jpg"
     },
-    "featured": false
-  },
-  {
-    "id": "chorismos-vomva-gia-giorgo-papageorgioy-kai-danai-michalaki",
-    "title": "Χωρισμός “βόμβα” για Γιώργο Παπαγεωργίου και Δανάη Μιχαλάκη",
-    "url": "https://www.newshub.gr/el/sugar/chorismos-vomva-gia-giorgo-papageorgioy-kai-danai-michalaki",
-    "date": "2026-11-30T21:59:00.000Z",
-    "category": "Sugar",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/papageorgiou-mixalaki.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/30-11/papageorgiou-mixalaki.jpg",
-    "summary": "Χωριστούς δρόμους πήραν την απόφαση να ακολουθήσουν ο Γιώργος Παπαγεωργίου και η Δανάη Μιχαλάκη. Την αποκάλυψη του χωρισμού τους έκανε ο ίδιος ο ηθοποιός και...",
-    "author": null,
     "featured": false
   },
   {
