@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261205073151-news-i-voreia-korea-plisiazei-stin-oloklirosi-kataskeyis-toy-protoy-pyrinokinitoy-ypovrychioy-tis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/i-voreia-korea-plisiazei-stin-oloklirosi-kataskeyis-toy-protoy-pyrinokinitoy-ypovrychioy-tis",
-      "title": "Η Βόρεια Κορέα πλησιάζει στην ολοκλήρωση κατασκευής του πρώτου πυρηνοκίνητου υποβρυχίου της",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/korea.jpg",
-      "text": "Η Βόρεια Κορέα πλησιάζει στην ολοκλήρωση κατασκευής του πρώτου πυρηνοκίνητου υποβρυχίου της",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-05T07:31:51.505Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/i-voreia-korea-plisiazei-stin-oloklirosi-kataskeyis-toy-protoy-pyrinokinitoy-ypovrychioy-tis"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261205073151-news-i-voreia-korea-plisiazei-stin-oloklirosi-kataskeyis-toy-protoy-pyrinokinitoy-ypovrychioy-tis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/i-voreia-korea-plisiazei-stin-oloklirosi-kataskeyis-toy-protoy-pyrinokinitoy-ypovrychioy-tis",
+      "title": "Η Βόρεια Κορέα πλησιάζει στην ολοκλήρωση κατασκευής του πρώτου πυρηνοκίνητου υποβρυχίου της",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/korea.jpg",
+      "text": "Η Βόρεια Κορέα πλησιάζει στην ολοκλήρωση κατασκευής του πρώτου πυρηνοκίνητου υποβρυχίου της",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-05T07:31:51.505Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/i-voreia-korea-plisiazei-stin-oloklirosi-kataskeyis-toy-protoy-pyrinokinitoy-ypovrychioy-tis",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291988482156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291988482156174",
+          "at": "2026-12-05T07:32:12.287Z"
+        }
+      }
     },
     {
       "id": "20261205065206-news-xakers-apo-ti-voreia-korea-piso-apo-tin-kyvernoepithesi-stoys-servers-tis-genikis-grammateias-pliroforiakon-systimaton",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122290973690156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290973690156174",
           "at": "2026-11-27T09:13:05.160Z"
-        }
-      }
-    },
-    {
-      "id": "20261127072523-news-spitakia-anakyklosis-stin-eyropaiki-eisaggelia-oi-tesseris-syllifthentes-oi-apokalypseis-toy-newshub-gr-gia-tin-kriti-1",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/spitakia-anakyklosis-stin-eyropaiki-eisaggelia-oi-tesseris-syllifthentes-oi-apokalypseis-toy-newshub-gr-gia-tin-kriti-1",
-      "title": "Σπιτάκια ανακύκλωσης: Στην Ευρωπαϊκή Εισαγγελία οι τέσσερις συλληφθέντες – Οι αποκαλύψεις του Newshub.gr για την Κρήτη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/27-11/anakyklose-spitakia.jpg",
-      "text": "Σπιτάκια ανακύκλωσης: Στην Ευρωπαϊκή Εισαγγελία οι τέσσερις συλληφθέντες – Οι αποκαλύψεις του Newshub.gr για την Κρήτη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-27T07:25:23.522Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/spitakia-anakyklosis-stin-eyropaiki-eisaggelia-oi-tesseris-syllifthentes-oi-apokalypseis-toy-newshub-gr-gia-tin-kriti-1",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290964414156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290964414156174",
-          "at": "2026-11-27T07:25:38.118Z"
         }
       }
     }
