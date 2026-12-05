@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261205092752-news-olympiakos-vilermpan-97-81-choris-na-idrosei-kratise-tin-koryfi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/athlitika/olympiakos-vilermpan-97-81-choris-na-idrosei-kratise-tin-koryfi",
+      "title": "Ολυμπιακός - Βιλερμπάν 97-81: Χωρίς να ιδρώσει κράτησε την κορυφή",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/f9449be7-d2635efa-5479926.jpg",
+      "text": "Ολυμπιακός - Βιλερμπάν 97-81: Χωρίς να ιδρώσει κράτησε την κορυφή",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-05T09:27:52.546Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/athlitika/olympiakos-vilermpan-97-81-choris-na-idrosei-kratise-tin-koryfi"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -15,98 +31,6 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
-    },
-    {
-      "id": "20261205085037-news-sarkozi-gia-ti-nea-katadiki-eimai-athoos-mechri-tin-teleytaia-moy-pnoi-ayti-tha-einai-i-kraygi-moy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/sarkozi-gia-ti-nea-katadiki-eimai-athoos-mechri-tin-teleytaia-moy-pnoi-ayti-tha-einai-i-kraygi-moy",
-      "title": "Σαρκοζί για τη νέα καταδίκη: «Είμαι αθώος μέχρι την τελευταία μου πνοή αυτή θα είναι η κραυγή μου»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/sark.jpg",
-      "text": "Σαρκοζί για τη νέα καταδίκη: «Είμαι αθώος μέχρι την τελευταία μου πνοή αυτή θα είναι η κραυγή μου»",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-05T08:50:37.683Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/sarkozi-gia-ti-nea-katadiki-eimai-athoos-mechri-tin-teleytaia-moy-pnoi-ayti-tha-einai-i-kraygi-moy",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291995832156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291995832156174",
-          "at": "2026-12-05T08:50:56.351Z"
-        }
-      }
-    },
-    {
-      "id": "20261205084341-news-tramp-an-i-nvidia-chasei-ton-choyangk-mporei-na-teleiosei",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/tramp-an-i-nvidia-chasei-ton-choyangk-mporei-na-teleiosei",
-      "title": "Τραμπ: Αν η Nvidia χάσει τον Χουάνγκ μπορεί να «τελειώσει»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/xoya.jpg",
-      "text": "Τραμπ: Αν η Nvidia χάσει τον Χουάνγκ μπορεί να «τελειώσει»",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-05T08:43:41.351Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/tramp-an-i-nvidia-chasei-ton-choyangk-mporei-na-teleiosei",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291994980156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291994980156174",
-          "at": "2026-12-05T08:43:57.389Z"
-        }
-      }
-    },
-    {
-      "id": "20261205081523-news-programma-kata-tis-pachysarkias-neos-kyklos-therapeion-gia-43-500-polites-apo-to-2027",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/programma-kata-tis-pachysarkias-neos-kyklos-therapeion-gia-43-500-polites-apo-to-2027",
-      "title": "Πρόγραμμα κατά της παχυσαρκίας: Νέος κύκλος θεραπειών για 43.500 πολίτες από το 2027",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/pachy.jpg",
-      "text": "Πρόγραμμα κατά της παχυσαρκίας: Νέος κύκλος θεραπειών για 43.500 πολίτες από το 2027",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-05T08:15:23.470Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/programma-kata-tis-pachysarkias-neos-kyklos-therapeion-gia-43-500-polites-apo-to-2027",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291992598156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291992598156174",
-          "at": "2026-12-05T08:15:42.155Z"
-        }
-      }
-    },
-    {
-      "id": "20261205073151-news-i-voreia-korea-plisiazei-stin-oloklirosi-kataskeyis-toy-protoy-pyrinokinitoy-ypovrychioy-tis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/i-voreia-korea-plisiazei-stin-oloklirosi-kataskeyis-toy-protoy-pyrinokinitoy-ypovrychioy-tis",
-      "title": "Η Βόρεια Κορέα πλησιάζει στην ολοκλήρωση κατασκευής του πρώτου πυρηνοκίνητου υποβρυχίου της",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/korea.jpg",
-      "text": "Η Βόρεια Κορέα πλησιάζει στην ολοκλήρωση κατασκευής του πρώτου πυρηνοκίνητου υποβρυχίου της",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-05T07:31:51.505Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/i-voreia-korea-plisiazei-stin-oloklirosi-kataskeyis-toy-protoy-pyrinokinitoy-ypovrychioy-tis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291988482156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291988482156174",
-          "at": "2026-12-05T07:32:12.287Z"
-        }
-      }
     },
     {
       "id": "20261205065206-news-xakers-apo-ti-voreia-korea-piso-apo-tin-kyvernoepithesi-stoys-servers-tis-genikis-grammateias-pliroforiakon-systimaton",
@@ -4586,6 +4510,98 @@
           "id": "202690759587075_122290974746156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290974746156174",
           "at": "2026-11-27T09:20:14.555Z"
+        }
+      }
+    },
+    {
+      "id": "20261127091906-news-programma-kriti-2021-2027-chrimatodotisi-840-000-eyro-gia-tin-anavathmisi-toy-dromoy-loykia-kapetaniana",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/programma-kriti-2021-2027-chrimatodotisi-840-000-eyro-gia-tin-anavathmisi-toy-dromoy-loykia-kapetaniana",
+      "title": "Πρόγραμμα «Κρήτη 2021-2027»: Χρηματοδότηση 840.000 ευρώ για την αναβάθμιση του δρόμου  Λούκια – Καπετανιανά",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/27-11/dromos-mesara.jpg",
+      "text": "Πρόγραμμα «Κρήτη 2021-2027»: Χρηματοδότηση 840.000 ευρώ για την αναβάθμιση του δρόμου  Λούκια – Καπετανιανά",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-11-27T09:19:06.672Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/programma-kriti-2021-2027-chrimatodotisi-840-000-eyro-gia-tin-anavathmisi-toy-dromoy-loykia-kapetaniana",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122290974596156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122290974596156174",
+          "at": "2026-11-27T09:19:29.621Z"
+        }
+      }
+    },
+    {
+      "id": "20261127091708-news-irakleio-xekinoyn-oi-dia-zosis-ergasies-toy-diethnoys-synedrioy-metanus-kentrikos-omilitis-o-proedros-toy-ite",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/irakleio-xekinoyn-oi-dia-zosis-ergasies-toy-diethnoys-synedrioy-metanus-kentrikos-omilitis-o-proedros-toy-ite",
+      "title": "Ηράκλειο: Ξεκινούν οι δια ζώσης εργασίες του διεθνούς συνεδρίου Metanus – Κεντρικός ομιλητής ο πρόεδρος του ΙΤΕ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/27-11/charmandares-basiles.jpg",
+      "text": "Ηράκλειο: Ξεκινούν οι δια ζώσης εργασίες του διεθνούς συνεδρίου Metanus – Κεντρικός ομιλητής ο πρόεδρος του ΙΤΕ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-11-27T09:17:08.524Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/irakleio-xekinoyn-oi-dia-zosis-ergasies-toy-diethnoys-synedrioy-metanus-kentrikos-omilitis-o-proedros-toy-ite",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122290974260156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122290974260156174",
+          "at": "2026-11-27T09:17:24.778Z"
+        }
+      }
+    },
+    {
+      "id": "20261127091246-news-akinita-nea-rythmisi-gia-na-apotrapoyn-exoseis-eyaloton-daneiolipton-poy-echasan-se-pleistiriasmo",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/akinita-nea-rythmisi-gia-na-apotrapoyn-exoseis-eyaloton-daneiolipton-poy-echasan-se-pleistiriasmo",
+      "title": "Ακίνητα: Νέα ρύθμιση για να αποτραπούν εξώσεις ευάλωτων δανειοληπτών που έχασαν σε πλειστηριασμό",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/27-11/akineta-pleisteriasmoi.jpg",
+      "text": "Ακίνητα: Νέα ρύθμιση για να αποτραπούν εξώσεις ευάλωτων δανειοληπτών που έχασαν σε πλειστηριασμό",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-11-27T09:12:46.156Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/akinita-nea-rythmisi-gia-na-apotrapoyn-exoseis-eyaloton-daneiolipton-poy-echasan-se-pleistiriasmo",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122290973690156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122290973690156174",
+          "at": "2026-11-27T09:13:05.160Z"
+        }
+      }
+    },
+    {
+      "id": "20261127072523-news-spitakia-anakyklosis-stin-eyropaiki-eisaggelia-oi-tesseris-syllifthentes-oi-apokalypseis-toy-newshub-gr-gia-tin-kriti-1",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/spitakia-anakyklosis-stin-eyropaiki-eisaggelia-oi-tesseris-syllifthentes-oi-apokalypseis-toy-newshub-gr-gia-tin-kriti-1",
+      "title": "Σπιτάκια ανακύκλωσης: Στην Ευρωπαϊκή Εισαγγελία οι τέσσερις συλληφθέντες – Οι αποκαλύψεις του Newshub.gr για την Κρήτη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/27-11/anakyklose-spitakia.jpg",
+      "text": "Σπιτάκια ανακύκλωσης: Στην Ευρωπαϊκή Εισαγγελία οι τέσσερις συλληφθέντες – Οι αποκαλύψεις του Newshub.gr για την Κρήτη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-11-27T07:25:23.522Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/spitakia-anakyklosis-stin-eyropaiki-eisaggelia-oi-tesseris-syllifthentes-oi-apokalypseis-toy-newshub-gr-gia-tin-kriti-1",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122290964414156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122290964414156174",
+          "at": "2026-11-27T07:25:38.118Z"
         }
       }
     }
