@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261205094943-news-irakleio-apochoroyn-aron-aron-oi-mathites-logo-toy-kryoy-choris-thermansi-to-52o-dimotiko-scholeio",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/irakleio-apochoroyn-aron-aron-oi-mathites-logo-toy-kryoy-choris-thermansi-to-52o-dimotiko-scholeio",
-      "title": "Ηράκλειο: Αποχωρούν άρον - άρον οι μαθητές λόγω του κρύου - Χωρίς θέρμανση το 52ο Δημοτικό σχολείο",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/brbrb.jpg",
-      "text": "Ηράκλειο: Αποχωρούν άρον - άρον οι μαθητές λόγω του κρύου - Χωρίς θέρμανση το 52ο Δημοτικό σχολείο",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-05T09:49:43.813Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/irakleio-apochoroyn-aron-aron-oi-mathites-logo-toy-kryoy-choris-thermansi-to-52o-dimotiko-scholeio"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261205094943-news-irakleio-apochoroyn-aron-aron-oi-mathites-logo-toy-kryoy-choris-thermansi-to-52o-dimotiko-scholeio",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/irakleio-apochoroyn-aron-aron-oi-mathites-logo-toy-kryoy-choris-thermansi-to-52o-dimotiko-scholeio",
+      "title": "Ηράκλειο: Αποχωρούν άρον - άρον οι μαθητές λόγω του κρύου - Χωρίς θέρμανση το 52ο Δημοτικό σχολείο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/brbrb.jpg",
+      "text": "Ηράκλειο: Αποχωρούν άρον - άρον οι μαθητές λόγω του κρύου - Χωρίς θέρμανση το 52ο Δημοτικό σχολείο",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-05T09:49:43.813Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/irakleio-apochoroyn-aron-aron-oi-mathites-logo-toy-kryoy-choris-thermansi-to-52o-dimotiko-scholeio",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292000956156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292000956156174",
+          "at": "2026-12-05T09:50:01.429Z"
+        }
+      }
     },
     {
       "id": "20261205085037-news-sarkozi-gia-ti-nea-katadiki-eimai-athoos-mechri-tin-teleytaia-moy-pnoi-ayti-tha-einai-i-kraygi-moy",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122290995140156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290995140156174",
           "at": "2026-11-27T13:06:44.524Z"
-        }
-      }
-    },
-    {
-      "id": "20261127091959-news-lasithi-paketo-4-ekat-eyro-apo-perifereia-kritis-gia-ti-dimosia-ygeia-chrimatodotisi-magnitikoy-tomografoy-kai-dimopratisi-toy-kefiap-neapolis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/lasithi-paketo-4-ekat-eyro-apo-perifereia-kritis-gia-ti-dimosia-ygeia-chrimatodotisi-magnitikoy-tomografoy-kai-dimopratisi-toy-kefiap-neapolis",
-      "title": "Λασιθι: Πακέτο 4 εκατ. ευρώ από Περιφέρεια Κρήτης για τη Δημόσια Υγεία - Χρηματοδότηση μαγνητικού τομογράφου και δημοπράτηση του ΚΕΦΙΑΠ Νεάπολης",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/27-11/image1-1.jpg",
-      "text": "Λασιθι: Πακέτο 4 εκατ. ευρώ από Περιφέρεια Κρήτης για τη Δημόσια Υγεία - Χρηματοδότηση μαγνητικού τομογράφου και δημοπράτηση του ΚΕΦΙΑΠ Νεάπολης",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-27T09:19:59.490Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/lasithi-paketo-4-ekat-eyro-apo-perifereia-kritis-gia-ti-dimosia-ygeia-chrimatodotisi-magnitikoy-tomografoy-kai-dimopratisi-toy-kefiap-neapolis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290974746156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290974746156174",
-          "at": "2026-11-27T09:20:14.555Z"
         }
       }
     }
