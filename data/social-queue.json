@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261205081523-news-programma-kata-tis-pachysarkias-neos-kyklos-therapeion-gia-43-500-polites-apo-to-2027",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/programma-kata-tis-pachysarkias-neos-kyklos-therapeion-gia-43-500-polites-apo-to-2027",
-      "title": "Πρόγραμμα κατά της παχυσαρκίας: Νέος κύκλος θεραπειών για 43.500 πολίτες από το 2027",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/pachy.jpg",
-      "text": "Πρόγραμμα κατά της παχυσαρκίας: Νέος κύκλος θεραπειών για 43.500 πολίτες από το 2027",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-05T08:15:23.470Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/programma-kata-tis-pachysarkias-neos-kyklos-therapeion-gia-43-500-polites-apo-to-2027"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261205081523-news-programma-kata-tis-pachysarkias-neos-kyklos-therapeion-gia-43-500-polites-apo-to-2027",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/programma-kata-tis-pachysarkias-neos-kyklos-therapeion-gia-43-500-polites-apo-to-2027",
+      "title": "Πρόγραμμα κατά της παχυσαρκίας: Νέος κύκλος θεραπειών για 43.500 πολίτες από το 2027",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/pachy.jpg",
+      "text": "Πρόγραμμα κατά της παχυσαρκίας: Νέος κύκλος θεραπειών για 43.500 πολίτες από το 2027",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-05T08:15:23.470Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/programma-kata-tis-pachysarkias-neos-kyklos-therapeion-gia-43-500-polites-apo-to-2027",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291992598156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291992598156174",
+          "at": "2026-12-05T08:15:42.155Z"
+        }
+      }
     },
     {
       "id": "20261205073151-news-i-voreia-korea-plisiazei-stin-oloklirosi-kataskeyis-toy-protoy-pyrinokinitoy-ypovrychioy-tis",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122290974260156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290974260156174",
           "at": "2026-11-27T09:17:24.778Z"
-        }
-      }
-    },
-    {
-      "id": "20261127091246-news-akinita-nea-rythmisi-gia-na-apotrapoyn-exoseis-eyaloton-daneiolipton-poy-echasan-se-pleistiriasmo",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/akinita-nea-rythmisi-gia-na-apotrapoyn-exoseis-eyaloton-daneiolipton-poy-echasan-se-pleistiriasmo",
-      "title": "Ακίνητα: Νέα ρύθμιση για να αποτραπούν εξώσεις ευάλωτων δανειοληπτών που έχασαν σε πλειστηριασμό",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/27-11/akineta-pleisteriasmoi.jpg",
-      "text": "Ακίνητα: Νέα ρύθμιση για να αποτραπούν εξώσεις ευάλωτων δανειοληπτών που έχασαν σε πλειστηριασμό",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-27T09:12:46.156Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/akinita-nea-rythmisi-gia-na-apotrapoyn-exoseis-eyaloton-daneiolipton-poy-echasan-se-pleistiriasmo",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290973690156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290973690156174",
-          "at": "2026-11-27T09:13:05.160Z"
         }
       }
     }
