@@ -1,5 +1,17 @@
 [
   {
+    "id": "thessaloniki-kleinei-tmima-sto-ena-reyma-tis-perifereiakis-odoy-to-vrady-tis-kyriakis",
+    "title": "Θεσσαλονίκη: Κλείνει τμήμα στο ένα ρεύμα της περιφερειακής οδού το βράδυ της Κυριακής",
+    "url": "https://www.newshub.gr/el/ellada/thessaloniki-kleinei-tmima-sto-ena-reyma-tis-perifereiakis-odoy-to-vrady-tis-kyriakis",
+    "date": "2026-12-05T19:43:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/6perifereiaki.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/5-12/6perifereiaki.jpg",
+    "summary": "Αποκλεισμός κυκλοφορίας θα εφαρμοστεί το βράδυ της Κυριακής (06/12/2026) στην ανατολική εσωτερική περιφερειακή οδό Θεσσαλονίκης, λόγω εργασιών για την κατασκ...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "velopoylos-ean-mas-akoyge-o-prothypoyrgos-apo-to-2019-simera-tha-kaname-kanonika-exoryxeis",
     "title": "Βελόπουλος: Εάν μας άκουγε ο πρωθυπουργός από το 2019, σήμερα θα κάναμε κανονικά εξορύξεις",
     "url": "https://www.newshub.gr/el/ellada/velopoylos-ean-mas-akoyge-o-prothypoyrgos-apo-to-2019-simera-tha-kaname-kanonika-exoryxeis",
@@ -7212,18 +7224,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/dome-skouloude.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/1-12/dome-skouloude.jpg",
     "summary": "Κανονικά λειτουργεί πλέον η δομή κράτησης μεταναστών στο Ηράκλειο Κρήτης, με τον υπουργό Μετανάστευσης και Ασύλου, Θάνο Πλεύρη, να υπογραμμίζει ότι είναι προ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "festival-kinimatografoy-chanion-ta-paidia-miloyn-gia-tin-anapiria-mia-xechoristi-enotita-tainion",
-    "title": "Φεστιβάλ Κινηματογράφου Χανίων: «Τα παιδιά μιλούν για την αναπηρία» - Μια ξεχωριστή ενότητα ταινιών",
-    "url": "https://www.newshub.gr/el/istoria-politismos/festival-kinimatografoy-chanion-ta-paidia-miloyn-gia-tin-anapiria-mia-xechoristi-enotita-tainion",
-    "date": "2026-12-01T09:56:00.000Z",
-    "category": "Ιστορία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/cff-768x512.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/1-12/cff-768x512.jpg",
-    "summary": "Με αφορμή την Παγκόσμια Ημέρα Ατόμων με Αναπηρία, στις 3 Δεκεμβρίου, το Φεστιβάλ Κινηματογράφου Χανίων παρουσιάζει μια ξεχωριστή ενότητα ταινιών μικρού μήκου...",
     "author": null,
     "featured": false
   },
