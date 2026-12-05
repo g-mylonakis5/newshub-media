@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261205191913-news-poy-to-kapnisma-kannavis-pithanos-prokalei-karkino-stoys-orcheis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ygeia/poy-to-kapnisma-kannavis-pithanos-prokalei-karkino-stoys-orcheis",
-      "title": "ΠΟΥ: Το κάπνισμα κάνναβης πιθανώς προκαλεί καρκίνο στους όρχεις",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/kapnisma-kannabes.jpg",
-      "text": "ΠΟΥ: Το κάπνισμα κάνναβης πιθανώς προκαλεί καρκίνο στους όρχεις",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-05T19:19:13.755Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ygeia/poy-to-kapnisma-kannavis-pithanos-prokalei-karkino-stoys-orcheis"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261205191913-news-poy-to-kapnisma-kannavis-pithanos-prokalei-karkino-stoys-orcheis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ygeia/poy-to-kapnisma-kannavis-pithanos-prokalei-karkino-stoys-orcheis",
+      "title": "ΠΟΥ: Το κάπνισμα κάνναβης πιθανώς προκαλεί καρκίνο στους όρχεις",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/kapnisma-kannabes.jpg",
+      "text": "ΠΟΥ: Το κάπνισμα κάνναβης πιθανώς προκαλεί καρκίνο στους όρχεις",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-05T19:19:13.755Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ygeia/poy-to-kapnisma-kannavis-pithanos-prokalei-karkino-stoys-orcheis",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292051044156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292051044156174",
+          "at": "2026-12-05T19:19:30.695Z"
+        }
+      }
     },
     {
       "id": "20261205191818-news-ta-oskar-metakomizoyn-sto-youtube-me-symfonia-415-ekat-dolarion",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122291003798156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291003798156174",
           "at": "2026-11-27T14:24:52.884Z"
-        }
-      }
-    },
-    {
-      "id": "20261127141529-news-deutsche-welle-gsi-to-kalodio-poy-filodoxei-na-enosei-tin-eyropi-me-ti-mesi-anatoli",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/deutsche-welle-gsi-to-kalodio-poy-filodoxei-na-enosei-tin-eyropi-me-ti-mesi-anatoli",
-      "title": "Deutsche Welle: Gsi-Το καλώδιο που φιλοδοξεί να ενώσει την Ευρώπη με τη Μέση Ανατολή",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/27-11/gsi.jpg",
-      "text": "Deutsche Welle: Gsi-Το καλώδιο που φιλοδοξεί να ενώσει την Ευρώπη με τη Μέση Ανατολή",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-27T14:15:29.077Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/deutsche-welle-gsi-to-kalodio-poy-filodoxei-na-enosei-tin-eyropi-me-ti-mesi-anatoli",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291003198156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291003198156174",
-          "at": "2026-11-27T14:15:48.905Z"
         }
       }
     }
