@@ -9,7 +9,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/5-12/pyravlos.jpg",
     "summary": "Τουλάχιστον τέσσερις άνθρωποι σκοτώθηκαν σε μια «επίθεση μεγάλης κλίμακας» της Ρωσίας με τη χρήση drones και πυραύλων, η οποία είχε στόχο διάφορε...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "pasok-kinima-allagis-leyki-simaia-synthikologisis-petaxe-stin-kyvernisi-o-k-tsipras",
@@ -22,6 +22,18 @@
     "summary": "«Λευκή σημαία συνθηκολόγησης πέταξε στην κυβέρνηση ο κ. Τσίπρας. &ldquo;Κουράστηκε να μετράει σκάνδαλα&rdquo; δηλώνει σήμερα στην ανάρτηση του και πετά...",
     "author": null,
     "featured": false
+  },
+  {
+    "id": "ston-aera-i-stelechosi-tis-ypodieythynsis-astynomias-mesaras-kindynos-na-meinoyn-molis-8-astynomikoi",
+    "title": "Στον «αέρα» η στελέχωση της Υποδιεύθυνσης Αστυνομίας Μεσαράς – Κίνδυνος να μείνουν μόλις 8 αστυνομικοί!",
+    "url": "https://www.newshub.gr/el/kriti/ston-aera-i-stelechosi-tis-ypodieythynsis-astynomias-mesaras-kindynos-na-meinoyn-molis-8-astynomikoi",
+    "date": "2026-12-05T17:06:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/mesara-astynomia-3-1024x576.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/5-12/mesara-astynomia-3-1024x576.jpg",
+    "summary": "Σοβαρά προβλήματα στη στελέχωση της νεοϊδρυθείσας Υποδιεύθυνσης Αστυνομίας Μεσαράς καταγγέλλει η Ένωση Αστυνομικών Υπαλλήλων Νομού Ηρακλείου, κάνοντας λόγο γ...",
+    "author": null,
+    "featured": true
   },
   {
     "id": "poso-ayxanontai-oi-misthoi-eos-to-2030-oi-provlepseis-kai-ta-dedomena",
@@ -7212,18 +7224,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/ktiria.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/1-12/ktiria.jpg",
     "summary": "Τη δυνατότητα διόρθωσης των δηλωμένων τετραγωνικών μέτρων των ακινήτων τους αναμένεται να αποκτήσουν χιλιάδες ιδιοκτήτες, προκειμένου να δηλώσουν στους δήμου...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "epidoma-thermansis-mechri-tin-paraskeyi-oi-aitiseis-pote-tha-plirothei-i-a-dosi",
-    "title": "Επίδομα θέρμανσης: Μέχρι την Παρασκευή οι αιτήσεις - Πότε θα πληρωθεί η α' δόση",
-    "url": "https://www.newshub.gr/el/oikonomia/epidoma-thermansis-mechri-tin-paraskeyi-oi-aitiseis-pote-tha-plirothei-i-a-dosi",
-    "date": "2026-12-01T08:03:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/epidoma-thermanses-kaloripher.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/1-12/epidoma-thermanses-kaloripher.jpg",
-    "summary": "Μέχρι το τέλος της τρέχουσας εβδομάδας θα είναι ανοιχτή η ηλεκτρονική πλατφόρμα myΘέρμανση της ΑΑΔΕ, στην οποία μπορούν να υποβληθούν αιτήσεις για το επίδο...",
     "author": null,
     "featured": false
   },
