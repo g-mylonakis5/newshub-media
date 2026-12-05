@@ -1,5 +1,17 @@
 [
   {
+    "id": "kriti-dyo-anilikoi-synelifthisan-gia-ti-diakinisi-ton-paratypon-metanaston",
+    "title": "Κρήτη: Δύο ανήλικοι συνελήφθησαν για τη διακίνηση των παράτυπων μεταναστών",
+    "url": "https://www.newshub.gr/el/kriti/kriti-dyo-anilikoi-synelifthisan-gia-ti-diakinisi-ton-paratypon-metanaston",
+    "date": "2026-12-05T16:12:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/metanastes-aktetete.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/5-12/metanastes-aktetete.jpg",
+    "summary": "Σε δύο από τις δεκάδες περίπτωσεις αφίξεων παράτυπων μεταναστών, είχαμε τη σύλληψη νεαρών ατόμων που φέρονται ως οι διακινητές.\r\n\r\nΣτην πρώτη περιπτωση και α...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "imathia-pyrkagia-se-monokatoikia-sto-kydonochori-tethike-ypo-elegcho-amesa",
     "title": "Ημαθία: Πυρκαγιά σε μονοκατοικία στο Κυδωνοχώρι – Τέθηκε υπό έλεγχο άμεσα",
     "url": "https://www.newshub.gr/el/ellada/imathia-pyrkagia-se-monokatoikia-sto-kydonochori-tethike-ypo-elegcho-amesa",
@@ -57,7 +69,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/5-12/phragma-aposeleme-gemato.jpg",
     "summary": "Ενόψει της επικείμενης διαδικασίας υπερχείλισης του Φράγματος Αποσελέμη, η οποία αναμένεται εντός των επόμενων ωρών, ο Διευθύνων Σύμβουλος του  Οργανισμ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "saoydiki-aravia-katarripsi-enos-drone-ton-choythi-apo-tin-yemeni",
@@ -7212,18 +7224,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/karness.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/1-12/karness.jpg",
     "summary": "Σήμερα Τρίτη θα οδηγηθεί στην τελευταία του κατοικία ο 24χρονος Γιώργος Καρνής που βρέθηκε νεκρός στο διαμέρισμα όπου διέμενε στην Αθήνα.\r\n\r\nΠρόκειται για το...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "sfagi-me-tis-epidotiseis-oi-agrotes-eidan-poly-ligotera-chrimata-stoys-logariasmoys",
-    "title": "«Σφαγή» με τις επιδοτήσεις - Οι αγρότες είδαν πολύ λιγότερα χρήματα στους λογαριασμούς",
-    "url": "https://www.newshub.gr/el/kriti/sfagi-me-tis-epidotiseis-oi-agrotes-eidan-poly-ligotera-chrimata-stoys-logariasmoys",
-    "date": "2026-12-01T07:00:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/euro-cheri.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/1-12/euro-cheri.jpg",
-    "summary": "«Πετσοκομμένα» είδαν τα χρήματα της προκαταβολής της βασικής ενίσχυσης του 2026 στους τραπεζικούς λογαριασμούς τους οι αγρότες.\r\n\r\nΜιλάμε για χρή...",
     "author": null,
     "featured": false
   },
