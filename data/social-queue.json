@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261205142749-news-foros-eisodimatos-enfia-teli-kykloforias-kai-ilektronikes-apodeixeis-eos-tin-protochronia",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/foros-eisodimatos-enfia-teli-kykloforias-kai-ilektronikes-apodeixeis-eos-tin-protochronia",
+      "title": "Φόρος εισοδήματος, ΕΝΦΙΑ, τέλη κυκλοφορίας και ηλεκτρονικές αποδείξεις έως την Πρωτοχρονιά",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/ypologismoi.jpg",
+      "text": "Φόρος εισοδήματος, ΕΝΦΙΑ, τέλη κυκλοφορίας και ηλεκτρονικές αποδείξεις έως την Πρωτοχρονιά",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-05T14:27:49.805Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/oikonomia/foros-eisodimatos-enfia-teli-kykloforias-kai-ilektronikes-apodeixeis-eos-tin-protochronia"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
