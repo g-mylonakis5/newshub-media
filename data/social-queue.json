@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261205191818-news-ta-oskar-metakomizoyn-sto-youtube-me-symfonia-415-ekat-dolarion",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/sugar/ta-oskar-metakomizoyn-sto-youtube-me-symfonia-415-ekat-dolarion",
-      "title": "Τα Όσκαρ μετακομίζουν στο Youtube με συμφωνία 415 εκατ. δολαρίων",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/oskar.jpg",
-      "text": "Τα Όσκαρ μετακομίζουν στο Youtube με συμφωνία 415 εκατ. δολαρίων",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-05T19:18:18.686Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/sugar/ta-oskar-metakomizoyn-sto-youtube-me-symfonia-415-ekat-dolarion"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261205191818-news-ta-oskar-metakomizoyn-sto-youtube-me-symfonia-415-ekat-dolarion",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/sugar/ta-oskar-metakomizoyn-sto-youtube-me-symfonia-415-ekat-dolarion",
+      "title": "Τα Όσκαρ μετακομίζουν στο Youtube με συμφωνία 415 εκατ. δολαρίων",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/oskar.jpg",
+      "text": "Τα Όσκαρ μετακομίζουν στο Youtube με συμφωνία 415 εκατ. δολαρίων",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-05T19:18:18.686Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/sugar/ta-oskar-metakomizoyn-sto-youtube-me-symfonia-415-ekat-dolarion",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292050918156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292050918156174",
+          "at": "2026-12-05T19:18:33.031Z"
+        }
+      }
     },
     {
       "id": "20261205142749-news-foros-eisodimatos-enfia-teli-kykloforias-kai-ilektronikes-apodeixeis-eos-tin-protochronia",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122291003198156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291003198156174",
           "at": "2026-11-27T14:15:48.905Z"
-        }
-      }
-    },
-    {
-      "id": "20261127141258-news-irakleio-se-exelixi-oi-ergasies-apokatastasi-stin-krini-morozini-pote-tha-trexei-xana-nero-apo-ta-istorika-liontaria",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/irakleio-se-exelixi-oi-ergasies-apokatastasi-stin-krini-morozini-pote-tha-trexei-xana-nero-apo-ta-istorika-liontaria",
-      "title": "Ηράκλειο: Σε εξέλιξη οι εργασίες αποκατάσταση στην Κρήνη Μοροζίνι – Πότε θα τρέξει ξανά νερό από τα ιστορικά \"Λιοντάρια\"",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/27-11/liontaria-krene-morozini-.jpg",
-      "text": "Ηράκλειο: Σε εξέλιξη οι εργασίες αποκατάσταση στην Κρήνη Μοροζίνι – Πότε θα τρέξει ξανά νερό από τα ιστορικά \"Λιοντάρια\"",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-27T14:12:58.443Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/irakleio-se-exelixi-oi-ergasies-apokatastasi-stin-krini-morozini-pote-tha-trexei-xana-nero-apo-ta-istorika-liontaria",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291002658156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291002658156174",
-          "at": "2026-11-27T14:13:15.646Z"
         }
       }
     }
