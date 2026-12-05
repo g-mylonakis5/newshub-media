@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261205084341-news-tramp-an-i-nvidia-chasei-ton-choyangk-mporei-na-teleiosei",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/tramp-an-i-nvidia-chasei-ton-choyangk-mporei-na-teleiosei",
-      "title": "Τραμπ: Αν η Nvidia χάσει τον Χουάνγκ μπορεί να «τελειώσει»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/xoya.jpg",
-      "text": "Τραμπ: Αν η Nvidia χάσει τον Χουάνγκ μπορεί να «τελειώσει»",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-05T08:43:41.351Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/tramp-an-i-nvidia-chasei-ton-choyangk-mporei-na-teleiosei"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261205084341-news-tramp-an-i-nvidia-chasei-ton-choyangk-mporei-na-teleiosei",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/tramp-an-i-nvidia-chasei-ton-choyangk-mporei-na-teleiosei",
+      "title": "Τραμπ: Αν η Nvidia χάσει τον Χουάνγκ μπορεί να «τελειώσει»",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/xoya.jpg",
+      "text": "Τραμπ: Αν η Nvidia χάσει τον Χουάνγκ μπορεί να «τελειώσει»",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-05T08:43:41.351Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/tramp-an-i-nvidia-chasei-ton-choyangk-mporei-na-teleiosei",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291994980156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291994980156174",
+          "at": "2026-12-05T08:43:57.389Z"
+        }
+      }
     },
     {
       "id": "20261205081523-news-programma-kata-tis-pachysarkias-neos-kyklos-therapeion-gia-43-500-polites-apo-to-2027",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122290974596156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290974596156174",
           "at": "2026-11-27T09:19:29.621Z"
-        }
-      }
-    },
-    {
-      "id": "20261127091708-news-irakleio-xekinoyn-oi-dia-zosis-ergasies-toy-diethnoys-synedrioy-metanus-kentrikos-omilitis-o-proedros-toy-ite",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/irakleio-xekinoyn-oi-dia-zosis-ergasies-toy-diethnoys-synedrioy-metanus-kentrikos-omilitis-o-proedros-toy-ite",
-      "title": "Ηράκλειο: Ξεκινούν οι δια ζώσης εργασίες του διεθνούς συνεδρίου Metanus – Κεντρικός ομιλητής ο πρόεδρος του ΙΤΕ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/27-11/charmandares-basiles.jpg",
-      "text": "Ηράκλειο: Ξεκινούν οι δια ζώσης εργασίες του διεθνούς συνεδρίου Metanus – Κεντρικός ομιλητής ο πρόεδρος του ΙΤΕ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-27T09:17:08.524Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/irakleio-xekinoyn-oi-dia-zosis-ergasies-toy-diethnoys-synedrioy-metanus-kentrikos-omilitis-o-proedros-toy-ite",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290974260156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290974260156174",
-          "at": "2026-11-27T09:17:24.778Z"
         }
       }
     }
