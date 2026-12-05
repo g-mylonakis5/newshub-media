@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261205065206-news-xakers-apo-ti-voreia-korea-piso-apo-tin-kyvernoepithesi-stoys-servers-tis-genikis-grammateias-pliroforiakon-systimaton",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/xakers-apo-ti-voreia-korea-piso-apo-tin-kyvernoepithesi-stoys-servers-tis-genikis-grammateias-pliroforiakon-systimaton",
+      "title": "Xάκερς από τη Βόρεια Κορέα πίσω από την κυβερνοεπίθεση στους Servers της Γενικής Γραμματείας Πληροφοριακών Συστημάτων",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/xak.jpg",
+      "text": "Xάκερς από τη Βόρεια Κορέα πίσω από την κυβερνοεπίθεση στους Servers της Γενικής Γραμματείας Πληροφοριακών Συστημάτων",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-05T06:52:06.524Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ellada/xakers-apo-ti-voreia-korea-piso-apo-tin-kyvernoepithesi-stoys-servers-tis-genikis-grammateias-pliroforiakon-systimaton"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
