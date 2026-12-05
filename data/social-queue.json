@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261205215837-news-kyvernoepithesi-sti-ggps-se-anavathmisi-apodidetai-to-provlima-sto-pothen-esches-ektos-leitoyrgias-gia-na-anavathmistei-kai-to-myaade",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/kyvernoepithesi-sti-ggps-se-anavathmisi-apodidetai-to-provlima-sto-pothen-esches-ektos-leitoyrgias-gia-na-anavathmistei-kai-to-myaade",
+      "title": "Κυβερνοεπίθεση στη ΓΓΠΣ: Σε αναβάθμιση αποδίδεται το πρόβλημα στο «πόθεν έσχες» - Εκτός λειτουργίας για να αναβαθμιστεί και το Myaade",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/chaker2.jpg",
+      "text": "Κυβερνοεπίθεση στη ΓΓΠΣ: Σε αναβάθμιση αποδίδεται το πρόβλημα στο «πόθεν έσχες» - Εκτός λειτουργίας για να αναβαθμιστεί και το Myaade",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-05T21:58:37.681Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/kyvernoepithesi-sti-ggps-se-anavathmisi-apodidetai-to-provlima-sto-pothen-esches-ektos-leitoyrgias-gia-na-anavathmistei-kai-to-myaade"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
