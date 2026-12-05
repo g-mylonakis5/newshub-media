@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261205065206-news-xakers-apo-ti-voreia-korea-piso-apo-tin-kyvernoepithesi-stoys-servers-tis-genikis-grammateias-pliroforiakon-systimaton",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/xakers-apo-ti-voreia-korea-piso-apo-tin-kyvernoepithesi-stoys-servers-tis-genikis-grammateias-pliroforiakon-systimaton",
-      "title": "Xάκερς από τη Βόρεια Κορέα πίσω από την κυβερνοεπίθεση στους Servers της Γενικής Γραμματείας Πληροφοριακών Συστημάτων",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/xak.jpg",
-      "text": "Xάκερς από τη Βόρεια Κορέα πίσω από την κυβερνοεπίθεση στους Servers της Γενικής Γραμματείας Πληροφοριακών Συστημάτων",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-05T06:52:06.524Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/ellada/xakers-apo-ti-voreia-korea-piso-apo-tin-kyvernoepithesi-stoys-servers-tis-genikis-grammateias-pliroforiakon-systimaton"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261205065206-news-xakers-apo-ti-voreia-korea-piso-apo-tin-kyvernoepithesi-stoys-servers-tis-genikis-grammateias-pliroforiakon-systimaton",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/xakers-apo-ti-voreia-korea-piso-apo-tin-kyvernoepithesi-stoys-servers-tis-genikis-grammateias-pliroforiakon-systimaton",
+      "title": "Xάκερς από τη Βόρεια Κορέα πίσω από την κυβερνοεπίθεση στους Servers της Γενικής Γραμματείας Πληροφοριακών Συστημάτων",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/xak.jpg",
+      "text": "Xάκερς από τη Βόρεια Κορέα πίσω από την κυβερνοεπίθεση στους Servers της Γενικής Γραμματείας Πληροφοριακών Συστημάτων",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-05T06:52:06.524Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ellada/xakers-apo-ti-voreia-korea-piso-apo-tin-kyvernoepithesi-stoys-servers-tis-genikis-grammateias-pliroforiakon-systimaton",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291984546156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291984546156174",
+          "at": "2026-12-05T06:52:22.028Z"
+        }
+      }
     },
     {
       "id": "20261204215110-news-diereynontai-i-fysi-kai-i-ektasi-toy-peristatikoy-anaferei-to-ypoyrgeio-gia-tin-epithesi-epese-to-pothen-esches-den-yparchoyn-endeixeis-diarrois-eyaisthiton-dedomenon",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122290964414156174",
           "url": "https://www.facebook.com/202690759587075/posts/122290964414156174",
           "at": "2026-11-27T07:25:38.118Z"
-        }
-      }
-    },
-    {
-      "id": "20261127070957-news-kriti-erchontai-ischyres-kataigides-kai-thyellodeis-anemoi-tin-kyriaki-ektakto-deltio-epideinosis-toy-kairoy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/kriti-erchontai-ischyres-kataigides-kai-thyellodeis-anemoi-tin-kyriaki-ektakto-deltio-epideinosis-toy-kairoy",
-      "title": "Κρήτη: Έρχονται ισχυρές καταιγίδες και θυελλώδεις άνεμοι την Κυριακή – Έκτακτο δελτίο επιδείνωσης του καιρού",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/27-11/kataigida.jpg",
-      "text": "Κρήτη: Έρχονται ισχυρές καταιγίδες και θυελλώδεις άνεμοι την Κυριακή – Έκτακτο δελτίο επιδείνωσης του καιρού",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-27T07:09:57.928Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/kriti-erchontai-ischyres-kataigides-kai-thyellodeis-anemoi-tin-kyriaki-ektakto-deltio-epideinosis-toy-kairoy",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122290962860156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122290962860156174",
-          "at": "2026-11-27T07:10:22.647Z"
         }
       }
     }
