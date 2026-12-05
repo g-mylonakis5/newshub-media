@@ -56,7 +56,7 @@
     "",
     "Ό,τι αφήσεις κενό ή σβήσεις, το αποφασίζει μόνο του το build."
   ],
-  "featured": "Buzzsprout-20224268",
+  "featured": "https://www.newshub.gr/el/geopolitiki/petros-papakonstantinoy-ta-cheirotera-einai-mprosta-mas-yparchei-kindynos-oi-eyropaikes-chores-na-metatrapoyn-se-akyvernites-politeies-podcast",
   "featuredUntil": "2026-12-11",
   "secondary": [],
   "latest": [
@@ -144,6 +144,10 @@
     ]
   },
   "featuredPrev": [
+    {
+      "ref": "Buzzsprout-20224268",
+      "hero": ""
+    },
     {
       "ref": "arthro/to-newshubmedia-gr-einai-ston-aera.html",
       "hero": ""
