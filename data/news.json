@@ -1,5 +1,17 @@
 [
   {
+    "id": "hrakleio-sto-nosokomeio-sovara-traymatismenos-meta-to-trochaio-sto-skalani-vinteo",
+    "title": "Hράκλειο: Στο νοσοκομείο σοβαρά τραυματισμένος μετά το τροχαίο στο Σκαλάνι (Βίντεο)",
+    "url": "https://www.newshub.gr/el/kriti/hrakleio-sto-nosokomeio-sovara-traymatismenos-meta-to-trochaio-sto-skalani-vinteo",
+    "date": "2026-12-05T14:05:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/65u3jtyjmyfumh.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/5-12/65u3jtyjmyfumh.jpg",
+    "summary": "Στο νοσοκομείο νοσηλεύεται ο οδηγός του ενός εκ των δύο αυτοκινήτων, τα οποία ενεπλάκησαν στο σοβαρό τροχαίο, το οποίο σημειώθηκε στο Σκαλάνι.\r\n\r\nΟ 53χρονος,...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "tragodia-sta-trikala-nekro-vrefos-38-imeron",
     "title": "Τραγωδία στα Τρίκαλα: Νεκρό βρέφος 38 ημερών",
     "url": "https://www.newshub.gr/el/ellada/tragodia-sta-trikala-nekro-vrefos-38-imeron",
@@ -81,7 +93,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/5-12/epitages.jpg",
     "summary": "Εγκληματική οργάνωση που δραστηριοποιούνταν στην κατάρτιση, διακίνηση και ρευστοποίηση πλαστών επιταγών ανά την επικράτεια, συνολικής αναγραφόμενης αξίας άνω...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "christoygenna-pote-kleinoyn-ta-scholeia-kai-oi-paidikoi-stathmoi-pote-anoigoyn-poies-oi-argies-toy-2027",
@@ -7212,18 +7224,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/anogeia-kefalogiannis_-_rethymno_nea_1796060089.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/1-12/anogeia-kefalogiannis_-_rethymno_nea_1796060089.jpg",
     "summary": "Στα Ανώγεια βρέθηκε το πρωί του Σαββάτου ο βουλευτής Ρεθύμνου Γιάννης Κεφαλογιάννης, στο πλαίσιο επίσκεψης με επίκεντρο την πορεία των έργων που υλοποιούνται...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "aade-poioi-tha-lavoyn-amesa-ravasakia",
-    "title": "ΑΑΔΕ: Ποιοι θα λάβουν άμεσα «ραβασάκια»",
-    "url": "https://www.newshub.gr/el/oikonomia/aade-poioi-tha-lavoyn-amesa-ravasakia",
-    "date": "2026-12-01T05:34:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/eforia-foroi-d-960x565.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/1-12/eforia-foroi-d-960x565.jpg",
-    "summary": "Χιλιάδες ειδοποιητήρια σε φορολογουμένους που δεν υπέβαλαν φορολογικές δηλώσεις ή εμφάνισαν αδήλωτα εισοδήματα ετοιμάζεται να αποστείλει τις επόμενες ημέρες ...",
     "author": null,
     "featured": false
   },
