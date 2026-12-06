@@ -1,5 +1,17 @@
 [
   {
+    "id": "kriti-thlipsi-gia-ton-thanato-toy-panagioti-fragkioydaki-i-synenteyxi-sto-newshub-gr-enos-protoporoy-tis-rok-skinis-toy-irakleioy",
+    "title": "Κρήτη: Θλίψη για τον θάνατο του Παναγιώτη Φραγκιουδάκη – Η συνέντευξή στο Newshub.gr ενός πρωτοπόρου της ροκ σκηνής του Ηρακλείου",
+    "url": "https://www.newshub.gr/el/kriti/kriti-thlipsi-gia-ton-thanato-toy-panagioti-fragkioydaki-i-synenteyxi-sto-newshub-gr-enos-protoporoy-tis-rok-skinis-toy-irakleioy",
+    "date": "2026-12-06T10:14:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/panagiotes-phrankioudakes.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/6-12/panagiotes-phrankioudakes.jpg",
+    "summary": "Βαθιά θλίψη έχει προκαλέσει στο Μαλεβίζι και το Ηράκλειο η είδηση του θανάτου του Παναγιώτη Φραγκιουδάκη, ενός ανθρώπου που άφησε το δικό του αποτύπωμα στη ν...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "prokrimatika-euro-2028-simera-i-klirosi-oi-pithanoi-antipaloi-tis-ethnikis",
     "title": "Προκριματικά Euro 2028: Σήμερα η κλήρωση, οι πιθανοί αντίπαλοι της Εθνικής",
     "url": "https://www.newshub.gr/el/athlitika/prokrimatika-euro-2028-simera-i-klirosi-oi-pithanoi-antipaloi-tis-ethnikis",
@@ -141,7 +153,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/6-12/aerodromio-erakleiou-me-ydatographema.jpg",
     "summary": "Τραγική κατάληξη είχε περιστατικό που σημειώθηκε το βράδυ του Σαββάτου 5 Δεκεμβρίου, όταν αεροσκάφος που εκτελούσε πτήση από την Αίγυπτο προς τη Φρανκφούρτη ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "polemiko-naytiko-chtizontas-ton-stolo-tis-kyriarchias-se-aigaio-kai-anatoliki-mesogeio",
@@ -7220,18 +7232,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/76fc5afe84b54cc0ab6bd5eb6a28aca0.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/1-12/76fc5afe84b54cc0ab6bd5eb6a28aca0.jpg",
     "summary": "Με απόφαση του Αναπληρωτή Υπουργού Εθνικής Οικονομίας και Οικονομικών, κ. Νίκου Παπαθανάση δημοσιεύθηκε η απόφαση ένταξης του Ταμείου Ευρεσιτεχνιών (Patent F...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "metanasteytiko-eprepe-na-eichame-organothei-noritera-kai-kalytera-leei-o-proedros-tis-ped-kritis",
-    "title": "Μεταναστευτικό: «Έπρεπε να είχαμε οργανωθεί νωρίτερα και καλύτερα», λέει ο πρόεδρος της ΠΕΔ Κρήτης",
-    "url": "https://www.newshub.gr/el/kriti/metanasteytiko-eprepe-na-eichame-organothei-noritera-kai-kalytera-leei-o-proedros-tis-ped-kritis",
-    "date": "2026-12-01T13:45:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/metaaa.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/1-12/metaaa.jpg",
-    "summary": "Τις πιο δύσκολες ώρες από την έναρξη του μεταναστευτικού ζητήματος στο νησί βιώνει η Κρήτη. 3.300 μετανάστες έφτασαν στο νησί εν μέσω κάκιστων καιρικών συνθη...",
     "author": null,
     "featured": false
   },
