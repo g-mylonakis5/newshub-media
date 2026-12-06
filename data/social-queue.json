@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261206163909-news-syndromo-orasis-ypologisti-pos-prokaleitai-ta-charaktiristika-toy-kai-pos-antimetopizetai",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ygeia/syndromo-orasis-ypologisti-pos-prokaleitai-ta-charaktiristika-toy-kai-pos-antimetopizetai",
-      "title": "Σύνδρομο όρασης υπολογιστή: Πως προκαλείται, τα χαρακτηριστικά του και πως αντιμετωπίζεται",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/matia-ypologistes-orase-pexels.jpg",
-      "text": "Σύνδρομο όρασης υπολογιστή: Πως προκαλείται, τα χαρακτηριστικά του και πως αντιμετωπίζεται",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-06T16:39:09.199Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ygeia/syndromo-orasis-ypologisti-pos-prokaleitai-ta-charaktiristika-toy-kai-pos-antimetopizetai"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261206163909-news-syndromo-orasis-ypologisti-pos-prokaleitai-ta-charaktiristika-toy-kai-pos-antimetopizetai",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ygeia/syndromo-orasis-ypologisti-pos-prokaleitai-ta-charaktiristika-toy-kai-pos-antimetopizetai",
+      "title": "Σύνδρομο όρασης υπολογιστή: Πως προκαλείται, τα χαρακτηριστικά του και πως αντιμετωπίζεται",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/matia-ypologistes-orase-pexels.jpg",
+      "text": "Σύνδρομο όρασης υπολογιστή: Πως προκαλείται, τα χαρακτηριστικά του και πως αντιμετωπίζεται",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-06T16:39:09.199Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ygeia/syndromo-orasis-ypologisti-pos-prokaleitai-ta-charaktiristika-toy-kai-pos-antimetopizetai",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292163688156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292163688156174",
+          "at": "2026-12-06T16:39:27.472Z"
+        }
+      }
     },
     {
       "id": "20261206163758-news-kyvernoepithesi-sti-geniki-grammateia-pliroforiakon-systimaton-na-allazete-sychna-kodikoys-i-systasi-pros-toys-polites",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122291036480156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291036480156174",
           "at": "2026-11-27T20:24:12.106Z"
-        }
-      }
-    },
-    {
-      "id": "20261127195812-news-inomeno-vasileio-den-yparchoyn-endeixeis-diarrois-prosopikon-dedomenon-meta-tin-kyvernoepithesi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/inomeno-vasileio-den-yparchoyn-endeixeis-diarrois-prosopikon-dedomenon-meta-tin-kyvernoepithesi",
-      "title": "Ηνωμένο Βασίλειο: Δεν υπάρχουν ενδείξεις διαρροής προσωπικών δεδομένων μετά την κυβερνοεπίθεση",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/27-11/cyberattack2.jpg",
-      "text": "Ηνωμένο Βασίλειο: Δεν υπάρχουν ενδείξεις διαρροής προσωπικών δεδομένων μετά την κυβερνοεπίθεση",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-27T19:58:12.179Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/inomeno-vasileio-den-yparchoyn-endeixeis-diarrois-prosopikon-dedomenon-meta-tin-kyvernoepithesi",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291034416156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291034416156174",
-          "at": "2026-11-27T19:58:28.505Z"
         }
       }
     }
