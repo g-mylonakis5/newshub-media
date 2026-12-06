@@ -1,5 +1,17 @@
 [
   {
+    "id": "pagkosmios-synagermos-gia-tis-kyvernoepitheseis-prepei-na-morfothoyme-os-chora-lene-oi-eidikoi",
+    "title": "Παγκόσμιος συναγερμός για τις κυβερνοεπιθέσεις – «Πρέπει να μορφωθούμε ως χώρα», λένε οι ειδικοί",
+    "url": "https://www.newshub.gr/el/tech-hub/pagkosmios-synagermos-gia-tis-kyvernoepitheseis-prepei-na-morfothoyme-os-chora-lene-oi-eidikoi",
+    "date": "2026-12-06T15:23:00.000Z",
+    "category": "Tech-Hub",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/pexels-thales13-41223938-1024x683.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/6-12/pexels-thales13-41223938-1024x683.jpg",
+    "summary": "Τις μεγάλες προκλήσεις που φέρνει η τεχνητή νοημοσύνη, με έμφαση στην κυβερνοασφάλεια, την εκπαίδευση και την ανάγκη διεθνούς συνεργασίας, ανέδειξαν ο Στέφαν...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "spitakia-anakyklosis-emeis-elegchoyme-ti-nomimotita-ton-symvaseon-prospatheia-ekfovismoy-dikastikon-leitoyrgon-apanta-to-elegktiko-synedrio",
     "title": "Σπιτάκια ανακύκλωσης: «Εμείς ελέγχουμε τη νομιμότητα των συμβάσεων - Προσπάθεια εκφοβισμού δικαστικών λειτουργών», απαντά το Ελεγκτικό Συνέδριο",
     "url": "https://www.newshub.gr/el/ellada/spitakia-anakyklosis-emeis-elegchoyme-ti-nomimotita-ton-symvaseon-prospatheia-ekfovismoy-dikastikon-leitoyrgon-apanta-to-elegktiko-synedrio",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/6-12/spitakia-anakyklwsis-mak.jpg",
     "summary": "Τα όρια της αρμοδιότητάς του κατά τον προσυμβατικό έλεγχο των δημόσιων συμβάσεων διευκρινίζει το Ελεγκτικό Συνέδριο, με ανακοίνωσή του απαντώντας σε δημοσιεύ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "synantisi-mitsotaki-me-ton-seichi-al-thani-epi-tapitos-zitimata-ependyseon-kai-mesi-anatoli",
@@ -7220,18 +7232,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/karditsa-kynhgos1-01122026-1200x675.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/1-12/karditsa-kynhgos1-01122026-1200x675.jpg",
     "summary": "Χωρίς αποτέλεσμα ολοκληρώθηκαν στην Καρδίτσα οι έρευνες των στελεχών της 8ης ΕΜΑΚ, πυροσβεστών καθώς και εθελοντών για τον εντοπισμό του 23χρονου κυνηγού. Ο ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "kakokairia-argos-apagoreytiko-apoploy-kai-stin-kriti-demena-ta-ploia-sta-limania",
-    "title": "Κακοκαιρία «Άργος»: Απαγορευτικό απόπλου και στην Κρήτη-Δεμένα τα πλοία στα λιμάνια",
-    "url": "https://www.newshub.gr/el/ellada/kakokairia-argos-apagoreytiko-apoploy-kai-stin-kriti-demena-ta-ploia-sta-limania",
-    "date": "2026-12-01T17:16:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/apagoj.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/1-12/apagoj.jpg",
-    "summary": "Σε ισχύ τέθηκε απαγορευτικό απόπλου στα λιμάνια της Κρήτης, λόγω των δυσμενών καιρικών συνθηκών και των ισχυρών ανέμων που πνέουν στο Αιγαίο.\r\n\r\nΤο απαγορευτ...",
     "author": null,
     "featured": false
   },
