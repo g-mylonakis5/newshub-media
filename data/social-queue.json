@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261206070622-news-oaka-kai-neo-karaiskaki-olos-o-schediasmos-toy-olympiakoy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/athlitika/oaka-kai-neo-karaiskaki-olos-o-schediasmos-toy-olympiakoy",
-      "title": "ΟΑΚΑ και νέο Καραϊσκάκη: Όλος ο σχεδιασμός του Ολυμπιακού",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/8-3.jpg",
-      "text": "ΟΑΚΑ και νέο Καραϊσκάκη: Όλος ο σχεδιασμός του Ολυμπιακού",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-06T07:06:22.242Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/athlitika/oaka-kai-neo-karaiskaki-olos-o-schediasmos-toy-olympiakoy"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261206070622-news-oaka-kai-neo-karaiskaki-olos-o-schediasmos-toy-olympiakoy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/athlitika/oaka-kai-neo-karaiskaki-olos-o-schediasmos-toy-olympiakoy",
+      "title": "ΟΑΚΑ και νέο Καραϊσκάκη: Όλος ο σχεδιασμός του Ολυμπιακού",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/8-3.jpg",
+      "text": "ΟΑΚΑ και νέο Καραϊσκάκη: Όλος ο σχεδιασμός του Ολυμπιακού",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-06T07:06:22.242Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/athlitika/oaka-kai-neo-karaiskaki-olos-o-schediasmos-toy-olympiakoy",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292108950156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292108950156174",
+          "at": "2026-12-06T07:06:37.236Z"
+        }
+      }
     },
     {
       "id": "20261206064802-news-christoygenna-pote-kleinoyn-ta-scholeia-kai-oi-paidikoi-stathmoi-pote-anoigoyn-poies-oi-argies-toy-2027",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122291025356156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291025356156174",
           "at": "2026-11-27T18:47:22.684Z"
-        }
-      }
-    },
-    {
-      "id": "20261127184551-news-kriti-choris-stamatimo-oi-metanasteytikes-roes-nees-afixeis-sta-notia-paralia",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/kriti-choris-stamatimo-oi-metanasteytikes-roes-nees-afixeis-sta-notia-paralia",
-      "title": "Κρήτη: Χωρίς σταματημό οι μεταναστευτικές ροές-Νέες αφίξεις στα νότια παράλια",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/27-11/metanastes-genike.jpg",
-      "text": "Κρήτη: Χωρίς σταματημό οι μεταναστευτικές ροές-Νέες αφίξεις στα νότια παράλια",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-27T18:45:51.847Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/kriti-choris-stamatimo-oi-metanasteytikes-roes-nees-afixeis-sta-notia-paralia",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291025062156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291025062156174",
-          "at": "2026-11-27T18:46:06.919Z"
         }
       }
     }
