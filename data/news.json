@@ -1,5 +1,29 @@
 [
   {
+    "id": "i-ereyna-diexagetai-gia-tin-nvidia-kai-ochi-gia-alla-pithana-egklimata-dilose-o-genikos-eisaggeleas-ton-ipa",
+    "title": "«Η έρευνα διεξάγεται για την Nvidia και όχι για άλλα πιθανά εγκλήματα», δήλωσε ο Γενικός Εισαγγελέας των ΗΠΑ",
+    "url": "https://www.newshub.gr/el/geopolitiki/i-ereyna-diexagetai-gia-tin-nvidia-kai-ochi-gia-alla-pithana-egklimata-dilose-o-genikos-eisaggeleas-ton-ipa",
+    "date": "2026-12-06T17:30:00.000Z",
+    "category": "Γεωπολιτική",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/todd-blanche.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/6-12/todd-blanche.jpg",
+    "summary": "Καθώς εντείνονται οι έρευνες για τη Nvidia και τον διευθύνοντα σύμβουλό της, εν μέσω αυξανόμενων ανησυχιών ότι τα προηγμένα τσιπ τεχνητής νοημοσύνης της εται...",
+    "author": null,
+    "featured": false
+  },
+  {
+    "id": "chania-sto-nosokomeio-ilikiomenos-me-trayma-apo-oplo",
+    "title": "Χανιά: Στο νοσοκομείο ηλικιωμένος με τραύμα από όπλο",
+    "url": "https://www.newshub.gr/el/kriti/chania-sto-nosokomeio-ilikiomenos-me-trayma-apo-oplo",
+    "date": "2026-12-06T17:26:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/nosokomeio.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/6-12/nosokomeio.jpg",
+    "summary": "Τέλος στη ζωή του αποπειράθηκε να δώσει ένας 74χρονος άνδρας το απόγευμα της Κυριακής, σε χωριό του Δήμου Καντάνου-Σελίνου.\r\n\r\nΣύμφωνα με πληροφορίες, του za...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "iran-gia-proti-fora-adeies-odigisis-motosikletas-stis-gynaikes",
     "title": "Ιράν: Για πρώτη φορά άδειες οδήγησης μοτοσικλέτας στις γυναίκες",
     "url": "https://www.newshub.gr/el/kosmos/iran-gia-proti-fora-adeies-odigisis-motosikletas-stis-gynaikes",
@@ -69,7 +93,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/6-12/lagokefalos-psari1.jpg",
     "summary": "Στο στάδιο της εφαρμογής περνά το πιλοτικό σχέδιο για τον περιορισμό του λαγοκέφαλου στις θάλασσες της Κρήτης και του Νοτίου Αιγαίου, με τους επαγγελματίες α...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "takis-theodorikakos-diafaneia-pantoy-ochi-sto-kynigi-magisson-kai-sti-sykofantiki-stochopoiisi",
@@ -7208,30 +7232,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/maxairi-karampit-01122026-1200x675.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/1-12/maxairi-karampit-01122026-1200x675.jpg",
     "summary": "Το κατώφλι του Α&rsquo; ανακριτή Βόλου πέρασαν οι δύο ανήλικοι μαθητές Γυμνασίου που συνελήφθησαν από αστυνομικούς, μετά από περιστατικό που καταγγέλθηκε στη...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "vroches-stin-kriti-se-poies-perioches-katagrafikan-ta-ypsilotera-pososta-vrochoptoseon-1",
-    "title": "Βροχές στην Κρήτη: Σε ποιες περιοχές καταγράφηκαν τα υψηλότερα ποσοστά βροχοπτώσεων",
-    "url": "https://www.newshub.gr/el/kriti/vroches-stin-kriti-se-poies-perioches-katagrafikan-ta-ypsilotera-pososta-vrochoptoseon-1",
-    "date": "2026-12-01T18:34:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/broxh-2.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/1-12/broxh-2.jpg",
-    "summary": "Σημαντικές βροχοπτώσεις εκδηλώθηκαν σήμερα στην Εύβοια και στην Κρήτη.\r\n\r\nΣύμφωνα με τα όσα κατέγραψε το Εθνικό Αστεροσκοπείο Αθηνών/meteo.gr, έως τις 19:00 ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "kina-mystiki-dokimi-diastimikoy-oploy-anisychia-stis-ipa",
-    "title": "Κίνα: Μυστική δοκιμή διαστημικού όπλου -Ανησυχία στις ΗΠΑ",
-    "url": "https://www.newshub.gr/el/kosmos/kina-mystiki-dokimi-diastimikoy-oploy-anisychia-stis-ipa",
-    "date": "2026-12-01T18:31:00.000Z",
-    "category": "Κόσμος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/5f04b172-china-rocket.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/1-12/5f04b172-china-rocket.jpg",
-    "summary": "Η Κίνα πραγματοποίησε τις τελευταίες εβδομάδες δοκιμή διαστημικού όπλου σε τροχιά γύρω από τη Γη, προκαλώντας ανησυχία στους κόλπους της αμερικανικής κυβέρνη...",
     "author": null,
     "featured": false
   },
