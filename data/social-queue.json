@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261206070622-news-oaka-kai-neo-karaiskaki-olos-o-schediasmos-toy-olympiakoy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/athlitika/oaka-kai-neo-karaiskaki-olos-o-schediasmos-toy-olympiakoy",
+      "title": "ΟΑΚΑ και νέο Καραϊσκάκη: Όλος ο σχεδιασμός του Ολυμπιακού",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/8-3.jpg",
+      "text": "ΟΑΚΑ και νέο Καραϊσκάκη: Όλος ο σχεδιασμός του Ολυμπιακού",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-06T07:06:22.242Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/athlitika/oaka-kai-neo-karaiskaki-olos-o-schediasmos-toy-olympiakoy"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
