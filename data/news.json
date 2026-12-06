@@ -13,7 +13,7 @@
       "url": "https://www.newshub.gr/el/giannis-charalampidis",
       "photo": "https://static.newshub.gr/files/2020/arthrografoi/dedphnphgn.jpg"
     },
-    "featured": false
+    "featured": true
   },
   {
     "id": "kriti-sygkentroseis-kai-poreies-se-irakleio-chania-rethymno-gia-tin-epeteio-toy-15chronoy-mathiti-grigoropoyloy",
@@ -25,7 +25,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/6-12/gregoropoulos.jpg",
     "summary": "Στους δρόμους βγαίνουν σήμερα, Κυριακή 6 Δεκεμβρίου, μαθητές, φοιτητές και συλλογικότητες σε πόλεις της Κρήτης, με αφορμή τη συμπλήρωση 18 χρόνων από τη δολο...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "eortologio-poioi-giortazoyn-simera-6-dekemvrioy",
