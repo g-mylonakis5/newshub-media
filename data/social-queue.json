@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261206172949-news-pagkosmios-synagermos-gia-tis-kyvernoepitheseis-prepei-na-morfothoyme-os-chora-lene-oi-eidikoi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/tech-hub/pagkosmios-synagermos-gia-tis-kyvernoepitheseis-prepei-na-morfothoyme-os-chora-lene-oi-eidikoi",
-      "title": "Παγκόσμιος συναγερμός για τις κυβερνοεπιθέσεις – «Πρέπει να μορφωθούμε ως χώρα», λένε οι ειδικοί",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/pexels-thales13-41223938-1024x683.jpg",
-      "text": "Παγκόσμιος συναγερμός για τις κυβερνοεπιθέσεις – «Πρέπει να μορφωθούμε ως χώρα», λένε οι ειδικοί",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-06T17:29:49.534Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/tech-hub/pagkosmios-synagermos-gia-tis-kyvernoepitheseis-prepei-na-morfothoyme-os-chora-lene-oi-eidikoi"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261206172949-news-pagkosmios-synagermos-gia-tis-kyvernoepitheseis-prepei-na-morfothoyme-os-chora-lene-oi-eidikoi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/tech-hub/pagkosmios-synagermos-gia-tis-kyvernoepitheseis-prepei-na-morfothoyme-os-chora-lene-oi-eidikoi",
+      "title": "Παγκόσμιος συναγερμός για τις κυβερνοεπιθέσεις – «Πρέπει να μορφωθούμε ως χώρα», λένε οι ειδικοί",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/pexels-thales13-41223938-1024x683.jpg",
+      "text": "Παγκόσμιος συναγερμός για τις κυβερνοεπιθέσεις – «Πρέπει να μορφωθούμε ως χώρα», λένε οι ειδικοί",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-06T17:29:49.534Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/tech-hub/pagkosmios-synagermos-gia-tis-kyvernoepitheseis-prepei-na-morfothoyme-os-chora-lene-oi-eidikoi",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292168182156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292168182156174",
+          "at": "2026-12-06T17:30:06.157Z"
+        }
+      }
     },
     {
       "id": "20261206172904-news-dieythyntis-cia-o-poytin-den-prokeitai-na-teleiosei-ton-polemo-prin-apo-tin-anoixi",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122291040182156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291040182156174",
           "at": "2026-11-27T21:18:54.930Z"
-        }
-      }
-    },
-    {
-      "id": "20261127202948-news-makis-delaportas-gia-gianni-papamichail-echei-na-palepsei-kai-me-ta-esoterika-toy-thiria",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/sugar/makis-delaportas-gia-gianni-papamichail-echei-na-palepsei-kai-me-ta-esoterika-toy-thiria",
-      "title": "Μάκης Δελαπόρτας για Γιάννη Παπαμιχαήλ: «Έχει να παλέψει και με τα εσωτερικά του θηρία»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/27-11/screenshot-2026-11-27-192315.jpg",
-      "text": "Μάκης Δελαπόρτας για Γιάννη Παπαμιχαήλ: «Έχει να παλέψει και με τα εσωτερικά του θηρία»",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-27T20:29:48.519Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/sugar/makis-delaportas-gia-gianni-papamichail-echei-na-palepsei-kai-me-ta-esoterika-toy-thiria",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291036894156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291036894156174",
-          "at": "2026-11-27T20:30:03.852Z"
         }
       }
     }
