@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261206172537-news-polemiko-naytiko-chtizontas-ton-stolo-tis-kyriarchias-se-aigaio-kai-anatoliki-mesogeio",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/polemiko-naytiko-chtizontas-ton-stolo-tis-kyriarchias-se-aigaio-kai-anatoliki-mesogeio",
-      "title": "Πολεμικό Ναυτικό: Χτίζοντας τον Στόλο της κυριαρχίας σε Αιγαίο και Ανατολική Μεσόγειο",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/5472815-1440x960.jpg",
-      "text": "Πολεμικό Ναυτικό: Χτίζοντας τον Στόλο της κυριαρχίας σε Αιγαίο και Ανατολική Μεσόγειο",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-06T17:25:37.466Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/polemiko-naytiko-chtizontas-ton-stolo-tis-kyriarchias-se-aigaio-kai-anatoliki-mesogeio"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261206172537-news-polemiko-naytiko-chtizontas-ton-stolo-tis-kyriarchias-se-aigaio-kai-anatoliki-mesogeio",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/polemiko-naytiko-chtizontas-ton-stolo-tis-kyriarchias-se-aigaio-kai-anatoliki-mesogeio",
+      "title": "Πολεμικό Ναυτικό: Χτίζοντας τον Στόλο της κυριαρχίας σε Αιγαίο και Ανατολική Μεσόγειο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/5472815-1440x960.jpg",
+      "text": "Πολεμικό Ναυτικό: Χτίζοντας τον Στόλο της κυριαρχίας σε Αιγαίο και Ανατολική Μεσόγειο",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-06T17:25:37.466Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/polemiko-naytiko-chtizontas-ton-stolo-tis-kyriarchias-se-aigaio-kai-anatoliki-mesogeio",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292167834156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292167834156174",
+          "at": "2026-12-06T17:26:02.992Z"
+        }
+      }
     },
     {
       "id": "20261206163909-news-syndromo-orasis-ypologisti-pos-prokaleitai-ta-charaktiristika-toy-kai-pos-antimetopizetai",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122291036528156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291036528156174",
           "at": "2026-11-27T20:24:56.104Z"
-        }
-      }
-    },
-    {
-      "id": "20261127202358-news-dikaiosi-kai-apokatastasi-gia-ton-ierea-tis-vonis-p-ioanni-aggelaki-poy-ypochreothike-se-syntaxiodotisi-para-ti-thelisi-toy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/dikaiosi-kai-apokatastasi-gia-ton-ierea-tis-vonis-p-ioanni-aggelaki-poy-ypochreothike-se-syntaxiodotisi-para-ti-thelisi-toy",
-      "title": "Δικαίωση και αποκατάσταση για τον ιερέα της Βόνης π. Ιωάννη Αγγελάκη που υποχρεώθηκε σε συνταξιοδότηση παρά τη θέληση του",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/27-11/bone_erakleiou_4604.jpg",
-      "text": "Δικαίωση και αποκατάσταση για τον ιερέα της Βόνης π. Ιωάννη Αγγελάκη που υποχρεώθηκε σε συνταξιοδότηση παρά τη θέληση του",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-27T20:23:58.137Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/dikaiosi-kai-apokatastasi-gia-ton-ierea-tis-vonis-p-ioanni-aggelaki-poy-ypochreothike-se-syntaxiodotisi-para-ti-thelisi-toy",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291036480156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291036480156174",
-          "at": "2026-11-27T20:24:12.106Z"
         }
       }
     }
