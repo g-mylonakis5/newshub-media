@@ -1,5 +1,21 @@
 [
   {
+    "id": "ependytikos-pyretos-kai-dimotikes-paremvaseis-tha-metamorfosoyn-tin-agia-triada-ta-epomena-deka-chronia",
+    "title": "Επενδυτικός «πυρετός» και δημοτικές παρεμβάσεις, θα μεταμορφώσουν την Αγία Τριάδα τα επόμενα δέκα χρόνια",
+    "url": "https://www.newshub.gr/el/kriti/ependytikos-pyretos-kai-dimotikes-paremvaseis-tha-metamorfosoyn-tin-agia-triada-ta-epomena-deka-chronia",
+    "date": "2026-12-06T05:00:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/etrtyntntynty.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/6-12/etrtyntntynty.jpg",
+    "summary": "Ενας πραγματικός επενδυτικός «οργασμός» είναι σε εξέλιξη τα τελευταία χρόνια στην περιοχή της Αγίας Τριάδας στο κέντρο του Ηρακλείου. Μια περιοχή...",
+    "author": {
+      "name": "Ανδρέας Κριτσωτάκης",
+      "url": "https://www.newshub.gr/el/andreas-kritsotakis",
+      "photo": "https://static.newshub.gr/files/2020/arthrografoi/kritsotakis.jpg"
+    },
+    "featured": true
+  },
+  {
     "id": "sti-voyli-to-nomoschedio-gia-tin-entaxi-tis-exoterikis-froyrisis-tis-sta-somata-asfaleias",
     "title": "Στη Βουλή το νομοσχέδιο για την ένταξη της Εξωτερικής Φρούρησης της στα Σώματα Ασφαλείας",
     "url": "https://www.newshub.gr/el/ellada/sti-voyli-to-nomoschedio-gia-tin-entaxi-tis-exoterikis-froyrisis-tis-sta-somata-asfaleias",
@@ -201,7 +217,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/5-12/oro-exo.jpg",
     "summary": "Σε λίμνη έχει μετατραπεί ξανά μέρος του Οροπεδίου Λασιθίου. Οι καιρικές συνθήκες και οι βροχοπτώσεις που συνεχίζονται προκαλούν αγωνία στους κατοίκους της πε...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "manolis-menegakis-elounda-hills-allo-i-arnisi-tis-anaptyxis-kai-allo-i-eythyni-apenanti-ston-topo",
@@ -7212,18 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/analyseis-2.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/1-12/analyseis-2.jpg",
     "summary": "Η Ελπίδα Τσαμπουράκη, γεωπόνος MSc και περιβαλλοντολόγος, συν-συγγραφέας του βιβλίου \"Χώρα Θαυμάτων\", μίλησε με τον Γιάννη Χαραλαμπίδη στις \"Α...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "o-mitsotakis-stis-fregates-nearchos-kai-kimon-syntoma-4-belharra-ston-elliniko-stolo",
-    "title": "Ο Μητσοτάκης στις φρεγάτες Νέαρχος και Κίμων: Σύντομα 4 Belharra στον ελληνικό στόλο",
-    "url": "https://www.newshub.gr/el/ellada/o-mitsotakis-stis-fregates-nearchos-kai-kimon-syntoma-4-belharra-ston-elliniko-stolo",
-    "date": "2026-12-01T10:40:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/mitsotakis-kimon.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/1-12/mitsotakis-kimon.jpg",
-    "summary": "Με τον «Κίμωνα» και τον «Νέαρχο» ήδη στον ελληνικό στόλο και την προοπτική απόκτησης δύο ακόμη Belharra, ο Κυριάκος Μητσοτάκης έδωσε ...",
     "author": null,
     "featured": false
   },
