@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261206172949-news-pagkosmios-synagermos-gia-tis-kyvernoepitheseis-prepei-na-morfothoyme-os-chora-lene-oi-eidikoi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/tech-hub/pagkosmios-synagermos-gia-tis-kyvernoepitheseis-prepei-na-morfothoyme-os-chora-lene-oi-eidikoi",
+      "title": "Παγκόσμιος συναγερμός για τις κυβερνοεπιθέσεις – «Πρέπει να μορφωθούμε ως χώρα», λένε οι ειδικοί",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/pexels-thales13-41223938-1024x683.jpg",
+      "text": "Παγκόσμιος συναγερμός για τις κυβερνοεπιθέσεις – «Πρέπει να μορφωθούμε ως χώρα», λένε οι ειδικοί",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-06T17:29:49.534Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/tech-hub/pagkosmios-synagermos-gia-tis-kyvernoepitheseis-prepei-na-morfothoyme-os-chora-lene-oi-eidikoi"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
