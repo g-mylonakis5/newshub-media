@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261206154901-news-teli-kykloforias-2027-pos-vriskete-kai-ektyponete-to-eidopoiitirio",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/teli-kykloforias-2027-pos-vriskete-kai-ektyponete-to-eidopoiitirio",
+      "title": "Τέλη κυκλοφορίας 2027: Πώς βρίσκετε και εκτυπώνετε το ειδοποιητήριο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/autokineta-palia.jpg",
+      "text": "Τέλη κυκλοφορίας 2027: Πώς βρίσκετε και εκτυπώνετε το ειδοποιητήριο",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-06T15:49:01.914Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/teli-kykloforias-2027-pos-vriskete-kai-ektyponete-to-eidopoiitirio"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
