@@ -1,5 +1,29 @@
 [
   {
+    "id": "i-cia-provlepei-oikonomiki-asfyxia-gia-to-iran-mechri-to-telos-toy-etoys-stereyoyn-ta-petrelaika-esoda-plisiazei-sto-100-o-plithorismos",
+    "title": "Η Cia προβλέπει οικονομική ασφυξία για το Ιράν: Μέχρι το τέλος του έτους «στερεύουν» τα πετρελαϊκά έσοδα, πλησιάζει στο 100% ο πληθωρισμός",
+    "url": "https://www.newshub.gr/el/geopolitiki/i-cia-provlepei-oikonomiki-asfyxia-gia-to-iran-mechri-to-telos-toy-etoys-stereyoyn-ta-petrelaika-esoda-plisiazei-sto-100-o-plithorismos",
+    "date": "2026-12-06T18:18:00.000Z",
+    "category": "Γεωπολιτική",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/ratcliffe2-xrm.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/6-12/ratcliffe2-xrm.jpg",
+    "summary": "Χωρίς έσοδα από τις εξαγωγές αργού πετρελαίου κινδυνεύει να βρεθεί το Ιράν μέχρι το τέλος Δεκεμβρίου, για πρώτη φορά από την Ισλαμική Επανάσταση του 1979, σύ...",
+    "author": null,
+    "featured": false
+  },
+  {
+    "id": "voak-8-anthropoi-echasan-ti-zoi-toys-se-16-trochaia-ta-simeia-karmanioles-kai-oi-paremvaseis-poy-kathysteroyn",
+    "title": "ΒΟΑΚ: 8 άνθρωποι έχασαν τη ζωή τους σε 16 τροχαία – Τα σημεία καρμανιόλες και οι παρεμβάσεις που καθυστερούν",
+    "url": "https://www.newshub.gr/el/kriti/voak-8-anthropoi-echasan-ti-zoi-toys-se-16-trochaia-ta-simeia-karmanioles-kai-oi-paremvaseis-poy-kathysteroyn",
+    "date": "2026-12-06T18:03:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/5413494-1080x1080.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/6-12/5413494-1080x1080.jpg",
+    "summary": "Στον Βόρειο Οδικό Αξονα Κρήτης (ΒΟΑΚ) έχουν προσδιοριστεί παρεμβάσεις σε συνολικό μήκος 157 χιλιομέτρων. Διαχωριστικά κολονάκια έχουν τοποθετηθεί περίπου στα...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "sti-nea-yorki-o-stayros-papastayroy-epafes-me-koryfaioys-diethneis-ependytes-gia-ton-tomea-tis-energeias",
     "title": "Στη Νέα Υόρκη ο Σταύρος Παπασταύρου – Επαφές με κορυφαίους διεθνείς επενδυτές για τον τομέα της ενέργειας",
     "url": "https://www.newshub.gr/el/ellada/sti-nea-yorki-o-stayros-papastayroy-epafes-me-koryfaioys-diethneis-ependytes-gia-ton-tomea-tis-energeias",
@@ -9,7 +33,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/6-12/7179509-1024x681.jpg",
     "summary": "Στη Νέα Υόρκη μεταβαίνει ο υπουργός Περιβάλλοντος και Ενέργειας, Σταύρος Παπασταύρου, όπου θα πραγματοποιήσει σειρά συναντήσεων εργασίας με διεθνείς θεσμικού...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "kalo-taxidi-paliofile-o-vasilis-papakonstantinoy-apochaireta-ton-panagioti-fragkioydaki",
@@ -7208,30 +7232,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/agalma.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/1-12/agalma.jpg",
     "summary": "Ένα εντυπωσιακό μαρμάρινο άγαλμα γυναίκας, ηλικίας περίπου 1.800 ετών, έφεραν στο φως οι αρχαιολογικές ανασκαφές στην αρχαία Πέργη της Μικράς Ασίας, κοντά στ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "o-epomenos-antipalos-tis-ethnikis-paidon-sto-moyntial-k17-i-mera-kai-i-ora-toy-agona",
-    "title": "Ο επόμενος αντίπαλος της Εθνικής Παίδων στο Μουντιάλ Κ17 -Η μέρα και η ώρα του αγώνα",
-    "url": "https://www.newshub.gr/el/athlitika/o-epomenos-antipalos-tis-ethnikis-paidon-sto-moyntial-k17-i-mera-kai-i-ora-toy-agona",
-    "date": "2026-12-01T19:15:00.000Z",
-    "category": "Αθλητικά",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/paidon-ethnikh.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/1-12/paidon-ethnikh.jpg",
-    "summary": "Η Εθνική Παίδων πανηγύρισε πρόκριση... θρίλερ στην διαδικασία των πέναλτι κόντρα στο Εκουαδόρ και θα βρει απέναντί της την Σενεγάλη για την φάση των «1...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "lanthasmenos-ypologismos-i-epithesi-ipa-kai-israil-sto-iran-den-tha-eprepe-na-symvei-dilonei-o-gkoyteres",
-    "title": "Λανθασμένος υπολογισμός η επίθεση ΗΠΑ και Ισραήλ στο Ιράν, δεν θα έπρεπε να συμβεί, δηλώνει ο Γκουτέρες",
-    "url": "https://www.newshub.gr/el/geopolitiki/lanthasmenos-ypologismos-i-epithesi-ipa-kai-israil-sto-iran-den-tha-eprepe-na-symvei-dilonei-o-gkoyteres",
-    "date": "2026-12-01T19:04:00.000Z",
-    "category": "Γεωπολιτική",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/guteres.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/1-12/guteres.jpg",
-    "summary": "Ο γενικός γραμματέας των Ηνωμένων Εθνών Αντόνιο Γκουτέρες χαρακτήρισε σε δηλώσεις του «ξεκάθαρα εσφαλμένο υπολογισμό» την απόφαση της αμερικανική...",
     "author": null,
     "featured": false
   },
