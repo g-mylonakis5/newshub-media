@@ -1,5 +1,17 @@
 [
   {
+    "id": "sti-nea-yorki-o-stayros-papastayroy-epafes-me-koryfaioys-diethneis-ependytes-gia-ton-tomea-tis-energeias",
+    "title": "Στη Νέα Υόρκη ο Σταύρος Παπασταύρου – Επαφές με κορυφαίους διεθνείς επενδυτές για τον τομέα της ενέργειας",
+    "url": "https://www.newshub.gr/el/ellada/sti-nea-yorki-o-stayros-papastayroy-epafes-me-koryfaioys-diethneis-ependytes-gia-ton-tomea-tis-energeias",
+    "date": "2026-12-06T18:02:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/7179509-1024x681.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/6-12/7179509-1024x681.jpg",
+    "summary": "Στη Νέα Υόρκη μεταβαίνει ο υπουργός Περιβάλλοντος και Ενέργειας, Σταύρος Παπασταύρου, όπου θα πραγματοποιήσει σειρά συναντήσεων εργασίας με διεθνείς θεσμικού...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "kalo-taxidi-paliofile-o-vasilis-papakonstantinoy-apochaireta-ton-panagioti-fragkioydaki",
     "title": "«Καλό ταξίδι παλιόφιλε», ο Βασίλης Παπακωνσταντίνου αποχαιρετά τον Παναγιώτη Φραγκιουδάκη",
     "url": "https://www.newshub.gr/el/kriti/kalo-taxidi-paliofile-o-vasilis-papakonstantinoy-apochaireta-ton-panagioti-fragkioydaki",
@@ -33,7 +45,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/6-12/nosokomeio.jpg",
     "summary": "Τέλος στη ζωή του αποπειράθηκε να δώσει ένας 74χρονος άνδρας το απόγευμα της Κυριακής, σε χωριό του Δήμου Καντάνου-Σελίνου.\r\n\r\nΣύμφωνα με πληροφορίες, του za...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "iran-gia-proti-fora-adeies-odigisis-motosikletas-stis-gynaikes",
@@ -7220,18 +7232,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/guteres.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/1-12/guteres.jpg",
     "summary": "Ο γενικός γραμματέας των Ηνωμένων Εθνών Αντόνιο Γκουτέρες χαρακτήρισε σε δηλώσεις του «ξεκάθαρα εσφαλμένο υπολογισμό» την απόφαση της αμερικανική...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "konstantia-dimoglidoy-sto-mikroskopio-to-tetradio-tis-15chronis-sto-agrinio-endechetai-na-prokypsoyn-neoi-emplekomenoi",
-    "title": "Κωνσταντία Δημογλίδου: Στο μικροσκόπιο το τετράδιο της 15χρονης στο Αγρίνιο – Ενδέχεται να προκύψουν νέοι εμπλεκόμενοι",
-    "url": "https://www.newshub.gr/el/ellada/konstantia-dimoglidoy-sto-mikroskopio-to-tetradio-tis-15chronis-sto-agrinio-endechetai-na-prokypsoyn-neoi-emplekomenoi",
-    "date": "2026-12-01T18:53:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/dhmoglidoy.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/1-12/dhmoglidoy.jpg",
-    "summary": "Σε μια εφ&rsquo; όλης της ύλης τοποθέτηση, για τις πλέον κρίσιμες υποθέσεις της επικαιρότητας, προχώρησε η εκπρόσωπος Τύπου της Ελληνικής Αστυνομίας, Κωνσταν...",
     "author": null,
     "featured": false
   },
