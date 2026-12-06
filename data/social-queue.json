@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261206154956-news-irakleio-thyellodeis-anemoi-eos-8-mpofor-se-etoimotita-to-limenarcheio",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/irakleio-thyellodeis-anemoi-eos-8-mpofor-se-etoimotita-to-limenarcheio",
-      "title": "Ηράκλειο: Θυελλώδεις άνεμοι έως 8 μποφόρ – Σε ετοιμότητα το Λιμεναρχείο",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/anemoi-koules.jpg",
-      "text": "Ηράκλειο: Θυελλώδεις άνεμοι έως 8 μποφόρ – Σε ετοιμότητα το Λιμεναρχείο",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-06T15:49:56.994Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/irakleio-thyellodeis-anemoi-eos-8-mpofor-se-etoimotita-to-limenarcheio"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261206154956-news-irakleio-thyellodeis-anemoi-eos-8-mpofor-se-etoimotita-to-limenarcheio",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/irakleio-thyellodeis-anemoi-eos-8-mpofor-se-etoimotita-to-limenarcheio",
+      "title": "Ηράκλειο: Θυελλώδεις άνεμοι έως 8 μποφόρ – Σε ετοιμότητα το Λιμεναρχείο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/anemoi-koules.jpg",
+      "text": "Ηράκλειο: Θυελλώδεις άνεμοι έως 8 μποφόρ – Σε ετοιμότητα το Λιμεναρχείο",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-06T15:49:56.994Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/irakleio-thyellodeis-anemoi-eos-8-mpofor-se-etoimotita-to-limenarcheio",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292158258156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292158258156174",
+          "at": "2026-12-06T15:50:14.878Z"
+        }
+      }
     },
     {
       "id": "20261206154916-news-paradosiaki-syntagi-gia-lachanontolmades-aygolemono",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122291026100156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291026100156174",
           "at": "2026-11-27T18:52:57.019Z"
-        }
-      }
-    },
-    {
-      "id": "20261127185219-news-in-vasileio-pithani-kakovoyli-kyvernoepithesi-sto-ypoyrgeio-ergasias-leei-i-ntaoyningk-strit",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/in-vasileio-pithani-kakovoyli-kyvernoepithesi-sto-ypoyrgeio-ergasias-leei-i-ntaoyningk-strit",
-      "title": "Ην. Βασίλειο: Πιθανή κακόβουλη κυβερνοεπίθεση στο υπουργείο Εργασίας λέει η Ντάουνινγκ Στριτ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/27-11/809b9120-ap18234738705587.jpg",
-      "text": "Ην. Βασίλειο: Πιθανή κακόβουλη κυβερνοεπίθεση στο υπουργείο Εργασίας λέει η Ντάουνινγκ Στριτ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-27T18:52:19.679Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/in-vasileio-pithani-kakovoyli-kyvernoepithesi-sto-ypoyrgeio-ergasias-leei-i-ntaoyningk-strit",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291026112156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291026112156174",
-          "at": "2026-11-27T18:52:59.712Z"
         }
       }
     }
