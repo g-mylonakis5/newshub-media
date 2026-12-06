@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261206064802-news-christoygenna-pote-kleinoyn-ta-scholeia-kai-oi-paidikoi-stathmoi-pote-anoigoyn-poies-oi-argies-toy-2027",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/christoygenna-pote-kleinoyn-ta-scholeia-kai-oi-paidikoi-stathmoi-pote-anoigoyn-poies-oi-argies-toy-2027",
+      "title": "Χριστούγεννα: Πότε κλείνουν τα σχολεία και οι παιδικοί σταθμοί – Πότε ανοίγουν, ποιες οι αργίες του 2027",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/scholeio.jpg",
+      "text": "Χριστούγεννα: Πότε κλείνουν τα σχολεία και οι παιδικοί σταθμοί – Πότε ανοίγουν, ποιες οι αργίες του 2027",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-06T06:48:02.544Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/christoygenna-pote-kleinoyn-ta-scholeia-kai-oi-paidikoi-stathmoi-pote-anoigoyn-poies-oi-argies-toy-2027"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
