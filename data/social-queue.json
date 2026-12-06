@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261206081609-news-irakleio-mesa-sta-skotadia-perpatoyn-oi-polites-sto-kentro-ta-skoteina-simeia-poy-katagrafei-to-newshub-gr-foto",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/irakleio-mesa-sta-skotadia-perpatoyn-oi-polites-sto-kentro-ta-skoteina-simeia-poy-katagrafei-to-newshub-gr-foto",
+      "title": "Ηράκλειο: Μέσα στα σκοτάδια περπατούν οι πολίτες στο κέντρο - Τα σκοτεινά σημεία που καταγράφει το Newshub.gr (Φωτο)",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/charilaou-trikoupe.jpg",
+      "text": "Ηράκλειο: Μέσα στα σκοτάδια περπατούν οι πολίτες στο κέντρο - Τα σκοτεινά σημεία που καταγράφει το Newshub.gr (Φωτο)",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-06T08:16:09.736Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kriti/irakleio-mesa-sta-skotadia-perpatoyn-oi-polites-sto-kentro-ta-skoteina-simeia-poy-katagrafei-to-newshub-gr-foto"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
