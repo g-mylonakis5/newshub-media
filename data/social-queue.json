@@ -1,38 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261206163625-news-meleti-se-enilikes-me-diaviti-i-diatrofi-poy-diochnei-to-lipos-apo-ipar-kai-koilia",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ygeia/meleti-se-enilikes-me-diaviti-i-diatrofi-poy-diochnei-to-lipos-apo-ipar-kai-koilia",
-      "title": "Μελέτη σε ενήλικες με διαβήτη: Η διατροφή που διώχνει το λίπος από ήπαρ και κοιλιά",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/diabetes-okk.jpg",
-      "text": "Μελέτη σε ενήλικες με διαβήτη: Η διατροφή που διώχνει το λίπος από ήπαρ και κοιλιά",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-06T16:36:25.617Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ygeia/meleti-se-enilikes-me-diaviti-i-diatrofi-poy-diochnei-to-lipos-apo-ipar-kai-koilia"
-    },
-    {
-      "id": "20261206163552-news-chrei-stin-eforia-poioi-ofeiletes-apoktoyn-ti-dynatotita-apopliromis-se-vathos-dekaetias-ti-ischyei-gia-osoys-echoyn-entachthei-stis-72-doseis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/chrei-stin-eforia-poioi-ofeiletes-apoktoyn-ti-dynatotita-apopliromis-se-vathos-dekaetias-ti-ischyei-gia-osoys-echoyn-entachthei-stis-72-doseis",
-      "title": "Χρέη στην Εφορία: Ποιοι οφειλέτες αποκτούν τη δυνατότητα αποπληρωμής σε βάθος δεκαετίας, τι ισχύει για όσους έχουν ενταχθεί στις 72 δόσεις",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/ephoria-kale.jpg",
-      "text": "Χρέη στην Εφορία: Ποιοι οφειλέτες αποκτούν τη δυνατότητα αποπληρωμής σε βάθος δεκαετίας, τι ισχύει για όσους έχουν ενταχθεί στις 72 δόσεις",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-06T16:35:52.450Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/chrei-stin-eforia-poioi-ofeiletes-apoktoyn-ti-dynatotita-apopliromis-se-vathos-dekaetias-ti-ischyei-gia-osoys-echoyn-entachthei-stis-72-doseis"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -47,6 +15,52 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261206163625-news-meleti-se-enilikes-me-diaviti-i-diatrofi-poy-diochnei-to-lipos-apo-ipar-kai-koilia",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ygeia/meleti-se-enilikes-me-diaviti-i-diatrofi-poy-diochnei-to-lipos-apo-ipar-kai-koilia",
+      "title": "Μελέτη σε ενήλικες με διαβήτη: Η διατροφή που διώχνει το λίπος από ήπαρ και κοιλιά",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/diabetes-okk.jpg",
+      "text": "Μελέτη σε ενήλικες με διαβήτη: Η διατροφή που διώχνει το λίπος από ήπαρ και κοιλιά",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-06T16:36:25.617Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ygeia/meleti-se-enilikes-me-diaviti-i-diatrofi-poy-diochnei-to-lipos-apo-ipar-kai-koilia",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292163136156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292163136156174",
+          "at": "2026-12-06T16:36:45.625Z"
+        }
+      }
+    },
+    {
+      "id": "20261206163552-news-chrei-stin-eforia-poioi-ofeiletes-apoktoyn-ti-dynatotita-apopliromis-se-vathos-dekaetias-ti-ischyei-gia-osoys-echoyn-entachthei-stis-72-doseis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/chrei-stin-eforia-poioi-ofeiletes-apoktoyn-ti-dynatotita-apopliromis-se-vathos-dekaetias-ti-ischyei-gia-osoys-echoyn-entachthei-stis-72-doseis",
+      "title": "Χρέη στην Εφορία: Ποιοι οφειλέτες αποκτούν τη δυνατότητα αποπληρωμής σε βάθος δεκαετίας, τι ισχύει για όσους έχουν ενταχθεί στις 72 δόσεις",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/ephoria-kale.jpg",
+      "text": "Χρέη στην Εφορία: Ποιοι οφειλέτες αποκτούν τη δυνατότητα αποπληρωμής σε βάθος δεκαετίας, τι ισχύει για όσους έχουν ενταχθεί στις 72 δόσεις",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-06T16:35:52.450Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/chrei-stin-eforia-poioi-ofeiletes-apoktoyn-ti-dynatotita-apopliromis-se-vathos-dekaetias-ti-ischyei-gia-osoys-echoyn-entachthei-stis-72-doseis",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292163148156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292163148156174",
+          "at": "2026-12-06T16:36:48.355Z"
+        }
+      }
     },
     {
       "id": "20261206154956-news-irakleio-thyellodeis-anemoi-eos-8-mpofor-se-etoimotita-to-limenarcheio",
@@ -4572,52 +4586,6 @@
           "id": "202690759587075_122291027954156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291027954156174",
           "at": "2026-11-27T19:06:43.350Z"
-        }
-      }
-    },
-    {
-      "id": "20261127190040-news-papoyra-ora-miden-kraygi-agonias-ton-archaiologon-gia-ti-diasosi-toy-mnimeioy-megali-i-symmetochi-sti-syskepsi-foto",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/papoyra-ora-miden-kraygi-agonias-ton-archaiologon-gia-ti-diasosi-toy-mnimeioy-megali-i-symmetochi-sti-syskepsi-foto",
-      "title": "«Παπούρα ώρα μηδέν»: Κραυγή αγωνίας των αρχαιολόγων για τη διάσωση του μνημείου-Μεγάλη η συμμετοχή στη σύσκεψη (Φωτο)",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/27-11/spap.jpg",
-      "text": "«Παπούρα ώρα μηδέν»: Κραυγή αγωνίας των αρχαιολόγων για τη διάσωση του μνημείου-Μεγάλη η συμμετοχή στη σύσκεψη (Φωτο)",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-27T19:00:40.711Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/papoyra-ora-miden-kraygi-agonias-ton-archaiologon-gia-ti-diasosi-toy-mnimeioy-megali-i-symmetochi-sti-syskepsi-foto",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291026832156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291026832156174",
-          "at": "2026-11-27T19:00:56.733Z"
-        }
-      }
-    },
-    {
-      "id": "20261127185240-news-norvigia-i-aeroporiki-etaireia-chamiloy-kostoys-norse-atlantic-kiryxe-ptocheysi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/norvigia-i-aeroporiki-etaireia-chamiloy-kostoys-norse-atlantic-kiryxe-ptocheysi",
-      "title": "Νορβηγία: Η αεροπορική εταιρεία χαμηλού κόστους Norse Atlantic κήρυξε πτώχευση",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/27-11/norse-atlantic1-1200x737.jpg",
-      "text": "Νορβηγία: Η αεροπορική εταιρεία χαμηλού κόστους Norse Atlantic κήρυξε πτώχευση",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-27T18:52:40.912Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/norvigia-i-aeroporiki-etaireia-chamiloy-kostoys-norse-atlantic-kiryxe-ptocheysi",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291026100156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291026100156174",
-          "at": "2026-11-27T18:52:57.019Z"
         }
       }
     }
