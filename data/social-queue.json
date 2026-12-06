@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261206172537-news-polemiko-naytiko-chtizontas-ton-stolo-tis-kyriarchias-se-aigaio-kai-anatoliki-mesogeio",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/polemiko-naytiko-chtizontas-ton-stolo-tis-kyriarchias-se-aigaio-kai-anatoliki-mesogeio",
+      "title": "Πολεμικό Ναυτικό: Χτίζοντας τον Στόλο της κυριαρχίας σε Αιγαίο και Ανατολική Μεσόγειο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/5472815-1440x960.jpg",
+      "text": "Πολεμικό Ναυτικό: Χτίζοντας τον Στόλο της κυριαρχίας σε Αιγαίο και Ανατολική Μεσόγειο",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-06T17:25:37.466Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/polemiko-naytiko-chtizontas-ton-stolo-tis-kyriarchias-se-aigaio-kai-anatoliki-mesogeio"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
