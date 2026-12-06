@@ -1,38 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261206231155-news-taxisnet-pos-mporeite-na-allaxete-toys-kodikoys-sas-oi-odigies-pros-toys-polites-meta-tin-kyvernoepithesi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/taxisnet-pos-mporeite-na-allaxete-toys-kodikoys-sas-oi-odigies-pros-toys-polites-meta-tin-kyvernoepithesi",
-      "title": "Taxisnet: Πώς μπορείτε να αλλάξετε τους κωδικούς σας -Οι οδηγίες προς τους πολίτες μετά την κυβερνοεπίθεση",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/eidopoiisi-asfaleias-sto-taxisnet1.jpg",
-      "text": "Taxisnet: Πώς μπορείτε να αλλάξετε τους κωδικούς σας -Οι οδηγίες προς τους πολίτες μετά την κυβερνοεπίθεση",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-06T23:11:55.646Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/taxisnet-pos-mporeite-na-allaxete-toys-kodikoys-sas-oi-odigies-pros-toys-polites-meta-tin-kyvernoepithesi"
-    },
-    {
-      "id": "20261206231143-news-mi6-proeidopoiisi-gia-klimakosi-rosikoy-yvridikoy-polemoy-sto-stochastro-oi-eyropaikes-ekloges-toy-2027",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/mi6-proeidopoiisi-gia-klimakosi-rosikoy-yvridikoy-polemoy-sto-stochastro-oi-eyropaikes-ekloges-toy-2027",
-      "title": "Mi6: Προειδοποίηση για κλιμάκωση ρωσικού υβριδικού πολέμου - Στο στόχαστρο οι ευρωπαϊκές εκλογές του 2027",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/london11.jpg",
-      "text": "Mi6: Προειδοποίηση για κλιμάκωση ρωσικού υβριδικού πολέμου - Στο στόχαστρο οι ευρωπαϊκές εκλογές του 2027",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-06T23:11:43.236Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/mi6-proeidopoiisi-gia-klimakosi-rosikoy-yvridikoy-polemoy-sto-stochastro-oi-eyropaikes-ekloges-toy-2027"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -47,6 +15,52 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261206231155-news-taxisnet-pos-mporeite-na-allaxete-toys-kodikoys-sas-oi-odigies-pros-toys-polites-meta-tin-kyvernoepithesi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/taxisnet-pos-mporeite-na-allaxete-toys-kodikoys-sas-oi-odigies-pros-toys-polites-meta-tin-kyvernoepithesi",
+      "title": "Taxisnet: Πώς μπορείτε να αλλάξετε τους κωδικούς σας -Οι οδηγίες προς τους πολίτες μετά την κυβερνοεπίθεση",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/eidopoiisi-asfaleias-sto-taxisnet1.jpg",
+      "text": "Taxisnet: Πώς μπορείτε να αλλάξετε τους κωδικούς σας -Οι οδηγίες προς τους πολίτες μετά την κυβερνοεπίθεση",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-06T23:11:55.646Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/taxisnet-pos-mporeite-na-allaxete-toys-kodikoys-sas-oi-odigies-pros-toys-polites-meta-tin-kyvernoepithesi",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292194786156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292194786156174",
+          "at": "2026-12-06T23:12:13.075Z"
+        }
+      }
+    },
+    {
+      "id": "20261206231143-news-mi6-proeidopoiisi-gia-klimakosi-rosikoy-yvridikoy-polemoy-sto-stochastro-oi-eyropaikes-ekloges-toy-2027",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/mi6-proeidopoiisi-gia-klimakosi-rosikoy-yvridikoy-polemoy-sto-stochastro-oi-eyropaikes-ekloges-toy-2027",
+      "title": "Mi6: Προειδοποίηση για κλιμάκωση ρωσικού υβριδικού πολέμου - Στο στόχαστρο οι ευρωπαϊκές εκλογές του 2027",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/london11.jpg",
+      "text": "Mi6: Προειδοποίηση για κλιμάκωση ρωσικού υβριδικού πολέμου - Στο στόχαστρο οι ευρωπαϊκές εκλογές του 2027",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-06T23:11:43.236Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/mi6-proeidopoiisi-gia-klimakosi-rosikoy-yvridikoy-polemoy-sto-stochastro-oi-eyropaikes-ekloges-toy-2027",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292194798156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292194798156174",
+          "at": "2026-12-06T23:12:15.841Z"
+        }
+      }
     },
     {
       "id": "20261206172949-news-pagkosmios-synagermos-gia-tis-kyvernoepitheseis-prepei-na-morfothoyme-os-chora-lene-oi-eidikoi",
@@ -4572,52 +4586,6 @@
           "id": "202690759587075_122291040470156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291040470156174",
           "at": "2026-11-27T21:20:59.162Z"
-        }
-      }
-    },
-    {
-      "id": "20261127211947-news-i-oykrania-katethese-protasi-ekecheirias-sti-mayri-thalassa-gia-tin-apofygi-mias-episitistikis-krisis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/i-oykrania-katethese-protasi-ekecheirias-sti-mayri-thalassa-gia-tin-apofygi-mias-episitistikis-krisis",
-      "title": "Η Ουκρανία κατέθεσε πρόταση εκεχειρίας στη Μαύρη Θάλασσα για την αποφυγή μιας επισιτιστικής κρίσης",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/27-11/black_sea.jpg",
-      "text": "Η Ουκρανία κατέθεσε πρόταση εκεχειρίας στη Μαύρη Θάλασσα για την αποφυγή μιας επισιτιστικής κρίσης",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-27T21:19:47.668Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/i-oykrania-katethese-protasi-ekecheirias-sti-mayri-thalassa-gia-tin-apofygi-mias-episitistikis-krisis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291040344156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291040344156174",
-          "at": "2026-11-27T21:20:17.125Z"
-        }
-      }
-    },
-    {
-      "id": "20261127211825-news-giortes-gia-oloys-pote-xekina-to-programma-sta-soyper-market-kai-poso-tha-diarkesei",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/giortes-gia-oloys-pote-xekina-to-programma-sta-soyper-market-kai-poso-tha-diarkesei",
-      "title": "«Γιορτές για όλους»: Πότε ξεκινά το πρόγραμμα στα σούπερ μάρκετ και πόσο θα διαρκέσει",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/27-11/screenshot-2026-11-27-194511.jpg",
-      "text": "«Γιορτές για όλους»: Πότε ξεκινά το πρόγραμμα στα σούπερ μάρκετ και πόσο θα διαρκέσει",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-27T21:18:25.318Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/giortes-gia-oloys-pote-xekina-to-programma-sta-soyper-market-kai-poso-tha-diarkesei",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291040182156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291040182156174",
-          "at": "2026-11-27T21:18:54.930Z"
         }
       }
     }
