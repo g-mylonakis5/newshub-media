@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261206081609-news-irakleio-mesa-sta-skotadia-perpatoyn-oi-polites-sto-kentro-ta-skoteina-simeia-poy-katagrafei-to-newshub-gr-foto",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/irakleio-mesa-sta-skotadia-perpatoyn-oi-polites-sto-kentro-ta-skoteina-simeia-poy-katagrafei-to-newshub-gr-foto",
-      "title": "Ηράκλειο: Μέσα στα σκοτάδια περπατούν οι πολίτες στο κέντρο - Τα σκοτεινά σημεία που καταγράφει το Newshub.gr (Φωτο)",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/charilaou-trikoupe.jpg",
-      "text": "Ηράκλειο: Μέσα στα σκοτάδια περπατούν οι πολίτες στο κέντρο - Τα σκοτεινά σημεία που καταγράφει το Newshub.gr (Φωτο)",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-06T08:16:09.736Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kriti/irakleio-mesa-sta-skotadia-perpatoyn-oi-polites-sto-kentro-ta-skoteina-simeia-poy-katagrafei-to-newshub-gr-foto"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261206081609-news-irakleio-mesa-sta-skotadia-perpatoyn-oi-polites-sto-kentro-ta-skoteina-simeia-poy-katagrafei-to-newshub-gr-foto",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/irakleio-mesa-sta-skotadia-perpatoyn-oi-polites-sto-kentro-ta-skoteina-simeia-poy-katagrafei-to-newshub-gr-foto",
+      "title": "Ηράκλειο: Μέσα στα σκοτάδια περπατούν οι πολίτες στο κέντρο - Τα σκοτεινά σημεία που καταγράφει το Newshub.gr (Φωτο)",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/charilaou-trikoupe.jpg",
+      "text": "Ηράκλειο: Μέσα στα σκοτάδια περπατούν οι πολίτες στο κέντρο - Τα σκοτεινά σημεία που καταγράφει το Newshub.gr (Φωτο)",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-06T08:16:09.736Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kriti/irakleio-mesa-sta-skotadia-perpatoyn-oi-polites-sto-kentro-ta-skoteina-simeia-poy-katagrafei-to-newshub-gr-foto",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292114776156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292114776156174",
+          "at": "2026-12-06T08:16:30.385Z"
+        }
+      }
     },
     {
       "id": "20261206071253-news-synagermos-gia-tin-asfaleia-toy-diadiktyoy-rogmes-stin-kryptografisi-apokalypsan-openai-kai-anthropic",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122291025782156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291025782156174",
           "at": "2026-11-27T18:49:43.035Z"
-        }
-      }
-    },
-    {
-      "id": "20261127184805-news-irakleio-choris-stegastra-kai-prostateymenoys-choroys-oi-mathites-sta-eidika-scholeia-ti-zitoyn-oi-goneis-foto",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/irakleio-choris-stegastra-kai-prostateymenoys-choroys-oi-mathites-sta-eidika-scholeia-ti-zitoyn-oi-goneis-foto",
-      "title": "Ηράκλειο: Χωρίς στέγαστρα και προστατευμενους χώρους οι μαθητές στα Ειδικά σχολεία - Τι ζητούν οι γονείς (Φωτο)",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/27-11/930408396_1479620187701818_8848445617623598269_n.jpg",
-      "text": "Ηράκλειο: Χωρίς στέγαστρα και προστατευμενους χώρους οι μαθητές στα Ειδικά σχολεία - Τι ζητούν οι γονείς (Φωτο)",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-27T18:48:05.829Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/irakleio-choris-stegastra-kai-prostateymenoys-choroys-oi-mathites-sta-eidika-scholeia-ti-zitoyn-oi-goneis-foto",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291025560156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291025560156174",
-          "at": "2026-11-27T18:48:23.920Z"
         }
       }
     }
