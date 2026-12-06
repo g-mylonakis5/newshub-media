@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261206172904-news-dieythyntis-cia-o-poytin-den-prokeitai-na-teleiosei-ton-polemo-prin-apo-tin-anoixi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/dieythyntis-cia-o-poytin-den-prokeitai-na-teleiosei-ton-polemo-prin-apo-tin-anoixi",
+      "title": "Διευθυντής Cia: Ο Πούτιν δεν πρόκειται να τελειώσει τον πόλεμο πριν από την άνοιξη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/poytin.jpg",
+      "text": "Διευθυντής Cia: Ο Πούτιν δεν πρόκειται να τελειώσει τον πόλεμο πριν από την άνοιξη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-06T17:29:04.047Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/dieythyntis-cia-o-poytin-den-prokeitai-na-teleiosei-ton-polemo-prin-apo-tin-anoixi"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
