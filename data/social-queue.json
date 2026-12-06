@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261206172904-news-dieythyntis-cia-o-poytin-den-prokeitai-na-teleiosei-ton-polemo-prin-apo-tin-anoixi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/dieythyntis-cia-o-poytin-den-prokeitai-na-teleiosei-ton-polemo-prin-apo-tin-anoixi",
-      "title": "Διευθυντής Cia: Ο Πούτιν δεν πρόκειται να τελειώσει τον πόλεμο πριν από την άνοιξη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/poytin.jpg",
-      "text": "Διευθυντής Cia: Ο Πούτιν δεν πρόκειται να τελειώσει τον πόλεμο πριν από την άνοιξη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-06T17:29:04.047Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/dieythyntis-cia-o-poytin-den-prokeitai-na-teleiosei-ton-polemo-prin-apo-tin-anoixi"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261206172904-news-dieythyntis-cia-o-poytin-den-prokeitai-na-teleiosei-ton-polemo-prin-apo-tin-anoixi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/dieythyntis-cia-o-poytin-den-prokeitai-na-teleiosei-ton-polemo-prin-apo-tin-anoixi",
+      "title": "Διευθυντής Cia: Ο Πούτιν δεν πρόκειται να τελειώσει τον πόλεμο πριν από την άνοιξη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/poytin.jpg",
+      "text": "Διευθυντής Cia: Ο Πούτιν δεν πρόκειται να τελειώσει τον πόλεμο πριν από την άνοιξη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-06T17:29:04.047Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/dieythyntis-cia-o-poytin-den-prokeitai-na-teleiosei-ton-polemo-prin-apo-tin-anoixi",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292168086156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292168086156174",
+          "at": "2026-12-06T17:29:20.571Z"
+        }
+      }
     },
     {
       "id": "20261206172537-news-polemiko-naytiko-chtizontas-ton-stolo-tis-kyriarchias-se-aigaio-kai-anatoliki-mesogeio",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122291036894156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291036894156174",
           "at": "2026-11-27T20:30:03.852Z"
-        }
-      }
-    },
-    {
-      "id": "20261127202442-news-fortigo-ploio-me-208-emporeymatokivotia-vythistike-anoichta-tis-koyvas-enas-nekros-kai-treis-agnooymenoi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/fortigo-ploio-me-208-emporeymatokivotia-vythistike-anoichta-tis-koyvas-enas-nekros-kai-treis-agnooymenoi",
-      "title": "Φορτηγό πλοίο με 208 εμπορευματοκιβώτια βυθίστηκε ανοιχτά της Κούβας, ένας νεκρός και τρεις αγνοούμενοι",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/27-11/halima-mkt.jpg",
-      "text": "Φορτηγό πλοίο με 208 εμπορευματοκιβώτια βυθίστηκε ανοιχτά της Κούβας, ένας νεκρός και τρεις αγνοούμενοι",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-27T20:24:42.487Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/fortigo-ploio-me-208-emporeymatokivotia-vythistike-anoichta-tis-koyvas-enas-nekros-kai-treis-agnooymenoi",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291036528156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291036528156174",
-          "at": "2026-11-27T20:24:56.104Z"
         }
       }
     }
