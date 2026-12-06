@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261206154916-news-paradosiaki-syntagi-gia-lachanontolmades-aygolemono",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/to-piato-tis-imeras/paradosiaki-syntagi-gia-lachanontolmades-aygolemono",
+      "title": "Παραδοσιακή συνταγή για λαχανοντολμάδες αυγολέμονο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/hhhhh.jpg",
+      "text": "Παραδοσιακή συνταγή για λαχανοντολμάδες αυγολέμονο",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-06T15:49:16.511Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/to-piato-tis-imeras/paradosiaki-syntagi-gia-lachanontolmades-aygolemono"
+    },
+    {
       "id": "20261206154901-news-teli-kykloforias-2027-pos-vriskete-kai-ektyponete-to-eidopoiitirio",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/ellada/teli-kykloforias-2027-pos-vriskete-kai-ektyponete-to-eidopoiitirio",
