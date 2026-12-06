@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261206064802-news-christoygenna-pote-kleinoyn-ta-scholeia-kai-oi-paidikoi-stathmoi-pote-anoigoyn-poies-oi-argies-toy-2027",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/christoygenna-pote-kleinoyn-ta-scholeia-kai-oi-paidikoi-stathmoi-pote-anoigoyn-poies-oi-argies-toy-2027",
-      "title": "Χριστούγεννα: Πότε κλείνουν τα σχολεία και οι παιδικοί σταθμοί – Πότε ανοίγουν, ποιες οι αργίες του 2027",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/scholeio.jpg",
-      "text": "Χριστούγεννα: Πότε κλείνουν τα σχολεία και οι παιδικοί σταθμοί – Πότε ανοίγουν, ποιες οι αργίες του 2027",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-06T06:48:02.544Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/christoygenna-pote-kleinoyn-ta-scholeia-kai-oi-paidikoi-stathmoi-pote-anoigoyn-poies-oi-argies-toy-2027"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261206064802-news-christoygenna-pote-kleinoyn-ta-scholeia-kai-oi-paidikoi-stathmoi-pote-anoigoyn-poies-oi-argies-toy-2027",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/christoygenna-pote-kleinoyn-ta-scholeia-kai-oi-paidikoi-stathmoi-pote-anoigoyn-poies-oi-argies-toy-2027",
+      "title": "Χριστούγεννα: Πότε κλείνουν τα σχολεία και οι παιδικοί σταθμοί – Πότε ανοίγουν, ποιες οι αργίες του 2027",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/scholeio.jpg",
+      "text": "Χριστούγεννα: Πότε κλείνουν τα σχολεία και οι παιδικοί σταθμοί – Πότε ανοίγουν, ποιες οι αργίες του 2027",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-06T06:48:02.544Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/christoygenna-pote-kleinoyn-ta-scholeia-kai-oi-paidikoi-stathmoi-pote-anoigoyn-poies-oi-argies-toy-2027",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292107528156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292107528156174",
+          "at": "2026-12-06T06:48:17.987Z"
+        }
+      }
     },
     {
       "id": "20261206064715-news-spitakia-anakyklosis-ereyna-se-parartima-toy-ypes-gia-to-programma-ant-tritsis-epeita-apo-aitima-tis-eyropaikis-eisaggelias",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122291025062156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291025062156174",
           "at": "2026-11-27T18:46:06.919Z"
-        }
-      }
-    },
-    {
-      "id": "20261127184444-news-santiago-ampaskal-o-50chronos-polyteknos-igetis-toy-akrodexioy-vox-poy-diekdikei-rolo-kleidi-stis-ekloges-tis-ispanias",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/santiago-ampaskal-o-50chronos-polyteknos-igetis-toy-akrodexioy-vox-poy-diekdikei-rolo-kleidi-stis-ekloges-tis-ispanias",
-      "title": "Σαντιάγο Αμπασκάλ: Ο 50χρονος πολύτεκνος ηγέτης του ακροδεξιού «vox» που διεκδικεί ρόλο-κλειδί στις εκλογές της Ισπανίας",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/27-11/ampas.jpg",
-      "text": "Σαντιάγο Αμπασκάλ: Ο 50χρονος πολύτεκνος ηγέτης του ακροδεξιού «vox» που διεκδικεί ρόλο-κλειδί στις εκλογές της Ισπανίας",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-27T18:44:44.115Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/santiago-ampaskal-o-50chronos-polyteknos-igetis-toy-akrodexioy-vox-poy-diekdikei-rolo-kleidi-stis-ekloges-tis-ispanias",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291024984156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291024984156174",
-          "at": "2026-11-27T18:45:09.875Z"
         }
       }
     }
