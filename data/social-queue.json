@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261206064715-news-spitakia-anakyklosis-ereyna-se-parartima-toy-ypes-gia-to-programma-ant-tritsis-epeita-apo-aitima-tis-eyropaikis-eisaggelias",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/spitakia-anakyklosis-ereyna-se-parartima-toy-ypes-gia-to-programma-ant-tritsis-epeita-apo-aitima-tis-eyropaikis-eisaggelias",
+      "title": "Σπιτάκια ανακύκλωσης: Έρευνα σε παράρτημα του ΥΠΕΣ για το πρόγραμμα Αντ. Τρίτσης, έπειτα από αίτημα της Ευρωπαϊκής εισαγγελίας",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/spitakia-anakykl.jpg",
+      "text": "Σπιτάκια ανακύκλωσης: Έρευνα σε παράρτημα του ΥΠΕΣ για το πρόγραμμα Αντ. Τρίτσης, έπειτα από αίτημα της Ευρωπαϊκής εισαγγελίας",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-06T06:47:15.497Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/spitakia-anakyklosis-ereyna-se-parartima-toy-ypes-gia-to-programma-ant-tritsis-epeita-apo-aitima-tis-eyropaikis-eisaggelias"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
