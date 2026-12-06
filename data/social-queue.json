@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261206071253-news-synagermos-gia-tin-asfaleia-toy-diadiktyoy-rogmes-stin-kryptografisi-apokalypsan-openai-kai-anthropic",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/synagermos-gia-tin-asfaleia-toy-diadiktyoy-rogmes-stin-kryptografisi-apokalypsan-openai-kai-anthropic",
-      "title": "Συναγερμός για την ασφάλεια του Διαδικτύου: «Ρωγμές» στην κρυπτογράφηση αποκάλυψαν Openai και Anthropic",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/ertntng.jpg",
-      "text": "Συναγερμός για την ασφάλεια του Διαδικτύου: «Ρωγμές» στην κρυπτογράφηση αποκάλυψαν Openai και Anthropic",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-06T07:12:53.677Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/synagermos-gia-tin-asfaleia-toy-diadiktyoy-rogmes-stin-kryptografisi-apokalypsan-openai-kai-anthropic"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261206071253-news-synagermos-gia-tin-asfaleia-toy-diadiktyoy-rogmes-stin-kryptografisi-apokalypsan-openai-kai-anthropic",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/synagermos-gia-tin-asfaleia-toy-diadiktyoy-rogmes-stin-kryptografisi-apokalypsan-openai-kai-anthropic",
+      "title": "Συναγερμός για την ασφάλεια του Διαδικτύου: «Ρωγμές» στην κρυπτογράφηση αποκάλυψαν Openai και Anthropic",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/ertntng.jpg",
+      "text": "Συναγερμός για την ασφάλεια του Διαδικτύου: «Ρωγμές» στην κρυπτογράφηση αποκάλυψαν Openai και Anthropic",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-06T07:12:53.677Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/synagermos-gia-tin-asfaleia-toy-diadiktyoy-rogmes-stin-kryptografisi-apokalypsan-openai-kai-anthropic",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292109580156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292109580156174",
+          "at": "2026-12-06T07:13:09.249Z"
+        }
+      }
     },
     {
       "id": "20261206070622-news-oaka-kai-neo-karaiskaki-olos-o-schediasmos-toy-olympiakoy",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122291025560156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291025560156174",
           "at": "2026-11-27T18:48:23.920Z"
-        }
-      }
-    },
-    {
-      "id": "20261127184658-news-servia-o-akadimaikos-rantomir-saitsits-ypopsifios-ton-foititon-gia-tis-proedrikes-ekloges",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/servia-o-akadimaikos-rantomir-saitsits-ypopsifios-ton-foititon-gia-tis-proedrikes-ekloges",
-      "title": "Σερβία: Ο ακαδημαϊκός Ράντομιρ Σάιτσιτς υποψήφιος των φοιτητών για τις προεδρικές εκλογές",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/27-11/servos-akadimaikos-foitites.jpg",
-      "text": "Σερβία: Ο ακαδημαϊκός Ράντομιρ Σάιτσιτς υποψήφιος των φοιτητών για τις προεδρικές εκλογές",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-27T18:46:58.779Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/servia-o-akadimaikos-rantomir-saitsits-ypopsifios-ton-foititon-gia-tis-proedrikes-ekloges",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291025356156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291025356156174",
-          "at": "2026-11-27T18:47:22.684Z"
         }
       }
     }
