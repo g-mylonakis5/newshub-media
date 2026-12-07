@@ -1,5 +1,17 @@
 [
   {
+    "id": "chania-apagchonismos-kratoymenoy-stis-fylakes-agyias",
+    "title": "Χανιά: Απαγχονισμός κρατουμένου στις φυλακές Αγυιάς",
+    "url": "https://www.newshub.gr/el/kriti/chania-apagchonismos-kratoymenoy-stis-fylakes-agyias",
+    "date": "2026-12-07T22:03:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/ekav-ape_2gye.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/7-12/ekav-ape_2gye.jpg",
+    "summary": "Σοκ προκαλεί υπόθεση απαγχονισμού κρατουμένου στις φυλακές Αγυιάς το βράδυ της Δευτέρας.\r\n\r\nΤο περιστατικό σημειώθηκε μετά τις 9.30 το βράδυ.\r\n\r\nΣύμφωνα με π...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "sygkinisi-on-air-gia-ti-megkan-markl-i-ekplixi-apo-ta-paidia-tis-kala-christoygenna-mama",
     "title": "Συγκίνηση On Air για τη Μέγκαν Μαρκλ: Η έκπληξη από τα παιδιά της-«Καλά Χριστούγεννα μαμά»",
     "url": "https://www.newshub.gr/el/sugar/sygkinisi-on-air-gia-ti-megkan-markl-i-ekplixi-apo-ta-paidia-tis-kala-christoygenna-mama",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/7-12/648b574d-ipoundiiiiiiiiii-iiiiii-1486.jpg",
     "summary": "Μια ιδιαίτερα τρυφερή οικογενειακή στιγμή εκτυλίχθηκε στον αέρα της ραδιοφωνικής εκπομπής της Μέγκαν Μαρκλ, όταν ο πρίγκιπας Χάρι και τα δύο παιδιά τους, ο ε...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "kakokairia-poia-scholeia-tha-parameinoyn-kleista-tin-triti",
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/routte.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/2-12/routte.jpg",
     "summary": "Δεν υπάρχει «συναίνεση» στους κόλπους του ΝΑΤΟ σχετικά με το ενδεχόμενο να καταρρίπτει η Πολωνία ρωσικούς πυραύλους πάνω από την Ουκρανία, προτού...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "noemvrios-2026-o-evdomos-thermoteros-minas-apo-to-2010-stin-kriti-ti-deichnoyn-ta-stoicheia-toy-ethnikoy-asteroskopeio-athinon",
-    "title": "Νοέμβριος 2026: Ο έβδομος θερμότερος μήνας από το 2010 στην Κρήτη-Τι δείχνουν τα στοιχεία του Εθνικού Αστεροσκοπείο Αθηνών",
-    "url": "https://www.newshub.gr/el/kriti/noemvrios-2026-o-evdomos-thermoteros-minas-apo-to-2010-stin-kriti-ti-deichnoyn-ta-stoicheia-toy-ethnikoy-asteroskopeio-athinon",
-    "date": "2026-12-02T20:05:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/hliofaneia-xeimonas.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/2-12/hliofaneia-xeimonas.jpg",
-    "summary": "Ελαφρώς πάνω από τα κανονικά επίπεδα κυμάνθηκε η θερμοκρασία τον Νοέμβριο στο μεγαλύτερο μέρος της χώρας.  \r\n\r\nΣύμφωνα με το δίκτυο των 53 μετεωρολογικώ...",
     "author": null,
     "featured": false
   },
