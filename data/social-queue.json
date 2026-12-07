@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261207211508-news-social-media-poso-apotelesmatikoi-einai-oi-aystiroi-periorismoi-eos-kai-i-apagoreysi-prosvasis-gia-paidia-kato-ton-15-eton",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/tech-hub/social-media-poso-apotelesmatikoi-einai-oi-aystiroi-periorismoi-eos-kai-i-apagoreysi-prosvasis-gia-paidia-kato-ton-15-eton",
+      "title": "Social Media: Πόσο αποτελεσματικοί είναι οι αυστηροί περιορισμοί έως και η απαγόρευση πρόσβασης για παιδιά κάτω των 15 ετών;",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/kineto-pexels-okkk.jpg",
+      "text": "Social Media: Πόσο αποτελεσματικοί είναι οι αυστηροί περιορισμοί έως και η απαγόρευση πρόσβασης για παιδιά κάτω των 15 ετών;",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-07T21:15:08.387Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/tech-hub/social-media-poso-apotelesmatikoi-einai-oi-aystiroi-periorismoi-eos-kai-i-apagoreysi-prosvasis-gia-paidia-kato-ton-15-eton"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
