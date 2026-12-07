@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261207204312-news-ydrogonanthrakes-o-odikos-chartis-ton-seismikon-ereynon-mechri-to-pascha-oi-ereynes-stin-kriti",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/ydrogonanthrakes-o-odikos-chartis-ton-seismikon-ereynon-mechri-to-pascha-oi-ereynes-stin-kriti",
-      "title": "Υδρογονάνθρακες-Ο οδικός χάρτης των σεισμικών ερευνών: Μέχρι το Πάσχα οι έρευνες στην Κρήτη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/ydrogonanthrakes-mak.jpg",
-      "text": "Υδρογονάνθρακες-Ο οδικός χάρτης των σεισμικών ερευνών: Μέχρι το Πάσχα οι έρευνες στην Κρήτη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-07T20:43:12.103Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/ydrogonanthrakes-o-odikos-chartis-ton-seismikon-ereynon-mechri-to-pascha-oi-ereynes-stin-kriti"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261207204312-news-ydrogonanthrakes-o-odikos-chartis-ton-seismikon-ereynon-mechri-to-pascha-oi-ereynes-stin-kriti",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/ydrogonanthrakes-o-odikos-chartis-ton-seismikon-ereynon-mechri-to-pascha-oi-ereynes-stin-kriti",
+      "title": "Υδρογονάνθρακες-Ο οδικός χάρτης των σεισμικών ερευνών: Μέχρι το Πάσχα οι έρευνες στην Κρήτη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/ydrogonanthrakes-mak.jpg",
+      "text": "Υδρογονάνθρακες-Ο οδικός χάρτης των σεισμικών ερευνών: Μέχρι το Πάσχα οι έρευνες στην Κρήτη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-07T20:43:12.103Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/ydrogonanthrakes-o-odikos-chartis-ton-seismikon-ereynon-mechri-to-pascha-oi-ereynes-stin-kriti",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292299654156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292299654156174",
+          "at": "2026-12-07T20:43:32.569Z"
+        }
+      }
     },
     {
       "id": "20261207204034-news-kriti-thlipsi-gia-ton-thanato-toy-panagioti-fragkioydaki-i-synenteyxi-sto-newshub-gr-enos-protoporoy-tis-rok-skinis-toy-irakleioy",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122291115608156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291115608156174",
           "at": "2026-11-28T11:35:41.560Z"
-        }
-      }
-    },
-    {
-      "id": "20261128093016-news-ipa-ektinachthike-kata-10-7-to-emporiko-elleimma-ton-oktovrio",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/ipa-ektinachthike-kata-10-7-to-emporiko-elleimma-ton-oktovrio",
-      "title": "ΗΠΑ: «Εκτινάχθηκε» κατά 10,7% το εμπορικό έλλειμμα τον Οκτώβριο",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/27-11/yfhg.jpg",
-      "text": "ΗΠΑ: «Εκτινάχθηκε» κατά 10,7% το εμπορικό έλλειμμα τον Οκτώβριο",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-28T09:30:16.711Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/ipa-ektinachthike-kata-10-7-to-emporiko-elleimma-ton-oktovrio",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291106542156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291106542156174",
-          "at": "2026-11-28T09:30:32.686Z"
         }
       }
     }
