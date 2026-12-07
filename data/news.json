@@ -1,5 +1,17 @@
 [
   {
+    "id": "oi-trieties-enischyoyn-to-eisodima-200-000-misthoton-apo-tin-1i-ianoyarioy",
+    "title": "Οι τριετίες ενισχύουν το εισόδημα 200.000 μισθωτών από την 1η Ιανουαρίου",
+    "url": "https://www.newshub.gr/el/oikonomia/oi-trieties-enischyoyn-to-eisodima-200-000-misthoton-apo-tin-1i-ianoyarioy",
+    "date": "2026-12-07T08:00:00.000Z",
+    "category": "Οικονομία",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/ergazl.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/7-12/ergazl.jpg",
+    "summary": "Περισσότεροι από 200.000 εργαζόμενοι εκτιμάται ότι θα ενισχύσουν το εισόδημά τους από τις αρχές του 2027 λόγω της ενεργοποίησης των τριετιών.\r\n\r\nΣύμφωνα με τ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "to-pasok-kleinei-tin-porta-se-synergasia-me-ti-nd-diaforetiki-i-stasi-toy-pros-tin-elas-oi-polites-tha-apofasisoyn",
     "title": "Το ΠΑΣΟΚ κλείνει την πόρτα σε συνεργασία με τη ΝΔ-Διαφορετική η στάση του προς την ΕΛΑΣ: «Οι πολίτες θα αποφασίσουν»",
     "url": "https://www.newshub.gr/el/ellada/to-pasok-kleinei-tin-porta-se-synergasia-me-ti-nd-diaforetiki-i-stasi-toy-pros-tin-elas-oi-polites-tha-apofasisoyn",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/7-12/eee.jpg",
     "summary": "Σφόδρα ενοχλημένοι είναι στο ΠΑΣΟΚ από τη συνεχιζόμενη συζήτηση περί δήθεν μετεκλογικής συνεργασίας με τη ΝΔ, τη στιγμή που υπάρχει ομόφωνη απόφαση συνεδρίου...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "anatheorimeni-aitisi-katachorisis-tis-onomasias-sardela-amvrakikoy-sto-mitroo-geografikon-endeixeon-os-pge",
@@ -7220,18 +7232,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/tritobathmia_5.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/2-12/tritobathmia_5.jpg",
     "summary": "Μια νέα εποχή για τη χρήση των υδάτινων πόρων και την αγροτική παραγωγή που τοποθετεί τον Δήμο Ηρακλείου στην πανευρωπαϊκή πρωτοπορία της περιβαλλοντικής δια...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "oie-nea-apochorisi-apo-tin-koyrsa-diadochis-toy-gkoyteres-aposyrthike-i-espinosa",
-    "title": "ΟΗΕ: Νέα αποχώρηση από την κούρσα διαδοχής του Γκουτέρες, αποσύρθηκε η Εσπινόσα",
-    "url": "https://www.newshub.gr/el/kosmos/oie-nea-apochorisi-apo-tin-koyrsa-diadochis-toy-gkoyteres-aposyrthike-i-espinosa",
-    "date": "2026-12-02T07:00:00.000Z",
-    "category": "Κόσμος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/maria_fernanda_espinosa.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/2-12/maria_fernanda_espinosa.jpg",
-    "summary": "Την απόσυρση της υποψηφιότητάς της για τη θέση της γενικής γραμματέως του ΟΗΕ ανακοίνωσε την Τρίτη (1/12) η πρώην υπουργός του Ισημερινού Μαρία Φερνάντα Εσπι...",
     "author": null,
     "featured": false
   },
