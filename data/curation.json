@@ -60,8 +60,8 @@
   "featuredUntil": "2026-12-14",
   "secondary": [],
   "latest": [
+    "vZLE-eKolmg",
     "aACpxeDxvis",
-    "N-hguzAmBxU",
     "video/EgWed6c-qGg-giannis-nikitas-to-elliniko-pyrovoliko-se-fasi.html",
     "video/D1RIHTXh4yk-giorgos-karampelias-ellines-polites-sta-gkoulagk-einai.html",
     "episode/20225306-o-gnostos-kai-agnostos-ellinikos-mesopolemos.html",
@@ -121,8 +121,8 @@
       "3CZp2A-sKeM": "2026-11-12T22:46:09.499Z"
     },
     "latest": {
+      "vZLE-eKolmg": "2026-12-07T09:20:26.801Z",
       "aACpxeDxvis": "2026-12-07T05:34:10.030Z",
-      "N-hguzAmBxU": "2026-11-23T16:07:19.465Z",
       "video/EgWed6c-qGg-giannis-nikitas-to-elliniko-pyrovoliko-se-fasi.html": "2026-12-05T20:51:37.687Z",
       "video/D1RIHTXh4yk-giorgos-karampelias-ellines-polites-sta-gkoulagk-einai.html": "2026-12-05T20:51:37.687Z",
       "episode/20225306-o-gnostos-kai-agnostos-ellinikos-mesopolemos.html": "2026-12-05T20:51:37.687Z",
@@ -184,7 +184,8 @@
       "https://www.newshub.gr/el/kriti/stathera-ta-dimotika-teli-sto-irakleio-to-2027-ti-egkrithike-apo-to-dimotiko-symvoylio": "2026-11-18T10:18:47.814Z"
     },
     "latest": {
-      "Buzzsprout-20224268": "2026-12-05T20:51:19.480Z"
+      "Buzzsprout-20224268": "2026-12-05T20:51:19.480Z",
+      "N-hguzAmBxU": "2026-12-07T09:19:54.777Z"
     }
   }
 }
