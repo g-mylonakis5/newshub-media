@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261207211817-news-i-perifereia-kritis-ston-eyropaiko-dialogo-gia-to-mellon-ton-ydatinon-poron-tis-mesogeioy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/i-perifereia-kritis-ston-eyropaiko-dialogo-gia-to-mellon-ton-ydatinon-poron-tis-mesogeioy",
-      "title": "Η Περιφέρεια Κρήτης στον ευρωπαϊκό διάλογο για το μέλλον των υδάτινων πόρων της Μεσογείου",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/dialogue4nature2.jpg",
-      "text": "Η Περιφέρεια Κρήτης στον ευρωπαϊκό διάλογο για το μέλλον των υδάτινων πόρων της Μεσογείου",
-      "targets": [
-        "facebook"
-      ],
-      "status": "pending",
-      "at": "2026-12-07T21:18:17.997Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/i-perifereia-kritis-ston-eyropaiko-dialogo-gia-to-mellon-ton-ydatinon-poron-tis-mesogeioy"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -30,6 +15,28 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261207211817-news-i-perifereia-kritis-ston-eyropaiko-dialogo-gia-to-mellon-ton-ydatinon-poron-tis-mesogeioy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/i-perifereia-kritis-ston-eyropaiko-dialogo-gia-to-mellon-ton-ydatinon-poron-tis-mesogeioy",
+      "title": "Η Περιφέρεια Κρήτης στον ευρωπαϊκό διάλογο για το μέλλον των υδάτινων πόρων της Μεσογείου",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/dialogue4nature2.jpg",
+      "text": "Η Περιφέρεια Κρήτης στον ευρωπαϊκό διάλογο για το μέλλον των υδάτινων πόρων της Μεσογείου",
+      "targets": [
+        "facebook"
+      ],
+      "status": "done",
+      "at": "2026-12-07T21:18:17.997Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/i-perifereia-kritis-ston-eyropaiko-dialogo-gia-to-mellon-ton-ydatinon-poron-tis-mesogeioy",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292303014156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292303014156174",
+          "at": "2026-12-07T21:18:36.937Z"
+        }
+      }
     },
     {
       "id": "20261207211732-news-voles-sto-kentro-tis-deyteras-158",
@@ -4578,29 +4585,6 @@
           "id": "202690759587075_122291123180156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291123180156174",
           "at": "2026-11-28T12:55:46.529Z"
-        }
-      }
-    },
-    {
-      "id": "20261128125138-news-kairos-broches-kataigides-kai-thyellodeis-anemoi-sto-aigaio-mikri-ptosi-tis-thermokrasias",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/kairos-broches-kataigides-kai-thyellodeis-anemoi-sto-aigaio-mikri-ptosi-tis-thermokrasias",
-      "title": "Καιρός: Bροχές, καταιγίδες και θυελλώδεις ανέμοι στο Αιγαίο-Μικρή πτώση της θερμοκρασίας",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/1.jpg",
-      "text": "Καιρός: Bροχές, καταιγίδες και θυελλώδεις ανέμοι στο Αιγαίο-Μικρή πτώση της θερμοκρασίας",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-28T12:51:38.862Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/kairos-broches-kataigides-kai-thyellodeis-anemoi-sto-aigaio-mikri-ptosi-tis-thermokrasias",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291122898156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291122898156174",
-          "at": "2026-11-28T12:51:55.925Z"
         }
       }
     }
