@@ -1,5 +1,29 @@
 [
   {
+    "id": "kairos-epimenoyn-ta-chionia-sta-oreina-tis-kritis-tin-triti-nea-psychri-eisvoli-apo-tin-kyriaki",
+    "title": "Καιρός: Επιμένουν τα χιόνια στα ορεινά της Κρήτης την Τρίτη-Νέα ψυχρή εισβολή από την Κυριακή",
+    "url": "https://www.newshub.gr/el/kriti/kairos-epimenoyn-ta-chionia-sta-oreina-tis-kritis-tin-triti-nea-psychri-eisvoli-apo-tin-kyriaki",
+    "date": "2026-12-07T21:00:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/negphob.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/7-12/negphob.jpg",
+    "summary": "Οι χιονοπτώσεις, ο ισχυρός παγετός και οι ιδιαίτερα χαμηλές θερμοκρασίες αναμένεται να επιμείνουν και αύριο, Τρίτη 8 Δεκεμβρίου, παρουσιάζοντας ωστόσο σταδια...",
+    "author": null,
+    "featured": true
+  },
+  {
+    "id": "velgio-katadikasmeni-gia-dolofonia-apedrase-apo-ti-fylaki-allazontas-roycha-me-ti-15chroni-kori-tis",
+    "title": "Βέλγιο: Καταδικασμένη για δολοφονία απέδρασε από τη φυλακή αλλάζοντας ρούχα με τη 15χρονη κόρη της",
+    "url": "https://www.newshub.gr/el/kosmos/velgio-katadikasmeni-gia-dolofonia-apedrase-apo-ti-fylaki-allazontas-roycha-me-ti-15chroni-kori-tis",
+    "date": "2026-12-07T20:50:00.000Z",
+    "category": "Κόσμος",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/3897d051-belgium-prison.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/7-12/3897d051-belgium-prison.jpg",
+    "summary": "Μια γυναίκα που είχε καταδικαστεί για δολοφονία απέδρασε το Σαββατοκύριακο από φυλακή στα περίχωρα των Βρυξελλών, παίρνοντας τη θέση της κόρης της, όπως ανακ...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "enosi-ergazomenon-venizeleioy-poso-akomi-tha-antexoyme",
     "title": "Ένωση Εργαζομένων Βενιζελείου: Πόσο ακόμη θα αντέξουμε;",
     "url": "https://www.newshub.gr/el/kriti/enosi-ergazomenon-venizeleioy-poso-akomi-tha-antexoyme",
@@ -165,7 +189,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/7-12/metanastes-minos-1024x576-1.jpg",
     "summary": "Ένταση σημειώθηκε το απόγευμα της Δευτέρας 7 Δεκεμβρίου, στο δημοτικό ακίνητο του παλιού εργοστασίου ανακύκλωσης «Μίνως», στην περιοχή Περιστερά ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "synedriazei-ayrio-i-dimotiki-epitropi-analytika-ta-themata",
@@ -7212,30 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/olympiakos-panathinaikos-cup-2026.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/2-12/olympiakos-panathinaikos-cup-2026.jpg",
     "summary": "Ο Ολυμπιακός μετέτρεψε σε&hellip; παράσταση για ένα ρόλο το ντέρμπι με τον Παναθηναϊκό για την 5η αγωνιστική της League Phase του Κυπέλλου Ελλάδας, νίκησε με...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "gallia-stochos-kyvernoepithesis-i-trapeza-bred-banque-populaire-paraviastikan-dedomena",
-    "title": "Γαλλία: Στόχος κυβερνοεπίθεσης η τράπεζα Bred Banque Populaire - Παραβιάστηκαν δεδομένα",
-    "url": "https://www.newshub.gr/el/kosmos/gallia-stochos-kyvernoepithesis-i-trapeza-bred-banque-populaire-paraviastikan-dedomena",
-    "date": "2026-12-02T19:12:00.000Z",
-    "category": "Κόσμος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/bred_france.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/2-12/bred_france.jpg",
-    "summary": "Η γαλλική τράπεζα BRED Banque Populaire (BPCE Group) ανακοίνωσε σήμερα ότι την 1η Δεκεμβρίου έγινε στόχος κυβερνοεπίθεσης που οδήγησε σε παραβίαση δεδομένων ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "kran-montana-efyges-choris-na-mas-proeidopoiiseis-gia-ti-fotia-xespoyn-kata-tis-idioktitrias-toy-mpar-epizontes-tis-tragodias",
-    "title": "Κραν Μοντανά: «Έφυγες χωρίς να μας προειδοποιήσεις για τη φωτιά»: Ξεσπούν κατά της ιδιοκτήτριας του μπαρ επιζώντες της τραγωδίας",
-    "url": "https://www.newshub.gr/el/kosmos/kran-montana-efyges-choris-na-mas-proeidopoiiseis-gia-ti-fotia-xespoyn-kata-tis-idioktitrias-toy-mpar-epizontes-tis-tragodias",
-    "date": "2026-12-02T19:01:00.000Z",
-    "category": "Κόσμος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/maketa-moretti2.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/2-12/maketa-moretti2.jpg",
-    "summary": "Σε δραματικό κλίμα διεξάγεται σήμερα στη Σιόν της Ελβετίας η εξέταση της Τζέσικα Μορέτι, συνιδιοκτήτριας του μπαρ Le Constellation στο Κραν Μοντανά, όπου 41 ...",
     "author": null,
     "featured": false
   },
