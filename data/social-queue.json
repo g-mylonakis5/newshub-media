@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261207204034-news-kriti-thlipsi-gia-ton-thanato-toy-panagioti-fragkioydaki-i-synenteyxi-sto-newshub-gr-enos-protoporoy-tis-rok-skinis-toy-irakleioy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/kriti-thlipsi-gia-ton-thanato-toy-panagioti-fragkioydaki-i-synenteyxi-sto-newshub-gr-enos-protoporoy-tis-rok-skinis-toy-irakleioy",
+      "title": "Κρήτη: Θλίψη για τον θάνατο του Παναγιώτη Φραγκιουδάκη – Η συνέντευξή στο Newshub.gr ενός πρωτοπόρου της ροκ σκηνής του Ηρακλείου",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/panagiotes-phrankioudakes.jpg",
+      "text": "Κρήτη: Θλίψη για τον θάνατο του Παναγιώτη Φραγκιουδάκη – Η συνέντευξή στο Newshub.gr ενός πρωτοπόρου της ροκ σκηνής του Ηρακλείου",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-07T20:40:34.320Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/kriti-thlipsi-gia-ton-thanato-toy-panagioti-fragkioydaki-i-synenteyxi-sto-newshub-gr-enos-protoporoy-tis-rok-skinis-toy-irakleioy"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
