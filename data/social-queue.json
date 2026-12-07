@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261207214953-news-irakleio-me-dakrya-sta-matia-apochairetisan-ton-panagioti-fragkioydaki-foto",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/irakleio-me-dakrya-sta-matia-apochairetisan-ton-panagioti-fragkioydaki-foto",
+      "title": "Ηράκλειο: Με δάκρυα στα μάτια αποχαιρέτησαν τον Παναγιώτη Φραγκιουδάκη (Φωτο)",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/9ade17c8-7e10-4461-a7ad-25fdd7bd6110.jpg",
+      "text": "Ηράκλειο: Με δάκρυα στα μάτια αποχαιρέτησαν τον Παναγιώτη Φραγκιουδάκη (Φωτο)",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-07T21:49:53.498Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/irakleio-me-dakrya-sta-matia-apochairetisan-ton-panagioti-fragkioydaki-foto"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
