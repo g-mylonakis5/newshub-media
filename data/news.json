@@ -1,5 +1,17 @@
 [
   {
+    "id": "enosi-eisaggeleon-to-politiko-axioma-den-kathista-kanenan-dikasti-ton-dikaston",
+    "title": "Ένωση Εισαγγελέων: \"Το πολιτικό αξίωμα δεν καθιστά κανέναν δικαστή των δικαστών\"",
+    "url": "https://www.newshub.gr/el/ellada/enosi-eisaggeleon-to-politiko-axioma-den-kathista-kanenan-dikasti-ton-dikaston",
+    "date": "2026-12-07T08:30:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/59a2c58434bf4b948686f4ace07aa0b5.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/7-12/59a2c58434bf4b948686f4ace07aa0b5.jpg",
+    "summary": "Την έντονη αποδοκιμασία της για τις επαναλαμβανόμενες δημόσιες επιθέσεις πολιτικών προσώπων κατά εισαγγελικών λειτουργών εκφράζει με ανακοίνωσή της η Ένωση Ε...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "kyvernoepithesi-stin-lg-energy-solution-pagose-i-paragogi-fovoi-gia-apoleies-ekatommyrion",
     "title": "Κυβερνοεπίθεση στην Lg Energy Solution: «Πάγωσε» η παραγωγή-Φόβοι για απώλειες εκατομμυρίων",
     "url": "https://www.newshub.gr/el/oikonomia/kyvernoepithesi-stin-lg-energy-solution-pagose-i-paragogi-fovoi-gia-apoleies-ekatommyrion",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/7-12/ttgnnpsps.jpg",
     "summary": "Σε αναστολή της παραγωγής σε όλα τα εργοστάσιά της παγκοσμίως προχώρησε τη Δευτέρα (07.12.2026) η νοτιοκορεατική LG Energy Solution, έπειτα από κυβερνοεπίθεσ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "dikastes-elegktikoy-synedrioy-anexartitoi-apo-tychon-poinikes-diadikasies-oi-elegchoi-toy-synedrioy",
@@ -7220,18 +7232,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/drunk_woman.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/2-12/drunk_woman.jpg",
     "summary": "Ήταν περασμένα μεσάνυχτα, όταν οι φωνές μιας άγνωστης γυναίκας διέκοψαν την ησυχία μιας πολυκατοικίας στη Θεσσαλονίκη.\r\n\r\nΜια 43χρονη προσπαθούσε να μπει σε ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "stin-proti-pentada-ton-perifereiakon-enotiton-me-ta-ypsilotera-eisodimata-sti-chora-to-irakleio",
-    "title": "Στην πρώτη πεντάδα των περιφερειακών ενοτήτων με τα υψηλότερα εισοδήματα στη χώρα το Ηράκλειο",
-    "url": "https://www.newshub.gr/el/kriti/stin-proti-pentada-ton-perifereiakon-enotiton-me-ta-ypsilotera-eisodimata-sti-chora-to-irakleio",
-    "date": "2026-12-02T07:30:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/erakleio-3.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/2-12/erakleio-3.jpg",
-    "summary": "Μεγάλες αποκλίσεις στο επίπεδο των εισοδημάτων μεταξύ των περιφερειακών ενοτήτων της χώρας, αλλά και μια ισχυρή συγκέντρωση του οικονομικού πλούτου στο λεκαν...",
     "author": null,
     "featured": false
   },
