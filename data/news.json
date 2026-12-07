@@ -1,5 +1,17 @@
 [
   {
+    "id": "kairos-kriti-se-trochia-exasthenisis-mpainei-i-psychri-eisvoli-nea-kakokairia-apo-to-savvato",
+    "title": "Καιρός- Κρήτη : Σε τροχιά εξασθένησης μπαίνει η ψυχρή εισβολή – Νέα κακοκαιρία από το Σάββατο",
+    "url": "https://www.newshub.gr/el/kriti/kairos-kriti-se-trochia-exasthenisis-mpainei-i-psychri-eisvoli-nea-kakokairia-apo-to-savvato",
+    "date": "2026-12-07T13:33:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/chionia-oropedio.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/7-12/chionia-oropedio.jpg",
+    "summary": "Ο χιονιάς αρχίζει σταδιακά να υποχωρεί, ωστόσο οι χαμηλές θερμοκρασίες και ο παγετός θα εξακολουθήσουν να αποτελούν τα κύρια χαρακτηριστικά του καιρού τις επ...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "irakleio-me-dakrya-sta-matia-apochairetisan-ton-panagioti-fragkioydaki-foto",
     "title": "Ηράκλειο: Με δάκρυα στα μάτια αποχαιρέτησαν τον Παναγιώτη Φραγκιουδάκη (Φωτο)",
     "url": "https://www.newshub.gr/el/kriti/irakleio-me-dakrya-sta-matia-apochairetisan-ton-panagioti-fragkioydaki-foto",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/7-12/9ade17c8-7e10-4461-a7ad-25fdd7bd6110.jpg",
     "summary": "Τελευταίο αντίο σημερα στον Παναγιώτη Φραγκιουδάκη, ενός ανθρώπου που άφησε το δικό του αποτύπωμα στη νυχτερινή ζωή της πόλης και στην τοπική ροκ σκηνή.\r\n\r\nΣ...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "limeniko-soma-erchontai-proslipseis-43-nees-theseis-axiomatikon-pote-xekinoyn-oi-aitiseis",
@@ -145,7 +157,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/7-12/chremata-plerome.jpg",
     "summary": "Την ερχόμενη Δευτέρα (14.12.2026) αναμένεται να ξεκινήσουν οι πρώτες πληρωμές για τα νέα vouchers επισιτιστικής βοήθειας (Market Pass 2026) σε περίπου 180.00...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "rethymno-me-lamprotita-i-fotagogisi-toy-christoygenniatikoy-dentroy",
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/kosmadake-dikegoros.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/2-12/kosmadake-dikegoros.jpg",
     "summary": "Στην υπογραφή δύο σημαντικών συμβάσεων, που διασφαλίζουν αξιοπρεπείς συνθήκες απονομής της Δικαιοσύνης στο Ηράκλειο και δρομολογούν την αποκατάσταση των υφισ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "dimos-platania-protasi-gia-programma-dimotikis-odopoiias-400-ekat-eyro-kai-apodosi-poron-apo-to-telos-anthektikotitas-stoys-dimoys-1",
-    "title": "Δήμος Πλατανιά: Πρόταση για πρόγραμμα δημοτικής οδοποιίας 400 εκατ. ευρώ και απόδοση πόρων από το Τέλος Ανθεκτικότητας στους Δήμους",
-    "url": "https://www.newshub.gr/el/kriti/dimos-platania-protasi-gia-programma-dimotikis-odopoiias-400-ekat-eyro-kai-apodosi-poron-apo-to-telos-anthektikotitas-stoys-dimoys-1",
-    "date": "2026-12-02T13:11:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/malandrakes-platanias.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/2-12/malandrakes-platanias.jpg",
-    "summary": "Ο Δήμαρχος Πλατανιά, κ. Ιωάννης Μαλανδράκης, με νέα παρέμβασή του προς τον Πρωθυπουργό, τους αρμόδιους Υπουργούς, το Πράσινο Ταμείο, το Ταμείο Παρακαταθηκών ...",
     "author": null,
     "featured": false
   },
