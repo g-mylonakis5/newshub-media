@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261207204433-news-aktor-i-poreia-toy-voak-kai-ta-zitimata-poy-anakyptoyn-sta-skaria-protasi-megaloy-ergoy-stin-kriti-poy-den-apokalyptei",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/aktor-i-poreia-toy-voak-kai-ta-zitimata-poy-anakyptoyn-sta-skaria-protasi-megaloy-ergoy-stin-kriti-poy-den-apokalyptei",
-      "title": "Aktor: Η πορεία του ΒΟΑΚ και τα ζητήματα που ανακύπτουν-Στα σκαριά πρόταση μεγάλου έργου στην Κρήτη που δεν αποκαλύπτει",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/boak-3-1024x720.jpg",
-      "text": "Aktor: Η πορεία του ΒΟΑΚ και τα ζητήματα που ανακύπτουν-Στα σκαριά πρόταση μεγάλου έργου στην Κρήτη που δεν αποκαλύπτει",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-07T20:44:33.920Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/aktor-i-poreia-toy-voak-kai-ta-zitimata-poy-anakyptoyn-sta-skaria-protasi-megaloy-ergoy-stin-kriti-poy-den-apokalyptei"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261207204433-news-aktor-i-poreia-toy-voak-kai-ta-zitimata-poy-anakyptoyn-sta-skaria-protasi-megaloy-ergoy-stin-kriti-poy-den-apokalyptei",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/aktor-i-poreia-toy-voak-kai-ta-zitimata-poy-anakyptoyn-sta-skaria-protasi-megaloy-ergoy-stin-kriti-poy-den-apokalyptei",
+      "title": "Aktor: Η πορεία του ΒΟΑΚ και τα ζητήματα που ανακύπτουν-Στα σκαριά πρόταση μεγάλου έργου στην Κρήτη που δεν αποκαλύπτει",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/boak-3-1024x720.jpg",
+      "text": "Aktor: Η πορεία του ΒΟΑΚ και τα ζητήματα που ανακύπτουν-Στα σκαριά πρόταση μεγάλου έργου στην Κρήτη που δεν αποκαλύπτει",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-07T20:44:33.920Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/aktor-i-poreia-toy-voak-kai-ta-zitimata-poy-anakyptoyn-sta-skaria-protasi-megaloy-ergoy-stin-kriti-poy-den-apokalyptei",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292299810156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292299810156174",
+          "at": "2026-12-07T20:44:48.271Z"
+        }
+      }
     },
     {
       "id": "20261207204312-news-ydrogonanthrakes-o-odikos-chartis-ton-seismikon-ereynon-mechri-to-pascha-oi-ereynes-stin-kriti",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122291110118156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291110118156174",
           "at": "2026-11-28T10:30:02.920Z"
-        }
-      }
-    },
-    {
-      "id": "20261128102905-news-otan-i-agapi-ginetai-fylaki-i-atheati-pleyra-tis-psychologikis-kakopoiisis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/otan-i-agapi-ginetai-fylaki-i-atheati-pleyra-tis-psychologikis-kakopoiisis",
-      "title": "Όταν η αγάπη γίνεται φυλακή – Η αθέατη πλευρά της ψυχολογικής κακοποίησης",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/otan-e-agape-ginetai-phylake.jpg",
-      "text": "Όταν η αγάπη γίνεται φυλακή – Η αθέατη πλευρά της ψυχολογικής κακοποίησης",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-28T10:29:05.675Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kriti/otan-i-agapi-ginetai-fylaki-i-atheati-pleyra-tis-psychologikis-kakopoiisis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291115608156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291115608156174",
-          "at": "2026-11-28T11:35:41.560Z"
         }
       }
     }
