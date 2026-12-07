@@ -1,5 +1,17 @@
 [
   {
+    "id": "to-pasok-kleinei-tin-porta-se-synergasia-me-ti-nd-diaforetiki-i-stasi-toy-pros-tin-elas-oi-polites-tha-apofasisoyn",
+    "title": "Το ΠΑΣΟΚ κλείνει την πόρτα σε συνεργασία με τη ΝΔ-Διαφορετική η στάση του προς την ΕΛΑΣ: «Οι πολίτες θα αποφασίσουν»",
+    "url": "https://www.newshub.gr/el/ellada/to-pasok-kleinei-tin-porta-se-synergasia-me-ti-nd-diaforetiki-i-stasi-toy-pros-tin-elas-oi-polites-tha-apofasisoyn",
+    "date": "2026-12-07T07:50:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/eee.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/7-12/eee.jpg",
+    "summary": "Σφόδρα ενοχλημένοι είναι στο ΠΑΣΟΚ από τη συνεχιζόμενη συζήτηση περί δήθεν μετεκλογικής συνεργασίας με τη ΝΔ, τη στιγμή που υπάρχει ομόφωνη απόφαση συνεδρίου...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "anatheorimeni-aitisi-katachorisis-tis-onomasias-sardela-amvrakikoy-sto-mitroo-geografikon-endeixeon-os-pge",
     "title": "Αναθεωρημένη αίτηση καταχώρισης της ονομασίας «Σαρδέλα Αμβρακικού» στο μητρώο γεωγραφικών ενδείξεων ως ΠΓΕ",
     "url": "https://www.newshub.gr/el/agronews/anatheorimeni-aitisi-katachorisis-tis-onomasias-sardela-amvrakikoy-sto-mitroo-geografikon-endeixeon-os-pge",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/7-12/paranomi-alieia-sardelas-ston-amvrakiko-kolpo.jpg",
     "summary": "Η Δ/νση Αγροτικής Ανάπτυξης Περιφερειακής Ενότητας Ηρακλείου γνωστοποιεί σε όλους τους ενδιαφερόμενους ότι η Ομάδα Παραγωγών Σαρδέλας Αμβρακικού, μ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "o-aygerinos-kai-osoi-efygan-apo-karystianoy-idryoyn-neo-komma-me-tin-onomasia-reyma",
@@ -7220,18 +7232,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/maria_fernanda_espinosa.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/2-12/maria_fernanda_espinosa.jpg",
     "summary": "Την απόσυρση της υποψηφιότητάς της για τη θέση της γενικής γραμματέως του ΟΗΕ ανακοίνωσε την Τρίτη (1/12) η πρώην υπουργός του Ισημερινού Μαρία Φερνάντα Εσπι...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "akrotiri-chanion-tria-chronia-fylakisi-me-anastoli-se-andra-poy-epicheirise-na-eynoychisei-to-skylo-toy-me-tanalia-kai-paroligo-na-ton-skotosei",
-    "title": "Ακρωτήρι Χανίων: Τρία χρόνια φυλάκιση με αναστολή σε άνδρα που επιχείρησε να ευνουχίσει το σκύλο του με τανάλια και παρολίγο να τον σκοτώσει",
-    "url": "https://www.newshub.gr/el/kriti/akrotiri-chanion-tria-chronia-fylakisi-me-anastoli-se-andra-poy-epicheirise-na-eynoychisei-to-skylo-toy-me-tanalia-kai-paroligo-na-ton-skotosei",
-    "date": "2026-12-02T06:50:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/steirosi-skylou-795x385.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/2-12/steirosi-skylou-795x385.jpg",
-    "summary": "Σε τρία χρόνια φυλάκισης με αναστολή χωρίς να του αναγνωριστεί κανένα ελαφρυντικό καταδικάστηκε από το Τριμελές Πλημμελειοδικείο Χανιων ένας κάτοικος της περ...",
     "author": null,
     "featured": false
   },
