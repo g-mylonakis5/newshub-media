@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261207211559-news-schedio-apagogis-toy-empape-itan-anamesa-stoys-stochoys-enos-feromenoy-egklimatikoy-diktyoy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/athlitika/schedio-apagogis-toy-empape-itan-anamesa-stoys-stochoys-enos-feromenoy-egklimatikoy-diktyoy",
+      "title": "Σχέδιο απαγωγής του Εμπαπέ: Ήταν ανάμεσα στους στόχους ενός φερόμενου εγκληματικού δικτύου",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/empape-intime.jpg",
+      "text": "Σχέδιο απαγωγής του Εμπαπέ: Ήταν ανάμεσα στους στόχους ενός φερόμενου εγκληματικού δικτύου",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-07T21:15:59.698Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/athlitika/schedio-apagogis-toy-empape-itan-anamesa-stoys-stochoys-enos-feromenoy-egklimatikoy-diktyoy"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
