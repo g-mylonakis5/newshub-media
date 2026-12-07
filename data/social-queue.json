@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261207214418-news-irakleio-to-eortastiko-orario-ton-katastimaton-poies-kyriakes-tha-einai-anoichta-1",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/irakleio-to-eortastiko-orario-ton-katastimaton-poies-kyriakes-tha-einai-anoichta-1",
+      "title": "Ηράκλειο: Το εορταστικό ωράριο των καταστημάτων - Ποιες Κυριακές θα είναι ανοιχτά",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/christougenna-erakleio.jpg",
+      "text": "Ηράκλειο: Το εορταστικό ωράριο των καταστημάτων - Ποιες Κυριακές θα είναι ανοιχτά",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-07T21:44:18.897Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/irakleio-to-eortastiko-orario-ton-katastimaton-poies-kyriakes-tha-einai-anoichta-1"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
