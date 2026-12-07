@@ -1,38 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261207214737-news-ofi-oi-opadoi-tha-dosoyn-vrontero-paron-sti-lisavona-pano-apo-1-600-eisitiria-echoyn-kopei",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/athlitika/ofi-oi-opadoi-tha-dosoyn-vrontero-paron-sti-lisavona-pano-apo-1-600-eisitiria-echoyn-kopei",
-      "title": "ΟΦΗ: Οι οπαδοί θα δώσουν βροντερό παρών στη Λισαβόνα  - Πάνω από 1.600 εισιτήρια έχουν κοπεί",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/ophe-oaka.jpg",
-      "text": "ΟΦΗ: Οι οπαδοί θα δώσουν βροντερό παρών στη Λισαβόνα  - Πάνω από 1.600 εισιτήρια έχουν κοπεί",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-07T21:47:37.001Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/athlitika/ofi-oi-opadoi-tha-dosoyn-vrontero-paron-sti-lisavona-pano-apo-1-600-eisitiria-echoyn-kopei"
-    },
-    {
-      "id": "20261207214703-news-arkalochori-trapeza-kataschese-tin-v-dosi-tis-arogis-seismopliktoy-entoni-diamartyria",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/arkalochori-trapeza-kataschese-tin-v-dosi-tis-arogis-seismopliktoy-entoni-diamartyria",
-      "title": "Αρκαλοχώρι: Τράπεζα κατάσχεσε την β δόση της αρωγής σεισμόπληκτου-Έντονη διαμαρτυρία",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/seismos-arkalohori-kriti-crete-earthquake2.jpg",
-      "text": "Αρκαλοχώρι: Τράπεζα κατάσχεσε την β δόση της αρωγής σεισμόπληκτου-Έντονη διαμαρτυρία",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-07T21:47:03.896Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/arkalochori-trapeza-kataschese-tin-v-dosi-tis-arogis-seismopliktoy-entoni-diamartyria"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -47,6 +15,52 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261207214737-news-ofi-oi-opadoi-tha-dosoyn-vrontero-paron-sti-lisavona-pano-apo-1-600-eisitiria-echoyn-kopei",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/athlitika/ofi-oi-opadoi-tha-dosoyn-vrontero-paron-sti-lisavona-pano-apo-1-600-eisitiria-echoyn-kopei",
+      "title": "ΟΦΗ: Οι οπαδοί θα δώσουν βροντερό παρών στη Λισαβόνα  - Πάνω από 1.600 εισιτήρια έχουν κοπεί",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/ophe-oaka.jpg",
+      "text": "ΟΦΗ: Οι οπαδοί θα δώσουν βροντερό παρών στη Λισαβόνα  - Πάνω από 1.600 εισιτήρια έχουν κοπεί",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-07T21:47:37.001Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/athlitika/ofi-oi-opadoi-tha-dosoyn-vrontero-paron-sti-lisavona-pano-apo-1-600-eisitiria-echoyn-kopei",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292305774156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292305774156174",
+          "at": "2026-12-07T21:47:57.681Z"
+        }
+      }
+    },
+    {
+      "id": "20261207214703-news-arkalochori-trapeza-kataschese-tin-v-dosi-tis-arogis-seismopliktoy-entoni-diamartyria",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/arkalochori-trapeza-kataschese-tin-v-dosi-tis-arogis-seismopliktoy-entoni-diamartyria",
+      "title": "Αρκαλοχώρι: Τράπεζα κατάσχεσε την β δόση της αρωγής σεισμόπληκτου-Έντονη διαμαρτυρία",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/seismos-arkalohori-kriti-crete-earthquake2.jpg",
+      "text": "Αρκαλοχώρι: Τράπεζα κατάσχεσε την β δόση της αρωγής σεισμόπληκτου-Έντονη διαμαρτυρία",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-07T21:47:03.896Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/arkalochori-trapeza-kataschese-tin-v-dosi-tis-arogis-seismopliktoy-entoni-diamartyria",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292305786156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292305786156174",
+          "at": "2026-12-07T21:48:00.837Z"
+        }
+      }
     },
     {
       "id": "20261207211817-news-i-perifereia-kritis-ston-eyropaiko-dialogo-gia-to-mellon-ton-ydatinon-poron-tis-mesogeioy",
@@ -4571,52 +4585,6 @@
           "id": "202690759587075_122291135276156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291135276156174",
           "at": "2026-11-28T15:13:16.053Z"
-        }
-      }
-    },
-    {
-      "id": "20261128150849-news-i-rosia-anakoinose-oti-i-moscha-dechthike-epithesi-apo-462-oykranika-drones",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/i-rosia-anakoinose-oti-i-moscha-dechthike-epithesi-apo-462-oykranika-drones",
-      "title": "Η Ρωσία ανακοίνωσε ότι η Μόσχα δέχθηκε επίθεση από 462 Oυκρανικά Drones",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/b56ae413-ap26184527061636.jpg",
-      "text": "Η Ρωσία ανακοίνωσε ότι η Μόσχα δέχθηκε επίθεση από 462 Oυκρανικά Drones",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-28T15:08:49.161Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/i-rosia-anakoinose-oti-i-moscha-dechthike-epithesi-apo-462-oykranika-drones",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291134880156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291134880156174",
-          "at": "2026-11-28T15:09:11.348Z"
-        }
-      }
-    },
-    {
-      "id": "20261128125531-news-zochran-mamntani-traymatistike-sovara-eno-epaize-podosfairo-cheiroyrgithike-sto-podi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/zochran-mamntani-traymatistike-sovara-eno-epaize-podosfairo-cheiroyrgithike-sto-podi",
-      "title": "Ζοχράν Μαμντάνι: Τραυματίστηκε σοβαρά ενώ έπαιζε ποδόσφαιρο - Χειρουργήθηκε στο πόδι",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/97ea1b6c-ap26328056187829.jpg",
-      "text": "Ζοχράν Μαμντάνι: Τραυματίστηκε σοβαρά ενώ έπαιζε ποδόσφαιρο - Χειρουργήθηκε στο πόδι",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-28T12:55:31.442Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/zochran-mamntani-traymatistike-sovara-eno-epaize-podosfairo-cheiroyrgithike-sto-podi",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291123180156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291123180156174",
-          "at": "2026-11-28T12:55:46.529Z"
         }
       }
     }
