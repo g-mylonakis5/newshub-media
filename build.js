@@ -36,6 +36,7 @@ const NEWS_BODY_DIR = path.join(__dirname, 'data/news-bodies');
 const OWN_ARTICLES_FILE = path.join(__dirname, 'data/articles.json');
 const VIDEO_DIR = path.join(PUBLIC_DIR, 'video');
 const CATEGORY_DIR = path.join(PUBLIC_DIR, 'category');
+const TAG_DIR = path.join(PUBLIC_DIR, 'tag');
 
 // The final site address. Needed for share cards, canonical URLs and the
 // sitemap — all of which want an ABSOLUTE address.
@@ -1033,8 +1034,12 @@ function siteFooter(depth = 0){
 
   return `  <footer class="site-footer">
 ${newsletterForm('foot', up)}
+${/* Οι ετικέτες μπαίνουν μόνο εδώ, όχι στο πάνω μενού: έξι στοιχεία στη
+     σειρά δεν χωρούν σε τηλέφωνο, και η ετικέτα είναι δεύτερος δρόμος
+     για το ίδιο υλικό — δεν ανταγωνίζεται τις Ενότητες. */ ''}
     <nav class="foot-nav">
       ${nav}
+      <a href="${up}tags.html">Ετικέτες</a>
     </nav>
 
     <nav class="foot-legal">
@@ -2032,6 +2037,8 @@ ${keimeno ? summaryHtml(keimeno) : ''}
           ${twin ? `<a href="../${episodeUrl(twin)}">Η σελίδα του επεισοδίου →</a>` : ''}
         </p>
 
+${tagChips(tagsFor(v.id, v.title), 1)}
+
 ${/* Below the video, the description and the links, and before "Next".
      That is, once the visitor has had what they came for and before the
      next thing is offered — the natural pause. NEVER higher up: the
@@ -2435,6 +2442,7 @@ ${articleBodyHtml(a.body)}
       </div>
 
       <footer class="art-foot">
+${tagChips(articleTags(a), 1)}
         ${hasCat ? `<p class="art-foot-more">
           <a href="../${categoryUrl(a.category)}">Περισσότερα: ${esc(a.category)} →</a>
         </p>` : ''}
@@ -2535,6 +2543,173 @@ function rizaTairiazei(words, { parts, pou }){
     if (ok) return true;
   }
   return false;
+}
+
+// ---------------------------------------------------------------------
+// Ετικέτες
+// ---------------------------------------------------------------------
+//
+// Οι 14 κατηγορίες απαντούν «τι είδους». Η ετικέτα απαντά «για ποιο
+// πράγμα» — Ηράκλειο, ΒΟΑΚ, Ουκρανία, σεισμός. Πιο στενή, πολλές ανά
+// αντικείμενο.
+//
+// Δεν βγαίνουν από τη συχνότητα των λέξεων: δοκιμάστηκε σε 5.699 τίτλους
+// και έβγαλε «μέρος», «πρέπει», «quot» μαζί με τα σωστά. Είναι διαλεγμένες
+// από αυτή τη μέτρηση στο χέρι, και πιάνουν με ρίζες, όπως οι κατηγορίες:
+//   σκέτο = αρχή λέξης · ~ = οπουδήποτε μέσα · = = ολόκληρη η λέξη
+//
+// Τα ονόματα προσώπων ΔΕΝ μπαίνουν εδώ — κάθε καλεσμένος έχει ήδη δική
+// του σελίδα. Μπαίνουν μόνο πρόσωπα που είναι τα ίδια θέμα.
+const TAG_LIST = [
+  // ---- Κρήτη, τόπος προς τόπο ----
+  ['Ηράκλειο',            ['ηρακλει']],
+  ['Χανιά',               ['χανι', 'κισσαμ', 'σφακι']],
+  ['Ρέθυμνο',             ['ρεθυμν', 'αμαρι', 'ανωγει']],
+  ['Λασίθι',              ['λασιθ', 'ιεραπετρ', 'σητει', 'αγιος νικολα']],
+  ['Αρκαλοχώρι',          ['αρκαλοχωρ']],
+  ['ΒΟΑΚ',                ['=βοακ', 'βορειος οδικ']],
+  ['ΠΑΓΝΗ',               ['=παγνη']],
+  ['Βενιζέλειο',          ['βενιζελει']],
+  // «Αεροδρόμια» και όχι «Καστελλίου»: η μισή ύλη αφορά το σημερινό
+  // αεροδρόμιο Ηρακλείου, όχι το καινούργιο.
+  ['Αεροδρόμια',          ['αεροδρομι', 'καστελλ']],
+  ['Περιφέρεια Κρήτης',   ['περιφερει κρητ', 'αρναουτακ', '~περιφερειαρχ']],
+
+  // ---- τοπικά θέματα ----
+  ['Σεισμοί',             ['~σεισμ', 'ρηγμα']],
+  ['Πυρκαγιές',           ['πυρκαγι', '~φωτια', '~φωτιες', 'δασικ']],
+  ['Λειψυδρία',           ['λειψυδρ', 'φραγμα', 'ανομβρ', 'υδρευσ']],
+  ['Τουρισμός',           ['τουρισ', 'τουριστ', 'ξενοδοχ', 'κρουαζιερ']],
+  ['Αγρότες',             ['αγροτ', 'κτηνοτροφ', 'μπλοκ']],
+  ['Νοσοκομεία',          ['νοσοκομει', 'επειγοντ', 'εφημερι']],
+  ['Σχολεία',             ['σχολει', 'μαθητ', 'εκπαιδευτικ', 'διδασκαλ']],
+  ['Πανεπιστήμιο',        ['πανεπιστημ', 'φοιτητ', '=αει', 'ελμεπα']],
+  ['Οδική ασφάλεια',      ['τροχαι', 'οδικ ασφαλει', 'δυστυχημ']],
+  ['Μετανάστευση',        ['μεταναστ', 'προσφυγ', 'λαθρομεταν']],
+  ['Εργασιακά',           ['εργαζομεν', '~απεργ', 'εργασιακ', 'μισθ']],
+  ['Ακρίβεια',            ['ακριβει', '~πληθωρισμ', 'κοστος ζωη']],
+  ['Ενέργεια',            ['ενεργειακ', 'φωτοβολτα', 'ανεμογεννητρ', 'καλωδι', 'ρευμα']],
+  ['Τεχνητή νοημοσύνη',   ['νοημοσυν', 'τσατ', 'αλγοριθμ']],
+  ['Τέμπη',               ['=τεμπη', '=τεμπων']],
+
+  // ---- πολιτική ----
+  ['Εκλογές',             ['~εκλογ', 'καλπ', 'ψηφοδελτ']],
+  ['Κυβέρνηση',           ['~κυβερνη', 'υπουργικ συμβουλ']],
+  ['Μητσοτάκης',          ['μητσοτακ']],
+  ['Τσίπρας',             ['τσιπρ']],
+  ['Ανδρουλάκης',         ['ανδρουλακ']],
+  ['ΣΥΡΙΖΑ',              ['=συριζα']],
+  ['ΠΑΣΟΚ',               ['=πασοκ']],
+  ['Νέα Δημοκρατία',      ['=νδ', 'νεα δημοκρατ']],
+  ['Αυτοδιοίκηση',        ['~δημαρχ', 'αυτοδιοικησ', 'δημοτικ συμβουλ']],
+  // ΟΧΙ «~δικη»: πιάνει το «σαουδικής» και το «αδικημένος».
+  ['Δικαιοσύνη',          ['δικαστηρ', 'δικαστ', 'εισαγγελ', 'ποινικ', 'δικηγορ', 'ανακριτ']],
+
+  // ---- διεθνή ----
+  ['Τουρκία',             ['~τουρκι', 'αγκυρα']],
+  ['Ερντογάν',            ['ερντογ']],
+  ['Αιγαίο',              ['αιγαι', '=αοζ', 'υφαλοκρηπιδ']],
+  ['Κυπριακό',            ['κυπριακ', '~κυπρο', '~κυπρου']],
+  ['Ουκρανία',            ['~ουκραν', 'ζελενσκ']],
+  ['Ρωσία',               ['~ρωσι', '~ρωσικ', 'μοσχα']],
+  ['Πούτιν',              ['πουτιν']],
+  ['ΗΠΑ',                 ['=ηπα', 'αμερικαν', 'ουασιγκτον', 'πενταγων']],
+  ['Τραμπ',               ['τραμπ']],
+  ['Κίνα',                ['=κινα', '=κινας', 'κινεζ', 'πεκιν']],
+  ['Ιράν',                ['ιραν', 'τεχεραν', 'ορμουζ']],
+  ['Ισραήλ',              ['~ισραη', 'νετανιαχ']],
+  ['Γάζα',                ['=γαζα', 'χαμας', 'παλαιστιν']],
+  ['Μέση Ανατολή',        ['μεσ ανατολ']],
+  ['Συρία',               ['~συρια', '~συριας']],
+  ['Αίγυπτος',            ['~αιγυπτ']],
+  ['Ερυθρά Θάλασσα',      ['χουθι', 'ερυθρα θαλασσ']],
+  ['Ευρωπαϊκή Ένωση',     ['ευρωπαικ', 'βρυξελ', 'κομισιον']],
+  ['Γερμανία',            ['~γερμαν', 'βερολιν']],
+  ['Γαλλία',              ['~γαλλι', 'μακρον']],
+  ['Βαλκάνια',            ['βαλκαν', '~αλβανι', 'σκοπι', '~σερβι']],
+  ['ΝΑΤΟ',                ['=νατο']],
+  ['Αμυντικά',            ['αμυντικ', 'εξοπλισ', 'φρεγατ', 'πυραυλ', 'ναυτικ']],
+
+  // ---- ιστορία ----
+  ['1821',                ['=1821', '~επανασταση του']],
+  ['Μικρά Ασία',          ['=1922', 'μικρασ', 'σμυρν']],
+  ['Κατοχή',              ['=1940', '~κατοχη', '~αλβανικ μετωπ', 'αντιστασ']],
+  ['Κύπρος 1974',         ['=1974', 'αττιλα']],
+  ['Βυζάντιο',            ['βυζαντ']],
+  ['Δικτατορία',          ['χουντα', 'δικτατορ', 'πολυτεχνει']],
+];
+
+const TAG_RULES = TAG_LIST.map(([name, roots]) => [
+  name,
+  roots.map((raw) => ({
+    parts: (raw[0] === '~' || raw[0] === '=' ? raw.slice(1) : raw).split(' '),
+    pou: raw[0] === '~' ? 'mesa' : raw[0] === '=' ? 'oli' : 'arxi',
+  })),
+]);
+
+// Πόσες ετικέτες το πολύ σε ένα αντικείμενο. Δέκα ετικέτες κάτω από ένα
+// επεισόδιο δεν είναι ετικέτες, είναι σύννεφο.
+const TAGS_MAX = 6;
+
+function suggestTags(title, guest){
+  const words = themaKeimeno(title, guest);
+  return TAG_RULES
+    .filter(([, rules]) => rules.some((r) => rizaTairiazei(words, r)))
+    .map(([name]) => name)
+    .slice(0, TAGS_MAX);
+}
+
+function tagUrl(name){
+  return `tag/${slugify(name)}.html`;
+}
+
+const tagCache = new Map();
+
+// Η χειροκίνητη επιλογή από το διαχειριστικό, όπου υπάρχει, κερδίζει —
+// ίδιος κανόνας με τις κατηγορίες.
+function tagsFor(id, title, guest){
+  if (tagCache.has(id)) return tagCache.get(id);
+
+  const picked = curation().tags && curation().tags[id];
+  const result = picked
+    ? (Array.isArray(picked) ? picked : [picked]).slice(0, TAGS_MAX)
+    : suggestTags(title, guest);
+
+  tagCache.set(id, result);
+  return result;
+}
+
+function episodeTags(ep){
+  return tagsFor(ep.id, ep.title, ep.guest);
+}
+
+function articleTags(a){
+  const picked = curation().tags && curation().tags[`arthro:${a.id}`];
+  if (picked) return (Array.isArray(picked) ? picked : [picked]).slice(0, TAGS_MAX);
+  // Το άρθρο έχει και σώμα, όχι μόνο τίτλο: η πρώτη παράγραφος λέει
+  // συνήθως για ποιον τόπο και ποιο θέμα μιλάμε.
+  const proti = (a.body || []).find((p) => p && p.text);
+  return suggestTags(`${a.title} ${proti ? stripLinks(proti.text) : ''}`, '');
+}
+
+// Οι ετικέτες όπως φαίνονται στη σελίδα. Μικρές, στη σειρά, κάτω από το
+// περιεχόμενο — δεν είναι μενού, είναι «πού αλλού υπάρχει αυτό».
+// Ποιες ετικέτες έχουν όντως σελίδα. Γεμίζει μόλις χτιστούν οι ομάδες —
+// πριν από αυτό καμία ετικέτα δεν τυπώνεται, για να μην υπάρξει
+// σύνδεσμος προς σελίδα που δεν γράφτηκε ποτέ.
+let liveTags = new Set();
+
+function tagChips(names, depth = 1){
+  const list = (names || []).filter((n) => n && liveTags.has(slugify(n)));
+  if (!list.length) return '';
+
+  const up = '../'.repeat(depth);
+  const chips = list.map((name) => `        <a class="tag-chip" href="${up}${tagUrl(name)}">${esc(name)}</a>`).join('\n');
+
+  return `      <nav class="tag-row" aria-label="Ετικέτες">
+        <span class="tag-row-label">Ετικέτες</span>
+${chips}
+      </nav>`;
 }
 
 const FEATURED_TOPICS = ['Κρήτη', 'Γεωπολιτική', 'Πολιτική', 'Ιστορία'];
@@ -3120,6 +3295,125 @@ function buildCategories(videos, episodes, ownArticles = []){
   return groups;
 }
 
+// Ίδια δουλειά με το buildCategories, άλλη μηχανή ταξινόμησης. Μένουν
+// χωριστά επίτηδες: οι κατηγορίες δίνουν μενού και αρχική, οι ετικέτες
+// μόνο δικές τους σελίδες.
+function buildTags(videos, episodes, ownArticles = []){
+  const groups = {};
+  const seen = new Set();
+
+  const add = (names, item, id) => {
+    if (seen.has(id)) return;
+    seen.add(id);
+    for (const name of names) {
+      const key = slugify(name);
+      if (!key) continue;
+      if (!groups[key]) groups[key] = { name, items: [] };
+      groups[key].items.push(item);
+    }
+  };
+
+  for (const ep of episodes) add(episodeTags(ep), itemFromEpisode(ep), ep.id);
+
+  for (const v of videos) {
+    if (videoHasTwin(v)) continue;
+    add(tagsFor(v.id, v.title), itemFromVideo(v), v.id);
+  }
+
+  for (const a of ownArticles) {
+    add(articleTags(a), itemFromOwnArticle(a), `arthro:${a.id}`);
+  }
+
+  for (const key of Object.keys(groups)) {
+    groups[key].items.sort((a, b) => new Date(b.date) - new Date(a.date));
+  }
+
+  return groups;
+}
+
+// Μια ετικέτα με δύο πράγματα δεν είναι σελίδα, είναι αδιέξοδο. Και για
+// το Google, σελίδα με δύο σειρές είναι «λεπτό περιεχόμενο».
+const TAG_MIN = 3;
+
+function tagPage(group, n = 1){
+  const name = esc(group.name);
+  const total = group.items.length;
+  const pages = pageCount(total);
+  const base = slugify(group.name);
+
+  const cards = cardsWithAds(
+    group.items.slice((n - 1) * PER_PAGE, n * PER_PAGE).map((it) => card(it, 1)),
+    'tag-list',
+  );
+
+  const pic = group.items.find((it) => it.image);
+
+  const body = `${siteHeader(1)}
+${pageHero(pic ? pic.image : '')}
+
+${breadcrumb([
+    { label: 'Αρχική', href: 'index.html' },
+    { label: 'Ετικέτες', href: 'tags.html' },
+    { label: group.name },
+  ], 1)}
+
+  <main class="guest">
+${sectionHead('Ετικέτα', name, pageCountLine(total, n, pages), base)}
+
+    <div class="grid">
+      ${cards}
+    </div>
+${pager(base, n, pages)}
+  </main>`;
+
+  return pagedShell({ name, body, base, n, pages, dir: 'tag' });
+}
+
+// Όλες οι ετικέτες σε μία σελίδα. Όχι κάρτες με φωτογραφίες: εδώ ο
+// επισκέπτης ψάχνει λέξη, δεν περιηγείται.
+function tagsIndexPage(groups){
+  const live = TAG_LIST
+    .map(([name]) => ({ name, g: groups[slugify(name)] }))
+    .filter((t) => t.g && t.g.items.length >= TAG_MIN)
+    .map((t) => ({ ...t, n: t.g.items.length }))
+    .sort((a, b) => b.n - a.n);
+
+  // Το μέγεθος δείχνει το βάρος: μια ματιά και φαίνεται για τι μιλάμε
+  // περισσότερο. Τέσσερα σκαλιά, όχι συνεχής κλίμακα — αλλιώς βγαίνει
+  // σύννεφο λέξεων και δεν διαβάζεται τίποτα.
+  const megisto = live.length ? live[0].n : 1;
+  const skali = (n) => {
+    const r = n / megisto;
+    return r > 0.5 ? 4 : r > 0.22 ? 3 : r > 0.07 ? 2 : 1;
+  };
+
+  const chips = live.map(({ name, n }) => `      <a class="tagx tagx--${skali(n)}" href="${tagUrl(name)}">
+        <span class="tagx-name">${esc(name)}</span>
+        <span class="tagx-n">${n.toLocaleString('el')}</span>
+      </a>`).join('\n');
+
+  const total = live.reduce((s, t) => s + t.n, 0);
+
+  const body = `${siteHeader()}
+
+  <main class="guest">
+    <p class="page-label">Ετικέτες</p>
+    <h1 class="guest-name">Για τι μιλάμε</h1>
+    <p class="guest-count">${live.length} ετικέτες · ${total.toLocaleString('el')} αναφορές</p>
+
+    <div class="tagx-grid">
+${chips}
+    </div>
+  </main>`;
+
+  return page({
+    title: `Ετικέτες — ${SITE_NAME}`,
+    body,
+    description: `Όλες οι ετικέτες του ${SITE_NAME}: τόποι, πρόσωπα και θέματα, με όλα τα επεισόδια, βίντεο και άρθρα του καθενός.`,
+    url: 'tags.html',
+  });
+}
+
 // Is there an episode with the same title? Then the video is a duplicate.
 let episodeTitles;
 function videoHasTwin(v){
@@ -3557,6 +3851,8 @@ ${rest.length ? `
 ${restCols}
       </div>
     </section>` : ''}
+
+    <p class="tags-link"><a href="tags.html">Ή ψάξε με ετικέτα — τόπους, πρόσωπα και θέματα →</a></p>
   </main>`;
 
   return page({
@@ -6468,6 +6764,8 @@ ${(() => {
     : '';
 })()}
 
+${tagChips(episodeTags(ep), 1)}
+
 ${transcriptSection(ep)}
 
 ${/* The only slot on an episode page, placed HERE on purpose: after the
@@ -6567,6 +6865,15 @@ function main(){
   // filter strip and the four topic rows come out of them.
   const catGroups = buildCategories(videos, episodes, ownArticles);
   indexMenu(showGroups, catGroups);
+
+  // Οι ετικέτες υπολογίζονται ΕΔΩ, πριν γραφτεί οποιαδήποτε σελίδα: οι
+  // σελίδες τυπώνουν ετικέτες, και καμία δεν πρέπει να δείχνει σε
+  // ετικέτα που δεν θα αποκτήσει σελίδα (κάτω από TAG_MIN).
+  const tagGroups = buildTags(videos, episodes, ownArticles);
+  for (const key of Object.keys(tagGroups)) {
+    if (tagGroups[key].items.length < TAG_MIN) delete tagGroups[key];
+  }
+  liveTags = new Set(Object.keys(tagGroups));
 
   // ---- What did not get classified ----
   //
@@ -7074,6 +7381,30 @@ ${intro(episodes[0], videos[0])}`,
 
   writeIfChanged(path.join(PUBLIC_DIR, 'categories.html'), categoriesIndexPage(catGroups));
 
+  // ---- Ετικέτες ----
+  fs.mkdirSync(TAG_DIR, { recursive: true });
+
+  const expectedTags = new Set();
+  let tagsWritten = 0;
+  for (const key of Object.keys(tagGroups)) {
+    const pages = pageCount(tagGroups[key].items.length);
+    for (let p = 1; p <= pages; p++) {
+      const name = pagedName(key, p);
+      expectedTags.add(name);
+      if (writeIfChanged(path.join(TAG_DIR, name), tagPage(tagGroups[key], p))) tagsWritten++;
+    }
+  }
+
+  let tagsRemoved = 0;
+  for (const file of fs.readdirSync(TAG_DIR)) {
+    if (!file.endsWith('.html')) continue;
+    if (expectedTags.has(file)) continue;
+    fs.unlinkSync(path.join(TAG_DIR, file));
+    tagsRemoved++;
+  }
+
+  writeIfChanged(path.join(PUBLIC_DIR, 'tags.html'), tagsIndexPage(tagGroups));
+
   // Article pages — the ones with a body in data/news-bodies/.
   //
   // Written AFTER the categories on purpose: an article shows its
@@ -7232,6 +7563,8 @@ ${intro(episodes[0], videos[0])}`,
     // will ever find.
     ...[...expectedShows].map((n) => ({ loc: `show/${n}` })),
     ...[...expectedCats].map((n) => ({ loc: `category/${n}` })),
+    { loc: 'tags.html' },
+    ...[...expectedTags].map((n) => ({ loc: `tag/${n}` })),
     ...[...expectedGuests].map((n) => ({ loc: `guest/${n}` })),
     // ONLY our own articles. Republished newshub.gr pieces stay out: they
     // declare their canonical elsewhere, so they do not ask to be indexed
@@ -7250,6 +7583,7 @@ ${intro(episodes[0], videos[0])}`,
   console.log('Η αρχική δημιουργήθηκε στο public/index.html');
   console.log(`Σελίδες βίντεο: ${videosWritten} γράφτηκαν, ${videosRemoved} σβήστηκαν`);
   console.log(`Σελίδες θεμάτων: ${catsWritten} γράφτηκαν, ${catsRemoved} σβήστηκαν`);
+  console.log(`Ετικέτες: ${Object.keys(tagGroups).length} με σελίδα · ${tagsWritten} γράφτηκαν, ${tagsRemoved} σβήστηκαν`);
   console.log(`Δικά μας άρθρα: ${ownWritten} γράφτηκαν, ${ownArticles.length} δημοσιευμένα συνολικά`);
   console.log(`Αναδημοσιεύσεις: ${artWritten} γράφτηκαν, ${artSkipped} χωρίς σώμα μένουν στο newshub.gr${artClash ? `, ${artClash} σε σύγκρουση` : ''}`);
   console.log(`Σελίδες εκπομπών: ${showsWritten} γράφτηκαν, ${showsRemoved} σβήστηκαν`);
@@ -7374,7 +7708,7 @@ console.log(`Σελίδες καλεσμένων: ${guestsWritten} γράφτη�
   // homepage, topics, archive, sitemap.
   return written + removed + guestsWritten + guestsRemoved
     + showsWritten + showsRemoved + videosWritten + videosRemoved
-    + catsWritten + catsRemoved + writes + adminFiles;
+    + catsWritten + catsRemoved + tagsWritten + tagsRemoved + writes + adminFiles;
 }
 
 // Runs on its own when called directly (node build.js). When required

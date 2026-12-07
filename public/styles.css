@@ -7204,3 +7204,111 @@ body:has(.synainesi:not([hidden])) #page{ padding-bottom: 7rem; }
   .faces{ grid-template-columns: repeat(auto-fill, minmax(80px, 1fr)); }
   .avatar--face{ width: 60px; height: 60px; font-size: 1.15rem; }
 }
+
+/* ---------------------------------------------------------------------
+   Ετικέτες
+   ---------------------------------------------------------------------
+   Η σειρά κάτω από το περιεχόμενο. Δεν φωνάζει: είναι δεύτερος δρόμος,
+   όχι το κύριο μενού. Το ίδιο γκρι με τις μικρές ετικέτες, και χρώμα
+   μόνο στο πέρασμα. */
+
+.tag-row{
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+  margin: 1.6rem 0 0;
+}
+
+.tag-row-label{
+  font-family: var(--sans);
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-right: 0.3rem;
+}
+
+.tag-chip{
+  display: inline-block;
+  padding: 0.3rem 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  font-family: var(--sans);
+  font-size: 0.78rem;
+  color: var(--read);
+  text-decoration: none;
+  transition: color var(--ease-time) var(--ease),
+              border-color var(--ease-time) var(--ease);
+}
+
+.tag-chip:hover{
+  color: var(--hover);
+  border-color: var(--hover);
+}
+
+/* Η σελίδα με όλες τις ετικέτες. Το μέγεθος δείχνει το βάρος — τέσσερα
+   σκαλιά, ώστε να ξεχωρίζουν χωρίς να γίνει σύννεφο λέξεων. */
+
+.tagx-grid{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  margin: 2rem 0 0;
+}
+
+.tagx{
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--text);
+  text-decoration: none;
+  transition: color var(--ease-time) var(--ease),
+              border-color var(--ease-time) var(--ease);
+}
+
+.tagx:hover{ color: var(--hover); border-color: var(--hover); }
+
+.tagx-name{ font-family: var(--serif); font-size: 1rem; line-height: 1.2; }
+
+.tagx-n{
+  font-family: var(--sans);
+  font-size: 0.7rem;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.tagx--4 .tagx-name{ font-size: 1.5rem; }
+.tagx--3 .tagx-name{ font-size: 1.25rem; }
+.tagx--2 .tagx-name{ font-size: 1.08rem; }
+
+.tags-link{
+  margin: 3rem 0 0;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+}
+
+.tags-link a{
+  font-family: var(--sans);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  text-decoration: none;
+  transition: color var(--ease-time) var(--ease);
+}
+
+.tags-link a:hover{ color: var(--hover); }
+
+@media (max-width: 760px){
+  .tag-row{ gap: 0.45rem; margin-top: 1.2rem; }
+  .tagx--4 .tagx-name{ font-size: 1.25rem; }
+  .tagx--3 .tagx-name{ font-size: 1.1rem; }
+}
