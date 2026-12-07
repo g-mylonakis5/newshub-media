@@ -1410,6 +1410,15 @@ video.adpic-thumb{ background: var(--bg); }
 
 .catreset{ margin-left: auto; font-size: 0.78rem; padding: 0.25rem 0.6rem; }
 
+/* Γεμάτο: οι υπόλοιπες σβήνουν αντί να εξαφανιστούν — ο συντάκτης
+   βλέπει ότι υπάρχουν, αλλά ότι πρέπει πρώτα να βγάλει μία. */
+.catopt.is-off{ opacity: 0.38; cursor: not-allowed; }
+.catopt.is-off:hover{ border-color: var(--line); }
+
+/* Οι ετικέτες του άρθρου: πολλά κουμπάκια σε σειρά, με λίγο αέρα. */
+.chips--tags{ margin-top: 0.5rem; gap: 0.35rem; }
+.chips--tags .chip:disabled{ opacity: 0.38; cursor: not-allowed; }
+
 
 /* =====================================================================
    HOMEPAGE TOPICS

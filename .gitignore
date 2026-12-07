@@ -79,6 +79,7 @@ Desktop.ini
 # Παράγεται από το build.js για το διαχειριστικό: 4.800 εγγραφές
 # που ξαναγράφονται σε κάθε build.
 admin/auto-categories.json
+admin/auto-tags.json
 admin/people.json
 admin/pairs-todo.json
 admin/topics.json

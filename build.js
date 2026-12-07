@@ -2684,6 +2684,11 @@ function episodeTags(ep){
 }
 
 function articleTags(a){
+  // Το άρθρο κουβαλάει τις δικές του: το διαχειριστικό τις γράφει πάνω
+  // στο άρθρο, όχι στο curation.json, γιατί εκεί τις διαλέγει ο ίδιος
+  // που το γράφει, με το ίδιο κουμπί αποθήκευσης.
+  if (Array.isArray(a.tags) && a.tags.length) return a.tags.slice(0, TAGS_MAX);
+
   const picked = curation().tags && curation().tags[`arthro:${a.id}`];
   if (picked) return (Array.isArray(picked) ? picked : [picked]).slice(0, TAGS_MAX);
   // Το άρθρο έχει και σώμα, όχι μόνο τίτλο: η πρώτη παράγραφος λέει
@@ -7614,6 +7619,20 @@ console.log(`Σελίδες καλεσμένων: ${guestsWritten} γράφτη�
     const autoCats = {};
     for (const ep of episodes) autoCats[ep.id] = suggestCategories(ep.title);
     for (const v of videos) autoCats[v.id] = suggestCategories(v.title);
+
+    // Το ίδιο για τις ετικέτες, και για τον ίδιο λόγο: ο δημοσιογράφος
+    // πρέπει να βλέπει τι του πρότεινε μόνο του το site πριν το
+    // διορθώσει. Μέσα και ο κατάλογος των ετικετών, ώστε να μην
+    // ξαναγραφτεί δεύτερη φορά μέσα στο διαχειριστικό.
+    const autoTags = { list: TAG_LIST.map(([name]) => name), items: {} };
+    for (const ep of episodes) autoTags.items[ep.id] = suggestTags(ep.title, ep.guest);
+    for (const v of videos) autoTags.items[v.id] = suggestTags(v.title);
+
+    const tagsFile = path.join(ADMIN_SRC, 'auto-tags.json');
+    const tagsText = JSON.stringify(autoTags);
+    if (!fs.existsSync(tagsFile) || fs.readFileSync(tagsFile, 'utf8') !== tagsText) {
+      fs.writeFileSync(tagsFile, tagsText, 'utf8');
+    }
 
     const catsFile = path.join(ADMIN_SRC, 'auto-categories.json');
     const catsText = JSON.stringify(autoCats);

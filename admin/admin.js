@@ -1596,6 +1596,198 @@ function wireCats(){
   $('[data-save="categories"]').addEventListener('click', saveCats);
 }
 
+// ---- Ετικέτες ----
+//
+// Ίδια δουλειά με τις κατηγορίες, άλλο αποθηκευτικό κλειδί. Μένουν
+// χωριστές καρτέλες επίτηδες: η κατηγορία είναι μία απόφαση ανά
+// αντικείμενο, η ετικέτα έως έξι.
+
+var TAGS_MAX = 6;
+
+var tg = {
+  auto: {},        // id -> [ετικέτες] όπως τις βγάζει το site
+  all: [],         // ο κατάλογος, όπως τον στέλνει το build
+  shown: PAGE,
+  find: '',
+  filter: '',
+  openId: null,
+};
+
+function tagsOf(id){
+  var manual = state.curation.tags && state.curation.tags[id];
+  if (manual) return { list: Array.isArray(manual) ? manual : [manual], manual: true };
+  return { list: tg.auto[id] || [], manual: false };
+}
+
+function drawTags(){
+  var box = $('[data-tag-rows]');
+
+  var hits = catItems().filter(function (it) {
+    if (tg.openId === it.id) return true;
+    if (tg.find && flat(it.title + ' ' + it.who).indexOf(tg.find) < 0) return false;
+
+    var t = tagsOf(it.id);
+    if (tg.filter === 'none') return !t.list.length && !t.manual;
+    if (tg.filter === 'fixed') return t.manual;
+    if (tg.filter === 'podcast') return it.kind === 'podcast';
+    if (tg.filter === 'video') return it.kind === 'video';
+    return true;
+  });
+
+  $('[data-tag-count]').textContent = hits.length
+    ? hits.length.toLocaleString('el') + ' αντικείμενα'
+    : '';
+
+  if (!hits.length) {
+    box.innerHTML = '<p class="muted">Τίποτα δεν ταιριάζει.</p>';
+    $('[data-tag-more]').hidden = true;
+    return;
+  }
+
+  box.innerHTML = hits.slice(0, tg.shown).map(function (it) {
+    var t = tagsOf(it.id);
+    var open = tg.openId === it.id;
+
+    var chips = t.list.length
+      ? t.list.map(function (name) {
+        return '<span class="catchip' + (t.manual ? ' catchip--manual' : '') + '">'
+          + esc(name) + '</span>';
+      }).join('')
+      : '<span class="catchip catchip--none">καμία</span>';
+
+    var gemato = t.list.length >= TAGS_MAX;
+
+    var editor = open
+      ? '<div class="catpick">'
+        + tg.all.map(function (name) {
+          var on = t.list.indexOf(name) > -1;
+          // Γεμάτο = τα υπόλοιπα κλειδώνουν. Αλλιώς ο συντάκτης θα
+          // τσέκαρε μια έβδομη και θα έφευγε νομίζοντας ότι μπήκε.
+          return '<label class="catopt' + (on ? ' is-on' : '')
+            + (!on && gemato ? ' is-off' : '') + '">'
+            + '<input type="checkbox" data-tag-set="' + esc(name) + '"'
+            + (on ? ' checked' : '') + (!on && gemato ? ' disabled' : '') + '>'
+            + esc(name) + '</label>';
+        }).join('')
+        + (gemato ? '<p class="hint">Έξι ετικέτες είναι το όριο. Βγάλε μία για να βάλεις άλλη.</p>' : '')
+        + (t.manual
+          ? '<button type="button" class="btn btn--ghost catreset" data-tag-reset>Πίσω στις αυτόματες</button>'
+          : '')
+        + '</div>'
+      : '';
+
+    return '<div class="catrow' + (open ? ' is-open' : '') + '" data-tid="' + esc(it.id) + '">'
+      + '<div class="catrow-head">'
+      + (it.image ? '<img src="' + esc(it.image) + '" alt="" loading="lazy">' : '<img alt="">')
+      + '<span class="catrow-text">'
+      + '<span class="catrow-title">' + esc(it.title) + '</span>'
+      + '<span class="catrow-meta">'
+      + '<span class="tag tag--' + it.kind + '">' + TAGS[it.kind] + '</span>'
+      + (it.who ? esc(it.who) + ' · ' : '') + when(it.date)
+      + '</span></span>'
+      + '<span class="catrow-cats">' + chips + '</span>'
+      + '</div>' + editor + '</div>';
+  }).join('');
+
+  $('[data-tag-more]').hidden = hits.length <= tg.shown;
+}
+
+function tagSet(id, name, on){
+  var list = tagsOf(id).list.slice();
+
+  var at = list.indexOf(name);
+  if (on && at < 0) {
+    if (list.length >= TAGS_MAX) return;
+    list.push(name);
+  }
+  if (!on && at > -1) list.splice(at, 1);
+
+  if (!state.curation.tags) state.curation.tags = {};
+  state.curation.tags[id] = list;
+
+  drawTags();
+  tagDirty(true);
+}
+
+function tagReset(id){
+  if (state.curation.tags) delete state.curation.tags[id];
+  drawTags();
+  tagDirty(true);
+}
+
+function tagDirty(on){
+  state.dirty = on;
+  $('[data-save="etiketes"]').disabled = !on;
+}
+
+function saveTags(){
+  say('Αποθηκεύεται…');
+  api('curation', 'PUT', state.curation).then(function () {
+    tagDirty(false);
+    say('Αποθηκεύτηκε. Φαίνεται στο site μόλις ξαναχτιστεί (~2 λεπτά).', 'ok');
+  }).catch(function (err) {
+    say('Δεν αποθηκεύτηκε: ' + err.message, 'bad');
+  });
+}
+
+function wireTags(){
+  $('[data-tag-rows]').addEventListener('click', function (e) {
+    var row = e.target.closest('[data-tid]');
+    if (!row) return;
+    var id = row.dataset.tid;
+
+    if (e.target.closest('[data-tag-reset]')) { tagReset(id); return; }
+    if (e.target.closest('.catpick')) return;
+
+    tg.openId = tg.openId === id ? null : id;
+    drawTags();
+  });
+
+  $('[data-tag-rows]').addEventListener('change', function (e) {
+    var box = e.target.closest('[data-tag-set]');
+    var row = e.target.closest('[data-tid]');
+    if (!box || !row) return;
+    tagSet(row.dataset.tid, box.dataset.tagSet, box.checked);
+  });
+
+  $('[data-tag-find]').addEventListener('input', function (e) {
+    tg.find = flat(e.target.value);
+    tg.shown = PAGE;
+    drawTags();
+  });
+
+  $('[data-tag-filter]').addEventListener('click', function (e) {
+    var chip = e.target.closest('.chip');
+    if (!chip) return;
+    tg.filter = chip.dataset.tf;
+    tg.shown = PAGE;
+    $$('[data-tag-filter] .chip').forEach(function (c) { c.classList.toggle('is-on', c === chip); });
+    drawTags();
+  });
+
+  $('[data-tag-more]').addEventListener('click', function () {
+    tg.shown += PAGE;
+    drawTags();
+  });
+
+  $('[data-save="etiketes"]').addEventListener('click', saveTags);
+}
+
+// Ο κατάλογος και οι αυτόματες προτάσεις. ΑΝΕΚΤΙΚΟ: το αρχείο το γράφει
+// το build — πριν τρέξει την πρώτη φορά δεν υπάρχει, και η καρτέλα
+// δείχνει απλώς «καμία».
+function loadAutoTags(){
+  return fetch('auto-tags.json').then(function (r) {
+    return r.ok ? r.json() : {};
+  }).catch(function () { return {}; });
+}
+
+function tagsReady(file){
+  var f = file && typeof file === 'object' ? file : {};
+  tg.all = Array.isArray(f.list) ? f.list : [];
+  tg.auto = f.items && typeof f.items === 'object' ? f.items : {};
+}
+
 // The automatic suggestions. If the file is missing — first run before
 // the site is built — the tab still works, it just shows "none".
 function loadAutoCats(){
@@ -4532,6 +4724,48 @@ function drawIpografes(){
   }).join('');
 }
 
+// Οι ετικέτες του άρθρου. Ίδια όψη με τις υπογραφές — κουμπάκια που
+// ανάβουν — αλλά πολλαπλή επιλογή και με όριο.
+function drawArtTags(){
+  var box = $('[data-art-tags]');
+  if (!box || !art.open) return;
+
+  var list = Array.isArray(art.open.tags) ? art.open.tags : [];
+  var gemato = list.length >= TAGS_MAX;
+
+  // Όσες διάλεξαν και δεν υπάρχουν πια στον κατάλογο μένουν ορατές:
+  // αλλιώς θα έσβηναν σιωπηλά με την πρώτη αποθήκευση.
+  var onomata = tg.all.slice();
+  list.forEach(function (n) { if (onomata.indexOf(n) < 0) onomata.push(n); });
+
+  if (!onomata.length) {
+    box.innerHTML = '<p class="hint">Ο κατάλογος έρχεται από το site — θα φανεί μετά το πρώτο χτίσιμο.</p>';
+    return;
+  }
+
+  box.innerHTML = onomata.map(function (n) {
+    var on = list.indexOf(n) > -1;
+    return '<button type="button" class="chip' + (on ? ' is-on' : '') + '"'
+      + (!on && gemato ? ' disabled' : '')
+      + ' data-art-tag="' + esc(n) + '">' + esc(n) + '</button>';
+  }).join('');
+}
+
+function artTagToggle(name){
+  if (!art.open) return;
+
+  var list = Array.isArray(art.open.tags) ? art.open.tags.slice() : [];
+  var at = list.indexOf(name);
+
+  if (at > -1) list.splice(at, 1);
+  else if (list.length < TAGS_MAX) list.push(name);
+  else return;
+
+  art.open.tags = list;
+  drawArtTags();
+  artDirty(true);
+}
+
 function thimisouIpografi(onoma){
   var n = (onoma || '').trim();
   if (!me.email || !n || wr.ipografes[me.email]) return Promise.resolve();
@@ -4934,6 +5168,7 @@ function fillArticle(){
   drawBlocks();
   drawTop();
   drawIpografes();
+  drawArtTags();
 }
 
 function closeArticle(){
@@ -5723,6 +5958,13 @@ function wireArticles(){
     pedio.value = pedio.value.trim() === b.dataset.ipografi ? '' : b.dataset.ipografi;
     artDirty(true);
     drawIpografes();
+  });
+
+  // Οι ετικέτες του άρθρου.
+  $('[data-art-tags]').addEventListener('click', function (e) {
+    var b = e.target.closest('[data-art-tag]');
+    if (!b) return;
+    artTagToggle(b.dataset.artTag);
   });
 
   $('[data-art-top]').addEventListener('change', function () {
@@ -7151,6 +7393,7 @@ function wire(){
   });
 
   wireCats();
+  wireTags();
   wireThemata();
   wirePeople();
   wirePairs();
@@ -7418,6 +7661,8 @@ function boot(){
     // What has gone up on Facebook and X. FORGIVING: an empty queue is
     // the normal state, and the Social tab must not take the admin down.
     api('social-queue').catch(function () { return null; }),
+    // Ο κατάλογος των ετικετών και τι πρότεινε το site σε καθένα.
+    loadAutoTags(),
   ]).then(function (r) {
     // The file may not exist yet — then the API returns null.
     var photos = r[12] && typeof r[12] === 'object' ? r[12] : {};
@@ -7440,6 +7685,7 @@ function boot(){
     me.email = (r[16] && typeof r[16].email === 'string') ? r[16].email : '';
     thReady(r[17]);
     socReady(r[18]);
+    tagsReady(r[19]);
 
     pp.file = ppReady(r[6]);
     var census = r[7] || {};
@@ -7467,6 +7713,7 @@ function boot(){
     drawWriters();
     drawAds();
     drawCats();
+    drawTags();
     drawThemata();
     drawPeople();
     drawShows();

@@ -44,6 +44,7 @@
     <a class="tab" href="#diafimiseis" data-tab="diafimiseis">Διαφημίσεις</a>
     <a class="tab" href="#fotos" data-tab="fotos">Φωτογραφίες</a>
     <a class="tab" href="#katigories" data-tab="katigories">Κατηγορίες</a>
+    <a class="tab" href="#etiketes" data-tab="etiketes">Ετικέτες</a>
     <a class="tab" href="#themata" data-tab="themata">Θέματα αρχικής</a>
     <a class="tab" href="#prosopa" data-tab="prosopa">Πρόσωπα</a>
     <a class="tab" href="#ekpompes" data-tab="ekpompes">Εκπομπές</a>
@@ -375,6 +376,14 @@
           </div>
         </div>
 
+        <div class="field">
+          <label>Ετικέτες</label>
+          <p class="hint">Για ποιο πράγμα μιλάει — τόπος, θέμα, πρόσωπο. Έως 6.
+            Αν δεν διαλέξεις καμία, τις βρίσκει μόνο του από τον τίτλο και
+            την πρώτη παράγραφο.</p>
+          <div class="chips chips--tags" data-art-tags></div>
+        </div>
+
         <label class="check" data-art-top-wrap>
           <input type="checkbox" data-art-top>
           <span>Βάλ' το στο πρωτοσέλιδο</span>
@@ -476,6 +485,40 @@
 
       <p class="more">
         <button type="button" class="btn btn--ghost" data-cat-more hidden>Δείξε περισσότερα</button>
+      </p>
+    </section>
+
+    <section class="panel" data-panel="etiketes">
+      <header class="panel-head">
+        <div>
+          <h1>Ετικέτες</h1>
+          <p class="hint">Η κατηγορία λέει τι είδους· η ετικέτα λέει για ποιο πράγμα —
+            Ηράκλειο, ΒΟΑΚ, Ουκρανία. Μπαίνουν μόνες τους από τον τίτλο.
+            Εδώ τις διορθώνεις. Έως 6 σε κάθε αντικείμενο.</p>
+        </div>
+        <button type="button" class="btn btn--go" data-save="etiketes" disabled>Αποθήκευση</button>
+      </header>
+
+      <div class="tools">
+        <input type="search" class="find" data-tag-find placeholder="Βρες τίτλο ή καλεσμένο…"
+               aria-label="Αναζήτηση">
+        <div class="chips" data-tag-filter>
+          <button type="button" class="chip is-on" data-tf="">Όλα</button>
+          <button type="button" class="chip" data-tf="none">Χωρίς ετικέτα</button>
+          <button type="button" class="chip" data-tf="fixed">Διορθωμένα</button>
+          <button type="button" class="chip" data-tf="podcast">Podcast</button>
+          <button type="button" class="chip" data-tf="video">Βίντεο</button>
+        </div>
+      </div>
+
+      <p class="hint" data-tag-count></p>
+
+      <div class="cats" data-tag-rows>
+        <p class="muted">Φόρτωση…</p>
+      </div>
+
+      <p class="more">
+        <button type="button" class="btn btn--ghost" data-tag-more hidden>Δείξε περισσότερα</button>
       </p>
     </section>
 
