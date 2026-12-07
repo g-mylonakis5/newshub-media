@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261207211732-news-voles-sto-kentro-tis-deyteras-158",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ta-en-oiko/voles-sto-kentro-tis-deyteras-158",
-      "title": "Βολές στο κέντρο... της Δευτέρας",
-      "image": "https://static.newshub.gr/765x435/img_8831.jpg",
-      "text": "Βολές στο κέντρο... της Δευτέρας",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-07T21:17:32.964Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ta-en-oiko/voles-sto-kentro-tis-deyteras-158"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261207211732-news-voles-sto-kentro-tis-deyteras-158",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ta-en-oiko/voles-sto-kentro-tis-deyteras-158",
+      "title": "Βολές στο κέντρο... της Δευτέρας",
+      "image": "https://static.newshub.gr/765x435/img_8831.jpg",
+      "text": "Βολές στο κέντρο... της Δευτέρας",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-07T21:17:32.964Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ta-en-oiko/voles-sto-kentro-tis-deyteras-158",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292302972156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292302972156174",
+          "at": "2026-12-07T21:17:51.501Z"
+        }
+      }
     },
     {
       "id": "20261207211559-news-schedio-apagogis-toy-empape-itan-anamesa-stoys-stochoys-enos-feromenoy-egklimatikoy-diktyoy",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122291122898156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291122898156174",
           "at": "2026-11-28T12:51:55.925Z"
-        }
-      }
-    },
-    {
-      "id": "20261128121940-news-spitakia-anakyklosis-i-apeili-toy-logariasmoy-ton-17-ekat-eyro-poy-apeilei-ton-esdak-kai-toys-dimoys-toy-nisioy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/spitakia-anakyklosis-i-apeili-toy-logariasmoy-ton-17-ekat-eyro-poy-apeilei-ton-esdak-kai-toys-dimoys-toy-nisioy",
-      "title": "Σπιτάκια Ανακύκλωσης: Η απειλή του... λογαριασμού των 17 εκατ. ευρώ που απειλεί τον ΕΣΔΑΚ και τους Δήμους του νησιού",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/735847f13f17c81970ae284f1db92a6.jpg",
-      "text": "Σπιτάκια Ανακύκλωσης: Η απειλή του... λογαριασμού των 17 εκατ. ευρώ που απειλεί τον ΕΣΔΑΚ και τους Δήμους του νησιού",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-28T12:19:40.772Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kriti/spitakia-anakyklosis-i-apeili-toy-logariasmoy-ton-17-ekat-eyro-poy-apeilei-ton-esdak-kai-toys-dimoys-toy-nisioy",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291119808156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291119808156174",
-          "at": "2026-11-28T12:19:55.973Z"
         }
       }
     }
