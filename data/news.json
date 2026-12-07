@@ -1,5 +1,21 @@
 [
   {
+    "id": "thema-newshub-gr-erimonei-i-endochora-egkataleipontai-ta-liofyta-kata-dekades-oi-agrotes-allazoyn-epaggelma",
+    "title": "Θέμα Newshub.gr: Ερημώνει η ενδοχώρα, εγκαταλείπονται τα λιόφυτα - Κατά δεκάδες οι αγρότες αλλάζουν επάγγελμα",
+    "url": "https://www.newshub.gr/el/kriti/thema-newshub-gr-erimonei-i-endochora-egkataleipontai-ta-liofyta-kata-dekades-oi-agrotes-allazoyn-epaggelma",
+    "date": "2026-12-07T05:00:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/liophyta-ergates.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/7-12/liophyta-ergates.jpg",
+    "summary": "«Είναι η πιο καταστροφική χρονιά τα τελευταία χρόνια». Αυτό είναι το συμπέρασμα που διεξάγεται απο τα όσα καταγράφει το newshub.gr αλιεύοντας πλη...",
+    "author": {
+      "name": "Ανδρέας Κριτσωτάκης",
+      "url": "https://www.newshub.gr/el/andreas-kritsotakis",
+      "photo": "https://static.newshub.gr/files/2020/arthrografoi/kritsotakis.jpg"
+    },
+    "featured": true
+  },
+  {
     "id": "toyrismos-synedria-ektheseis-kai-gamoi-sto-schedio-gia-anaptyxi-olo-ton-chrono-ti-anaferei-i-ypoyrgos-olga-kefalogianni",
     "title": "Τουρισμός: Συνέδρια, εκθέσεις και γάμοι στο σχέδιο για ανάπτυξη όλο τον χρόνο – Τι αναφέρει η υπουργός Όλγα Κεφαλογιάννη",
     "url": "https://www.newshub.gr/el/ellada/toyrismos-synedria-ektheseis-kai-gamoi-sto-schedio-gia-anaptyxi-olo-ton-chrono-ti-anaferei-i-ypoyrgos-olga-kefalogianni",
@@ -213,7 +229,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/6-12/5413494-1080x1080.jpg",
     "summary": "Στον Βόρειο Οδικό Αξονα Κρήτης (ΒΟΑΚ) έχουν προσδιοριστεί παρεμβάσεις σε συνολικό μήκος 157 χιλιομέτρων. Διαχωριστικά κολονάκια έχουν τοποθετηθεί περίπου στα...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "sti-nea-yorki-o-stayros-papastayroy-epafes-me-koryfaioys-diethneis-ependytes-gia-ton-tomea-tis-energeias",
@@ -7220,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/gerapetritis.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/1-12/gerapetritis.jpg",
     "summary": "Ο υπουργός Εξωτερικών Γιώργος Γεραπετρίτης μεταβαίνει σήμερα στις Βρυξέλλες, όπου θα συμμετάσχει αύριο, Τετάρτη 2 Δεκεμβρίου, στη Σύνοδο Υπουργών Εξωτερικών ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "israil-ayrio-anamenetai-i-anakoinosi-schimatismoy-tis-neas-kyvernisis-apo-ton-gkanti-aizenkot",
-    "title": "Ισραήλ: Αύριο αναμένεται η ανακοίνωση σχηματισμού της νέας κυβέρνησης από τον Γκάντι Άιζενκοτ",
-    "url": "https://www.newshub.gr/el/geopolitiki/israil-ayrio-anamenetai-i-anakoinosi-schimatismoy-tis-neas-kyvernisis-apo-ton-gkanti-aizenkot",
-    "date": "2026-12-01T21:38:00.000Z",
-    "category": "Γεωπολιτική",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/aizenkot.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/1-12/aizenkot.jpg",
-    "summary": "Ο Γκάντι Άιζενκοτ αναμένεται να ενημερώσει την Τετάρτη τον Ισαάκ Χέρτζογκ ότι εξασφάλισε συμφωνίες για τον σχηματισμό της κυβέρνησης του Ισραήλ.\r\n\r\nΟ επικεφα...",
     "author": null,
     "featured": false
   },
