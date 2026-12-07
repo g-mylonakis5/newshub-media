@@ -1,6 +1,21 @@
 {
   "posts": [
     {
+      "id": "20261207092754-video-vZLE-eKolmg",
+      "kind": "video",
+      "ref": "vZLE-eKolmg",
+      "title": "Στέλιος Ιατρού:Φάκελος Nvidia, η ερωμένη-κατάσκοπος, η κούρσα της ΑΙ & το “Watergate” του Τραμπ! (2)",
+      "image": "https://i.ytimg.com/vi/vZLE-eKolmg/maxresdefault.jpg",
+      "text": "Στέλιος Ιατρού:Φάκελος Nvidia, η ερωμένη-κατάσκοπος, η κούρσα της ΑΙ & το “Watergate” του Τραμπ! (2)",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-07T09:27:54.298Z",
+      "by": ""
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -15,29 +30,6 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
-    },
-    {
-      "id": "20261207084200-news-neo-kyma-kakokairias-me-chionia-kai-pageto-se-oli-ti-chora-o-kairos-os-ta-christoygenna",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/neo-kyma-kakokairias-me-chionia-kai-pageto-se-oli-ti-chora-o-kairos-os-ta-christoygenna",
-      "title": "Νέο κύμα κακοκαιρίας με χιόνια και παγετό σε όλη τη χώρα - Ο καιρός ως τα Χριστούγεννα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/kakokairia_snow-768x480.jpg",
-      "text": "Νέο κύμα κακοκαιρίας με χιόνια και παγετό σε όλη τη χώρα - Ο καιρός ως τα Χριστούγεννα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-07T08:42:00.200Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/neo-kyma-kakokairias-me-chionia-kai-pageto-se-oli-ti-chora-o-kairos-os-ta-christoygenna",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292236396156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292236396156174",
-          "at": "2026-12-07T08:42:20.570Z"
-        }
-      }
     },
     {
       "id": "20261207070225-news-h-lepen-oramatizetai-mia-anagennisi-kai-theorei-oti-italia-gallia-kai-ispania-tha-dosoyn-nea-othisi-stin-eyropi",
@@ -4586,6 +4578,29 @@
           "id": "202690759587075_122291097938156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291097938156174",
           "at": "2026-11-28T07:58:22.111Z"
+        }
+      }
+    },
+    {
+      "id": "20261128074406-news-ta-simadia-tis-kardias-dekaeties-prin-apo-to-emfragma-i-to-egkefaliko",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ygeia/ta-simadia-tis-kardias-dekaeties-prin-apo-to-emfragma-i-to-egkefaliko",
+      "title": "Τα σημάδια της καρδιάς δεκαετίες πριν από το έμφραγμα ή το εγκεφαλικό",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/27-11/kardiake-prosbole.jpg",
+      "text": "Τα σημάδια της καρδιάς δεκαετίες πριν από το έμφραγμα ή το εγκεφαλικό",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-11-28T07:44:06.318Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ygeia/ta-simadia-tis-kardias-dekaeties-prin-apo-to-emfragma-i-to-egkefaliko",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291097086156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291097086156174",
+          "at": "2026-11-28T07:44:26.523Z"
         }
       }
     }
