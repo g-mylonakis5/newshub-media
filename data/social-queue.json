@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261207084200-news-neo-kyma-kakokairias-me-chionia-kai-pageto-se-oli-ti-chora-o-kairos-os-ta-christoygenna",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/neo-kyma-kakokairias-me-chionia-kai-pageto-se-oli-ti-chora-o-kairos-os-ta-christoygenna",
+      "title": "Νέο κύμα κακοκαιρίας με χιόνια και παγετό σε όλη τη χώρα - Ο καιρός ως τα Χριστούγεννα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/kakokairia_snow-768x480.jpg",
+      "text": "Νέο κύμα κακοκαιρίας με χιόνια και παγετό σε όλη τη χώρα - Ο καιρός ως τα Χριστούγεννα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-07T08:42:00.200Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/neo-kyma-kakokairias-me-chionia-kai-pageto-se-oli-ti-chora-o-kairos-os-ta-christoygenna"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
