@@ -1,6 +1,21 @@
 {
   "posts": [
     {
+      "id": "20261207211817-news-i-perifereia-kritis-ston-eyropaiko-dialogo-gia-to-mellon-ton-ydatinon-poron-tis-mesogeioy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/i-perifereia-kritis-ston-eyropaiko-dialogo-gia-to-mellon-ton-ydatinon-poron-tis-mesogeioy",
+      "title": "Η Περιφέρεια Κρήτης στον ευρωπαϊκό διάλογο για το μέλλον των υδάτινων πόρων της Μεσογείου",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/dialogue4nature2.jpg",
+      "text": "Η Περιφέρεια Κρήτης στον ευρωπαϊκό διάλογο για το μέλλον των υδάτινων πόρων της Μεσογείου",
+      "targets": [
+        "facebook"
+      ],
+      "status": "pending",
+      "at": "2026-12-07T21:18:17.997Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/i-perifereia-kritis-ston-eyropaiko-dialogo-gia-to-mellon-ton-ydatinon-poron-tis-mesogeioy"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
