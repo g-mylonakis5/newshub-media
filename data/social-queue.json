@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261207053459-news-i-cia-provlepei-oikonomiki-asfyxia-gia-to-iran-mechri-to-telos-toy-etoys-stereyoyn-ta-petrelaika-esoda-plisiazei-sto-100-o-plithorismos",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/i-cia-provlepei-oikonomiki-asfyxia-gia-to-iran-mechri-to-telos-toy-etoys-stereyoyn-ta-petrelaika-esoda-plisiazei-sto-100-o-plithorismos",
-      "title": "Η Cia προβλέπει οικονομική ασφυξία για το Ιράν: Μέχρι το τέλος του έτους «στερεύουν» τα πετρελαϊκά έσοδα, πλησιάζει στο 100% ο πληθωρισμός",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/ratcliffe2-xrm.jpg",
-      "text": "Η Cia προβλέπει οικονομική ασφυξία για το Ιράν: Μέχρι το τέλος του έτους «στερεύουν» τα πετρελαϊκά έσοδα, πλησιάζει στο 100% ο πληθωρισμός",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-07T05:34:59.564Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/i-cia-provlepei-oikonomiki-asfyxia-gia-to-iran-mechri-to-telos-toy-etoys-stereyoyn-ta-petrelaika-esoda-plisiazei-sto-100-o-plithorismos"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261207053459-news-i-cia-provlepei-oikonomiki-asfyxia-gia-to-iran-mechri-to-telos-toy-etoys-stereyoyn-ta-petrelaika-esoda-plisiazei-sto-100-o-plithorismos",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/i-cia-provlepei-oikonomiki-asfyxia-gia-to-iran-mechri-to-telos-toy-etoys-stereyoyn-ta-petrelaika-esoda-plisiazei-sto-100-o-plithorismos",
+      "title": "Η Cia προβλέπει οικονομική ασφυξία για το Ιράν: Μέχρι το τέλος του έτους «στερεύουν» τα πετρελαϊκά έσοδα, πλησιάζει στο 100% ο πληθωρισμός",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/ratcliffe2-xrm.jpg",
+      "text": "Η Cia προβλέπει οικονομική ασφυξία για το Ιράν: Μέχρι το τέλος του έτους «στερεύουν» τα πετρελαϊκά έσοδα, πλησιάζει στο 100% ο πληθωρισμός",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-07T05:34:59.564Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/i-cia-provlepei-oikonomiki-asfyxia-gia-to-iran-mechri-to-telos-toy-etoys-stereyoyn-ta-petrelaika-esoda-plisiazei-sto-100-o-plithorismos",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292224090156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292224090156174",
+          "at": "2026-12-07T05:35:17.821Z"
+        }
+      }
     },
     {
       "id": "20261206231357-news-i-ereyna-diexagetai-gia-tin-nvidia-kai-ochi-gia-alla-pithana-egklimata-dilose-o-genikos-eisaggeleas-ton-ipa",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122291094428156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291094428156174",
           "at": "2026-11-28T07:22:37.411Z"
-        }
-      }
-    },
-    {
-      "id": "20261127212311-news-i-roymania-zita-apo-to-nato-na-ti-voithisei-na-antimetopisei-tis-yvridikes-rosikes-epitheseis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/i-roymania-zita-apo-to-nato-na-ti-voithisei-na-antimetopisei-tis-yvridikes-rosikes-epitheseis",
-      "title": "Η Ρουμανία ζητά από το ΝΑΤΟ να τη βοηθήσει να αντιμετωπίσει τις υβριδικές ρωσικές επιθέσεις",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/27-11/hacker2-mkt.jpg",
-      "text": "Η Ρουμανία ζητά από το ΝΑΤΟ να τη βοηθήσει να αντιμετωπίσει τις υβριδικές ρωσικές επιθέσεις",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-27T21:23:11.117Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/i-roymania-zita-apo-to-nato-na-ti-voithisei-na-antimetopisei-tis-yvridikes-rosikes-epitheseis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291040908156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291040908156174",
-          "at": "2026-11-27T21:23:31.084Z"
         }
       }
     }
