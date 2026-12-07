@@ -1,5 +1,17 @@
 [
   {
+    "id": "pagkritio-stadio-nea-exodos-ochimaton-pros-tin-odo-spyroy-moystakli-stochos-i-aposymforisi-toy-kykloforiakoy-fortoy",
+    "title": "Παγκρήτιο Στάδιο: Νέα έξοδος οχημάτων προς την οδό Σπύρου Μουστακλή-Στόχος η αποσυμφόρηση του κυκλοφοριακού φόρτου",
+    "url": "https://www.newshub.gr/el/kriti/pagkritio-stadio-nea-exodos-ochimaton-pros-tin-odo-spyroy-moystakli-stochos-i-aposymforisi-toy-kykloforiakoy-fortoy",
+    "date": "2026-12-07T07:32:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/nea-photo.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/7-12/nea-photo.jpg",
+    "summary": "Λειτουργεί από σήμερα Δευτέρα 7/12 η νέα έξοδος οχημάτων από το Παγκρήτιο Στάδιο προς την οδό Σπύρου Μουστακλή. \r\n\r\nΗ αυτόματη μπάρα ελέγχου π...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "aktor-i-poreia-toy-voak-kai-ta-zitimata-poy-anakyptoyn-sta-skaria-protasi-megaloy-ergoy-stin-kriti-poy-den-apokalyptei",
     "title": "Aktor: Η πορεία του ΒΟΑΚ και τα ζητήματα που ανακύπτουν-Στα σκαριά πρόταση μεγάλου έργου στην Κρήτη που δεν αποκαλύπτει",
     "url": "https://www.newshub.gr/el/oikonomia/aktor-i-poreia-toy-voak-kai-ta-zitimata-poy-anakyptoyn-sta-skaria-protasi-megaloy-ergoy-stin-kriti-poy-den-apokalyptei",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/7-12/boak-3-1024x720.jpg",
     "summary": "Από τον ΒΟΑΚ έως τις φοιτητικές εστίες σε Ρέθυμνο και Ηράκλειο και από το φράγμα Μπραμιανών στην Ιεράπετρα έως την Σούδα Χανίων, η Κρήτη έχει μετατραπεί σε έ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "ydrogonanthrakes-o-odikos-chartis-ton-seismikon-ereynon-mechri-to-pascha-oi-ereynes-stin-kriti",
@@ -7220,18 +7232,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/huang_nvidia_congress.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/2-12/huang_nvidia_congress.jpg",
     "summary": "Αντιμέτωπος με τις έντονες αντιδράσεις Αμερικανών νομοθετών βρέθηκε ο διευθύνων σύμβουλος της Nvidia, Τζένσεν Χουάνγκ, κατά τη διάρκεια μιας μαραθώνιας ακρόα...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "tsoychtero-kryo-kai-chionia-se-attiki-eyvoia-kai-kriti-nea-psychri-eisvoli-apo-tin-kyriaki",
-    "title": "Tσουχτερό κρύο και χιόνια σε Αττική, Εύβοια και Κρήτη-Νέα ψυχρή εισβολή από την Κυριακή",
-    "url": "https://www.newshub.gr/el/ellada/tsoychtero-kryo-kai-chionia-se-attiki-eyvoia-kai-kriti-nea-psychri-eisvoli-apo-tin-kyriaki",
-    "date": "2026-12-02T06:10:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/chionia-3.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/2-12/chionia-3.jpg",
-    "summary": "Με παρατεταμένο τσουχτερό κρύο, αρνητικές θερμοκρασίες και νέα χιόνια, θα συνεχίσει την επέλαση της η κακοκαιρία «Άργος» και σήμερα (02.12.2026) ...",
     "author": null,
     "featured": false
   },
