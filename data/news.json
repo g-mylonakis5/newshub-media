@@ -1,5 +1,29 @@
 [
   {
+    "id": "makis-tselios-tin-tetarti-i-kideia-toy-schediasti",
+    "title": "Μάκης Τσέλιος: Την Τετάρτη η κηδεία του σχεδιαστή",
+    "url": "https://www.newshub.gr/el/ellada/makis-tselios-tin-tetarti-i-kideia-toy-schediasti",
+    "date": "2026-12-07T19:16:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/maketa-makis-tselios1.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/7-12/maketa-makis-tselios1.jpg",
+    "summary": "Την Τετάρτη, 9 Δεκεμβρίου, στις 12:00, στον Ιερό Ναό Αγίου Νικολάου Ραγκαβά, στην Πλάκα, θα τελεστεί η κηδεία του σχεδιαστή μόδας, Μάκη Τσέλιου.\r\n\r\nΟ σχεδιασ...",
+    "author": null,
+    "featured": false
+  },
+  {
+    "id": "i-nestle-diereyna-pithani-kyvernoepithesi-chaker-zitoyn-80-ekat-dolaria-se-kryptonomismata-gia-lytra",
+    "title": "Η Nestlé διερευνά πιθανή κυβερνοεπίθεση: Χάκερ ζητούν 80 εκατ. δολάρια σε κρυπτονομίσματα για λύτρα",
+    "url": "https://www.newshub.gr/el/kosmos/i-nestle-diereyna-pithani-kyvernoepithesi-chaker-zitoyn-80-ekat-dolaria-se-kryptonomismata-gia-lytra",
+    "date": "2026-12-07T19:08:00.000Z",
+    "category": "Κόσμος",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/chaker.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/7-12/chaker.jpg",
+    "summary": "Η Nestl&eacute; διερευνά πιθανό «περιστατικό κυβερνοασφάλειας», αν και δεν έχει εντοπίσει μέχρι στιγμής κάποια επίπτωση στις δραστηριότητές της, ...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "ierapetra-to-kryo-kai-oi-kakes-synthikes-diaviosis-oi-logoi-poy-apochorisan-apo-to-minos-oi-metanastes",
     "title": "Ιεράπετρα: Το κρύο και οι κακές συνθήκες διαβίωσης οι λόγοι που αποχώρησαν από το «Μίνως» οι μετανάστες",
     "url": "https://www.newshub.gr/el/kriti/ierapetra-to-kryo-kai-oi-kakes-synthikes-diaviosis-oi-logoi-poy-apochorisan-apo-to-minos-oi-metanastes",
@@ -9,7 +33,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/7-12/metanastes-minos-1024x576-1.jpg",
     "summary": "Ένταση σημειώθηκε το απόγευμα της Δευτέρας 7 Δεκεμβρίου, στο δημοτικό ακίνητο του παλιού εργοστασίου ανακύκλωσης «Μίνως», στην περιοχή Περιστερά ...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "synedriazei-ayrio-i-dimotiki-epitropi-analytika-ta-themata",
@@ -165,7 +189,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/8-12/elaiolado.jpg",
     "summary": "Σχεδόν τέσσερις φορές μεγαλύτερη σε σχέση με το 2001 είναι η αξία των ελληνικών εξαγωγών ελαιολάδου, χωρίς ωστόσο η χώρα να έχει καταφέρει να διευρύνει ουσια...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "ierapetra-omada-metanaston-efyge-apo-to-minos-entopistike-ligo-prin-ftasoyn-stin-poli-megali-i-kinitopoiisi-ton-archon",
@@ -7212,30 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/screenshot-2026-12-02-165420.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/2-12/screenshot-2026-12-02-165420.jpg",
     "summary": "Το Σώμα Ελληνικού Οδηγισμού &ndash; Τοπικό Τμήμα Ηρακλείου Κρήτης προσκαλεί μικρούς και μεγάλους να μπουν στο πνεύμα των γιορτών, στη μεγάλη Χριστουγεννιάτικ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "paradidetai-stoys-filoys-tis-magdas-tsaggani-i-soros-tis",
-    "title": "Παραδίδεται στους φίλους της Μάγδας Τσαγγάνη η σορός της",
-    "url": "https://www.newshub.gr/el/ellada/paradidetai-stoys-filoys-tis-magdas-tsaggani-i-soros-tis",
-    "date": "2026-12-02T17:48:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/magda_tsaggani.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/2-12/magda_tsaggani.jpg",
-    "summary": "Τέλος στην εκκρεμότητα με την παραλαβή της σορού της Μάγδας Τσαγγάνη δόθηκε, καθώς επιλύθηκε το πρόβλημα που είχε προκύψει με την εξουσιοδότηση που είχε συντ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "o-mpaklavas-entachthike-stin-ayli-politistiki-klironomia-tis-unesco-meta-apo-aitima-tis-toyrkias",
-    "title": "Ο μπακλαβάς εντάχθηκε στην άυλη πολιτιστική κληρονομιά της Unesco, μετά από αίτημα της Τουρκίας",
-    "url": "https://www.newshub.gr/el/kosmos/o-mpaklavas-entachthike-stin-ayli-politistiki-klironomia-tis-unesco-meta-apo-aitima-tis-toyrkias",
-    "date": "2026-12-02T17:40:00.000Z",
-    "category": "Κόσμος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/baklava.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/2-12/baklava.jpg",
-    "summary": "Ο μπακλαβάς εντάχθηκε στον αντιπροσωπευτικό κατάλογο της άυλης πολιτιστικής κληρονομιάς της UNESCO, η οποία έκανε δεκτή την αίτηση που υπέβαλαν από κοινού η ...",
     "author": null,
     "featured": false
   },
