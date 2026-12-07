@@ -56,8 +56,8 @@
     "",
     "Ό,τι αφήσεις κενό ή σβήσεις, το αποφασίζει μόνο του το build."
   ],
-  "featured": "arthro/stelios-iatroy-fakelos-nvidia-i-eromeni-kataskopos-i-koyrsa-tis-ai-kai-to-waterg.html",
-  "featuredUntil": "2026-12-13",
+  "featured": "arthro/stelios-iatroy-fakelos-nvidia-i-eromeni-kataskopos-i-koyrsa-tis-ai-to-watergate.html",
+  "featuredUntil": "2026-12-14",
   "secondary": [],
   "latest": [
     "N-hguzAmBxU",
@@ -146,6 +146,10 @@
     ]
   },
   "featuredPrev": [
+    {
+      "ref": "arthro/stelios-iatroy-fakelos-nvidia-i-eromeni-kataskopos-i-koyrsa-tis-ai-kai-to-waterg.html",
+      "hero": ""
+    },
     {
       "ref": "NWD8NC64qBg",
       "hero": ""
