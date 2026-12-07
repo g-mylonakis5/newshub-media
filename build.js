@@ -2139,6 +2139,86 @@ function richText(text){
   });
 }
 
+// ---------------------------------------------------------------------
+// Αναρτήσεις κοινωνικών μέσα στο άρθρο
+// ---------------------------------------------------------------------
+//
+// ΚΑΝΕΝΑ script των πλατφορμών. Η επίσημη βιβλιοθήκη του X (widgets.js)
+// φορτώνει ξένο κώδικα και παρακολούθηση σε ΚΑΘΕ αναγνώστη, ακόμα κι αν
+// δεν κοιτάξει ποτέ την ανάρτηση. Αντί γι' αυτό μπαίνει κουτί με
+// δεσμευμένο ύψος, και το iframe της πλατφόρμας μόνο όταν πατηθεί —
+// ίδιος κανόνας με τα βίντεο και τα Reels.
+//
+// Η διεύθυνση ελέγχεται αυστηρά: μόνο γνωστά σπίτια και μόνο ο κωδικός
+// της ανάρτησης περνάει μέσα. Το διαχειριστικό δεν γίνεται τρόπος να
+// μπει ξένο iframe στη σελίδα μας.
+const POST_PLATFORMS = [
+  {
+    name: 'X',
+    // x.com και twitter.com — ο κόσμος αντιγράφει και τα δύο.
+    test: /^https?:\/\/(?:www\.)?(?:x|twitter)\.com\/[^/]+\/status\/(\d{5,25})/i,
+    src: (m) => `https://platform.twitter.com/embed/Tweet.html?id=${m[1]}&theme=dark&dnt=true`,
+    height: 560,
+  },
+  {
+    name: 'Instagram',
+    test: /^https?:\/\/(?:www\.)?instagram\.com\/(?:p|reel|tv)\/([\w-]{5,30})/i,
+    src: (m) => `https://www.instagram.com/p/${m[1]}/embed/`,
+    height: 640,
+  },
+  {
+    name: 'TikTok',
+    test: /^https?:\/\/(?:www\.)?tiktok\.com\/@[\w.-]+\/video\/(\d{5,25})/i,
+    src: (m) => `https://www.tiktok.com/embed/v2/${m[1]}`,
+    height: 740,
+  },
+  {
+    name: 'Facebook',
+    // Το Facebook δεν δίνει κωδικό σε σταθερή θέση· δέχεται ολόκληρη τη
+    // διεύθυνση, άρα την περνάμε κωδικοποιημένη — και μόνο δική του.
+    test: /^https?:\/\/(?:www\.|web\.|m\.)?facebook\.com\/[^\s"'<>]+$/i,
+    src: (m) => `https://www.facebook.com/plugins/post.php?href=${encodeURIComponent(m[0])}&show_text=true&width=500`,
+    height: 620,
+  },
+];
+
+function postEmbed(url){
+  const s = String(url || '').trim();
+  for (const p of POST_PLATFORMS) {
+    const m = s.match(p.test);
+    if (m) return { name: p.name, src: p.src(m), height: p.height, url: s };
+  }
+  return null;
+}
+
+// Το σήμα της πλατφόρμας. Τα σχέδια υπάρχουν ήδη στο SOCIAL — δεν
+// ξαναγράφονται εδώ. Το X στο SOCIAL λέγεται «X», το ίδιο κι εδώ.
+function postIcon(name){
+  const path = (SOCIAL.find((s) => s[0] === name) || [])[2] || '';
+  if (!path) return '';
+  return `<svg class="post-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="${path}"/></svg>`;
+}
+
+function postHtml(url, indent = 8){
+  const p = postEmbed(url);
+  if (!p) return '';
+
+  const pad = ' '.repeat(indent);
+  return `${pad}<figure class="post" style="--post-h: ${p.height}px">
+${pad}  <div class="post-box" data-post="${esc(p.src)}">
+${pad}    <div class="post-ask">
+${pad}      ${postIcon(p.name)}
+${pad}      <p class="post-what">Ανάρτηση στο ${esc(p.name)}</p>
+${pad}      <button type="button" class="post-go">Δείξε την ανάρτηση</button>
+${pad}      <p class="post-note">Φορτώνει από ${esc(p.name)} μόλις το πατήσεις.</p>
+${pad}    </div>
+${pad}  </div>
+${pad}  <figcaption class="post-cap">
+${pad}    <a href="${esc(p.url)}" target="_blank" rel="noopener">Άνοιγμα στο ${esc(p.name)} ↗</a>
+${pad}  </figcaption>
+${pad}</figure>`;
+}
+
 function articleBodyHtml(body){
   const adAt = articleAdAt(body);
 
@@ -2152,6 +2232,11 @@ function articleBodyHtml(body){
           ${p.caption ? `<figcaption>${esc(p.caption)}</figcaption>` : ''}
         </figure>`;
     }
+
+    // Η ανάρτηση κρατά ολόκληρη τη διεύθυνση, γιατί από αυτήν βγαίνει
+    // και ο σύνδεσμος «άνοιγμα στο X». Ο έλεγχος γίνεται στο postEmbed:
+    // άγνωστο σπίτι σημαίνει ότι δεν τυπώνεται τίποτα.
+    if (p.type === 'embed' && p.kind === 'post') return postHtml(p.url);
 
     // Embeds accept an ID ONLY, never free HTML or a free URL: otherwise
     // the admin becomes a way to put someone else's script on the page.

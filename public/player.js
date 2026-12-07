@@ -523,6 +523,25 @@
   // ---------- clicks, with one listener for everything ----------
 
   document.addEventListener('click', function (e) {
+    // α0) Ανάρτηση κοινωνικών. Πριν το [data-embed], γιατί εκείνο
+    // κολλάει autoplay — που εδώ δεν έχει νόημα.
+    var post = e.target.closest('[data-post]');
+    if (post && !post.querySelector('iframe')) {
+      var pframe = document.createElement('iframe');
+      pframe.src = post.dataset.post;
+      pframe.title = 'Ανάρτηση';
+      pframe.loading = 'lazy';
+      pframe.scrolling = 'no';
+      pframe.allow = 'encrypted-media; picture-in-picture; fullscreen';
+      pframe.allowFullscreen = true;
+      // Το iframe μπαίνει ΠΑΝΩ από το κουτί που ρωτάει, όχι στη θέση
+      // του: αν η πλατφόρμα δεν απαντήσει, κάτι μένει στην οθόνη.
+      post.appendChild(pframe);
+      var ask = post.querySelector('.post-ask');
+      if (ask) ask.hidden = true;
+      return;
+    }
+
     // a) YouTube's fake player: the real video goes ON TOP of the
     // thumbnail, not in its place — so when it closes, the thumbnail is
     // still there.
@@ -807,6 +826,44 @@
       btns[i].textContent = on ? '✓ Στη λίστα μου' : '+ Στη λίστα μου';
     }
   }
+
+  // ---------- το ύψος της ανάρτησης ----------
+  //
+  // Κάθε ανάρτηση έχει άλλο ύψος και δεν το ξέρουμε πριν φορτώσει. Οι
+  // πλατφόρμες το στέλνουν μόνες τους με μήνυμα· το ακούμε και
+  // προσαρμόζουμε. Αν δεν έρθει ποτέ, μένει το δεσμευμένο ύψος.
+  var POST_SPITIA = ['https://platform.twitter.com', 'https://www.instagram.com'];
+
+  window.addEventListener('message', function (e) {
+    if (POST_SPITIA.indexOf(e.origin) < 0) return;
+
+    var data = e.data;
+    if (typeof data === 'string') {
+      try { data = JSON.parse(data); } catch (err) { return; }
+    }
+    if (!data || typeof data !== 'object') return;
+
+    var ypsos = 0;
+    var x = data['twttr.embed'];
+    if (x && x.method === 'twttr.private.resize' && x.params && x.params[0]) {
+      ypsos = Number(x.params[0].height) || 0;
+    } else if (data.type === 'MEASURE' && data.details) {
+      ypsos = Number(data.details.height) || 0;
+    }
+    if (ypsos < 80 || ypsos > 4000) return;
+
+    // Ποιο iframe μίλησε. Χωρίς αυτό, δύο αναρτήσεις στο ίδιο άρθρο θα
+    // έπαιρναν και οι δύο το ύψος της μίας.
+    var frames = document.querySelectorAll('.post-box iframe');
+    for (var i = 0; i < frames.length; i++) {
+      if (frames[i].contentWindow !== e.source) continue;
+      frames[i].style.height = ypsos + 'px';
+      frames[i].style.minHeight = '0';
+      var box = frames[i].closest('.post-box');
+      if (box) box.style.minHeight = '0';
+      return;
+    }
+  });
 
   // ---------- audio events ----------
 

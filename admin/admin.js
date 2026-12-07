@@ -5224,6 +5224,43 @@ function pasteToText(html){
     .trim();
 }
 
+// Σκέτη διεύθυνση από τη μπάρα του φυλλομετρητή. Δεν έχει κείμενο για
+// να γίνει σύνδεσμος, οπότε το φτιάχνουμε: το όνομα του site και η
+// πρώτη διαδρομή — «x.com/ChargeCLE» αντί για 120 χαρακτήρες κωδικούς.
+function onomaApoUrl(url){
+  try {
+    var u = new URL(url);
+    var site = u.hostname.replace(/^www\./, '');
+    var proti = u.pathname.split('/').filter(Boolean)[0] || '';
+    // Το ίδιο μας το site το λέμε με το όνομά του.
+    if (site === 'newshubmedia.gr' || site === 'newshub.gr') return site;
+    return proti && proti.length <= 24 ? site + '/' + proti : site;
+  } catch (e) {
+    return url;
+  }
+}
+
+// Κάθε σκέτη διεύθυνση μέσα σε κολλημένο κείμενο γίνεται σύνδεσμος. Ό,τι
+// είναι ΗΔΗ σε μορφή [κείμενο](…) μένει όπως είναι.
+function autoLinks(text){
+  var kommatia = String(text || '').split(LINK_RE);
+
+  // Το split με ομάδες επιστρέφει: κείμενο, ετικέτα, διεύθυνση, κείμενο…
+  // Μόνο τα κομμάτια στη θέση 0, 3, 6… είναι ελεύθερο κείμενο· τα άλλα
+  // δύο είναι έτοιμος σύνδεσμος και ξαναδένονται όπως ήταν.
+  return kommatia.map(function (k, i) {
+    if (i % 3 === 1) return '[' + k + '](';
+    if (i % 3 === 2) return k + ')';
+    return String(k || '').replace(/(^|[\s(])(https?:\/\/[^\s)<>"']+)/g, function (all, pri, url) {
+      // Τελεία ή κόμμα στο τέλος της πρότασης δεν ανήκει στη διεύθυνση.
+      var oura = '';
+      var m = url.match(/[.,;:!]+$/);
+      if (m) { oura = m[0]; url = url.slice(0, -oura.length); }
+      return pri + '[' + onomaApoUrl(url) + '](' + url + ')' + oura;
+    });
+  }).join('');
+}
+
 // Βάζει κείμενο εκεί που είναι ο κέρσορας, χωρίς να σβήσει τα υπόλοιπα.
 function putAtCursor(ta, text){
   var a = ta.selectionStart;
@@ -5275,6 +5312,14 @@ function previewHtml(a){
       return '<figure class="art-inline"><img src="' + esc2(p.src) + '" alt="' + esc2(p.alt || '') + '">'
         + (p.caption ? '<figcaption>' + esc2(p.caption) + '</figcaption>' : '')
         + '</figure>';
+    }
+
+    if (p.type === 'embed' && p.kind === 'post' && p.url) {
+      var pp2 = postPoia(p.url);
+      return '<figure class="art-inline"><figcaption>'
+        + (pp2 ? 'Ανάρτηση στο ' + esc(pp2) + ' — φαίνεται στη δημοσιευμένη σελίδα'
+          : 'Σύνδεσμος που δεν αναγνωρίζεται — δεν θα μπει τίποτα')
+        + '</figcaption></figure>';
     }
 
     if (p.type === 'embed' && p.id) {
@@ -5360,13 +5405,29 @@ function drawThumb(){
 
 var BLOCK_NAME = {
   p: 'Παράγραφος', h: 'Υπότιτλος', image: 'Φωτογραφία',
-  youtube: 'Βίντεο YouTube', episode: 'Επεισόδιο',
+  youtube: 'Βίντεο YouTube', episode: 'Επεισόδιο', post: 'Ανάρτηση',
 };
 
 // A block as the file stores it -> which kind of box we show.
 function blockKind(b){
-  if (b.type === 'embed') return b.kind === 'episode' ? 'episode' : 'youtube';
+  if (b.type === 'embed') {
+    if (b.kind === 'episode') return 'episode';
+    if (b.kind === 'post') return 'post';
+    return 'youtube';
+  }
   return b.type;
+}
+
+// Από ποια πλατφόρμα είναι η διεύθυνση. Ο ΑΛΗΘΙΝΟΣ έλεγχος γίνεται στο
+// build.js — εδώ μόνο για να πει στον συντάκτη αν πιάστηκε ή όχι, πριν
+// πατήσει αποθήκευση.
+function postPoia(url){
+  var s = String(url || '').trim();
+  if (/^https?:\/\/(www\.)?(x|twitter)\.com\/[^/]+\/status\/\d{5,25}/i.test(s)) return 'X';
+  if (/^https?:\/\/(www\.)?instagram\.com\/(p|reel|tv)\/[\w-]{5,30}/i.test(s)) return 'Instagram';
+  if (/^https?:\/\/(www\.)?tiktok\.com\/@[\w.-]+\/video\/\d{5,25}/i.test(s)) return 'TikTok';
+  if (/^https?:\/\/(www\.|web\.|m\.)?facebook\.com\/\S+$/i.test(s)) return 'Facebook';
+  return '';
 }
 
 function drawBlocks(){
@@ -5396,6 +5457,18 @@ function drawBlocks(){
         + '<button type="button" class="btn btn--ghost" data-bpick="' + i + '">Διάλεξε</button></div>'
         + '<input type="text" data-bx="caption" value="' + esc(b.caption || '') + '" placeholder="Λεζάντα">'
         + (b.src ? '<div class="thumb"><img src="' + esc(b.src) + '" alt=""></div>' : '');
+    } else if (kind === 'post') {
+      var poia = postPoia(b.url);
+      inner = '<input type="text" data-bx="url" value="' + esc(b.url || '')
+        + '" placeholder="Κόλλησε τον σύνδεσμο της ανάρτησης">'
+        + '<p class="hint">' + (b.url
+          ? (poia
+            ? 'Αναγνωρίστηκε: <strong>' + poia + '</strong>. Στη σελίδα μπαίνει κουτί που '
+              + 'φορτώνει την ανάρτηση μόνο αν την πατήσει ο αναγνώστης.'
+            : '<strong>Δεν αναγνωρίζεται.</strong> Δεκτά: X, Instagram, TikTok, Facebook — '
+              + 'ολόκληρος ο σύνδεσμος της ανάρτησης, όχι του λογαριασμού.')
+          : 'X, Instagram, TikTok ή Facebook. Πάτα «Κοινοποίηση → Αντιγραφή συνδέσμου» '
+            + 'στην ίδια την ανάρτηση.') + '</p>';
     } else if (kind === 'youtube') {
       inner = '<div class="pickline">'
         + '<input type="text" data-bx="id" value="' + esc(b.id || '') + '" placeholder="Κωδικός ή σύνδεσμος YouTube">'
@@ -5426,7 +5499,8 @@ function addBlock(kind){
   var b = kind === 'image' ? { type: 'image', src: '', caption: '' }
     : kind === 'youtube' ? { type: 'embed', kind: 'youtube', id: '' }
       : kind === 'episode' ? { type: 'embed', kind: 'episode', id: '' }
-        : { type: kind, text: '' };
+        : kind === 'post' ? { type: 'embed', kind: 'post', url: '' }
+          : { type: kind, text: '' };
 
   art.open.body.push(b);
   drawBlocks();
@@ -5479,7 +5553,9 @@ function collect(){
   out.body = (a.body || []).filter(function (b) {
     if (b.type === 'p' || b.type === 'h') return String(b.text || '').trim();
     if (b.type === 'image') return String(b.src || '').trim();
-    if (b.type === 'embed') return String(b.id || '').trim();
+    if (b.type === 'embed') {
+      return b.kind === 'post' ? String(b.url || '').trim() : String(b.id || '').trim();
+    }
     return false;
   });
 
@@ -6008,11 +6084,16 @@ function wireArticles(){
     var b = art.open.body[Number(box.dataset.bi)];
     if (!b || blockKind(b) !== 'p') return;
 
-    var html = e.clipboardData && e.clipboardData.getData('text/html');
-    if (!html || html.indexOf('<a') === -1) return;
+    if (!e.clipboardData) return;
 
-    var keimeno = pasteToText(html);
-    if (!keimeno) return;
+    var html = e.clipboardData.getData('text/html');
+    var skheto = e.clipboardData.getData('text/plain');
+
+    // Από ιστοσελίδα: κρατάμε τους συνδέσμους. Από τη μπάρα ή από
+    // σημειωματάριο: σκέτο κείμενο, και οι διευθύνσεις μέσα του γίνονται
+    // σύνδεσμοι μόνες τους.
+    var keimeno = autoLinks(html && html.indexOf('<a') > -1 ? pasteToText(html) : skheto);
+    if (!keimeno || keimeno === skheto) return;   // τίποτα να προσθέσουμε
 
     e.preventDefault();
     putAtCursor(ta, keimeno);
@@ -6068,6 +6149,9 @@ function wireArticles(){
 
     // The image preview needs redrawing.
     if (e.target.dataset.bx === 'src') drawBlocks();
+
+    // Και η ανάρτηση: η γραμμή από κάτω λέει αν αναγνωρίστηκε.
+    if (e.target.dataset.bx === 'url') drawBlocks();
   });
 
   $$('[data-add]').forEach(function (btn) {

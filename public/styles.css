@@ -7312,3 +7312,97 @@ body:has(.synainesi:not([hidden])) #page{ padding-bottom: 7rem; }
   .tagx--4 .tagx-name{ font-size: 1.25rem; }
   .tagx--3 .tagx-name{ font-size: 1.1rem; }
 }
+
+/* ---------------------------------------------------------------------
+   Αναρτήσεις κοινωνικών μέσα στο άρθρο
+   ---------------------------------------------------------------------
+   Το ύψος είναι δεσμευμένο από την αρχή (--post-h): όταν φορτώσει η
+   ανάρτηση δεν πηδάει η σελίδα κάτω απ' τα μάτια του αναγνώστη. Ίδιος
+   κανόνας με τις διαφημίσεις. */
+
+.post{
+  margin: 2rem auto;
+  max-width: 550px;
+}
+
+.post-box{
+  position: relative;
+  min-height: var(--post-h, 560px);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  overflow: hidden;
+}
+
+.post-ask{
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.9rem;
+  padding: 2rem;
+  text-align: center;
+}
+
+/* ΠΡΟΣΟΧΗ: χωρίς αυτό το hidden δεν κάνει τίποτα — το display:flex από
+   πάνω το νικάει, και το κουτί έμενε πάνω στην ανάρτηση. */
+.post-ask[hidden]{ display: none; }
+
+.post-mark{ width: 30px; height: 30px; fill: var(--muted); }
+
+.post-what{
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 1.15rem;
+  color: var(--text);
+}
+
+.post-go{
+  padding: 0.6rem 1.4rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color var(--ease-time) var(--ease),
+              border-color var(--ease-time) var(--ease);
+}
+
+.post-go:hover{ color: var(--hover); border-color: var(--hover); }
+
+.post-note{
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+
+.post-box iframe{
+  display: block;
+  width: 100%;
+  min-height: var(--post-h, 560px);
+  border: 0;
+}
+
+.post-cap{
+  margin-top: 0.6rem;
+  text-align: center;
+}
+
+.post-cap a{
+  font-family: var(--sans);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  text-decoration: none;
+  transition: color var(--ease-time) var(--ease);
+}
+
+.post-cap a:hover{ color: var(--hover); }
