@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261207204433-news-aktor-i-poreia-toy-voak-kai-ta-zitimata-poy-anakyptoyn-sta-skaria-protasi-megaloy-ergoy-stin-kriti-poy-den-apokalyptei",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/aktor-i-poreia-toy-voak-kai-ta-zitimata-poy-anakyptoyn-sta-skaria-protasi-megaloy-ergoy-stin-kriti-poy-den-apokalyptei",
+      "title": "Aktor: Η πορεία του ΒΟΑΚ και τα ζητήματα που ανακύπτουν-Στα σκαριά πρόταση μεγάλου έργου στην Κρήτη που δεν αποκαλύπτει",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/boak-3-1024x720.jpg",
+      "text": "Aktor: Η πορεία του ΒΟΑΚ και τα ζητήματα που ανακύπτουν-Στα σκαριά πρόταση μεγάλου έργου στην Κρήτη που δεν αποκαλύπτει",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-07T20:44:33.920Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/aktor-i-poreia-toy-voak-kai-ta-zitimata-poy-anakyptoyn-sta-skaria-protasi-megaloy-ergoy-stin-kriti-poy-den-apokalyptei"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
