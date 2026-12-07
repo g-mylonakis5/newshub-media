@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261207063900-news-israil-o-aizenkot-anakoinose-oti-schimatise-kyvernisi-sto-israil-paei-stin-kneset-gia-na-zitisei-psifo-empistosynis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/israil-o-aizenkot-anakoinose-oti-schimatise-kyvernisi-sto-israil-paei-stin-kneset-gia-na-zitisei-psifo-empistosynis",
+      "title": "Ισραήλ: Ο Άιζενκοτ ανακοίνωσε ότι σχημάτισε κυβέρνηση στο Ισραήλ-Πάει στην Κνεσέτ για να ζητήσει ψήφο εμπιστοσύνης",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/eisenkot45-xrm.jpg",
+      "text": "Ισραήλ: Ο Άιζενκοτ ανακοίνωσε ότι σχημάτισε κυβέρνηση στο Ισραήλ-Πάει στην Κνεσέτ για να ζητήσει ψήφο εμπιστοσύνης",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-07T06:39:00.079Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/geopolitiki/israil-o-aizenkot-anakoinose-oti-schimatise-kyvernisi-sto-israil-paei-stin-kneset-gia-na-zitisei-psifo-empistosynis"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
