@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261207063900-news-israil-o-aizenkot-anakoinose-oti-schimatise-kyvernisi-sto-israil-paei-stin-kneset-gia-na-zitisei-psifo-empistosynis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/israil-o-aizenkot-anakoinose-oti-schimatise-kyvernisi-sto-israil-paei-stin-kneset-gia-na-zitisei-psifo-empistosynis",
-      "title": "Ισραήλ: Ο Άιζενκοτ ανακοίνωσε ότι σχημάτισε κυβέρνηση στο Ισραήλ-Πάει στην Κνεσέτ για να ζητήσει ψήφο εμπιστοσύνης",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/eisenkot45-xrm.jpg",
-      "text": "Ισραήλ: Ο Άιζενκοτ ανακοίνωσε ότι σχημάτισε κυβέρνηση στο Ισραήλ-Πάει στην Κνεσέτ για να ζητήσει ψήφο εμπιστοσύνης",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-07T06:39:00.079Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/geopolitiki/israil-o-aizenkot-anakoinose-oti-schimatise-kyvernisi-sto-israil-paei-stin-kneset-gia-na-zitisei-psifo-empistosynis"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261207063900-news-israil-o-aizenkot-anakoinose-oti-schimatise-kyvernisi-sto-israil-paei-stin-kneset-gia-na-zitisei-psifo-empistosynis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/israil-o-aizenkot-anakoinose-oti-schimatise-kyvernisi-sto-israil-paei-stin-kneset-gia-na-zitisei-psifo-empistosynis",
+      "title": "Ισραήλ: Ο Άιζενκοτ ανακοίνωσε ότι σχημάτισε κυβέρνηση στο Ισραήλ-Πάει στην Κνεσέτ για να ζητήσει ψήφο εμπιστοσύνης",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/eisenkot45-xrm.jpg",
+      "text": "Ισραήλ: Ο Άιζενκοτ ανακοίνωσε ότι σχημάτισε κυβέρνηση στο Ισραήλ-Πάει στην Κνεσέτ για να ζητήσει ψήφο εμπιστοσύνης",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-07T06:39:00.079Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/geopolitiki/israil-o-aizenkot-anakoinose-oti-schimatise-kyvernisi-sto-israil-paei-stin-kneset-gia-na-zitisei-psifo-empistosynis",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292228038156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292228038156174",
+          "at": "2026-12-07T06:39:15.060Z"
+        }
+      }
     },
     {
       "id": "20261207053459-news-i-cia-provlepei-oikonomiki-asfyxia-gia-to-iran-mechri-to-telos-toy-etoys-stereyoyn-ta-petrelaika-esoda-plisiazei-sto-100-o-plithorismos",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122291094656156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291094656156174",
           "at": "2026-11-28T07:23:36.264Z"
-        }
-      }
-    },
-    {
-      "id": "20261128072222-news-o-tramp-xanachtypa-egine-don-veto-corleone-kai-thymizei-stoys-dimokratikoys-poios-einai-o-nonos-sto-kapitolio",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/o-tramp-xanachtypa-egine-don-veto-corleone-kai-thymizei-stoys-dimokratikoys-poios-einai-o-nonos-sto-kapitolio",
-      "title": "Ο Τραμπ ξαναχτυπά: Έγινε «don Veto Corleone» και θυμίζει στους Δημοκρατικούς ποιος είναι ο «Νονός» στο Καπιτώλιο",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/27-11/trump_don_veto_corleone.jpg",
-      "text": "Ο Τραμπ ξαναχτυπά: Έγινε «don Veto Corleone» και θυμίζει στους Δημοκρατικούς ποιος είναι ο «Νονός» στο Καπιτώλιο",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-28T07:22:22.492Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/o-tramp-xanachtypa-egine-don-veto-corleone-kai-thymizei-stoys-dimokratikoys-poios-einai-o-nonos-sto-kapitolio",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291094428156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291094428156174",
-          "at": "2026-11-28T07:22:37.411Z"
         }
       }
     }
