@@ -1,5 +1,17 @@
 [
   {
+    "id": "efet-anaklisi-proiontos-glykoy-logo-pithanis-paroysias-metallikoy-xenoy-somatos",
+    "title": "ΕΦΕΤ: Ανάκληση προϊόντος γλυκού λόγω πιθανής παρουσίας μεταλλικού ξένου σώματος",
+    "url": "https://www.newshub.gr/el/ellada/efet-anaklisi-proiontos-glykoy-logo-pithanis-paroysias-metallikoy-xenoy-somatos",
+    "date": "2026-12-07T16:49:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/efet-arthrou.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/7-12/efet-arthrou.jpg",
+    "summary": "Για την ανάκληση προϊόντος εμπορικής ονομασίας «WOWCHI MOCHI SALTED CARAMEL», λόγω πιθανής παρουσίας μεταλλικού ξένου σώματος, ενημερώθηκε ο ΕΦΕΤ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "paremvasi-toy-g-voyrexaki-stin-35i-g-s-tis-edeya-gia-energeia-prosopiko-kai-prostima",
     "title": "Παρέμβαση του Γ. Βουρεξάκη στην 35η Γ.Σ της ΕΔΕΥΑ για ενέργεια, προσωπικό και πρόστιμα",
     "url": "https://www.newshub.gr/el/kriti/paremvasi-toy-g-voyrexaki-stin-35i-g-s-tis-edeya-gia-energeia-prosopiko-kai-prostima",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/7-12/boyrexakis.jpg",
     "summary": "Τα κρίσιμα ζητήματα που απασχολούν τις Δημοτικές Επιχειρήσεις Ύδρευσης και Αποχέτευσης ανέδειξε ο Πρόεδρος της ΔΕΥΑΗ,  Γιώργος Βουρεξάκης, κατά τη συμμε...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "ileia-toyristes-entopisan-soro-gynaikas-se-prochorimeni-sipsi-sto-dasos-toy-kaiafa",
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/942921723_1447905920723461_1444508225371230666_n.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/2-12/942921723_1447905920723461_1444508225371230666_n.jpg",
     "summary": "Στην τελετή εγκαινίων του έργου «Προσθήκη τριτοβάθμιας επεξεργασίας στην ΕΕΛ Ηρακλείου και αξιοποίηση της εκροής για άρδευση», που πραγματοποιήθη...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "dexamenoploio-me-fortio-lng-chtypithike-apo-pyraylo-sta-stena-toy-ormoyz",
-    "title": "Δεξαμενόπλοιο με φορτίο Lng χτυπήθηκε από πύραυλο στα Στενά του Ορμούζ",
-    "url": "https://www.newshub.gr/el/geopolitiki/dexamenoploio-me-fortio-lng-chtypithike-apo-pyraylo-sta-stena-toy-ormoyz",
-    "date": "2026-12-02T15:26:00.000Z",
-    "category": "Γεωπολιτική",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/dexamenoploio.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/2-12/dexamenoploio.jpg",
-    "summary": "Πλήγμα από πύραυλο φέρεται να δέχτηκε δεξαμενόπλοιο που μεταφέρει υγροποιημένο φυσικό αέριο καθώς διερχόταν από το Στενό του Ορμούζ, ανακοίνωσε η Υπηρεσία Θα...",
     "author": null,
     "featured": false
   },
