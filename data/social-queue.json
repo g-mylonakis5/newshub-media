@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261207204034-news-kriti-thlipsi-gia-ton-thanato-toy-panagioti-fragkioydaki-i-synenteyxi-sto-newshub-gr-enos-protoporoy-tis-rok-skinis-toy-irakleioy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/kriti-thlipsi-gia-ton-thanato-toy-panagioti-fragkioydaki-i-synenteyxi-sto-newshub-gr-enos-protoporoy-tis-rok-skinis-toy-irakleioy",
-      "title": "Κρήτη: Θλίψη για τον θάνατο του Παναγιώτη Φραγκιουδάκη – Η συνέντευξή στο Newshub.gr ενός πρωτοπόρου της ροκ σκηνής του Ηρακλείου",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/panagiotes-phrankioudakes.jpg",
-      "text": "Κρήτη: Θλίψη για τον θάνατο του Παναγιώτη Φραγκιουδάκη – Η συνέντευξή στο Newshub.gr ενός πρωτοπόρου της ροκ σκηνής του Ηρακλείου",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-07T20:40:34.320Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/kriti-thlipsi-gia-ton-thanato-toy-panagioti-fragkioydaki-i-synenteyxi-sto-newshub-gr-enos-protoporoy-tis-rok-skinis-toy-irakleioy"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261207204034-news-kriti-thlipsi-gia-ton-thanato-toy-panagioti-fragkioydaki-i-synenteyxi-sto-newshub-gr-enos-protoporoy-tis-rok-skinis-toy-irakleioy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/kriti-thlipsi-gia-ton-thanato-toy-panagioti-fragkioydaki-i-synenteyxi-sto-newshub-gr-enos-protoporoy-tis-rok-skinis-toy-irakleioy",
+      "title": "Κρήτη: Θλίψη για τον θάνατο του Παναγιώτη Φραγκιουδάκη – Η συνέντευξή στο Newshub.gr ενός πρωτοπόρου της ροκ σκηνής του Ηρακλείου",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/panagiotes-phrankioudakes.jpg",
+      "text": "Κρήτη: Θλίψη για τον θάνατο του Παναγιώτη Φραγκιουδάκη – Η συνέντευξή στο Newshub.gr ενός πρωτοπόρου της ροκ σκηνής του Ηρακλείου",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-07T20:40:34.320Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/kriti-thlipsi-gia-ton-thanato-toy-panagioti-fragkioydaki-i-synenteyxi-sto-newshub-gr-enos-protoporoy-tis-rok-skinis-toy-irakleioy",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292299462156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292299462156174",
+          "at": "2026-12-07T20:40:49.941Z"
+        }
+      }
     },
     {
       "id": "20261207203801-news-karagkoynis-stochos-o-mesos-misthos-ton-1-800-eyro-ayxisi-2-9-stis-syntaxeis-to-2027",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122291106542156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291106542156174",
           "at": "2026-11-28T09:30:32.686Z"
-        }
-      }
-    },
-    {
-      "id": "20261128083529-news-elstat-meiosi-2-8-sti-dimioyrgia-neon-epicheiriseon-to-g-trimino-ayxisi-0-7-stis-ptocheyseis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/elstat-meiosi-2-8-sti-dimioyrgia-neon-epicheiriseon-to-g-trimino-ayxisi-0-7-stis-ptocheyseis",
-      "title": "ΕΛΣΤΑΤ: Μείωση 2,8% στη δημιουργία νέων επιχειρήσεων το γ’ τρίμηνο-Αύξηση 0,7% στις πτωχεύσεις",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/elstat-ape.jpg",
-      "text": "ΕΛΣΤΑΤ: Μείωση 2,8% στη δημιουργία νέων επιχειρήσεων το γ’ τρίμηνο-Αύξηση 0,7% στις πτωχεύσεις",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-28T08:35:29.834Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/elstat-meiosi-2-8-sti-dimioyrgia-neon-epicheiriseon-to-g-trimino-ayxisi-0-7-stis-ptocheyseis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291101382156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291101382156174",
-          "at": "2026-11-28T08:35:44.705Z"
         }
       }
     }
