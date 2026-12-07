@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261207204312-news-ydrogonanthrakes-o-odikos-chartis-ton-seismikon-ereynon-mechri-to-pascha-oi-ereynes-stin-kriti",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/ydrogonanthrakes-o-odikos-chartis-ton-seismikon-ereynon-mechri-to-pascha-oi-ereynes-stin-kriti",
+      "title": "Υδρογονάνθρακες-Ο οδικός χάρτης των σεισμικών ερευνών: Μέχρι το Πάσχα οι έρευνες στην Κρήτη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/ydrogonanthrakes-mak.jpg",
+      "text": "Υδρογονάνθρακες-Ο οδικός χάρτης των σεισμικών ερευνών: Μέχρι το Πάσχα οι έρευνες στην Κρήτη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-07T20:43:12.103Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/ydrogonanthrakes-o-odikos-chartis-ton-seismikon-ereynon-mechri-to-pascha-oi-ereynes-stin-kriti"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
