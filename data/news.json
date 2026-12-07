@@ -1,5 +1,17 @@
 [
   {
+    "id": "dikastes-elegktikoy-synedrioy-anexartitoi-apo-tychon-poinikes-diadikasies-oi-elegchoi-toy-synedrioy",
+    "title": "Δικαστές Ελεγκτικού Συνεδρίου: Ανεξάρτητοι από τυχόν ποινικές διαδικασίες οι έλεγχοι του Συνεδρίου",
+    "url": "https://www.newshub.gr/el/ellada/dikastes-elegktikoy-synedrioy-anexartitoi-apo-tychon-poinikes-diadikasies-oi-elegchoi-toy-synedrioy",
+    "date": "2026-12-07T08:10:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/phphphoobbb.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/7-12/phphphoobbb.jpg",
+    "summary": "Σε νέες διευκρινίσεις για την υπόθεση που αφορά στα \"σπιτάκια ανακύκλωσης\" προχωρά η Ένωση Δικαστικών Λειτουργών του Ελεγκτικού Συνεδρίου με α...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "oi-trieties-enischyoyn-to-eisodima-200-000-misthoton-apo-tin-1i-ianoyarioy",
     "title": "Οι τριετίες ενισχύουν το εισόδημα 200.000 μισθωτών από την 1η Ιανουαρίου",
     "url": "https://www.newshub.gr/el/oikonomia/oi-trieties-enischyoyn-to-eisodima-200-000-misthoton-apo-tin-1i-ianoyarioy",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/7-12/ergazl.jpg",
     "summary": "Περισσότεροι από 200.000 εργαζόμενοι εκτιμάται ότι θα ενισχύσουν το εισόδημά τους από τις αρχές του 2027 λόγω της ενεργοποίησης των τριετιών.\r\n\r\nΣύμφωνα με τ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "to-pasok-kleinei-tin-porta-se-synergasia-me-ti-nd-diaforetiki-i-stasi-toy-pros-tin-elas-oi-polites-tha-apofasisoyn",
@@ -7220,18 +7232,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/floridis.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/2-12/floridis.jpg",
     "summary": "Σημερα θα πραγματοποιηθεί η τελετή υπογραφής της προγραμματικής σύμβασης, για τις εργασίες αποκατάστασης του Δικαστικού Μεγάρου Ηρακλείου παρουσία του Υ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "egkainiazetai-simera-i-monada-tritovathmias-epexergasias-lymaton-tis-deyai",
-    "title": "Εγκαινιάζεται σήμερα η Μονάδα Τριτοβάθμιας Επεξεργασίας Λυμάτων της ΔΕΥΑΗ",
-    "url": "https://www.newshub.gr/el/kriti/egkainiazetai-simera-i-monada-tritovathmias-epexergasias-lymaton-tis-deyai",
-    "date": "2026-12-02T07:10:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/tritobathmia_5.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/2-12/tritobathmia_5.jpg",
-    "summary": "Μια νέα εποχή για τη χρήση των υδάτινων πόρων και την αγροτική παραγωγή που τοποθετεί τον Δήμο Ηρακλείου στην πανευρωπαϊκή πρωτοπορία της περιβαλλοντικής δια...",
     "author": null,
     "featured": false
   },
