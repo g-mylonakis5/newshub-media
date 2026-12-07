@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261207211559-news-schedio-apagogis-toy-empape-itan-anamesa-stoys-stochoys-enos-feromenoy-egklimatikoy-diktyoy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/athlitika/schedio-apagogis-toy-empape-itan-anamesa-stoys-stochoys-enos-feromenoy-egklimatikoy-diktyoy",
-      "title": "Σχέδιο απαγωγής του Εμπαπέ: Ήταν ανάμεσα στους στόχους ενός φερόμενου εγκληματικού δικτύου",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/empape-intime.jpg",
-      "text": "Σχέδιο απαγωγής του Εμπαπέ: Ήταν ανάμεσα στους στόχους ενός φερόμενου εγκληματικού δικτύου",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-07T21:15:59.698Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/athlitika/schedio-apagogis-toy-empape-itan-anamesa-stoys-stochoys-enos-feromenoy-egklimatikoy-diktyoy"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261207211559-news-schedio-apagogis-toy-empape-itan-anamesa-stoys-stochoys-enos-feromenoy-egklimatikoy-diktyoy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/athlitika/schedio-apagogis-toy-empape-itan-anamesa-stoys-stochoys-enos-feromenoy-egklimatikoy-diktyoy",
+      "title": "Σχέδιο απαγωγής του Εμπαπέ: Ήταν ανάμεσα στους στόχους ενός φερόμενου εγκληματικού δικτύου",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/empape-intime.jpg",
+      "text": "Σχέδιο απαγωγής του Εμπαπέ: Ήταν ανάμεσα στους στόχους ενός φερόμενου εγκληματικού δικτύου",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-07T21:15:59.698Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/athlitika/schedio-apagogis-toy-empape-itan-anamesa-stoys-stochoys-enos-feromenoy-egklimatikoy-diktyoy",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292302888156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292302888156174",
+          "at": "2026-12-07T21:16:15.592Z"
+        }
+      }
     },
     {
       "id": "20261207211508-news-social-media-poso-apotelesmatikoi-einai-oi-aystiroi-periorismoi-eos-kai-i-apagoreysi-prosvasis-gia-paidia-kato-ton-15-eton",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122291119808156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291119808156174",
           "at": "2026-11-28T12:19:55.973Z"
-        }
-      }
-    },
-    {
-      "id": "20261128121856-news-ft-oi-amerikanikes-enoples-dynameis-apothisan-drones-se-vasi-tis-raf-stin-vretania",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/ft-oi-amerikanikes-enoples-dynameis-apothisan-drones-se-vasi-tis-raf-stin-vretania",
-      "title": "Ft: Οι αμερικανικές ένοπλες δυνάμεις απώθησαν Drones σε βάση της Raf στην Βρετανία",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/raf-new-1.jpg",
-      "text": "Ft: Οι αμερικανικές ένοπλες δυνάμεις απώθησαν Drones σε βάση της Raf στην Βρετανία",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-28T12:18:56.630Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kosmos/ft-oi-amerikanikes-enoples-dynameis-apothisan-drones-se-vasi-tis-raf-stin-vretania",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291119700156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291119700156174",
-          "at": "2026-11-28T12:19:15.475Z"
         }
       }
     }
