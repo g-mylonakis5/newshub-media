@@ -2111,12 +2111,33 @@ function articleAdAt(body){
   return -1;
 }
 
+// Σύνδεσμος μέσα σε παράγραφο. Το διαχειριστικό δεν δέχεται HTML — θα
+// ήταν τρόπος να μπει ξένος κώδικας στη σελίδα. Δέχεται ΜΟΝΟ τη μορφή
+// [κείμενο](διεύθυνση), που τη γράφει μόνο του το κουμπί «Σύνδεσμος»
+// και η επικόλληση. Το κείμενο φεύγει πρώτα από το esc(), άρα ό,τι άλλο
+// γράψει ο δημοσιογράφος μένει σκέτο κείμενο, όπως πάντα.
+const LINK_RE = /\[([^\]\n]+)\]\((https?:\/\/[^\s)]+|\/[^\s)]*)\)/g;
+
+function stripLinks(text){
+  return String(text || '').replace(LINK_RE, '$1');
+}
+
+function richText(text){
+  return esc(text).replace(LINK_RE, (whole, label, url) => {
+    // Το esc() έχει ήδη περάσει, άρα το url εδώ είναι ασφαλές για href.
+    // Εξωτερικό = άλλο σπίτι· ανοίγει σε νέα καρτέλα ώστε να μη χαθεί
+    // ο αναγνώστης από τη σελίδα που διάβαζε.
+    const exo = /^https?:\/\//.test(url) && !url.startsWith(`${SITE_URL}/`);
+    return `<a href="${url}"${exo ? ' target="_blank" rel="noopener"' : ''}>${label}</a>`;
+  });
+}
+
 function articleBodyHtml(body){
   const adAt = articleAdAt(body);
 
   const parts = body.map((p) => {
     if (p.type === 'h') return `        <h2 class="art-sub">${esc(p.text)}</h2>`;
-    if (p.type === 'p') return `        <p>${esc(p.text)}</p>`;
+    if (p.type === 'p') return `        <p>${richText(p.text)}</p>`;
 
     if (p.type === 'image' && p.src) {
       return `        <figure class="art-inline">
@@ -2362,7 +2383,8 @@ function ownSummary(a){
   const first = (a.body || []).find((p) => p && p.type !== 'image' && p.text);
   if (!first) return '';
 
-  const text = String(first.text).replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
+  // Η περίληψη είναι κείμενο, όχι σελίδα: ο σύνδεσμος μένει μόνο ως λέξεις.
+  const text = stripLinks(first.text).replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
   if (text.length <= SUMMARY_CHARS) return text;
 
   // Cut at a space, not mid-word.

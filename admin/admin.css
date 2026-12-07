@@ -189,6 +189,19 @@ body{
 
 .btn--ghost{ background: transparent; }
 
+.btn--mini{ padding: 0.28rem 0.7rem; font-size: 0.8rem; }
+
+/* Η γραμμή εργαλείων κάτω από την παράγραφο. */
+.blocktools{
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.8rem;
+  margin-top: 0.5rem;
+}
+
+.blocktools .hint{ flex: 1 1 14rem; }
+
 /* ---- what applies now ---- */
 
 .now{

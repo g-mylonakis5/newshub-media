@@ -6537,6 +6537,22 @@ body:has(.bar:not([hidden])) #page{ padding-bottom: 5.5rem; }
   margin: 0 0 1.3rem;
 }
 
+/* Σύνδεσμος μέσα στο κείμενο. Όχι άλλο χρώμα γράμματος — μέσα σε
+   παράγραφο θα έσπαγε τη ροή της ανάγνωσης. Μόνο η υπογράμμιση
+   χρωματίζεται, και στο πέρασμα ανάβει ολόκληρη η λέξη. */
+.art-body a{
+  color: var(--text);
+  text-decoration: underline;
+  text-decoration-color: var(--hover);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
+  transition: color var(--ease-time) var(--ease);
+}
+
+.art-body a:hover{
+  color: var(--hover);
+}
+
 .art-sub{
   font-family: var(--serif);
   font-weight: 600;

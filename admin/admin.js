@@ -4952,12 +4952,89 @@ function drawSlug(){
   $('[data-art-slug]').textContent = slug ? '/arthro/' + slug + '.html' : '—';
 }
 
+// ---- σύνδεσμοι μέσα στην παράγραφο ----
+// Η παράγραφος μένει σκέτο κείμενο — το διαχειριστικό ΔΕΝ δέχεται HTML.
+// Ο σύνδεσμος γράφεται ως [κείμενο](διεύθυνση), τη μορφή που ξέρει και
+// το build.js. Δεν τη γράφει ο δημοσιογράφος στο χέρι: τη βάζει το
+// κουμπί «Σύνδεσμος» ή η επικόλληση.
+var LINK_RE = /\[([^\]\n]+)\]\((https?:\/\/[^\s)]+|\/[^\s)]*)\)/g;
+
+function linkHtml(text){
+  return esc(text).replace(LINK_RE, function (whole, label, url) {
+    return '<a href="' + url + '" target="_blank" rel="noopener">' + label + '</a>';
+  });
+}
+
+// Ό,τι κόπηκε από ιστοσελίδα ή από το Word έρχεται στο πρόχειρο και ως
+// HTML. Ο textarea κρατά μόνο τους χαρακτήρες — γι' αυτό «δεν μεταφέρεται»
+// ο σύνδεσμος. Εδώ τον διαβάζουμε πριν χαθεί.
+function pasteToText(html){
+  var doc = new DOMParser().parseFromString(html, 'text/html');
+
+  Array.prototype.forEach.call(doc.querySelectorAll('a[href]'), function (a) {
+    var url = a.getAttribute('href') || '';
+    var label = (a.textContent || '').replace(/\s+/g, ' ').trim();
+    // Μόνο ολόκληρες διευθύνσεις: ένα «/kosmos» από ξένο site δεν
+    // οδηγεί πουθενά όταν μπει στη δική μας σελίδα.
+    var ok = /^https?:\/\//.test(url) && label && url.indexOf(')') === -1;
+    a.parentNode.replaceChild(
+      doc.createTextNode(ok ? '[' + label + '](' + url + ')' : label),
+      a,
+    );
+  });
+
+  return (doc.body.textContent || '')
+    .replace(/[ \t ]+/g, ' ')
+    .replace(/\n{2,}/g, '\n')
+    .trim();
+}
+
+// Βάζει κείμενο εκεί που είναι ο κέρσορας, χωρίς να σβήσει τα υπόλοιπα.
+function putAtCursor(ta, text){
+  var a = ta.selectionStart;
+  var b = ta.selectionEnd;
+  ta.value = ta.value.slice(0, a) + text + ta.value.slice(b);
+  ta.selectionStart = ta.selectionEnd = a + text.length;
+}
+
+function blockLink(box){
+  var ta = box.querySelector('textarea[data-bx="text"]');
+  if (!ta) return;
+
+  var b = art.open.body[Number(box.dataset.bi)];
+  if (!b) return;
+
+  var diale = ta.value.slice(ta.selectionStart, ta.selectionEnd).trim();
+  var keimeno = diale || (window.prompt('Ποιες λέξεις θα γίνουν σύνδεσμος;') || '').trim();
+  if (!keimeno) return;
+
+  var url = (window.prompt('Η διεύθυνση:', 'https://') || '').trim();
+  if (!url || url === 'https://') return;
+
+  if (!/^https?:\/\//.test(url) && url.charAt(0) !== '/') {
+    // Χωρίς https:// μπροστά ο φυλλομετρητής το διαβάζει ως αρχείο δίπλα
+    // στη σελίδα μας. Το συμπληρώνουμε αντί να πούμε «λάθος».
+    url = 'https://' + url;
+  }
+  if (/[\s)]/.test(url)) {
+    artSay('Η διεύθυνση έχει κενό ή παρένθεση — δεν μπορεί να γίνει σύνδεσμος.', 'bad');
+    return;
+  }
+
+  ta.focus();
+  if (!diale) { ta.selectionStart = ta.selectionEnd = ta.value.length; }
+  putAtCursor(ta, '[' + keimeno + '](' + url + ')');
+
+  b.text = ta.value;
+  artDirty(true);
+}
+
 function previewHtml(a){
   var esc2 = esc;
 
   var blocks = (a.body || []).map(function (p) {
     if (p.type === 'h') return '<h2 class="art-sub">' + esc2(p.text || '') + '</h2>';
-    if (p.type === 'p') return '<p>' + esc2(p.text || '') + '</p>';
+    if (p.type === 'p') return '<p>' + linkHtml(p.text || '') + '</p>';
 
     if (p.type === 'image' && p.src) {
       return '<figure class="art-inline"><img src="' + esc2(p.src) + '" alt="' + esc2(p.alt || '') + '">'
@@ -5069,6 +5146,15 @@ function drawBlocks(){
       inner = '<textarea data-bx="text" rows="' + (kind === 'h' ? 1 : 3) + '" placeholder="'
         + (kind === 'h' ? 'Ο υπότιτλος' : 'Γράψε την παράγραφο…') + '">'
         + esc(b.text || '') + '</textarea>';
+
+      // Σύνδεσμος μόνο στην παράγραφο. Στον υπότιτλο δεν στέκει — και
+      // στο site ο υπότιτλος δεν είναι σύνδεσμος πουθενά.
+      if (kind === 'p') {
+        inner += '<div class="blocktools">'
+          + '<button type="button" class="btn btn--ghost btn--mini" data-blink>Σύνδεσμος</button>'
+          + '<span class="hint">Διάλεξε λέξεις και πάτησέ το. Η επικόλληση από ιστοσελίδα'
+          + ' κρατάει μόνη της τους συνδέσμους.</span></div>';
+      }
     } else if (kind === 'image') {
       inner = '<div class="pickline">'
         + '<input type="text" data-bx="src" value="' + esc(b.src || '') + '" placeholder="/uploads/…">'
@@ -5670,6 +5756,28 @@ function wireArticles(){
     artDirty(true);
   });
 
+  // Επικόλληση με συνδέσμους. Χωρίς αυτό ο textarea κρατά μόνο τους
+  // χαρακτήρες και ο σύνδεσμος χάνεται — το παράπονο του αφεντικού.
+  blocks.addEventListener('paste', function (e) {
+    var ta = e.target;
+    var box = ta.closest && ta.closest('[data-bi]');
+    if (!box || ta.dataset.bx !== 'text') return;
+
+    var b = art.open.body[Number(box.dataset.bi)];
+    if (!b || blockKind(b) !== 'p') return;
+
+    var html = e.clipboardData && e.clipboardData.getData('text/html');
+    if (!html || html.indexOf('<a') === -1) return;
+
+    var keimeno = pasteToText(html);
+    if (!keimeno) return;
+
+    e.preventDefault();
+    putAtCursor(ta, keimeno);
+    b.text = ta.value;
+    artDirty(true);
+  });
+
   blocks.addEventListener('click', function (e) {
     var box = e.target.closest('[data-bi]');
     if (!box) return;
@@ -5685,6 +5793,8 @@ function wireArticles(){
       artDirty(true);
       return;
     }
+
+    if (e.target.closest('[data-blink]')) { blockLink(box); return; }
 
     if (e.target.closest('[data-bdel]')) {
       body.splice(i, 1);
