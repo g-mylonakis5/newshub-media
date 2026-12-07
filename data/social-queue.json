@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261207214418-news-irakleio-to-eortastiko-orario-ton-katastimaton-poies-kyriakes-tha-einai-anoichta-1",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/irakleio-to-eortastiko-orario-ton-katastimaton-poies-kyriakes-tha-einai-anoichta-1",
-      "title": "Ηράκλειο: Το εορταστικό ωράριο των καταστημάτων - Ποιες Κυριακές θα είναι ανοιχτά",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/christougenna-erakleio.jpg",
-      "text": "Ηράκλειο: Το εορταστικό ωράριο των καταστημάτων - Ποιες Κυριακές θα είναι ανοιχτά",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-07T21:44:18.897Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/irakleio-to-eortastiko-orario-ton-katastimaton-poies-kyriakes-tha-einai-anoichta-1"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261207214418-news-irakleio-to-eortastiko-orario-ton-katastimaton-poies-kyriakes-tha-einai-anoichta-1",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/irakleio-to-eortastiko-orario-ton-katastimaton-poies-kyriakes-tha-einai-anoichta-1",
+      "title": "Ηράκλειο: Το εορταστικό ωράριο των καταστημάτων - Ποιες Κυριακές θα είναι ανοιχτά",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/christougenna-erakleio.jpg",
+      "text": "Ηράκλειο: Το εορταστικό ωράριο των καταστημάτων - Ποιες Κυριακές θα είναι ανοιχτά",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-07T21:44:18.897Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/irakleio-to-eortastiko-orario-ton-katastimaton-poies-kyriakes-tha-einai-anoichta-1",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292305336156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292305336156174",
+          "at": "2026-12-07T21:44:39.204Z"
+        }
+      }
     },
     {
       "id": "20261207211817-news-i-perifereia-kritis-ston-eyropaiko-dialogo-gia-to-mellon-ton-ydatinon-poron-tis-mesogeioy",
@@ -4578,29 +4585,6 @@
           "id": "202690759587075_122291134880156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291134880156174",
           "at": "2026-11-28T15:09:11.348Z"
-        }
-      }
-    },
-    {
-      "id": "20261128125531-news-zochran-mamntani-traymatistike-sovara-eno-epaize-podosfairo-cheiroyrgithike-sto-podi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/zochran-mamntani-traymatistike-sovara-eno-epaize-podosfairo-cheiroyrgithike-sto-podi",
-      "title": "Ζοχράν Μαμντάνι: Τραυματίστηκε σοβαρά ενώ έπαιζε ποδόσφαιρο - Χειρουργήθηκε στο πόδι",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/97ea1b6c-ap26328056187829.jpg",
-      "text": "Ζοχράν Μαμντάνι: Τραυματίστηκε σοβαρά ενώ έπαιζε ποδόσφαιρο - Χειρουργήθηκε στο πόδι",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-28T12:55:31.442Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/zochran-mamntani-traymatistike-sovara-eno-epaize-podosfairo-cheiroyrgithike-sto-podi",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291123180156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291123180156174",
-          "at": "2026-11-28T12:55:46.529Z"
         }
       }
     }
