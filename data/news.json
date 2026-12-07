@@ -1,5 +1,17 @@
 [
   {
+    "id": "aktor-i-poreia-toy-voak-kai-ta-zitimata-poy-anakyptoyn-sta-skaria-protasi-megaloy-ergoy-stin-kriti-poy-den-apokalyptei",
+    "title": "Aktor: Η πορεία του ΒΟΑΚ και τα ζητήματα που ανακύπτουν-Στα σκαριά πρόταση μεγάλου έργου στην Κρήτη που δεν αποκαλύπτει",
+    "url": "https://www.newshub.gr/el/oikonomia/aktor-i-poreia-toy-voak-kai-ta-zitimata-poy-anakyptoyn-sta-skaria-protasi-megaloy-ergoy-stin-kriti-poy-den-apokalyptei",
+    "date": "2026-12-07T07:20:00.000Z",
+    "category": "Οικονομία",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/boak-3-1024x720.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/7-12/boak-3-1024x720.jpg",
+    "summary": "Από τον ΒΟΑΚ έως τις φοιτητικές εστίες σε Ρέθυμνο και Ηράκλειο και από το φράγμα Μπραμιανών στην Ιεράπετρα έως την Σούδα Χανίων, η Κρήτη έχει μετατραπεί σε έ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "ydrogonanthrakes-o-odikos-chartis-ton-seismikon-ereynon-mechri-to-pascha-oi-ereynes-stin-kriti",
     "title": "Υδρογονάνθρακες-Ο οδικός χάρτης των σεισμικών ερευνών: Μέχρι το Πάσχα οι έρευνες στην Κρήτη",
     "url": "https://www.newshub.gr/el/oikonomia/ydrogonanthrakes-o-odikos-chartis-ton-seismikon-ereynon-mechri-to-pascha-oi-ereynes-stin-kriti",
@@ -181,7 +193,7 @@
       "url": "https://www.newshub.gr/el/andreas-kritsotakis",
       "photo": "https://static.newshub.gr/files/2020/arthrografoi/kritsotakis.jpg"
     },
-    "featured": true
+    "featured": false
   },
   {
     "id": "toyrismos-synedria-ektheseis-kai-gamoi-sto-schedio-gia-anaptyxi-olo-ton-chrono-ti-anaferei-i-ypoyrgos-olga-kefalogianni",
@@ -7220,18 +7232,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/chionia-3.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/2-12/chionia-3.jpg",
     "summary": "Με παρατεταμένο τσουχτερό κρύο, αρνητικές θερμοκρασίες και νέα χιόνια, θα συνεχίσει την επέλαση της η κακοκαιρία «Άργος» και σήμερα (02.12.2026) ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "oi-thyellodeis-anemoi-kratoyn-demena-ta-ploia-poia-ploia-anachoroyn-stis-12",
-    "title": "Οι θυελλώδεις άνεμοι κρατούν «δεμένα» τα πλοία-Ποια πλοία αναχωρούν στις 12",
-    "url": "https://www.newshub.gr/el/ellada/oi-thyellodeis-anemoi-kratoyn-demena-ta-ploia-poia-ploia-anachoroyn-stis-12",
-    "date": "2026-12-02T06:05:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/demena-ploia-ezgif.com-webp-to-jpg-converter-1-1.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/2-12/demena-ploia-ezgif.com-webp-to-jpg-converter-1-1.jpg",
-    "summary": "«Δεμένα» εξακολουθούν να κρατούν τα πλοία και την Τετάρτη (2/12) οι ισχυροί άνεμοι που πνέουν στο Αιγαίο.\r\n\r\nΣύμφωνα με τη νεότερη ενημέρωση, έξι...",
     "author": null,
     "featured": false
   },
