@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261208210416-video-Sn4cgzdAQ5M",
-      "kind": "video",
-      "ref": "Sn4cgzdAQ5M",
-      "title": "Γιώργος Αϋφαντής: Η Ευρώπη οδηγείται σε υπαρξιακή κρίση – Δεν αποκλείεται ακόμη και η διάσπασή της!",
-      "image": "https://i.ytimg.com/vi/Sn4cgzdAQ5M/maxresdefault.jpg",
-      "text": "Γιώργος Αϋφαντής: Η Ευρώπη οδηγείται σε υπαρξιακή κρίση – Δεν αποκλείεται ακόμη και η διάσπασή της!",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-08T21:04:16.182Z",
-      "by": "ioannisram@hotmail.com"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -30,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261208210416-video-Sn4cgzdAQ5M",
+      "kind": "video",
+      "ref": "Sn4cgzdAQ5M",
+      "title": "Γιώργος Αϋφαντής: Η Ευρώπη οδηγείται σε υπαρξιακή κρίση – Δεν αποκλείεται ακόμη και η διάσπασή της!",
+      "image": "https://i.ytimg.com/vi/Sn4cgzdAQ5M/maxresdefault.jpg",
+      "text": "Γιώργος Αϋφαντής: Η Ευρώπη οδηγείται σε υπαρξιακή κρίση – Δεν αποκλείεται ακόμη και η διάσπασή της!",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-08T21:04:16.182Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://newshubmedia.gr/video/Sn4cgzdAQ5M-giorgos-ayfantis-i-evropi-odigeitai-se-yparxiaki-krisi",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292434432156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292434432156174",
+          "at": "2026-12-08T21:04:33.630Z"
+        }
+      }
     },
     {
       "id": "20261208191837-news-kanadas-synechizomeni-ayxisi-ton-kroysmaton-topikis-metadosis-tis-mpox-sto-toronto-ekklisi-ton-archon-gia-emvoliasmo",
@@ -4578,29 +4586,6 @@
           "id": "202690759587075_122291227904156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291227904156174",
           "at": "2026-11-29T07:51:07.954Z"
-        }
-      }
-    },
-    {
-      "id": "20261129075032-news-india-i-anaptyxi-diatirei-ti-dynamiki-tis-anisychia-gia-tis-times",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/india-i-anaptyxi-diatirei-ti-dynamiki-tis-anisychia-gia-tis-times",
-      "title": "Ινδία: Η ανάπτυξη διατηρεί τη δυναμική της, ανησυχία για τις τιμές",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/india_shutterstock-1-768x480.jpg",
-      "text": "Ινδία: Η ανάπτυξη διατηρεί τη δυναμική της, ανησυχία για τις τιμές",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-29T07:50:32.481Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/india-i-anaptyxi-diatirei-ti-dynamiki-tis-anisychia-gia-tis-times",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291227946156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291227946156174",
-          "at": "2026-11-29T07:51:10.862Z"
         }
       }
     }
