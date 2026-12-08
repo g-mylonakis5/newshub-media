@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261208100456-news-tramp-apeilei-na-aposyrei-ta-amerikanika-strateymata-apo-eyropi-asia-kai-afriki-an-oi-dimokratikoi-prokalesoyn-shutdown",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/tramp-apeilei-na-aposyrei-ta-amerikanika-strateymata-apo-eyropi-asia-kai-afriki-an-oi-dimokratikoi-prokalesoyn-shutdown",
+      "title": "Τραμπ: Απειλεί να αποσύρει τα αμερικανικά στρατεύματα από Ευρώπη, Ασία και Αφρική αν οι Δημοκρατικοί προκαλέσουν Shutdown",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/trump-1t.jpg",
+      "text": "Τραμπ: Απειλεί να αποσύρει τα αμερικανικά στρατεύματα από Ευρώπη, Ασία και Αφρική αν οι Δημοκρατικοί προκαλέσουν Shutdown",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-08T10:04:56.780Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/tramp-apeilei-na-aposyrei-ta-amerikanika-strateymata-apo-eyropi-asia-kai-afriki-an-oi-dimokratikoi-prokalesoyn-shutdown"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
