@@ -1,5 +1,17 @@
 [
   {
+    "id": "i-germania-sti-michani-toy-chronoy-oi-pente-kryfes-psifoi-poy-evgalan-afd-sti-saxonia-to-fantasma-toy-nazismoy-kai-i-politiki-aytoktonia-toy-merts",
+    "title": "Η Γερμανία στη μηχανή του χρόνου: Οι πέντε κρυφές ψήφοι που έβγαλαν Afd στη Σαξωνία, το φάντασμα του ναζισμού και η πολιτική αυτοκτονία του Μερτς",
+    "url": "https://www.newshub.gr/el/geopolitiki/i-germania-sti-michani-toy-chronoy-oi-pente-kryfes-psifoi-poy-evgalan-afd-sti-saxonia-to-fantasma-toy-nazismoy-kai-i-politiki-aytoktonia-toy-merts",
+    "date": "2026-12-08T15:26:00.000Z",
+    "category": "Γεωπολιτική",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/8-11/siegmundurlich89-xrm.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/8-11/siegmundurlich89-xrm.jpg",
+    "summary": "Χρειάστηκαν 81 χρόνια από το τέλος του Β΄ Παγκοσμίου Πολέμου, 36 χρόνια από την επανένωση της Γερμανίας και μόλις 13 χρόνια από την ίδρυση της Εναλλακτικής γ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "ypothesi-marfin-nea-katathesi-yper-tis-46chronis-aytoptis-martyras-vevaiose-oti-vriskotan-mazi-tis-leei-o-synigoros-tis",
     "title": "Υπόθεση Marfin: Νέα κατάθεση υπέρ της 46χρονης - «Αυτόπτης μάρτυρας βεβαίωσε ότι βρισκόταν μαζί της» λέει ο συνήγορός της",
     "url": "https://www.newshub.gr/el/ellada/ypothesi-marfin-nea-katathesi-yper-tis-46chronis-aytoptis-martyras-vevaiose-oti-vriskotan-mazi-tis-leei-o-synigoros-tis",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/8-11/46xroni-marfin.jpg",
     "summary": "Νέα μαρτυρία υπέρ της 46χρονης κατηγορούμενης για την υπόθεση της Marfin επικαλείται ο συνήγορός της Κώστας Παπαδάκης.\r\n\r\nΣυγκεκριμένα, σε δήλωσή του αναφέρε...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "dypa-kleidosan-oi-imerominies-gia-doro-christoygennon-kai-epidomata-pote-tha-ginoyn-oi-pliromes",
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/hacker2-mkt.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/3-12/hacker2-mkt.jpg",
     "summary": "Οκτώ από τις μεγαλύτερες εταιρείες τεχνολογίας στον κόσμο, ανάμεσά τους η Apple, η Google, η Microsoft και η OpenAI, υπέγραψαν το βράδυ της Τετάρτης μια ασυν...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "ayrio-paradidetai-stin-kykloforia-i-parakampsi-chanion-toy-voak-h-anartisi-toy-christoy-dima",
-    "title": "Αύριο παραδίδεται στην κυκλοφορία η παράκαμψη Χανίων του ΒΟΑΚ – H ανάρτηση του Χρίστου Δήμα",
-    "url": "https://www.newshub.gr/el/kriti/ayrio-paradidetai-stin-kykloforia-i-parakampsi-chanion-toy-voak-h-anartisi-toy-christoy-dima",
-    "date": "2026-12-03T14:43:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/dhmas-boak.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/3-12/dhmas-boak.jpg",
-    "summary": "Παραδίδεται αύριο στην κυκλοφορία η παράκαμψη Χανίων του Βόρειου Οδικού Άξονα Κρήτης όπως ανακοίνωσε με ανάρτησή του στα μέσα κοινωνικής δικτύωσης ο υπουργός...",
     "author": null,
     "featured": false
   },
