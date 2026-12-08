@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261208054700-news-voylgaria-chiliades-noikokyria-sto-kryo-sti-sofia-vlaves-kai-chamili-piesi-sto-systima-tilethermansis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/voylgaria-chiliades-noikokyria-sto-kryo-sti-sofia-vlaves-kai-chamili-piesi-sto-systima-tilethermansis",
-      "title": "Βουλγαρία: Χιλιάδες νοικοκυριά στο κρύο στη Σόφια – Βλάβες και χαμηλή πίεση στο σύστημα τηλεθέρμανσης",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/chionia.jpg",
-      "text": "Βουλγαρία: Χιλιάδες νοικοκυριά στο κρύο στη Σόφια – Βλάβες και χαμηλή πίεση στο σύστημα τηλεθέρμανσης",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-08T05:47:00.142Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kosmos/voylgaria-chiliades-noikokyria-sto-kryo-sti-sofia-vlaves-kai-chamili-piesi-sto-systima-tilethermansis"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261208054700-news-voylgaria-chiliades-noikokyria-sto-kryo-sti-sofia-vlaves-kai-chamili-piesi-sto-systima-tilethermansis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/voylgaria-chiliades-noikokyria-sto-kryo-sti-sofia-vlaves-kai-chamili-piesi-sto-systima-tilethermansis",
+      "title": "Βουλγαρία: Χιλιάδες νοικοκυριά στο κρύο στη Σόφια – Βλάβες και χαμηλή πίεση στο σύστημα τηλεθέρμανσης",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/chionia.jpg",
+      "text": "Βουλγαρία: Χιλιάδες νοικοκυριά στο κρύο στη Σόφια – Βλάβες και χαμηλή πίεση στο σύστημα τηλεθέρμανσης",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-08T05:47:00.142Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kosmos/voylgaria-chiliades-noikokyria-sto-kryo-sti-sofia-vlaves-kai-chamili-piesi-sto-systima-tilethermansis",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292346400156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292346400156174",
+          "at": "2026-12-08T05:47:15.226Z"
+        }
+      }
     },
     {
       "id": "20261208054601-news-giortes-gia-oloys-ti-proionta-tha-perilamvanei-i-lista-nees-dieykriniseis-gia-tis-meioseis-stis-times",
@@ -4578,29 +4585,6 @@
           "id": "202690759587075_122291140112156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291140112156174",
           "at": "2026-11-28T16:19:20.006Z"
-        }
-      }
-    },
-    {
-      "id": "20261128161513-news-ekrixi-metanasteytikon-roon-stin-kriti-synechizontai-me-ameioti-entasi-oi-afixeis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/ekrixi-metanasteytikon-roon-stin-kriti-synechizontai-me-ameioti-entasi-oi-afixeis",
-      "title": "«Έκρηξη» μεταναστευτικών ροών στην Κρήτη-Συνεχίζονται με αμείωτη ένταση οι αφίξεις",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/metanastes-barka3nngphe4.jpg",
-      "text": "«Έκρηξη» μεταναστευτικών ροών στην Κρήτη-Συνεχίζονται με αμείωτη ένταση οι αφίξεις",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-28T16:15:13.086Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/ekrixi-metanasteytikon-roon-stin-kriti-synechizontai-me-ameioti-entasi-oi-afixeis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291139854156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291139854156174",
-          "at": "2026-11-28T16:15:36.416Z"
         }
       }
     }
