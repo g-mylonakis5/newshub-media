@@ -1,6 +1,21 @@
 {
   "posts": [
     {
+      "id": "20261208224328-video-AEng4VtuZic",
+      "kind": "video",
+      "ref": "AEng4VtuZic",
+      "title": "Κώστας Ρόκας: Η Ελλάδα έπρεπε να πιέζει την ΕΕ για ισόρροπη απορρόφηση προσφύγων και μεταναστών!",
+      "image": "https://i.ytimg.com/vi/AEng4VtuZic/maxresdefault.jpg",
+      "text": "Κώστας Ρόκας: Η Ελλάδα έπρεπε να πιέζει την ΕΕ για ισόρροπη απορρόφηση προσφύγων και μεταναστών!",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-08T22:43:28.192Z",
+      "by": "ioannisram@hotmail.com"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
