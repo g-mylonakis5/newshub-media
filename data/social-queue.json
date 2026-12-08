@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261208100401-news-royte-i-techniti-noimosyni-mporei-na-spasei-tin-kryptografisi-toy-nato-noritera-apo-to-anamenomeno",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/royte-i-techniti-noimosyni-mporei-na-spasei-tin-kryptografisi-toy-nato-noritera-apo-to-anamenomeno",
+      "title": "Ρούτε: Η τεχνητή νοημοσύνη μπορεί να σπάσει την κρυπτογράφηση του ΝΑΤΟ νωρίτερα από το αναμενόμενο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/rutte-1200x800.jpg",
+      "text": "Ρούτε: Η τεχνητή νοημοσύνη μπορεί να σπάσει την κρυπτογράφηση του ΝΑΤΟ νωρίτερα από το αναμενόμενο",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-08T10:04:01.230Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/royte-i-techniti-noimosyni-mporei-na-spasei-tin-kryptografisi-toy-nato-noritera-apo-to-anamenomeno"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
