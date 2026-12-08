@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261208072403-news-eisai-kleftis-andras-chastoykise-ton-gallo-megistana-ton-mme-vensan-mpolore-exo-apo-ti-dikastiki-aithoysa-vinteo",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/eisai-kleftis-andras-chastoykise-ton-gallo-megistana-ton-mme-vensan-mpolore-exo-apo-ti-dikastiki-aithoysa-vinteo",
-      "title": "«Είσαι κλέφτης»: Άνδρας χαστούκισε τον Γάλλο μεγιστάνα των ΜΜΕ Βενσάν Μπολορέ έξω από τη δικαστική αίθουσα (βίντεο)",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/maketa-vincent-bollore.jpg",
-      "text": "«Είσαι κλέφτης»: Άνδρας χαστούκισε τον Γάλλο μεγιστάνα των ΜΜΕ Βενσάν Μπολορέ έξω από τη δικαστική αίθουσα (βίντεο)",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-08T07:24:03.033Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/eisai-kleftis-andras-chastoykise-ton-gallo-megistana-ton-mme-vensan-mpolore-exo-apo-ti-dikastiki-aithoysa-vinteo"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261208072403-news-eisai-kleftis-andras-chastoykise-ton-gallo-megistana-ton-mme-vensan-mpolore-exo-apo-ti-dikastiki-aithoysa-vinteo",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/eisai-kleftis-andras-chastoykise-ton-gallo-megistana-ton-mme-vensan-mpolore-exo-apo-ti-dikastiki-aithoysa-vinteo",
+      "title": "«Είσαι κλέφτης»: Άνδρας χαστούκισε τον Γάλλο μεγιστάνα των ΜΜΕ Βενσάν Μπολορέ έξω από τη δικαστική αίθουσα (βίντεο)",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/maketa-vincent-bollore.jpg",
+      "text": "«Είσαι κλέφτης»: Άνδρας χαστούκισε τον Γάλλο μεγιστάνα των ΜΜΕ Βενσάν Μπολορέ έξω από τη δικαστική αίθουσα (βίντεο)",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-08T07:24:03.033Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/eisai-kleftis-andras-chastoykise-ton-gallo-megistana-ton-mme-vensan-mpolore-exo-apo-ti-dikastiki-aithoysa-vinteo",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292355124156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292355124156174",
+          "at": "2026-12-08T07:24:20.898Z"
+        }
+      }
     },
     {
       "id": "20261208070035-news-chryses-sfaires-2027-proigeitai-i-odysseia-toy-kristofer-nolan-me-9-ypopsifiotites-analytika-i-lista",
@@ -4578,29 +4585,6 @@
           "id": "202690759587075_122291166692156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291166692156174",
           "at": "2026-11-28T20:21:15.265Z"
-        }
-      }
-    },
-    {
-      "id": "20261128202025-news-diavitis-ti-mporei-na-voithisei-sti-meiosi-ton-epipedon-sakcharoy-sto-aima",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ygeia/diavitis-ti-mporei-na-voithisei-sti-meiosi-ton-epipedon-sakcharoy-sto-aima",
-      "title": "Διαβήτης: Τι μπορεί να βοηθήσει στη μείωση των επιπέδων σακχάρου στο αίμα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/perpatema-pexels.jpg",
-      "text": "Διαβήτης: Τι μπορεί να βοηθήσει στη μείωση των επιπέδων σακχάρου στο αίμα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-28T20:20:25.011Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ygeia/diavitis-ti-mporei-na-voithisei-sti-meiosi-ton-epipedon-sakcharoy-sto-aima",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291166644156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291166644156174",
-          "at": "2026-11-28T20:20:39.532Z"
         }
       }
     }
