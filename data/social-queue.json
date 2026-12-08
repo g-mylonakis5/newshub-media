@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261208054401-news-stin-athina-ton-fevroyario-o-antiproedros-ton-ipa-tzei-nti-vans-os-kentrikos-omilitis-se-synedrio",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/politiki/stin-athina-ton-fevroyario-o-antiproedros-ton-ipa-tzei-nti-vans-os-kentrikos-omilitis-se-synedrio",
+      "title": "Στην Αθήνα τον Φεβρουάριο ο αντιπρόεδρος των ΗΠΑ, Τζέι Ντι Βανς ως κεντρικός ομιλητής σε συνέδριο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/tzei-nti-bans.jpg",
+      "text": "Στην Αθήνα τον Φεβρουάριο ο αντιπρόεδρος των ΗΠΑ, Τζέι Ντι Βανς ως κεντρικός ομιλητής σε συνέδριο",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-08T05:44:01.103Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/politiki/stin-athina-ton-fevroyario-o-antiproedros-ton-ipa-tzei-nti-vans-os-kentrikos-omilitis-se-synedrio"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
