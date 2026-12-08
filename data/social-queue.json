@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261208224328-video-AEng4VtuZic",
-      "kind": "video",
-      "ref": "AEng4VtuZic",
-      "title": "Κώστας Ρόκας: Η Ελλάδα έπρεπε να πιέζει την ΕΕ για ισόρροπη απορρόφηση προσφύγων και μεταναστών!",
-      "image": "https://i.ytimg.com/vi/AEng4VtuZic/maxresdefault.jpg",
-      "text": "Κώστας Ρόκας: Η Ελλάδα έπρεπε να πιέζει την ΕΕ για ισόρροπη απορρόφηση προσφύγων και μεταναστών!",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-08T22:43:28.192Z",
-      "by": "ioannisram@hotmail.com"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -30,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261208224328-video-AEng4VtuZic",
+      "kind": "video",
+      "ref": "AEng4VtuZic",
+      "title": "Κώστας Ρόκας: Η Ελλάδα έπρεπε να πιέζει την ΕΕ για ισόρροπη απορρόφηση προσφύγων και μεταναστών!",
+      "image": "https://i.ytimg.com/vi/AEng4VtuZic/maxresdefault.jpg",
+      "text": "Κώστας Ρόκας: Η Ελλάδα έπρεπε να πιέζει την ΕΕ για ισόρροπη απορρόφηση προσφύγων και μεταναστών!",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-08T22:43:28.192Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://newshubmedia.gr/video/AEng4VtuZic-kostas-rokas-i-ellada-eprepe-na-piezei-tin-ee-gia",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292443354156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292443354156174",
+          "at": "2026-12-08T22:43:56.450Z"
+        }
+      }
     },
     {
       "id": "20261208214433-news-maikl-tzorntan-ekane-dorea-20-ekatommyrion-dolarion-gia-ti-stirixi-ton-proin-paikton-toy-nba",
@@ -4578,29 +4586,6 @@
           "id": "202690759587075_122291242412156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291242412156174",
           "at": "2026-11-29T11:05:24.757Z"
-        }
-      }
-    },
-    {
-      "id": "20261129105358-news-symfonia-tis-mekkas-to-pakistan-stelnei-strato-sti-saoydiki-aravia-gia-amyna-enanti-ton-choythi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/symfonia-tis-mekkas-to-pakistan-stelnei-strato-sti-saoydiki-aravia-gia-amyna-enanti-ton-choythi",
-      "title": "Συμφωνία της Μέκκας: Το Πακιστάν στέλνει στρατό στη Σαουδική Αραβία για άμυνα έναντι των Χούθι",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/ap25260707546229.jpg",
-      "text": "Συμφωνία της Μέκκας: Το Πακιστάν στέλνει στρατό στη Σαουδική Αραβία για άμυνα έναντι των Χούθι",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-29T10:53:58.837Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/symfonia-tis-mekkas-to-pakistan-stelnei-strato-sti-saoydiki-aravia-gia-amyna-enanti-ton-choythi",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291241362156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291241362156174",
-          "at": "2026-11-29T10:54:20.748Z"
         }
       }
     }
