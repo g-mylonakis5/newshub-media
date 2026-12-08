@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261208191837-news-kanadas-synechizomeni-ayxisi-ton-kroysmaton-topikis-metadosis-tis-mpox-sto-toronto-ekklisi-ton-archon-gia-emvoliasmo",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ygeia/kanadas-synechizomeni-ayxisi-ton-kroysmaton-topikis-metadosis-tis-mpox-sto-toronto-ekklisi-ton-archon-gia-emvoliasmo",
-      "title": "Καναδάς: Συνεχιζόμενη αύξηση των κρουσμάτων τοπικής μετάδοσης της Mpox στο Τορόντο – Έκκληση των αρχών για εμβολιασμό",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/embolio-koronoios-covid-ape.jpg",
-      "text": "Καναδάς: Συνεχιζόμενη αύξηση των κρουσμάτων τοπικής μετάδοσης της Mpox στο Τορόντο – Έκκληση των αρχών για εμβολιασμό",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-08T19:18:37.103Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ygeia/kanadas-synechizomeni-ayxisi-ton-kroysmaton-topikis-metadosis-tis-mpox-sto-toronto-ekklisi-ton-archon-gia-emvoliasmo"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261208191837-news-kanadas-synechizomeni-ayxisi-ton-kroysmaton-topikis-metadosis-tis-mpox-sto-toronto-ekklisi-ton-archon-gia-emvoliasmo",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ygeia/kanadas-synechizomeni-ayxisi-ton-kroysmaton-topikis-metadosis-tis-mpox-sto-toronto-ekklisi-ton-archon-gia-emvoliasmo",
+      "title": "Καναδάς: Συνεχιζόμενη αύξηση των κρουσμάτων τοπικής μετάδοσης της Mpox στο Τορόντο – Έκκληση των αρχών για εμβολιασμό",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/embolio-koronoios-covid-ape.jpg",
+      "text": "Καναδάς: Συνεχιζόμενη αύξηση των κρουσμάτων τοπικής μετάδοσης της Mpox στο Τορόντο – Έκκληση των αρχών για εμβολιασμό",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-08T19:18:37.103Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ygeia/kanadas-synechizomeni-ayxisi-ton-kroysmaton-topikis-metadosis-tis-mpox-sto-toronto-ekklisi-ton-archon-gia-emvoliasmo",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292422150156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292422150156174",
+          "at": "2026-12-08T19:19:06.698Z"
+        }
+      }
     },
     {
       "id": "20261208162653-news-akinita-eos-48-doseis-gia-osoys-diorthosoyn-ta-stoicheia-toys-i-diafora-me-to-e9-kai-oi-allages-poy-zita-i-pomida",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122291227946156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291227946156174",
           "at": "2026-11-29T07:51:10.862Z"
-        }
-      }
-    },
-    {
-      "id": "20261129072902-news-golgothas-i-metavivasi-akiniton-kai-me-to-ktimatologio",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/golgothas-i-metavivasi-akiniton-kai-me-to-ktimatologio",
-      "title": "Γολγοθάς η μεταβίβαση ακινήτων και με το Κτηματολόγιο",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/akineta-polle.jpg",
-      "text": "Γολγοθάς η μεταβίβαση ακινήτων και με το Κτηματολόγιο",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-29T07:29:02.315Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/golgothas-i-metavivasi-akiniton-kai-me-to-ktimatologio",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291226290156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291226290156174",
-          "at": "2026-11-29T07:29:23.854Z"
         }
       }
     }
