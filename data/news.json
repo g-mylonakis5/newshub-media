@@ -12,6 +12,18 @@
     "featured": false
   },
   {
+    "id": "irakleio-se-choro-kinitopoiiseon-kai-simera-oi-mathites-epta-scholeia-kleista",
+    "title": "Ηράκλειο: Σε \"χορό\" κινητοποιήσεων και σήμερα  οι μαθητές – Επτά σχολεία κλειστά",
+    "url": "https://www.newshub.gr/el/kriti/irakleio-se-choro-kinitopoiiseon-kai-simera-oi-mathites-epta-scholeia-kleista",
+    "date": "2026-12-08T07:48:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/scholeio-3.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/8-12/scholeio-3.jpg",
+    "summary": "Νέος κύκλος μαθητικών κινητοποιήσεων βρίσκεται σε εξέλιξη στην ευρύτερη περιοχή του Ηρακλείου, με επτά Γυμνάσια και Λύκεια να παραμένουν σήμερα κλειστά λόγω ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "pizza-fan-i-etaireia-prochorise-stin-pliromi-misthon-kai-doron-christoygennon-se-2-900-ergazomenoys-se-katastimata-kai-grafeia",
     "title": "Pizza Fan: Η εταιρεία προχώρησε στην πληρωμή μισθών και δώρων Χριστουγέννων σε 2.900 εργαζομένους σε καταστήματα και γραφεία",
     "url": "https://www.newshub.gr/el/ellada/pizza-fan-i-etaireia-prochorise-stin-pliromi-misthon-kai-doron-christoygennon-se-2-900-ergazomenoys-se-katastimata-kai-grafeia",
@@ -69,7 +81,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/8-12/ypologistes-stes.jpg",
     "summary": "Με δύο κωδικούς θα γίνεται πλέον η είσοδος στην πλατφόρμα του Πόθεν Έσχες, καθώς μετά την κυβερνοεπίθεση στα συστήματα της ΓΓΠΣ ενεργοποιείται ένα επιπλέον μ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "antistathikes-agonistikes-palepses-to-sygkinitiko-minyma-tis-antidimarchoy-olgas-dramoyntani-gia-tin-apoleia-toy-syzygoy-tis",
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/erphnphgngph.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/3-12/erphnphgngph.jpg",
     "summary": "Οι πωλήσεις της σουηδικής αυτοκινητοβιομηχανίας Volvo υποχώρησαν κατά 17% σε ετήσια βάση το τρίμηνο που έληξε τον Νοέμβριο, καθώς πούλησε συνολικά 150.919 οχ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "epidoma-paidioy-paysi-tis-platformas-tin-paraskeyi-entos-dekemvrioy-oi-pliromes",
-    "title": "Επίδομα παιδιού: Παύση της πλατφόρμας την Παρασκευή – Εντός Δεκεμβρίου οι πληρωμές",
-    "url": "https://www.newshub.gr/el/ellada/epidoma-paidioy-paysi-tis-platformas-tin-paraskeyi-entos-dekemvrioy-oi-pliromes",
-    "date": "2026-12-03T05:43:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/oikogeneia-tetra.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/3-12/oikogeneia-tetra.jpg",
-    "summary": "H ηλεκτρονική πλατφόρμα υποβολής αιτήσεων για το επίδομα παιδιού Α21 αναμένετια να κλείσει προσωρινά την Παρασκευή 4 Δεκεμβρίου, ενόψει της καταβολής της έκτ...",
     "author": null,
     "featured": false
   },
