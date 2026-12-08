@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261208073652-news-kyriakos-mitsotakis-i-ellada-ginetai-pyli-gia-to-amerikaniko-lng-pros-tin-kentriki-kai-anatoliki-eyropi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/kyriakos-mitsotakis-i-ellada-ginetai-pyli-gia-to-amerikaniko-lng-pros-tin-kentriki-kai-anatoliki-eyropi",
-      "title": "Κυριάκος Μητσοτάκης: Η Ελλάδα γίνεται πύλη για το αμερικανικό Lng προς την Κεντρική και Ανατολική Ευρώπη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/5442608-1024x683.jpg",
-      "text": "Κυριάκος Μητσοτάκης: Η Ελλάδα γίνεται πύλη για το αμερικανικό Lng προς την Κεντρική και Ανατολική Ευρώπη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-08T07:36:52.662Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/kyriakos-mitsotakis-i-ellada-ginetai-pyli-gia-to-amerikaniko-lng-pros-tin-kentriki-kai-anatoliki-eyropi"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261208073652-news-kyriakos-mitsotakis-i-ellada-ginetai-pyli-gia-to-amerikaniko-lng-pros-tin-kentriki-kai-anatoliki-eyropi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/kyriakos-mitsotakis-i-ellada-ginetai-pyli-gia-to-amerikaniko-lng-pros-tin-kentriki-kai-anatoliki-eyropi",
+      "title": "Κυριάκος Μητσοτάκης: Η Ελλάδα γίνεται πύλη για το αμερικανικό Lng προς την Κεντρική και Ανατολική Ευρώπη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/5442608-1024x683.jpg",
+      "text": "Κυριάκος Μητσοτάκης: Η Ελλάδα γίνεται πύλη για το αμερικανικό Lng προς την Κεντρική και Ανατολική Ευρώπη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-08T07:36:52.662Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/kyriakos-mitsotakis-i-ellada-ginetai-pyli-gia-to-amerikaniko-lng-pros-tin-kentriki-kai-anatoliki-eyropi",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292356144156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292356144156174",
+          "at": "2026-12-08T07:37:07.287Z"
+        }
+      }
     },
     {
       "id": "20261208072403-news-eisai-kleftis-andras-chastoykise-ton-gallo-megistana-ton-mme-vensan-mpolore-exo-apo-ti-dikastiki-aithoysa-vinteo",
@@ -4579,28 +4586,6 @@
           "id": "202690759587075_122291171336156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291171336156174",
           "at": "2026-11-28T21:10:45.048Z"
-        }
-      }
-    },
-    {
-      "id": "20261128202100-news-desmeyetai-i-perioysia-toy-proin-synidioktiti-tis-spilias-sti-mykono-pano-apo-8-5-ekat-eyro-stoys-logariasmoys-toy-apo-ton-choriatiko",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/desmeyetai-i-perioysia-toy-proin-synidioktiti-tis-spilias-sti-mykono-pano-apo-8-5-ekat-eyro-stoys-logariasmoys-toy-apo-ton-choriatiko",
-      "title": "Δεσμεύεται η περιουσία του πρώην συνιδιοκτήτη της «Σπηλιάς» στη Μύκονο: Πάνω από 8,5 εκατ. ευρώ στους λογαριασμούς του από τον «Χωριάτικο»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/choriatiko-phournos-ok.jpg",
-      "text": "Δεσμεύεται η περιουσία του πρώην συνιδιοκτήτη της «Σπηλιάς» στη Μύκονο: Πάνω από 8,5 εκατ. ευρώ στους λογαριασμούς του από τον «Χωριάτικο»",
-      "targets": [
-        "facebook"
-      ],
-      "status": "done",
-      "at": "2026-11-28T20:21:00.728Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/desmeyetai-i-perioysia-toy-proin-synidioktiti-tis-spilias-sti-mykono-pano-apo-8-5-ekat-eyro-stoys-logariasmoys-toy-apo-ton-choriatiko",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291166692156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291166692156174",
-          "at": "2026-11-28T20:21:15.265Z"
         }
       }
     }
