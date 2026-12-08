@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261208074842-news-dimoskopisi-alco-sto-23-3-i-nd-sto-13-8-i-elas-kai-sto-11-4-to-pasok",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/politiki/dimoskopisi-alco-sto-23-3-i-nd-sto-13-8-i-elas-kai-sto-11-4-to-pasok",
+      "title": "Δημοσκόπηση Alco: Στο 23,3% η ΝΔ, στο 13,8% η ΕΛΑΣ και στο 11,4% το ΠΑΣΟΚ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/ddddddddddddddddd.jpg",
+      "text": "Δημοσκόπηση Alco: Στο 23,3% η ΝΔ, στο 13,8% η ΕΛΑΣ και στο 11,4% το ΠΑΣΟΚ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-08T07:48:42.179Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/politiki/dimoskopisi-alco-sto-23-3-i-nd-sto-13-8-i-elas-kai-sto-11-4-to-pasok"
+    },
+    {
       "id": "20261208074823-news-kykloforise-to-proto-treiler-toy-spider-man-beyond-the-spider-verse-deite-to",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/sugar/kykloforise-to-proto-treiler-toy-spider-man-beyond-the-spider-verse-deite-to",
