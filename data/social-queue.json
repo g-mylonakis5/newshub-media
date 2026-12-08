@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261208074758-news-o-anamorfotis-toy-ellinikoy-theatroy-karolos-koyn-apokta-to-diko-toy-moyseio-stin-plaka",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/istoria-politismos/o-anamorfotis-toy-ellinikoy-theatroy-karolos-koyn-apokta-to-diko-toy-moyseio-stin-plaka",
+      "title": "Ο αναμορφωτής του ελληνικού θεάτρου Κάρολος Κουν αποκτά το δικό του μουσείο στην Πλάκα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/moyseio-karolos-koyn.jpg",
+      "text": "Ο αναμορφωτής του ελληνικού θεάτρου Κάρολος Κουν αποκτά το δικό του μουσείο στην Πλάκα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-08T07:47:58.729Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/istoria-politismos/o-anamorfotis-toy-ellinikoy-theatroy-karolos-koyn-apokta-to-diko-toy-moyseio-stin-plaka"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
