@@ -9,7 +9,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/8-11/siegmundurlich89-xrm.jpg",
     "summary": "Χρειάστηκαν 81 χρόνια από το τέλος του Β΄ Παγκοσμίου Πολέμου, 36 χρόνια από την επανένωση της Γερμανίας και μόλις 13 χρόνια από την ίδρυση της Εναλλακτικής γ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "ypothesi-marfin-nea-katathesi-yper-tis-46chronis-aytoptis-martyras-vevaiose-oti-vriskotan-mazi-tis-leei-o-synigoros-tis",
@@ -22,6 +22,18 @@
     "summary": "Νέα μαρτυρία υπέρ της 46χρονης κατηγορούμενης για την υπόθεση της Marfin επικαλείται ο συνήγορός της Κώστας Παπαδάκης.\r\n\r\nΣυγκεκριμένα, σε δήλωσή του αναφέρε...",
     "author": null,
     "featured": false
+  },
+  {
+    "id": "chania-tin-pempti-i-proti-katathesi-martyron-diki-gia-to-kykloma-emporias-vrefon-oi-nees-dikasimoi-gia-ton-genari-toy-2027",
+    "title": "Χανιά: Την Πέμπτη η πρώτη κατάθεση μαρτύρων δίκη για το κύκλωμα εμπορίας βρεφών - Οι νέες δικάσιμοι για τον Γενάρη του 2027",
+    "url": "https://www.newshub.gr/el/ellada/chania-tin-pempti-i-proti-katathesi-martyron-diki-gia-to-kykloma-emporias-vrefon-oi-nees-dikasimoi-gia-ton-genari-toy-2027",
+    "date": "2026-12-08T15:12:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/8-11/morooooooooooo.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/8-11/morooooooooooo.jpg",
+    "summary": "Με την εξέταση των ενστάσεων που κατέθεσαν οι συνήγοροι υπεράσπισης των κατηγορουμένων, συνεχίστηκε σήμερα η δίκη για το κύκλωμα εμπορίας βρεφών μέσω ιδιωτικ...",
+    "author": null,
+    "featured": true
   },
   {
     "id": "dypa-kleidosan-oi-imerominies-gia-doro-christoygennon-kai-epidomata-pote-tha-ginoyn-oi-pliromes",
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/revenge-porn.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/3-12/revenge-porn.jpg",
     "summary": "Μια προσωπική φωτογραφία που διακινήθηκε χωρίς τη συναίνεσή της και μια απόπειρα αυτοκτονίας, συνθέτουν το σκηνικό μιας υπόθεσης που έφτασε στη Δικαιοσύνη, μ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "techniti-noimosyni-ti-fovoyntai-oi-dimioyrgoi-tis-i-aporriti-enimerosi-tis-oyasigkton-kai-o-kindynos-gia-trapezes-kai-kyverniseis",
-    "title": "Τεχνητή Νοημοσύνη: Τι φοβούνται οι δημιουργοί της; Η απόρρητη ενημέρωση της Ουάσιγκτον και ο κίνδυνος για τράπεζες και κυβερνήσεις",
-    "url": "https://www.newshub.gr/el/kosmos/techniti-noimosyni-ti-fovoyntai-oi-dimioyrgoi-tis-i-aporriti-enimerosi-tis-oyasigkton-kai-o-kindynos-gia-trapezes-kai-kyverniseis",
-    "date": "2026-12-03T14:43:00.000Z",
-    "category": "Κόσμος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/hacker2-mkt.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/3-12/hacker2-mkt.jpg",
-    "summary": "Οκτώ από τις μεγαλύτερες εταιρείες τεχνολογίας στον κόσμο, ανάμεσά τους η Apple, η Google, η Microsoft και η OpenAI, υπέγραψαν το βράδυ της Τετάρτης μια ασυν...",
     "author": null,
     "featured": false
   },
