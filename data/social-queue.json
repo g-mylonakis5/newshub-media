@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261208074758-news-o-anamorfotis-toy-ellinikoy-theatroy-karolos-koyn-apokta-to-diko-toy-moyseio-stin-plaka",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/istoria-politismos/o-anamorfotis-toy-ellinikoy-theatroy-karolos-koyn-apokta-to-diko-toy-moyseio-stin-plaka",
-      "title": "Ο αναμορφωτής του ελληνικού θεάτρου Κάρολος Κουν αποκτά το δικό του μουσείο στην Πλάκα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/moyseio-karolos-koyn.jpg",
-      "text": "Ο αναμορφωτής του ελληνικού θεάτρου Κάρολος Κουν αποκτά το δικό του μουσείο στην Πλάκα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-08T07:47:58.729Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/istoria-politismos/o-anamorfotis-toy-ellinikoy-theatroy-karolos-koyn-apokta-to-diko-toy-moyseio-stin-plaka"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261208074758-news-o-anamorfotis-toy-ellinikoy-theatroy-karolos-koyn-apokta-to-diko-toy-moyseio-stin-plaka",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/istoria-politismos/o-anamorfotis-toy-ellinikoy-theatroy-karolos-koyn-apokta-to-diko-toy-moyseio-stin-plaka",
+      "title": "Ο αναμορφωτής του ελληνικού θεάτρου Κάρολος Κουν αποκτά το δικό του μουσείο στην Πλάκα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/moyseio-karolos-koyn.jpg",
+      "text": "Ο αναμορφωτής του ελληνικού θεάτρου Κάρολος Κουν αποκτά το δικό του μουσείο στην Πλάκα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-08T07:47:58.729Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/istoria-politismos/o-anamorfotis-toy-ellinikoy-theatroy-karolos-koyn-apokta-to-diko-toy-moyseio-stin-plaka",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292357092156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292357092156174",
+          "at": "2026-12-08T07:48:14.709Z"
+        }
+      }
     },
     {
       "id": "20261208073652-news-kyriakos-mitsotakis-i-ellada-ginetai-pyli-gia-to-amerikaniko-lng-pros-tin-kentriki-kai-anatoliki-eyropi",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122291171654156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291171654156174",
           "at": "2026-11-28T21:16:44.575Z"
-        }
-      }
-    },
-    {
-      "id": "20261128211026-news-ta-trofima-poy-trome-kathimerina-kai-ayxanoyn-eos-47-ton-kindyno-emfragmatos",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ygeia/ta-trofima-poy-trome-kathimerina-kai-ayxanoyn-eos-47-ton-kindyno-emfragmatos",
-      "title": "Τα τρόφιμα που τρώμε καθημερινά και αυξάνουν έως 47% τον κίνδυνο εμφράγματος",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/hd-wallpaper-1487599_1280-1024x727.jpg",
-      "text": "Τα τρόφιμα που τρώμε καθημερινά και αυξάνουν έως 47% τον κίνδυνο εμφράγματος",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-28T21:10:26.574Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/ygeia/ta-trofima-poy-trome-kathimerina-kai-ayxanoyn-eos-47-ton-kindyno-emfragmatos",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291171336156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291171336156174",
-          "at": "2026-11-28T21:10:45.048Z"
         }
       }
     }
