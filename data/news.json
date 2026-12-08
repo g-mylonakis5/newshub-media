@@ -13,7 +13,7 @@
       "url": "https://www.newshub.gr/el/andreas-kritsotakis",
       "photo": "https://static.newshub.gr/files/2020/arthrografoi/kritsotakis.jpg"
     },
-    "featured": false
+    "featured": true
   },
   {
     "id": "chania-apagchonismos-kratoymenoy-stis-fylakes-agyias",
@@ -25,7 +25,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/7-12/ekav-ape_2gye.jpg",
     "summary": "Σοκ προκαλεί υπόθεση απαγχονισμού κρατουμένου στις φυλακές Αγυιάς το βράδυ της Δευτέρας.\r\n\r\nΤο περιστατικό σημειώθηκε μετά τις 9.30 το βράδυ.\r\n\r\nΣύμφωνα με π...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "sygkinisi-on-air-gia-ti-megkan-markl-i-ekplixi-apo-ta-paidia-tis-kala-christoygenna-mama",
