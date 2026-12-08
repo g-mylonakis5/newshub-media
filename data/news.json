@@ -1,5 +1,29 @@
 [
   {
+    "id": "anapirika-epidomata-poia-ayxanontai-kai-poso-allazei-to-poso",
+    "title": "Αναπηρικά επιδόματα: Ποια αυξάνονται και πόσο αλλάζει το ποσό",
+    "url": "https://www.newshub.gr/el/oikonomia/anapirika-epidomata-poia-ayxanontai-kai-poso-allazei-to-poso",
+    "date": "2026-12-08T09:00:00.000Z",
+    "category": "Οικονομία",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/amea-pexels.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/8-12/amea-pexels.jpg",
+    "summary": "Από την 1η Ιανουαρίου 2027, τα αναπηρικά επιδόματα ΟΠΕΚΑ και e-ΕΦΚΑ αναπροσαρμόζονται ετησίως όπως οι συντάξεις. Η πρώτη αύξηση εκτιμάται κοντά στο 2,8% και ...",
+    "author": null,
+    "featured": false
+  },
+  {
+    "id": "chania-aisio-telos-stin-peripeteia-tis-17chronis-epestrepse-sto-spiti-tis",
+    "title": "Χανιά: Αίσιο τέλος στην περιπέτεια της 17χρονης – Επέστρεψε στο σπίτι της",
+    "url": "https://www.newshub.gr/el/kriti/chania-aisio-telos-stin-peripeteia-tis-17chronis-epestrepse-sto-spiti-tis",
+    "date": "2026-12-08T08:48:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/peripoliko-seirena-astynomoia.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/8-12/peripoliko-seirena-astynomoia.jpg",
+    "summary": "Τέλος στην αγωνία της οικογένειας μιας 17χρονης κοπέλας στα Χανιά, η οποία είχε απομακρυνθεί από το σπίτι της στις 30 Νοεμβρίου, χωρίς να έχει έκτοτε επικοιν...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "eleytherios-venizelos-sta-cheria-tis-astynomias-dyo-allodapoi-gia-eisagogi-58-kilon-kannavis",
     "title": "«Ελευθέριος Βενιζέλος»: Στα χέρια της αστυνομίας, δύο αλλοδαποί για εισαγωγή 58 κιλών κάνναβης",
     "url": "https://www.newshub.gr/el/ellada/eleytherios-venizelos-sta-cheria-tis-astynomias-dyo-allodapoi-gia-eisagogi-58-kilon-kannavis",
@@ -7212,30 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/ng.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/3-12/ng.jpg",
     "summary": "Ξεκάθαρο μήνυμα προς την κυβέρνηση Τραμπ αναφορικά με το ενδεχόμενο επανένταξης της Τουρκίας στο πρόγραμμα των F-35 στέλνει ο ελληνοαμερικανός Ρεπουμπλικανός...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "apo-tis-megalyteres-ayxiseis-paneyropaika-simeiose-toys-teleytaioys-mines-to-fysiko-aerio-sti-chora-mas",
-    "title": "Από τις μεγαλύτερες αυξήσεις πανευρωπαϊκά σημείωσε τους τελευταίους μήνες το φυσικό αέριο στη χώρα μας",
-    "url": "https://www.newshub.gr/el/oikonomia/apo-tis-megalyteres-ayxiseis-paneyropaika-simeiose-toys-teleytaioys-mines-to-fysiko-aerio-sti-chora-mas",
-    "date": "2026-12-03T06:30:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/pha.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/3-12/pha.jpg",
-    "summary": "Το δέκατο ακριβότερο ηλεκτρικό ρεύμα στην Ευρώπη πλήρωσαν το Νοέμβριο τα ελληνικά νοικοκυριά, όπως προκύπτει από το νέο δελτίο του παρατηρητηρίου ΗΕΡΙ.\r\n\r\nΠρ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "m-karamalakis-klirotemachia-n-alikarnassoy-aitima-na-syzitithei-i-rythmisi-sto-dimotiko-symvoylio",
-    "title": "Μ. Καραμαλάκης-Κληροτεμάχια Ν. Αλικαρνασσού: Αίτημα να συζητηθεί η ρύθμιση στο Δημοτικό Συμβούλιο",
-    "url": "https://www.newshub.gr/el/kriti/m-karamalakis-klirotemachia-n-alikarnassoy-aitima-na-syzitithei-i-rythmisi-sto-dimotiko-symvoylio",
-    "date": "2026-12-03T06:20:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/karam.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/3-12/karam.jpg",
-    "summary": "Η ρύθμιση για τους τίτλους κυριότητας στα κληροτεμάχια της Νέας Αλικαρνασσού βρίσκεται σε δημόσια διαβούλευση. Με την αφορμή αυτή, ο επικεφαλής της...",
     "author": null,
     "featured": false
   },
