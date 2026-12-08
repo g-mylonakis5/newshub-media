@@ -1,38 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261208070011-news-alkiviadis-kalampokis-gia-elaiolado-giati-i-italia-kerdizei-perissotero-apo-ton-diko-mas-chryso",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/alkiviadis-kalampokis-gia-elaiolado-giati-i-italia-kerdizei-perissotero-apo-ton-diko-mas-chryso",
-      "title": "Αλκιβιάδης Καλαμπόκης για ελαιόλαδο: Γιατί η Ιταλία κερδίζει περισσότερο από τον δικό μας «χρυσό»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/elaiolado.jpg",
-      "text": "Αλκιβιάδης Καλαμπόκης για ελαιόλαδο: Γιατί η Ιταλία κερδίζει περισσότερο από τον δικό μας «χρυσό»",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-08T07:00:11.628Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kriti/alkiviadis-kalampokis-gia-elaiolado-giati-i-italia-kerdizei-perissotero-apo-ton-diko-mas-chryso"
-    },
-    {
-      "id": "20261208065927-news-i-tryferi-stigmi-astynomikoy-me-mikro-paidi-se-choro-filoxenias-metanaston-sta-chania-to-vinteo-tis-el-as",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/i-tryferi-stigmi-astynomikoy-me-mikro-paidi-se-choro-filoxenias-metanaston-sta-chania-to-vinteo-tis-el-as",
-      "title": "Η τρυφερή στιγμή αστυνομικού με μικρό παιδί σε χώρο φιλοξενίας μεταναστών στα Χανιά - Το βίντεο της ΕΛ.ΑΣ.",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/elas-paidi-xania.jpg",
-      "text": "Η τρυφερή στιγμή αστυνομικού με μικρό παιδί σε χώρο φιλοξενίας μεταναστών στα Χανιά - Το βίντεο της ΕΛ.ΑΣ.",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-08T06:59:27.716Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kriti/i-tryferi-stigmi-astynomikoy-me-mikro-paidi-se-choro-filoxenias-metanaston-sta-chania-to-vinteo-tis-el-as"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -47,6 +15,52 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261208070011-news-alkiviadis-kalampokis-gia-elaiolado-giati-i-italia-kerdizei-perissotero-apo-ton-diko-mas-chryso",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/alkiviadis-kalampokis-gia-elaiolado-giati-i-italia-kerdizei-perissotero-apo-ton-diko-mas-chryso",
+      "title": "Αλκιβιάδης Καλαμπόκης για ελαιόλαδο: Γιατί η Ιταλία κερδίζει περισσότερο από τον δικό μας «χρυσό»",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/elaiolado.jpg",
+      "text": "Αλκιβιάδης Καλαμπόκης για ελαιόλαδο: Γιατί η Ιταλία κερδίζει περισσότερο από τον δικό μας «χρυσό»",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-08T07:00:11.628Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kriti/alkiviadis-kalampokis-gia-elaiolado-giati-i-italia-kerdizei-perissotero-apo-ton-diko-mas-chryso",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292353606156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292353606156174",
+          "at": "2026-12-08T07:00:29.609Z"
+        }
+      }
+    },
+    {
+      "id": "20261208065927-news-i-tryferi-stigmi-astynomikoy-me-mikro-paidi-se-choro-filoxenias-metanaston-sta-chania-to-vinteo-tis-el-as",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/i-tryferi-stigmi-astynomikoy-me-mikro-paidi-se-choro-filoxenias-metanaston-sta-chania-to-vinteo-tis-el-as",
+      "title": "Η τρυφερή στιγμή αστυνομικού με μικρό παιδί σε χώρο φιλοξενίας μεταναστών στα Χανιά - Το βίντεο της ΕΛ.ΑΣ.",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/elas-paidi-xania.jpg",
+      "text": "Η τρυφερή στιγμή αστυνομικού με μικρό παιδί σε χώρο φιλοξενίας μεταναστών στα Χανιά - Το βίντεο της ΕΛ.ΑΣ.",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-08T06:59:27.716Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kriti/i-tryferi-stigmi-astynomikoy-me-mikro-paidi-se-choro-filoxenias-metanaston-sta-chania-to-vinteo-tis-el-as",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292353618156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292353618156174",
+          "at": "2026-12-08T07:00:32.206Z"
+        }
+      }
     },
     {
       "id": "20261208054929-news-mitsotakis-apo-mpachrein-koini-voylisi-ton-dyo-choron-gia-enischysi-tis-dimeroys-synergasias-oi-symfonies-poy-ypegrafisan",
@@ -4571,52 +4585,6 @@
           "id": "202690759587075_122291164412156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291164412156174",
           "at": "2026-11-28T20:00:17.479Z"
-        }
-      }
-    },
-    {
-      "id": "20261128183007-news-elas-me-geysi-apo-pasok-epipleon-14-nea-meli-sto-ethniko-symvoylio-toy-kommatos-tsipra",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/politiki/elas-me-geysi-apo-pasok-epipleon-14-nea-meli-sto-ethniko-symvoylio-toy-kommatos-tsipra",
-      "title": "ΕΛΑΣ με… «γεύση» από ΠΑΣΟΚ: Επιπλέον 14 νέα μέλη στο Εθνικό Συμβούλιο του κόμματος Τσίπρα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/tsipras-elas.jpg",
-      "text": "ΕΛΑΣ με… «γεύση» από ΠΑΣΟΚ: Επιπλέον 14 νέα μέλη στο Εθνικό Συμβούλιο του κόμματος Τσίπρα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-28T18:30:07.028Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/politiki/elas-me-geysi-apo-pasok-epipleon-14-nea-meli-sto-ethniko-symvoylio-toy-kommatos-tsipra",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291156438156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291156438156174",
-          "at": "2026-11-28T18:30:22.856Z"
-        }
-      }
-    },
-    {
-      "id": "20261128180611-news-alvania-viaies-sygkroyseis-foititon-me-tin-astynomia-diadilotes-stoys-dromoys-zitontas-tin-paraitisi-rama",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/alvania-viaies-sygkroyseis-foititon-me-tin-astynomia-diadilotes-stoys-dromoys-zitontas-tin-paraitisi-rama",
-      "title": "Αλβανία: Βίαιες συγκρούσεις φοιτητών με την αστυνομία - Διαδηλωτές στους δρόμους ζητώντας την παραίτηση Ράμα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/albania-epeisodia-katarama-reuters.jpg",
-      "text": "Αλβανία: Βίαιες συγκρούσεις φοιτητών με την αστυνομία - Διαδηλωτές στους δρόμους ζητώντας την παραίτηση Ράμα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-28T18:06:11.309Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/alvania-viaies-sygkroyseis-foititon-me-tin-astynomia-diadilotes-stoys-dromoys-zitontas-tin-paraitisi-rama",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291151824156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291151824156174",
-          "at": "2026-11-28T18:06:27.220Z"
         }
       }
     }
