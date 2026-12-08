@@ -1,5 +1,17 @@
 [
   {
+    "id": "choris-thermansi-mathites-toy-2oy-dimotikoy-scholeioy-alikarnassoy-ti-anaferei-mitera-se-anartisi-tis",
+    "title": "Χωρίς θέρμανση μαθητές του 2ου Δημοτικού Σχολείου Αλικαρνασσού – Τι αναφέρει μητέρα σε ανάρτησή της",
+    "url": "https://www.newshub.gr/el/kriti/choris-thermansi-mathites-toy-2oy-dimotikoy-scholeioy-alikarnassoy-ti-anaferei-mitera-se-anartisi-tis",
+    "date": "2026-12-08T17:05:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/8-11/mathites-sxoleio-kryo.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/8-11/mathites-sxoleio-kryo.jpg",
+    "summary": "Χωρίς θέρμανση παραμένουν οι μαθητές του 2ου Δημοτικού Σχολείου Νέας Αλικαρνασσού τις τελευταίες μέρες που ο υδράργυρος κυμαίνεται σε χαμηλά επίπεδα,&nb...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "nikotini-pos-epireazei-ton-anaptyssomeno-egkefalo-ti-deichnei-nea-meleti",
     "title": "Νικοτίνη: Πώς επηρεάζει τον αναπτυσσόμενο εγκέφαλο – Τι δείχνει νέα μελέτη",
     "url": "https://www.newshub.gr/el/ygeia/nikotini-pos-epireazei-ton-anaptyssomeno-egkefalo-ti-deichnei-nea-meleti",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/8-11/pexels-talha-uguz-2156923509-34441178-1024x684.jpg",
     "summary": "Νέα επιστημονική μελέτη δείχνει ότι η έκθεση στη νικοτίνη από τα πρώτα στάδια της ζωής μπορεί να επηρεάσει την ανάπτυξη του εγκεφάλου, επιταχύνοντας την ωρίμ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "foinikoynta-i-ora-tis-dikis-gia-to-diplo-foniko-epta-atoma-sto-edolio",
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/tempi-3-768x512-1.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/3-12/tempi-3-768x512-1.jpg",
     "summary": "Σε νέα φάση εισέρχεται η δίκη των Τεμπών, με τη διαδικασία να περνά στο στάδιο της εξέτασης των βασικών μαρτύρων του κατηγορητηρίου σχετικά με το σιδηροδρομι...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "elstat-1-48-ekat-astheneis-sta-ellinika-nosokomeia-mesa-se-enan-chrono-to-2024-stin-proti-thesi-ton-aition-nosileias-ta-kardiaggeiaka",
-    "title": "ΕΛΣΤΑΤ: 1,48 εκατ. ασθενείς στα ελληνικά νοσοκομεία μέσα σε έναν χρόνο το 2024 - Στην πρώτη θέση των αιτιών νοσηλείας τα καρδιαγγειακά",
-    "url": "https://www.newshub.gr/el/ygeia/elstat-1-48-ekat-astheneis-sta-ellinika-nosokomeia-mesa-se-enan-chrono-to-2024-stin-proti-thesi-ton-aition-nosileias-ta-kardiaggeiaka",
-    "date": "2026-12-03T16:22:00.000Z",
-    "category": "Υγεία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/nosokomeio.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/3-12/nosokomeio.jpg",
-    "summary": "Μια αποκαλυπτική ακτινογραφία της νοσοκομειακής περίθαλψης στην Ελλάδα παρουσιάζει η νέα έρευνα της ΕΛΣΤΑΤ για το 2024.\r\n\r\nΣτην έρευνά της καταγράφει την έκτ...",
     "author": null,
     "featured": false
   },
