@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261208100924-news-anisychos-o-zelenski-gia-mia-pithani-niki-tis-marin-lepen-stis-gallikes-ekloges",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/anisychos-o-zelenski-gia-mia-pithani-niki-tis-marin-lepen-stis-gallikes-ekloges",
+      "title": "Ανήσυχος ο Ζελένσκι για μια πιθανή νίκη της Μαρίν Λεπέν στις γαλλικές εκλογές",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/60565c3e-ap26323612969063.jpg",
+      "text": "Ανήσυχος ο Ζελένσκι για μια πιθανή νίκη της Μαρίν Λεπέν στις γαλλικές εκλογές",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-08T10:09:24.962Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/anisychos-o-zelenski-gia-mia-pithani-niki-tis-marin-lepen-stis-gallikes-ekloges"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
