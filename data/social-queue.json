@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261208162622-news-i-krisi-sto-elaiolado-apaitei-ameses-protovoylies",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/apopseis/i-krisi-sto-elaiolado-apaitei-ameses-protovoylies",
-      "title": "Η κρίση στο ελαιόλαδο απαιτεί άμεσες πρωτοβουλίες",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/ladi-apo-konta.jpg",
-      "text": "Η κρίση στο ελαιόλαδο απαιτεί άμεσες πρωτοβουλίες",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-08T16:26:22.893Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/apopseis/i-krisi-sto-elaiolado-apaitei-ameses-protovoylies"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261208162622-news-i-krisi-sto-elaiolado-apaitei-ameses-protovoylies",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/apopseis/i-krisi-sto-elaiolado-apaitei-ameses-protovoylies",
+      "title": "Η κρίση στο ελαιόλαδο απαιτεί άμεσες πρωτοβουλίες",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/ladi-apo-konta.jpg",
+      "text": "Η κρίση στο ελαιόλαδο απαιτεί άμεσες πρωτοβουλίες",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-08T16:26:22.893Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/apopseis/i-krisi-sto-elaiolado-apaitei-ameses-protovoylies",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292407564156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292407564156174",
+          "at": "2026-12-08T16:26:39.184Z"
+        }
+      }
     },
     {
       "id": "20261208162535-news-to-paradoxo-tis-kinas-proti-pagkosmios-se-ekpompes-co2-alla-kai-se-prasini-technologia",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122291223560156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291223560156174",
           "at": "2026-11-29T07:06:58.954Z"
-        }
-      }
-    },
-    {
-      "id": "20261129065519-news-diasyrmos-tis-mantsester-g-me-itta-4-0-apo-tin-mprentfornt",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/athlitika/diasyrmos-tis-mantsester-g-me-itta-4-0-apo-tin-mprentfornt",
-      "title": "Διασυρμός της Μάντσεστερ Γ. με ήττα 4-0 από την Μπρέντφορντ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/w28-191004gfhfghfghfghfghfgh.jpg",
-      "text": "Διασυρμός της Μάντσεστερ Γ. με ήττα 4-0 από την Μπρέντφορντ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-29T06:55:19.160Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/athlitika/diasyrmos-tis-mantsester-g-me-itta-4-0-apo-tin-mprentfornt",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291222486156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291222486156174",
-          "at": "2026-11-29T06:55:34.097Z"
         }
       }
     }
