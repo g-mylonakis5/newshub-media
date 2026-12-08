@@ -1,5 +1,17 @@
 [
   {
+    "id": "emma-karyotaki-sto-efeteio-i-ypothesi-toy-thanatiforoy-trochaioy-xekina-i-diki-se-deytero-vathmo",
+    "title": "Έμμα Καρυωτάκη: Στο Εφετείο η υπόθεση του θανατηφόρου τροχαίου – Ξεκινά η δίκη σε δεύτερο βαθμό",
+    "url": "https://www.newshub.gr/el/kriti/emma-karyotaki-sto-efeteio-i-ypothesi-toy-thanatiforoy-trochaioy-xekina-i-diki-se-deytero-vathmo",
+    "date": "2026-12-08T08:32:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/emma-karyotake.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/8-12/emma-karyotake.jpg",
+    "summary": "Σήμερα, Τρίτη 8 Δεκεμβρίου 2026, εκδικάζεται σε δεύτερο βαθμό στο Τριμελές Εφετείο Κακουργημάτων Θεσσαλονίκης η υπόθεση του θανάσιμου τραυματισμού και της εγ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "pothen-esches-anoigei-xana-i-platforma-me-kodiko-mias-chrisis-to-schedio-meta-tin-kyvernoepithesi-sti-ggpp-1",
     "title": "Πόθεν έσχες: Ανοίγει ξανά η πλατφόρμα, με κωδικό μίας χρήσης – Το σχέδιο μετά την κυβερνοεπίθεση στη ΓΓΠΠ",
     "url": "https://www.newshub.gr/el/oikonomia/pothen-esches-anoigei-xana-i-platforma-me-kodiko-mias-chrisis-to-schedio-meta-tin-kyvernoepithesi-sti-ggpp-1",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/8-12/pothen-esches.jpg",
     "summary": "Μέσα στο επόμενο τριήμερο αναμένεται να ανοίξει ξανά η πλατφόρμα του πόθεν έσχες, pothen.gr, με την είσοδο των χρηστών να γίνεται πλέον με κωδικό μιας χρήσης...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "opeka-xekina-simera-i-dianomi-scholikon-geymaton-se-125-epipleon-scholeia-tis-choras",
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/kryo.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/3-12/kryo.jpg",
     "summary": "Πρόσκαιρη βελτίωση θα παρουσιάσει ο καιρός σήμερα και αύριο, με μικρή άνοδο της θερμοκρασίας και σταδιακή εξασθένηση των βοριάδων, έπειτα από τις συνθήκες βα...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "timologia-reymatos-apo-ta-13-sta-40-lepta-i-kilovatora-ton-dekemvrio",
-    "title": "Τιμολόγια ρεύματος: Από τα 13 στα 40 λεπτά η κιλοβατώρα τον Δεκέμβριο",
-    "url": "https://www.newshub.gr/el/ellada/timologia-reymatos-apo-ta-13-sta-40-lepta-i-kilovatora-ton-dekemvrio",
-    "date": "2026-12-03T06:00:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/dee-lonko.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/3-12/dee-lonko.jpg",
-    "summary": "Με υψηλές χρεώσεις ηλεκτρικής ενέργειας μπαίνουν στον χειμώνα τα νοικοκυριά, καθώς η μέση τιμή της κιλοβατώρας στα πράσινα τιμολόγια διαμορφώνεται τον Δεκέμβ...",
     "author": null,
     "featured": false
   },
