@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261208100456-news-tramp-apeilei-na-aposyrei-ta-amerikanika-strateymata-apo-eyropi-asia-kai-afriki-an-oi-dimokratikoi-prokalesoyn-shutdown",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/tramp-apeilei-na-aposyrei-ta-amerikanika-strateymata-apo-eyropi-asia-kai-afriki-an-oi-dimokratikoi-prokalesoyn-shutdown",
-      "title": "Τραμπ: Απειλεί να αποσύρει τα αμερικανικά στρατεύματα από Ευρώπη, Ασία και Αφρική αν οι Δημοκρατικοί προκαλέσουν Shutdown",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/trump-1t.jpg",
-      "text": "Τραμπ: Απειλεί να αποσύρει τα αμερικανικά στρατεύματα από Ευρώπη, Ασία και Αφρική αν οι Δημοκρατικοί προκαλέσουν Shutdown",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-08T10:04:56.780Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/tramp-apeilei-na-aposyrei-ta-amerikanika-strateymata-apo-eyropi-asia-kai-afriki-an-oi-dimokratikoi-prokalesoyn-shutdown"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261208100456-news-tramp-apeilei-na-aposyrei-ta-amerikanika-strateymata-apo-eyropi-asia-kai-afriki-an-oi-dimokratikoi-prokalesoyn-shutdown",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/tramp-apeilei-na-aposyrei-ta-amerikanika-strateymata-apo-eyropi-asia-kai-afriki-an-oi-dimokratikoi-prokalesoyn-shutdown",
+      "title": "Τραμπ: Απειλεί να αποσύρει τα αμερικανικά στρατεύματα από Ευρώπη, Ασία και Αφρική αν οι Δημοκρατικοί προκαλέσουν Shutdown",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/trump-1t.jpg",
+      "text": "Τραμπ: Απειλεί να αποσύρει τα αμερικανικά στρατεύματα από Ευρώπη, Ασία και Αφρική αν οι Δημοκρατικοί προκαλέσουν Shutdown",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-08T10:04:56.780Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/tramp-apeilei-na-aposyrei-ta-amerikanika-strateymata-apo-eyropi-asia-kai-afriki-an-oi-dimokratikoi-prokalesoyn-shutdown",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292370580156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292370580156174",
+          "at": "2026-12-08T10:05:15.721Z"
+        }
+      }
     },
     {
       "id": "20261208100401-news-royte-i-techniti-noimosyni-mporei-na-spasei-tin-kryptografisi-toy-nato-noritera-apo-to-anamenomeno",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122291222276156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291222276156174",
           "at": "2026-11-29T06:52:59.488Z"
-        }
-      }
-    },
-    {
-      "id": "20261128222329-news-kontra-nd-elas-me-milon-tis-eridos-tis-epaggelmatikes-drastiriotites-toy-miltoy-chatzigiannaki",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/politiki/kontra-nd-elas-me-milon-tis-eridos-tis-epaggelmatikes-drastiriotites-toy-miltoy-chatzigiannaki",
-      "title": "Κόντρα ΝΔ – ΕΛΑΣ με \"μήλον της έριδος\" τις επαγγελματικές δραστηριότητες του Μίλτου Χατζηγιαννάκη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/chatzegiannakes-miltos.jpg",
-      "text": "Κόντρα ΝΔ – ΕΛΑΣ με \"μήλον της έριδος\" τις επαγγελματικές δραστηριότητες του Μίλτου Χατζηγιαννάκη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-28T22:23:29.888Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/politiki/kontra-nd-elas-me-milon-tis-eridos-tis-epaggelmatikes-drastiriotites-toy-miltoy-chatzigiannaki",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291179652156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291179652156174",
-          "at": "2026-11-28T22:23:45.811Z"
         }
       }
     }
