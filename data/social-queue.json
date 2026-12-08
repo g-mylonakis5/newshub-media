@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261208054741-news-nikos-karvelas-i-proti-synenteyxi-me-anafora-stin-krisi-stin-anna-vissi-kai-ti-nea-toy-diskografiki-synergasia",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/sugar/nikos-karvelas-i-proti-synenteyxi-me-anafora-stin-krisi-stin-anna-vissi-kai-ti-nea-toy-diskografiki-synergasia",
-      "title": "Νίκος Καρβέλας: Η πρώτη συνέντευξη με αναφορά στην κρίση στην Άννα Βίσση και τη νέα του δισκογραφική συνεργασία",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/karbelas-bisse.jpg",
-      "text": "Νίκος Καρβέλας: Η πρώτη συνέντευξη με αναφορά στην κρίση στην Άννα Βίσση και τη νέα του δισκογραφική συνεργασία",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-08T05:47:41.241Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/sugar/nikos-karvelas-i-proti-synenteyxi-me-anafora-stin-krisi-stin-anna-vissi-kai-ti-nea-toy-diskografiki-synergasia"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261208054741-news-nikos-karvelas-i-proti-synenteyxi-me-anafora-stin-krisi-stin-anna-vissi-kai-ti-nea-toy-diskografiki-synergasia",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/sugar/nikos-karvelas-i-proti-synenteyxi-me-anafora-stin-krisi-stin-anna-vissi-kai-ti-nea-toy-diskografiki-synergasia",
+      "title": "Νίκος Καρβέλας: Η πρώτη συνέντευξη με αναφορά στην κρίση στην Άννα Βίσση και τη νέα του δισκογραφική συνεργασία",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/karbelas-bisse.jpg",
+      "text": "Νίκος Καρβέλας: Η πρώτη συνέντευξη με αναφορά στην κρίση στην Άννα Βίσση και τη νέα του δισκογραφική συνεργασία",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-08T05:47:41.241Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/sugar/nikos-karvelas-i-proti-synenteyxi-me-anafora-stin-krisi-stin-anna-vissi-kai-ti-nea-toy-diskografiki-synergasia",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292346484156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292346484156174",
+          "at": "2026-12-08T05:48:08.889Z"
+        }
+      }
     },
     {
       "id": "20261208054700-news-voylgaria-chiliades-noikokyria-sto-kryo-sti-sofia-vlaves-kai-chamili-piesi-sto-systima-tilethermansis",
@@ -4578,29 +4585,6 @@
           "id": "202690759587075_122291151440156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291151440156174",
           "at": "2026-11-28T18:02:33.912Z"
-        }
-      }
-    },
-    {
-      "id": "20261128161901-news-irakleio-sto-nosokomeio-9chroni-meta-apo-katanalosi-alkool",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/irakleio-sto-nosokomeio-9chroni-meta-apo-katanalosi-alkool",
-      "title": "Ηράκλειο: Στο νοσοκομείο 9χρονη μετά από κατανάλωση αλκοόλ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/pagne.jpg",
-      "text": "Ηράκλειο: Στο νοσοκομείο 9χρονη μετά από κατανάλωση αλκοόλ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-28T16:19:01.270Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/irakleio-sto-nosokomeio-9chroni-meta-apo-katanalosi-alkool",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291140112156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291140112156174",
-          "at": "2026-11-28T16:19:20.006Z"
         }
       }
     }
