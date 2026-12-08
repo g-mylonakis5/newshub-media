@@ -1,5 +1,21 @@
 [
   {
+    "id": "i-krisi-sto-elaiolado-apaitei-ameses-protovoylies",
+    "title": "Η κρίση στο ελαιόλαδο απαιτεί άμεσες πρωτοβουλίες",
+    "url": "https://www.newshub.gr/el/apopseis/i-krisi-sto-elaiolado-apaitei-ameses-protovoylies",
+    "date": "2026-12-08T06:00:00.000Z",
+    "category": "Απόψεις",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/ladi-apo-konta.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/8-12/ladi-apo-konta.jpg",
+    "summary": "Η συνεχιζόμενη πτώση των τιμών του ελαιολάδου και η αδυναμία κάλυψης του αυξημένου κόστους παραγωγής και συγκομιδής δημιουργούν συνθήκες ασφυξίας για χιλιάδε...",
+    "author": {
+      "name": "Μανώλης Αλιφιεράκης",
+      "url": "https://www.newshub.gr/el/manolis-alifierakis",
+      "photo": "https://static.newshub.gr/files/2020/arthrografoi/img_1892.jpg"
+    },
+    "featured": false
+  },
+  {
     "id": "christoygenniatiki-giorti-sto-9o-nipiagogeio-rethymnoy",
     "title": "Χριστουγεννιάτικη γιορτή στο 9ο Νηπιαγωγείο Ρεθύμνου",
     "url": "https://www.newshub.gr/el/kriti/christoygenniatiki-giorti-sto-9o-nipiagogeio-rethymnoy",
@@ -7228,18 +7244,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/maketa-dendias-khalid.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/2-12/maketa-dendias-khalid.jpg",
     "summary": "Ο υπουργός Άμυνας της Σαουδικής Αραβίας, Πρίγκιπα Khalid bin Salman, επικοινώνησε σήμερα (2/12) με τον υπουργό Εθνικής Άμυνας, Νίκο Δένδια, και τον ενημέρωσε...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "katanalosi-glykopatatas-kathimerina-poia-ofeli-kai-poioys-kindynoys-anaferoyn-oi-eidikoi",
-    "title": "Κατανάλωση γλυκοπατάτας καθημερινά -Ποια οφέλη και ποιους κινδύνους αναφέρουν οι ειδικοί",
-    "url": "https://www.newshub.gr/el/ygeia/katanalosi-glykopatatas-kathimerina-poia-ofeli-kai-poioys-kindynoys-anaferoyn-oi-eidikoi",
-    "date": "2026-12-02T21:24:00.000Z",
-    "category": "Υγεία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/glukopatates.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/2-12/glukopatates.jpg",
-    "summary": "Η γλυκοπατάτα προσφέρει φυτικές ίνες και κάλιο, όμως, τα οφέλη της εξαρτώνται από την ποσότητα, τον τρόπο μαγειρέματος και τη συνολική διατροφή στο μενού.\r\n\r...",
     "author": null,
     "featured": false
   },
