@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261208073652-news-kyriakos-mitsotakis-i-ellada-ginetai-pyli-gia-to-amerikaniko-lng-pros-tin-kentriki-kai-anatoliki-eyropi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/kyriakos-mitsotakis-i-ellada-ginetai-pyli-gia-to-amerikaniko-lng-pros-tin-kentriki-kai-anatoliki-eyropi",
+      "title": "Κυριάκος Μητσοτάκης: Η Ελλάδα γίνεται πύλη για το αμερικανικό Lng προς την Κεντρική και Ανατολική Ευρώπη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/5442608-1024x683.jpg",
+      "text": "Κυριάκος Μητσοτάκης: Η Ελλάδα γίνεται πύλη για το αμερικανικό Lng προς την Κεντρική και Ανατολική Ευρώπη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-08T07:36:52.662Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/kyriakos-mitsotakis-i-ellada-ginetai-pyli-gia-to-amerikaniko-lng-pros-tin-kentriki-kai-anatoliki-eyropi"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
