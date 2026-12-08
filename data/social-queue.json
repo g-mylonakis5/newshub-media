@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261208074955-news-i-nestle-diereyna-pithani-kyvernoepithesi-chaker-zitoyn-80-ekat-dolaria-se-kryptonomismata-gia-lytra",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/i-nestle-diereyna-pithani-kyvernoepithesi-chaker-zitoyn-80-ekat-dolaria-se-kryptonomismata-gia-lytra",
-      "title": "Η Nestlé διερευνά πιθανή κυβερνοεπίθεση: Χάκερ ζητούν 80 εκατ. δολάρια σε κρυπτονομίσματα για λύτρα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/chaker.jpg",
-      "text": "Η Nestlé διερευνά πιθανή κυβερνοεπίθεση: Χάκερ ζητούν 80 εκατ. δολάρια σε κρυπτονομίσματα για λύτρα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-08T07:49:55.878Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/i-nestle-diereyna-pithani-kyvernoepithesi-chaker-zitoyn-80-ekat-dolaria-se-kryptonomismata-gia-lytra"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261208074955-news-i-nestle-diereyna-pithani-kyvernoepithesi-chaker-zitoyn-80-ekat-dolaria-se-kryptonomismata-gia-lytra",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/i-nestle-diereyna-pithani-kyvernoepithesi-chaker-zitoyn-80-ekat-dolaria-se-kryptonomismata-gia-lytra",
+      "title": "Η Nestlé διερευνά πιθανή κυβερνοεπίθεση: Χάκερ ζητούν 80 εκατ. δολάρια σε κρυπτονομίσματα για λύτρα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/chaker.jpg",
+      "text": "Η Nestlé διερευνά πιθανή κυβερνοεπίθεση: Χάκερ ζητούν 80 εκατ. δολάρια σε κρυπτονομίσματα για λύτρα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-08T07:49:55.878Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/i-nestle-diereyna-pithani-kyvernoepithesi-chaker-zitoyn-80-ekat-dolaria-se-kryptonomismata-gia-lytra",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292357632156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292357632156174",
+          "at": "2026-12-08T07:50:13.335Z"
+        }
+      }
     },
     {
       "id": "20261208074913-news-ierapetra-to-kryo-kai-oi-kakes-synthikes-diaviosis-oi-logoi-poy-apochorisan-apo-to-minos-oi-metanastes",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122291179514156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291179514156174",
           "at": "2026-11-28T22:22:12.859Z"
-        }
-      }
-    },
-    {
-      "id": "20261128215121-news-synantisi-oikoymenikoy-patriarchi-me-tasoyla-sto-fanari-emfasi-stin-ellinotoyrkiki-proseggisi-kai-ti-diafylaxi-tis-romiosynis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/politiki/synantisi-oikoymenikoy-patriarchi-me-tasoyla-sto-fanari-emfasi-stin-ellinotoyrkiki-proseggisi-kai-ti-diafylaxi-tis-romiosynis",
-      "title": "Συνάντηση Οικουμενικού Πατριάρχη  με Τασούλα στο Φανάρι: Έμφαση στην ελληνοτουρκική προσέγγιση και τη διαφύλαξη της Ρωμιοσύνης",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/tasoulas-bartholomaios-ape.jpg",
-      "text": "Συνάντηση Οικουμενικού Πατριάρχη  με Τασούλα στο Φανάρι: Έμφαση στην ελληνοτουρκική προσέγγιση και τη διαφύλαξη της Ρωμιοσύνης",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-28T21:51:21.760Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/politiki/synantisi-oikoymenikoy-patriarchi-me-tasoyla-sto-fanari-emfasi-stin-ellinotoyrkiki-proseggisi-kai-ti-diafylaxi-tis-romiosynis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291175488156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291175488156174",
-          "at": "2026-11-28T21:51:37.765Z"
         }
       }
     }
