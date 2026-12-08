@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261208100924-news-anisychos-o-zelenski-gia-mia-pithani-niki-tis-marin-lepen-stis-gallikes-ekloges",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/anisychos-o-zelenski-gia-mia-pithani-niki-tis-marin-lepen-stis-gallikes-ekloges",
-      "title": "Ανήσυχος ο Ζελένσκι για μια πιθανή νίκη της Μαρίν Λεπέν στις γαλλικές εκλογές",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/60565c3e-ap26323612969063.jpg",
-      "text": "Ανήσυχος ο Ζελένσκι για μια πιθανή νίκη της Μαρίν Λεπέν στις γαλλικές εκλογές",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-08T10:09:24.962Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/anisychos-o-zelenski-gia-mia-pithani-niki-tis-marin-lepen-stis-gallikes-ekloges"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261208100924-news-anisychos-o-zelenski-gia-mia-pithani-niki-tis-marin-lepen-stis-gallikes-ekloges",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/anisychos-o-zelenski-gia-mia-pithani-niki-tis-marin-lepen-stis-gallikes-ekloges",
+      "title": "Ανήσυχος ο Ζελένσκι για μια πιθανή νίκη της Μαρίν Λεπέν στις γαλλικές εκλογές",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/60565c3e-ap26323612969063.jpg",
+      "text": "Ανήσυχος ο Ζελένσκι για μια πιθανή νίκη της Μαρίν Λεπέν στις γαλλικές εκλογές",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-08T10:09:24.962Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/anisychos-o-zelenski-gia-mia-pithani-niki-tis-marin-lepen-stis-gallikes-ekloges",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292370922156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292370922156174",
+          "at": "2026-12-08T10:09:50.253Z"
+        }
+      }
     },
     {
       "id": "20261208100456-news-tramp-apeilei-na-aposyrei-ta-amerikanika-strateymata-apo-eyropi-asia-kai-afriki-an-oi-dimokratikoi-prokalesoyn-shutdown",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122291222396156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291222396156174",
           "at": "2026-11-29T06:54:30.279Z"
-        }
-      }
-    },
-    {
-      "id": "20261129065236-news-kakokairia-akraia-fainomena-tin-kyriaki-kataigides-chionia-kai-ripes-anemon-eos-120-chlm-ora-1",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/kakokairia-akraia-fainomena-tin-kyriaki-kataigides-chionia-kai-ripes-anemon-eos-120-chlm-ora-1",
-      "title": "Κακοκαιρία: Ακραία φαινόμενα την Κυριακή – Καταιγίδες, χιόνια και ριπές ανέμων έως 120 χλμ./ώρα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/broche-pexels.jpg",
-      "text": "Κακοκαιρία: Ακραία φαινόμενα την Κυριακή – Καταιγίδες, χιόνια και ριπές ανέμων έως 120 χλμ./ώρα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-29T06:52:36.194Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/ellada/kakokairia-akraia-fainomena-tin-kyriaki-kataigides-chionia-kai-ripes-anemon-eos-120-chlm-ora-1",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291222276156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291222276156174",
-          "at": "2026-11-29T06:52:59.488Z"
         }
       }
     }
