@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261208054601-news-giortes-gia-oloys-ti-proionta-tha-perilamvanei-i-lista-nees-dieykriniseis-gia-tis-meioseis-stis-times",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/giortes-gia-oloys-ti-proionta-tha-perilamvanei-i-lista-nees-dieykriniseis-gia-tis-meioseis-stis-times",
+      "title": "Γιορτές για όλους»: Τι προϊόντα θα περιλαμβάνει η λίστα – Νέες διευκρινίσεις για τις μειώσεις στις τιμές",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/giortes.jpg",
+      "text": "Γιορτές για όλους»: Τι προϊόντα θα περιλαμβάνει η λίστα – Νέες διευκρινίσεις για τις μειώσεις στις τιμές",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-08T05:46:01.475Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/oikonomia/giortes-gia-oloys-ti-proionta-tha-perilamvanei-i-lista-nees-dieykriniseis-gia-tis-meioseis-stis-times"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
