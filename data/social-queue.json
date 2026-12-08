@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261208074955-news-i-nestle-diereyna-pithani-kyvernoepithesi-chaker-zitoyn-80-ekat-dolaria-se-kryptonomismata-gia-lytra",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/i-nestle-diereyna-pithani-kyvernoepithesi-chaker-zitoyn-80-ekat-dolaria-se-kryptonomismata-gia-lytra",
+      "title": "Η Nestlé διερευνά πιθανή κυβερνοεπίθεση: Χάκερ ζητούν 80 εκατ. δολάρια σε κρυπτονομίσματα για λύτρα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/chaker.jpg",
+      "text": "Η Nestlé διερευνά πιθανή κυβερνοεπίθεση: Χάκερ ζητούν 80 εκατ. δολάρια σε κρυπτονομίσματα για λύτρα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-08T07:49:55.878Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/i-nestle-diereyna-pithani-kyvernoepithesi-chaker-zitoyn-80-ekat-dolaria-se-kryptonomismata-gia-lytra"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
