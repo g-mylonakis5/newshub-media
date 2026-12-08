@@ -1,5 +1,29 @@
 [
   {
+    "id": "mesara-me-cheiropedes-treis-andres-gia-paranomi-katochi-oplon-kai-zooklopi",
+    "title": "Μεσαρά: Με χειροπέδες τρείς άνδρες για παράνομη κατοχή όπλων και ζωοκλοπή",
+    "url": "https://www.newshub.gr/el/kriti/mesara-me-cheiropedes-treis-andres-gia-paranomi-katochi-oplon-kai-zooklopi",
+    "date": "2026-12-08T13:15:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/mesara.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/8-12/mesara.jpg",
+    "summary": "Στο πλαίσιο των δράσεων που εκπονεί η Διευθυνση Αστυνομίας Ηρακλείου για την καταπολέμηση της παράνομης οπλοκατοχής και μετά από αξιοποίηση πληροφοριών που π...",
+    "author": null,
+    "featured": false
+  },
+  {
+    "id": "ena-vima-pio-konta-stin-ylopoiisi-o-neos-komvos-sti-l-62-martyron-egkrithikan-ta-teychi-dimopratisis",
+    "title": "Ένα βήμα πιο κοντά στην υλοποίηση ο νέος κόμβος στη Λ. 62 Μαρτύρων-Εγκρίθηκαν τα τεύχη δημοπράτησης",
+    "url": "https://www.newshub.gr/el/kriti/ena-vima-pio-konta-stin-ylopoiisi-o-neos-komvos-sti-l-62-martyron-egkrithikan-ta-teychi-dimopratisis",
+    "date": "2026-12-08T13:10:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/kombos-1.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/8-12/kombos-1.jpg",
+    "summary": "Ένα ακόμα βήμα πιο κοντά στην υλοποίηση έρχεται η κατασκευή του νέου κόμβου στη συμβολή των οδών Πετράκη, Ρεστιβάκη, Φραγκάκη, Μεσαράς και Λ. 62 Μα...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "aichmes-polaki-sto-dimarcho-chanion-gia-ti-fiesta-ton-egkainion-sti-dimotiki-agora-poy-den-einai-akoma-etoimi-na-leitoyrgisei-vinteo",
     "title": "Αιχμές Πολάκη στο Δήμαρχο Χανίων για τη φιέστα των εγκαινίων στη Δημοτική Αγορά που δεν είναι ακόμα έτοιμη να λειτουργήσει (Βίντεο)",
     "url": "https://www.newshub.gr/el/kriti/aichmes-polaki-sto-dimarcho-chanion-gia-ti-fiesta-ton-egkainion-sti-dimotiki-agora-poy-den-einai-akoma-etoimi-na-leitoyrgisei-vinteo",
@@ -57,7 +81,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/8-12/org.jpg",
     "summary": "Σε μια πράξη ζωής προχώρησε η οικογένεια 41χρονου που νοσηλευόταν εγκεφαλικά νεκρός στη ΜΕΘ του Βενιζελείου Νοσοκομείου Ηρακλείου.\r\n\r\nΈδωσε τη συγκ...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "vouchers-50-ekat-eyro-gia-oikogeneies-me-paidia-amea-se-oreina-choria-kai-nisia",
@@ -213,7 +237,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/8-12/oppp.jpg",
     "summary": "Τα ονόματα τουλάχιστον 10 πολιτικών προσώπων, από τα οποία τα τρία αναφέρονται για πρώτη φορά, περιλαμβάνονται στον νέο δικαστικό φάκελο για το σκά...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "i-kina-voitha-to-iran-na-xanachtisei-to-oplostasio-toy",
@@ -7212,30 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/ite.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/3-12/ite.jpg",
     "summary": "Στην αναγνωρισμένη λίστα Ερευνητών με την υψηλότερη Επίδραση παγκοσμίως, του Clarivate Analytics για το 2026, συγκαταλέγονται ο καθ. Γιάννης Βόντας, Διευθυντ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "syntaxeis-noritera-sta-atm-tha-mpoyn-ta-chrimata-ti-ischyei-apo-simera-gia-120-doseis",
-    "title": "Συντάξεις: Νωρίτερα στα ΑΤΜ θα μπουν τα χρήματα – Τι ισχύει από σήμερα για 120 δόσεις",
-    "url": "https://www.newshub.gr/el/oikonomia/syntaxeis-noritera-sta-atm-tha-mpoyn-ta-chrimata-ti-ischyei-apo-simera-gia-120-doseis",
-    "date": "2026-12-03T11:00:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/syntaxiouchos-slary.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/3-12/syntaxiouchos-slary.jpg",
-    "summary": "Νωρίτερα και πριν από τα Χριστούγεννα και συγκεκριμένα 22 και 24 Δεκεμβρίου θα καταβληθούν οι αυξημένες κατά 2,9% συντάξεις Ιανουαρίου ανακοίνωσε η Υπουργός ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "giorgos-lykokapis-to-kathestos-chaftar-apokomizei-ofeli-apo-tin-paranomi-metanasteysi-podcast",
-    "title": "Γιώργος Λυκοκάπης: Το καθεστώς Χαφτάρ αποκομίζει οφέλη από την παράνομη μετανάστευση! (podcast)",
-    "url": "https://www.newshub.gr/el/geopolitiki/giorgos-lykokapis-to-kathestos-chaftar-apokomizei-ofeli-apo-tin-paranomi-metanasteysi-podcast",
-    "date": "2026-12-03T10:57:00.000Z",
-    "category": "Γεωπολιτική",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/analyseis-4.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/3-12/analyseis-4.jpg",
-    "summary": "Ο Γιώργος Λυκοκάπης, δημοσιογράφος με εμπειρία στο διεθνές ρεπορτάζ (slpress.gr, εφημ.Πελοπόννησος) μίλησε με τον Γιάννη Χαραλαμπίδη στις \"Αναλύσεις&quo...",
     "author": null,
     "featured": false
   },
