@@ -9,7 +9,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/8-12/929766329_10234959047705905_1287512139086955316_n.jpg",
     "summary": "Σε ηλικία 79 ετών «έφυγε» από τη ζωή ο σύζυγος της αντιδημάρχου Μινώα Πεδιάδας, Όλγας Δραμουντάνη. Ο Γιώργος Κουτεντάκης (Κατσοπρίνης) μετά από μ...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "kanadas-synechizomeni-ayxisi-ton-kroysmaton-topikis-metadosis-tis-mpox-sto-toronto-ekklisi-ton-archon-gia-emvoliasmo",
@@ -173,7 +173,7 @@
       "url": "https://www.newshub.gr/el/andreas-kritsotakis",
       "photo": "https://static.newshub.gr/files/2020/arthrografoi/kritsotakis.jpg"
     },
-    "featured": true
+    "featured": false
   },
   {
     "id": "chania-apagchonismos-kratoymenoy-stis-fylakes-agyias",
