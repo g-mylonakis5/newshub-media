@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261208054929-news-mitsotakis-apo-mpachrein-koini-voylisi-ton-dyo-choron-gia-enischysi-tis-dimeroys-synergasias-oi-symfonies-poy-ypegrafisan",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/mitsotakis-apo-mpachrein-koini-voylisi-ton-dyo-choron-gia-enischysi-tis-dimeroys-synergasias-oi-symfonies-poy-ypegrafisan",
-      "title": "Μητσοτάκης από Μπαχρέιν: Κοινή βούληση των δύο χωρών για ενίσχυση της διμερούς συνεργασίας - Οι συμφωνίες που υπεγράφησαν",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/7195697-1024x683.jpg",
-      "text": "Μητσοτάκης από Μπαχρέιν: Κοινή βούληση των δύο χωρών για ενίσχυση της διμερούς συνεργασίας - Οι συμφωνίες που υπεγράφησαν",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-08T05:49:29.318Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/ellada/mitsotakis-apo-mpachrein-koini-voylisi-ton-dyo-choron-gia-enischysi-tis-dimeroys-synergasias-oi-symfonies-poy-ypegrafisan"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261208054929-news-mitsotakis-apo-mpachrein-koini-voylisi-ton-dyo-choron-gia-enischysi-tis-dimeroys-synergasias-oi-symfonies-poy-ypegrafisan",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/mitsotakis-apo-mpachrein-koini-voylisi-ton-dyo-choron-gia-enischysi-tis-dimeroys-synergasias-oi-symfonies-poy-ypegrafisan",
+      "title": "Μητσοτάκης από Μπαχρέιν: Κοινή βούληση των δύο χωρών για ενίσχυση της διμερούς συνεργασίας - Οι συμφωνίες που υπεγράφησαν",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/7195697-1024x683.jpg",
+      "text": "Μητσοτάκης από Μπαχρέιν: Κοινή βούληση των δύο χωρών για ενίσχυση της διμερούς συνεργασίας - Οι συμφωνίες που υπεγράφησαν",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-08T05:49:29.318Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ellada/mitsotakis-apo-mpachrein-koini-voylisi-ton-dyo-choron-gia-enischysi-tis-dimeroys-synergasias-oi-symfonies-poy-ypegrafisan",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292346604156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292346604156174",
+          "at": "2026-12-08T05:49:45.282Z"
+        }
+      }
     },
     {
       "id": "20261208054741-news-nikos-karvelas-i-proti-synenteyxi-me-anafora-stin-krisi-stin-anna-vissi-kai-ti-nea-toy-diskografiki-synergasia",
@@ -4578,29 +4585,6 @@
           "id": "202690759587075_122291151824156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291151824156174",
           "at": "2026-11-28T18:06:27.220Z"
-        }
-      }
-    },
-    {
-      "id": "20261128180213-news-kinimatografiki-listeia-sto-peroy-koykoyloforoi-estisan-enedra-se-ochima-kai-arpaxan-valitses-me-chryso",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/kinimatografiki-listeia-sto-peroy-koykoyloforoi-estisan-enedra-se-ochima-kai-arpaxan-valitses-me-chryso",
-      "title": "Κινηματογραφική ληστεία στο Περού: Κουκουλοφόροι έστησαν ενέδρα σε όχημα και άρπαξαν βαλίτσες με χρυσό",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/peru1-1200x675.jpg",
-      "text": "Κινηματογραφική ληστεία στο Περού: Κουκουλοφόροι έστησαν ενέδρα σε όχημα και άρπαξαν βαλίτσες με χρυσό",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-28T18:02:13.824Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/kinimatografiki-listeia-sto-peroy-koykoyloforoi-estisan-enedra-se-ochima-kai-arpaxan-valitses-me-chryso",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291151440156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291151440156174",
-          "at": "2026-11-28T18:02:33.912Z"
         }
       }
     }
