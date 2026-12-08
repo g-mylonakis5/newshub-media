@@ -5316,10 +5316,16 @@ function previewHtml(a){
 
     if (p.type === 'embed' && p.kind === 'post' && p.url) {
       var pp2 = postPoia(p.url);
-      return '<figure class="art-inline"><figcaption>'
-        + (pp2 ? 'Ανάρτηση στο ' + esc(pp2) + ' — φαίνεται στη δημοσιευμένη σελίδα'
-          : 'Σύνδεσμος που δεν αναγνωρίζεται — δεν θα μπει τίποτα')
-        + '</figcaption></figure>';
+      var psrc = postSrc(p.url);
+      if (!psrc) {
+        return '<figure class="art-inline"><figcaption>'
+          + 'Σύνδεσμος που δεν αναγνωρίζεται — δεν θα μπει τίποτα</figcaption></figure>';
+      }
+      return '<figure class="post"><div class="post-box">'
+        + '<iframe src="' + esc2(psrc) + '" loading="lazy" scrolling="no"'
+        + ' style="width:100%;min-height:560px;border:0"></iframe></div>'
+        + '<figcaption class="post-cap">Στη σελίδα φορτώνει μόνο όταν την πατήσει ο αναγνώστης'
+        + ' — εδώ ανοίγει αμέσως, για να τη δεις. (' + esc2(pp2) + ')</figcaption></figure>';
     }
 
     if (p.type === 'embed' && p.id) {
@@ -5421,6 +5427,27 @@ function blockKind(b){
 // Από ποια πλατφόρμα είναι η διεύθυνση. Ο ΑΛΗΘΙΝΟΣ έλεγχος γίνεται στο
 // build.js — εδώ μόνο για να πει στον συντάκτη αν πιάστηκε ή όχι, πριν
 // πατήσει αποθήκευση.
+// Η διεύθυνση του iframe, ίδια με του build.js. Στην προεπισκόπηση
+// φορτώνει ΑΜΕΣΩΣ, χωρίς πάτημα: εδώ κοιτάει ένας συντάκτης τη δουλειά
+// του, όχι χίλιοι αναγνώστες.
+function postSrc(url){
+  var s = String(url || '').trim();
+  var m = s.match(/^https?:\/\/(?:www\.)?(?:x|twitter)\.com\/[^/]+\/status\/(\d{5,25})/i);
+  if (m) return 'https://platform.twitter.com/embed/Tweet.html?id=' + m[1] + '&theme=dark&dnt=true';
+
+  m = s.match(/^https?:\/\/(?:www\.)?instagram\.com\/(?:p|reel|tv)\/([\w-]{5,30})/i);
+  if (m) return 'https://www.instagram.com/p/' + m[1] + '/embed/';
+
+  m = s.match(/^https?:\/\/(?:www\.)?tiktok\.com\/@[\w.-]+\/video\/(\d{5,25})/i);
+  if (m) return 'https://www.tiktok.com/embed/v2/' + m[1];
+
+  if (/^https?:\/\/(?:www\.|web\.|m\.)?facebook\.com\/\S+$/i.test(s)) {
+    return 'https://www.facebook.com/plugins/post.php?href=' + encodeURIComponent(s)
+      + '&show_text=true&width=500';
+  }
+  return '';
+}
+
 function postPoia(url){
   var s = String(url || '').trim();
   if (/^https?:\/\/(www\.)?(x|twitter)\.com\/[^/]+\/status\/\d{5,25}/i.test(s)) return 'X';
