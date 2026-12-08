@@ -1,54 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261208074842-news-dimoskopisi-alco-sto-23-3-i-nd-sto-13-8-i-elas-kai-sto-11-4-to-pasok",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/politiki/dimoskopisi-alco-sto-23-3-i-nd-sto-13-8-i-elas-kai-sto-11-4-to-pasok",
-      "title": "Δημοσκόπηση Alco: Στο 23,3% η ΝΔ, στο 13,8% η ΕΛΑΣ και στο 11,4% το ΠΑΣΟΚ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/ddddddddddddddddd.jpg",
-      "text": "Δημοσκόπηση Alco: Στο 23,3% η ΝΔ, στο 13,8% η ΕΛΑΣ και στο 11,4% το ΠΑΣΟΚ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-08T07:48:42.179Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/politiki/dimoskopisi-alco-sto-23-3-i-nd-sto-13-8-i-elas-kai-sto-11-4-to-pasok"
-    },
-    {
-      "id": "20261208074823-news-kykloforise-to-proto-treiler-toy-spider-man-beyond-the-spider-verse-deite-to",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/sugar/kykloforise-to-proto-treiler-toy-spider-man-beyond-the-spider-verse-deite-to",
-      "title": "Κυκλοφόρησε το πρώτο τρέιλερ του «spider-man: Beyond The Spider-verse» - Δείτε το",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/spider-man__beyond_the_spider-verse.jpg",
-      "text": "Κυκλοφόρησε το πρώτο τρέιλερ του «spider-man: Beyond The Spider-verse» - Δείτε το",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-08T07:48:23.845Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/sugar/kykloforise-to-proto-treiler-toy-spider-man-beyond-the-spider-verse-deite-to"
-    },
-    {
-      "id": "20261208074758-news-o-anamorfotis-toy-ellinikoy-theatroy-karolos-koyn-apokta-to-diko-toy-moyseio-stin-plaka",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/istoria-politismos/o-anamorfotis-toy-ellinikoy-theatroy-karolos-koyn-apokta-to-diko-toy-moyseio-stin-plaka",
-      "title": "Ο αναμορφωτής του ελληνικού θεάτρου Κάρολος Κουν αποκτά το δικό του μουσείο στην Πλάκα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/moyseio-karolos-koyn.jpg",
-      "text": "Ο αναμορφωτής του ελληνικού θεάτρου Κάρολος Κουν αποκτά το δικό του μουσείο στην Πλάκα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-08T07:47:58.729Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/istoria-politismos/o-anamorfotis-toy-ellinikoy-theatroy-karolos-koyn-apokta-to-diko-toy-moyseio-stin-plaka"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -63,6 +15,75 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261208074842-news-dimoskopisi-alco-sto-23-3-i-nd-sto-13-8-i-elas-kai-sto-11-4-to-pasok",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/politiki/dimoskopisi-alco-sto-23-3-i-nd-sto-13-8-i-elas-kai-sto-11-4-to-pasok",
+      "title": "Δημοσκόπηση Alco: Στο 23,3% η ΝΔ, στο 13,8% η ΕΛΑΣ και στο 11,4% το ΠΑΣΟΚ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/ddddddddddddddddd.jpg",
+      "text": "Δημοσκόπηση Alco: Στο 23,3% η ΝΔ, στο 13,8% η ΕΛΑΣ και στο 11,4% το ΠΑΣΟΚ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-08T07:48:42.179Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/politiki/dimoskopisi-alco-sto-23-3-i-nd-sto-13-8-i-elas-kai-sto-11-4-to-pasok",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292357194156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292357194156174",
+          "at": "2026-12-08T07:49:01.679Z"
+        }
+      }
+    },
+    {
+      "id": "20261208074823-news-kykloforise-to-proto-treiler-toy-spider-man-beyond-the-spider-verse-deite-to",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/sugar/kykloforise-to-proto-treiler-toy-spider-man-beyond-the-spider-verse-deite-to",
+      "title": "Κυκλοφόρησε το πρώτο τρέιλερ του «spider-man: Beyond The Spider-verse» - Δείτε το",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/spider-man__beyond_the_spider-verse.jpg",
+      "text": "Κυκλοφόρησε το πρώτο τρέιλερ του «spider-man: Beyond The Spider-verse» - Δείτε το",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-08T07:48:23.845Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/sugar/kykloforise-to-proto-treiler-toy-spider-man-beyond-the-spider-verse-deite-to",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292357224156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292357224156174",
+          "at": "2026-12-08T07:49:04.652Z"
+        }
+      }
+    },
+    {
+      "id": "20261208074758-news-o-anamorfotis-toy-ellinikoy-theatroy-karolos-koyn-apokta-to-diko-toy-moyseio-stin-plaka",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/istoria-politismos/o-anamorfotis-toy-ellinikoy-theatroy-karolos-koyn-apokta-to-diko-toy-moyseio-stin-plaka",
+      "title": "Ο αναμορφωτής του ελληνικού θεάτρου Κάρολος Κουν αποκτά το δικό του μουσείο στην Πλάκα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/moyseio-karolos-koyn.jpg",
+      "text": "Ο αναμορφωτής του ελληνικού θεάτρου Κάρολος Κουν αποκτά το δικό του μουσείο στην Πλάκα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-08T07:47:58.729Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/istoria-politismos/o-anamorfotis-toy-ellinikoy-theatroy-karolos-koyn-apokta-to-diko-toy-moyseio-stin-plaka",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292357248156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292357248156174",
+          "at": "2026-12-08T07:49:06.804Z"
+        }
+      }
     },
     {
       "id": "20261208073652-news-kyriakos-mitsotakis-i-ellada-ginetai-pyli-gia-to-amerikaniko-lng-pros-tin-kentriki-kai-anatoliki-eyropi",
@@ -4565,75 +4586,6 @@
           "id": "202690759587075_122291175026156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291175026156174",
           "at": "2026-11-28T21:49:19.219Z"
-        }
-      }
-    },
-    {
-      "id": "20261128214208-news-pos-na-xefloydizontai-eykola-ta-ayga-ta-pio-sychna-lathi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/sugar/pos-na-xefloydizontai-eykola-ta-ayga-ta-pio-sychna-lathi",
-      "title": "Πώς να ξεφλουδίζονται εύκολα τα αυγά  - Τα πιο συχνά λάθη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/auga-pexels.-ok.jpg",
-      "text": "Πώς να ξεφλουδίζονται εύκολα τα αυγά  - Τα πιο συχνά λάθη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-28T21:42:08.051Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/sugar/pos-na-xefloydizontai-eykola-ta-ayga-ta-pio-sychna-lathi",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291173430156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291173430156174",
-          "at": "2026-11-28T21:42:24.774Z"
-        }
-      }
-    },
-    {
-      "id": "20261128211625-news-ipa-senario-gia-mia-maziki-kyvernoepithesi-ikani-na-prokalesei-genikeymeno-mplakaoyt-oi-exi-vathmides-synagermoy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/tech-hub/ipa-senario-gia-mia-maziki-kyvernoepithesi-ikani-na-prokalesei-genikeymeno-mplakaoyt-oi-exi-vathmides-synagermoy",
-      "title": "ΗΠΑ - Σενάριο για μια μαζική κυβερνοεπίθεση ικανή να προκαλέσει γενικευμένο μπλακάουτ: Οι έξι βαθμίδες συναγερμού",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/apate-pexels.jpg",
-      "text": "ΗΠΑ - Σενάριο για μια μαζική κυβερνοεπίθεση ικανή να προκαλέσει γενικευμένο μπλακάουτ: Οι έξι βαθμίδες συναγερμού",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-28T21:16:25.401Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/tech-hub/ipa-senario-gia-mia-maziki-kyvernoepithesi-ikani-na-prokalesei-genikeymeno-mplakaoyt-oi-exi-vathmides-synagermoy",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291171654156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291171654156174",
-          "at": "2026-11-28T21:16:44.575Z"
-        }
-      }
-    },
-    {
-      "id": "20261128211026-news-ta-trofima-poy-trome-kathimerina-kai-ayxanoyn-eos-47-ton-kindyno-emfragmatos",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ygeia/ta-trofima-poy-trome-kathimerina-kai-ayxanoyn-eos-47-ton-kindyno-emfragmatos",
-      "title": "Τα τρόφιμα που τρώμε καθημερινά και αυξάνουν έως 47% τον κίνδυνο εμφράγματος",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/hd-wallpaper-1487599_1280-1024x727.jpg",
-      "text": "Τα τρόφιμα που τρώμε καθημερινά και αυξάνουν έως 47% τον κίνδυνο εμφράγματος",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-28T21:10:26.574Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/ygeia/ta-trofima-poy-trome-kathimerina-kai-ayxanoyn-eos-47-ton-kindyno-emfragmatos",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291171336156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291171336156174",
-          "at": "2026-11-28T21:10:45.048Z"
         }
       }
     }
