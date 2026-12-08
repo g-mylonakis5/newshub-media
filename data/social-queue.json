@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261208054929-news-mitsotakis-apo-mpachrein-koini-voylisi-ton-dyo-choron-gia-enischysi-tis-dimeroys-synergasias-oi-symfonies-poy-ypegrafisan",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/mitsotakis-apo-mpachrein-koini-voylisi-ton-dyo-choron-gia-enischysi-tis-dimeroys-synergasias-oi-symfonies-poy-ypegrafisan",
+      "title": "Μητσοτάκης από Μπαχρέιν: Κοινή βούληση των δύο χωρών για ενίσχυση της διμερούς συνεργασίας - Οι συμφωνίες που υπεγράφησαν",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/7195697-1024x683.jpg",
+      "text": "Μητσοτάκης από Μπαχρέιν: Κοινή βούληση των δύο χωρών για ενίσχυση της διμερούς συνεργασίας - Οι συμφωνίες που υπεγράφησαν",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-08T05:49:29.318Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ellada/mitsotakis-apo-mpachrein-koini-voylisi-ton-dyo-choron-gia-enischysi-tis-dimeroys-synergasias-oi-symfonies-poy-ypegrafisan"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
