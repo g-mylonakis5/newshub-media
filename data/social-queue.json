@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261208100401-news-royte-i-techniti-noimosyni-mporei-na-spasei-tin-kryptografisi-toy-nato-noritera-apo-to-anamenomeno",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/royte-i-techniti-noimosyni-mporei-na-spasei-tin-kryptografisi-toy-nato-noritera-apo-to-anamenomeno",
-      "title": "Ρούτε: Η τεχνητή νοημοσύνη μπορεί να σπάσει την κρυπτογράφηση του ΝΑΤΟ νωρίτερα από το αναμενόμενο",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/rutte-1200x800.jpg",
-      "text": "Ρούτε: Η τεχνητή νοημοσύνη μπορεί να σπάσει την κρυπτογράφηση του ΝΑΤΟ νωρίτερα από το αναμενόμενο",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-08T10:04:01.230Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/royte-i-techniti-noimosyni-mporei-na-spasei-tin-kryptografisi-toy-nato-noritera-apo-to-anamenomeno"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261208100401-news-royte-i-techniti-noimosyni-mporei-na-spasei-tin-kryptografisi-toy-nato-noritera-apo-to-anamenomeno",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/royte-i-techniti-noimosyni-mporei-na-spasei-tin-kryptografisi-toy-nato-noritera-apo-to-anamenomeno",
+      "title": "Ρούτε: Η τεχνητή νοημοσύνη μπορεί να σπάσει την κρυπτογράφηση του ΝΑΤΟ νωρίτερα από το αναμενόμενο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/rutte-1200x800.jpg",
+      "text": "Ρούτε: Η τεχνητή νοημοσύνη μπορεί να σπάσει την κρυπτογράφηση του ΝΑΤΟ νωρίτερα από το αναμενόμενο",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-08T10:04:01.230Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/royte-i-techniti-noimosyni-mporei-na-spasei-tin-kryptografisi-toy-nato-noritera-apo-to-anamenomeno",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292370484156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292370484156174",
+          "at": "2026-12-08T10:04:24.894Z"
+        }
+      }
     },
     {
       "id": "20261208074955-news-i-nestle-diereyna-pithani-kyvernoepithesi-chaker-zitoyn-80-ekat-dolaria-se-kryptonomismata-gia-lytra",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122291179652156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291179652156174",
           "at": "2026-11-28T22:23:45.811Z"
-        }
-      }
-    },
-    {
-      "id": "20261128222158-news-to-neo-topio-gia-toys-syntaxioychoys-to-2027-oi-treis-paremvaseis-gia-enischysi-sta-eisodimata",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/to-neo-topio-gia-toys-syntaxioychoys-to-2027-oi-treis-paremvaseis-gia-enischysi-sta-eisodimata",
-      "title": "Το νέο τοπίο για τους συνταξιούχους το 2027– Οι τρεις παρεμβάσεις για ενίσχυση στα εισοδήματα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/syntaxiouchoi-giagiades-pappoudes.jpg",
-      "text": "Το νέο τοπίο για τους συνταξιούχους το 2027– Οι τρεις παρεμβάσεις για ενίσχυση στα εισοδήματα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-28T22:21:58.412Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/oikonomia/to-neo-topio-gia-toys-syntaxioychoys-to-2027-oi-treis-paremvaseis-gia-enischysi-sta-eisodimata",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291179514156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291179514156174",
-          "at": "2026-11-28T22:22:12.859Z"
         }
       }
     }
