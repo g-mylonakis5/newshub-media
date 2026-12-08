@@ -1,5 +1,17 @@
 [
   {
+    "id": "skandalo-opekepe-erchontai-nees-dioxeis-gia-10-politika-prosopa-emploki-kai-proin-ypoyrgoy",
+    "title": "Σκάνδαλο ΟΠΕΚΕΠΕ: Έρχονται νέες διώξεις για 10 πολιτικά πρόσωπα-Εμπλοκή και πρώην υπουργού",
+    "url": "https://www.newshub.gr/el/kriti/skandalo-opekepe-erchontai-nees-dioxeis-gia-10-politika-prosopa-emploki-kai-proin-ypoyrgoy",
+    "date": "2026-12-08T11:30:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/oppp.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/8-12/oppp.jpg",
+    "summary": "Τα ονόματα τουλάχιστον 10 πολιτικών προσώπων, από τα οποία τα τρία αναφέρονται για πρώτη φορά, περιλαμβάνονται στον νέο δικαστικό φάκελο για το σκά...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "i-kina-voitha-to-iran-na-xanachtisei-to-oplostasio-toy",
     "title": "Η Κίνα βοηθά το Ιράν να ξαναχτίσει το οπλοστάσιό του",
     "url": "https://www.newshub.gr/el/geopolitiki/i-kina-voitha-to-iran-na-xanachtisei-to-oplostasio-toy",
@@ -153,7 +165,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/8-12/kourtakes-eurokinissi.jpg",
     "summary": "Το δρόμο για τη φυλακή παίρνει τελικώς ο Γιάννης Κουρτάκης, με βούλευμα του Συμβουλίου Πλημμελειοδικών Αθηνών, που ανέλαβε να «λύσει» τη διαφωνία...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "maikl-tzorntan-ekane-dorea-20-ekatommyrion-dolarion-gia-ti-stirixi-ton-proin-paikton-toy-nba",
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/20261201_193643.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/3-12/20261201_193643.jpg",
     "summary": "Συνάντηση φορέων πραγματοποιήθηκε στο Εργατικό Κέντρο Ηρακλείου, στο πλαίσιο της κοινωνικής πρωτοβουλίας και ψηφιακής πλατφόρμας «Αρκετά! Έχο...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "moires-synelifthi-o-ergodotis-toy-28chronoy-poy-epese-apo-taratsa-kai-traymatistike",
-    "title": "Μοίρες: Συνελήφθη ο εργοδότης του 28χρονου που έπεσε από ταράτσα και τραυματίστηκε",
-    "url": "https://www.newshub.gr/el/kriti/moires-synelifthi-o-ergodotis-toy-28chronoy-poy-epese-apo-taratsa-kai-traymatistike",
-    "date": "2026-12-03T08:50:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/oooobbeb.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/3-12/oooobbeb.jpg",
-    "summary": "Ένας 46χρονος συνελήφθη από την ΕΛΑΣ, και στη συνέχεια αφέθηκε ελεύθερος, για την πτώση και τον τραυματισμό 28χρονου που εργαζόταν για λογαριασμό του σε...",
     "author": null,
     "featured": false
   },
