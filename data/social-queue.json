@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261208214404-news-anapirika-epidomata-poia-ayxanontai-kai-poso-allazei-to-poso",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/anapirika-epidomata-poia-ayxanontai-kai-poso-allazei-to-poso",
-      "title": "Αναπηρικά επιδόματα: Ποια αυξάνονται και πόσο αλλάζει το ποσό",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/amea-pexels.jpg",
-      "text": "Αναπηρικά επιδόματα: Ποια αυξάνονται και πόσο αλλάζει το ποσό",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-08T21:44:04.119Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/anapirika-epidomata-poia-ayxanontai-kai-poso-allazei-to-poso"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261208214404-news-anapirika-epidomata-poia-ayxanontai-kai-poso-allazei-to-poso",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/anapirika-epidomata-poia-ayxanontai-kai-poso-allazei-to-poso",
+      "title": "Αναπηρικά επιδόματα: Ποια αυξάνονται και πόσο αλλάζει το ποσό",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/amea-pexels.jpg",
+      "text": "Αναπηρικά επιδόματα: Ποια αυξάνονται και πόσο αλλάζει το ποσό",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-08T21:44:04.119Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/anapirika-epidomata-poia-ayxanontai-kai-poso-allazei-to-poso",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292438134156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292438134156174",
+          "at": "2026-12-08T21:44:20.044Z"
+        }
+      }
     },
     {
       "id": "20261208210416-video-Sn4cgzdAQ5M",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122291240864156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291240864156174",
           "at": "2026-11-29T10:49:43.002Z"
-        }
-      }
-    },
-    {
-      "id": "20261129075051-news-simera-i-pio-dyskoli-imera-tis-kakokairias-argos-oi-perioches-poy-einai-sto-kokkino-apo-deytera-ta-fainomena-katevainoyn-kriti",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/simera-i-pio-dyskoli-imera-tis-kakokairias-argos-oi-perioches-poy-einai-sto-kokkino-apo-deytera-ta-fainomena-katevainoyn-kriti",
-      "title": "Σήμερα η πιο δύσκολη ημέρα της κακοκαιρίας «Άργος»-Οι περιοχές που είναι στο «κόκκινο»-Από Δευτέρα τα φαινόμενα κατεβαίνουν Κρήτη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/kerkyra-1.jpg",
-      "text": "Σήμερα η πιο δύσκολη ημέρα της κακοκαιρίας «Άργος»-Οι περιοχές που είναι στο «κόκκινο»-Από Δευτέρα τα φαινόμενα κατεβαίνουν Κρήτη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-29T07:50:51.897Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/simera-i-pio-dyskoli-imera-tis-kakokairias-argos-oi-perioches-poy-einai-sto-kokkino-apo-deytera-ta-fainomena-katevainoyn-kriti",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291227904156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291227904156174",
-          "at": "2026-11-29T07:51:07.954Z"
         }
       }
     }
