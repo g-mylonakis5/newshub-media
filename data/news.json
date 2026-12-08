@@ -9,7 +9,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/8-12/trntrnrt.jpg",
     "summary": "Δικογραφία με την οποία διερευνώνται οι ευθύνες δημάρχων, διευθυντών υπηρεσιών και άλλων υπηρεσιακών στελεχών σε τουλάχιστον 50 δήμους της χώρας &ndash; από ...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "enisa-gia-kyvernoepitheseis-stin-ellada-sto-stochastro-i-dimosia-dioikisi-mporoyn-na-pareisfrisoyn-stis-ekloges",
@@ -117,7 +117,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/8-11/mathites-sxoleio-kryo.jpg",
     "summary": "Χωρίς θέρμανση παραμένουν οι μαθητές του 2ου Δημοτικού Σχολείου Νέας Αλικαρνασσού τις τελευταίες μέρες που ο υδράργυρος κυμαίνεται σε χαμηλά επίπεδα,&nb...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "nikotini-pos-epireazei-ton-anaptyssomeno-egkefalo-ti-deichnei-nea-meleti",
