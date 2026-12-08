@@ -1,5 +1,17 @@
 [
   {
+    "id": "pothen-esches-anoigei-xana-i-platforma-me-kodiko-mias-chrisis-to-schedio-meta-tin-kyvernoepithesi-sti-ggpp-1",
+    "title": "Πόθεν έσχες: Ανοίγει ξανά η πλατφόρμα, με κωδικό μίας χρήσης – Το σχέδιο μετά την κυβερνοεπίθεση στη ΓΓΠΠ",
+    "url": "https://www.newshub.gr/el/oikonomia/pothen-esches-anoigei-xana-i-platforma-me-kodiko-mias-chrisis-to-schedio-meta-tin-kyvernoepithesi-sti-ggpp-1",
+    "date": "2026-12-08T08:24:00.000Z",
+    "category": "Οικονομία",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/pothen-esches.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/8-12/pothen-esches.jpg",
+    "summary": "Μέσα στο επόμενο τριήμερο αναμένεται να ανοίξει ξανά η πλατφόρμα του πόθεν έσχες, pothen.gr, με την είσοδο των χρηστών να γίνεται πλέον με κωδικό μιας χρήσης...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "opeka-xekina-simera-i-dianomi-scholikon-geymaton-se-125-epipleon-scholeia-tis-choras",
     "title": "ΟΠΕΚΑ: Ξεκινά σήμερα η διανομή σχολικών γευμάτων σε 125 επιπλέον σχολεία της χώρας",
     "url": "https://www.newshub.gr/el/ellada/opeka-xekina-simera-i-dianomi-scholikon-geymaton-se-125-epipleon-scholeia-tis-choras",
@@ -21,7 +33,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/8-12/scholeio-3.jpg",
     "summary": "Νέος κύκλος μαθητικών κινητοποιήσεων βρίσκεται σε εξέλιξη στην ευρύτερη περιοχή του Ηρακλείου, με επτά Γυμνάσια και Λύκεια να παραμένουν σήμερα κλειστά λόγω ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "pizza-fan-i-etaireia-prochorise-stin-pliromi-misthon-kai-doron-christoygennon-se-2-900-ergazomenoys-se-katastimata-kai-grafeia",
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/dee-lonko.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/3-12/dee-lonko.jpg",
     "summary": "Με υψηλές χρεώσεις ηλεκτρικής ενέργειας μπαίνουν στον χειμώνα τα νοικοκυριά, καθώς η μέση τιμή της κιλοβατώρας στα πράσινα τιμολόγια διαμορφώνεται τον Δεκέμβ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "volvo-ptosi-ton-poliseon-kata-17-to-fthinoporo",
-    "title": "Volvo: Πτώση των πωλήσεων κατά 17% το φθινόπωρο",
-    "url": "https://www.newshub.gr/el/oikonomia/volvo-ptosi-ton-poliseon-kata-17-to-fthinoporo",
-    "date": "2026-12-03T05:51:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/erphnphgngph.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/3-12/erphnphgngph.jpg",
-    "summary": "Οι πωλήσεις της σουηδικής αυτοκινητοβιομηχανίας Volvo υποχώρησαν κατά 17% σε ετήσια βάση το τρίμηνο που έληξε τον Νοέμβριο, καθώς πούλησε συνολικά 150.919 οχ...",
     "author": null,
     "featured": false
   },
