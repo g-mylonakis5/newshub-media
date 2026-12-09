@@ -9,7 +9,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/9-12/a7ef9d2c-denmark.jpg",
     "summary": "Άναυδοι έμειναν οι θαυμαστές της βασιλικής οικογένειας της Δανίας, όταν σε εορταστική φωτογραφία ενόψει των Χριστουγέννων, διαπίστωσαν την εκπληκτική ομοιότη...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "xekina-ayrio-to-eortastiko-orario-sta-katastimata-anoichta-tis-treis-teleytaies-kyriakes-toy-chronoy",
@@ -105,7 +105,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/9-12/bf1869c0-filakes-kassabeteias-pteriga-anilikon.jpg",
     "summary": "Τον δρόμο της Δικαιοσύνης παίρνει η σοκαριστική υπόθεση της συστηματικής κακοποίησης ενός 17χρονου από το Ηράκλειο Κρήτης μέσα στις φυλακές Κασσαβέτειας, καθ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "anavalletai-i-synantisi-toy-makron-me-ton-zelenski-sto-parisi",
