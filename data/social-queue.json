@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261209063846-news-eyropaikos-organismos-kyvernoasfaleias-kindynos-apostatheropoiisis-kai-epireasmoy-eklogon-apo-tis-epitheseis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/eyropaikos-organismos-kyvernoasfaleias-kindynos-apostatheropoiisis-kai-epireasmoy-eklogon-apo-tis-epitheseis",
+      "title": "Ευρωπαϊκός Οργανισμός Κυβερνοασφάλειας: Κίνδυνος αποσταθεροποίησης και επηρεασμού εκλογών από τις επιθέσεις",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/hackers-1.jpg",
+      "text": "Ευρωπαϊκός Οργανισμός Κυβερνοασφάλειας: Κίνδυνος αποσταθεροποίησης και επηρεασμού εκλογών από τις επιθέσεις",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-09T06:38:46.262Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kosmos/eyropaikos-organismos-kyvernoasfaleias-kindynos-apostatheropoiisis-kai-epireasmoy-eklogon-apo-tis-epitheseis"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
