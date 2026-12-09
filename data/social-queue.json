@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261209143256-news-eyrovarometro-epta-stoys-10-ellines-dyskoleyontai-na-plirosoyn-toys-logariasmoys-sto-telos-toy-mina",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/eyrovarometro-epta-stoys-10-ellines-dyskoleyontai-na-plirosoyn-toys-logariasmoys-sto-telos-toy-mina",
-      "title": "Ευρωβαρόμετρο: Επτά στους 10 Έλληνες δυσκολεύονται να πληρώσουν τους λογαριασμούς στο τέλος του μήνα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/log.jpg",
-      "text": "Ευρωβαρόμετρο: Επτά στους 10 Έλληνες δυσκολεύονται να πληρώσουν τους λογαριασμούς στο τέλος του μήνα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-09T14:32:56.999Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/oikonomia/eyrovarometro-epta-stoys-10-ellines-dyskoleyontai-na-plirosoyn-toys-logariasmoys-sto-telos-toy-mina"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261209143256-news-eyrovarometro-epta-stoys-10-ellines-dyskoleyontai-na-plirosoyn-toys-logariasmoys-sto-telos-toy-mina",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/eyrovarometro-epta-stoys-10-ellines-dyskoleyontai-na-plirosoyn-toys-logariasmoys-sto-telos-toy-mina",
+      "title": "Ευρωβαρόμετρο: Επτά στους 10 Έλληνες δυσκολεύονται να πληρώσουν τους λογαριασμούς στο τέλος του μήνα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/log.jpg",
+      "text": "Ευρωβαρόμετρο: Επτά στους 10 Έλληνες δυσκολεύονται να πληρώσουν τους λογαριασμούς στο τέλος του μήνα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-09T14:32:56.999Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/oikonomia/eyrovarometro-epta-stoys-10-ellines-dyskoleyontai-na-plirosoyn-toys-logariasmoys-sto-telos-toy-mina",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292528404156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292528404156174",
+          "at": "2026-12-09T14:33:16.752Z"
+        }
+      }
     },
     {
       "id": "20261209143150-video-ooEg-5cnabA",
@@ -4578,29 +4585,6 @@
           "id": "202690759587075_122291269652156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291269652156174",
           "at": "2026-11-29T15:43:05.975Z"
-        }
-      }
-    },
-    {
-      "id": "20261129154203-news-epidoma-thermansis-perissoteres-apo-1-1-ekat-oi-aitiseis-stis-4-12-ligei-i-prothesmia",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/epidoma-thermansis-perissoteres-apo-1-1-ekat-oi-aitiseis-stis-4-12-ligei-i-prothesmia",
-      "title": "Επίδομα θέρμανσης: Περισσότερες από 1,1 εκατ. οι αιτήσεις – Στις 4/12 λήγει η προθεσμία",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/epidoma-thermanses.jpg",
-      "text": "Επίδομα θέρμανσης: Περισσότερες από 1,1 εκατ. οι αιτήσεις – Στις 4/12 λήγει η προθεσμία",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-29T15:42:03.900Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/epidoma-thermansis-perissoteres-apo-1-1-ekat-oi-aitiseis-stis-4-12-ligei-i-prothesmia",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291269580156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291269580156174",
-          "at": "2026-11-29T15:42:23.562Z"
         }
       }
     }
