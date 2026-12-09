@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261209093028-news-vretania-apo-tis-26-maioy-to-orio-ton-16-eton-gia-logariasmo-sta-social-media-epektasi-metron-sta-chatbots-tn",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/vretania-apo-tis-26-maioy-to-orio-ton-16-eton-gia-logariasmo-sta-social-media-epektasi-metron-sta-chatbots-tn",
-      "title": "Βρετανία: Από τις 26 Μαΐου το όριο των 16 ετών για λογαριασμό στα Social Media - Επέκταση μέτρων στα Chatbots Tn",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/8-11/pexels-pixabay-147413-1024x682.jpg",
-      "text": "Βρετανία: Από τις 26 Μαΐου το όριο των 16 ετών για λογαριασμό στα Social Media - Επέκταση μέτρων στα Chatbots Tn",
-      "targets": [
-        "facebook"
-      ],
-      "status": "pending",
-      "at": "2026-12-09T09:30:28.288Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/vretania-apo-tis-26-maioy-to-orio-ton-16-eton-gia-logariasmo-sta-social-media-epektasi-metron-sta-chatbots-tn"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -30,6 +15,28 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261209093028-news-vretania-apo-tis-26-maioy-to-orio-ton-16-eton-gia-logariasmo-sta-social-media-epektasi-metron-sta-chatbots-tn",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/vretania-apo-tis-26-maioy-to-orio-ton-16-eton-gia-logariasmo-sta-social-media-epektasi-metron-sta-chatbots-tn",
+      "title": "Βρετανία: Από τις 26 Μαΐου το όριο των 16 ετών για λογαριασμό στα Social Media - Επέκταση μέτρων στα Chatbots Tn",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/8-11/pexels-pixabay-147413-1024x682.jpg",
+      "text": "Βρετανία: Από τις 26 Μαΐου το όριο των 16 ετών για λογαριασμό στα Social Media - Επέκταση μέτρων στα Chatbots Tn",
+      "targets": [
+        "facebook"
+      ],
+      "status": "done",
+      "at": "2026-12-09T09:30:28.288Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/vretania-apo-tis-26-maioy-to-orio-ton-16-eton-gia-logariasmo-sta-social-media-epektasi-metron-sta-chatbots-tn",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292498572156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292498572156174",
+          "at": "2026-12-09T09:30:47.488Z"
+        }
+      }
     },
     {
       "id": "20261209092945-news-choris-thermansi-mathites-toy-2oy-dimotikoy-scholeioy-alikarnassoy-ti-anaferei-mitera-se-anartisi-tis",
@@ -4578,29 +4585,6 @@
           "id": "202690759587075_122291265026156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291265026156174",
           "at": "2026-11-29T14:56:41.496Z"
-        }
-      }
-    },
-    {
-      "id": "20261129145507-news-veggazi-otan-ena-fthino-drone-apeilei-ena-akrivo-ploio-kai-ti-simainei-gia-tis-ellinikes-fregates",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/apopseis/veggazi-otan-ena-fthino-drone-apeilei-ena-akrivo-ploio-kai-ti-simainei-gia-tis-ellinikes-fregates",
-      "title": "Βεγγάζη: Όταν ένα φθηνό Drone απειλεί ένα ακριβό πλοίο. Και τι σημαίνει για τις ελληνικές φρεγάτες",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/4296b03fc6102289.jpg",
-      "text": "Βεγγάζη: Όταν ένα φθηνό Drone απειλεί ένα ακριβό πλοίο. Και τι σημαίνει για τις ελληνικές φρεγάτες",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-29T14:55:07.568Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/apopseis/veggazi-otan-ena-fthino-drone-apeilei-ena-akrivo-ploio-kai-ti-simainei-gia-tis-ellinikes-fregates",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291265038156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291265038156174",
-          "at": "2026-11-29T14:56:43.955Z"
         }
       }
     }
