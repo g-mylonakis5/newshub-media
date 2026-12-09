@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261209063846-news-eyropaikos-organismos-kyvernoasfaleias-kindynos-apostatheropoiisis-kai-epireasmoy-eklogon-apo-tis-epitheseis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/eyropaikos-organismos-kyvernoasfaleias-kindynos-apostatheropoiisis-kai-epireasmoy-eklogon-apo-tis-epitheseis",
-      "title": "Ευρωπαϊκός Οργανισμός Κυβερνοασφάλειας: Κίνδυνος αποσταθεροποίησης και επηρεασμού εκλογών από τις επιθέσεις",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/hackers-1.jpg",
-      "text": "Ευρωπαϊκός Οργανισμός Κυβερνοασφάλειας: Κίνδυνος αποσταθεροποίησης και επηρεασμού εκλογών από τις επιθέσεις",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-09T06:38:46.262Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kosmos/eyropaikos-organismos-kyvernoasfaleias-kindynos-apostatheropoiisis-kai-epireasmoy-eklogon-apo-tis-epitheseis"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261209063846-news-eyropaikos-organismos-kyvernoasfaleias-kindynos-apostatheropoiisis-kai-epireasmoy-eklogon-apo-tis-epitheseis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/eyropaikos-organismos-kyvernoasfaleias-kindynos-apostatheropoiisis-kai-epireasmoy-eklogon-apo-tis-epitheseis",
+      "title": "Ευρωπαϊκός Οργανισμός Κυβερνοασφάλειας: Κίνδυνος αποσταθεροποίησης και επηρεασμού εκλογών από τις επιθέσεις",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/hackers-1.jpg",
+      "text": "Ευρωπαϊκός Οργανισμός Κυβερνοασφάλειας: Κίνδυνος αποσταθεροποίησης και επηρεασμού εκλογών από τις επιθέσεις",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-09T06:38:46.262Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kosmos/eyropaikos-organismos-kyvernoasfaleias-kindynos-apostatheropoiisis-kai-epireasmoy-eklogon-apo-tis-epitheseis",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292479606156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292479606156174",
+          "at": "2026-12-09T06:39:02.098Z"
+        }
+      }
     },
     {
       "id": "20261209054508-news-irakleio-zoi-me-to-thanato-toy-prosefere-41chronos-poy-nosileyotan-egkefalika-nekros-sto-venizeleio",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122291242412156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291242412156174",
           "at": "2026-11-29T11:05:24.757Z"
-        }
-      }
-    },
-    {
-      "id": "20261129105358-news-symfonia-tis-mekkas-to-pakistan-stelnei-strato-sti-saoydiki-aravia-gia-amyna-enanti-ton-choythi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/symfonia-tis-mekkas-to-pakistan-stelnei-strato-sti-saoydiki-aravia-gia-amyna-enanti-ton-choythi",
-      "title": "Συμφωνία της Μέκκας: Το Πακιστάν στέλνει στρατό στη Σαουδική Αραβία για άμυνα έναντι των Χούθι",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/ap25260707546229.jpg",
-      "text": "Συμφωνία της Μέκκας: Το Πακιστάν στέλνει στρατό στη Σαουδική Αραβία για άμυνα έναντι των Χούθι",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-29T10:53:58.837Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/symfonia-tis-mekkas-to-pakistan-stelnei-strato-sti-saoydiki-aravia-gia-amyna-enanti-ton-choythi",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291241362156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291241362156174",
-          "at": "2026-11-29T10:54:20.748Z"
         }
       }
     }
