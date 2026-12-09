@@ -1,8 +1,15 @@
 'use strict';
 
 // Τα δύο δελτία:
-//   podcast   — Παρασκευή 12:00, τα επεισόδια και τα βίντεο της εβδομάδας
-//   eidiseis  — Τρίτη και Πέμπτη 13:00, τα must read
+//   podcast   — Παρασκευή από τις 12:00, τα επεισόδια και τα βίντεο της εβδομάδας
+//   eidiseis  — Τρίτη και Πέμπτη από τις 13:00, τα must read
+//
+// «ΑΠΟ ΤΙΣ», όχι «στις». Το cron των Actions δεν είναι ρολόι: τα τρία
+// πρώτα προγραμματισμένα τρεξίματα ξύπνησαν 8 ως 11 ώρες αργότερα και
+// ακυρώθηκαν όλα, γιατί εδώ ζητούσαμε ΑΚΡΙΒΩΣ τη σωστή ώρα. Τώρα φεύγει
+// η πρώτη φορά που θα ξυπνήσει μέσα στη σωστή μέρα και από την ώρα του
+// δελτίου και μετά — και το ιστορικό εμποδίζει δεύτερο δελτίο την ίδια
+// μέρα, ό,τι κι αν κάνει το cron.
 //
 //   node send-newsletter.js --eidos eidiseis --dry
 //   node send-newsletter.js --dry          — τυπώνει, δεν στέλνει τίποτα
@@ -144,6 +151,29 @@ function oraAthinas() {
     mera: f.find((p) => p.type === 'weekday').value,
     ora: Number(f.find((p) => p.type === 'hour').value),
   };
+}
+
+// Η ημερομηνία στην Αθήνα, ΥΥΥΥ-ΜΜ-ΗΗ. Με αυτήν κρίνουμε αν το δελτίο
+// έφυγε ήδη σήμερα — όχι με την ημερομηνία UTC, που αλλάζει δύο ώρες
+// νωρίτερα και θα άφηνε δεύτερο δελτίο να φύγει μετά τα μεσάνυχτα.
+function imeraAthinas() {
+  return new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Athens' })
+    .format(new Date());
+}
+
+// Έφυγε ήδη σήμερα αυτό το δελτίο; Το ιστορικό κρατά είδος και ώρα κάθε
+// αποστολής — αυτό είναι το μόνο που εμποδίζει τα πολλά ξυπνήματα της
+// ίδιας μέρας να στείλουν το δελτίο δεύτερη φορά.
+function stalthikeSimera(istoriko, eidos, simera) {
+  return (istoriko || []).some((x) => x && x.eidos === eidos
+    && imeraApo(x.pote) === simera);
+}
+
+function imeraApo(iso) {
+  const t = new Date(iso).getTime();
+  if (isNaN(t)) return '';
+  return new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Athens' })
+    .format(new Date(t));
 }
 
 // ---------------------------------------------------------------------
@@ -450,17 +480,26 @@ async function main() {
   }
 
   const programma = EIDI[EIDOS];
+  const arxeio = diavaseArxeio();
 
   if (!TORA) {
     const { mera, ora } = oraAthinas();
-    if (!programma.meres.includes(mera) || ora !== programma.ora) {
-      console.log(`Το «${EIDOS}» φεύγει ${programma.meres.join('/')} στις `
+    const simera = imeraAthinas();
+
+    // Σωστή μέρα και από την ώρα του δελτίου και μετά. Πιο πάνω όριο δεν
+    // βάζουμε: ένα δελτίο που φτάνει 9 το βράδυ είναι ασύγκριτα καλύτερο
+    // από δελτίο που δεν έφυγε ποτέ.
+    if (!programma.meres.includes(mera) || ora < programma.ora) {
+      console.log(`Το «${EIDOS}» φεύγει ${programma.meres.join('/')} από τις `
         + `${programma.ora}:00 Αθήνας. Τώρα είναι ${mera} ${ora}:00. Τέλος.`);
       return;
     }
-  }
 
-  const arxeio = diavaseArxeio();
+    if (stalthikeSimera(arxeio.istoriko, EIDOS, simera)) {
+      console.log(`Το «${EIDOS}» έφυγε ήδη σήμερα (${simera}). Τέλος.`);
+      return;
+    }
+  }
   const deltio = ftiaxeDeltio(arxeio.stalmena);
 
   if (!deltio.items.length) {
@@ -484,8 +523,7 @@ async function main() {
   }
 
   // Το ημερήσιο όριο μετριέται ανά ημέρα Αθήνας, όπως και η αποστολή.
-  const simera = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Athens' })
-    .format(new Date());
+  const simera = imeraAthinas();
   const idiStalthikan = arxeio.imera === simera ? arxeio.posaSimera : 0;
   const perithorio = ORIO_IMERAS - idiStalthikan;
 
