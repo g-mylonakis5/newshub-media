@@ -9,7 +9,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/9-12/ppp.jpg",
     "summary": "Σταθεροποιητικές τάσεις επικρατούν στην αγορά πετρελαίου στις συναλλαγές της Τετάρτης (9.12.2026) ενώ κάτω από τα 80 ευρώ/MWh εξακολουθεί να διαπραγματεύεται...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "pachoylos-aroyraios-voltarei-sto-kentro-toy-irakleioy-kai-ta-scholia-ton-politon-strefontai-poy-alloy-stin-kathariotita",
@@ -33,7 +33,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/8-12/ydrometra.jpg",
     "summary": "Η λίστα με τους δήμους και τις Δημοτικές Επιχειρήσεις Ύδρευσης και Αποχέτευσης (ΔΕΥΑ), που εντοπίζονται σε αποφάσεις ένταξης έργων εκσυγχρονισμού των δικτύων...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "tin-anexelegkti-ripsi-lymaton-ston-xiropotamo-apo-ti-domi-metanaston-stoys-athanatoys-kataggeloyn-oi-katoikoi-tis-periochis",
