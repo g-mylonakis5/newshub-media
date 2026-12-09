@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261209093137-news-michalis-chrysochoidis-erchetai-nomothetiki-paremvasi-gia-tis-diakopes-kykloforias-stoys-dromoys-ti-eipe-gia-alkotest-kameres-astynomeysi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/michalis-chrysochoidis-erchetai-nomothetiki-paremvasi-gia-tis-diakopes-kykloforias-stoys-dromoys-ti-eipe-gia-alkotest-kameres-astynomeysi",
+      "title": "Μιχάλης Χρυσοχοΐδης: Έρχεται νομοθετική παρέμβαση για τις διακοπές κυκλοφορίας στους δρόμους - Τι είπε για αλκοτέστ, κάμερες, αστυνόμευση",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/xrysoxoidhs-mixalhs.jpg",
+      "text": "Μιχάλης Χρυσοχοΐδης: Έρχεται νομοθετική παρέμβαση για τις διακοπές κυκλοφορίας στους δρόμους - Τι είπε για αλκοτέστ, κάμερες, αστυνόμευση",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-09T09:31:37.438Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/michalis-chrysochoidis-erchetai-nomothetiki-paremvasi-gia-tis-diakopes-kykloforias-stoys-dromoys-ti-eipe-gia-alkotest-kameres-astynomeysi"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
