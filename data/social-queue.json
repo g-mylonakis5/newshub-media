@@ -1,6 +1,38 @@
 {
   "posts": [
     {
+      "id": "20261209173810-news-thanatiforo-trochaio-sto-malia-me-thyma-48chrono-dikyklisti-poy-prosekroyse-se-kolona",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/thanatiforo-trochaio-sto-malia-me-thyma-48chrono-dikyklisti-poy-prosekroyse-se-kolona",
+      "title": "Θανατηφόρο τροχαίο στο Μάλια με θύμα 48χρονο δικυκλιστή που προσέκρουσε σε κολώνα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/asthenoforo-vrady.jpg",
+      "text": "Θανατηφόρο τροχαίο στο Μάλια με θύμα 48χρονο δικυκλιστή που προσέκρουσε σε κολώνα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-09T17:38:10.853Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/thanatiforo-trochaio-sto-malia-me-thyma-48chrono-dikyklisti-poy-prosekroyse-se-kolona"
+    },
+    {
+      "id": "20261209173739-news-i-toyrkia-tha-echei-oloklirosei-ti-diadikasia-metaforas-ton-s-400-se-alli-chora-mechri-ti-synodo-tis-g20-anaferoyn-ta-toyrkika-mme",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/i-toyrkia-tha-echei-oloklirosei-ti-diadikasia-metaforas-ton-s-400-se-alli-chora-mechri-ti-synodo-tis-g20-anaferoyn-ta-toyrkika-mme",
+      "title": "Η Τουρκία θα έχει ολοκληρώσει τη διαδικασία μεταφοράς των S-400 σε άλλη χώρα μέχρι τη σύνοδο της G20, αναφέρουν τα τουρκικά ΜΜΕ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/e0af32c1d9624111bf15d32ae7cdfd2d.jpg",
+      "text": "Η Τουρκία θα έχει ολοκληρώσει τη διαδικασία μεταφοράς των S-400 σε άλλη χώρα μέχρι τη σύνοδο της G20, αναφέρουν τα τουρκικά ΜΜΕ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-09T17:37:39.625Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/i-toyrkia-tha-echei-oloklirosei-ti-diadikasia-metaforas-ton-s-400-se-alli-chora-mechri-ti-synodo-tis-g20-anaferoyn-ta-toyrkika-mme"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -15,29 +47,6 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
-    },
-    {
-      "id": "20261209173739-news-i-toyrkia-tha-echei-oloklirosei-ti-diadikasia-metaforas-ton-s-400-se-alli-chora-mechri-ti-synodo-tis-g20-anaferoyn-ta-toyrkika-mme",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/i-toyrkia-tha-echei-oloklirosei-ti-diadikasia-metaforas-ton-s-400-se-alli-chora-mechri-ti-synodo-tis-g20-anaferoyn-ta-toyrkika-mme",
-      "title": "Η Τουρκία θα έχει ολοκληρώσει τη διαδικασία μεταφοράς των S-400 σε άλλη χώρα μέχρι τη σύνοδο της G20, αναφέρουν τα τουρκικά ΜΜΕ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/e0af32c1d9624111bf15d32ae7cdfd2d.jpg",
-      "text": "Η Τουρκία θα έχει ολοκληρώσει τη διαδικασία μεταφοράς των S-400 σε άλλη χώρα μέχρι τη σύνοδο της G20, αναφέρουν τα τουρκικά ΜΜΕ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-09T17:37:39.625Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/i-toyrkia-tha-echei-oloklirosei-ti-diadikasia-metaforas-ton-s-400-se-alli-chora-mechri-ti-synodo-tis-g20-anaferoyn-ta-toyrkika-mme",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292548456156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292548456156174",
-          "at": "2026-12-09T17:37:57.504Z"
-        }
-      }
     },
     {
       "id": "20261209163236-video-TXbEEHxMIMs",
@@ -4586,6 +4595,29 @@
           "id": "202690759587075_122291298368156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291298368156174",
           "at": "2026-11-29T20:29:39.389Z"
+        }
+      }
+    },
+    {
+      "id": "20261129202553-news-fanari-o-patriarchis-ierosolymon-arnithike-na-metaschei-ston-esperino-me-ton-oikoymeniko-patriarchi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/fanari-o-patriarchis-ierosolymon-arnithike-na-metaschei-ston-esperino-me-ton-oikoymeniko-patriarchi",
+      "title": "Φανάρι: Ο Πατριάρχης Ιεροσολύμων αρνήθηκε να μετάσχει στον εσπερινό με τον Οικουμενικό Πατριάρχη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/maketa-bartholomaios-theofilos.jpg",
+      "text": "Φανάρι: Ο Πατριάρχης Ιεροσολύμων αρνήθηκε να μετάσχει στον εσπερινό με τον Οικουμενικό Πατριάρχη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-11-29T20:25:53.036Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/fanari-o-patriarchis-ierosolymon-arnithike-na-metaschei-ston-esperino-me-ton-oikoymeniko-patriarchi",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291297984156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291297984156174",
+          "at": "2026-11-29T20:26:17.110Z"
         }
       }
     }
