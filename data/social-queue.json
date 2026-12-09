@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261209065148-news-fed-oi-ependytes-proetoimazontai-gia-ayxisi-epitokion",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/fed-oi-ependytes-proetoimazontai-gia-ayxisi-epitokion",
+      "title": "Fed: Οι επενδυτές προετοιμάζονται για αύξηση επιτοκίων",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/5555.jpg",
+      "text": "Fed: Οι επενδυτές προετοιμάζονται για αύξηση επιτοκίων",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-09T06:51:48.581Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/oikonomia/fed-oi-ependytes-proetoimazontai-gia-ayxisi-epitokion"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
