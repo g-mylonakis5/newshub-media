@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261209162703-news-apo-ton-syriza-stin-elas-o-chartis-ton-paraitiseon-oi-ypopsifioi-toy-tsipra-kai-oi-8-anexartitoi-tis-voylis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/apo-ton-syriza-stin-elas-o-chartis-ton-paraitiseon-oi-ypopsifioi-toy-tsipra-kai-oi-8-anexartitoi-tis-voylis",
+      "title": "Από τον ΣΥΡΙΖΑ στην ΕΛΑΣ: Ο χάρτης των παραιτήσεων, οι υποψήφιοι του Τσίπρα και οι 8 ανεξάρτητοι της Βουλής",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/ts.jpg",
+      "text": "Από τον ΣΥΡΙΖΑ στην ΕΛΑΣ: Ο χάρτης των παραιτήσεων, οι υποψήφιοι του Τσίπρα και οι 8 ανεξάρτητοι της Βουλής",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-09T16:27:03.076Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/apo-ton-syriza-stin-elas-o-chartis-ton-paraitiseon-oi-ypopsifioi-toy-tsipra-kai-oi-8-anexartitoi-tis-voylis"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
