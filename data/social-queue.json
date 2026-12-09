@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261209053919-news-skandalo-opekepe-erchontai-nees-dioxeis-gia-10-politika-prosopa-emploki-kai-proin-ypoyrgoy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/skandalo-opekepe-erchontai-nees-dioxeis-gia-10-politika-prosopa-emploki-kai-proin-ypoyrgoy",
+      "title": "Σκάνδαλο ΟΠΕΚΕΠΕ: Έρχονται νέες διώξεις για 10 πολιτικά πρόσωπα-Εμπλοκή και πρώην υπουργού",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/oppp.jpg",
+      "text": "Σκάνδαλο ΟΠΕΚΕΠΕ: Έρχονται νέες διώξεις για 10 πολιτικά πρόσωπα-Εμπλοκή και πρώην υπουργού",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-09T05:39:19.661Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kriti/skandalo-opekepe-erchontai-nees-dioxeis-gia-10-politika-prosopa-emploki-kai-proin-ypoyrgoy"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
