@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261209053919-news-skandalo-opekepe-erchontai-nees-dioxeis-gia-10-politika-prosopa-emploki-kai-proin-ypoyrgoy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/skandalo-opekepe-erchontai-nees-dioxeis-gia-10-politika-prosopa-emploki-kai-proin-ypoyrgoy",
-      "title": "Σκάνδαλο ΟΠΕΚΕΠΕ: Έρχονται νέες διώξεις για 10 πολιτικά πρόσωπα-Εμπλοκή και πρώην υπουργού",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/oppp.jpg",
-      "text": "Σκάνδαλο ΟΠΕΚΕΠΕ: Έρχονται νέες διώξεις για 10 πολιτικά πρόσωπα-Εμπλοκή και πρώην υπουργού",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-09T05:39:19.661Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kriti/skandalo-opekepe-erchontai-nees-dioxeis-gia-10-politika-prosopa-emploki-kai-proin-ypoyrgoy"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261209053919-news-skandalo-opekepe-erchontai-nees-dioxeis-gia-10-politika-prosopa-emploki-kai-proin-ypoyrgoy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/skandalo-opekepe-erchontai-nees-dioxeis-gia-10-politika-prosopa-emploki-kai-proin-ypoyrgoy",
+      "title": "Σκάνδαλο ΟΠΕΚΕΠΕ: Έρχονται νέες διώξεις για 10 πολιτικά πρόσωπα-Εμπλοκή και πρώην υπουργού",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/oppp.jpg",
+      "text": "Σκάνδαλο ΟΠΕΚΕΠΕ: Έρχονται νέες διώξεις για 10 πολιτικά πρόσωπα-Εμπλοκή και πρώην υπουργού",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-09T05:39:19.661Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kriti/skandalo-opekepe-erchontai-nees-dioxeis-gia-10-politika-prosopa-emploki-kai-proin-ypoyrgoy",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292475004156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292475004156174",
+          "at": "2026-12-09T05:39:44.326Z"
+        }
+      }
     },
     {
       "id": "20261209053825-news-mpenfika-ofi-me-peripoy-2-000-opadoys-tis-i-kritiki-omada-sto-mats-gia-to-europa-league",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122291226290156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291226290156174",
           "at": "2026-11-29T07:29:23.854Z"
-        }
-      }
-    },
-    {
-      "id": "20261129070633-news-irakleio-omilos-gia-tin-unesco-knosos-mathe-na-xechorizeis-to-alithino-i-techniti-noimosyni-kai-oi-diadiktyakes-apates-se-imerida",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/tech-hub/irakleio-omilos-gia-tin-unesco-knosos-mathe-na-xechorizeis-to-alithino-i-techniti-noimosyni-kai-oi-diadiktyakes-apates-se-imerida",
-      "title": "Ηράκλειο - Όμιλος για την Unesco «Κνωσός»: \"Μάθε να ξεχωρίζεις το αληθινό\", η τεχνητή νοημοσύνη και οι διαδικτυακές απάτες σε ημερίδα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/technete-noemosyne-ai-rompot-shutterstock.jpg",
-      "text": "Ηράκλειο - Όμιλος για την Unesco «Κνωσός»: \"Μάθε να ξεχωρίζεις το αληθινό\", η τεχνητή νοημοσύνη και οι διαδικτυακές απάτες σε ημερίδα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-29T07:06:33.518Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/tech-hub/irakleio-omilos-gia-tin-unesco-knosos-mathe-na-xechorizeis-to-alithino-i-techniti-noimosyni-kai-oi-diadiktyakes-apates-se-imerida",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291223560156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291223560156174",
-          "at": "2026-11-29T07:06:58.954Z"
         }
       }
     }
