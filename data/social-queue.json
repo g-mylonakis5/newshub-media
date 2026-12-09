@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261209093719-news-nvidia-sti-dimosiotita-oi-dialogoi-gia-tin-paranomi-metafora-ton-tsip-sti-kina-o-rolos-tis-omorfis-afentikinas",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/nvidia-sti-dimosiotita-oi-dialogoi-gia-tin-paranomi-metafora-ton-tsip-sti-kina-o-rolos-tis-omorfis-afentikinas",
+      "title": "Nvidia: Στη δημοσιότητα οι διάλογοι για την παράνομη μεταφορά των τσιπ στη Κίνα -Ο ρόλος της «όμορφης αφεντικίνας»",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/nvidia-tsip.jpg",
+      "text": "Nvidia: Στη δημοσιότητα οι διάλογοι για την παράνομη μεταφορά των τσιπ στη Κίνα -Ο ρόλος της «όμορφης αφεντικίνας»",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-09T09:37:19.220Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/nvidia-sti-dimosiotita-oi-dialogoi-gia-tin-paranomi-metafora-ton-tsip-sti-kina-o-rolos-tis-omorfis-afentikinas"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
