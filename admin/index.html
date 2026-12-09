@@ -738,6 +738,36 @@
   </div>
 </div>
 
+<!-- Το μεγάλο πλαίσιο κειμένου.
+     Το κουτάκι τριών γραμμών μέσα στη λίστα φτάνει για μια διόρθωση,
+     όχι για να γραφτεί περιγραφή. Εδώ το ίδιο κείμενο ανοίγει σε όλη
+     την οθόνη, με κουμπί για σύνδεσμο. -->
+<div class="picker" data-big hidden>
+  <div class="picker-back" data-big-close></div>
+
+  <div class="picker-box big-box" role="dialog" aria-modal="true" aria-label="Επεξεργασία κειμένου">
+    <header class="picker-head">
+      <h2 data-big-title>Περιγραφή</h2>
+      <button type="button" class="picker-x" data-big-close aria-label="Κλείσιμο">✕</button>
+    </header>
+
+    <p class="hint" data-big-hint></p>
+
+    <div class="blocktools">
+      <button type="button" class="btn btn--mini" data-big-link>Σύνδεσμος</button>
+      <span class="hint">Διάλεξε λέξεις και πάτα «Σύνδεσμος». Σκέτη διεύθυνση
+        ανάρτησης μόνη της σε γραμμή γίνεται η ίδια η ανάρτηση.</span>
+    </div>
+
+    <textarea class="big-text" data-big-text aria-label="Κείμενο"></textarea>
+
+    <footer class="big-foot">
+      <button type="button" class="btn btn--ghost" data-big-close>Άκυρο</button>
+      <button type="button" class="btn btn--go" data-big-ok>Εντάξει</button>
+    </footer>
+  </div>
+</div>
+
 <div class="picker" data-picker hidden>
   <div class="picker-back" data-picker-close></div>
 

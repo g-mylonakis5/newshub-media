@@ -2320,3 +2320,60 @@ video.adpic-thumb{ background: var(--bg); }
   .soc-row{ grid-template-columns: minmax(0, 1fr) auto; }
   .soc-row-when{ grid-column: 1 / -1; }
 }
+
+/* ---------------------------------------------------------------
+   Δικές μας ετικέτες
+   --------------------------------------------------------------- */
+
+/* Ξεχωρίζουν από τις 64 του site: αυτές τις έγραψε άνθρωπος εδώ μέσα,
+   και όποιος τις βλέπει πρέπει να ξέρει ότι μπορεί να τις αλλάξει. */
+.catopt--diki{ border-style: dashed; }
+.catopt--diki.is-on{ border-style: solid; }
+
+.tagnew{
+  flex-basis: 100%;
+  display: flex;
+  gap: 0.4rem;
+  align-items: center;
+  margin-top: 0.3rem;
+}
+
+.tagnew .find{ flex: 1; min-width: 0; max-width: 18rem; }
+
+/* ---------------------------------------------------------------
+   Το μεγάλο πλαίσιο κειμένου
+   --------------------------------------------------------------- */
+
+.big-box{
+  width: min(820px, 94vw);
+  max-height: 88vh;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.big-text{
+  flex: 1;
+  min-height: 46vh;
+  width: 100%;
+  resize: vertical;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--text);
+  font: inherit;
+  line-height: 1.7;
+}
+
+.big-text:focus{ outline: none; border-color: var(--sky); }
+
+.big-foot{
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+}
+
+/* Οι ετικέτες μέσα στη σειρά του επεισοδίου: όλο το πλάτος, κάτω από
+   τα πεδία, ώστε τα 64 κουτάκια να μη σπρώχνουν τη σειρά. */
+.catpick--pair{ margin: 0.2rem 0 0.6rem; }

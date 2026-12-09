@@ -1619,6 +1619,49 @@ function tagsOf(id){
   return { list: tg.auto[id] || [], manual: false };
 }
 
+// Ο κατάλογος που βλέπει ο δημοσιογράφος: οι 64 του site ΚΑΙ όσες
+// έφτιαξε ο ίδιος. Οι δικές μας μπαίνουν πρώτες — τις έγραψε άνθρωπος,
+// τις ψάχνει πρώτες.
+function tagList(){
+  var dika = tagsDikaList();
+  var out = dika.slice();
+  for (var i = 0; i < tg.all.length; i++) {
+    if (out.indexOf(tg.all[i]) < 0) out.push(tg.all[i]);
+  }
+  return out;
+}
+
+function tagsDikaList(){
+  var d = state.curation.tagsDika;
+  return Array.isArray(d) ? d.filter(Boolean) : [];
+}
+
+function einaiDiki(name){
+  return tagsDikaList().indexOf(name) > -1;
+}
+
+// Νέα δική μας ετικέτα. Μπαίνει και στον κατάλογο — αλλιώς θα ζούσε σε
+// ένα μόνο επεισόδιο και κανείς δεν θα μπορούσε να τη δώσει σε δεύτερο.
+function tagNea(id, raw){
+  var name = String(raw || '').replace(/\s+/g, ' ').trim();
+  if (!name) return;
+  if (name.length > 40) { say('Πολύ μεγάλη ετικέτα — ως 40 γράμματα.', 'bad'); return; }
+
+  var ola = tagList();
+  for (var i = 0; i < ola.length; i++) {
+    // Ίδια ετικέτα με άλλα κεφαλαία δεν είναι καινούργια.
+    if (flat(ola[i]) === flat(name)) { name = ola[i]; break; }
+  }
+
+  if (!einaiDiki(name) && tg.all.indexOf(name) < 0) {
+    if (!Array.isArray(state.curation.tagsDika)) state.curation.tagsDika = [];
+    state.curation.tagsDika.push(name);
+  }
+
+  if (tagsOf(id).list.indexOf(name) > -1) { drawTags(); return; }
+  tagSet(id, name, true);
+}
+
 function drawTags(){
   var box = $('[data-tag-rows]');
 
@@ -1659,16 +1702,18 @@ function drawTags(){
 
     var editor = open
       ? '<div class="catpick">'
-        + tg.all.map(function (name) {
+        + tagList().map(function (name) {
           var on = t.list.indexOf(name) > -1;
           // Γεμάτο = τα υπόλοιπα κλειδώνουν. Αλλιώς ο συντάκτης θα
           // τσέκαρε μια έβδομη και θα έφευγε νομίζοντας ότι μπήκε.
           return '<label class="catopt' + (on ? ' is-on' : '')
+            + (einaiDiki(name) ? ' catopt--diki' : '')
             + (!on && gemato ? ' is-off' : '') + '">'
             + '<input type="checkbox" data-tag-set="' + esc(name) + '"'
             + (on ? ' checked' : '') + (!on && gemato ? ' disabled' : '') + '>'
             + esc(name) + '</label>';
         }).join('')
+        + tagNeaBox(gemato)
         + (gemato ? '<p class="hint">Έξι ετικέτες είναι το όριο. Βγάλε μία για να βάλεις άλλη.</p>' : '')
         + (t.manual
           ? '<button type="button" class="btn btn--ghost catreset" data-tag-reset>Πίσω στις αυτόματες</button>'
@@ -1690,6 +1735,17 @@ function drawTags(){
   }).join('');
 
   $('[data-tag-more]').hidden = hits.length <= tg.shown;
+}
+
+// Το πεδίο «δική μου ετικέτα». Κλειστό όταν το αντικείμενο έχει ήδη έξι
+// — αλλιώς θα έγραφε κανείς ετικέτα που δεν θα χωρούσε πουθενά.
+function tagNeaBox(gemato){
+  if (gemato) return '';
+  return '<div class="tagnew">'
+    + '<input type="text" class="find" data-tag-new maxlength="40"'
+    + ' placeholder="δική μου ετικέτα…" aria-label="Νέα ετικέτα">'
+    + '<button type="button" class="btn btn--tiny" data-tag-add>Πρόσθεσε</button>'
+    + '</div>';
 }
 
 function tagSet(id, name, on){
@@ -1737,6 +1793,13 @@ function wireTags(){
     var id = row.dataset.tid;
 
     if (e.target.closest('[data-tag-reset]')) { tagReset(id); return; }
+
+    if (e.target.closest('[data-tag-add]')) {
+      var pedio = row.querySelector('[data-tag-new]');
+      if (pedio) tagNea(id, pedio.value);
+      return;
+    }
+
     if (e.target.closest('.catpick')) return;
 
     tg.openId = tg.openId === id ? null : id;
@@ -1748,6 +1811,16 @@ function wireTags(){
     var row = e.target.closest('[data-tid]');
     if (!box || !row) return;
     tagSet(row.dataset.tid, box.dataset.tagSet, box.checked);
+  });
+
+  // Enter στο πεδίο της νέας ετικέτας = «Πρόσθεσε». Χωρίς αυτό, ο μισός
+  // κόσμος πατάει Enter και νομίζει ότι μπήκε.
+  $('[data-tag-rows]').addEventListener('keydown', function (e) {
+    if (e.key !== 'Enter' || !e.target.matches('[data-tag-new]')) return;
+    var row = e.target.closest('[data-tid]');
+    if (!row) return;
+    e.preventDefault();
+    tagNea(row.dataset.tid, e.target.value);
   });
 
   $('[data-tag-find]').addEventListener('input', function (e) {
@@ -5276,12 +5349,22 @@ function blockLink(box){
   var b = art.open.body[Number(box.dataset.bi)];
   if (!b) return;
 
+  if (!linkSeKeimeno(ta)) return;
+
+  b.text = ta.value;
+  artDirty(true);
+}
+
+// Ο σύνδεσμος μέσα σε οποιοδήποτε πεδίο κειμένου. Ξεχωριστή συνάρτηση
+// ώστε να τη μοιράζονται το άρθρο και το μεγάλο πλαίσιο — ένας κανόνας,
+// όχι δύο αντίγραφα που θα ξεκολλήσουν.
+function linkSeKeimeno(ta){
   var diale = ta.value.slice(ta.selectionStart, ta.selectionEnd).trim();
   var keimeno = diale || (window.prompt('Ποιες λέξεις θα γίνουν σύνδεσμος;') || '').trim();
-  if (!keimeno) return;
+  if (!keimeno) return false;
 
   var url = (window.prompt('Η διεύθυνση:', 'https://') || '').trim();
-  if (!url || url === 'https://') return;
+  if (!url || url === 'https://') return false;
 
   if (!/^https?:\/\//.test(url) && url.charAt(0) !== '/') {
     // Χωρίς https:// μπροστά ο φυλλομετρητής το διαβάζει ως αρχείο δίπλα
@@ -5289,16 +5372,14 @@ function blockLink(box){
     url = 'https://' + url;
   }
   if (/[\s)]/.test(url)) {
-    artSay('Η διεύθυνση έχει κενό ή παρένθεση — δεν μπορεί να γίνει σύνδεσμος.', 'bad');
-    return;
+    say('Η διεύθυνση έχει κενό ή παρένθεση — δεν μπορεί να γίνει σύνδεσμος.', 'bad');
+    return false;
   }
 
   ta.focus();
   if (!diale) { ta.selectionStart = ta.selectionEnd = ta.value.length; }
   putAtCursor(ta, '[' + keimeno + '](' + url + ')');
-
-  b.text = ta.value;
-  artDirty(true);
+  return true;
 }
 
 function previewHtml(a){
@@ -6973,10 +7054,17 @@ function prDirty(on){
 
 function savePairs(){
   say('Αποθηκεύεται…');
+
+  // Πρώτα τα ζευγάρια, μετά οι ετικέτες — και μόνο αν άλλαξαν ετικέτες.
   api('pairs', 'PUT', pr.file).then(function () {
+    if (!prTagsDirty) return null;
+    return api('curation', 'PUT', state.curation).then(function () {
+      prTagsDirty = false;
+    });
+  }).then(function () {
     prDirty(false);
-    say('Αποθηκεύτηκε. Τα βίντεο και οι καλεσμένοι δένουν μόλις '
-      + 'ξαναχτιστεί το site (~2 λεπτά).', 'ok');
+    say('Αποθηκεύτηκε. Τα βίντεο, οι καλεσμένοι και οι ετικέτες δένουν '
+      + 'μόλις ξαναχτιστεί το site (~2 λεπτά).', 'ok');
   }).catch(function (err) {
     say('Δεν αποθηκεύτηκε: ' + err.message, 'bad');
   });
@@ -7099,9 +7187,29 @@ function prRow(r){
   var sumRow = '<textarea class="pair-text" rows="3" data-pr-summary'
     + ' placeholder="' + esc(unent(feed.summary || '').slice(0, 220)) + '…"'
     + ' aria-label="Περιγραφή επεισοδίου">' + esc(rec.summary || '') + '</textarea>'
+    + '<button type="button" class="btn btn--tiny" data-pr-big>Μεγάλο πλαίσιο</button>'
     + (rec.summary
       ? '<button type="button" class="btn btn--tiny" data-pr-undo-summary>Επανάφερε</button>'
       : '<button type="button" class="btn btn--tiny" data-pr-copy-summary>Ξεκίνα από το υπάρχον</button>');
+
+  // ---- οι ετικέτες ----
+  //
+  // Ίδια δεδομένα με την καρτέλα «Ετικέτες» — εδώ μπαίνουν χωρίς να
+  // φύγει ο δημοσιογράφος από το επεισόδιο που διορθώνει.
+  var t = tagsOf(r.id);
+  var tagRow = (t.list.length
+    ? t.list.map(function (name) {
+      return '<span class="catchip' + (t.manual ? ' catchip--manual' : '') + '">'
+        + esc(name) + '</span>';
+    }).join('')
+    : '<span class="catchip catchip--none">καμία</span>')
+    + '<button type="button" class="btn btn--tiny" data-pr-tags>'
+    + (prTagsOpen === r.id ? 'Κλείσε' : 'Άλλαξε') + '</button>'
+    + (t.manual
+      ? '<button type="button" class="btn btn--tiny" data-pr-tags-reset>Στις αυτόματες</button>'
+      : '');
+
+  var tagPick = prTagsOpen === r.id ? prTagPick(r.id, t) : '';
 
   var picRow = (rec.image
     ? '<img class="pair-pic" src="' + esc(rec.image) + '" alt="">'
@@ -7121,8 +7229,146 @@ function prRow(r){
     + '<div class="pair-line"><span class="pair-what">Καλεσμένος</span>' + guest + '</div>'
     + '<div class="pair-line"><span class="pair-what">Τίτλος</span>' + titleRow + '</div>'
     + '<div class="pair-line"><span class="pair-what">Περιγραφή</span>' + sumRow + '</div>'
+    + '<div class="pair-line"><span class="pair-what">Ετικέτες</span>' + tagRow + '</div>'
+    + tagPick
     + '<div class="pair-line"><span class="pair-what">Φωτογραφία</span>' + picRow + '</div>'
     + '</div></div>';
+}
+
+// Ποιο επεισόδιο έχει ανοιχτές τις ετικέτες του. Ένα τη φορά: 64 κουτάκια
+// σε κάθε σειρά θα έκαναν τη λίστα αδιάβαστη.
+var prTagsOpen = null;
+
+// Οι ετικέτες ζουν στο curation.json, τα ζευγάρια στο pairs.json. Εδώ
+// αλλάζουν και τα δύο από την ίδια καρτέλα, οπότε κρατάμε χωριστά αν
+// χρειάζεται να σταλεί και το curation — αλλιώς η «Αποθήκευση» θα
+// έστελνε κάθε φορά ΟΛΟ το curation χωρίς λόγο.
+var prTagsDirty = false;
+
+// ---------------------------------------------------------------------
+// Το μεγάλο πλαίσιο
+//
+// Ένα παράθυρο για οποιοδήποτε κείμενο: του δίνεις τι γράφει τώρα και τι
+// να κάνει όταν πατηθεί «Εντάξει». Το χρησιμοποιεί η περιγραφή του
+// επεισοδίου· όποιο άλλο πεδίο στενεύει, το καλεί κι αυτό.
+// ---------------------------------------------------------------------
+
+var bigOk = null;
+
+function bigOpen(opts){
+  var box = $('[data-big]');
+  var ta = $('[data-big-text]');
+
+  $('[data-big-title]').textContent = opts.title || 'Κείμενο';
+  $('[data-big-hint]').textContent = opts.hint || '';
+  ta.value = opts.text || '';
+  ta.placeholder = opts.placeholder || '';
+  bigOk = opts.ok || null;
+
+  box.hidden = false;
+  ta.focus();
+  // Ο κέρσορας στο τέλος, όχι στην αρχή: ο συντάκτης σχεδόν πάντα
+  // συνεχίζει, δεν ξαναγράφει από την αρχή.
+  ta.setSelectionRange(ta.value.length, ta.value.length);
+}
+
+function bigClose(){
+  $('[data-big]').hidden = true;
+  bigOk = null;
+}
+
+function wireBig(){
+  $$('[data-big-close]').forEach(function (b) {
+    b.addEventListener('click', bigClose);
+  });
+
+  $('[data-big-ok]').addEventListener('click', function () {
+    var fn = bigOk;
+    var text = $('[data-big-text]').value;
+    bigClose();
+    if (fn) fn(text);
+  });
+
+  $('[data-big-link]').addEventListener('click', function () {
+    linkSeKeimeno($('[data-big-text]'));
+  });
+
+  // Επικόλληση: ό,τι ισχύει και στα άρθρα — οι σύνδεσμοι δεν χάνονται.
+  $('[data-big-text]').addEventListener('paste', function (e) {
+    if (!e.clipboardData) return;
+    var html = e.clipboardData.getData('text/html');
+    var sketo = e.clipboardData.getData('text/plain');
+    var keimeno = autoLinks(html && html.indexOf('<a') > -1 ? pasteToText(html) : sketo);
+    if (!keimeno || keimeno === sketo) return;
+    e.preventDefault();
+    putAtCursor(e.target, keimeno);
+  });
+
+  // Escape κλείνει, όπως σε κάθε άλλο παράθυρο εδώ μέσα.
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && !$('[data-big]').hidden) bigClose();
+  });
+}
+
+function prTagSet(id, name, on){
+  var list = tagsOf(id).list.slice();
+  var at = list.indexOf(name);
+
+  if (on && at < 0) {
+    if (list.length >= TAGS_MAX) return;
+    list.push(name);
+  }
+  if (!on && at > -1) list.splice(at, 1);
+
+  if (!state.curation.tags) state.curation.tags = {};
+  state.curation.tags[id] = list;
+
+  prTagsDirty = true;
+  prDirty(true);
+  drawPairs();
+}
+
+function prTagNea(id, raw){
+  var name = String(raw || '').replace(/\s+/g, ' ').trim();
+  if (!name) return;
+  if (name.length > 40) { say('Πολύ μεγάλη ετικέτα — ως 40 γράμματα.', 'bad'); return; }
+
+  var ola = tagList();
+  for (var i = 0; i < ola.length; i++) {
+    if (flat(ola[i]) === flat(name)) { name = ola[i]; break; }
+  }
+
+  if (!einaiDiki(name) && tg.all.indexOf(name) < 0) {
+    if (!Array.isArray(state.curation.tagsDika)) state.curation.tagsDika = [];
+    state.curation.tagsDika.push(name);
+  }
+
+  if (tagsOf(id).list.indexOf(name) > -1) { drawPairs(); return; }
+  prTagSet(id, name, true);
+}
+
+function prTagPick(id, t){
+  var gemato = t.list.length >= TAGS_MAX;
+
+  return '<div class="catpick catpick--pair">'
+    + tagList().map(function (name) {
+      var on = t.list.indexOf(name) > -1;
+      return '<label class="catopt' + (on ? ' is-on' : '')
+        + (einaiDiki(name) ? ' catopt--diki' : '')
+        + (!on && gemato ? ' is-off' : '') + '">'
+        + '<input type="checkbox" data-pr-tag="' + esc(name) + '"'
+        + (on ? ' checked' : '') + (!on && gemato ? ' disabled' : '') + '>'
+        + esc(name) + '</label>';
+    }).join('')
+    + (gemato
+      ? '<p class="hint">Έξι ετικέτες είναι το όριο. Βγάλε μία για να βάλεις άλλη.</p>'
+      : '<div class="tagnew">'
+        + '<input type="text" class="find" data-pr-tag-new maxlength="40"'
+        + ' placeholder="δική μου ετικέτα…" aria-label="Νέα ετικέτα">'
+        + '<button type="button" class="btn btn--tiny" data-pr-tag-add>Πρόσθεσε</button>'
+        + '</div>')
+    + '<p class="hint">Οι ετικέτες αποθηκεύονται με το κουμπί «Αποθήκευση» πάνω δεξιά.</p>'
+    + '</div>';
 }
 
 function wirePairs(){
@@ -7218,6 +7464,43 @@ function wirePairs(){
       return;
     }
 
+    // Το μεγάλο πλαίσιο για την περιγραφή.
+    if (e.target.closest('[data-pr-big]')) {
+      var feedB = prFeedEpisode(id) || {};
+      var tora = prRec(id) || {};
+      bigOpen({
+        title: 'Περιγραφή επεισοδίου',
+        hint: 'Κενή γραμμή ανάμεσα = νέα παράγραφος.',
+        text: tora.summary || '',
+        placeholder: unent(feedB.summary || ''),
+        ok: function (text) {
+          prSet(id, { summary: text.replace(/[^\S\n]+/g, ' ').trim() });
+          drawPairs();
+        },
+      });
+      return;
+    }
+
+    // ---- οι ετικέτες του επεισοδίου ----
+    if (e.target.closest('[data-pr-tags]')) {
+      prTagsOpen = prTagsOpen === id ? null : id;
+      drawPairs();
+      return;
+    }
+    if (e.target.closest('[data-pr-tags-reset]')) {
+      if (state.curation.tags) delete state.curation.tags[id];
+      prTagsDirty = true;
+      prDirty(true);
+      drawPairs();
+      return;
+    }
+    if (e.target.closest('[data-pr-tag-add]')) {
+      var pedio = row.querySelector('[data-pr-tag-new]');
+      if (pedio) prTagNea(id, pedio.value);
+      return;
+    }
+    if (e.target.closest('.catpick')) return;
+
     // "Start from what is there": copies the Buzzsprout description
     // into the field, to be corrected rather than rewritten. Most
     // changes are one sentence, not new text.
@@ -7232,12 +7515,25 @@ function wirePairs(){
     }
   });
 
+  box.addEventListener('keydown', function (e) {
+    if (e.key !== 'Enter' || !e.target.matches('[data-pr-tag-new]')) return;
+    var row = e.target.closest('[data-pr-id]');
+    if (!row) return;
+    e.preventDefault();
+    prTagNea(row.dataset.prId, e.target.value);
+  });
+
   // "change" and not "input": every keystroke would redraw the list and
   // the field would lose focus on the first letter.
   box.addEventListener('change', function (e) {
     var row = e.target.closest('[data-pr-id]');
     if (!row) return;
     var rid = row.dataset.prId;
+
+    if (e.target.matches('[data-pr-tag]')) {
+      prTagSet(rid, e.target.dataset.prTag, e.target.checked);
+      return;
+    }
 
     if (e.target.matches('[data-pr-title]')) {
       prSet(rid, { title: e.target.value.trim() });
@@ -7508,6 +7804,7 @@ function wire(){
   wireThemata();
   wirePeople();
   wirePairs();
+  wireBig();
   wireDrag();
   wireResize();
 

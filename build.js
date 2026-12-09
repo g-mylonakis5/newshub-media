@@ -259,6 +259,17 @@ const SUMMARY_LEAD = [
   /^Τα podcasts του Newshub\.?gr\s*/i,
 ];
 
+// Μόνο το σιδέρωμα των κενών, χωρίς κόψιμο. Για τα κείμενα που γράψαμε
+// εμείς: εκεί δεν υπάρχουν σκουπίδια να πεταχτούν, και ό,τι έγραψε ο
+// δημοσιογράφος πρέπει να φτάσει ολόκληρο στη σελίδα.
+function kathariGrammes(text){
+  return String(text || '')
+    .split('\n')
+    .map((line) => line.replace(/[^\S\n]+/g, ' ').trim())
+    .filter(Boolean)
+    .join('\n');
+}
+
 function stripBoilerplate(text){
 // Spaces are collapsed WITHIN a line. Line breaks are Buzzsprout's
 // paragraphs and must survive to summaryHtml — a plain s+ ate them and
@@ -296,21 +307,33 @@ function clip(text, max = 160){
 
 const SUMMARY_POINT = /(?<=[.;!?»])\s+[-–]\s+(?=[Α-ΩΆΈΉΊΌΎΏΪΫA-Z«])/u;
 
-function summaryHtml(text){
-  const t = stripBoilerplate(text);
+// Μία γραμμή περιγραφής επεισοδίου.
+//
+// Σκέτη διεύθυνση ανάρτησης μόνη της στη γραμμή γίνεται η ίδια η
+// ανάρτηση — με κουμπί, όπως στα άρθρα, ώστε τίποτα ξένο να μη φορτώνει
+// πριν το ζητήσει ο αναγνώστης. Οτιδήποτε άλλο περνά από το richText:
+// το κείμενο βγαίνει πάντα escaped, και μόνο η μορφή [λέξεις](σύνδεσμος)
+// γίνεται σύνδεσμος.
+function grammiPerigrafis(text){
+  const x = String(text || '').trim();
+  if (!x) return '';
+  if (postEmbed(x)) return postHtml(x);
+  return `        <p class="episode-summary">${richText(x)}</p>`;
+}
+
+function summaryHtml(text, diki = false){
+  const t = diki ? kathariGrammes(text) : stripBoilerplate(text);
   if (!t) return '';
 
 // Real paragraphs, as the editor wrote them in Buzzsprout. Where they
 // exist we do not guess.
   const paras = t.split('\n').map((x) => x.trim()).filter(Boolean);
   if (paras.length > 1) {
-    return paras
-      .map((x) => `        <p class="episode-summary">${esc(x)}</p>`)
-      .join('\n');
+    return paras.map(grammiPerigrafis).join('\n');
   }
 
   const bits = t.split(SUMMARY_POINT).map((s) => s.trim()).filter(Boolean);
-  const lead = `<p class="episode-summary">${esc(bits[0])}</p>`;
+  const lead = grammiPerigrafis(bits[0]);
   if (bits.length < 2) return lead;
 
   return `${lead}
@@ -1925,7 +1948,14 @@ function loadEpisodes(){
       }
     }
 
-    if (fix.summary) ep.summary = String(fix.summary);
+    // Γραμμένη από εμάς, στο διαχειριστικό. Σημειώνεται ώστε να ΜΗΝ
+    // περάσει από το κόψιμο των σκουπιδιών του Buzzsprout: εκείνο κόβει
+    // τα πάντα από το πρώτο «https://» και μετά, που θα έτρωγε κάθε
+    // σύνδεσμο και κάθε ανάρτηση που βάζει ο δημοσιογράφος.
+    if (fix.summary) {
+      ep.summary = String(fix.summary);
+      ep.summaryDiki = true;
+    }
     if (fix.image) ep.image = String(fix.image);
   }
 
@@ -2042,7 +2072,7 @@ ${/* THROUGH summaryHtml, never raw. With a plain esc() the hashtags and
      of Buzzsprout's tail arrived here — and as one slab at that, because
      the paragraphs were lost too. The episode page got this right from
      the start; the video page did not. */ ''}
-${keimeno ? summaryHtml(keimeno) : ''}
+${keimeno ? summaryHtml(keimeno, !!(twin && twin.summaryDiki && keimeno === twin.summary)) : ''}
 
         <p class="episode-links">
           <a href="${v.url}" target="_blank" rel="noopener">Άνοιγμα στο YouTube ↗</a>
@@ -3453,6 +3483,24 @@ function buildTags(videos, episodes, ownArticles = []){
 // το Google, σελίδα με δύο σειρές είναι «λεπτό περιεχόμενο».
 const TAG_MIN = 3;
 
+// Οι δικές μας ετικέτες — όσες έγραψαν οι δημοσιογράφοι από το
+// διαχειριστικό, πέρα από τον κατάλογο των 64.
+//
+// Αυτές ΔΕΝ περνούν από το TAG_MIN: τις έβαλε άνθρωπος επίτηδες, οπότε
+// παίρνουν σελίδα ακόμα κι αν έχουν ένα μόνο κομμάτι. Αλλιώς ο
+// δημοσιογράφος έφτιαχνε ετικέτα, δεν εμφανιζόταν πουθενά, και δεν
+// υπήρχε τρόπος να καταλάβει γιατί.
+function tagsDika(){
+  const list = curation().tagsDika;
+  return Array.isArray(list) ? list.filter((x) => x && String(x).trim()) : [];
+}
+
+let dikaKleidia;
+function einaiDikiMasTag(key){
+  if (!dikaKleidia) dikaKleidia = new Set(tagsDika().map((n) => slugify(n)));
+  return dikaKleidia.has(key);
+}
+
 function tagPage(group, n = 1){
   const name = esc(group.name);
   const total = group.items.length;
@@ -3490,9 +3538,10 @@ ${pager(base, n, pages)}
 // Όλες οι ετικέτες σε μία σελίδα. Όχι κάρτες με φωτογραφίες: εδώ ο
 // επισκέπτης ψάχνει λέξη, δεν περιηγείται.
 function tagsIndexPage(groups){
-  const live = TAG_LIST
-    .map(([name]) => ({ name, g: groups[slugify(name)] }))
-    .filter((t) => t.g && t.g.items.length >= TAG_MIN)
+  const live = [...TAG_LIST.map(([name]) => name), ...tagsDika()]
+    .map((name) => ({ name, g: groups[slugify(name)] }))
+    .filter((t) => t.g && (t.g.items.length >= TAG_MIN
+      || einaiDikiMasTag(slugify(t.name))))
     .map((t) => ({ ...t, n: t.g.items.length }))
     .sort((a, b) => b.n - a.n);
 
@@ -6961,7 +7010,7 @@ ${toggle}
         <h1 class="episode-title">${title}</h1>
 ${guestLine(ep, 1)}
         <p class="episode-meta">${meta}</p>
-${summaryHtml(ep.summary)}
+${summaryHtml(ep.summary, ep.summaryDiki)}
 
 ${/* The line exists ONLY if it has a link inside. With transcripts
      switched off it would be empty on 438 pages, and .episode-links
@@ -7085,7 +7134,9 @@ function main(){
   // ετικέτα που δεν θα αποκτήσει σελίδα (κάτω από TAG_MIN).
   const tagGroups = buildTags(videos, episodes, ownArticles);
   for (const key of Object.keys(tagGroups)) {
-    if (tagGroups[key].items.length < TAG_MIN) delete tagGroups[key];
+    if (tagGroups[key].items.length < TAG_MIN && !einaiDikiMasTag(key)) {
+      delete tagGroups[key];
+    }
   }
   liveTags = new Set(Object.keys(tagGroups));
 
@@ -7839,7 +7890,13 @@ console.log(`Σελίδες καλεσμένων: ${guestsWritten} γράφτη�
     // πρέπει να βλέπει τι του πρότεινε μόνο του το site πριν το
     // διορθώσει. Μέσα και ο κατάλογος των ετικετών, ώστε να μην
     // ξαναγραφτεί δεύτερη φορά μέσα στο διαχειριστικό.
-    const autoTags = { list: TAG_LIST.map(([name]) => name), items: {} };
+    // Στον κατάλογο μπαίνουν και οι δικές μας: όποιος φτιάξει ετικέτα να
+    // μπορεί να τη δώσει και σε άλλα επεισόδια, όχι μόνο σε ένα.
+    const autoTags = {
+      list: [...TAG_LIST.map(([name]) => name), ...tagsDika()],
+      dika: tagsDika(),
+      items: {},
+    };
     for (const ep of episodes) autoTags.items[ep.id] = suggestTags(ep.title, ep.guest);
     for (const v of videos) autoTags.items[v.id] = suggestTags(v.title);
 
