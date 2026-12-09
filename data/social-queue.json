@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261209143649-news-saoydiki-aravia-oi-choythi-chtypisan-ton-emvlimatiko-pyrgo-kingdom-center",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/saoydiki-aravia-oi-choythi-chtypisan-ton-emvlimatiko-pyrgo-kingdom-center",
+      "title": "Σαουδική Αραβία: Οι Χούθι χτύπησαν τον εμβληματικό Πύργο Kingdom Center",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/ch.jpg",
+      "text": "Σαουδική Αραβία: Οι Χούθι χτύπησαν τον εμβληματικό Πύργο Kingdom Center",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-09T14:36:49.907Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/geopolitiki/saoydiki-aravia-oi-choythi-chtypisan-ton-emvlimatiko-pyrgo-kingdom-center"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
