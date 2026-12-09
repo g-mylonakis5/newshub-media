@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261209161518-news-sta-90-dolaria-diapragmateyetai-to-brent-eno-echoyn-entathei-oi-epitheseis-ston-persiko-kolpo",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/sta-90-dolaria-diapragmateyetai-to-brent-eno-echoyn-entathei-oi-epitheseis-ston-persiko-kolpo",
+      "title": "Στα 90 δολάρια διαπραγματεύεται το Brent ενώ έχουν ενταθεί οι επιθέσεις στον Περσικό Κόλπο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/ppp.jpg",
+      "text": "Στα 90 δολάρια διαπραγματεύεται το Brent ενώ έχουν ενταθεί οι επιθέσεις στον Περσικό Κόλπο",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-09T16:15:18.228Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/sta-90-dolaria-diapragmateyetai-to-brent-eno-echoyn-entathei-oi-epitheseis-ston-persiko-kolpo"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
