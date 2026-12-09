@@ -9,7 +9,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/9-12/penthos-keri.jpg",
     "summary": "Στο πένθος έχει βυθιστεί η τοπική κοινωνία των Μαλίων για τον θάνατο του 48χρονου Μανώλη Σφακιανάκη, ο οποίος έχασε τη ζωή του σε τροχαίο δυστύχημα τα ξημερώ...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "kontis-den-echoyme-erthei-edo-na-thaymasoyme-tin-mpenfika-kai-ti-lisavona-na-min-fovithoyn-ton-antipalo",
@@ -177,7 +177,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/9-12/cyber23.jpg",
     "summary": "Εκτός λειτουργίας τίθενται απόψε, από τις εννέα το βράδυ ως τα μεσάνυχτα, μια σειρά υπηρεσιών της Γενικής Γραμματείας Πληροφοριακών Συστημάτων. Η διακοπή των...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "irakleio-aimatiro-epeisodio-ta-ximeromata-se-periochi-tis-agias-varvaras-sto-nosokomeio-29chronos-me-trayma-apo-machairi",
