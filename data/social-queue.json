@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261209194613-news-nikos-karvelas-gia-anna-vissi-den-ti-gnorizo-i-alli-anna-einai-san-na-akyrothike",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/sugar/nikos-karvelas-gia-anna-vissi-den-ti-gnorizo-i-alli-anna-einai-san-na-akyrothike",
+      "title": "Νίκος Καρβέλας για Άννα Βίσση: Δεν τη γνωρίζω, η άλλη Άννα είναι σαν να ακυρώθηκε",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/karb.jpg",
+      "text": "Νίκος Καρβέλας για Άννα Βίσση: Δεν τη γνωρίζω, η άλλη Άννα είναι σαν να ακυρώθηκε",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-09T19:46:13.739Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/sugar/nikos-karvelas-gia-anna-vissi-den-ti-gnorizo-i-alli-anna-einai-san-na-akyrothike"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
