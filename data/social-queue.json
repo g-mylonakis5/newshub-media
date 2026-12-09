@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261209054508-news-irakleio-zoi-me-to-thanato-toy-prosefere-41chronos-poy-nosileyotan-egkefalika-nekros-sto-venizeleio",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/irakleio-zoi-me-to-thanato-toy-prosefere-41chronos-poy-nosileyotan-egkefalika-nekros-sto-venizeleio",
+      "title": "Ηράκλειο: Ζωή με το θάνατο του προσέφερε 41χρονος που νοσηλευόταν εγκεφαλικά νεκρός στο Βενιζέλειο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/org.jpg",
+      "text": "Ηράκλειο: Ζωή με το θάνατο του προσέφερε 41χρονος που νοσηλευόταν εγκεφαλικά νεκρός στο Βενιζέλειο",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-09T05:45:08.175Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kriti/irakleio-zoi-me-to-thanato-toy-prosefere-41chronos-poy-nosileyotan-egkefalika-nekros-sto-venizeleio"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
