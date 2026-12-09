@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261209095425-news-koryfaia-tragoydistria-toy-2026-i-anna-vissi-symfona-me-to-spotify-pasignostos-tragoydistis-tis-echei-grapsei-nea-kommatia",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/sugar/koryfaia-tragoydistria-toy-2026-i-anna-vissi-symfona-me-to-spotify-pasignostos-tragoydistis-tis-echei-grapsei-nea-kommatia",
+      "title": "Κορυφαία τραγουδίστρια του 2026 η Άννα Βίσση σύμφωνα με το Spotify -Πασίγνωστος τραγουδιστής της έχει γράψει νέα κομμάτια",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/bisse.jpg",
+      "text": "Κορυφαία τραγουδίστρια του 2026 η Άννα Βίσση σύμφωνα με το Spotify -Πασίγνωστος τραγουδιστής της έχει γράψει νέα κομμάτια",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-09T09:54:25.504Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/sugar/koryfaia-tragoydistria-toy-2026-i-anna-vissi-symfona-me-to-spotify-pasignostos-tragoydistis-tis-echei-grapsei-nea-kommatia"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
