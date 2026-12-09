@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261209092656-news-teli-kykloforias-2027-oi-prothesmies-gia-tin-pliromi-kai-ta-prostima-pote-diplasiazetai-to-poso",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/teli-kykloforias-2027-oi-prothesmies-gia-tin-pliromi-kai-ta-prostima-pote-diplasiazetai-to-poso",
-      "title": "Τέλη κυκλοφορίας 2027: Οι προθεσμίες για την πληρωμή και τα πρόστιμα - Πότε διπλασιάζεται το ποσό",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/8-11/teli-kikloforias-2027.jpg",
-      "text": "Τέλη κυκλοφορίας 2027: Οι προθεσμίες για την πληρωμή και τα πρόστιμα - Πότε διπλασιάζεται το ποσό",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-09T09:26:56.256Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/teli-kykloforias-2027-oi-prothesmies-gia-tin-pliromi-kai-ta-prostima-pote-diplasiazetai-to-poso"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261209092656-news-teli-kykloforias-2027-oi-prothesmies-gia-tin-pliromi-kai-ta-prostima-pote-diplasiazetai-to-poso",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/teli-kykloforias-2027-oi-prothesmies-gia-tin-pliromi-kai-ta-prostima-pote-diplasiazetai-to-poso",
+      "title": "Τέλη κυκλοφορίας 2027: Οι προθεσμίες για την πληρωμή και τα πρόστιμα - Πότε διπλασιάζεται το ποσό",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/8-11/teli-kikloforias-2027.jpg",
+      "text": "Τέλη κυκλοφορίας 2027: Οι προθεσμίες για την πληρωμή και τα πρόστιμα - Πότε διπλασιάζεται το ποσό",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-09T09:26:56.256Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/teli-kykloforias-2027-oi-prothesmies-gia-tin-pliromi-kai-ta-prostima-pote-diplasiazetai-to-poso",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292496760156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292496760156174",
+          "at": "2026-12-09T09:27:16.871Z"
+        }
+      }
     },
     {
       "id": "20261209092524-video-3KKhlU4CkQ4",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122291260736156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291260736156174",
           "at": "2026-11-29T14:16:40.145Z"
-        }
-      }
-    },
-    {
-      "id": "20261129141420-news-i-fregata-nearchos-ftanei-sto-faliro-ti-deytera-opoy-tha-tis-ginei-teleti-ypodochis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/i-fregata-nearchos-ftanei-sto-faliro-ti-deytera-opoy-tha-tis-ginei-teleti-ypodochis",
-      "title": "Η φρεγάτα «Νέαρχος» φτάνει στο Φάληρο τη Δευτέρα όπου θα της γίνει τελετή υποδοχής",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/nerrrr.jpg",
-      "text": "Η φρεγάτα «Νέαρχος» φτάνει στο Φάληρο τη Δευτέρα όπου θα της γίνει τελετή υποδοχής",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-29T14:14:20.845Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/ellada/i-fregata-nearchos-ftanei-sto-faliro-ti-deytera-opoy-tha-tis-ginei-teleti-ypodochis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291260442156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291260442156174",
-          "at": "2026-11-29T14:14:36.926Z"
         }
       }
     }
