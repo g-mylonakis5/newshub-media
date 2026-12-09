@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261209095503-news-forologikes-ekkremotites-eos-to-telos-toy-2026-tropopoiitikes-diloseis-kai-kalypsi-tekmirion",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/forologikes-ekkremotites-eos-to-telos-toy-2026-tropopoiitikes-diloseis-kai-kalypsi-tekmirion",
-      "title": "Φορολογικές εκκρεμότητες έως το τέλος του 2026: Τροποποιητικές δηλώσεις και κάλυψη τεκμηρίων",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/demosio-phorologika.jpg",
-      "text": "Φορολογικές εκκρεμότητες έως το τέλος του 2026: Τροποποιητικές δηλώσεις και κάλυψη τεκμηρίων",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-09T09:55:03.954Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/forologikes-ekkremotites-eos-to-telos-toy-2026-tropopoiitikes-diloseis-kai-kalypsi-tekmirion"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261209095503-news-forologikes-ekkremotites-eos-to-telos-toy-2026-tropopoiitikes-diloseis-kai-kalypsi-tekmirion",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/forologikes-ekkremotites-eos-to-telos-toy-2026-tropopoiitikes-diloseis-kai-kalypsi-tekmirion",
+      "title": "Φορολογικές εκκρεμότητες έως το τέλος του 2026: Τροποποιητικές δηλώσεις και κάλυψη τεκμηρίων",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/demosio-phorologika.jpg",
+      "text": "Φορολογικές εκκρεμότητες έως το τέλος του 2026: Τροποποιητικές δηλώσεις και κάλυψη τεκμηρίων",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-09T09:55:03.954Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/forologikes-ekkremotites-eos-to-telos-toy-2026-tropopoiitikes-diloseis-kai-kalypsi-tekmirion",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292500594156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292500594156174",
+          "at": "2026-12-09T09:55:19.295Z"
+        }
+      }
     },
     {
       "id": "20261209095425-news-koryfaia-tragoydistria-toy-2026-i-anna-vissi-symfona-me-to-spotify-pasignostos-tragoydistis-tis-echei-grapsei-nea-kommatia",
@@ -4578,29 +4585,6 @@
           "id": "202690759587075_122291269478156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291269478156174",
           "at": "2026-11-29T15:40:57.564Z"
-        }
-      }
-    },
-    {
-      "id": "20261129153716-news-klimakonetai-i-entasi-stin-erythra-thalassa-oi-choythi-apeiloyn-na-plixoyn-limania-tis-saoydikis-aravias",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/klimakonetai-i-entasi-stin-erythra-thalassa-oi-choythi-apeiloyn-na-plixoyn-limania-tis-saoydikis-aravias",
-      "title": "Κλιμακώνεται η ένταση στην Ερυθρά Θάλασσα: Οι Χούθι απειλούν να πλήξουν λιμάνια της Σαουδικής Αραβίας",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/screenshot-2026-11-29-144641.jpg",
-      "text": "Κλιμακώνεται η ένταση στην Ερυθρά Θάλασσα: Οι Χούθι απειλούν να πλήξουν λιμάνια της Σαουδικής Αραβίας",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-29T15:37:16.366Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/klimakonetai-i-entasi-stin-erythra-thalassa-oi-choythi-apeiloyn-na-plixoyn-limania-tis-saoydikis-aravias",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291269148156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291269148156174",
-          "at": "2026-11-29T15:37:32.156Z"
         }
       }
     }
