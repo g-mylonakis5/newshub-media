@@ -9,7 +9,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/9-12/liomazoma-1.jpg",
     "summary": "Επιστολή προς τον Πρωθυπουργό,  Κυριάκο Μητσοτάκη απέστειλαν 5 βουλευτές του κυβερνώντος κόμματος, τονίζοντας την ανάγκη άμεσης ενεργοποίησης της Κυβέρν...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "i-nansi-pelozi-apochairetise-ti-voyli-ton-antiprosopon-epeita-apo-tesseris-dekaeties",
@@ -22,6 +22,18 @@
     "summary": "Τους τίτλους τέλους στην πολύχρονη πολιτική της καριέρα έβαλε η Νάνσι Πελόζι αποχαιρετώντας τη Βουλή των Αντιπροσώπων.\r\n\r\nΜορφή της αμερικανικής πολιτικής γι...",
     "author": null,
     "featured": false
+  },
+  {
+    "id": "thanatiforo-trochaio-sto-malia-me-thyma-48chrono-dikyklisti-poy-prosekroyse-se-kolona",
+    "title": "Θανατηφόρο τροχαίο στο Μάλια με θύμα 48χρονο δικυκλιστή που προσέκρουσε σε κολώνα",
+    "url": "https://www.newshub.gr/el/kriti/thanatiforo-trochaio-sto-malia-me-thyma-48chrono-dikyklisti-poy-prosekroyse-se-kolona",
+    "date": "2026-12-09T08:58:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/asthenoforo-vrady.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/9-12/asthenoforo-vrady.jpg",
+    "summary": "Θανατηφόρο τροχαίο σημειώθηκε σήμερα τα ξημερώματα στα Μάλια όταν 48χρονος οδηγός μηχανής έχασε τον έλεγχο και προσέκρουσε σε κολώνα φωτισμού.\r\n\r\nΟι συνθήκες...",
+    "author": null,
+    "featured": true
   },
   {
     "id": "i-toyrkia-tha-echei-oloklirosei-ti-diadikasia-metaforas-ton-s-400-se-alli-chora-mechri-ti-synodo-tis-g20-anaferoyn-ta-toyrkika-mme",
@@ -7220,18 +7232,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/30041052.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/30041052.jpg",
     "summary": "Ο Γενικός Γραμματέας του ΟΗΕ Αντόνιο Γκουτέρες δήλωσε χθες Πέμπτη «θορυβημένος για τις καταστροφικές συνέπειες» της πρόσφατης κακοκαιρίας στη Λωρ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "chania-aisio-telos-stin-exafanisi-ilikiomenoy-andra-ton-entopise-o-gios-toy",
-    "title": "Χανιά: Αίσιο τέλος στην εξαφάνιση ηλικιωμένου άνδρα-Τον εντόπισε ο γιος του",
-    "url": "https://www.newshub.gr/el/kriti/chania-aisio-telos-stin-exafanisi-ilikiomenoy-andra-ton-entopise-o-gios-toy",
-    "date": "2026-12-04T08:12:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/astuynomia111222pssd.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/astuynomia111222pssd.jpg",
-    "summary": "Αίσιο τέλος είχε η περιπέτεια ενός 89χρονου άνδρα στα Χανιά, ο οποίος πάσχει από άνοια και το απόγευμα της Πέμπτης έφυγε από το σπίτι του, προκαλώντας την κι...",
     "author": null,
     "featured": false
   },
