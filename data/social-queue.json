@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261209095425-news-koryfaia-tragoydistria-toy-2026-i-anna-vissi-symfona-me-to-spotify-pasignostos-tragoydistis-tis-echei-grapsei-nea-kommatia",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/sugar/koryfaia-tragoydistria-toy-2026-i-anna-vissi-symfona-me-to-spotify-pasignostos-tragoydistis-tis-echei-grapsei-nea-kommatia",
-      "title": "Κορυφαία τραγουδίστρια του 2026 η Άννα Βίσση σύμφωνα με το Spotify -Πασίγνωστος τραγουδιστής της έχει γράψει νέα κομμάτια",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/bisse.jpg",
-      "text": "Κορυφαία τραγουδίστρια του 2026 η Άννα Βίσση σύμφωνα με το Spotify -Πασίγνωστος τραγουδιστής της έχει γράψει νέα κομμάτια",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-09T09:54:25.504Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/sugar/koryfaia-tragoydistria-toy-2026-i-anna-vissi-symfona-me-to-spotify-pasignostos-tragoydistis-tis-echei-grapsei-nea-kommatia"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261209095425-news-koryfaia-tragoydistria-toy-2026-i-anna-vissi-symfona-me-to-spotify-pasignostos-tragoydistis-tis-echei-grapsei-nea-kommatia",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/sugar/koryfaia-tragoydistria-toy-2026-i-anna-vissi-symfona-me-to-spotify-pasignostos-tragoydistis-tis-echei-grapsei-nea-kommatia",
+      "title": "Κορυφαία τραγουδίστρια του 2026 η Άννα Βίσση σύμφωνα με το Spotify -Πασίγνωστος τραγουδιστής της έχει γράψει νέα κομμάτια",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/bisse.jpg",
+      "text": "Κορυφαία τραγουδίστρια του 2026 η Άννα Βίσση σύμφωνα με το Spotify -Πασίγνωστος τραγουδιστής της έχει γράψει νέα κομμάτια",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-09T09:54:25.504Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/sugar/koryfaia-tragoydistria-toy-2026-i-anna-vissi-symfona-me-to-spotify-pasignostos-tragoydistis-tis-echei-grapsei-nea-kommatia",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292500504156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292500504156174",
+          "at": "2026-12-09T09:54:43.656Z"
+        }
+      }
     },
     {
       "id": "20261209093719-news-nvidia-sti-dimosiotita-oi-dialogoi-gia-tin-paranomi-metafora-ton-tsip-sti-kina-o-rolos-tis-omorfis-afentikinas",
@@ -4578,29 +4585,6 @@
           "id": "202690759587075_122291269148156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291269148156174",
           "at": "2026-11-29T15:37:32.156Z"
-        }
-      }
-    },
-    {
-      "id": "20261129153622-news-kakokairia-argos-demena-ta-ploia-ston-peiraia-apagoreytiko-apoploy-se-polles-aktoploikes-grammes",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/kakokairia-argos-demena-ta-ploia-ston-peiraia-apagoreytiko-apoploy-se-polles-aktoploikes-grammes",
-      "title": "Κακοκαιρία ΑΡΓΟΣ: Δεμένα τα πλοία στον Πειραιά – Απαγορευτικό απόπλου σε πολλές ακτοπλοϊκές γραμμές",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/kairos-boriades.jpg",
-      "text": "Κακοκαιρία ΑΡΓΟΣ: Δεμένα τα πλοία στον Πειραιά – Απαγορευτικό απόπλου σε πολλές ακτοπλοϊκές γραμμές",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-29T15:36:22.017Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/kakokairia-argos-demena-ta-ploia-ston-peiraia-apagoreytiko-apoploy-se-polles-aktoploikes-grammes",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291269034156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291269034156174",
-          "at": "2026-11-29T15:36:38.315Z"
         }
       }
     }
