@@ -7465,16 +7465,29 @@ function wirePairs(){
     }
 
     // Το μεγάλο πλαίσιο για την περιγραφή.
+    //
+    // Μέσα μπαίνει ό,τι ισχύει ΤΩΡΑ: η δική μας περιγραφή αν υπάρχει,
+    // αλλιώς αυτή του Buzzsprout — έτοιμη για διόρθωση. Άδειο πλαίσιο
+    // σήμαινε ότι ο δημοσιογράφος έπρεπε να ξαναγράψει από την αρχή
+    // κείμενο που ήδη υπήρχε.
     if (e.target.closest('[data-pr-big]')) {
       var feedB = prFeedEpisode(id) || {};
       var tora = prRec(id) || {};
+      var apoFeed = unent(feedB.summary || '');
       bigOpen({
         title: 'Περιγραφή επεισοδίου',
-        hint: 'Κενή γραμμή ανάμεσα = νέα παράγραφος.',
-        text: tora.summary || '',
-        placeholder: unent(feedB.summary || ''),
+        hint: tora.summary
+          ? 'Δική μας περιγραφή. Κενή γραμμή ανάμεσα = νέα παράγραφος.'
+          : 'Η περιγραφή του Buzzsprout, όπως είναι. Διόρθωσέ την.',
+        text: tora.summary || apoFeed,
+        placeholder: apoFeed,
         ok: function (text) {
-          prSet(id, { summary: text.replace(/[^\S\n]+/g, ' ').trim() });
+          var kath = text.replace(/[^\S\n]+/g, ' ').trim();
+          // Αν δεν άλλαξε τίποτα, δεν κρατάμε αντίγραφο: το επεισόδιο
+          // μένει «από το Buzzsprout» και θα ακολουθεί το feed.
+          prSet(id, {
+            summary: kath === apoFeed.replace(/[^\S\n]+/g, ' ').trim() ? '' : kath,
+          });
           drawPairs();
         },
       });
