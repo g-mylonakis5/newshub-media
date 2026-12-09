@@ -1,6 +1,38 @@
 {
   "posts": [
     {
+      "id": "20261209065204-news-kyvernoepitheseis-plithainoyn-ta-kroysmata-apo-tin-jp-morgan-mechri-tin-lg-ti-nestle-kai-toys-katapsyktes",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/kyvernoepitheseis-plithainoyn-ta-kroysmata-apo-tin-jp-morgan-mechri-tin-lg-ti-nestle-kai-toys-katapsyktes",
+      "title": "Κυβερνοεπιθέσεις: Πληθαίνουν τα κρούσματα-Από την Jp Morgan μέχρι την Lg, τη Nestle και τους καταψύκτες",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/9999.jpg",
+      "text": "Κυβερνοεπιθέσεις: Πληθαίνουν τα κρούσματα-Από την Jp Morgan μέχρι την Lg, τη Nestle και τους καταψύκτες",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-09T06:52:04.449Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kosmos/kyvernoepitheseis-plithainoyn-ta-kroysmata-apo-tin-jp-morgan-mechri-tin-lg-ti-nestle-kai-toys-katapsyktes"
+    },
+    {
+      "id": "20261209065148-news-fed-oi-ependytes-proetoimazontai-gia-ayxisi-epitokion",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/fed-oi-ependytes-proetoimazontai-gia-ayxisi-epitokion",
+      "title": "Fed: Οι επενδυτές προετοιμάζονται για αύξηση επιτοκίων",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/5555.jpg",
+      "text": "Fed: Οι επενδυτές προετοιμάζονται για αύξηση επιτοκίων",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-09T06:51:48.581Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/oikonomia/fed-oi-ependytes-proetoimazontai-gia-ayxisi-epitokion"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -15,29 +47,6 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
-    },
-    {
-      "id": "20261209065148-news-fed-oi-ependytes-proetoimazontai-gia-ayxisi-epitokion",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/fed-oi-ependytes-proetoimazontai-gia-ayxisi-epitokion",
-      "title": "Fed: Οι επενδυτές προετοιμάζονται για αύξηση επιτοκίων",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/5555.jpg",
-      "text": "Fed: Οι επενδυτές προετοιμάζονται για αύξηση επιτοκίων",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-09T06:51:48.581Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/oikonomia/fed-oi-ependytes-proetoimazontai-gia-ayxisi-epitokion",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292482462156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292482462156174",
-          "at": "2026-12-09T06:52:03.314Z"
-        }
-      }
     },
     {
       "id": "20261209063846-news-eyropaikos-organismos-kyvernoasfaleias-kindynos-apostatheropoiisis-kai-epireasmoy-eklogon-apo-tis-epitheseis",
@@ -4586,6 +4595,29 @@
           "id": "202690759587075_122291254166156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291254166156174",
           "at": "2026-11-29T13:18:48.446Z"
+        }
+      }
+    },
+    {
+      "id": "20261129110505-news-giannis-spanakis-to-chronografima-einai-apantisi-stin-alazoneia-tis-exoysias-podcast",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/giannis-spanakis-to-chronografima-einai-apantisi-stin-alazoneia-tis-exoysias-podcast",
+      "title": "Γιάννης Σπανάκης: «Το χρονογράφημα είναι απάντηση στην αλαζονεία της εξουσίας!» (podcast)",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/anonymo-2048-x-1152-px-binteo-3.jpg",
+      "text": "Γιάννης Σπανάκης: «Το χρονογράφημα είναι απάντηση στην αλαζονεία της εξουσίας!» (podcast)",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-11-29T11:05:05.753Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/giannis-spanakis-to-chronografima-einai-apantisi-stin-alazoneia-tis-exoysias-podcast",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291242412156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291242412156174",
+          "at": "2026-11-29T11:05:24.757Z"
         }
       }
     }
