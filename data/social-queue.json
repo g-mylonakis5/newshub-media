@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261209143440-news-saxonia-anchalt-neonazi-chrimatodotes-tis-akrodexias-kai-opadoi-toy-tramp-sto-ypoyrgiko-symvoylio-toy-oylrich-zigkmoynt",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/saxonia-anchalt-neonazi-chrimatodotes-tis-akrodexias-kai-opadoi-toy-tramp-sto-ypoyrgiko-symvoylio-toy-oylrich-zigkmoynt",
-      "title": "Σαξονία-Άνχαλτ: Νεοναζί, χρηματοδότες της ακροδεξιάς και οπαδοί του Τραμπ στο υπουργικό συμβούλιο του Ούλριχ Ζίγκμουντ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/ourl.jpg",
-      "text": "Σαξονία-Άνχαλτ: Νεοναζί, χρηματοδότες της ακροδεξιάς και οπαδοί του Τραμπ στο υπουργικό συμβούλιο του Ούλριχ Ζίγκμουντ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-09T14:34:40.948Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kosmos/saxonia-anchalt-neonazi-chrimatodotes-tis-akrodexias-kai-opadoi-toy-tramp-sto-ypoyrgiko-symvoylio-toy-oylrich-zigkmoynt"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261209143440-news-saxonia-anchalt-neonazi-chrimatodotes-tis-akrodexias-kai-opadoi-toy-tramp-sto-ypoyrgiko-symvoylio-toy-oylrich-zigkmoynt",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/saxonia-anchalt-neonazi-chrimatodotes-tis-akrodexias-kai-opadoi-toy-tramp-sto-ypoyrgiko-symvoylio-toy-oylrich-zigkmoynt",
+      "title": "Σαξονία-Άνχαλτ: Νεοναζί, χρηματοδότες της ακροδεξιάς και οπαδοί του Τραμπ στο υπουργικό συμβούλιο του Ούλριχ Ζίγκμουντ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/ourl.jpg",
+      "text": "Σαξονία-Άνχαλτ: Νεοναζί, χρηματοδότες της ακροδεξιάς και οπαδοί του Τραμπ στο υπουργικό συμβούλιο του Ούλριχ Ζίγκμουντ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-09T14:34:40.948Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kosmos/saxonia-anchalt-neonazi-chrimatodotes-tis-akrodexias-kai-opadoi-toy-tramp-sto-ypoyrgiko-symvoylio-toy-oylrich-zigkmoynt",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292528848156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292528848156174",
+          "at": "2026-12-09T14:34:56.862Z"
+        }
+      }
     },
     {
       "id": "20261209143400-news-ch-mamoylakis-175-skandala-stin-ellada-ereyna-i-eyropaiki-eisaggelia-me-zimia-ypsoys-2-68-dis-eyro-vinteo",
@@ -4578,29 +4585,6 @@
           "id": "202690759587075_122291279450156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291279450156174",
           "at": "2026-11-29T17:23:20.363Z"
-        }
-      }
-    },
-    {
-      "id": "20261129172224-news-ispania-se-exelixi-i-krisimoteri-eklogiki-diadikasia-ton-teleytaion-dekaetion-provadisma-sto-laiko-komma-dinoyn-oi-dimoskopiseis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/ispania-se-exelixi-i-krisimoteri-eklogiki-diadikasia-ton-teleytaion-dekaetion-provadisma-sto-laiko-komma-dinoyn-oi-dimoskopiseis",
-      "title": "Ισπανία: Σε εξέλιξη η κρισιμότερη εκλογική διαδικασία των τελευταίων δεκαετιών – Προβάδισμα στο «Λαϊκό Κόμμα» δίνουν οι δημοσκοπήσεις",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/ispania-sanchez-ekloges.jpg",
-      "text": "Ισπανία: Σε εξέλιξη η κρισιμότερη εκλογική διαδικασία των τελευταίων δεκαετιών – Προβάδισμα στο «Λαϊκό Κόμμα» δίνουν οι δημοσκοπήσεις",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-29T17:22:24.619Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kosmos/ispania-se-exelixi-i-krisimoteri-eklogiki-diadikasia-ton-teleytaion-dekaetion-provadisma-sto-laiko-komma-dinoyn-oi-dimoskopiseis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291279462156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291279462156174",
-          "at": "2026-11-29T17:23:25.081Z"
         }
       }
     }
