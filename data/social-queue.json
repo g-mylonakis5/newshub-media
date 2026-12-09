@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261209053734-news-to-fthinoporo-toy-2026-itan-to-4o-pio-vrochero-apo-to-1960-stin-ellada-i-kriti-stis-perioches-me-ta-megalytera-ypsi-vrochis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/to-fthinoporo-toy-2026-itan-to-4o-pio-vrochero-apo-to-1960-stin-ellada-i-kriti-stis-perioches-me-ta-megalytera-ypsi-vrochis",
+      "title": "To φθινόπωρο του 2026 ήταν το 4ο πιο βροχερό από το 1960 στην Ελλάδα-Η Κρήτη στις περιοχές με τα μεγαλύτερα ύψη βροχής",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/kakokairia_kriti-8-696x464.jpg",
+      "text": "To φθινόπωρο του 2026 ήταν το 4ο πιο βροχερό από το 1960 στην Ελλάδα-Η Κρήτη στις περιοχές με τα μεγαλύτερα ύψη βροχής",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-09T05:37:34.457Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kriti/to-fthinoporo-toy-2026-itan-to-4o-pio-vrochero-apo-to-1960-stin-ellada-i-kriti-stis-perioches-me-ta-megalytera-ypsi-vrochis"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -15,190 +31,6 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
-    },
-    {
-      "id": "20261208224328-video-AEng4VtuZic",
-      "kind": "video",
-      "ref": "AEng4VtuZic",
-      "title": "Κώστας Ρόκας: Η Ελλάδα έπρεπε να πιέζει την ΕΕ για ισόρροπη απορρόφηση προσφύγων και μεταναστών!",
-      "image": "https://i.ytimg.com/vi/AEng4VtuZic/maxresdefault.jpg",
-      "text": "Κώστας Ρόκας: Η Ελλάδα έπρεπε να πιέζει την ΕΕ για ισόρροπη απορρόφηση προσφύγων και μεταναστών!",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-08T22:43:28.192Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://newshubmedia.gr/video/AEng4VtuZic-kostas-rokas-i-ellada-eprepe-na-piezei-tin-ee-gia",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292443354156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292443354156174",
-          "at": "2026-12-08T22:43:56.450Z"
-        }
-      }
-    },
-    {
-      "id": "20261208214433-news-maikl-tzorntan-ekane-dorea-20-ekatommyrion-dolarion-gia-ti-stirixi-ton-proin-paikton-toy-nba",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/athlitika/maikl-tzorntan-ekane-dorea-20-ekatommyrion-dolarion-gia-ti-stirixi-ton-proin-paikton-toy-nba",
-      "title": "Μάικλ Τζόρνταν: Έκανε δωρεά 20 εκατομμυρίων δολαρίων για τη στήριξη των πρώην παικτών του Nba",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/maikl-tzorntan.jpg",
-      "text": "Μάικλ Τζόρνταν: Έκανε δωρεά 20 εκατομμυρίων δολαρίων για τη στήριξη των πρώην παικτών του Nba",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-08T21:44:33.086Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/athlitika/maikl-tzorntan-ekane-dorea-20-ekatommyrion-dolarion-gia-ti-stirixi-ton-proin-paikton-toy-nba",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292438182156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292438182156174",
-          "at": "2026-12-08T21:44:50.525Z"
-        }
-      }
-    },
-    {
-      "id": "20261208214404-news-anapirika-epidomata-poia-ayxanontai-kai-poso-allazei-to-poso",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/anapirika-epidomata-poia-ayxanontai-kai-poso-allazei-to-poso",
-      "title": "Αναπηρικά επιδόματα: Ποια αυξάνονται και πόσο αλλάζει το ποσό",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/amea-pexels.jpg",
-      "text": "Αναπηρικά επιδόματα: Ποια αυξάνονται και πόσο αλλάζει το ποσό",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-08T21:44:04.119Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/anapirika-epidomata-poia-ayxanontai-kai-poso-allazei-to-poso",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292438206156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292438206156174",
-          "at": "2026-12-08T21:44:54.173Z"
-        }
-      }
-    },
-    {
-      "id": "20261208210416-video-Sn4cgzdAQ5M",
-      "kind": "video",
-      "ref": "Sn4cgzdAQ5M",
-      "title": "Γιώργος Αϋφαντής: Η Ευρώπη οδηγείται σε υπαρξιακή κρίση – Δεν αποκλείεται ακόμη και η διάσπασή της!",
-      "image": "https://i.ytimg.com/vi/Sn4cgzdAQ5M/maxresdefault.jpg",
-      "text": "Γιώργος Αϋφαντής: Η Ευρώπη οδηγείται σε υπαρξιακή κρίση – Δεν αποκλείεται ακόμη και η διάσπασή της!",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-08T21:04:16.182Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://newshubmedia.gr/video/Sn4cgzdAQ5M-giorgos-ayfantis-i-evropi-odigeitai-se-yparxiaki-krisi",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292434432156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292434432156174",
-          "at": "2026-12-08T21:04:33.630Z"
-        }
-      }
-    },
-    {
-      "id": "20261208191837-news-kanadas-synechizomeni-ayxisi-ton-kroysmaton-topikis-metadosis-tis-mpox-sto-toronto-ekklisi-ton-archon-gia-emvoliasmo",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ygeia/kanadas-synechizomeni-ayxisi-ton-kroysmaton-topikis-metadosis-tis-mpox-sto-toronto-ekklisi-ton-archon-gia-emvoliasmo",
-      "title": "Καναδάς: Συνεχιζόμενη αύξηση των κρουσμάτων τοπικής μετάδοσης της Mpox στο Τορόντο – Έκκληση των αρχών για εμβολιασμό",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/embolio-koronoios-covid-ape.jpg",
-      "text": "Καναδάς: Συνεχιζόμενη αύξηση των κρουσμάτων τοπικής μετάδοσης της Mpox στο Τορόντο – Έκκληση των αρχών για εμβολιασμό",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-08T19:18:37.103Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ygeia/kanadas-synechizomeni-ayxisi-ton-kroysmaton-topikis-metadosis-tis-mpox-sto-toronto-ekklisi-ton-archon-gia-emvoliasmo",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292422150156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292422150156174",
-          "at": "2026-12-08T19:19:06.698Z"
-        }
-      }
-    },
-    {
-      "id": "20261208162653-news-akinita-eos-48-doseis-gia-osoys-diorthosoyn-ta-stoicheia-toys-i-diafora-me-to-e9-kai-oi-allages-poy-zita-i-pomida",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/akinita-eos-48-doseis-gia-osoys-diorthosoyn-ta-stoicheia-toys-i-diafora-me-to-e9-kai-oi-allages-poy-zita-i-pomida",
-      "title": "Ακίνητα: Έως 48 δόσεις για όσους διορθώσουν τα στοιχεία τους – Η διαφορά με το Ε9 και οι αλλαγές που ζητά η ΠΟΜΙΔΑ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/akineta-spiti.jpg",
-      "text": "Ακίνητα: Έως 48 δόσεις για όσους διορθώσουν τα στοιχεία τους – Η διαφορά με το Ε9 και οι αλλαγές που ζητά η ΠΟΜΙΔΑ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-08T16:26:53.125Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/akinita-eos-48-doseis-gia-osoys-diorthosoyn-ta-stoicheia-toys-i-diafora-me-to-e9-kai-oi-allages-poy-zita-i-pomida",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292407660156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292407660156174",
-          "at": "2026-12-08T16:27:20.520Z"
-        }
-      }
-    },
-    {
-      "id": "20261208162622-news-i-krisi-sto-elaiolado-apaitei-ameses-protovoylies",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/apopseis/i-krisi-sto-elaiolado-apaitei-ameses-protovoylies",
-      "title": "Η κρίση στο ελαιόλαδο απαιτεί άμεσες πρωτοβουλίες",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/ladi-apo-konta.jpg",
-      "text": "Η κρίση στο ελαιόλαδο απαιτεί άμεσες πρωτοβουλίες",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-08T16:26:22.893Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/apopseis/i-krisi-sto-elaiolado-apaitei-ameses-protovoylies",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292407672156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292407672156174",
-          "at": "2026-12-08T16:27:23.618Z"
-        }
-      }
-    },
-    {
-      "id": "20261208162535-news-to-paradoxo-tis-kinas-proti-pagkosmios-se-ekpompes-co2-alla-kai-se-prasini-technologia",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/to-paradoxo-tis-kinas-proti-pagkosmios-se-ekpompes-co2-alla-kai-se-prasini-technologia",
-      "title": "Το παράδοξο της Κίνας: Πρώτη παγκοσμίως σε εκπομπές Co2 αλλά και σε πράσινη τεχνολογία",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/ebephbe.jpg",
-      "text": "Το παράδοξο της Κίνας: Πρώτη παγκοσμίως σε εκπομπές Co2 αλλά και σε πράσινη τεχνολογία",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-08T16:25:35.876Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/to-paradoxo-tis-kinas-proti-pagkosmios-se-ekpompes-co2-alla-kai-se-prasini-technologia",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292407480156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292407480156174",
-          "at": "2026-12-08T16:25:52.810Z"
-        }
-      }
     },
     {
       "id": "20261208100924-news-anisychos-o-zelenski-gia-mia-pithani-niki-tis-marin-lepen-stis-gallikes-ekloges",
@@ -4586,6 +4418,190 @@
           "id": "202690759587075_122291242412156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291242412156174",
           "at": "2026-11-29T11:05:24.757Z"
+        }
+      }
+    },
+    {
+      "id": "20261129105358-news-symfonia-tis-mekkas-to-pakistan-stelnei-strato-sti-saoydiki-aravia-gia-amyna-enanti-ton-choythi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/symfonia-tis-mekkas-to-pakistan-stelnei-strato-sti-saoydiki-aravia-gia-amyna-enanti-ton-choythi",
+      "title": "Συμφωνία της Μέκκας: Το Πακιστάν στέλνει στρατό στη Σαουδική Αραβία για άμυνα έναντι των Χούθι",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/ap25260707546229.jpg",
+      "text": "Συμφωνία της Μέκκας: Το Πακιστάν στέλνει στρατό στη Σαουδική Αραβία για άμυνα έναντι των Χούθι",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-11-29T10:53:58.837Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/symfonia-tis-mekkas-to-pakistan-stelnei-strato-sti-saoydiki-aravia-gia-amyna-enanti-ton-choythi",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291241362156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291241362156174",
+          "at": "2026-11-29T10:54:20.748Z"
+        }
+      }
+    },
+    {
+      "id": "20261129104925-news-pleyris-gia-metanasteytiko-stin-kriti-to-teleytaio-48oro-itan-to-pio-dyskolo-olis-tis-chronias",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/pleyris-gia-metanasteytiko-stin-kriti-to-teleytaio-48oro-itan-to-pio-dyskolo-olis-tis-chronias",
+      "title": "Πλεύρης για μεταναστευτικό στην Κρήτη: Το τελευταίο 48ωρο ήταν το πιο δύσκολο όλης της χρονιάς",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/iera.jpg",
+      "text": "Πλεύρης για μεταναστευτικό στην Κρήτη: Το τελευταίο 48ωρο ήταν το πιο δύσκολο όλης της χρονιάς",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-11-29T10:49:25.740Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/pleyris-gia-metanasteytiko-stin-kriti-to-teleytaio-48oro-itan-to-pio-dyskolo-olis-tis-chronias",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291240864156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291240864156174",
+          "at": "2026-11-29T10:49:43.002Z"
+        }
+      }
+    },
+    {
+      "id": "20261129075051-news-simera-i-pio-dyskoli-imera-tis-kakokairias-argos-oi-perioches-poy-einai-sto-kokkino-apo-deytera-ta-fainomena-katevainoyn-kriti",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/simera-i-pio-dyskoli-imera-tis-kakokairias-argos-oi-perioches-poy-einai-sto-kokkino-apo-deytera-ta-fainomena-katevainoyn-kriti",
+      "title": "Σήμερα η πιο δύσκολη ημέρα της κακοκαιρίας «Άργος»-Οι περιοχές που είναι στο «κόκκινο»-Από Δευτέρα τα φαινόμενα κατεβαίνουν Κρήτη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/kerkyra-1.jpg",
+      "text": "Σήμερα η πιο δύσκολη ημέρα της κακοκαιρίας «Άργος»-Οι περιοχές που είναι στο «κόκκινο»-Από Δευτέρα τα φαινόμενα κατεβαίνουν Κρήτη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-11-29T07:50:51.897Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/simera-i-pio-dyskoli-imera-tis-kakokairias-argos-oi-perioches-poy-einai-sto-kokkino-apo-deytera-ta-fainomena-katevainoyn-kriti",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291227904156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291227904156174",
+          "at": "2026-11-29T07:51:07.954Z"
+        }
+      }
+    },
+    {
+      "id": "20261129075032-news-india-i-anaptyxi-diatirei-ti-dynamiki-tis-anisychia-gia-tis-times",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/india-i-anaptyxi-diatirei-ti-dynamiki-tis-anisychia-gia-tis-times",
+      "title": "Ινδία: Η ανάπτυξη διατηρεί τη δυναμική της, ανησυχία για τις τιμές",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/india_shutterstock-1-768x480.jpg",
+      "text": "Ινδία: Η ανάπτυξη διατηρεί τη δυναμική της, ανησυχία για τις τιμές",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-11-29T07:50:32.481Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/india-i-anaptyxi-diatirei-ti-dynamiki-tis-anisychia-gia-tis-times",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291227946156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291227946156174",
+          "at": "2026-11-29T07:51:10.862Z"
+        }
+      }
+    },
+    {
+      "id": "20261129072902-news-golgothas-i-metavivasi-akiniton-kai-me-to-ktimatologio",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/golgothas-i-metavivasi-akiniton-kai-me-to-ktimatologio",
+      "title": "Γολγοθάς η μεταβίβαση ακινήτων και με το Κτηματολόγιο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/akineta-polle.jpg",
+      "text": "Γολγοθάς η μεταβίβαση ακινήτων και με το Κτηματολόγιο",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-11-29T07:29:02.315Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/golgothas-i-metavivasi-akiniton-kai-me-to-ktimatologio",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291226290156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291226290156174",
+          "at": "2026-11-29T07:29:23.854Z"
+        }
+      }
+    },
+    {
+      "id": "20261129070633-news-irakleio-omilos-gia-tin-unesco-knosos-mathe-na-xechorizeis-to-alithino-i-techniti-noimosyni-kai-oi-diadiktyakes-apates-se-imerida",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/tech-hub/irakleio-omilos-gia-tin-unesco-knosos-mathe-na-xechorizeis-to-alithino-i-techniti-noimosyni-kai-oi-diadiktyakes-apates-se-imerida",
+      "title": "Ηράκλειο - Όμιλος για την Unesco «Κνωσός»: \"Μάθε να ξεχωρίζεις το αληθινό\", η τεχνητή νοημοσύνη και οι διαδικτυακές απάτες σε ημερίδα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/technete-noemosyne-ai-rompot-shutterstock.jpg",
+      "text": "Ηράκλειο - Όμιλος για την Unesco «Κνωσός»: \"Μάθε να ξεχωρίζεις το αληθινό\", η τεχνητή νοημοσύνη και οι διαδικτυακές απάτες σε ημερίδα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-11-29T07:06:33.518Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/tech-hub/irakleio-omilos-gia-tin-unesco-knosos-mathe-na-xechorizeis-to-alithino-i-techniti-noimosyni-kai-oi-diadiktyakes-apates-se-imerida",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291223560156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291223560156174",
+          "at": "2026-11-29T07:06:58.954Z"
+        }
+      }
+    },
+    {
+      "id": "20261129065519-news-diasyrmos-tis-mantsester-g-me-itta-4-0-apo-tin-mprentfornt",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/athlitika/diasyrmos-tis-mantsester-g-me-itta-4-0-apo-tin-mprentfornt",
+      "title": "Διασυρμός της Μάντσεστερ Γ. με ήττα 4-0 από την Μπρέντφορντ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/w28-191004gfhfghfghfghfghfgh.jpg",
+      "text": "Διασυρμός της Μάντσεστερ Γ. με ήττα 4-0 από την Μπρέντφορντ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-11-29T06:55:19.160Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/athlitika/diasyrmos-tis-mantsester-g-me-itta-4-0-apo-tin-mprentfornt",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291222486156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291222486156174",
+          "at": "2026-11-29T06:55:34.097Z"
+        }
+      }
+    },
+    {
+      "id": "20261129065414-news-openai-kai-apple-allilokatigoroyntai-gia-klopi-emporikon-mystikon",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/tech-hub/openai-kai-apple-allilokatigoroyntai-gia-klopi-emporikon-mystikon",
+      "title": "Openai και Apple: Αλληλοκατηγορούνται για κλοπή εμπορικών μυστικών",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/technete-noemosyne.jpg",
+      "text": "Openai και Apple: Αλληλοκατηγορούνται για κλοπή εμπορικών μυστικών",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-11-29T06:54:14.630Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/tech-hub/openai-kai-apple-allilokatigoroyntai-gia-klopi-emporikon-mystikon",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291222396156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291222396156174",
+          "at": "2026-11-29T06:54:30.279Z"
         }
       }
     }
