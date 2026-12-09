@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261209092524-video-3KKhlU4CkQ4",
-      "kind": "video",
-      "ref": "3KKhlU4CkQ4",
-      "title": "Κατάλευκο το τοπιο στα Ανώγεια",
-      "image": "https://i.ytimg.com/vi/3KKhlU4CkQ4/sddefault.jpg",
-      "text": "Κατάλευκο το τοπιο στα Ανώγεια",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-09T09:25:24.838Z",
-      "by": "ioannisram@hotmail.com"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -30,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261209092524-video-3KKhlU4CkQ4",
+      "kind": "video",
+      "ref": "3KKhlU4CkQ4",
+      "title": "Κατάλευκο το τοπιο στα Ανώγεια",
+      "image": "https://i.ytimg.com/vi/3KKhlU4CkQ4/sddefault.jpg",
+      "text": "Κατάλευκο το τοπιο στα Ανώγεια",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-09T09:25:24.838Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://newshubmedia.gr/video/3KKhlU4CkQ4-katalevko-to-topio-sta-anogeia",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292496616156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292496616156174",
+          "at": "2026-12-09T09:25:47.646Z"
+        }
+      }
     },
     {
       "id": "20261209092417-news-to-nayagio-poy-simadepse-san-simera-tin-kriti-kai-i-dipli-tragodia-fotografies-vinteo",
@@ -4578,29 +4586,6 @@
           "id": "202690759587075_122291260442156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291260442156174",
           "at": "2026-11-29T14:14:36.926Z"
-        }
-      }
-    },
-    {
-      "id": "20261129141045-news-mechri-tis-30-noemvrioy-to-70-tis-enischysis-se-500-000-agrotes-teli-dekemvrioy-i-exoflisi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/agronews/mechri-tis-30-noemvrioy-to-70-tis-enischysis-se-500-000-agrotes-teli-dekemvrioy-i-exoflisi",
-      "title": "Μέχρι τις 30 Νοεμβρίου το 70% της ενίσχυσης σε 500.000 αγρότες - Τέλη Δεκεμβρίου η εξόφληση",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/gbphphph.jpg",
-      "text": "Μέχρι τις 30 Νοεμβρίου το 70% της ενίσχυσης σε 500.000 αγρότες - Τέλη Δεκεμβρίου η εξόφληση",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-29T14:10:45.094Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/agronews/mechri-tis-30-noemvrioy-to-70-tis-enischysis-se-500-000-agrotes-teli-dekemvrioy-i-exoflisi",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291259824156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291259824156174",
-          "at": "2026-11-29T14:11:06.153Z"
         }
       }
     }
