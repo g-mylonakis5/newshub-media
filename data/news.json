@@ -1,5 +1,17 @@
 [
   {
+    "id": "sto-edolio-pente-proin-kratoymenoi-stis-fylakes-kassaveteias-gia-ton-viasmo-17chronoy-apo-to-irakleio",
+    "title": "Στο εδώλιο πέντε πρώην κρατούμενοι στις φυλακές Κασσαβέτειας για τον βιασμό 17χρονου από το Ηράκλειο",
+    "url": "https://www.newshub.gr/el/kriti/sto-edolio-pente-proin-kratoymenoi-stis-fylakes-kassaveteias-gia-ton-viasmo-17chronoy-apo-to-irakleio",
+    "date": "2026-12-09T20:40:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/bf1869c0-filakes-kassabeteias-pteriga-anilikon.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/9-12/bf1869c0-filakes-kassabeteias-pteriga-anilikon.jpg",
+    "summary": "Τον δρόμο της Δικαιοσύνης παίρνει η σοκαριστική υπόθεση της συστηματικής κακοποίησης ενός 17χρονου από το Ηράκλειο Κρήτης μέσα στις φυλακές Κασσαβέτειας, καθ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "anavalletai-i-synantisi-toy-makron-me-ton-zelenski-sto-parisi",
     "title": "Αναβάλλεται η συνάντηση του Μακρόν με τον Ζελένσκι στο Παρίσι",
     "url": "https://www.newshub.gr/el/kosmos/anavalletai-i-synantisi-toy-makron-me-ton-zelenski-sto-parisi",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/9-12/zel.jpg",
     "summary": "Η προγραμματισμένη, για την Πέμπτη, συνάντηση, στο Παρίσι, μεταξύ του Εμανουέλ Μακρόν και του Ουκρανού Προέδρου, Βολοντίμιρ Ζελένσκι, αναβάλλεται, ανακοίνωσε...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "sok-sti-norits-o-filip-klemen-diagnostike-me-karkino-sto-pagkreas",
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/phkant.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/phkant.jpg",
     "summary": "Μετά την ολοκλήρωση της εκλογικής διαδικασίας που πραγματοποιήθηκε στο Αρκαλοχώρι στις 25 Νοεμβρίου 2026 αναδείχθηκε το νέο Διοικητικό Συμβούλιο του Συλλόγου...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "covid-exaplonetai-i-nea-parallagi-perijove-ta-symptomata",
-    "title": "Covid: Εξαπλώνεται η νέα παραλλαγή Perijove-Τα συμπτώματα",
-    "url": "https://www.newshub.gr/el/ygeia/covid-exaplonetai-i-nea-parallagi-perijove-ta-symptomata",
-    "date": "2026-12-04T17:30:00.000Z",
-    "category": "Υγεία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/korvn.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/korvn.jpg",
-    "summary": "Οι λοιμώξεις του αναπνευστικού σαρώνουν τη Δύση. Η γρίπη έχει κάνει νωρίτερα εφέτος την εμφάνισή της και ο κορονοϊός προσβάλει ολοένα περισσότερους ανθρώπους...",
     "author": null,
     "featured": false
   },
