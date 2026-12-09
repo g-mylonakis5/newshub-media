@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261209074358-news-alma-36-toy-emporikoy-elleimmatos-ton-oktovrio-mikri-meiosi-sto-dekamino",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/alma-36-toy-emporikoy-elleimmatos-ton-oktovrio-mikri-meiosi-sto-dekamino",
-      "title": "Άλμα 36% του εμπορικού ελλείμματος τον Οκτώβριο-Μικρή μείωση στο δεκάμηνο",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/e0c9f2c9ea0a4fcba6dbdecdba98b5a3.jpg",
-      "text": "Άλμα 36% του εμπορικού ελλείμματος τον Οκτώβριο-Μικρή μείωση στο δεκάμηνο",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-09T07:43:58.166Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/alma-36-toy-emporikoy-elleimmatos-ton-oktovrio-mikri-meiosi-sto-dekamino"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261209074358-news-alma-36-toy-emporikoy-elleimmatos-ton-oktovrio-mikri-meiosi-sto-dekamino",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/alma-36-toy-emporikoy-elleimmatos-ton-oktovrio-mikri-meiosi-sto-dekamino",
+      "title": "Άλμα 36% του εμπορικού ελλείμματος τον Οκτώβριο-Μικρή μείωση στο δεκάμηνο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/e0c9f2c9ea0a4fcba6dbdecdba98b5a3.jpg",
+      "text": "Άλμα 36% του εμπορικού ελλείμματος τον Οκτώβριο-Μικρή μείωση στο δεκάμηνο",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-09T07:43:58.166Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/alma-36-toy-emporikoy-elleimmatos-ton-oktovrio-mikri-meiosi-sto-dekamino",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292486122156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292486122156174",
+          "at": "2026-12-09T07:44:24.335Z"
+        }
+      }
     },
     {
       "id": "20261209065204-news-kyvernoepitheseis-plithainoyn-ta-kroysmata-apo-tin-jp-morgan-mechri-tin-lg-ti-nestle-kai-toys-katapsyktes",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122291259716156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291259716156174",
           "at": "2026-11-29T14:10:23.307Z"
-        }
-      }
-    },
-    {
-      "id": "20261129140904-news-synedriase-i-epitropi-ektimisis-kindynoy-gia-tin-kakokairia-prosochi-stoys-anemoys-poy-tha-fthasoyn-ta-10-mpofor",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/synedriase-i-epitropi-ektimisis-kindynoy-gia-tin-kakokairia-prosochi-stoys-anemoys-poy-tha-fthasoyn-ta-10-mpofor",
-      "title": "Συνεδρίασε η Επιτροπή Εκτίμησης Κινδύνου για την κακοκαιρία-Προσοχή στους ανέμους που θα φθάσουν τα 10 μποφόρ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/windy-1-768x432.jpg",
-      "text": "Συνεδρίασε η Επιτροπή Εκτίμησης Κινδύνου για την κακοκαιρία-Προσοχή στους ανέμους που θα φθάσουν τα 10 μποφόρ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-29T14:09:04.460Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/ellada/synedriase-i-epitropi-ektimisis-kindynoy-gia-tin-kakokairia-prosochi-stoys-anemoys-poy-tha-fthasoyn-ta-10-mpofor",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291259584156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291259584156174",
-          "at": "2026-11-29T14:09:25.443Z"
         }
       }
     }
