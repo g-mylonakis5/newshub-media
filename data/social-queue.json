@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261209054247-news-syndesmos-exagogeon-kritis-to-neo-aerodromio-irakleioy-os-pyli-exostrefeias-kai-anaptyxis-tis-efodiastikis-alysidas-sto-nisi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/syndesmos-exagogeon-kritis-to-neo-aerodromio-irakleioy-os-pyli-exostrefeias-kai-anaptyxis-tis-efodiastikis-alysidas-sto-nisi",
+      "title": "Σύνδεσμος Εξαγωγέων Κρήτης: Το νέο Αεροδρόμιο Ηρακλείου ως πύλη εξωστρέφειας και ανάπτυξης της εφοδιαστικής αλυσίδας στο νησί",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/3.jpg",
+      "text": "Σύνδεσμος Εξαγωγέων Κρήτης: Το νέο Αεροδρόμιο Ηρακλείου ως πύλη εξωστρέφειας και ανάπτυξης της εφοδιαστικής αλυσίδας στο νησί",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-09T05:42:47.619Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/oikonomia/syndesmos-exagogeon-kritis-to-neo-aerodromio-irakleioy-os-pyli-exostrefeias-kai-anaptyxis-tis-efodiastikis-alysidas-sto-nisi"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
