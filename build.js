@@ -1741,14 +1741,26 @@ function pinnedFlow(curation, pools){
   if (!want.length) return [];
 
   const out = [];
+  const idan = new Set();
   for (const ref of want) {
     const refs = refsDidimou(ref);
-    let hit = null;
-    for (const { list, make } of pools) {
-      const found = list.find((row) => sameOrTwin(make(row), refs));
-      if (found) { hit = make(found); break; }
+
+    // Δικό μας άρθρο το καλύπτει; Τότε ανεβαίνει το άρθρο. Αλλιώς το
+    // καρφίτσωμα έβγαζε το γυμνό επεισόδιο ψηλά και το άρθρο έμενε πιο
+    // κάτω — η ίδια συζήτηση δύο φορές, με δύο διαφορετικές φωτογραφίες.
+    const arthro = refs.map((r) => arthroPouKalyptei(r)).find(Boolean);
+    let hit = arthro ? itemFromOwnArticle(arthro) : null;
+
+    if (!hit) {
+      for (const { list, make } of pools) {
+        const found = list.find((row) => sameOrTwin(make(row), refs));
+        if (found) { hit = make(found); break; }
+      }
     }
-    if (hit) out.push(hit);
+
+    // Δύο καρφιτσώματα που δείχνουν στο ίδιο άρθρο δεν το βάζουν δύο φορές.
+    if (hit && idan.has(hit.href)) continue;
+    if (hit) { idan.add(hit.href); out.push(hit); }
     else console.warn(`ΠΡΟΣΟΧΗ: το καρφιτσωμένο «${ref}» δεν βρέθηκε — το προσπερνώ`);
   }
   return out;
@@ -2484,6 +2496,16 @@ function ownSummary(a){
   return `${cut.slice(0, cut.lastIndexOf(' ')) || cut}…`;
 }
 
+// Έχει βίντεο μέσα στο κείμενο; Τότε η κεντρική φωτογραφία δεν μπαίνει
+// πάνω από τον τίτλο: στα άρθρα podcast η φωτογραφία ΕΙΝΑΙ το εξώφυλλο
+// του βίντεο, οπότε η σελίδα έδειχνε δύο φορές την ίδια εικόνα, τη μία
+// χωρίς κουμπί. Η φωτογραφία μένει — τη θέλουν οι κάρτες, η αναζήτηση
+// και η κοινοποίηση — απλώς δεν τυπώνεται δεύτερη φορά εδώ.
+function exeiVinteo(body){
+  return (body || []).some((p) => p && p.type === 'embed'
+    && (p.kind === 'youtube' || p.kind === 'video'));
+}
+
 function ownArticlePage(a, hasCat = false){
   const title = esc(a.title);
 
@@ -2517,7 +2539,7 @@ ${pagefindTags(
         <p class="art-meta">${byline} · ${minutes}′ ανάγνωση</p>
       </header>
 
-${a.image ? `      <figure class="art-figure">
+${a.image && !exeiVinteo(a.body) ? `      <figure class="art-figure">
         <img src="${esc(a.image)}" alt="${esc(a.imageAlt || '')}" loading="lazy">
         ${a.imageCaption ? `<figcaption>${esc(a.imageCaption)}</figcaption>` : ''}
       </figure>` : ''}
@@ -3365,11 +3387,13 @@ function buildCategories(videos, episodes, ownArticles = []){
   };
 
   for (const ep of episodes) {
+    if (kalymmenoApoArthro(ep.id)) continue;   // δικό μας άρθρο το δείχνει ήδη
     add(episodeCategories(ep), itemFromEpisode(ep), ep.id);
   }
 
   for (const v of videos) {
     if (videoHasTwin(v)) continue;          // its podcast is already in
+    if (kalymmenoApoArthro(v.id)) continue;
     add(categoriesFor(v.id, v.title), itemFromVideo(v), v.id);
   }
 
@@ -3403,10 +3427,14 @@ function buildTags(videos, episodes, ownArticles = []){
     }
   };
 
-  for (const ep of episodes) add(episodeTags(ep), itemFromEpisode(ep), ep.id);
+  for (const ep of episodes) {
+    if (kalymmenoApoArthro(ep.id)) continue;
+    add(episodeTags(ep), itemFromEpisode(ep), ep.id);
+  }
 
   for (const v of videos) {
     if (videoHasTwin(v)) continue;
+    if (kalymmenoApoArthro(v.id)) continue;
     add(tagsFor(v.id, v.title), itemFromVideo(v), v.id);
   }
 
@@ -3522,6 +3550,66 @@ function videoHasTwin(v){
   return !!twinApoOnoma(v);
 }
 
+// Το κομμάτι το «πιάνει» ήδη δικό μας άρθρο;
+//
+// Όταν ο δημοσιογράφος γράφει άρθρο για ένα επεισόδιο και βάζει μέσα το
+// βίντεο ή τον ήχο του, το άρθρο ΕΙΝΑΙ αυτό το κομμάτι: έχει δικό μας
+// κείμενο, διαλεγμένη φωτογραφία και δική μας σελίδα. Χωρίς αυτόν τον
+// έλεγχο η αρχική έδειχνε την ίδια συζήτηση δύο φορές — μία με τη
+// φωτογραφία που έφτιαξε το αφεντικό και μία με το εξώφυλλο του
+// Buzzsprout.
+//
+// Πιάνονται και οι δύο πλευρές: το βίντεο που μπήκε στο άρθρο ΚΑΙ το
+// δίδυμο επεισόδιό του, αλλιώς έφευγε το ένα και έμενε το άλλο.
+//
+// Οι σελίδες τους ΔΕΝ χάνονται, ούτε φεύγουν από καλεσμένους, εκπομπές
+// και αναζήτηση — μόνο από τις ροές που θα έδειχναν διπλό.
+let arthroPianei;
+function ftiaxeArthroPianei(){
+  if (arthroPianei) return;
+  arthroPianei = new Map();
+  const vidById = {};
+  for (const v of loadVideos()) if (!vidById[v.id]) vidById[v.id] = v;
+
+  // Το ΠΡΩΤΟ άρθρο κρατά το κομμάτι. Αν δύο άρθρα βάλουν το ίδιο βίντεο,
+  // δεν μαντεύουμε ποιο «αξίζει» — κρατάμε το παλιότερο, σταθερά.
+  const krata = (id, a) => {
+    if (id && !arthroPianei.has(String(id))) arthroPianei.set(String(id), a);
+  };
+
+  for (const a of loadOwnArticles()) {
+    for (const p of (a.body || [])) {
+      if (!p || p.type !== 'embed' || !p.id) continue;
+
+      if (p.kind === 'youtube') {
+        krata(p.id, a);
+        const twin = vidById[p.id] ? episodeTwin(vidById[p.id]) : null;
+        if (twin) krata(twin.id, a);
+      }
+
+      if (p.kind === 'episode') {
+        krata(p.id, a);
+        const ep = episodeById(p.id);
+        const vid = ep ? videoTwin(ep) : null;
+        if (vid) krata(vid.id, a);
+      }
+    }
+  }
+}
+
+function kalymmenoApoArthro(id){
+  ftiaxeArthroPianei();
+  return arthroPianei.has(String(id));
+}
+
+// Ποιο άρθρο το καλύπτει. Το θέλει το καρφίτσωμα: όταν ο δημοσιογράφος
+// καρφιτσώνει το βίντεο, εννοεί «αυτή η συζήτηση στην κορυφή» — και η
+// σωστή κάρτα γι' αυτήν είναι πια το άρθρο, όχι το γυμνό επεισόδιο.
+function arthroPouKalyptei(id){
+  ftiaxeArthroPianei();
+  return arthroPianei.get(String(id)) || null;
+}
+
 const TWIN_MERES = 10;     // how far apart the two dates may be
 const TWIN_KOINES = 2;     // how many words the subjects must share
 const TWIN_MIKOS = 5;      // how long a word must be to count
@@ -3594,10 +3682,44 @@ function twinApoOnoma(v){
     return koines >= TWIN_KOINES;
   });
 
+  // Πολλά ταιριάσματα, αλλά ο τίτλος λέει ποιο μέρος είναι; Τότε ξέρουμε.
+  // Οι δύο πλευρές το γράφουν αλλιώς — το επεισόδιο «Μέρος 2ο», το βίντεο
+  // «(2)» — γι' αυτό δεν έπιανε ο έλεγχος τίτλου και κατέληγαν και τα δύο
+  // μέρη εξίσου πιθανά· η ίδια συζήτηση έβγαινε δύο φορές στην αρχική.
+  if (tairiazoun.length > 1) {
+    const meros = merosApoTitlo(v.title);
+    if (meros) {
+      const idio = tairiazoun.filter((ep) => merosApoTitlo(ep.title) === meros);
+      if (idio.length === 1) return idio[0];
+    }
+  }
+
   // Two matches means we do not know. Better a duplicate than hiding the
   // wrong video — you can see a duplicate and fix it; you cannot see
   // something hidden.
   return tairiazoun.length === 1 ? tairiazoun[0] : null;
+}
+
+// Ποιο μέρος μιας συνέχειας είναι αυτό; 0 σημαίνει «δεν το λέει ο τίτλος».
+//
+// Γράφεται με τρεις τρόπους και οι τρεις υπάρχουν στο υλικό μας:
+//   «… Μέρος 2ο»   στα επεισόδια
+//   «… (2)»        στα βίντεο του καναλιού
+//   «… Μέρος Β'»   σπανιότερα
+const MEROS_GRAMMATA = { α: 1, β: 2, γ: 3, δ: 4, ε: 5 };
+function merosApoTitlo(text){
+  const t = decode(String(text || '')).trim();
+
+  let m = t.match(/\((\d{1,2})\)\s*$/);
+  if (m) return Number(m[1]);
+
+  m = t.match(/μ[εέ]ρο[σς]\s*(\d{1,2})/i);
+  if (m) return Number(m[1]);
+
+  m = t.match(/μ[εέ]ρο[σς]\s*([αβγδε])['’΄´]?\s*$/i);
+  if (m) return MEROS_GRAMMATA[m[1].toLowerCase()] || 0;
+
+  return 0;
 }
 
 // The inverse of videoTwin: from a video, find the episode. Needed so the
@@ -6493,9 +6615,11 @@ function moreCatItems(){
   };
 
   for (const ep of relatedIndex.all || []) {
+    if (kalymmenoApoArthro(ep.id)) continue;
     for (const c of episodeCategories(ep)) push(c, ep);
   }
   for (const v of videosOnce()) {
+    if (kalymmenoApoArthro(v.id)) continue;
     // Το βίντεο που έχει δίδυμο επεισόδιο το εκπροσωπεί ήδη το
     // επεισόδιο. Χωρίς αυτό η κατηγορία έβγαζε την ίδια συζήτηση δύο
     // φορές, με δύο σχεδόν ίδιους τίτλους δίπλα-δίπλα.
@@ -7006,8 +7130,12 @@ function main(){
     // least equal footing with what was pulled automatically.
     ...ownArticles.map((a) => ({ ...itemFromOwnArticle(a), id: a.id })),
     ...articles.map((a) => ({ ...itemFromArticle(a), id: a.id, featured: a.featured })),
-    ...uniqueVideos.slice(0, 20).map((v) => ({ ...itemFromVideo(v), id: v.id })),
-    ...episodes.slice(0, 40).map((ep) => ({ ...itemFromEpisode(ep), id: ep.id })),
+    // Χωρίς όσα δείχνει ήδη δικό μας άρθρο: αλλιώς το πρωτοσέλιδο
+    // μπορούσε να βγάλει το επεισόδιο και η ροή από κάτω το άρθρο του.
+    ...uniqueVideos.filter((v) => !kalymmenoApoArthro(v.id)).slice(0, 20)
+      .map((v) => ({ ...itemFromVideo(v), id: v.id })),
+    ...episodes.filter((ep) => !kalymmenoApoArthro(ep.id)).slice(0, 40)
+      .map((ep) => ({ ...itemFromEpisode(ep), id: ep.id })),
   ];
 
   if (curation.featured && !pool.some((it) => sameItem(it, curation.featured))) {
@@ -7074,7 +7202,8 @@ function main(){
   for (const it of pinned) pushFlow(it);
 
   const soloShows = uniqueVideos.filter((v) =>
-    v.show && !FLOW_SKIP_SHOWS.has(v.show) && !videoHasTwin(v));
+    v.show && !FLOW_SKIP_SHOWS.has(v.show) && !videoHasTwin(v)
+    && !kalymmenoApoArthro(v.id));
 
   // Mixed and sorted TOGETHER: otherwise yesterday's video would sit
   // below a podcast from the day before.
@@ -7084,7 +7213,8 @@ function main(){
   // episodes. Position is earned by time, not by type; anything that must
   // stay high regardless gets pinned.
   const recent = [
-    ...episodes.slice(0, 40).map(itemFromEpisode),
+    ...episodes.filter((ep) => !kalymmenoApoArthro(ep.id)).slice(0, 40)
+      .map(itemFromEpisode),
     ...soloShows.slice(0, 40).map(itemFromVideo),
     ...ownArticles.map(itemFromOwnArticle),
   ].sort((a, b) => new Date(b.date) - new Date(a.date));
