@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261209162703-news-apo-ton-syriza-stin-elas-o-chartis-ton-paraitiseon-oi-ypopsifioi-toy-tsipra-kai-oi-8-anexartitoi-tis-voylis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/apo-ton-syriza-stin-elas-o-chartis-ton-paraitiseon-oi-ypopsifioi-toy-tsipra-kai-oi-8-anexartitoi-tis-voylis",
-      "title": "Από τον ΣΥΡΙΖΑ στην ΕΛΑΣ: Ο χάρτης των παραιτήσεων, οι υποψήφιοι του Τσίπρα και οι 8 ανεξάρτητοι της Βουλής",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/ts.jpg",
-      "text": "Από τον ΣΥΡΙΖΑ στην ΕΛΑΣ: Ο χάρτης των παραιτήσεων, οι υποψήφιοι του Τσίπρα και οι 8 ανεξάρτητοι της Βουλής",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-09T16:27:03.076Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/apo-ton-syriza-stin-elas-o-chartis-ton-paraitiseon-oi-ypopsifioi-toy-tsipra-kai-oi-8-anexartitoi-tis-voylis"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261209162703-news-apo-ton-syriza-stin-elas-o-chartis-ton-paraitiseon-oi-ypopsifioi-toy-tsipra-kai-oi-8-anexartitoi-tis-voylis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/apo-ton-syriza-stin-elas-o-chartis-ton-paraitiseon-oi-ypopsifioi-toy-tsipra-kai-oi-8-anexartitoi-tis-voylis",
+      "title": "Από τον ΣΥΡΙΖΑ στην ΕΛΑΣ: Ο χάρτης των παραιτήσεων, οι υποψήφιοι του Τσίπρα και οι 8 ανεξάρτητοι της Βουλής",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/ts.jpg",
+      "text": "Από τον ΣΥΡΙΖΑ στην ΕΛΑΣ: Ο χάρτης των παραιτήσεων, οι υποψήφιοι του Τσίπρα και οι 8 ανεξάρτητοι της Βουλής",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-09T16:27:03.076Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/apo-ton-syriza-stin-elas-o-chartis-ton-paraitiseon-oi-ypopsifioi-toy-tsipra-kai-oi-8-anexartitoi-tis-voylis",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292541004156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292541004156174",
+          "at": "2026-12-09T16:27:19.978Z"
+        }
+      }
     },
     {
       "id": "20261209161518-news-sta-90-dolaria-diapragmateyetai-to-brent-eno-echoyn-entathei-oi-epitheseis-ston-persiko-kolpo",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122291288690156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291288690156174",
           "at": "2026-11-29T18:55:01.265Z"
-        }
-      }
-    },
-    {
-      "id": "20261129183556-news-i-ellada-tetarti-pagkosmios-stoys-koryfaioys-proorismoys-gia-psifiakoys-nomades",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/i-ellada-tetarti-pagkosmios-stoys-koryfaioys-proorismoys-gia-psifiakoys-nomades",
-      "title": "Η Ελλάδα τέταρτη παγκοσμίως στους κορυφαίους προορισμούς για ψηφιακούς νομάδες",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/psephiakoi-nomades.jpg",
-      "text": "Η Ελλάδα τέταρτη παγκοσμίως στους κορυφαίους προορισμούς για ψηφιακούς νομάδες",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-29T18:35:56.071Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/i-ellada-tetarti-pagkosmios-stoys-koryfaioys-proorismoys-gia-psifiakoys-nomades",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291286692156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291286692156174",
-          "at": "2026-11-29T18:36:11.819Z"
         }
       }
     }
