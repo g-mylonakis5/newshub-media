@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261209054508-news-irakleio-zoi-me-to-thanato-toy-prosefere-41chronos-poy-nosileyotan-egkefalika-nekros-sto-venizeleio",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/irakleio-zoi-me-to-thanato-toy-prosefere-41chronos-poy-nosileyotan-egkefalika-nekros-sto-venizeleio",
-      "title": "Ηράκλειο: Ζωή με το θάνατο του προσέφερε 41χρονος που νοσηλευόταν εγκεφαλικά νεκρός στο Βενιζέλειο",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/org.jpg",
-      "text": "Ηράκλειο: Ζωή με το θάνατο του προσέφερε 41χρονος που νοσηλευόταν εγκεφαλικά νεκρός στο Βενιζέλειο",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-09T05:45:08.175Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kriti/irakleio-zoi-me-to-thanato-toy-prosefere-41chronos-poy-nosileyotan-egkefalika-nekros-sto-venizeleio"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261209054508-news-irakleio-zoi-me-to-thanato-toy-prosefere-41chronos-poy-nosileyotan-egkefalika-nekros-sto-venizeleio",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/irakleio-zoi-me-to-thanato-toy-prosefere-41chronos-poy-nosileyotan-egkefalika-nekros-sto-venizeleio",
+      "title": "Ηράκλειο: Ζωή με το θάνατο του προσέφερε 41χρονος που νοσηλευόταν εγκεφαλικά νεκρός στο Βενιζέλειο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/org.jpg",
+      "text": "Ηράκλειο: Ζωή με το θάνατο του προσέφερε 41χρονος που νοσηλευόταν εγκεφαλικά νεκρός στο Βενιζέλειο",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-09T05:45:08.175Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kriti/irakleio-zoi-me-to-thanato-toy-prosefere-41chronos-poy-nosileyotan-egkefalika-nekros-sto-venizeleio",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292475724156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292475724156174",
+          "at": "2026-12-09T05:45:23.383Z"
+        }
+      }
     },
     {
       "id": "20261209054402-news-scholikes-ekdromes-nees-diorthoseis-etoimazei-to-ypoyrgeio-paideias-gia-na-teleiosei-o-grafeiokratikos-golgothas",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122291241362156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291241362156174",
           "at": "2026-11-29T10:54:20.748Z"
-        }
-      }
-    },
-    {
-      "id": "20261129104925-news-pleyris-gia-metanasteytiko-stin-kriti-to-teleytaio-48oro-itan-to-pio-dyskolo-olis-tis-chronias",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/pleyris-gia-metanasteytiko-stin-kriti-to-teleytaio-48oro-itan-to-pio-dyskolo-olis-tis-chronias",
-      "title": "Πλεύρης για μεταναστευτικό στην Κρήτη: Το τελευταίο 48ωρο ήταν το πιο δύσκολο όλης της χρονιάς",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/iera.jpg",
-      "text": "Πλεύρης για μεταναστευτικό στην Κρήτη: Το τελευταίο 48ωρο ήταν το πιο δύσκολο όλης της χρονιάς",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-29T10:49:25.740Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/pleyris-gia-metanasteytiko-stin-kriti-to-teleytaio-48oro-itan-to-pio-dyskolo-olis-tis-chronias",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291240864156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291240864156174",
-          "at": "2026-11-29T10:49:43.002Z"
         }
       }
     }
