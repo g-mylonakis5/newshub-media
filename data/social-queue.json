@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261209163236-video-TXbEEHxMIMs",
-      "kind": "video",
-      "ref": "TXbEEHxMIMs",
-      "title": "Παντελής Οικονόμου: Το Ισραήλ έσυρε τον Τραμπ εναντίον του Ιράν χωρίς στοιχεία για τα πυρηνικά όπλα!",
-      "image": "https://i.ytimg.com/vi/TXbEEHxMIMs/maxresdefault.jpg",
-      "text": "Παντελής Οικονόμου: Το Ισραήλ έσυρε τον Τραμπ εναντίον του Ιράν χωρίς στοιχεία για τα πυρηνικά όπλα!",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-09T16:32:36.709Z",
-      "by": "ioannisram@hotmail.com"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -30,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261209163236-video-TXbEEHxMIMs",
+      "kind": "video",
+      "ref": "TXbEEHxMIMs",
+      "title": "Παντελής Οικονόμου: Το Ισραήλ έσυρε τον Τραμπ εναντίον του Ιράν χωρίς στοιχεία για τα πυρηνικά όπλα!",
+      "image": "https://i.ytimg.com/vi/TXbEEHxMIMs/maxresdefault.jpg",
+      "text": "Παντελής Οικονόμου: Το Ισραήλ έσυρε τον Τραμπ εναντίον του Ιράν χωρίς στοιχεία για τα πυρηνικά όπλα!",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-09T16:32:36.709Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://newshubmedia.gr/video/TXbEEHxMIMs-pantelis-oikonomou-to-israil-esyre-ton-tramp-enantion",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292541808156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292541808156174",
+          "at": "2026-12-09T16:32:55.319Z"
+        }
+      }
     },
     {
       "id": "20261209163153-news-israil-thriler-me-tin-kyvernisi-aizenkot-choris-symfonia-me-toys-yperorthodoxoys",
@@ -4578,29 +4586,6 @@
           "id": "202690759587075_122291297984156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291297984156174",
           "at": "2026-11-29T20:26:17.110Z"
-        }
-      }
-    },
-    {
-      "id": "20261129202437-news-ipa-aisthitoi-90-metaseismoi-meta-tin-archiki-donisi-ton-5-0-vathmon-anoichta-toy-los-antzeles-vinteo",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/ipa-aisthitoi-90-metaseismoi-meta-tin-archiki-donisi-ton-5-0-vathmon-anoichta-toy-los-antzeles-vinteo",
-      "title": "ΗΠΑ: Αισθητοί 90 μετασεισμοί μετά την αρχική δόνηση των 5,0 βαθμών ανοιχτά του Λος Άντζελες - βίντεο",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/screenshot-2026-11-29-190336.jpg",
-      "text": "ΗΠΑ: Αισθητοί 90 μετασεισμοί μετά την αρχική δόνηση των 5,0 βαθμών ανοιχτά του Λος Άντζελες - βίντεο",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-29T20:24:37.488Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/ipa-aisthitoi-90-metaseismoi-meta-tin-archiki-donisi-ton-5-0-vathmon-anoichta-toy-los-antzeles-vinteo",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291297858156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291297858156174",
-          "at": "2026-11-29T20:24:54.198Z"
         }
       }
     }
