@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261209173739-news-i-toyrkia-tha-echei-oloklirosei-ti-diadikasia-metaforas-ton-s-400-se-alli-chora-mechri-ti-synodo-tis-g20-anaferoyn-ta-toyrkika-mme",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/i-toyrkia-tha-echei-oloklirosei-ti-diadikasia-metaforas-ton-s-400-se-alli-chora-mechri-ti-synodo-tis-g20-anaferoyn-ta-toyrkika-mme",
+      "title": "Η Τουρκία θα έχει ολοκληρώσει τη διαδικασία μεταφοράς των S-400 σε άλλη χώρα μέχρι τη σύνοδο της G20, αναφέρουν τα τουρκικά ΜΜΕ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/e0af32c1d9624111bf15d32ae7cdfd2d.jpg",
+      "text": "Η Τουρκία θα έχει ολοκληρώσει τη διαδικασία μεταφοράς των S-400 σε άλλη χώρα μέχρι τη σύνοδο της G20, αναφέρουν τα τουρκικά ΜΜΕ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-09T17:37:39.625Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/i-toyrkia-tha-echei-oloklirosei-ti-diadikasia-metaforas-ton-s-400-se-alli-chora-mechri-ti-synodo-tis-g20-anaferoyn-ta-toyrkika-mme"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
