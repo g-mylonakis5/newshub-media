@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261209074358-news-alma-36-toy-emporikoy-elleimmatos-ton-oktovrio-mikri-meiosi-sto-dekamino",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/alma-36-toy-emporikoy-elleimmatos-ton-oktovrio-mikri-meiosi-sto-dekamino",
+      "title": "Άλμα 36% του εμπορικού ελλείμματος τον Οκτώβριο-Μικρή μείωση στο δεκάμηνο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/e0c9f2c9ea0a4fcba6dbdecdba98b5a3.jpg",
+      "text": "Άλμα 36% του εμπορικού ελλείμματος τον Οκτώβριο-Μικρή μείωση στο δεκάμηνο",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-09T07:43:58.166Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/alma-36-toy-emporikoy-elleimmatos-ton-oktovrio-mikri-meiosi-sto-dekamino"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
