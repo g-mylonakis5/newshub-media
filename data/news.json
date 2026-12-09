@@ -1,5 +1,21 @@
 [
   {
+    "id": "enothinai-thelo-kai-enosai-thelo",
+    "title": "Ενωθήναι θέλω και ενώσαι θέλω!",
+    "url": "https://www.newshub.gr/el/apopseis/enothinai-thelo-kai-enosai-thelo",
+    "date": "2026-12-09T05:34:00.000Z",
+    "category": "Απόψεις",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/ermou-katastimata-eurokinissi.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/9-12/ermou-katastimata-eurokinissi.jpg",
+    "summary": "Το κοινωνικό, παραγωγικό μοντέλο βασίζεται σε αρχές και θέσεις, πολλές από τις οποίες έχουν υπηρετηθεί σε περασμένες εποχές από σημαντικές προσωπικότητες και...",
+    "author": {
+      "name": "Κωστής Μουδάτσος",
+      "url": "https://www.newshub.gr/el/kostis-moydatsos",
+      "photo": "https://static.newshub.gr/files/2020/proswpa/moudatsos.jpg"
+    },
+    "featured": false
+  },
+  {
     "id": "apochairetoyn-simera-to-giorgo-koytentaki-sto-arkalochori-to-syzygo-tis-antidimarchoy-olgas-dramoyntani",
     "title": "Αποχαιρετούν σήμερα το Γιώργο Κουτεντάκη στο Αρκαλοχώρι, το σύζυγο της αντιδημαρχου Όλγας Δραμουντάνη",
     "url": "https://www.newshub.gr/el/kriti/apochairetoyn-simera-to-giorgo-koytentaki-sto-arkalochori-to-syzygo-tis-antidimarchoy-olgas-dramoyntani",
@@ -7220,22 +7236,6 @@
       "name": "Χριστόφορος Παπαδάκης",
       "url": "https://www.newshub.gr/el/christoforos-papadakis",
       "photo": "https://static.newshub.gr/files/2020/arthrografoi/437541844_1861797820927193_3188064257127102048_n.jpg"
-    },
-    "featured": false
-  },
-  {
-    "id": "pyrovoliko-i-pyrini-grothia-toy-ellinikoy-stratoy",
-    "title": "Πυροβολικό: Η πύρινη γροθιά του Ελληνικού Στρατού",
-    "url": "https://www.newshub.gr/el/ellada/pyrovoliko-i-pyrini-grothia-toy-ellinikoy-stratoy",
-    "date": "2026-12-04T05:00:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/volespetrota-8.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/3-12/volespetrota-8.jpg",
-    "summary": "Με ένα από τα μεγαλύτερα αποθέματα οπλικών συστημάτων στην Ευρώπη, σπουδαία ιστορία και παράδοση, σημαντική εμπειρία και την προοπτική ενσωμάτωσης νέων, προη...",
-    "author": {
-      "name": "Γιάννης Χαραλαμπίδης",
-      "url": "https://www.newshub.gr/el/giannis-charalampidis",
-      "photo": "https://static.newshub.gr/files/2020/arthrografoi/dedphnphgn.jpg"
     },
     "featured": false
   },
