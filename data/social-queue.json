@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261209143649-news-saoydiki-aravia-oi-choythi-chtypisan-ton-emvlimatiko-pyrgo-kingdom-center",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/saoydiki-aravia-oi-choythi-chtypisan-ton-emvlimatiko-pyrgo-kingdom-center",
-      "title": "Σαουδική Αραβία: Οι Χούθι χτύπησαν τον εμβληματικό Πύργο Kingdom Center",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/ch.jpg",
-      "text": "Σαουδική Αραβία: Οι Χούθι χτύπησαν τον εμβληματικό Πύργο Kingdom Center",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-09T14:36:49.907Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/geopolitiki/saoydiki-aravia-oi-choythi-chtypisan-ton-emvlimatiko-pyrgo-kingdom-center"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261209143649-news-saoydiki-aravia-oi-choythi-chtypisan-ton-emvlimatiko-pyrgo-kingdom-center",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/saoydiki-aravia-oi-choythi-chtypisan-ton-emvlimatiko-pyrgo-kingdom-center",
+      "title": "Σαουδική Αραβία: Οι Χούθι χτύπησαν τον εμβληματικό Πύργο Kingdom Center",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/ch.jpg",
+      "text": "Σαουδική Αραβία: Οι Χούθι χτύπησαν τον εμβληματικό Πύργο Kingdom Center",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-09T14:36:49.907Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/geopolitiki/saoydiki-aravia-oi-choythi-chtypisan-ton-emvlimatiko-pyrgo-kingdom-center",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292529322156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292529322156174",
+          "at": "2026-12-09T14:37:12.261Z"
+        }
+      }
     },
     {
       "id": "20261209143440-news-saxonia-anchalt-neonazi-chrimatodotes-tis-akrodexias-kai-opadoi-toy-tramp-sto-ypoyrgiko-symvoylio-toy-oylrich-zigkmoynt",
@@ -4578,29 +4585,6 @@
           "id": "202690759587075_122291279642156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291279642156174",
           "at": "2026-11-29T17:23:50.770Z"
-        }
-      }
-    },
-    {
-      "id": "20261129172256-news-irakleio-i-leitoyrgia-tis-domis-einai-eythyni-toy-ypoyrgeioy-den-echei-enimerosi-o-dimos-leei-o-kalokairinos-vinteo",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/irakleio-i-leitoyrgia-tis-domis-einai-eythyni-toy-ypoyrgeioy-den-echei-enimerosi-o-dimos-leei-o-kalokairinos-vinteo",
-      "title": "Ηράκλειο: Η λειτουργία της Δομής είναι ευθύνη του Υπουργείου - Δεν έχει ενημέρωση ο Δήμος, λέει ο Καλοκαιρινός (Βίντεο)",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/dome.jpg",
-      "text": "Ηράκλειο: Η λειτουργία της Δομής είναι ευθύνη του Υπουργείου - Δεν έχει ενημέρωση ο Δήμος, λέει ο Καλοκαιρινός (Βίντεο)",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-29T17:22:56.711Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kriti/irakleio-i-leitoyrgia-tis-domis-einai-eythyni-toy-ypoyrgeioy-den-echei-enimerosi-o-dimos-leei-o-kalokairinos-vinteo",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291279450156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291279450156174",
-          "at": "2026-11-29T17:23:20.363Z"
         }
       }
     }
