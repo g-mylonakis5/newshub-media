@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261209054247-news-syndesmos-exagogeon-kritis-to-neo-aerodromio-irakleioy-os-pyli-exostrefeias-kai-anaptyxis-tis-efodiastikis-alysidas-sto-nisi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/syndesmos-exagogeon-kritis-to-neo-aerodromio-irakleioy-os-pyli-exostrefeias-kai-anaptyxis-tis-efodiastikis-alysidas-sto-nisi",
-      "title": "Σύνδεσμος Εξαγωγέων Κρήτης: Το νέο Αεροδρόμιο Ηρακλείου ως πύλη εξωστρέφειας και ανάπτυξης της εφοδιαστικής αλυσίδας στο νησί",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/3.jpg",
-      "text": "Σύνδεσμος Εξαγωγέων Κρήτης: Το νέο Αεροδρόμιο Ηρακλείου ως πύλη εξωστρέφειας και ανάπτυξης της εφοδιαστικής αλυσίδας στο νησί",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-09T05:42:47.619Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/oikonomia/syndesmos-exagogeon-kritis-to-neo-aerodromio-irakleioy-os-pyli-exostrefeias-kai-anaptyxis-tis-efodiastikis-alysidas-sto-nisi"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261209054247-news-syndesmos-exagogeon-kritis-to-neo-aerodromio-irakleioy-os-pyli-exostrefeias-kai-anaptyxis-tis-efodiastikis-alysidas-sto-nisi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/syndesmos-exagogeon-kritis-to-neo-aerodromio-irakleioy-os-pyli-exostrefeias-kai-anaptyxis-tis-efodiastikis-alysidas-sto-nisi",
+      "title": "Σύνδεσμος Εξαγωγέων Κρήτης: Το νέο Αεροδρόμιο Ηρακλείου ως πύλη εξωστρέφειας και ανάπτυξης της εφοδιαστικής αλυσίδας στο νησί",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/3.jpg",
+      "text": "Σύνδεσμος Εξαγωγέων Κρήτης: Το νέο Αεροδρόμιο Ηρακλείου ως πύλη εξωστρέφειας και ανάπτυξης της εφοδιαστικής αλυσίδας στο νησί",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-09T05:42:47.619Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/oikonomia/syndesmos-exagogeon-kritis-to-neo-aerodromio-irakleioy-os-pyli-exostrefeias-kai-anaptyxis-tis-efodiastikis-alysidas-sto-nisi",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292475268156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292475268156174",
+          "at": "2026-12-09T05:43:08.769Z"
+        }
+      }
     },
     {
       "id": "20261209053919-news-skandalo-opekepe-erchontai-nees-dioxeis-gia-10-politika-prosopa-emploki-kai-proin-ypoyrgoy",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122291227946156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291227946156174",
           "at": "2026-11-29T07:51:10.862Z"
-        }
-      }
-    },
-    {
-      "id": "20261129072902-news-golgothas-i-metavivasi-akiniton-kai-me-to-ktimatologio",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/golgothas-i-metavivasi-akiniton-kai-me-to-ktimatologio",
-      "title": "Γολγοθάς η μεταβίβαση ακινήτων και με το Κτηματολόγιο",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/akineta-polle.jpg",
-      "text": "Γολγοθάς η μεταβίβαση ακινήτων και με το Κτηματολόγιο",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-29T07:29:02.315Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/golgothas-i-metavivasi-akiniton-kai-me-to-ktimatologio",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291226290156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291226290156174",
-          "at": "2026-11-29T07:29:23.854Z"
         }
       }
     }
