@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261209093137-news-michalis-chrysochoidis-erchetai-nomothetiki-paremvasi-gia-tis-diakopes-kykloforias-stoys-dromoys-ti-eipe-gia-alkotest-kameres-astynomeysi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/michalis-chrysochoidis-erchetai-nomothetiki-paremvasi-gia-tis-diakopes-kykloforias-stoys-dromoys-ti-eipe-gia-alkotest-kameres-astynomeysi",
-      "title": "Μιχάλης Χρυσοχοΐδης: Έρχεται νομοθετική παρέμβαση για τις διακοπές κυκλοφορίας στους δρόμους - Τι είπε για αλκοτέστ, κάμερες, αστυνόμευση",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/xrysoxoidhs-mixalhs.jpg",
-      "text": "Μιχάλης Χρυσοχοΐδης: Έρχεται νομοθετική παρέμβαση για τις διακοπές κυκλοφορίας στους δρόμους - Τι είπε για αλκοτέστ, κάμερες, αστυνόμευση",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-09T09:31:37.438Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/michalis-chrysochoidis-erchetai-nomothetiki-paremvasi-gia-tis-diakopes-kykloforias-stoys-dromoys-ti-eipe-gia-alkotest-kameres-astynomeysi"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261209093137-news-michalis-chrysochoidis-erchetai-nomothetiki-paremvasi-gia-tis-diakopes-kykloforias-stoys-dromoys-ti-eipe-gia-alkotest-kameres-astynomeysi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/michalis-chrysochoidis-erchetai-nomothetiki-paremvasi-gia-tis-diakopes-kykloforias-stoys-dromoys-ti-eipe-gia-alkotest-kameres-astynomeysi",
+      "title": "Μιχάλης Χρυσοχοΐδης: Έρχεται νομοθετική παρέμβαση για τις διακοπές κυκλοφορίας στους δρόμους - Τι είπε για αλκοτέστ, κάμερες, αστυνόμευση",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/xrysoxoidhs-mixalhs.jpg",
+      "text": "Μιχάλης Χρυσοχοΐδης: Έρχεται νομοθετική παρέμβαση για τις διακοπές κυκλοφορίας στους δρόμους - Τι είπε για αλκοτέστ, κάμερες, αστυνόμευση",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-09T09:31:37.438Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/michalis-chrysochoidis-erchetai-nomothetiki-paremvasi-gia-tis-diakopes-kykloforias-stoys-dromoys-ti-eipe-gia-alkotest-kameres-astynomeysi",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292498776156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292498776156174",
+          "at": "2026-12-09T09:31:57.070Z"
+        }
+      }
     },
     {
       "id": "20261209093053-news-papathanasis-nea-drasi-20-ekat-eyro-gia-tin-anavathmisi-ton-dexiotiton-ton-ergazomenon-poioi-oi-dikaioychoi",
@@ -4578,29 +4585,6 @@
           "id": "202690759587075_122291266256156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291266256156174",
           "at": "2026-11-29T15:09:34.582Z"
-        }
-      }
-    },
-    {
-      "id": "20261129150836-news-elas-oi-protoi-120-ypopsifioi-voyleytes-poy-anakoinose-to-komma-ta-onomata-se-irakleio-kai-chania",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/elas-oi-protoi-120-ypopsifioi-voyleytes-poy-anakoinose-to-komma-ta-onomata-se-irakleio-kai-chania",
-      "title": "ΕΛΑΣ: Οι πρώτοι 120 υποψήφιοι βουλευτές που ανακοίνωσε το κόμμα-Τα ονόματα σε Ηράκλειο και Χανιά",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/ddddmmmmmmmmmmmmmmmmmm.jpg",
-      "text": "ΕΛΑΣ: Οι πρώτοι 120 υποψήφιοι βουλευτές που ανακοίνωσε το κόμμα-Τα ονόματα σε Ηράκλειο και Χανιά",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-29T15:08:36.037Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/elas-oi-protoi-120-ypopsifioi-voyleytes-poy-anakoinose-to-komma-ta-onomata-se-irakleio-kai-chania",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291266172156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291266172156174",
-          "at": "2026-11-29T15:08:52.744Z"
         }
       }
     }
