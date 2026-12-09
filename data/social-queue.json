@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261209221732-news-aade-anoixe-i-efarmogi-gia-enstaseis-stis-agrotikes-pliromes-toy-2025-kai-toy-2026",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/agronews/aade-anoixe-i-efarmogi-gia-enstaseis-stis-agrotikes-pliromes-toy-2025-kai-toy-2026",
+      "title": "ΑΑΔΕ: Άνοιξε η εφαρμογή για ενστάσεις στις αγροτικές πληρωμές του 2025 και του 2026",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/agrotes-trakter.jpg",
+      "text": "ΑΑΔΕ: Άνοιξε η εφαρμογή για ενστάσεις στις αγροτικές πληρωμές του 2025 και του 2026",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-09T22:17:32.137Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/agronews/aade-anoixe-i-efarmogi-gia-enstaseis-stis-agrotikes-pliromes-toy-2025-kai-toy-2026"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
