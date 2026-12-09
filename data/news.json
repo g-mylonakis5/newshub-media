@@ -1,5 +1,17 @@
 [
   {
+    "id": "elmepa-schedio-gia-panepistimiaki-nosileytiki-kliniki-sto-venizeleio-thetiko-minyma-apo-to-ypoyrgeio",
+    "title": "ΕΛΜΕΠΑ: Σχέδιο για πανεπιστημιακή Νοσηλευτική Κλινική στο Βενιζέλειο – Θετικό μήνυμα από το Υπουργείο",
+    "url": "https://www.newshub.gr/el/kriti/elmepa-schedio-gia-panepistimiaki-nosileytiki-kliniki-sto-venizeleio-thetiko-minyma-apo-to-ypoyrgeio",
+    "date": "2026-12-09T13:00:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/elmpeapppa.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/9-12/elmpeapppa.jpg",
+    "summary": "Προοπτική δημιουργίας Πανεπιστημιακής Νοσηλευτικής Κλινικής σε μεγάλο νοσοκομείο της Κρήτης ανοίγει πρωτοβουλία του Ελληνικού Μεσογειακού Πανεπιστημίου (ΕΛΜΕ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "poytin-stochos-i-pliris-katalipsi-toy-ntonetsk-kai-o-elegchos-tis-zaporizia",
     "title": "Πούτιν: Στόχος η πλήρης κατάληψη του Ντονέτσκ και ο έλεγχος της Ζαπορίζια",
     "url": "https://www.newshub.gr/el/geopolitiki/poytin-stochos-i-pliris-katalipsi-toy-ntonetsk-kai-o-elegchos-tis-zaporizia",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/9-12/oukrania-nekroi-ap.jpg",
     "summary": "Τη συνέχιση των επιθέσεων κατά της στρατιωτικής βιομηχανίας της Ουκρανίας και των υποδομών που εξασφαλίζουν τον ανεφοδιασμό και τη λειτουργία των ουκρανικών ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "thessaloniki-eyreia-astynomiki-epicheirisi-se-oikoys-anochis-gia-tin-antimetopisi-tis-emporias-anthropon",
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/7179366_122127_203114.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/7179366_122127_203114.jpg",
     "summary": "Ο Παναθηναϊκός αντιμετωπίζει απόψε (4/12, 19:00) την Μπεσίκτας στην Κωνσταντινούπολη, για τη 15η αγωνιστική της EuroLeague, με στόχο ένα σημαντικό εκτός έδρα...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "giorgos-karampelias-ellines-polites-sta-gkoylagk-einai-ena-vivlio-grothia-sto-stomachi-podcast",
-    "title": "Γιώργος Καραμπελιάς: “Έλληνες Πολίτες στα Γκουλάγκ”, είναι ένα βιβλίο «γροθιά στο στομάχι»! (podcast)",
-    "url": "https://www.newshub.gr/el/istoria-politismos/giorgos-karampelias-ellines-polites-sta-gkoylagk-einai-ena-vivlio-grothia-sto-stomachi-podcast",
-    "date": "2026-12-04T11:10:00.000Z",
-    "category": "Ιστορία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/karampel.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/karampel.jpg",
-    "summary": "Ο συγγραφέας, εκδότης και επικεφαλής του κινήματος Άρδην Γιώργος Καραμπελιάς, είναι καλεσμένος μας σήμερα στο newshub.gr και μας μιλάει για το νέο ...",
     "author": null,
     "featured": false
   },
