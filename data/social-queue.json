@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261209092417-news-to-nayagio-poy-simadepse-san-simera-tin-kriti-kai-i-dipli-tragodia-fotografies-vinteo",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/to-nayagio-poy-simadepse-san-simera-tin-kriti-kai-i-dipli-tragodia-fotografies-vinteo",
-      "title": "Το ναυάγιο που σημάδεψε - σαν σήμερα - την Κρήτη και η διπλή τραγωδία... (φωτογραφίες + βίντεο)",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/heraklion.jpg",
-      "text": "Το ναυάγιο που σημάδεψε - σαν σήμερα - την Κρήτη και η διπλή τραγωδία... (φωτογραφίες + βίντεο)",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-09T09:24:17.572Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/to-nayagio-poy-simadepse-san-simera-tin-kriti-kai-i-dipli-tragodia-fotografies-vinteo"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261209092417-news-to-nayagio-poy-simadepse-san-simera-tin-kriti-kai-i-dipli-tragodia-fotografies-vinteo",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/to-nayagio-poy-simadepse-san-simera-tin-kriti-kai-i-dipli-tragodia-fotografies-vinteo",
+      "title": "Το ναυάγιο που σημάδεψε - σαν σήμερα - την Κρήτη και η διπλή τραγωδία... (φωτογραφίες + βίντεο)",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/heraklion.jpg",
+      "text": "Το ναυάγιο που σημάδεψε - σαν σήμερα - την Κρήτη και η διπλή τραγωδία... (φωτογραφίες + βίντεο)",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-09T09:24:17.572Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/to-nayagio-poy-simadepse-san-simera-tin-kriti-kai-i-dipli-tragodia-fotografies-vinteo",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292496436156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292496436156174",
+          "at": "2026-12-09T09:24:35.534Z"
+        }
+      }
     },
     {
       "id": "20261209074440-news-kyranakis-ereynitiki-geotrisi-gia-fysiko-aerio-epeita-apo-40-chronia-ektimiseis-gia-280-dis-kyvika-metra",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122291259824156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291259824156174",
           "at": "2026-11-29T14:11:06.153Z"
-        }
-      }
-    },
-    {
-      "id": "20261129141003-news-i-fifa-exetazei-tin-katargisi-toy-vraveioy-eirinis-poy-apeneime-ston-ntonalnt-tramp",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/i-fifa-exetazei-tin-katargisi-toy-vraveioy-eirinis-poy-apeneime-ston-ntonalnt-tramp",
-      "title": "Η Fifa εξετάζει την κατάργηση του Βραβείου Ειρήνης που απένειμε στον Ντόναλντ Τραμπ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/tra.jpg",
-      "text": "Η Fifa εξετάζει την κατάργηση του Βραβείου Ειρήνης που απένειμε στον Ντόναλντ Τραμπ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-29T14:10:03.680Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kosmos/i-fifa-exetazei-tin-katargisi-toy-vraveioy-eirinis-poy-apeneime-ston-ntonalnt-tramp",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291259698156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291259698156174",
-          "at": "2026-11-29T14:10:20.628Z"
         }
       }
     }
