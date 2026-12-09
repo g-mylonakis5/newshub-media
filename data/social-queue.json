@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261209161518-news-sta-90-dolaria-diapragmateyetai-to-brent-eno-echoyn-entathei-oi-epitheseis-ston-persiko-kolpo",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/sta-90-dolaria-diapragmateyetai-to-brent-eno-echoyn-entathei-oi-epitheseis-ston-persiko-kolpo",
-      "title": "Στα 90 δολάρια διαπραγματεύεται το Brent ενώ έχουν ενταθεί οι επιθέσεις στον Περσικό Κόλπο",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/ppp.jpg",
-      "text": "Στα 90 δολάρια διαπραγματεύεται το Brent ενώ έχουν ενταθεί οι επιθέσεις στον Περσικό Κόλπο",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-09T16:15:18.228Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/sta-90-dolaria-diapragmateyetai-to-brent-eno-echoyn-entathei-oi-epitheseis-ston-persiko-kolpo"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261209161518-news-sta-90-dolaria-diapragmateyetai-to-brent-eno-echoyn-entathei-oi-epitheseis-ston-persiko-kolpo",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/sta-90-dolaria-diapragmateyetai-to-brent-eno-echoyn-entathei-oi-epitheseis-ston-persiko-kolpo",
+      "title": "Στα 90 δολάρια διαπραγματεύεται το Brent ενώ έχουν ενταθεί οι επιθέσεις στον Περσικό Κόλπο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/ppp.jpg",
+      "text": "Στα 90 δολάρια διαπραγματεύεται το Brent ενώ έχουν ενταθεί οι επιθέσεις στον Περσικό Κόλπο",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-09T16:15:18.228Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/sta-90-dolaria-diapragmateyetai-to-brent-eno-echoyn-entathei-oi-epitheseis-ston-persiko-kolpo",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292539660156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292539660156174",
+          "at": "2026-12-09T16:15:34.632Z"
+        }
+      }
     },
     {
       "id": "20261209161231-news-ereyna-se-50-dimoys-gia-ta-exypna-ydrometra-poioi-dimoi-tis-kritis-einai-sti-lista",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122291286692156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291286692156174",
           "at": "2026-11-29T18:36:11.819Z"
-        }
-      }
-    },
-    {
-      "id": "20261129174222-news-eurostat-stin-teleytaia-thesi-tis-ee-i-ellada-se-agorastiki-dynami-se-apognosi-ta-noikokyria",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/eurostat-stin-teleytaia-thesi-tis-ee-i-ellada-se-agorastiki-dynami-se-apognosi-ta-noikokyria",
-      "title": "Eurostat: Στην τελευταία θέση της ΕΕ η Ελλάδα σε αγοραστική δύναμη – Σε απόγνωση τα νοικοκυριά",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/souper-market.jpg",
-      "text": "Eurostat: Στην τελευταία θέση της ΕΕ η Ελλάδα σε αγοραστική δύναμη – Σε απόγνωση τα νοικοκυριά",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-29T17:42:22.659Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/eurostat-stin-teleytaia-thesi-tis-ee-i-ellada-se-agorastiki-dynami-se-apognosi-ta-noikokyria",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291281430156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291281430156174",
-          "at": "2026-11-29T17:42:38.630Z"
         }
       }
     }
