@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261209054402-news-scholikes-ekdromes-nees-diorthoseis-etoimazei-to-ypoyrgeio-paideias-gia-na-teleiosei-o-grafeiokratikos-golgothas",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/scholikes-ekdromes-nees-diorthoseis-etoimazei-to-ypoyrgeio-paideias-gia-na-teleiosei-o-grafeiokratikos-golgothas",
+      "title": "Σχολικές εκδρομές: Νέες διορθώσεις ετοιμάζει το υπουργείο Παιδείας για να τελειώσει ο γραφειοκρατικός Γολγοθάς",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/ekdromes-sxoleia.jpg",
+      "text": "Σχολικές εκδρομές: Νέες διορθώσεις ετοιμάζει το υπουργείο Παιδείας για να τελειώσει ο γραφειοκρατικός Γολγοθάς",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-09T05:44:02.488Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ellada/scholikes-ekdromes-nees-diorthoseis-etoimazei-to-ypoyrgeio-paideias-gia-na-teleiosei-o-grafeiokratikos-golgothas"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
