@@ -1,5 +1,17 @@
 [
   {
+    "id": "apo-ton-syriza-stin-elas-o-chartis-ton-paraitiseon-oi-ypopsifioi-toy-tsipra-kai-oi-8-anexartitoi-tis-voylis",
+    "title": "Από τον ΣΥΡΙΖΑ στην ΕΛΑΣ: Ο χάρτης των παραιτήσεων, οι υποψήφιοι του Τσίπρα και οι 8 ανεξάρτητοι της Βουλής",
+    "url": "https://www.newshub.gr/el/ellada/apo-ton-syriza-stin-elas-o-chartis-ton-paraitiseon-oi-ypopsifioi-toy-tsipra-kai-oi-8-anexartitoi-tis-voylis",
+    "date": "2026-12-09T07:50:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/ts.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/9-12/ts.jpg",
+    "summary": "Η παραίτηση του Αλέξανδρου Μεϊκόπουλου από τη βουλευτική έδρα επαναφέρει στο προσκήνιο τις πολιτικές διαδρομές των βουλευτών που αποχώρησαν από τον ΣΥΡΙΖΑ κα...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "sta-90-dolaria-diapragmateyetai-to-brent-eno-echoyn-entathei-oi-epitheseis-ston-persiko-kolpo",
     "title": "Στα 90 δολάρια διαπραγματεύεται το Brent ενώ έχουν ενταθεί οι επιθέσεις στον Περσικό Κόλπο",
     "url": "https://www.newshub.gr/el/oikonomia/sta-90-dolaria-diapragmateyetai-to-brent-eno-echoyn-entathei-oi-epitheseis-ston-persiko-kolpo",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/9-12/ppp.jpg",
     "summary": "Σταθεροποιητικές τάσεις επικρατούν στην αγορά πετρελαίου στις συναλλαγές της Τετάρτης (9.12.2026) ενώ κάτω από τα 80 ευρώ/MWh εξακολουθεί να διαπραγματεύεται...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "pachoylos-aroyraios-voltarei-sto-kentro-toy-irakleioy-kai-ta-scholia-ton-politon-strefontai-poy-alloy-stin-kathariotita",
@@ -7220,18 +7232,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/ertert.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/ertert.jpg",
     "summary": "Η Ρεάλ Μαδρίτης (ρεκόρ 9-6) επικράτησε με 89-77 της Μπαρτσελόνα (ρεκόρ 8-7) στη Movistar Arena, στο πλαίσιο της 15ης αγωνιστικής της EuroLeague, επιβάλλοντας...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "dimitris-kamoyzis-o-gnostos-kai-agnostos-ellinikos-mesopolemos-podcast",
-    "title": "Δημήτρης Καμούζης: Ο γνωστός και άγνωστος ελληνικός Μεσοπόλεμος (podcast)",
-    "url": "https://www.newshub.gr/el/istoria-politismos/dimitris-kamoyzis-o-gnostos-kai-agnostos-ellinikos-mesopolemos-podcast",
-    "date": "2026-12-04T06:45:00.000Z",
-    "category": "Ιστορία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/kamoyzis.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/kamoyzis.jpg",
-    "summary": "Ο Δημήτρης Καμούζης, δρ σύγχρονης ιστορίας, ερευνητής στο Κέντρο Μικρασιατικών Σπουδών και επιμελητής του συλλογικού τόμου \"Ο ελληνικός Μεσοπόλεμος...",
     "author": null,
     "featured": false
   },
