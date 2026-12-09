@@ -1,6 +1,38 @@
 {
   "posts": [
     {
+      "id": "20261209163122-news-ypo-tin-aigida-toy-tmimatos-nosileytikis-toy-elmepa-pragmatopoiithike-i-4i-pagkritia-epistimoniki-synantisi-nosileyton",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/ypo-tin-aigida-toy-tmimatos-nosileytikis-toy-elmepa-pragmatopoiithike-i-4i-pagkritia-epistimoniki-synantisi-nosileyton",
+      "title": "Υπό την αιγίδα του Τμήματος Νοσηλευτικής του ΕΛΜΕΠΑ πραγματοποιήθηκε η 4η Παγκρήτια Επιστημονική Συνάντηση Νοσηλευτών",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/1a.jpg",
+      "text": "Υπό την αιγίδα του Τμήματος Νοσηλευτικής του ΕΛΜΕΠΑ πραγματοποιήθηκε η 4η Παγκρήτια Επιστημονική Συνάντηση Νοσηλευτών",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-09T16:31:22.492Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/ypo-tin-aigida-toy-tmimatos-nosileytikis-toy-elmepa-pragmatopoiithike-i-4i-pagkritia-epistimoniki-synantisi-nosileyton"
+    },
+    {
+      "id": "20261209163055-news-sto-rantar-tis-eforias-gamoi-kai-vaptiseis-me-to-psifiako-pelatologio",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/sto-rantar-tis-eforias-gamoi-kai-vaptiseis-me-to-psifiako-pelatologio",
+      "title": "Στο «ραντάρ» της εφορίας γάμοι και βαπτίσεις με το ψηφιακό πελατολόγιο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/symvosi.jpg",
+      "text": "Στο «ραντάρ» της εφορίας γάμοι και βαπτίσεις με το ψηφιακό πελατολόγιο",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-09T16:30:55.592Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/sto-rantar-tis-eforias-gamoi-kai-vaptiseis-me-to-psifiako-pelatologio"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -15,29 +47,6 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
-    },
-    {
-      "id": "20261209163055-news-sto-rantar-tis-eforias-gamoi-kai-vaptiseis-me-to-psifiako-pelatologio",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/sto-rantar-tis-eforias-gamoi-kai-vaptiseis-me-to-psifiako-pelatologio",
-      "title": "Στο «ραντάρ» της εφορίας γάμοι και βαπτίσεις με το ψηφιακό πελατολόγιο",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/symvosi.jpg",
-      "text": "Στο «ραντάρ» της εφορίας γάμοι και βαπτίσεις με το ψηφιακό πελατολόγιο",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-09T16:30:55.592Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/sto-rantar-tis-eforias-gamoi-kai-vaptiseis-me-to-psifiako-pelatologio",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292541412156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292541412156174",
-          "at": "2026-12-09T16:31:12.232Z"
-        }
-      }
     },
     {
       "id": "20261209162917-news-to-pasok-anevazei-strofes-enopsei-proypologismoy-to-stoichima-tis-prothypoyrgisimotitas-toy-androylaki",
@@ -4586,6 +4595,29 @@
           "id": "202690759587075_122291297588156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291297588156174",
           "at": "2026-11-29T20:22:01.258Z"
+        }
+      }
+    },
+    {
+      "id": "20261129202035-news-gaydos-epicheirisi-tis-emak-gia-ton-apegklovismo-40-metanaston-se-apokrimni-akti",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/gaydos-epicheirisi-tis-emak-gia-ton-apegklovismo-40-metanaston-se-apokrimni-akti",
+      "title": "Γαύδος: Επιχείρηση της ΕΜΑΚ για τον απεγκλωβισμό 40 μεταναστών σε απόκρημνη ακτή",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/gaudos.jpg",
+      "text": "Γαύδος: Επιχείρηση της ΕΜΑΚ για τον απεγκλωβισμό 40 μεταναστών σε απόκρημνη ακτή",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-11-29T20:20:35.186Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/gaydos-epicheirisi-tis-emak-gia-ton-apegklovismo-40-metanaston-se-apokrimni-akti",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291297402156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291297402156174",
+          "at": "2026-11-29T20:20:49.818Z"
         }
       }
     }
