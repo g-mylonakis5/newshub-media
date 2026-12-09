@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261209053734-news-to-fthinoporo-toy-2026-itan-to-4o-pio-vrochero-apo-to-1960-stin-ellada-i-kriti-stis-perioches-me-ta-megalytera-ypsi-vrochis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/to-fthinoporo-toy-2026-itan-to-4o-pio-vrochero-apo-to-1960-stin-ellada-i-kriti-stis-perioches-me-ta-megalytera-ypsi-vrochis",
-      "title": "To φθινόπωρο του 2026 ήταν το 4ο πιο βροχερό από το 1960 στην Ελλάδα-Η Κρήτη στις περιοχές με τα μεγαλύτερα ύψη βροχής",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/kakokairia_kriti-8-696x464.jpg",
-      "text": "To φθινόπωρο του 2026 ήταν το 4ο πιο βροχερό από το 1960 στην Ελλάδα-Η Κρήτη στις περιοχές με τα μεγαλύτερα ύψη βροχής",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-09T05:37:34.457Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kriti/to-fthinoporo-toy-2026-itan-to-4o-pio-vrochero-apo-to-1960-stin-ellada-i-kriti-stis-perioches-me-ta-megalytera-ypsi-vrochis"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261209053734-news-to-fthinoporo-toy-2026-itan-to-4o-pio-vrochero-apo-to-1960-stin-ellada-i-kriti-stis-perioches-me-ta-megalytera-ypsi-vrochis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/to-fthinoporo-toy-2026-itan-to-4o-pio-vrochero-apo-to-1960-stin-ellada-i-kriti-stis-perioches-me-ta-megalytera-ypsi-vrochis",
+      "title": "To φθινόπωρο του 2026 ήταν το 4ο πιο βροχερό από το 1960 στην Ελλάδα-Η Κρήτη στις περιοχές με τα μεγαλύτερα ύψη βροχής",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/kakokairia_kriti-8-696x464.jpg",
+      "text": "To φθινόπωρο του 2026 ήταν το 4ο πιο βροχερό από το 1960 στην Ελλάδα-Η Κρήτη στις περιοχές με τα μεγαλύτερα ύψη βροχής",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-09T05:37:34.457Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kriti/to-fthinoporo-toy-2026-itan-to-4o-pio-vrochero-apo-to-1960-stin-ellada-i-kriti-stis-perioches-me-ta-megalytera-ypsi-vrochis",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292474590156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292474590156174",
+          "at": "2026-12-09T05:37:51.476Z"
+        }
+      }
     },
     {
       "id": "20261208100924-news-anisychos-o-zelenski-gia-mia-pithani-niki-tis-marin-lepen-stis-gallikes-ekloges",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122291222486156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291222486156174",
           "at": "2026-11-29T06:55:34.097Z"
-        }
-      }
-    },
-    {
-      "id": "20261129065414-news-openai-kai-apple-allilokatigoroyntai-gia-klopi-emporikon-mystikon",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/tech-hub/openai-kai-apple-allilokatigoroyntai-gia-klopi-emporikon-mystikon",
-      "title": "Openai και Apple: Αλληλοκατηγορούνται για κλοπή εμπορικών μυστικών",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/28-11/technete-noemosyne.jpg",
-      "text": "Openai και Apple: Αλληλοκατηγορούνται για κλοπή εμπορικών μυστικών",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-29T06:54:14.630Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/tech-hub/openai-kai-apple-allilokatigoroyntai-gia-klopi-emporikon-mystikon",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291222396156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291222396156174",
-          "at": "2026-11-29T06:54:30.279Z"
         }
       }
     }
