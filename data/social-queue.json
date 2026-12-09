@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261209161231-news-ereyna-se-50-dimoys-gia-ta-exypna-ydrometra-poioi-dimoi-tis-kritis-einai-sti-lista",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/ereyna-se-50-dimoys-gia-ta-exypna-ydrometra-poioi-dimoi-tis-kritis-einai-sti-lista",
-      "title": "Έρευνα σε 50 δήμους για τα \"έξυπνα\" υδρόμετρα-Ποιοι Δήμοι της Κρήτης είναι στη λίστα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/ydrometra.jpg",
-      "text": "Έρευνα σε 50 δήμους για τα \"έξυπνα\" υδρόμετρα-Ποιοι Δήμοι της Κρήτης είναι στη λίστα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-09T16:12:31.029Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/ereyna-se-50-dimoys-gia-ta-exypna-ydrometra-poioi-dimoi-tis-kritis-einai-sti-lista"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261209161231-news-ereyna-se-50-dimoys-gia-ta-exypna-ydrometra-poioi-dimoi-tis-kritis-einai-sti-lista",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/ereyna-se-50-dimoys-gia-ta-exypna-ydrometra-poioi-dimoi-tis-kritis-einai-sti-lista",
+      "title": "Έρευνα σε 50 δήμους για τα \"έξυπνα\" υδρόμετρα-Ποιοι Δήμοι της Κρήτης είναι στη λίστα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/ydrometra.jpg",
+      "text": "Έρευνα σε 50 δήμους για τα \"έξυπνα\" υδρόμετρα-Ποιοι Δήμοι της Κρήτης είναι στη λίστα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-09T16:12:31.029Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/ereyna-se-50-dimoys-gia-ta-exypna-ydrometra-poioi-dimoi-tis-kritis-einai-sti-lista",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292539294156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292539294156174",
+          "at": "2026-12-09T16:12:51.516Z"
+        }
+      }
     },
     {
       "id": "20261209143649-news-saoydiki-aravia-oi-choythi-chtypisan-ton-emvlimatiko-pyrgo-kingdom-center",
@@ -4579,28 +4586,6 @@
           "id": "202690759587075_122291281430156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291281430156174",
           "at": "2026-11-29T17:42:38.630Z"
-        }
-      }
-    },
-    {
-      "id": "20261129172333-news-kafes-ti-lene-oi-neoteres-ereynes-gia-tin-ygeia-mas",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ygeia/kafes-ti-lene-oi-neoteres-ereynes-gia-tin-ygeia-mas",
-      "title": "Καφές: Τι λένε οι νεότερες έρευνες για την υγεία μας",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/gynaika-kaphes.jpg",
-      "text": "Καφές: Τι λένε οι νεότερες έρευνες για την υγεία μας",
-      "targets": [
-        "facebook"
-      ],
-      "status": "done",
-      "at": "2026-11-29T17:23:33.020Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/ygeia/kafes-ti-lene-oi-neoteres-ereynes-gia-tin-ygeia-mas",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291279642156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291279642156174",
-          "at": "2026-11-29T17:23:50.770Z"
         }
       }
     }
