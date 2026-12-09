@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261209143256-news-eyrovarometro-epta-stoys-10-ellines-dyskoleyontai-na-plirosoyn-toys-logariasmoys-sto-telos-toy-mina",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/eyrovarometro-epta-stoys-10-ellines-dyskoleyontai-na-plirosoyn-toys-logariasmoys-sto-telos-toy-mina",
+      "title": "Ευρωβαρόμετρο: Επτά στους 10 Έλληνες δυσκολεύονται να πληρώσουν τους λογαριασμούς στο τέλος του μήνα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/log.jpg",
+      "text": "Ευρωβαρόμετρο: Επτά στους 10 Έλληνες δυσκολεύονται να πληρώσουν τους λογαριασμούς στο τέλος του μήνα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-09T14:32:56.999Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/oikonomia/eyrovarometro-epta-stoys-10-ellines-dyskoleyontai-na-plirosoyn-toys-logariasmoys-sto-telos-toy-mina"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
