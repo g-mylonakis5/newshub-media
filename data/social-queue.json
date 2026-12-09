@@ -1,6 +1,21 @@
 {
   "posts": [
     {
+      "id": "20261209093028-news-vretania-apo-tis-26-maioy-to-orio-ton-16-eton-gia-logariasmo-sta-social-media-epektasi-metron-sta-chatbots-tn",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/vretania-apo-tis-26-maioy-to-orio-ton-16-eton-gia-logariasmo-sta-social-media-epektasi-metron-sta-chatbots-tn",
+      "title": "Βρετανία: Από τις 26 Μαΐου το όριο των 16 ετών για λογαριασμό στα Social Media - Επέκταση μέτρων στα Chatbots Tn",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/8-11/pexels-pixabay-147413-1024x682.jpg",
+      "text": "Βρετανία: Από τις 26 Μαΐου το όριο των 16 ετών για λογαριασμό στα Social Media - Επέκταση μέτρων στα Chatbots Tn",
+      "targets": [
+        "facebook"
+      ],
+      "status": "pending",
+      "at": "2026-12-09T09:30:28.288Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/vretania-apo-tis-26-maioy-to-orio-ton-16-eton-gia-logariasmo-sta-social-media-epektasi-metron-sta-chatbots-tn"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
