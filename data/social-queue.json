@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261209053825-news-mpenfika-ofi-me-peripoy-2-000-opadoys-tis-i-kritiki-omada-sto-mats-gia-to-europa-league",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/athlitika/mpenfika-ofi-me-peripoy-2-000-opadoys-tis-i-kritiki-omada-sto-mats-gia-to-europa-league",
+      "title": "Μπενφίκα-ΟΦΗ: Με περίπου 2.000 οπαδούς της η Κρητική ομάδα στο ματς για το Europa League",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/ophe.jpg",
+      "text": "Μπενφίκα-ΟΦΗ: Με περίπου 2.000 οπαδούς της η Κρητική ομάδα στο ματς για το Europa League",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-09T05:38:25.771Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/athlitika/mpenfika-ofi-me-peripoy-2-000-opadoys-tis-i-kritiki-omada-sto-mats-gia-to-europa-league"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
