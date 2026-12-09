@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261209143150-video-ooEg-5cnabA",
-      "kind": "video",
-      "ref": "ooEg-5cnabA",
-      "title": "Κ. Λουκόπουλος: Γερμανία χωρίς «τείχος προστασίας» απέναντι στην ακροδεξιά, επηρεάζει όλη την Ευρώπη",
-      "image": "https://i.ytimg.com/vi/ooEg-5cnabA/maxresdefault.jpg",
-      "text": "Κ. Λουκόπουλος: Γερμανία χωρίς «τείχος προστασίας» απέναντι στην ακροδεξιά, επηρεάζει όλη την Ευρώπη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-09T14:31:50.781Z",
-      "by": ""
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -30,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261209143150-video-ooEg-5cnabA",
+      "kind": "video",
+      "ref": "ooEg-5cnabA",
+      "title": "Κ. Λουκόπουλος: Γερμανία χωρίς «τείχος προστασίας» απέναντι στην ακροδεξιά, επηρεάζει όλη την Ευρώπη",
+      "image": "https://i.ytimg.com/vi/ooEg-5cnabA/maxresdefault.jpg",
+      "text": "Κ. Λουκόπουλος: Γερμανία χωρίς «τείχος προστασίας» απέναντι στην ακροδεξιά, επηρεάζει όλη την Ευρώπη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-09T14:31:50.781Z",
+      "by": "",
+      "link": "https://newshubmedia.gr/video/ooEg-5cnabA-k-loukopoulos-germania-choris-teichos-prostasias",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292528314156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292528314156174",
+          "at": "2026-12-09T14:32:20.921Z"
+        }
+      }
     },
     {
       "id": "20261209095503-news-forologikes-ekkremotites-eos-to-telos-toy-2026-tropopoiitikes-diloseis-kai-kalypsi-tekmirion",
@@ -4577,29 +4585,6 @@
           "id": "202690759587075_122291269580156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291269580156174",
           "at": "2026-11-29T15:42:23.562Z"
-        }
-      }
-    },
-    {
-      "id": "20261129154035-news-spitakia-anakyklosis-ti-leei-to-katigoritirio-gia-toys-4-syllifthentes-kai-ti-roi-chrimatos",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/spitakia-anakyklosis-ti-leei-to-katigoritirio-gia-toys-4-syllifthentes-kai-ti-roi-chrimatos",
-      "title": "Σπιτάκια Ανακύκλωσης: Τι λέει το κατηγορητήριο για τους 4 συλληφθέντες και τη ροή χρήματος",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/spitaki-anakykloses.jpg",
-      "text": "Σπιτάκια Ανακύκλωσης: Τι λέει το κατηγορητήριο για τους 4 συλληφθέντες και τη ροή χρήματος",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-29T15:40:35.420Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/spitakia-anakyklosis-ti-leei-to-katigoritirio-gia-toys-4-syllifthentes-kai-ti-roi-chrimatos",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291269478156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291269478156174",
-          "at": "2026-11-29T15:40:57.564Z"
         }
       }
     }
