@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261209074440-news-kyranakis-ereynitiki-geotrisi-gia-fysiko-aerio-epeita-apo-40-chronia-ektimiseis-gia-280-dis-kyvika-metra",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/kyranakis-ereynitiki-geotrisi-gia-fysiko-aerio-epeita-apo-40-chronia-ektimiseis-gia-280-dis-kyvika-metra",
+      "title": "Κυρανάκης: Ερευνητική γεώτρηση για φυσικό αέριο έπειτα από 40 χρόνια-Εκτιμήσεις για 280 δισ. κυβικά μέτρα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/kyranakis-new-ape.jpg",
+      "text": "Κυρανάκης: Ερευνητική γεώτρηση για φυσικό αέριο έπειτα από 40 χρόνια-Εκτιμήσεις για 280 δισ. κυβικά μέτρα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-09T07:44:40.783Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/kyranakis-ereynitiki-geotrisi-gia-fysiko-aerio-epeita-apo-40-chronia-ektimiseis-gia-280-dis-kyvika-metra"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
