@@ -1,6 +1,21 @@
 {
   "posts": [
     {
+      "id": "20261209143150-video-ooEg-5cnabA",
+      "kind": "video",
+      "ref": "ooEg-5cnabA",
+      "title": "Κ. Λουκόπουλος: Γερμανία χωρίς «τείχος προστασίας» απέναντι στην ακροδεξιά, επηρεάζει όλη την Ευρώπη",
+      "image": "https://i.ytimg.com/vi/ooEg-5cnabA/maxresdefault.jpg",
+      "text": "Κ. Λουκόπουλος: Γερμανία χωρίς «τείχος προστασίας» απέναντι στην ακροδεξιά, επηρεάζει όλη την Ευρώπη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-09T14:31:50.781Z",
+      "by": ""
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
