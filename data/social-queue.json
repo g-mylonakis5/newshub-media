@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261209143400-news-ch-mamoylakis-175-skandala-stin-ellada-ereyna-i-eyropaiki-eisaggelia-me-zimia-ypsoys-2-68-dis-eyro-vinteo",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/ch-mamoylakis-175-skandala-stin-ellada-ereyna-i-eyropaiki-eisaggelia-me-zimia-ypsoys-2-68-dis-eyro-vinteo",
-      "title": "Χ. Μαμουλάκης: 175 σκάνδαλα στην Ελλάδα ερευνά η Ευρωπαϊκή Εισαγγελία με ζημία ύψους 2,68 δισ. ευρώ (Βίντεο)",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/eee.jpg",
-      "text": "Χ. Μαμουλάκης: 175 σκάνδαλα στην Ελλάδα ερευνά η Ευρωπαϊκή Εισαγγελία με ζημία ύψους 2,68 δισ. ευρώ (Βίντεο)",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-09T14:34:00.738Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/ellada/ch-mamoylakis-175-skandala-stin-ellada-ereyna-i-eyropaiki-eisaggelia-me-zimia-ypsoys-2-68-dis-eyro-vinteo"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261209143400-news-ch-mamoylakis-175-skandala-stin-ellada-ereyna-i-eyropaiki-eisaggelia-me-zimia-ypsoys-2-68-dis-eyro-vinteo",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/ch-mamoylakis-175-skandala-stin-ellada-ereyna-i-eyropaiki-eisaggelia-me-zimia-ypsoys-2-68-dis-eyro-vinteo",
+      "title": "Χ. Μαμουλάκης: 175 σκάνδαλα στην Ελλάδα ερευνά η Ευρωπαϊκή Εισαγγελία με ζημία ύψους 2,68 δισ. ευρώ (Βίντεο)",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/eee.jpg",
+      "text": "Χ. Μαμουλάκης: 175 σκάνδαλα στην Ελλάδα ερευνά η Ευρωπαϊκή Εισαγγελία με ζημία ύψους 2,68 δισ. ευρώ (Βίντεο)",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-09T14:34:00.738Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ellada/ch-mamoylakis-175-skandala-stin-ellada-ereyna-i-eyropaiki-eisaggelia-me-zimia-ypsoys-2-68-dis-eyro-vinteo",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292528536156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292528536156174",
+          "at": "2026-12-09T14:34:18.586Z"
+        }
+      }
     },
     {
       "id": "20261209143256-news-eyrovarometro-epta-stoys-10-ellines-dyskoleyontai-na-plirosoyn-toys-logariasmoys-sto-telos-toy-mina",
@@ -4578,29 +4585,6 @@
           "id": "202690759587075_122291279462156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291279462156174",
           "at": "2026-11-29T17:23:25.081Z"
-        }
-      }
-    },
-    {
-      "id": "20261129154250-news-lamia-pelatis-venzinadikoy-epitethike-me-koytoylia-se-allon-odigo-epeidi-kathysterise",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/lamia-pelatis-venzinadikoy-epitethike-me-koytoylia-se-allon-odigo-epeidi-kathysterise",
-      "title": "Λαμία: Πελάτης βενζινάδικου επιτέθηκε με κουτουλιά σε άλλον οδηγό επειδή καθυστέρησε",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/29-11/kausima3.jpg",
-      "text": "Λαμία: Πελάτης βενζινάδικου επιτέθηκε με κουτουλιά σε άλλον οδηγό επειδή καθυστέρησε",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-29T15:42:50.483Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/lamia-pelatis-venzinadikoy-epitethike-me-koytoylia-se-allon-odigo-epeidi-kathysterise",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291269652156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291269652156174",
-          "at": "2026-11-29T15:43:05.975Z"
         }
       }
     }
