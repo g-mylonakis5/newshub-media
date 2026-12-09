@@ -1,5 +1,17 @@
 [
   {
+    "id": "ektos-leitoyrgias-gia-epeigoysa-anavathmisi-oi-psifiakes-ypiresies-toy-dimosioy-apopse-apo-21-00-eos-00-00",
+    "title": "Εκτός λειτουργίας για επείγουσα αναβάθμιση οι ψηφιακές υπηρεσίες του Δημοσίου απόψε από 21:00 έως 00:00",
+    "url": "https://www.newshub.gr/el/ellada/ektos-leitoyrgias-gia-epeigoysa-anavathmisi-oi-psifiakes-ypiresies-toy-dimosioy-apopse-apo-21-00-eos-00-00",
+    "date": "2026-12-09T17:21:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/cyber23.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/9-12/cyber23.jpg",
+    "summary": "Εκτός λειτουργίας τίθενται απόψε, από τις εννέα το βράδυ ως τα μεσάνυχτα, μια σειρά υπηρεσιών της Γενικής Γραμματείας Πληροφοριακών Συστημάτων. Η διακοπή των...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "irakleio-aimatiro-epeisodio-ta-ximeromata-se-periochi-tis-agias-varvaras-sto-nosokomeio-29chronos-me-trayma-apo-machairi",
     "title": "Ηράκλειο: Αιματηρό επεισόδιο τα ξημερώματα σε περιοχή της Αγίας Βαρβάρας- Στο νοσοκομείο 29χρονος με τραύμα από μαχαίρι",
     "url": "https://www.newshub.gr/el/kriti/irakleio-aimatiro-epeisodio-ta-ximeromata-se-periochi-tis-agias-varvaras-sto-nosokomeio-29chronos-me-trayma-apo-machairi",
@@ -165,7 +177,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/9-12/eikona_viber_2026-12-09_15-20-56-145.jpg",
     "summary": "Μία σημαντική εξέλιξη για εκατοντάδες ιδιοκτησίες στη Νέα Αλικαρνασσό βρέθηκε στο επίκεντρο της συνεδρίασης του Δημοτικού Συμβουλίου Ηρακλείου, η οποία πραγμ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "chania-anoigei-tin-paraskeyi-to-christoygenniatiko-parko-stin-plateia-1866-tin-kyriaki-to-santa-gang",
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/paraka.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/paraka.jpg",
     "summary": "Στο ΒΟΑΚ και συγκεκριμένα στην παράκαμψη των Χανίων που δίνεται αύριο σε κυκλοφορία βρέθηκε το απόγευμα ο Πρωθυπουργός Κυριάκος Μητσοτάκης συνοδευόμενος από ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "voyla-patoylidoy-o-voyleytis-prepei-na-pairnei-mistho-7-000-eyro-gia-na-mporei-na-kernaei",
-    "title": "Βούλα Πατουλίδου: Ο βουλευτής πρέπει να παίρνει μισθό 7.000 ευρώ για να μπορεί να κερνάει",
-    "url": "https://www.newshub.gr/el/ellada/voyla-patoylidoy-o-voyleytis-prepei-na-pairnei-mistho-7-000-eyro-gia-na-mporei-na-kernaei",
-    "date": "2026-12-04T14:40:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/pat.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/pat.jpg",
-    "summary": "Υπέρ της θεσμοθέτησης μισθού 7.000 ευρώ για τους βουλευτές τάχθηκε η Βούλα Πατουλίδου μιλώντας σε εκπομπή του Astra TV γιατί «μπορεί να βγει κάπου και ...",
     "author": null,
     "featured": false
   },
