@@ -1,6 +1,21 @@
 {
   "posts": [
     {
+      "id": "20261210052540-news-kontis-den-echoyme-erthei-edo-na-thaymasoyme-tin-mpenfika-kai-ti-lisavona-na-min-fovithoyn-ton-antipalo",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/athlitika/kontis-den-echoyme-erthei-edo-na-thaymasoyme-tin-mpenfika-kai-ti-lisavona-na-min-fovithoyn-ton-antipalo",
+      "title": "Κόντης: «Δεν έχουμε έρθει εδώ να θαυμάσουμε την Μπενφίκα και τη Λισαβόνα-Να μην φοβηθούν τον αντίπαλο»",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/xrhstos-konths-ofh-1.jpg",
+      "text": "Κόντης: «Δεν έχουμε έρθει εδώ να θαυμάσουμε την Μπενφίκα και τη Λισαβόνα-Να μην φοβηθούν τον αντίπαλο»",
+      "targets": [
+        "facebook"
+      ],
+      "status": "pending",
+      "at": "2026-12-10T05:25:40.149Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/athlitika/kontis-den-echoyme-erthei-edo-na-thaymasoyme-tin-mpenfika-kai-ti-lisavona-na-min-fovithoyn-ton-antipalo"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
