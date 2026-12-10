@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261210143125-news-chania-deka-syllipseis-gia-kykloma-paranomis-diakinisis-oplismoy-megali-astynomiki-epicheirisi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/chania-deka-syllipseis-gia-kykloma-paranomis-diakinisis-oplismoy-megali-astynomiki-epicheirisi",
-      "title": "Χανιά: Δέκα συλλήψεις για κύκλωμα παράνομης διακίνησης οπλισμού – Μεγάλη αστυνομική επιχείρηση",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/astynomia-3.jpg",
-      "text": "Χανιά: Δέκα συλλήψεις για κύκλωμα παράνομης διακίνησης οπλισμού – Μεγάλη αστυνομική επιχείρηση",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-10T14:31:25.763Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/chania-deka-syllipseis-gia-kykloma-paranomis-diakinisis-oplismoy-megali-astynomiki-epicheirisi"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261210143125-news-chania-deka-syllipseis-gia-kykloma-paranomis-diakinisis-oplismoy-megali-astynomiki-epicheirisi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/chania-deka-syllipseis-gia-kykloma-paranomis-diakinisis-oplismoy-megali-astynomiki-epicheirisi",
+      "title": "Χανιά: Δέκα συλλήψεις για κύκλωμα παράνομης διακίνησης οπλισμού – Μεγάλη αστυνομική επιχείρηση",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/astynomia-3.jpg",
+      "text": "Χανιά: Δέκα συλλήψεις για κύκλωμα παράνομης διακίνησης οπλισμού – Μεγάλη αστυνομική επιχείρηση",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-10T14:31:25.763Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/chania-deka-syllipseis-gia-kykloma-paranomis-diakinisis-oplismoy-megali-astynomiki-epicheirisi",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292663644156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292663644156174",
+          "at": "2026-12-10T14:31:43.231Z"
+        }
+      }
     },
     {
       "id": "20261210085031-news-pote-katavalletai-to-doro-christoygennon-pos-ypologizetai",
@@ -4577,29 +4584,6 @@
           "id": "202690759587075_122291396012156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291396012156174",
           "at": "2026-11-30T16:20:00.475Z"
-        }
-      }
-    },
-    {
-      "id": "20261130161811-news-proviotika-ola-osa-prepei-na-xeroyme-pote-echoyn-ofelos",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ygeia/proviotika-ola-osa-prepei-na-xeroyme-pote-echoyn-ofelos",
-      "title": "Προβιοτικά: Όλα όσα πρέπει να ξέρουμε -  Πότε έχουν όφελος",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/galaa.gif",
-      "text": "Προβιοτικά: Όλα όσα πρέπει να ξέρουμε -  Πότε έχουν όφελος",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-30T16:18:11.958Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ygeia/proviotika-ola-osa-prepei-na-xeroyme-pote-echoyn-ofelos",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291395820156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291395820156174",
-          "at": "2026-11-30T16:18:33.010Z"
         }
       }
     }
