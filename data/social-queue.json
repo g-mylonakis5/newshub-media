@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261210222145-news-paraskeyi-fragkopoyloy-i-apagoreysi-ton-social-media-kato-ton-15-eton-den-arkei-enimerosi-ekpaideysi-kai-oria-apo-mikri-ilikia-podcast",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/paraskeyi-fragkopoyloy-i-apagoreysi-ton-social-media-kato-ton-15-eton-den-arkei-enimerosi-ekpaideysi-kai-oria-apo-mikri-ilikia-podcast",
-      "title": "Παρασκευή Φραγκοπούλου:  Η απαγόρευση των social Media κάτω των 15 ετών δεν αρκεί – Ενημέρωση, εκπαίδευση και όρια από μικρή ηλικία! (podcast)",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/martios/16-3/fragkopoyloy.jpg",
-      "text": "Παρασκευή Φραγκοπούλου:  Η απαγόρευση των social Media κάτω των 15 ετών δεν αρκεί – Ενημέρωση, εκπαίδευση και όρια από μικρή ηλικία! (podcast)",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-10T22:21:45.585Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/ellada/paraskeyi-fragkopoyloy-i-apagoreysi-ton-social-media-kato-ton-15-eton-den-arkei-enimerosi-ekpaideysi-kai-oria-apo-mikri-ilikia-podcast"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261210222145-news-paraskeyi-fragkopoyloy-i-apagoreysi-ton-social-media-kato-ton-15-eton-den-arkei-enimerosi-ekpaideysi-kai-oria-apo-mikri-ilikia-podcast",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/paraskeyi-fragkopoyloy-i-apagoreysi-ton-social-media-kato-ton-15-eton-den-arkei-enimerosi-ekpaideysi-kai-oria-apo-mikri-ilikia-podcast",
+      "title": "Παρασκευή Φραγκοπούλου:  Η απαγόρευση των social Media κάτω των 15 ετών δεν αρκεί – Ενημέρωση, εκπαίδευση και όρια από μικρή ηλικία! (podcast)",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/martios/16-3/fragkopoyloy.jpg",
+      "text": "Παρασκευή Φραγκοπούλου:  Η απαγόρευση των social Media κάτω των 15 ετών δεν αρκεί – Ενημέρωση, εκπαίδευση και όρια από μικρή ηλικία! (podcast)",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-10T22:21:45.585Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ellada/paraskeyi-fragkopoyloy-i-apagoreysi-ton-social-media-kato-ton-15-eton-den-arkei-enimerosi-ekpaideysi-kai-oria-apo-mikri-ilikia-podcast",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292715844156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292715844156174",
+          "at": "2026-12-10T22:22:03.469Z"
+        }
+      }
     },
     {
       "id": "20261210222048-news-ypochreotiki-allagi-kodikon-taxisnet-kathe-exi-mines-apo-to-2027-oi-anakoinoseis-gia-tis-kyvernoepitheseis",
@@ -4577,29 +4584,6 @@
           "id": "202690759587075_122291414456156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291414456156174",
           "at": "2026-11-30T19:56:54.189Z"
-        }
-      }
-    },
-    {
-      "id": "20261130195609-news-xekinisan-oi-pliromes-tis-prokatavolis-toy-tsek-se-agrotes-kai-ktinotrofoys-afora-500-000-dikaioychoys",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/agronews/xekinisan-oi-pliromes-tis-prokatavolis-toy-tsek-se-agrotes-kai-ktinotrofoys-afora-500-000-dikaioychoys",
-      "title": "Ξεκίνησαν οι πληρωμές της προκαταβολής του τσεκ σε αγρότες και κτηνοτρόφους-Αφορά 500.000 δικαιούχους",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/epidote.jpg",
-      "text": "Ξεκίνησαν οι πληρωμές της προκαταβολής του τσεκ σε αγρότες και κτηνοτρόφους-Αφορά 500.000 δικαιούχους",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-30T19:56:09.475Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/agronews/xekinisan-oi-pliromes-tis-prokatavolis-toy-tsek-se-agrotes-kai-ktinotrofoys-afora-500-000-dikaioychoys",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291414468156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291414468156174",
-          "at": "2026-11-30T19:56:56.826Z"
         }
       }
     }
