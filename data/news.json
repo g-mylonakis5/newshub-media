@@ -1,5 +1,17 @@
 [
   {
+    "id": "epaggelmatika-akinita-ayxisi-timon-sto-examino",
+    "title": "Επαγγελματικά ακίνητα: Αύξηση τιμών στο εξάμηνο",
+    "url": "https://www.newshub.gr/el/oikonomia/epaggelmatika-akinita-ayxisi-timon-sto-examino",
+    "date": "2026-12-10T05:43:00.000Z",
+    "category": "Οικονομία",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/gjgkg.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/10-12/gjgkg.jpg",
+    "summary": "Αύξηση στις τιμές επαγγελματικών ακινήτων διαπιστώνουν τα προσωρινά στοιχεία της Τράπεζας της Ελλάδος για το α&rsquo; εξάμηνο του 2006 σε σχέση με το αντίστο...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "sygkentrosi-roychon-gia-toys-metanastes-mia-protovoylia-ton-giatron-toy-rethymnoy",
     "title": "Συγκέντρωση ρούχων για τους μετανάστες - Μια πρωτοβουλία των γιατρών του Ρεθύμνου",
     "url": "https://www.newshub.gr/el/kriti/sygkentrosi-roychon-gia-toys-metanastes-mia-protovoylia-ton-giatron-toy-rethymnoy",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/10-12/metanastes-dome.jpg",
     "summary": "Με πρωτοβουλία της Ένωσης Γιατρών ΕΣΥ του Νοσοκομείου Ρεθύμνου και της Ένωσης Γονέων Δήμου Ρεθύμνου πραγματοποιείται συγκέντρωση ρούχων για τους μετανάστες.\r...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "to-50-ton-ergazomenon-stin-eyrozoni-krinei-chrisimi-tin-techniti-noimosyni",
@@ -69,7 +81,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/10-12/scholeio-aithousa-kale.jpg",
     "summary": "Σοβαρές διαστάσεις λαμβάνει το ζήτημα της θέρμανσης στις σχολικές μονάδες του Δήμου Ηρακλείου, καθώς, ενώ οι χαμηλές θερμοκρασίες έχουν κάνει αισθητή την παρ...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "i-ekpliktiki-omoiotita-tis-15chronis-prigkipissas-tis-danias-me-ti-mitera-tis-vasilissa-mairi",
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/dora.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/dora.jpg",
     "summary": "Από την άδεια καρέκλα στο γιορτινό τραπέζι μέχρι τα 12 νηστίσιμα πιάτα και την ανταλλαγή ευχών, οι παραδόσεις της παραμονής των Χριστουγέννων στην Πολωνία, τ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "etoimo-gia-dialogo-me-tis-ipa-dilonei-to-iran-nea-protovoylia-toy-pakistan-gia-synomilies",
-    "title": "Έτοιμο για διάλογο με τις ΗΠΑ δηλώνει το Ιράν – Νέα πρωτοβουλία του Πακιστάν για συνομιλίες",
-    "url": "https://www.newshub.gr/el/geopolitiki/etoimo-gia-dialogo-me-tis-ipa-dilonei-to-iran-nea-protovoylia-toy-pakistan-gia-synomilies",
-    "date": "2026-12-04T19:22:00.000Z",
-    "category": "Γεωπολιτική",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/epa-iran.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/epa-iran.jpg",
-    "summary": "Την ετοιμότητα του Ιράν για διάλογο και ειρηνική επίλυση της σύγκρουσης με τις ΗΠΑ εξέφρασε την Παρασκευή (04/12) ο πρόεδρος Μασούντ Πεζεσκιάν, την ώρα που τ...",
     "author": null,
     "featured": false
   },
