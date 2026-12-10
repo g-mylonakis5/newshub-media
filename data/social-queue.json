@@ -1,38 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261210171051-news-eof-entatikoi-epitopioi-elegchoi-se-iatreia-gia-paranoma-skeyasmata-botox",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ygeia/eof-entatikoi-epitopioi-elegchoi-se-iatreia-gia-paranoma-skeyasmata-botox",
-      "title": "ΕΟΦ: Εντατικοί επιτόπιοι έλεγχοι σε ιατρεία για παράνομα σκευάσματα Botox",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/koronoios-emvolia-750x375.jpg",
-      "text": "ΕΟΦ: Εντατικοί επιτόπιοι έλεγχοι σε ιατρεία για παράνομα σκευάσματα Botox",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-10T17:10:51.026Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/ygeia/eof-entatikoi-epitopioi-elegchoi-se-iatreia-gia-paranoma-skeyasmata-botox"
-    },
-    {
-      "id": "20261210143227-news-irakleio-sto-nosokomeio-15chroni-meta-apo-katanalosi-alkool-synelifthi-i-giagia-tis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/irakleio-sto-nosokomeio-15chroni-meta-apo-katanalosi-alkool-synelifthi-i-giagia-tis",
-      "title": "Ηράκλειο: Στο νοσοκομείο 15χρονη μετά από κατανάλωση αλκοόλ – Συνελήφθη η γιαγιά της",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/potoo.jpg",
-      "text": "Ηράκλειο: Στο νοσοκομείο 15χρονη μετά από κατανάλωση αλκοόλ – Συνελήφθη η γιαγιά της",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-10T14:32:27.996Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/irakleio-sto-nosokomeio-15chroni-meta-apo-katanalosi-alkool-synelifthi-i-giagia-tis"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -47,6 +15,52 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261210171051-news-eof-entatikoi-epitopioi-elegchoi-se-iatreia-gia-paranoma-skeyasmata-botox",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ygeia/eof-entatikoi-epitopioi-elegchoi-se-iatreia-gia-paranoma-skeyasmata-botox",
+      "title": "ΕΟΦ: Εντατικοί επιτόπιοι έλεγχοι σε ιατρεία για παράνομα σκευάσματα Botox",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/koronoios-emvolia-750x375.jpg",
+      "text": "ΕΟΦ: Εντατικοί επιτόπιοι έλεγχοι σε ιατρεία για παράνομα σκευάσματα Botox",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-10T17:10:51.026Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ygeia/eof-entatikoi-epitopioi-elegchoi-se-iatreia-gia-paranoma-skeyasmata-botox",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292679010156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292679010156174",
+          "at": "2026-12-10T17:11:10.946Z"
+        }
+      }
+    },
+    {
+      "id": "20261210143227-news-irakleio-sto-nosokomeio-15chroni-meta-apo-katanalosi-alkool-synelifthi-i-giagia-tis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/irakleio-sto-nosokomeio-15chroni-meta-apo-katanalosi-alkool-synelifthi-i-giagia-tis",
+      "title": "Ηράκλειο: Στο νοσοκομείο 15χρονη μετά από κατανάλωση αλκοόλ – Συνελήφθη η γιαγιά της",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/potoo.jpg",
+      "text": "Ηράκλειο: Στο νοσοκομείο 15χρονη μετά από κατανάλωση αλκοόλ – Συνελήφθη η γιαγιά της",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-10T14:32:27.996Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/irakleio-sto-nosokomeio-15chroni-meta-apo-katanalosi-alkool-synelifthi-i-giagia-tis",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292679046156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292679046156174",
+          "at": "2026-12-10T17:11:14.549Z"
+        }
+      }
     },
     {
       "id": "20261210143148-news-paidia-kai-othones-pos-syndeetai-i-ypervoliki-chrisi-me-tin-prosochi-ti-mathisi-kai-tin-koinonikopoiisi",
@@ -4570,52 +4584,6 @@
           "id": "202690759587075_122291410034156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291410034156174",
           "at": "2026-11-30T19:07:50.405Z"
-        }
-      }
-    },
-    {
-      "id": "20261130190635-news-dynamiki-provoli-tis-kritis-stin-toyristiki-agora-tis-elvetias",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/dynamiki-provoli-tis-kritis-stin-toyristiki-agora-tis-elvetias",
-      "title": "Δυναμική προβολή της Κρήτης στην τουριστική αγορά της Ελβετίας",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/eikona_viber_2026-11-27_18-11-41-873.jpg",
-      "text": "Δυναμική προβολή της Κρήτης στην τουριστική αγορά της Ελβετίας",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-30T19:06:35.695Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/dynamiki-provoli-tis-kritis-stin-toyristiki-agora-tis-elvetias",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291410058156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291410058156174",
-          "at": "2026-11-30T19:07:53.217Z"
-        }
-      }
-    },
-    {
-      "id": "20261130163558-news-ierapetra-plimmyrise-o-choros-filoxenias-750-metanaston-dyskoli-nychta-gia-gynaikes-kai-paidia",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/ierapetra-plimmyrise-o-choros-filoxenias-750-metanaston-dyskoli-nychta-gia-gynaikes-kai-paidia",
-      "title": "Ιεράπετρα: Πλημμύρισε ο χώρος φιλοξενίας 750 μεταναστών – Δύσκολη νύχτα για γυναίκες και παιδιά",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/metanastes-kontine-doulemporiko.jpg",
-      "text": "Ιεράπετρα: Πλημμύρισε ο χώρος φιλοξενίας 750 μεταναστών – Δύσκολη νύχτα για γυναίκες και παιδιά",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-30T16:35:58.103Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/ierapetra-plimmyrise-o-choros-filoxenias-750-metanaston-dyskoli-nychta-gia-gynaikes-kai-paidia",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291397296156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291397296156174",
-          "at": "2026-11-30T16:36:15.514Z"
         }
       }
     }
