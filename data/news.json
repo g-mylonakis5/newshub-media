@@ -1,5 +1,17 @@
 [
   {
+    "id": "irakleio-scholeia-choris-thermansi-kai-mathites-poy-kanoyn-mathima-se-aithoyses-psygeia-stin-kardia-toy-cheimona",
+    "title": "Ηράκλειο: Σχολεία χωρίς θέρμανση και μαθητές που κάνουν μάθημα σε αίθουσες - ψυγεία στην \"καρδιά\" του χειμώνα",
+    "url": "https://www.newshub.gr/el/kriti/irakleio-scholeia-choris-thermansi-kai-mathites-poy-kanoyn-mathima-se-aithoyses-psygeia-stin-kardia-toy-cheimona",
+    "date": "2026-12-10T05:00:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/scholeio-aithousa-kale.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/10-12/scholeio-aithousa-kale.jpg",
+    "summary": "Σοβαρές διαστάσεις λαμβάνει το ζήτημα της θέρμανσης στις σχολικές μονάδες του Δήμου Ηρακλείου, καθώς, ενώ οι χαμηλές θερμοκρασίες έχουν κάνει αισθητή την παρ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "i-ekpliktiki-omoiotita-tis-15chronis-prigkipissas-tis-danias-me-ti-mitera-tis-vasilissa-mairi",
     "title": "Η εκπληκτική ομοιότητα της 15χρονης πριγκίπισσας της Δανίας με τη μητέρα της, βασίλισσα Μαίρη",
     "url": "https://www.newshub.gr/el/sugar/i-ekpliktiki-omoiotita-tis-15chronis-prigkipissas-tis-danias-me-ti-mitera-tis-vasilissa-mairi",
@@ -105,7 +117,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/9-12/bf1869c0-filakes-kassabeteias-pteriga-anilikon.jpg",
     "summary": "Τον δρόμο της Δικαιοσύνης παίρνει η σοκαριστική υπόθεση της συστηματικής κακοποίησης ενός 17χρονου από το Ηράκλειο Κρήτης μέσα στις φυλακές Κασσαβέτειας, καθ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "anavalletai-i-synantisi-toy-makron-me-ton-zelenski-sto-parisi",
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/lankarnt.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/lankarnt.jpg",
     "summary": "Νέα πρόεδρος του παγκόσμιου Οικονομικού Φόρουμ εξελέγη η Κριστίν Λαγκάρντ.\r\n\r\nΤο Διοικητικό Συμβούλιο ψήφισε ομόφωνα την Παρασκευή υπέρ της κας Λαγκάρντ, νυν...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "anilikos-epsachne-sto-diadiktyo-pos-na-entachthei-ston-isis-kinitopoiisi-tis-antitromokratikis",
-    "title": "Ανήλικος έψαχνε στο Διαδίκτυο πώς να ενταχθεί στον Isis, κινητοποίηση της Αντιτρομοκρατικής",
-    "url": "https://www.newshub.gr/el/ellada/anilikos-epsachne-sto-diadiktyo-pos-na-entachthei-ston-isis-kinitopoiisi-tis-antitromokratikis",
-    "date": "2026-12-04T18:27:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/internetiko-phisink.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/internetiko-phisink.jpg",
-    "summary": "Την κινητοποίηση της Αντιτρομοκρατικής Υπηρεσίας προκάλεσαν οι διαδικτυακές αναζητήσεις ανήλικου μαθητή στην Πιερία, ο οποίος φέρεται να αναζητούσε πληροφο...",
     "author": null,
     "featured": false
   },
