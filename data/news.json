@@ -9,7 +9,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/10-12/broches.jpg",
     "summary": "Βροχές και τοπικά έντονα φαινόμενα στα νοτιότερα τμήματα της χώρας προβλέπονται για σήμερα ακόμη και σε περιοχές της Κρήτης και δη σε δυτικά τμήματα. Η θερμο...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "kyvernoepitheseis-geniki-grammateia-pliroforiakon-systimaton-anavathmizontai-oi-ypodomes-tis-poies-ypiresies-den-tha-leitoyrgoyn",
@@ -153,7 +153,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/10-12/scholeio-aithousa-kale.jpg",
     "summary": "Σοβαρές διαστάσεις λαμβάνει το ζήτημα της θέρμανσης στις σχολικές μονάδες του Δήμου Ηρακλείου, καθώς, ενώ οι χαμηλές θερμοκρασίες έχουν κάνει αισθητή την παρ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "i-ekpliktiki-omoiotita-tis-15chronis-prigkipissas-tis-danias-me-ti-mitera-tis-vasilissa-mairi",
