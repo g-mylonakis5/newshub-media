@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261210052630-news-aade-anoixe-i-platforma-ypovolis-enstaseon-gia-agrotikes-pliromes-toy-2025-kai-2026",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/aade-anoixe-i-platforma-ypovolis-enstaseon-gia-agrotikes-pliromes-toy-2025-kai-2026",
-      "title": "ΑΑΔΕ: Άνοιξε η πλατφόρμα υποβολής ενστάσεων για αγροτικές πληρωμές του 2025 και 2026",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/agrotes-reuters-1200x675.jpg",
-      "text": "ΑΑΔΕ: Άνοιξε η πλατφόρμα υποβολής ενστάσεων για αγροτικές πληρωμές του 2025 και 2026",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-10T05:26:30.999Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/aade-anoixe-i-platforma-ypovolis-enstaseon-gia-agrotikes-pliromes-toy-2025-kai-2026"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261210052630-news-aade-anoixe-i-platforma-ypovolis-enstaseon-gia-agrotikes-pliromes-toy-2025-kai-2026",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/aade-anoixe-i-platforma-ypovolis-enstaseon-gia-agrotikes-pliromes-toy-2025-kai-2026",
+      "title": "ΑΑΔΕ: Άνοιξε η πλατφόρμα υποβολής ενστάσεων για αγροτικές πληρωμές του 2025 και 2026",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/agrotes-reuters-1200x675.jpg",
+      "text": "ΑΑΔΕ: Άνοιξε η πλατφόρμα υποβολής ενστάσεων για αγροτικές πληρωμές του 2025 και 2026",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-10T05:26:30.999Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/aade-anoixe-i-platforma-ypovolis-enstaseon-gia-agrotikes-pliromes-toy-2025-kai-2026",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292604178156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292604178156174",
+          "at": "2026-12-10T05:26:48.565Z"
+        }
+      }
     },
     {
       "id": "20261210052540-news-kontis-den-echoyme-erthei-edo-na-thaymasoyme-tin-mpenfika-kai-ti-lisavona-na-min-fovithoyn-ton-antipalo",
@@ -4578,29 +4585,6 @@
           "id": "202690759587075_122291359448156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291359448156174",
           "at": "2026-11-30T09:11:52.083Z"
-        }
-      }
-    },
-    {
-      "id": "20261130090953-news-oi-ayxiseis-se-misthoys-kai-syntaxeis-to-2027",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/oi-ayxiseis-se-misthoys-kai-syntaxeis-to-2027",
-      "title": "Οι αυξήσεις σε μισθούς και συντάξεις το 2027",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/euro-epidoma.jpg",
-      "text": "Οι αυξήσεις σε μισθούς και συντάξεις το 2027",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-30T09:09:53.409Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/oi-ayxiseis-se-misthoys-kai-syntaxeis-to-2027",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291359484156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291359484156174",
-          "at": "2026-11-30T09:11:54.709Z"
         }
       }
     }
