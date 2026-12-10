@@ -1,5 +1,17 @@
 [
   {
+    "id": "sigin-ichthyos-gia-ta-scholika-geymata-kai-ton-apokleismo-mathiton-apo-to-dimotiko-arkalochorioy",
+    "title": "«Σιγήν ιχθύος» για τα «Σχολικά Γεύματα» και τον αποκλεισμό μαθητών από το Δημοτικό Αρκαλοχωρίου",
+    "url": "https://www.newshub.gr/el/kriti/sigin-ichthyos-gia-ta-scholika-geymata-kai-ton-apokleismo-mathiton-apo-to-dimotiko-arkalochorioy",
+    "date": "2026-12-10T12:03:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/scholiko-geuma.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/10-12/scholiko-geuma.jpg",
+    "summary": "Από τις 11 Νοεμβρίου, οπότε και το newshub.gr αποκάλυψε το θέμα με τα «Σχολικά Γεύματα» και τον αποκλεισμό των μαθητών του Δημοτικού σχολείου Αρκ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "aade-synergasia-me-tis-amerikanikes-arches-gia-tin-katapolemisi-toy-lathremporioy-kai-toy-oikonomikoy-egklimatos",
     "title": "ΑΑΔΕ: Συνεργασία με τις αμερικανικές Αρχές για την καταπολέμηση του λαθρεμπορίου και του οικονομικού εγκλήματος",
     "url": "https://www.newshub.gr/el/oikonomia/aade-synergasia-me-tis-amerikanikes-arches-gia-tin-katapolemisi-toy-lathremporioy-kai-toy-oikonomikoy-egklimatos",
@@ -117,7 +129,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/10-12/d0368904-95448031116982196817070998278044939860794574n.jpg",
     "summary": "Υποχρεωτική αλλαγή των κωδικών Taxisnet, με ισχύ έξι μηνών, προανήγγειλε ο Γενικός Γραμματέας Πληροφοριακών Συστημάτων, Δημοσθένης Αναγνωστόπουλος, στη συν...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "pagkritiki-enosi-amerikis-filanthropikes-dorees-ano-ton-110-000-dolarion-se-kriti-kai-ipa",
@@ -7220,18 +7232,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/analyseis-5.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/5-12/analyseis-5.jpg",
     "summary": "Ο Γιάννης Νικήτας, δημοσιογράφος άμυνας και τεχνολογίας, υπεύθυνος του defencereview.gr, μίλησε στις \"Αναλύσεις\" του Newshub με τον Γιάνν...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "proypologismos-ti-allazei-sto-dimosio-gia-misthoys-kai-proslipseis-pote-anamenontai-oi-ayxiseis-epanafora-epidomatos-christoygennon",
-    "title": "Προϋπολογισμός: Τι αλλάζει στο Δημόσιο για μισθούς και προσλήψεις, πότε αναμένονται οι αυξήσεις, επαναφορά επιδόματος Χριστουγέννων",
-    "url": "https://www.newshub.gr/el/oikonomia/proypologismos-ti-allazei-sto-dimosio-gia-misthoys-kai-proslipseis-pote-anamenontai-oi-ayxiseis-epanafora-epidomatos-christoygennon",
-    "date": "2026-12-05T07:37:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/demosio.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/5-12/demosio.jpg",
-    "summary": "Μόνιμες αυξήσεις στους βασικούς μισθούς των υπαλλήλων από τον Απρίλιο, επαναφορά επιδόματος Χριστουγέννων στο Δημόσιο τον Δεκέμβριο και περισσότερες από 20.8...",
     "author": null,
     "featured": false
   },
