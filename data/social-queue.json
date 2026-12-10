@@ -1,6 +1,21 @@
 {
   "posts": [
     {
+      "id": "20261210085031-news-pote-katavalletai-to-doro-christoygennon-pos-ypologizetai",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/pote-katavalletai-to-doro-christoygennon-pos-ypologizetai",
+      "title": "Πότε καταβάλλεται το Δώρο Χριστουγέννων – Πώς υπολογίζεται",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/dfdfdf.jpg",
+      "text": "Πότε καταβάλλεται το Δώρο Χριστουγέννων – Πώς υπολογίζεται",
+      "targets": [
+        "facebook"
+      ],
+      "status": "pending",
+      "at": "2026-12-10T08:50:31.677Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/pote-katavalletai-to-doro-christoygennon-pos-ypologizetai"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
