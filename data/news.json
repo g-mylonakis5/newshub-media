@@ -1,5 +1,29 @@
 [
   {
+    "id": "giorgos-mazonakis-sti-dimosiotita-akykloforito-tragoydi-toy",
+    "title": "Γιώργος Μαζωνάκης: Στη δημοσιότητα ακυκλοφόρητο τραγούδι του",
+    "url": "https://www.newshub.gr/el/ellada/giorgos-mazonakis-sti-dimosiotita-akykloforito-tragoydi-toy",
+    "date": "2026-12-10T20:00:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/mazo.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/10-12/mazo.jpg",
+    "summary": "Τρεις μήνες μετά τον θάνατο του Γιώργου Μαζωνάκη, η Heaven Music παρουσιάζει ένα ακυκλοφόρητο τραγούδι του αγαπημένου καλλιτέχνη, με τίτλο «Θέλημα Θεού...",
+    "author": null,
+    "featured": false
+  },
+  {
+    "id": "messara-eleytheros-me-oroys-o-70chronos-gia-tin-ypothesi-paranomis-oplokatochis",
+    "title": "Μεσσαρά: Ελεύθερος με όρους ο 70χρονος για την υπόθεση παράνομης οπλοκατοχής",
+    "url": "https://www.newshub.gr/el/kriti/messara-eleytheros-me-oroys-o-70chronos-gia-tin-ypothesi-paranomis-oplokatochis",
+    "date": "2026-12-10T19:53:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/dikasterio-apo-plai.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/10-12/dikasterio-apo-plai.jpg",
+    "summary": "Ελεύθερος με περιοριστικούς όρους αφέθηκε ο 70χρονος άνδρας ο οποίος συνελήφθη την περασμένη Τρίτη 8/12 σε περιοχή του δήμου Γόρτυνας, στη Μεσσαρά, καθώς φέρ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "epidotisi-kaysimon-eos-3-7-ekat-eyro-gia-psarades-kai-ydatokalliergeies-pote-xekinoyn-oi-aitiseis",
     "title": "Επιδότηση καυσίμων έως 3,7 εκατ. ευρώ για ψαράδες και υδατοκαλλιέργειες – Πότε ξεκινούν οι αιτήσεις",
     "url": "https://www.newshub.gr/el/oikonomia/epidotisi-kaysimon-eos-3-7-ekat-eyro-gia-psarades-kai-ydatokalliergeies-pote-xekinoyn-oi-aitiseis",
@@ -9,7 +33,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/10-12/alieis.jpg",
     "summary": "Οικονομική ενίσχυση συνολικού ύψους έως 3,7 εκατ. ευρώ για την κάλυψη μέρους του αυξημένου κόστους των καυσίμων θα λάβουν οι επαγγελματίες ψαράδες και οι επι...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "kindyno-gia-ti-dimokratia-theorei-tin-afd-i-pleiopsifia-ton-germanon-politon",
@@ -7212,30 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/mesara-astynomia-3-1024x576.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/5-12/mesara-astynomia-3-1024x576.jpg",
     "summary": "Σοβαρά προβλήματα στη στελέχωση της νεοϊδρυθείσας Υποδιεύθυνσης Αστυνομίας Μεσαράς καταγγέλλει η Ένωση Αστυνομικών Υπαλλήλων Νομού Ηρακλείου, κάνοντας λόγο γ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "poso-ayxanontai-oi-misthoi-eos-to-2030-oi-provlepseis-kai-ta-dedomena",
-    "title": "Πόσο αυξάνονται οι μισθοί έως το 2030 – Οι προβλέψεις και τα δεδομένα",
-    "url": "https://www.newshub.gr/el/oikonomia/poso-ayxanontai-oi-misthoi-eos-to-2030-oi-provlepseis-kai-ta-dedomena",
-    "date": "2026-12-05T17:00:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/euro-atmm.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/5-12/euro-atmm.jpg",
-    "summary": "Πώς θα εξελιχθεί ο μισθός μου μέχρι το τέλος της δεκαετίας; Ερώτημα δύσκολο, καθώς αφορά τα μελλούμενα. Ομως υπάρχουν αρκετά δεδομένα που επιτρέπουν την πρόβ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "oi-choythi-anakoinosan-oti-epitethikan-sti-chrimatooikonomiki-synoikia-sto-riant",
-    "title": "Οι Χούθι ανακοίνωσαν ότι επιτέθηκαν στη χρηματοοικονομική συνοικία στο Ριάντ",
-    "url": "https://www.newshub.gr/el/geopolitiki/oi-choythi-anakoinosan-oti-epitethikan-sti-chrimatooikonomiki-synoikia-sto-riant",
-    "date": "2026-12-05T16:55:00.000Z",
-    "category": "Γεωπολιτική",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/xx.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/5-12/xx.jpg",
-    "summary": "Οι Χούθι της Υεμένης, που υποστηρίζονται από το Ιράν, ανακοίνωσαν σήμερα ότι επιτέθηκαν στη χρηματοοικονομική συνοικία της Σαουδικής Αραβίας, στο Ριάντ, λίγο...",
     "author": null,
     "featured": false
   },
