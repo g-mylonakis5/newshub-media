@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261210215253-news-paroysiazetai-to-vivlio-tis-ntoras-mpakogianni-mia-gynaika-live",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/paroysiazetai-to-vivlio-tis-ntoras-mpakogianni-mia-gynaika-live",
+      "title": "Παρουσιάζεται το βιβλίο της Ντόρας Μπακογιάννη «Μια Γυναίκα» (live)",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/mpakogiannh-biblio-paroysiash.jpg",
+      "text": "Παρουσιάζεται το βιβλίο της Ντόρας Μπακογιάννη «Μια Γυναίκα» (live)",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-10T21:52:53.092Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/paroysiazetai-to-vivlio-tis-ntoras-mpakogianni-mia-gynaika-live"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
