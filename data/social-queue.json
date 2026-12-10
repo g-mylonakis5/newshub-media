@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261210084928-news-epithesi-enoplon-se-scholeio-sti-nigiria-enas-ekpaideytikos-skotothike-kai-19-mathites-apichthisan",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/epithesi-enoplon-se-scholeio-sti-nigiria-enas-ekpaideytikos-skotothike-kai-19-mathites-apichthisan",
+      "title": "Επίθεση ενόπλων σε σχολείο στη Νιγηρία: Ένας εκπαιδευτικός σκοτώθηκε και 19 μαθητές απήχθησαν",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/nigeriaarmy-xrm.jpg",
+      "text": "Επίθεση ενόπλων σε σχολείο στη Νιγηρία: Ένας εκπαιδευτικός σκοτώθηκε και 19 μαθητές απήχθησαν",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-10T08:49:28.460Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/epithesi-enoplon-se-scholeio-sti-nigiria-enas-ekpaideytikos-skotothike-kai-19-mathites-apichthisan"
+    },
+    {
       "id": "20261210084638-news-sfodri-epithesi-roympio-se-zelenski-acharistes-oi-diloseis-toy-na-deichnei-eygnomosyni-stis-ipa",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/kosmos/sfodri-epithesi-roympio-se-zelenski-acharistes-oi-diloseis-toy-na-deichnei-eygnomosyni-stis-ipa",
