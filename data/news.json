@@ -1,5 +1,17 @@
 [
   {
+    "id": "bitcoin-ti-fovoyntai-oi-ependytes-sta-47-000-dolaria",
+    "title": "Bitcoin: Τι φοβούνται οι επενδυτές στα 47.000 δολάρια",
+    "url": "https://www.newshub.gr/el/oikonomia/bitcoin-ti-fovoyntai-oi-ependytes-sta-47-000-dolaria",
+    "date": "2026-12-10T08:36:00.000Z",
+    "category": "Οικονομία",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/shutterstock_bitcoin_cryptos-768x480.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/10-12/shutterstock_bitcoin_cryptos-768x480.jpg",
+    "summary": "Κοντά στα 47.000 δολάρια, σχεδόν αμετάβλητο, διαπραγματευόταν το Bitcoin το απόγευμα της Τρίτης στη Νέα Υόρκη, παρότι νωρίτερα υποχωρούσε έως και 3,2%. Η ανά...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "tselie-olympiakos-thelei-na-epistrepsei-stis-epitychies-stin-eyropi-meta-tin-entos-edras-itta-apo-ti-milan",
     "title": "Τσέλιε – Ολυμπιακός: Θέλει να επιστρέψει στις επιτυχίες στην Ευρώπη, μετά την εντός έδρας ήττα από τη Μίλαν",
     "url": "https://www.newshub.gr/el/athlitika/tselie-olympiakos-thelei-na-epistrepsei-stis-epitychies-stin-eyropi-meta-tin-entos-edras-itta-apo-ti-milan",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/10-12/podosphairo-mpala-pexels.jpg",
     "summary": "Ένα ακόμα ματς&hellip; ειδικών συνθηκών για τους ερυθρόλευκους! Ο &ldquo;λαβωμένος&rdquo; Ολυμπιακός αντιμετωπίζει την Τσέλιε στη Σλοβενία (19:45) για την 6η...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "voylgari-kai-chasapopoylos-diepseysan-senaria-metakinisis-toys-stin-psychagogiki-zoni-na-kanete-kanena-reportaz",
@@ -45,7 +57,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/10-12/astynomia-3.jpg",
     "summary": "Μεγάλη αστυνομική επιχείρηση βρίσκεται σε εξέλιξη στα Χανιά, με τις Αρχές να προχωρούν στη σύλληψη δέκα ατόμων που φέρονται να συμμετείχαν σε εγκληματική οργ...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "irakleio-antistrofi-metrisi-gia-to-eortastiko-orario-leitoyrgias-ton-emporikon-katastimaton",
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/f9449be7-d2635efa-5479926.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/f9449be7-d2635efa-5479926.jpg",
     "summary": "Ο Ολυμπιακός επιβεβαίωσε την ανωτερότητά του απέναντι στη Βιλερμπάν, φτάνοντας σε μια άνετη επικράτηση με 97-81 στη SUNEL Arena, στο πλαίσιο της 15ης αγωνιστ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "dania-poliki-arkoyda-gennise-tridyma-se-zoologiko-kipo-anisychoyn-oi-ypeythynoi-gia-tin-epiviosi-toys",
-    "title": "Δανία: Πολική αρκούδα γέννησε τρίδυμα σε ζωολογικό κήπο - Ανησυχούν οι υπεύθυνοι για την επιβίωσή τους",
-    "url": "https://www.newshub.gr/el/kosmos/dania-poliki-arkoyda-gennise-tridyma-se-zoologiko-kipo-anisychoyn-oi-ypeythynoi-gia-tin-epiviosi-toys",
-    "date": "2026-12-04T21:39:00.000Z",
-    "category": "Κόσμος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/polike.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/polike.jpg",
-    "summary": "Ένα σπάνιο γεγονός σημειώθηκε σε ζωολογικό κήπο της Δανίας, όπου μια πολική αρκούδα γέννησε τρία μικρά. Το Σκανδιναβικό Ζωολογικό Πάρκο ανακοίνωσε τη γέννηση...",
     "author": null,
     "featured": false
   },
