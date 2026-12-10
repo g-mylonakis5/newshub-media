@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261210215635-news-epidoma-mitrotitas-anavathmizetai-i-ilektroniki-ypiresia-pote-tha-einai-xana-diathesimi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/epidoma-mitrotitas-anavathmizetai-i-ilektroniki-ypiresia-pote-tha-einai-xana-diathesimi",
+      "title": "Επίδομα Μητρότητας: Αναβαθμίζεται η ηλεκτρονική υπηρεσία – Πότε θα είναι ξανά διαθέσιμη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/ephka1.jpg",
+      "text": "Επίδομα Μητρότητας: Αναβαθμίζεται η ηλεκτρονική υπηρεσία – Πότε θα είναι ξανά διαθέσιμη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-10T21:56:35.642Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/epidoma-mitrotitas-anavathmizetai-i-ilektroniki-ypiresia-pote-tha-einai-xana-diathesimi"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
