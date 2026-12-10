@@ -1,5 +1,17 @@
 [
   {
+    "id": "neo-eidiko-ochima-metaforas-amea-paredose-i-perifereia-kritis-sto-nomarchiako-somateio-amea-irakleioy",
+    "title": "Νέο ειδικό όχημα μεταφοράς ΑμεΑ παρέδωσε η Περιφέρεια Κρήτης στο Νομαρχιακό Σωματείο ΑμεΑ Ηρακλείου",
+    "url": "https://www.newshub.gr/el/kriti/neo-eidiko-ochima-metaforas-amea-paredose-i-perifereia-kritis-sto-nomarchiako-somateio-amea-irakleioy",
+    "date": "2026-12-10T11:38:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/1-1.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/10-12/1-1.jpg",
+    "summary": "Το ειδικά διαμορφωμένο αυτοκίνητο μεταφοράς ατόμων με αναπηρία, το οποίο χρηματοδοτήθηκε και παραχωρήθηκε από την Περιφέρεια Κρήτης στο Νομαρχιακό Σωματείο Α...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "europol-se-leitoyrgia-to-epris-to-neo-paneyropaiko-systima-entopismoy-ypopton",
     "title": "Europol: Σε λειτουργία το Epris, το νέο πανευρωπαϊκό σύστημα εντοπισμού υπόπτων",
     "url": "https://www.newshub.gr/el/kosmos/europol-se-leitoyrgia-to-epris-to-neo-paneyropaiko-systima-entopismoy-ypopton",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/10-12/europol.jpg",
     "summary": "Tέθηκε σε επίσημη λειτουργία την Τετάρτη (9/12) από την Europol το νέο πανευρωπαϊκό σύστημα EPRIS (Ευρωπαϊκό Σύστημα Ευρετηρίου Αστυνομικών Μητρώων).\r\n\r\nΣύ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "dimos-agioy-nikolaoy-proliptikos-elegchos-mnimis-kai-gnostikon-leitoyrgion-sta-k-a-p-i",
@@ -81,7 +93,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/10-12/d0368904-95448031116982196817070998278044939860794574n.jpg",
     "summary": "Υποχρεωτική αλλαγή των κωδικών Taxisnet, με ισχύ έξι μηνών, προανήγγειλε ο Γενικός Γραμματέας Πληροφοριακών Συστημάτων, Δημοσθένης Αναγνωστόπουλος, στη συν...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "pagkritiki-enosi-amerikis-filanthropikes-dorees-ano-ton-110-000-dolarion-se-kriti-kai-ipa",
@@ -7220,18 +7232,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/elmepa-giolive-imerida-elaiones.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/5-12/elmepa-giolive-imerida-elaiones.jpg",
     "summary": "Με επίκεντρο τη σπουδαιότητα και τη βιώσιμη διαχείριση των ελαιώνων, την ενίσχυση των πράσινων υποδομών και την προστασία της βιοποικιλότητας ολοκληρώθηκε με...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "aosima-to-nisi-ton-gaton-stin-iaponia-poy-svinei-treis-katoikoi-kai-oi-teleytaies-dekades-gates-vinteo",
-    "title": "Αοσίμα: Το νησί των γατών στην Ιαπωνία που σβήνει-Τρεις κάτοικοι και οι τελευταίες δεκάδες γάτες (βίντεο)",
-    "url": "https://www.newshub.gr/el/kosmos/aosima-to-nisi-ton-gaton-stin-iaponia-poy-svinei-treis-katoikoi-kai-oi-teleytaies-dekades-gates-vinteo",
-    "date": "2026-12-05T07:10:00.000Z",
-    "category": "Κόσμος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/cat_island__7_.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/5-12/cat_island__7_.jpg",
-    "summary": "Κάθε πρωί, η 76χρονη Ναόκο Καμιμότο παίρνει έναν κουβά με ξηρά τροφή και ξεκινά για να ταΐσει τις γάτες της Αοσίμα, ενός μικροσκοπικού νησιού της Ιαπωνίας, ό...",
     "author": null,
     "featured": false
   },
