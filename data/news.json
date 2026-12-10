@@ -1,5 +1,17 @@
 [
   {
+    "id": "sygkentrosi-roychon-gia-toys-metanastes-mia-protovoylia-ton-giatron-toy-rethymnoy",
+    "title": "Συγκέντρωση ρούχων για τους μετανάστες - Μια πρωτοβουλία των γιατρών του Ρεθύμνου",
+    "url": "https://www.newshub.gr/el/kriti/sygkentrosi-roychon-gia-toys-metanastes-mia-protovoylia-ton-giatron-toy-rethymnoy",
+    "date": "2026-12-10T05:34:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/metanastes-dome.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/10-12/metanastes-dome.jpg",
+    "summary": "Με πρωτοβουλία της Ένωσης Γιατρών ΕΣΥ του Νοσοκομείου Ρεθύμνου και της Ένωσης Γονέων Δήμου Ρεθύμνου πραγματοποιείται συγκέντρωση ρούχων για τους μετανάστες.\r...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "to-50-ton-ergazomenon-stin-eyrozoni-krinei-chrisimi-tin-techniti-noimosyni",
     "title": "Το 50% των εργαζομένων στην ευρωζώνη κρίνει χρήσιμη την τεχνητή νοημοσύνη",
     "url": "https://www.newshub.gr/el/oikonomia/to-50-ton-ergazomenon-stin-eyrozoni-krinei-chrisimi-tin-techniti-noimosyni",
@@ -57,7 +69,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/10-12/scholeio-aithousa-kale.jpg",
     "summary": "Σοβαρές διαστάσεις λαμβάνει το ζήτημα της θέρμανσης στις σχολικές μονάδες του Δήμου Ηρακλείου, καθώς, ενώ οι χαμηλές θερμοκρασίες έχουν κάνει αισθητή την παρ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "i-ekpliktiki-omoiotita-tis-15chronis-prigkipissas-tis-danias-me-ti-mitera-tis-vasilissa-mairi",
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/epa-iran.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/epa-iran.jpg",
     "summary": "Την ετοιμότητα του Ιράν για διάλογο και ειρηνική επίλυση της σύγκρουσης με τις ΗΠΑ εξέφρασε την Παρασκευή (04/12) ο πρόεδρος Μασούντ Πεζεσκιάν, την ώρα που τ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "agrinio-kakopoiisi-15chronis-i-giagia-tis-ypevale-aitima-na-analavei-tin-epimeleia-tis-eisaggeliki-entoli-na-elegchthei-to-perivallon-tis",
-    "title": "Αγρίνιο: Κακοποίηση 15χρονης - Η γιαγιά της υπέβαλε αίτημα να αναλάβει την επιμέλειά της – Εισαγγελική εντολή να ελεγχθεί το περιβάλλον της",
-    "url": "https://www.newshub.gr/el/ellada/agrinio-kakopoiisi-15chronis-i-giagia-tis-ypevale-aitima-na-analavei-tin-epimeleia-tis-eisaggeliki-entoli-na-elegchthei-to-perivallon-tis",
-    "date": "2026-12-04T19:13:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/kakopoiese-anelikes.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/kakopoiese-anelikes.jpg",
-    "summary": "Νέα δεδομένα διαμορφώνονται γύρω από το μέλλον της 15χρονης που κατήγγειλε τη σεξουαλική της εκμετάλλευση στην περιοχή του Αγρινίου, καθώς εξετάζεται το ενδε...",
     "author": null,
     "featured": false
   },
