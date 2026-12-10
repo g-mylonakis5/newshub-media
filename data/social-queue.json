@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261210060123-news-to-50-ton-ergazomenon-stin-eyrozoni-krinei-chrisimi-tin-techniti-noimosyni",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/to-50-ton-ergazomenon-stin-eyrozoni-krinei-chrisimi-tin-techniti-noimosyni",
+      "title": "Το 50% των εργαζομένων στην ευρωζώνη κρίνει χρήσιμη την τεχνητή νοημοσύνη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/ffgjg.jpg",
+      "text": "Το 50% των εργαζομένων στην ευρωζώνη κρίνει χρήσιμη την τεχνητή νοημοσύνη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-10T06:01:23.942Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/oikonomia/to-50-ton-ergazomenon-stin-eyrozoni-krinei-chrisimi-tin-techniti-noimosyni"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
