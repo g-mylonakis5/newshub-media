@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261210052540-news-kontis-den-echoyme-erthei-edo-na-thaymasoyme-tin-mpenfika-kai-ti-lisavona-na-min-fovithoyn-ton-antipalo",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/athlitika/kontis-den-echoyme-erthei-edo-na-thaymasoyme-tin-mpenfika-kai-ti-lisavona-na-min-fovithoyn-ton-antipalo",
-      "title": "Κόντης: «Δεν έχουμε έρθει εδώ να θαυμάσουμε την Μπενφίκα και τη Λισαβόνα-Να μην φοβηθούν τον αντίπαλο»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/xrhstos-konths-ofh-1.jpg",
-      "text": "Κόντης: «Δεν έχουμε έρθει εδώ να θαυμάσουμε την Μπενφίκα και τη Λισαβόνα-Να μην φοβηθούν τον αντίπαλο»",
-      "targets": [
-        "facebook"
-      ],
-      "status": "pending",
-      "at": "2026-12-10T05:25:40.149Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/athlitika/kontis-den-echoyme-erthei-edo-na-thaymasoyme-tin-mpenfika-kai-ti-lisavona-na-min-fovithoyn-ton-antipalo"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -30,6 +15,28 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261210052540-news-kontis-den-echoyme-erthei-edo-na-thaymasoyme-tin-mpenfika-kai-ti-lisavona-na-min-fovithoyn-ton-antipalo",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/athlitika/kontis-den-echoyme-erthei-edo-na-thaymasoyme-tin-mpenfika-kai-ti-lisavona-na-min-fovithoyn-ton-antipalo",
+      "title": "Κόντης: «Δεν έχουμε έρθει εδώ να θαυμάσουμε την Μπενφίκα και τη Λισαβόνα-Να μην φοβηθούν τον αντίπαλο»",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/xrhstos-konths-ofh-1.jpg",
+      "text": "Κόντης: «Δεν έχουμε έρθει εδώ να θαυμάσουμε την Μπενφίκα και τη Λισαβόνα-Να μην φοβηθούν τον αντίπαλο»",
+      "targets": [
+        "facebook"
+      ],
+      "status": "done",
+      "at": "2026-12-10T05:25:40.149Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/athlitika/kontis-den-echoyme-erthei-edo-na-thaymasoyme-tin-mpenfika-kai-ti-lisavona-na-min-fovithoyn-ton-antipalo",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292603950156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292603950156174",
+          "at": "2026-12-10T05:25:57.030Z"
+        }
+      }
     },
     {
       "id": "20261210052502-news-aade-anoixe-i-rythmisi-ton-120-doseon-gia-chrei-stin-eforia-dieyrynontai-oi-dynatotites-apopliromis",
@@ -4578,29 +4585,6 @@
           "id": "202690759587075_122291359484156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291359484156174",
           "at": "2026-11-30T09:11:54.709Z"
-        }
-      }
-    },
-    {
-      "id": "20261130053735-news-to-anthropino-dynamiko-os-pollaplasiastis-ethnikis-ischyos",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/apopseis/to-anthropino-dynamiko-os-pollaplasiastis-ethnikis-ischyos",
-      "title": "«Το ανθρώπινο δυναμικό ως πολλαπλασιαστής εθνικής ισχύος»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/ph1-skaki-archike.jpg",
-      "text": "«Το ανθρώπινο δυναμικό ως πολλαπλασιαστής εθνικής ισχύος»",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-30T05:37:35.462Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/apopseis/to-anthropino-dynamiko-os-pollaplasiastis-ethnikis-ischyos",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291340782156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291340782156174",
-          "at": "2026-11-30T05:37:55.071Z"
         }
       }
     }
