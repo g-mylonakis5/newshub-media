@@ -1,5 +1,17 @@
 [
   {
+    "id": "europol-se-leitoyrgia-to-epris-to-neo-paneyropaiko-systima-entopismoy-ypopton",
+    "title": "Europol: Σε λειτουργία το Epris, το νέο πανευρωπαϊκό σύστημα εντοπισμού υπόπτων",
+    "url": "https://www.newshub.gr/el/kosmos/europol-se-leitoyrgia-to-epris-to-neo-paneyropaiko-systima-entopismoy-ypopton",
+    "date": "2026-12-10T11:30:00.000Z",
+    "category": "Κόσμος",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/europol.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/10-12/europol.jpg",
+    "summary": "Tέθηκε σε επίσημη λειτουργία την Τετάρτη (9/12) από την Europol το νέο πανευρωπαϊκό σύστημα EPRIS (Ευρωπαϊκό Σύστημα Ευρετηρίου Αστυνομικών Μητρώων).\r\n\r\nΣύ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "dimos-agioy-nikolaoy-proliptikos-elegchos-mnimis-kai-gnostikon-leitoyrgion-sta-k-a-p-i",
     "title": "Δήμος Αγίου Νικολάου: Προληπτικός έλεγχος μνήμης και γνωστικών λειτουργιών στα Κ.Α.Π.Η.",
     "url": "https://www.newshub.gr/el/kriti/dimos-agioy-nikolaoy-proliptikos-elegchos-mnimis-kai-gnostikon-leitoyrgion-sta-k-a-p-i",
@@ -57,7 +69,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/10-12/d0368904-95448031116982196817070998278044939860794574n.jpg",
     "summary": "Υποχρεωτική αλλαγή των κωδικών Taxisnet, με ισχύ έξι μηνών, προανήγγειλε ο Γενικός Γραμματέας Πληροφοριακών Συστημάτων, Δημοσθένης Αναγνωστόπουλος, στη συν...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "pagkritiki-enosi-amerikis-filanthropikes-dorees-ano-ton-110-000-dolarion-se-kriti-kai-ipa",
@@ -7220,18 +7232,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/ypologismoi.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/5-12/ypologismoi.jpg",
     "summary": "Με τέσσερις σημαντικές φορολογικές υποχρεώσεις να πρέπει να τακτοποιηθούν έως το τέλος του Δεκεμβρίου, πέφτει η αυλαία του 2026.\r\n\r\nΗ έκτη δόση του φόρου εισ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "floisvos-synechizontai-oi-ereynes-gia-ton-entopismo-toy-31chronoy-sef",
-    "title": "Φλοίσβος: Συνεχίζονται οι έρευνες για τον εντοπισμό του 31χρονου σεφ",
-    "url": "https://www.newshub.gr/el/ellada/floisvos-synechizontai-oi-ereynes-gia-ton-entopismo-toy-31chronoy-sef",
-    "date": "2026-12-05T06:53:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/screenshot-2026-12-05-080856.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/5-12/screenshot-2026-12-05-080856.jpg",
-    "summary": "Σε θρίλερ έχει μετατραπεί η υπόθεση εξαφάνισης του 31χρονου Θανάση Φωτεινού, ο οποίος έπεσε στη θάλασσα στη μαρίνα Φλοίσβου για άγνωστο λόγο το περασμένο Σάβ...",
     "author": null,
     "featured": false
   },
