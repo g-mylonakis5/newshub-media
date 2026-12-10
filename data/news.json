@@ -1,5 +1,17 @@
 [
   {
+    "id": "vary-penthos-sta-malia-gia-ton-48chrono-manoli-simera-i-kideia-toy-meta-to-thanatiforo-trochaio",
+    "title": "Βαρύ πένθος στα Μάλια για τον 48χρονο Μανώλη – Σήμερα η κηδεία του μετά το θανατηφόρο τροχαίο",
+    "url": "https://www.newshub.gr/el/kriti/vary-penthos-sta-malia-gia-ton-48chrono-manoli-simera-i-kideia-toy-meta-to-thanatiforo-trochaio",
+    "date": "2026-12-10T09:00:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/manoles-sphakianakes-keri-nekros-trochaio.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/10-12/manoles-sphakianakes-keri-nekros-trochaio.jpg",
+    "summary": "Σε κλίμα βαθιάς συγκίνησης θα αποχαιρετήσουν σήμερα τον 48χρονο Μανώλη Σφακιανάκη συγγενείς, φίλοι και κάτοικοι των Μαλίων, μετά τον ξαφνικό χαμό του σε τροχ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "paidia-kai-othones-pos-syndeetai-i-ypervoliki-chrisi-me-tin-prosochi-ti-mathisi-kai-tin-koinonikopoiisi",
     "title": "Παιδιά και οθόνες: Πώς συνδέεται η υπερβολική χρήση με την προσοχή, τη μάθηση και την κοινωνικοποίηση",
     "url": "https://www.newshub.gr/el/kriti/paidia-kai-othones-pos-syndeetai-i-ypervoliki-chrisi-me-tin-prosochi-ti-mathisi-kai-tin-koinonikopoiisi",
@@ -69,7 +81,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/10-12/astynomia-3.jpg",
     "summary": "Μεγάλη αστυνομική επιχείρηση βρίσκεται σε εξέλιξη στα Χανιά, με τις Αρχές να προχωρούν στη σύλληψη δέκα ατόμων που φέρονται να συμμετείχαν σε εγκληματική οργ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "irakleio-antistrofi-metrisi-gia-to-eortastiko-orario-leitoyrgias-ton-emporikon-katastimaton",
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/pap.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/pap.jpg",
     "summary": "Ο Γιάννης Παπαμιχαήλ πήρε εξιτήριο από την ψυχιατρική κλινική του νοσοκομείου &ldquo;Αττικόν&rdquo; και επέστρεψε σπίτι του, την Πέμπτη 3 Δεκεμβρίου. Στο πλε...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "tromerosayros-ena-agnosto-eidos-deinosayroy-poy-itan-enas-apo-toys-pio-tromaktikoys-thireytes",
-    "title": "Τρομερόσαυρος: ένα άγνωστο είδος δεινοσαύρου που ήταν ένας από τους πιο τρομακτικούς θηρευτές",
-    "url": "https://www.newshub.gr/el/tech-hub/tromerosayros-ena-agnosto-eidos-deinosayroy-poy-itan-enas-apo-toys-pio-tromaktikoys-thireytes",
-    "date": "2026-12-04T21:48:00.000Z",
-    "category": "Tech-Hub",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/tromerosauros1.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/4-12/tromerosauros1.jpg",
-    "summary": "Παλαιοντόλογοι ανακάλυψαν ένα άγνωστο μέχρι σήμερα μεγάλο είδος σαρκοφάγου δεινοσαύρου. Του έδωσαν την ονομασία Tromerosaurus solumons με το Tromerosaurus να...",
     "author": null,
     "featured": false
   },
