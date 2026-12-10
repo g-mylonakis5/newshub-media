@@ -1,5 +1,29 @@
 [
   {
+    "id": "rethymno-synechizontai-oi-eortastikes-ekdiloseis",
+    "title": "Ρέθυμνο: Συνεχίζονται οι εορταστικές εκδηλώσεις",
+    "url": "https://www.newshub.gr/el/exodos/rethymno-synechizontai-oi-eortastikes-ekdiloseis",
+    "date": "2026-12-10T14:18:00.000Z",
+    "category": "Έξοδος",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/apo-ten-persine-antistoiche-ekdelose-photagogeses-tou-demotikou-kepou.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/10-12/apo-ten-persine-antistoiche-ekdelose-photagogeses-tou-demotikou-kepou.jpg",
+    "summary": "Σε εξέλιξη βρίσκεται το εορταστικό πρόγραμμα εκδηλώσεων για τα Χριστούγεννα και την Πρωτοχρονιά στην πόλη και τους οικισμούς του Δήμου Ρεθύμνης. \r\n\r\nΑνά...",
+    "author": null,
+    "featured": false
+  },
+  {
+    "id": "tragodia-sta-malia-nekros-ilikiomenos-se-trochaio",
+    "title": "Τραγωδία στα Μάλια: Νεκρός ηλικιωμένος σε τροχαίο",
+    "url": "https://www.newshub.gr/el/kriti/tragodia-sta-malia-nekros-ilikiomenos-se-trochaio",
+    "date": "2026-12-10T14:13:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/5860182-2-768x512obt.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/10-12/5860182-2-768x512obt.jpg",
+    "summary": "Θανατηφόρο τροχαίο σημειώθηκε το μεσημέρι της Πέμπτης 10 Δεκεμβρίου στον κόμβο των Μαλίων, με θύμα έναν ηλικιωμένο άνδρα. \r\n\r\nΣύμφωνα με πληροφορίες το ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "koinoniko-syssitio-dimoy-chanion-tin-triti-15-dekemvrioy-ta-egkainia",
     "title": "Κοινωνικό Συσσίτιο Δήμου Χανίων: Την Τρίτη 15 Δεκεμβρίου τα εγκαίνια",
     "url": "https://www.newshub.gr/el/kriti/koinoniko-syssitio-dimoy-chanion-tin-triti-15-dekemvrioy-ta-egkainia",
@@ -85,7 +109,7 @@
       "url": "https://www.newshub.gr/el/christoforos-papadakis",
       "photo": "https://static.newshub.gr/files/2020/arthrografoi/437541844_1861797820927193_3188064257127102048_n.jpg"
     },
-    "featured": true
+    "featured": false
   },
   {
     "id": "xekinisan-oi-voltes-me-to-christoygenniatiko-karoyzel-sto-parko-georgiadi",
@@ -7212,30 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/apomimitika-2.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/5-12/apomimitika-2.jpg",
     "summary": "Ένας 37χρονος συνελήφθη στη Θεσσαλονίκη για κατοχή περισσότερων από 7.000 απομιμητικών προϊόντων, τα οποία και πουλούσε. Τα προϊόντα εντοπίστηκαν σε δύο αποθ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "rekor-agoron-akiniton-stin-ellada-apo-toyrkoys-ependytes-meso-tis-golden-visa",
-    "title": "Ρεκόρ αγορών ακινήτων στην Ελλάδα από Τούρκους επενδυτές μέσω της Golden Visa",
-    "url": "https://www.newshub.gr/el/oikonomia/rekor-agoron-akiniton-stin-ellada-apo-toyrkoys-ependytes-meso-tis-golden-visa",
-    "date": "2026-12-05T10:20:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/akineta2.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/5-12/akineta2.jpg",
-    "summary": "Έντονη κινητικότητα καταγράφεται από Τούρκους επενδυτές στην ελληνική αγορά ακινήτων, με τις νέες άδειες διαμονής μέσω του προγράμματος Golden Visa να αυξάνο...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "synedriase-i-epitropi-ektimisis-kindynoy-gia-ti-nea-psychri-eisvoli-oi-apofaseis-tis-kai-i-pio-dyskoli-imera",
-    "title": "Συνεδρίασε η Επιτροπή Εκτίμησης Κινδύνου για τη νέα ψυχρή εισβολή: Οι αποφάσεις της και η πιο δύσκολη ημέρα",
-    "url": "https://www.newshub.gr/el/kriti/synedriase-i-epitropi-ektimisis-kindynoy-gia-ti-nea-psychri-eisvoli-oi-apofaseis-tis-kai-i-pio-dyskoli-imera",
-    "date": "2026-12-05T10:12:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/kairos-chioni-zeugari.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/5-12/kairos-chioni-zeugari.jpg",
-    "summary": "Ενόψει της νέας ψυχρής εισβολής που θα επηρεάσει από σήμερα, Σάββατο 5/12, τις περισσότερες περιοχές της χώρας, συνεδρίασε η Επιτροπή Εκτίμησης Κινδύνου, με ...",
     "author": null,
     "featured": false
   },
