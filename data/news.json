@@ -1,5 +1,17 @@
 [
   {
+    "id": "irakleio-dyo-nees-periptoseis-apatis-se-varos-ilikiomenon-apo-maimoy-ypalliloys-deddie",
+    "title": "Ηράκλειο: Δυο νέες περιπτώσεις απάτης σε βάρος ηλικιωμένων από «μαϊμού» υπαλλήλους ΔΕΔΔΗΕ",
+    "url": "https://www.newshub.gr/el/kriti/irakleio-dyo-nees-periptoseis-apatis-se-varos-ilikiomenon-apo-maimoy-ypalliloys-deddie",
+    "date": "2026-12-10T10:18:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/apate-telephono.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/10-12/apate-telephono.jpg",
+    "summary": "Δυο περιπτώσεις απάτης σε βάρος δυο γυναικών ηλικίας 64 και 70 ετών καταγράφηκαν χθες Τετάρτη στο Ηράκλειο.\r\n\r\nΣυγκεκριμένα, άγνωστοι δράστες παριστάνοντας τ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "moires-mia-evdomada-argotera-to-dasos-ton-xotikon-nees-imerominies",
     "title": "Μοίρες: Μία εβδομάδα αργότερα το «Δάσος των Ξωτικών» – Νέες ημερομηνίες",
     "url": "https://www.newshub.gr/el/exodos/moires-mia-evdomada-argotera-to-dasos-ton-xotikon-nees-imerominies",
@@ -93,7 +105,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/10-12/manoles-sphakianakes-keri-nekros-trochaio.jpg",
     "summary": "Σε κλίμα βαθιάς συγκίνησης θα αποχαιρετήσουν σήμερα τον 48χρονο Μανώλη Σφακιανάκη συγγενείς, φίλοι και κάτοικοι των Μαλίων, μετά τον ξαφνικό χαμό του σε τροχ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "paidia-kai-othones-pos-syndeetai-i-ypervoliki-chrisi-me-tin-prosochi-ti-mathisi-kai-tin-koinonikopoiisi",
@@ -7220,18 +7232,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/jose_carreras.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/5-12/jose_carreras.jpg",
     "summary": "Ο Χοσέ Καρέρας είναι ένας από τους κορυφαίους τενόρους του 20ου αιώνα, με γλυκειά και ζεστή φωνή, σωστό φραζάρισμα και καλό παρουσιαστικό. Ως ένας από τους &...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "eos-tis-11-12-oi-aitiseis-gia-enischysi-ton-ktinotrofon-logo-eylogias-kai-afthodoys-pyretoy",
-    "title": "Έως τις 11/12 οι αιτήσεις για ενίσχυση των κτηνοτρόφων λόγω ευλογιάς και αφθώδους πυρετού",
-    "url": "https://www.newshub.gr/el/agronews/eos-tis-11-12-oi-aitiseis-gia-enischysi-ton-ktinotrofon-logo-eylogias-kai-afthodoys-pyretoy",
-    "date": "2026-12-05T05:43:00.000Z",
-    "category": "Agronews",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/intimenews_provata-768x480.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/5-12/intimenews_provata-768x480.jpg",
-    "summary": "Παρατείνεται έως και την Παρασκευή 11 Δεκεμβρίου 2026 η προθεσμία υποβολής αιτήσεων για τη χορήγηση της οικονομικής ενίσχυσης συνολικού ύψους έως 53.773.996 ...",
     "author": null,
     "featured": false
   },
