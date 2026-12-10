@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261210222145-news-paraskeyi-fragkopoyloy-i-apagoreysi-ton-social-media-kato-ton-15-eton-den-arkei-enimerosi-ekpaideysi-kai-oria-apo-mikri-ilikia-podcast",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/paraskeyi-fragkopoyloy-i-apagoreysi-ton-social-media-kato-ton-15-eton-den-arkei-enimerosi-ekpaideysi-kai-oria-apo-mikri-ilikia-podcast",
+      "title": "Παρασκευή Φραγκοπούλου:  Η απαγόρευση των social Media κάτω των 15 ετών δεν αρκεί – Ενημέρωση, εκπαίδευση και όρια από μικρή ηλικία! (podcast)",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/martios/16-3/fragkopoyloy.jpg",
+      "text": "Παρασκευή Φραγκοπούλου:  Η απαγόρευση των social Media κάτω των 15 ετών δεν αρκεί – Ενημέρωση, εκπαίδευση και όρια από μικρή ηλικία! (podcast)",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-10T22:21:45.585Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ellada/paraskeyi-fragkopoyloy-i-apagoreysi-ton-social-media-kato-ton-15-eton-den-arkei-enimerosi-ekpaideysi-kai-oria-apo-mikri-ilikia-podcast"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
