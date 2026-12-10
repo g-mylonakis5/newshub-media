@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261210060001-news-nosokomeio-voloy-xechasan-psalidi-16-ekatoston-stin-koilia-70chronis-meta-apo-epemvasi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/nosokomeio-voloy-xechasan-psalidi-16-ekatoston-stin-koilia-70chronis-meta-apo-epemvasi",
-      "title": "Νοσοκομείο Βόλου: Ξέχασαν ψαλίδι 16 εκατοστών στην κοιλιά 70χρονης μετά από επέμβαση",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/psalidi-70xroni-xeirourgeio.jpg",
-      "text": "Νοσοκομείο Βόλου: Ξέχασαν ψαλίδι 16 εκατοστών στην κοιλιά 70χρονης μετά από επέμβαση",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-10T06:00:01.765Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/ellada/nosokomeio-voloy-xechasan-psalidi-16-ekatoston-stin-koilia-70chronis-meta-apo-epemvasi"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261210060001-news-nosokomeio-voloy-xechasan-psalidi-16-ekatoston-stin-koilia-70chronis-meta-apo-epemvasi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/nosokomeio-voloy-xechasan-psalidi-16-ekatoston-stin-koilia-70chronis-meta-apo-epemvasi",
+      "title": "Νοσοκομείο Βόλου: Ξέχασαν ψαλίδι 16 εκατοστών στην κοιλιά 70χρονης μετά από επέμβαση",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/psalidi-70xroni-xeirourgeio.jpg",
+      "text": "Νοσοκομείο Βόλου: Ξέχασαν ψαλίδι 16 εκατοστών στην κοιλιά 70χρονης μετά από επέμβαση",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-10T06:00:01.765Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ellada/nosokomeio-voloy-xechasan-psalidi-16-ekatoston-stin-koilia-70chronis-meta-apo-epemvasi",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292606602156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292606602156174",
+          "at": "2026-12-10T06:00:22.053Z"
+        }
+      }
     },
     {
       "id": "20261210052709-news-kyvernoepithesi-sti-geniki-grammateia-pliroforiakon-systimaton-exetazontai-oi-epiptoseis-den-apokleiontai-nees-epitheseis",
@@ -4578,29 +4585,6 @@
           "id": "202690759587075_122291359382156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291359382156174",
           "at": "2026-11-30T09:11:46.726Z"
-        }
-      }
-    },
-    {
-      "id": "20261130091050-news-saab-paraggelia-450-ekat-eyro-apo-tin-oykrania-gia-systimata-rantar",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/saab-paraggelia-450-ekat-eyro-apo-tin-oykrania-gia-systimata-rantar",
-      "title": "Saab: Παραγγελία 450 εκατ. ευρώ από την Ουκρανία για συστήματα ραντάρ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/nnt.jpg",
-      "text": "Saab: Παραγγελία 450 εκατ. ευρώ από την Ουκρανία για συστήματα ραντάρ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-30T09:10:50.975Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/saab-paraggelia-450-ekat-eyro-apo-tin-oykrania-gia-systimata-rantar",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291359406156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291359406156174",
-          "at": "2026-11-30T09:11:49.482Z"
         }
       }
     }
