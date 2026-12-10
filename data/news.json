@@ -1,5 +1,21 @@
 [
   {
+    "id": "megali-epitychia-i-idrytiki-syneleysi-toy-agrotikoy-kinimatos-n-irakleioy-proteraiotita-oi-epidotiseis-kai-oi-apozimioseis",
+    "title": "Μεγάλη επιτυχία η ιδρυτική συνέλευση του Αγροτικού Κινήματος Ν. Ηρακλείου – Προτεραιότητα οι επιδοτήσεις και οι αποζημιώσεις",
+    "url": "https://www.newshub.gr/el/kriti/megali-epitychia-i-idrytiki-syneleysi-toy-agrotikoy-kinimatos-n-irakleioy-proteraiotita-oi-epidotiseis-kai-oi-apozimioseis",
+    "date": "2026-12-10T13:30:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/stratos-stratakes-ampelourgoi.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/10-12/stratos-stratakes-ampelourgoi.jpg",
+    "summary": "«Μπήκε το νερό στ΄αυλάκι και άρχισε να κυλάει», ήταν η φράση προς το newshub.gr του προέδρου της Οργάνωσης Αμπελουργών Επιτραπέζιου Σταφυλιού Α...",
+    "author": {
+      "name": "Χριστόφορος Παπαδάκης",
+      "url": "https://www.newshub.gr/el/christoforos-papadakis",
+      "photo": "https://static.newshub.gr/files/2020/arthrografoi/437541844_1861797820927193_3188064257127102048_n.jpg"
+    },
+    "featured": true
+  },
+  {
     "id": "xekinisan-oi-voltes-me-to-christoygenniatiko-karoyzel-sto-parko-georgiadi",
     "title": "Ξεκίνησαν οι βόλτες με το χριστουγεννιάτικο Καρουζέλ στο πάρκο Γεωργιάδη",
     "url": "https://www.newshub.gr/el/exodos/xekinisan-oi-voltes-me-to-christoygenniatiko-karoyzel-sto-parko-georgiadi",
@@ -129,7 +145,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/10-12/scholiko-geuma.jpg",
     "summary": "Από τις 11 Νοεμβρίου, οπότε και το newshub.gr αποκάλυψε το θέμα με τα «Σχολικά Γεύματα» και τον αποκλεισμό των μαθητών του Δημοτικού σχολείου Αρκ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "aade-synergasia-me-tis-amerikanikes-arches-gia-tin-katapolemisi-toy-lathremporioy-kai-toy-oikonomikoy-egklimatos",
@@ -7220,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/christougenniatiko_dendro_neas_alikarnassou_4.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/5-12/christougenniatiko_dendro_neas_alikarnassou_4.jpg",
     "summary": "Σε μια ζεστή και γιορτινή ατμόσφαιρα πραγματοποιήθηκε το απόγευμα της Παρασκευής 4/12,  η φωταγώγηση του Χριστουγεννιάτικου Δέντρου στην πλατεία Αγίου Ν...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "thessaloniki-astynomiki-epicheirisi-apo-to-elliniko-fbi-tesseris-syllipseis-kai-kataschesi-narkotikon-vinteo",
-    "title": "Θεσσαλονίκη: Αστυνομική επιχείρηση από το ελληνικό Fbi – Τέσσερις συλλήψεις και κατάσχεση ναρκωτικών (βίντεο)",
-    "url": "https://www.newshub.gr/el/ellada/thessaloniki-astynomiki-epicheirisi-apo-to-elliniko-fbi-tesseris-syllipseis-kai-kataschesi-narkotikon-vinteo",
-    "date": "2026-12-05T09:12:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/peripoliko3.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/5-12/peripoliko3.jpg",
-    "summary": "Τέσσερα άτομα συνελήφθησαν για υποθέσεις κατοχής και διακίνησης ναρκωτικών, ύστερα από αστυνομική επιχείρηση της Υποδιεύθυνσης Αντιμετώπισης Οργανωμένου Εγκλ...",
     "author": null,
     "featured": false
   },
