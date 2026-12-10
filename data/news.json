@@ -1,5 +1,17 @@
 [
   {
+    "id": "mitsotakis-stoichima-i-sygkratisi-ton-timon-enopsei-christoygennon-oi-paremvaseis-gia-ti-viomichania",
+    "title": "Μητσοτάκης: Στοίχημα η συγκράτηση των τιμών ενόψει Χριστουγέννων – Οι παρεμβάσεις για τη βιομηχανία",
+    "url": "https://www.newshub.gr/el/ellada/mitsotakis-stoichima-i-sygkratisi-ton-timon-enopsei-christoygennon-oi-paremvaseis-gia-ti-viomichania",
+    "date": "2026-12-10T13:00:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/metsotakes-ypourgiko2.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/10-12/metsotakes-ypourgiko2.jpg",
+    "summary": "Στη βιομηχανική πολιτική, την ανάπτυξη της μικροηλεκτρονικής και την ενίσχυση της ανταγωνιστικότητας της ελληνικής παραγωγής επικεντρώθηκε η συνεδρίαση της...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "i-perifereia-kritis-sto-6o-foroym-akeraiotitas-tis-ethnikis-archis-diafaneias",
     "title": "Η Περιφέρεια Κρήτης στο 6ο Φόρουμ Ακεραιότητας της Εθνικής Αρχής Διαφάνειας",
     "url": "https://www.newshub.gr/el/kriti/i-perifereia-kritis-sto-6o-foroym-akeraiotitas-tis-ethnikis-archis-diafaneias",
@@ -81,7 +93,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/10-12/scholiko-geuma.jpg",
     "summary": "Από τις 11 Νοεμβρίου, οπότε και το newshub.gr αποκάλυψε το θέμα με τα «Σχολικά Γεύματα» και τον αποκλεισμό των μαθητών του Δημοτικού σχολείου Αρκ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "aade-synergasia-me-tis-amerikanikes-arches-gia-tin-katapolemisi-toy-lathremporioy-kai-toy-oikonomikoy-egklimatos",
@@ -7220,18 +7232,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/screenshot-2026-12-05-100828.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/5-12/screenshot-2026-12-05-100828.jpg",
     "summary": "Με διάφορους τρόπους επιχειρούσε να αποκρύψει τη δράση του το κύκλωμα απάτης με πωλήσεις αυτοκινήτων.\r\n\r\nΟ 36χρονος, φερόμενος ως «εγκέφαλος», φέ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "giortes-me-ekdiloseis-sto-politistiko-synedriako-kentro-irakleioy",
-    "title": "Γιορτές με εκδηλώσεις στο Πολιτιστικό Συνεδριακό Κέντρο Ηρακλείου",
-    "url": "https://www.newshub.gr/el/istoria-politismos/giortes-me-ekdiloseis-sto-politistiko-synedriako-kentro-irakleioy",
-    "date": "2026-12-05T08:38:00.000Z",
-    "category": "Ιστορία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/politistiko-christougenna.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/5-12/politistiko-christougenna.jpg",
-    "summary": "Από τις 5 Δεκεμβρίου έως τις 4 Ιανουαρίου 2027 το Πολιτιστικό Συνεδριακό κέντρο Ηρακλείου φιλοξενεί εκδηλώσεις για τις μέρες των γιορτών.\r\n\r\nΗ Κάρμεν Ρουγγ...",
     "author": null,
     "featured": false
   },
