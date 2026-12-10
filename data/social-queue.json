@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261210143125-news-chania-deka-syllipseis-gia-kykloma-paranomis-diakinisis-oplismoy-megali-astynomiki-epicheirisi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/chania-deka-syllipseis-gia-kykloma-paranomis-diakinisis-oplismoy-megali-astynomiki-epicheirisi",
+      "title": "Χανιά: Δέκα συλλήψεις για κύκλωμα παράνομης διακίνησης οπλισμού – Μεγάλη αστυνομική επιχείρηση",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/astynomia-3.jpg",
+      "text": "Χανιά: Δέκα συλλήψεις για κύκλωμα παράνομης διακίνησης οπλισμού – Μεγάλη αστυνομική επιχείρηση",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-10T14:31:25.763Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/chania-deka-syllipseis-gia-kykloma-paranomis-diakinisis-oplismoy-megali-astynomiki-epicheirisi"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
