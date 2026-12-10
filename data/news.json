@@ -9,7 +9,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/10-12/christougenna-agora.jpg",
     "summary": "Αντίστροφη μέτρηση για το  εορταστικό ωράριο λειτουργίας των εμπορικών καταστημάτων του Ηρακλείου για την περίοδο των Χριστουγέννων και της Πρωτοχρονιάς...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "tragodia-sti-zakyntho-skotose-tin-proin-syzygo-toy-kai-aytoktonise-i-18i-gynaikoktonia-gia-fetos",
@@ -57,7 +57,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/10-12/broches.jpg",
     "summary": "Βροχές και τοπικά έντονα φαινόμενα στα νοτιότερα τμήματα της χώρας προβλέπονται για σήμερα ακόμη και σε περιοχές της Κρήτης και δη σε δυτικά τμήματα. Η θερμο...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "kyvernoepitheseis-geniki-grammateia-pliroforiakon-systimaton-anavathmizontai-oi-ypodomes-tis-poies-ypiresies-den-tha-leitoyrgoyn",
