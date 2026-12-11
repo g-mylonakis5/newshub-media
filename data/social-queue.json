@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261211210142-news-nea-selida-sto-israil-psifo-empistosynis-pire-i-kyvernisi-aizenkot",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/nea-selida-sto-israil-psifo-empistosynis-pire-i-kyvernisi-aizenkot",
+      "title": "Νέα σελίδα στο Ισραήλ: Ψήφο εμπιστοσύνης πήρε η κυβέρνηση Άιζενκοτ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/eisenkot_new_mk.jpg",
+      "text": "Νέα σελίδα στο Ισραήλ: Ψήφο εμπιστοσύνης πήρε η κυβέρνηση Άιζενκοτ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-11T21:01:42.943Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/nea-selida-sto-israil-psifo-empistosynis-pire-i-kyvernisi-aizenkot"
+    },
+    {
       "id": "20261211210048-news-metanastes-vrethikan-oi-diakinites-ton-proigoymenon-karavanion-8",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/kriti/metanastes-vrethikan-oi-diakinites-ton-proigoymenon-karavanion-8",
