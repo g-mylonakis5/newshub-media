@@ -1,5 +1,17 @@
 [
   {
+    "id": "kievo-ekrixi-pagideymenoy-aytokinitoy-tesseris-nekroi",
+    "title": "Κίεβο: Έκρηξη παγιδευμένου αυτοκινήτου-Τέσσερις νεκροί",
+    "url": "https://www.newshub.gr/el/kosmos/kievo-ekrixi-pagideymenoy-aytokinitoy-tesseris-nekroi",
+    "date": "2026-12-11T10:24:00.000Z",
+    "category": "Κόσμος",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/ukraine_kiev.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/ukraine_kiev.jpg",
+    "summary": "Τέσσερα άτομα έχασαν τη ζωή τους από έκρηξη παγιδευμένου αυτοκινήτου στο Κίεβο, σήμερα, Παρασκευή, όπως ανακοίνωσε η ουκρανική αστυνομία.\r\n\r\nΓια φονική έκρηξ...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "israil-ekklisi-netaniachoy-pros-toys-ypostiriktes-toy-na-diadilosoyn-kata-tis-neas-kyvernisis",
     "title": "Ισραήλ: Έκκληση Νετανιάχου προς τους υποστηρικτές του να διαδηλώσουν κατά της νέας κυβέρνησης",
     "url": "https://www.newshub.gr/el/kosmos/israil-ekklisi-netaniachoy-pros-toys-ypostiriktes-toy-na-diadilosoyn-kata-tis-neas-kyvernisis",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/30320398.jpg",
     "summary": "Ο πρώην πρωθυπουργός του Ισραήλ Μπενιαμίν Νετανιάχου κάλεσε σήμερα τους υποστηρικτές του να πάρουν μέρος σε κινητοποίηση αύριο Σάββατο το βράδυ στο Τελ Αβίβ ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "voitheia-kalikantzaroi-christoygenniatiki-drasi-sto-kentro-psychikis-ygeias-chanion",
@@ -117,7 +129,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/ntilian4.jpg",
     "summary": "Μόνος πελάτης της Intellexa υπήρξε η ΕΥΠ, η οποία αγόρασε το λογισμικό predator από την εταιρεία Intellexa και το χρησιμοποίησε από τα μέσα του 2020 έως και ...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "stin-plateia-eleytherias-to-christoygenniatiko-pazari-tis-iliachtidas",
@@ -7216,18 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/lotzia.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/6-12/lotzia.jpg",
     "summary": "Η τιμητική διάκριση στον Δήμο Ηρακλείου από τον Ελληνικό Ερυθρό Σταυρό και η συγκινητική αναφορά του Δημάρχου στον εξάδελφό του, στέλεχος του Ερυθρού Σταυρού...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "dimosio-ayxiseis-misthon-epidoma-christoygennon-kai-20-870-nees-proslipseis-to-2027",
-    "title": "Δημόσιο: Αυξήσεις μισθών, επίδομα Χριστουγέννων και 20.870 νέες προσλήψεις το 2027",
-    "url": "https://www.newshub.gr/el/oikonomia/dimosio-ayxiseis-misthon-epidoma-christoygennon-kai-20-870-nees-proslipseis-to-2027",
-    "date": "2026-12-06T11:38:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/epicheireseis3_-_shutterstock-768x480.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/6-12/epicheireseis3_-_shutterstock-768x480.jpg",
-    "summary": "Μόνιμες αυξήσεις στους βασικούς μισθούς των υπαλλήλων από τον Απρίλιο, επαναφορά επιδόματος Χριστουγέννων στο Δημόσιο τον Δεκέμβριο και περισσότερες από 20.8...",
     "author": null,
     "featured": false
   },
