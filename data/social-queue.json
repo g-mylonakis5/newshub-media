@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261211210201-news-nea-epikoinonia-gerapetriti-ampntelati-symfonia-gia-stirixi-ton-prospatheion-apoklimakosis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/nea-epikoinonia-gerapetriti-ampntelati-symfonia-gia-stirixi-ton-prospatheion-apoklimakosis",
+      "title": "Νέα επικοινωνία Γεραπετρίτη – Αμπντελάτι: Συμφωνία για στήριξη των προσπαθειών αποκλιμάκωσης",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/gerapetritis-abdelatty-mak.jpg",
+      "text": "Νέα επικοινωνία Γεραπετρίτη – Αμπντελάτι: Συμφωνία για στήριξη των προσπαθειών αποκλιμάκωσης",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-11T21:02:01.410Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/nea-epikoinonia-gerapetriti-ampntelati-symfonia-gia-stirixi-ton-prospatheion-apoklimakosis"
+    },
+    {
       "id": "20261211210142-news-nea-selida-sto-israil-psifo-empistosynis-pire-i-kyvernisi-aizenkot",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/nea-selida-sto-israil-psifo-empistosynis-pire-i-kyvernisi-aizenkot",
