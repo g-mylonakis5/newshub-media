@@ -1,5 +1,17 @@
 [
   {
+    "id": "metanasteytiko-sta-oria-toys-oi-limenikoi-tis-kritis-zitoyn-aposafinisi-armodiotiton-kai-enischysi-ton-domon",
+    "title": "Μεταναστευτικό: Στα όριά τους οι Λιμενικοί της Κρήτης-Ζητούν αποσαφήνιση αρμοδιοτήτων και ενίσχυση των δομών",
+    "url": "https://www.newshub.gr/el/kriti/metanasteytiko-sta-oria-toys-oi-limenikoi-tis-kritis-zitoyn-aposafinisi-armodiotiton-kai-enischysi-ton-domon",
+    "date": "2026-12-11T13:12:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/gbefgvd.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/gbefgvd.jpg",
+    "summary": "Στην ιδιαίτερα αυξημένη μεταναστευτική πίεση που αντιμετωπίζει η Κρήτη και στις υπεράνθρωπες προσπάθειες που καταβάλλουν τα στελέχη του Λιμενικού Σώματος για...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "archaiologiko-moyseio-irakleioy-dialexi-me-thema-candia-insula-creta-h-kriti-stin-eyropaiki-chartografia-anaparastaseis-kai-taytotites",
     "title": "Αρχαιολογικό Μουσείο Ηρακλείου: Διάλεξη με θέμα «candia Insula Creta. H Κρήτη στην ευρωπαϊκή χαρτογραφία: αναπαράστασεις και ταυτότητες»",
     "url": "https://www.newshub.gr/el/kriti/archaiologiko-moyseio-irakleioy-dialexi-me-thema-candia-insula-creta-h-kriti-stin-eyropaiki-chartografia-anaparastaseis-kai-taytotites",
@@ -81,7 +93,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/100158e09a5f4482bb0483c73f53d712.jpg",
     "summary": "Καταιγιστικές είναι οι εξελίξεις μετά τις «βόμβες» που εκστόμισε σήμερα Παρασκευή (11.12.2026) ο Ταλ Ντίλιαν στο εφετείο για αγορά και λειτουργία...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "larisa-gynaika-machairose-45chrono-poy-prospathise-na-stamatisei-kavga-exo-apo-katastima",
@@ -7216,18 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/peripoliko-astynomia-eurokinissi.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/6-12/peripoliko-astynomia-eurokinissi.jpg",
     "summary": "Τους αστυνομικούς παρίσταναν οι δράστες τηλεφωνικής απάτης στην Καβάλα, προκειμένου να τρομοκρατήσουν μια γυναίκα και να την πείσουν να τους παραδώσει χρήματ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "taxisnet-pos-mporeite-na-allaxete-toys-kodikoys-sas-oi-odigies-pros-toys-polites-meta-tin-kyvernoepithesi",
-    "title": "Taxisnet: Πώς μπορείτε να αλλάξετε τους κωδικούς σας -Οι οδηγίες προς τους πολίτες μετά την κυβερνοεπίθεση",
-    "url": "https://www.newshub.gr/el/oikonomia/taxisnet-pos-mporeite-na-allaxete-toys-kodikoys-sas-oi-odigies-pros-toys-polites-meta-tin-kyvernoepithesi",
-    "date": "2026-12-06T16:27:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/eidopoiisi-asfaleias-sto-taxisnet1.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/6-12/eidopoiisi-asfaleias-sto-taxisnet1.jpg",
-    "summary": "Στην αλλαγή των κωδικών πρόσβασης στο Taxisnet καλεί τους πολίτες ο γενικός γραμματέας Πληροφοριακών Συστημάτων, Δημοσθένης Αναγνωστόπουλος, επιβεβαιώνοντας ...",
     "author": null,
     "featured": false
   },
