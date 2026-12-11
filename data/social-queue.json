@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261211220021-news-taxisnet-kai-gov-gr-ektos-leitoyrgias-to-savvato-ta-metra-meta-tin-kyvernoepithesi-sti-ggps",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/taxisnet-kai-gov-gr-ektos-leitoyrgias-to-savvato-ta-metra-meta-tin-kyvernoepithesi-sti-ggps",
-      "title": "Taxisnet και Gov.gr εκτός λειτουργίας το Σάββατο: Τα μέτρα μετά την κυβερνοεπίθεση στη ΓΓΠΣ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/tax.jpg",
-      "text": "Taxisnet και Gov.gr εκτός λειτουργίας το Σάββατο: Τα μέτρα μετά την κυβερνοεπίθεση στη ΓΓΠΣ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-11T22:00:21.324Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/taxisnet-kai-gov-gr-ektos-leitoyrgias-to-savvato-ta-metra-meta-tin-kyvernoepithesi-sti-ggps"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261211220021-news-taxisnet-kai-gov-gr-ektos-leitoyrgias-to-savvato-ta-metra-meta-tin-kyvernoepithesi-sti-ggps",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/taxisnet-kai-gov-gr-ektos-leitoyrgias-to-savvato-ta-metra-meta-tin-kyvernoepithesi-sti-ggps",
+      "title": "Taxisnet και Gov.gr εκτός λειτουργίας το Σάββατο: Τα μέτρα μετά την κυβερνοεπίθεση στη ΓΓΠΣ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/tax.jpg",
+      "text": "Taxisnet και Gov.gr εκτός λειτουργίας το Σάββατο: Τα μέτρα μετά την κυβερνοεπίθεση στη ΓΓΠΣ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-11T22:00:21.324Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/taxisnet-kai-gov-gr-ektos-leitoyrgias-to-savvato-ta-metra-meta-tin-kyvernoepithesi-sti-ggps",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292843194156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292843194156174",
+          "at": "2026-12-11T22:00:46.230Z"
+        }
+      }
     },
     {
       "id": "20261211214445-video-bTWSF5J0z9w",
@@ -4577,29 +4584,6 @@
           "id": "202690759587075_122291536010156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291536010156174",
           "at": "2026-12-01T19:02:55.443Z"
-        }
-      }
-    },
-    {
-      "id": "20261201175044-news-to-kryo-irthe-gia-na-meinei-chamiles-thermokrasies-kai-chionia-os-tis-9-dekemvrioy-entona-fainomena-stin-kriti-tin-pempti",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/to-kryo-irthe-gia-na-meinei-chamiles-thermokrasies-kai-chionia-os-tis-9-dekemvrioy-entona-fainomena-stin-kriti-tin-pempti",
-      "title": "Το κρύο ήρθε για να μείνει-Χαμηλές θερμοκρασίες και χιόνια ως τις 9 Δεκεμβρίου-Έντονα φαινόμενα στην Κρήτη την Πέμπτη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/kryo.jpg",
-      "text": "Το κρύο ήρθε για να μείνει-Χαμηλές θερμοκρασίες και χιόνια ως τις 9 Δεκεμβρίου-Έντονα φαινόμενα στην Κρήτη την Πέμπτη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-01T17:50:44.882Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/to-kryo-irthe-gia-na-meinei-chamiles-thermokrasies-kai-chionia-os-tis-9-dekemvrioy-entona-fainomena-stin-kriti-tin-pempti",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291528864156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291528864156174",
-          "at": "2026-12-01T17:51:03.763Z"
         }
       }
     }
