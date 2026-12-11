@@ -1,5 +1,21 @@
 [
   {
+    "id": "o-giorgos-voyrexakis-sto-newshub-gr-ti-dilonei-gia-ta-exypna-ydrometra-kai-tin-ereyna-poy-einai-se-exelixi",
+    "title": "Ο Γιώργος Βουρεξάκης στο Newshub.gr: Τι δηλώνει για τα «έξυπνα» υδρόμετρα και την έρευνα που είναι σε εξέλιξη",
+    "url": "https://www.newshub.gr/el/kriti/o-giorgos-voyrexakis-sto-newshub-gr-ti-dilonei-gia-ta-exypna-ydrometra-kai-tin-ereyna-poy-einai-se-exelixi",
+    "date": "2026-12-11T05:00:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/bourexakes-nkri.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/bourexakes-nkri.jpg",
+    "summary": "Σε εξέλιξη βρίσκεται η έρευνα για την υπόθεση της ένταξης έργων εκσυγχρονισμού των δικτύων ύδρευσης, ψηφιακών υδρομέτρων και συστημάτων τηλεμετρίας, σε Δήμου...",
+    "author": {
+      "name": "Ανδρέας Κριτσωτάκης",
+      "url": "https://www.newshub.gr/el/andreas-kritsotakis",
+      "photo": "https://static.newshub.gr/files/2020/arthrografoi/kritsotakis.jpg"
+    },
+    "featured": true
+  },
+  {
     "id": "mpenfika-ofi-6-1-efialtiko-vrady-gia-toys-kritikoys-sti-lisavona",
     "title": "Μπενφίκα - ΟΦΗ 6-1: Εφιαλτικό βράδυ για τους Κρητικούς στη Λισαβόνα",
     "url": "https://www.newshub.gr/el/athlitika/mpenfika-ofi-6-1-efialtiko-vrady-gia-toys-kritikoys-sti-lisavona",
@@ -165,7 +181,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/10-12/dikasterio-apo-plai.jpg",
     "summary": "Ελεύθερος με περιοριστικούς όρους αφέθηκε ο 70χρονος άνδρας ο οποίος συνελήφθη την περασμένη Τρίτη 8/12 σε περιοχή του δήμου Γόρτυνας, στη Μεσσαρά, καθώς φέρ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "epidotisi-kaysimon-eos-3-7-ekat-eyro-gia-psarades-kai-ydatokalliergeies-pote-xekinoyn-oi-aitiseis",
@@ -7224,18 +7240,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/paok.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/5-12/paok.jpg",
     "summary": "Εύκολο απόγευμα είχε στο PAOK Sports Arena, στην επανέναρξη της Greek Basketball League (μετά τη διακοπή για τις εθνικές ομάδες), με την 9η αγωνιστική, υποδε...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "energeia-oi-exi-technologies-poy-tha-krinoyn-to-mellon-toy-ilektrismoy",
-    "title": "Ενέργεια: Οι έξι τεχνολογίες που θα κρίνουν το μέλλον του ηλεκτρισμού",
-    "url": "https://www.newshub.gr/el/oikonomia/energeia-oi-exi-technologies-poy-tha-krinoyn-to-mellon-toy-ilektrismoy",
-    "date": "2026-12-05T18:33:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/deeeeee.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/5-12/deeeeee.jpg",
-    "summary": "Η επόμενη μεγάλη επενδυτική ευκαιρία στον ενεργειακό κλάδο δεν βρίσκεται απαραίτητα στην κατασκευή περισσότερων φωτοβολταϊκών και αιολικών πάρκων, αλλά στις ...",
     "author": null,
     "featured": false
   },
