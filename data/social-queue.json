@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261211182310-news-kampanaki-ellina-epistimona-gia-tin-kriti-se-periptosi-megaloy-tsoynami-den-eimaste-thorakismenoi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/kampanaki-ellina-epistimona-gia-tin-kriti-se-periptosi-megaloy-tsoynami-den-eimaste-thorakismenoi",
-      "title": "«Καμπανάκι» Έλληνα επιστήμονα για την Κρήτη, «σε περίπτωση μεγάλου τσουνάμι δεν είμαστε θωρακισμένοι»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/chania-xania-1280x853.jpg",
-      "text": "«Καμπανάκι» Έλληνα επιστήμονα για την Κρήτη, «σε περίπτωση μεγάλου τσουνάμι δεν είμαστε θωρακισμένοι»",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-11T18:23:10.490Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/kampanaki-ellina-epistimona-gia-tin-kriti-se-periptosi-megaloy-tsoynami-den-eimaste-thorakismenoi"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261211182310-news-kampanaki-ellina-epistimona-gia-tin-kriti-se-periptosi-megaloy-tsoynami-den-eimaste-thorakismenoi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/kampanaki-ellina-epistimona-gia-tin-kriti-se-periptosi-megaloy-tsoynami-den-eimaste-thorakismenoi",
+      "title": "«Καμπανάκι» Έλληνα επιστήμονα για την Κρήτη, «σε περίπτωση μεγάλου τσουνάμι δεν είμαστε θωρακισμένοι»",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/chania-xania-1280x853.jpg",
+      "text": "«Καμπανάκι» Έλληνα επιστήμονα για την Κρήτη, «σε περίπτωση μεγάλου τσουνάμι δεν είμαστε θωρακισμένοι»",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-11T18:23:10.490Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/kampanaki-ellina-epistimona-gia-tin-kriti-se-periptosi-megaloy-tsoynami-den-eimaste-thorakismenoi",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292825980156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292825980156174",
+          "at": "2026-12-11T18:23:25.956Z"
+        }
+      }
     },
     {
       "id": "20261211181724-news-emanoyel-makron-eythyni-mas-na-prostateysoyme-tin-oykrania-stochos-toy-poytin-i-klimakosi",
@@ -4578,29 +4585,6 @@
           "id": "202690759587075_122291514698156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291514698156174",
           "at": "2026-12-01T15:02:11.679Z"
-        }
-      }
-    },
-    {
-      "id": "20261201150045-news-adilota-tetragonika-stoys-dimoys-nea-rythmisi-gia-diorthoseis-choris-prostima",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/adilota-tetragonika-stoys-dimoys-nea-rythmisi-gia-diorthoseis-choris-prostima",
-      "title": "Αδήλωτα τετραγωνικά στους δήμους: Νέα ρύθμιση για διορθώσεις χωρίς πρόστιμα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/ktiria.jpg",
-      "text": "Αδήλωτα τετραγωνικά στους δήμους: Νέα ρύθμιση για διορθώσεις χωρίς πρόστιμα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-01T15:00:45.133Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/adilota-tetragonika-stoys-dimoys-nea-rythmisi-gia-diorthoseis-choris-prostima",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291514476156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291514476156174",
-          "at": "2026-12-01T15:01:03.006Z"
         }
       }
     }
