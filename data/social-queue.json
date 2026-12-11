@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261211075636-news-kyvernoepithesi-sto-aerodromio-tis-sigkapoyris-ypeklapisan-prosopika-dedomena-1-7-ekat-epivaton",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/kyvernoepithesi-sto-aerodromio-tis-sigkapoyris-ypeklapisan-prosopika-dedomena-1-7-ekat-epivaton",
+      "title": "Κυβερνοεπίθεση στο αεροδρόμιο της Σιγκαπούρης – Υπεκλάπησαν προσωπικά δεδομένα 1,7 εκατ. επιβατών",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/sinkap.jpg",
+      "text": "Κυβερνοεπίθεση στο αεροδρόμιο της Σιγκαπούρης – Υπεκλάπησαν προσωπικά δεδομένα 1,7 εκατ. επιβατών",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-11T07:56:36.495Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/kyvernoepithesi-sto-aerodromio-tis-sigkapoyris-ypeklapisan-prosopika-dedomena-1-7-ekat-epivaton"
+    },
+    {
       "id": "20261211075621-news-neo-eidiko-ochima-metaforas-amea-paredose-i-perifereia-kritis-sto-nomarchiako-somateio-amea-irakleioy",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/kriti/neo-eidiko-ochima-metaforas-amea-paredose-i-perifereia-kritis-sto-nomarchiako-somateio-amea-irakleioy",
