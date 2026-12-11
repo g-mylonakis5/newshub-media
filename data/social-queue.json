@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261211181724-news-emanoyel-makron-eythyni-mas-na-prostateysoyme-tin-oykrania-stochos-toy-poytin-i-klimakosi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/emanoyel-makron-eythyni-mas-na-prostateysoyme-tin-oykrania-stochos-toy-poytin-i-klimakosi",
+      "title": "Εμανουέλ Μακρόν: Ευθύνη μας να προστατεύσουμε την Ουκρανία, στόχος του Πούτιν η κλιμάκωση",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/zlensky-macron-xrm.jpg",
+      "text": "Εμανουέλ Μακρόν: Ευθύνη μας να προστατεύσουμε την Ουκρανία, στόχος του Πούτιν η κλιμάκωση",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-11T18:17:24.801Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/emanoyel-makron-eythyni-mas-na-prostateysoyme-tin-oykrania-stochos-toy-poytin-i-klimakosi"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
