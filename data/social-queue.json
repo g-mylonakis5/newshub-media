@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261211075857-news-aade-synergasia-me-tis-amerikanikes-arches-gia-tin-katapolemisi-toy-lathremporioy-kai-toy-oikonomikoy-egklimatos",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/aade-synergasia-me-tis-amerikanikes-arches-gia-tin-katapolemisi-toy-lathremporioy-kai-toy-oikonomikoy-egklimatos",
+      "title": "ΑΑΔΕ: Συνεργασία με τις αμερικανικές Αρχές για την καταπολέμηση του λαθρεμπορίου και του οικονομικού εγκλήματος",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/photo1_8.jpg",
+      "text": "ΑΑΔΕ: Συνεργασία με τις αμερικανικές Αρχές για την καταπολέμηση του λαθρεμπορίου και του οικονομικού εγκλήματος",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-11T07:58:57.411Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/aade-synergasia-me-tis-amerikanikes-arches-gia-tin-katapolemisi-toy-lathremporioy-kai-toy-oikonomikoy-egklimatos"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
