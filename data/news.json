@@ -1,5 +1,17 @@
 [
   {
+    "id": "mparaz-exagoron-ston-xenodocheiako-klado-ta-deals-poy-ekleisan-i-eikona-stin-kriti",
+    "title": "Μπαράζ εξαγορών στον ξενοδοχειακό κλάδο-Τα Deals που έκλεισαν-Η εικόνα στην Κρήτη",
+    "url": "https://www.newshub.gr/el/oikonomia/mparaz-exagoron-ston-xenodocheiako-klado-ta-deals-poy-ekleisan-i-eikona-stin-kriti",
+    "date": "2026-12-11T07:10:00.000Z",
+    "category": "Οικονομία",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/out-of-the-blue-capsis.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/out-of-the-blue-capsis.jpg",
+    "summary": "Από τη Ρόδο μέχρι τα μεγάλα ξενοδοχειακά χαρτοφυλάκια σε Κρήτη, Κω και Χαλκιδική, η ξενοδοχειακή αγορά καταγράφει συναλλαγές άνω των 710 εκατ. ευρώ στο εννεά...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "ypoklopes-xekina-i-deyterovathmia-diki-ntilian-mpitzioy-lavranoy-chamoy-sto-ste-i-aitisi-akyrosis-koykaki",
     "title": "Υποκλοπές: Ξεκινά η δευτεροβάθμια δίκη Ντίλιαν, Μπίτζιου, Λαβράνου, Χάμου-Στο ΣτΕ η αίτηση ακύρωσης Κουκάκη",
     "url": "https://www.newshub.gr/el/ellada/ypoklopes-xekina-i-deyterovathmia-diki-ntilian-mpitzioy-lavranoy-chamoy-sto-ste-i-aitisi-akyrosis-koykaki",
@@ -229,7 +241,7 @@
       "url": "https://www.newshub.gr/el/andreas-kritsotakis",
       "photo": "https://static.newshub.gr/files/2020/arthrografoi/kritsotakis.jpg"
     },
-    "featured": true
+    "featured": false
   },
   {
     "id": "mpenfika-ofi-6-1-efialtiko-vrady-gia-toys-kritikoys-sti-lisavona",
@@ -7220,18 +7232,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/pavlos_sidiropoulos.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/6-12/pavlos_sidiropoulos.jpg",
     "summary": "Ο Παύλος Σιδηρόπουλος γεννήθηκε στις 27 Ιουλίου του 1948 στην Αθήνα. Ήταν δισέγγονος του Αλέξη Ζορμπά και ανιψιός της γνωστής ποιήτριας Έλλης Αλεξίου. Σ'...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "bitcoin-agonas-dromoy-apenanti-stin-apeili-ton-kvantikon-ypologiston",
-    "title": "Bitcoin: Αγώνας δρόμου απέναντι στην απειλή των κβαντικών υπολογιστών",
-    "url": "https://www.newshub.gr/el/oikonomia/bitcoin-agonas-dromoy-apenanti-stin-apeili-ton-kvantikon-ypologiston",
-    "date": "2026-12-06T05:27:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/brbtr.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/6-12/brbtr.jpg",
-    "summary": "Σε έναν αγώνα δρόμου με τον χρόνο βρίσκεται το Bitcoin, καθώς η πρόοδος της κβαντικής υπολογιστικής απειλεί να θέσει υπό αμφισβήτηση τους ίδιους τους μηχανισ...",
     "author": null,
     "featured": false
   },
