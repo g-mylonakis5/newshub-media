@@ -1,5 +1,17 @@
 [
   {
+    "id": "vivlioparoysiasi-sti-dimotiki-vivliothiki-chanion-tin-tetarti-16-dekemvrioy",
+    "title": "Βιβλιοπαρουσίαση στη Δημοτική Βιβλιοθήκη Χανίων την Τετάρτη 16 Δεκεμβρίου",
+    "url": "https://www.newshub.gr/el/exodos/vivlioparoysiasi-sti-dimotiki-vivliothiki-chanion-tin-tetarti-16-dekemvrioy",
+    "date": "2026-12-11T18:17:00.000Z",
+    "category": "Έξοδος",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/12_16_mhtrikh_klhronomia_a.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/12_16_mhtrikh_klhronomia_a.jpg",
+    "summary": "Ο Δήμος Χανίων, η Δημοτική Βιβλιοθήκη Χανίων και οι Εκδόσεις «Εν Αθήναις» διοργανώνουν την παρουσίαση του βιβλίου «Μητρική Κληρονομιά&raquo...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "voyli-premiera-me-epeisodiako-tropo-tis-triimeris-syzitisis-toy-proypologismoy",
     "title": "Βουλή: Πρεμιέρα με επεισοδιακό τρόπο της τριήμερης συζήτησης του προϋπολογισμού",
     "url": "https://www.newshub.gr/el/ellada/voyli-premiera-me-epeisodiako-tropo-tis-triimeris-syzitisis-toy-proypologismoy",
@@ -81,7 +93,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/phtgrrrr.jpg",
     "summary": "Εκτεθειμένοι στο κρύο και τη βροχή σε υπαίθριο χώρο στο λιμάνι του Ηρακλείου, βρίσκονται οι 105 παράτυποι μετανάστες που έφθασαν σήμερα στα νότια παράλια του...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "ste-anatropi-sti-forologia-akiniton-sta-5-apo-ta-10-chronia-i-paragrafi",
@@ -7212,18 +7224,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/nosokomeio_xanion-.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/7-12/nosokomeio_xanion-.jpg",
     "summary": "Τέλος στη ζωή του έδωσε ένας 74χρονος σε περιοχή του Δήμου Καντάνου-Σελίνου στα Χανιά το απόγευμα της Κυριακής.\r\n\r\nΟ 74χρονος αυτοπυροβολήθηκε και εντοπ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "aktor-i-poreia-toy-voak-kai-ta-zitimata-poy-anakyptoyn-sta-skaria-protasi-megaloy-ergoy-stin-kriti-poy-den-apokalyptei",
-    "title": "Aktor: Η πορεία του ΒΟΑΚ και τα ζητήματα που ανακύπτουν-Στα σκαριά πρόταση μεγάλου έργου στην Κρήτη που δεν αποκαλύπτει",
-    "url": "https://www.newshub.gr/el/oikonomia/aktor-i-poreia-toy-voak-kai-ta-zitimata-poy-anakyptoyn-sta-skaria-protasi-megaloy-ergoy-stin-kriti-poy-den-apokalyptei",
-    "date": "2026-12-07T07:20:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/boak-3-1024x720.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/7-12/boak-3-1024x720.jpg",
-    "summary": "Από τον ΒΟΑΚ έως τις φοιτητικές εστίες σε Ρέθυμνο και Ηράκλειο και από το φράγμα Μπραμιανών στην Ιεράπετρα έως την Σούδα Χανίων, η Κρήτη έχει μετατραπεί σε έ...",
     "author": null,
     "featured": false
   },
