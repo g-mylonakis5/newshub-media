@@ -1,5 +1,17 @@
 [
   {
+    "id": "irakleio-metanasteytiko-ektetheimenoi-sti-vrochi-se-exoteriko-choro-sto-limani-105-metanastes-den-chorane-sti-domi-ton-athanaton",
+    "title": "Ηράκλειο - Μεταναστευτικό: Εκτεθειμένοι στη βροχή, σε εξωτερικό χώρο στο λιμάνι 105 μετανάστες- Δεν χωράνε στη δομή των Αθανάτων",
+    "url": "https://www.newshub.gr/el/kriti/irakleio-metanasteytiko-ektetheimenoi-sti-vrochi-se-exoteriko-choro-sto-limani-105-metanastes-den-chorane-sti-domi-ton-athanaton",
+    "date": "2026-12-11T17:33:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/phtgrrrr.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/phtgrrrr.jpg",
+    "summary": "Εκτεθειμένοι στο κρύο και τη βροχή σε υπαίθριο χώρο στο λιμάνι του Ηρακλείου, βρίσκονται οι 105 παράτυποι μετανάστες που έφθασαν σήμερα στα νότια παράλια του...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "ste-anatropi-sti-forologia-akiniton-sta-5-apo-ta-10-chronia-i-paragrafi",
     "title": "ΣτΕ: Ανατροπή στη φορολογία ακινήτων - Στα 5 από τα 10 χρόνια η παραγραφή",
     "url": "https://www.newshub.gr/el/oikonomia/ste-anatropi-sti-forologia-akiniton-sta-5-apo-ta-10-chronia-i-paragrafi",
@@ -45,7 +57,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/biannos222.jpg",
     "summary": "Το δημογραφικό πρόβλημα και ο ρόλος των δήμων στην αντιμετώπισή του, τεθηκε στο επίκεντρο της Τοπικής Αυτοδιοίκησης από το Ελληνικό Δίκτυο Ανθεκτικών Πόλεων ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "erchontai-ta-giortina-pazaria-toy-syllogoy-to-mellon-se-moires-kai-tympaki",
@@ -7212,18 +7224,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/dddd.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/7-12/dddd.jpg",
     "summary": "Σε εξέλιξη βρίσκεται η κυβερνοεπίθεση στα πληροφοριακά συστήματα της Γενικής Γραμματείας Πληροφοριακών Συστημάτων, με τις αρμόδιες υπηρεσίες να προσπαθούν να...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "tsoychtero-kryo-simera-me-nefoseis-kai-anemoys-eos-7-mpofor-sto-aigaio-chiononero-kai-chioni-stin-kriti",
-    "title": "Τσουχτερό κρύο σήμερα με νεφώσεις και ανέμους έως 7 μποφόρ στο Αιγαίο-Χιονόνερο και χιόνι στην Κρήτη",
-    "url": "https://www.newshub.gr/el/ellada/tsoychtero-kryo-simera-me-nefoseis-kai-anemoys-eos-7-mpofor-sto-aigaio-chiononero-kai-chioni-stin-kriti",
-    "date": "2026-12-07T06:10:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/hiononero.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/7-12/hiononero.jpg",
-    "summary": "Ο καιρός σήμερα Δευτέρα (07.12.2026) θα είναι ψυχρός και μερικώς νεφελώδης, με αρκετές νεφώσεις κατά διαστήματα.\r\n\r\n Χαμηλές για την εποχή θερμοκρασίες ...",
     "author": null,
     "featured": false
   },
