@@ -9,7 +9,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/biannos222.jpg",
     "summary": "Το δημογραφικό πρόβλημα και ο ρόλος των δήμων στην αντιμετώπισή του, τεθηκε στο επίκεντρο της Τοπικής Αυτοδιοίκησης από το Ελληνικό Δίκτυο Ανθεκτικών Πόλεων ...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "erchontai-ta-giortina-pazaria-toy-syllogoy-to-mellon-se-moires-kai-tympaki",
@@ -105,7 +105,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/pyrosbestike-ekab.jpg",
     "summary": "Άγιο είχε ο οδηγός ενός επιβατηγού ΙΧ αυτοκινήτου τύπου τζιπ, το οποίο, κάτω από άγνωστες συνθήκες εξετράπη της πορείας του και βρέθηκε στο χείλος του γκρεμο...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "attiki-syntaxioychos-plastikos-cheiroyrgos-ekane-adilotes-aisthitikes-epemvaseis-se-idiotiki-kliniki",
