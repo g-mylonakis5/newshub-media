@@ -9,7 +9,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/karbelas.jpg",
     "summary": "Την πρώτη του συνέντευξη μετά τη ρήξη στις σχέσεις του με την Άννα Βίσση παραχώρησε ο Νίκος Καρβέλας. Ο μουσικοσυνθέτης μίλησε για όλα στη Δώρα Αναγνωστοπούλ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "vivlioparoysiasi-sti-dimotiki-vivliothiki-chanion-tin-tetarti-16-dekemvrioy",
@@ -22,6 +22,18 @@
     "summary": "Ο Δήμος Χανίων, η Δημοτική Βιβλιοθήκη Χανίων και οι Εκδόσεις «Εν Αθήναις» διοργανώνουν την παρουσίαση του βιβλίου «Μητρική Κληρονομιά&raquo...",
     "author": null,
     "featured": false
+  },
+  {
+    "id": "chania-nekros-antras-stis-fylakes-tis-agyias-meta-apo-symploki",
+    "title": "Χανιά: Νεκρός άντρας στις φυλακές της Αγυιάς μετά από συμπλοκή",
+    "url": "https://www.newshub.gr/el/kriti/chania-nekros-antras-stis-fylakes-tis-agyias-meta-apo-symploki",
+    "date": "2026-12-11T18:13:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/fylakh.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/fylakh.jpg",
+    "summary": "Αιματηρό επεισόδιο σημειώθηκε στις Φυλακές της Αγυιάς μεταξύ κρατουμένων, με αποτέλεσμα το θανάσιμο τραυματισμό ενός φυλακισμένου.\r\n\r\nΣύμφωνα με τις πρώτες π...",
+    "author": null,
+    "featured": true
   },
   {
     "id": "voyli-premiera-me-epeisodiako-tropo-tis-triimeris-syzitisis-toy-proypologismoy",
@@ -7212,18 +7224,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/aug.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/7-12/aug.jpg",
     "summary": "Τη συγκρότηση ενός νέου πολικού φορέα με την ονομασία «ΡΕΥΜΑ» ανακοίνωσε με ανάρτηση ο δημοσιογράφος Θανάσης Αυγερινός, λίγους μήνες μετά το &laq...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "pagkritio-stadio-nea-exodos-ochimaton-pros-tin-odo-spyroy-moystakli-stochos-i-aposymforisi-toy-kykloforiakoy-fortoy",
-    "title": "Παγκρήτιο Στάδιο: Νέα έξοδος οχημάτων προς την οδό Σπύρου Μουστακλή-Στόχος η αποσυμφόρηση του κυκλοφοριακού φόρτου",
-    "url": "https://www.newshub.gr/el/kriti/pagkritio-stadio-nea-exodos-ochimaton-pros-tin-odo-spyroy-moystakli-stochos-i-aposymforisi-toy-kykloforiakoy-fortoy",
-    "date": "2026-12-07T07:32:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/nea-photo.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/7-12/nea-photo.jpg",
-    "summary": "Λειτουργεί από σήμερα Δευτέρα 7/12 η νέα έξοδος οχημάτων από το Παγκρήτιο Στάδιο προς την οδό Σπύρου Μουστακλή. \r\n\r\nΗ αυτόματη μπάρα ελέγχου π...",
     "author": null,
     "featured": false
   },
