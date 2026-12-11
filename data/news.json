@@ -1,5 +1,41 @@
 [
   {
+    "id": "giorgos-atsalakis-elleima-pantoy-stin-ee-anaptyxiako-emporiko-me-kina-kainotomias-stin-ai-podcast",
+    "title": "Γιώργος Ατσαλάκης: Έλλειμα παντού στην ΕΕ! Αναπτυξιακό, εμπορικό με Κίνα, καινοτομίας στην ΑΙ! (podcast)",
+    "url": "https://www.newshub.gr/el/oikonomia/giorgos-atsalakis-elleima-pantoy-stin-ee-anaptyxiako-emporiko-me-kina-kainotomias-stin-ai-podcast",
+    "date": "2026-12-11T11:15:00.000Z",
+    "category": "Οικονομία",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/newshub.gr-binteo-2.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/newshub.gr-binteo-2.jpg",
+    "summary": "μιλάει για την κατάσταση στη παγκόσμια οικονομία το εμπορικό έλλειμα ανάμεσα στην Κίνα και την ΕΕ και πως αυτό μεταφράζεται,  στην ευρύτερη οικονομία κα...",
+    "author": null,
+    "featured": false
+  },
+  {
+    "id": "foinikoynta-ekeinos-poy-pyrovolise-ton-idioktiti-toy-kampingk-itan-o-anipsios-toy-ti-ypostirixe-o-23chronos",
+    "title": "Φοινικούντα: «Εκείνος που πυροβόλησε τον ιδιοκτήτη του κάμπινγκ ήταν ο ανιψιός του»-Τι υποστήριξε ο 23χρονος",
+    "url": "https://www.newshub.gr/el/ellada/foinikoynta-ekeinos-poy-pyrovolise-ton-idioktiti-toy-kampingk-itan-o-anipsios-toy-ti-ypostirixe-o-23chronos",
+    "date": "2026-12-11T11:14:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/foinikounta-camping-dolofonia-1200x675.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/foinikounta-camping-dolofonia-1200x675.jpg",
+    "summary": "«Εκείνος που πυροβόλησε είναι ο Ντάνι», είπε ο 23χρονος στα πρώτα λεπτά της ακροαματικής διαδικασίας, που ξεκίνησε σήμερα για τη δολοφονία του ιδ...",
+    "author": null,
+    "featured": false
+  },
+  {
+    "id": "diki-gia-ypoklopes-kaloyntai-os-martyres-dimitriadis-kai-kontoleon-meta-ti-vomva-ntilian-gia-tin-eyp",
+    "title": "Δίκη για υποκλοπές: Καλούνται ως μάρτυρες Δημητριάδης και Κοντολέων μετά τη \"βόμβα\" Ντίλιαν για την ΕΥΠ",
+    "url": "https://www.newshub.gr/el/ellada/diki-gia-ypoklopes-kaloyntai-os-martyres-dimitriadis-kai-kontoleon-meta-ti-vomva-ntilian-gia-tin-eyp",
+    "date": "2026-12-11T11:06:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/egbt.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/egbt.jpg",
+    "summary": "Με την απόφαση του δικαστηρίου να καλέσει ως μάρτυρες τον πρώην διοικητή της ΕΥΠ, Παναγιώτη Κοντολέοντα, και τον πρώην γενικό γραμματέα του πρωθυπουργού, Γρη...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "se-shutdown-kai-to-savvato-to-iran-gia-na-exoikonomisei-kaysima-kai-na-periorisei-tin-exaplosi-tis-gripis",
     "title": "Σε Shutdown και το Σάββατο το Ιράν για να εξοικονομήσει καύσιμα και να περιορίσει την εξάπλωση της γρίπης",
     "url": "https://www.newshub.gr/el/kosmos/se-shutdown-kai-to-savvato-to-iran-gia-na-exoikonomisei-kaysima-kai-na-periorisei-tin-exaplosi-tis-gripis",
@@ -9,7 +45,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/tehran1.jpg",
     "summary": "Το Ιράν κήρυξε το Σάββατο, πρώτη ημέρα της εργάσιμης εβδομάδας στη χώρα, επίσημη αργία, παρατείνοντας την αναστολή λειτουργίας υπηρεσιών με στόχο την εξοικον...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "vyronas-nekros-anasyrthike-73chronos-meta-apo-fotia-se-diamerisma",
@@ -7192,42 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/kryo.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/6-12/kryo.jpg",
     "summary": "Σε εξέλιξη βρίσκεται η ψυχρή εισβολή στη χώρα μας, με τσουχτερό κρύο, ισχυρούς βοριάδες και χιονοπτώσεις ακόμη και σε ημιορεινές περιοχές της ανατολικής ηπει...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "ikaria-entopistike-ptoma-gynaikas-stin-paralia-mesakti",
-    "title": "Ικαρία: Εντοπίστηκε πτώμα γυναίκας στην παραλία Μεσακτή",
-    "url": "https://www.newshub.gr/el/ellada/ikaria-entopistike-ptoma-gynaikas-stin-paralia-mesakti",
-    "date": "2026-12-06T13:15:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/limeniko-okkkkk.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/6-12/limeniko-okkkkk.jpg",
-    "summary": "Πτώμα γυναίκας αγνώστων λοιπών στοιχείων εντοπίστηκε σε δυσπρόσιτο σημείο της παραλίας Μεσακτή στην Ικαρία, σύμφωνα με ανακοίνωση του Λιμενικού Σώματος. Στο ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "makis-tselios-epideinothike-i-katastasi-tis-ygeias-toy-diasolinomenos-sto-errikos-ntynan",
-    "title": "Μάκης Τσέλιος: Επιδεινώθηκε η κατάσταση της υγείας του  -  Διασωληνωμένος στο «Ερρίκος Ντυνάν»",
-    "url": "https://www.newshub.gr/el/sugar/makis-tselios-epideinothike-i-katastasi-tis-ygeias-toy-diasolinomenos-sto-errikos-ntynan",
-    "date": "2026-12-06T13:06:00.000Z",
-    "category": "Sugar",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/makes-tselios-npd.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/6-12/makes-tselios-npd.jpg",
-    "summary": "Επιδείνωση παρουσιάζει η κατάσταση της υγείας του γνωστού σχεδιαστή μόδας Μάκη Τσέλιου, ο οποίος νοσηλεύεται στη Μονάδα Εντατικής Θεραπείας με σοβαρά καρδιολ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "karagkoynis-stochos-o-mesos-misthos-ton-1-800-eyro-ayxisi-2-9-stis-syntaxeis-to-2027",
-    "title": "Καραγκούνης: Στόχος ο μέσος μισθός των 1.800 ευρώ – Αύξηση 2,9% στις συντάξεις το 2027",
-    "url": "https://www.newshub.gr/el/oikonomia/karagkoynis-stochos-o-mesos-misthos-ton-1-800-eyro-ayxisi-2-9-stis-syntaxeis-to-2027",
-    "date": "2026-12-06T12:55:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/ergazomenoi-pexels-grapheio-ergasia.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/6-12/ergazomenoi-pexels-grapheio-ergasia.jpg",
-    "summary": "Στόχος της κυβέρνησης είναι ο μέσος μισθός να φτάσει τα 1.800 ευρώ, από πάνω από 1.540 ευρώ σήμερα, δήλωσε ο υφυπουργός Εργασίας Κώστας Καραγκούνης, συνδέοντ...",
     "author": null,
     "featured": false
   },
