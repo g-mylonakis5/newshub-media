@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261211170433-news-groilandia-mple-pagos-nea-ekthesi-toy-dr-gianni-tzortzi-ston-agio-nikolao",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/istoria-politismos/groilandia-mple-pagos-nea-ekthesi-toy-dr-gianni-tzortzi-ston-agio-nikolao",
-      "title": "Γροιλανδία «Μπλε Πάγος» Νέα έκθεση του Δρ. Γιάννη Τζώρτζη στον Άγιο Νικόλαο",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/dsc_1791.jpg",
-      "text": "Γροιλανδία «Μπλε Πάγος» Νέα έκθεση του Δρ. Γιάννη Τζώρτζη στον Άγιο Νικόλαο",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-11T17:04:33.919Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/istoria-politismos/groilandia-mple-pagos-nea-ekthesi-toy-dr-gianni-tzortzi-ston-agio-nikolao"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261211170433-news-groilandia-mple-pagos-nea-ekthesi-toy-dr-gianni-tzortzi-ston-agio-nikolao",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/istoria-politismos/groilandia-mple-pagos-nea-ekthesi-toy-dr-gianni-tzortzi-ston-agio-nikolao",
+      "title": "Γροιλανδία «Μπλε Πάγος» Νέα έκθεση του Δρ. Γιάννη Τζώρτζη στον Άγιο Νικόλαο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/dsc_1791.jpg",
+      "text": "Γροιλανδία «Μπλε Πάγος» Νέα έκθεση του Δρ. Γιάννη Τζώρτζη στον Άγιο Νικόλαο",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-11T17:04:33.919Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/istoria-politismos/groilandia-mple-pagos-nea-ekthesi-toy-dr-gianni-tzortzi-ston-agio-nikolao",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292815858156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292815858156174",
+          "at": "2026-12-11T17:04:53.043Z"
+        }
+      }
     },
     {
       "id": "20261211082501-news-mitsotakis-stoichima-i-sygkratisi-ton-timon-enopsei-christoygennon-oi-paremvaseis-gia-ti-viomichania",
@@ -4577,29 +4584,6 @@
           "id": "202690759587075_122291427638156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291427638156174",
           "at": "2026-11-30T22:49:23.319Z"
-        }
-      }
-    },
-    {
-      "id": "20261130224730-news-irakleio-paremvasi-sto-ds-gia-toys-aplirotoys-moysikoys-poy-zitoyn-ta-dedoyleymena-toys-ti-lene-gia-depanal-kai-christoygenniatiko-stolismo",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/irakleio-paremvasi-sto-ds-gia-toys-aplirotoys-moysikoys-poy-zitoyn-ta-dedoyleymena-toys-ti-lene-gia-depanal-kai-christoygenniatiko-stolismo",
-      "title": "Ηράκλειο: Παρέμβαση στο ΔΣ για τους απλήρωτους μουσικούς που ζητούν τα δεδουλευμένα τους - Τι λενε για ΔΕΠΑΝΑΛ και χριστουγεννιάτικο στολισμό",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/lotzia-ds.jpg",
-      "text": "Ηράκλειο: Παρέμβαση στο ΔΣ για τους απλήρωτους μουσικούς που ζητούν τα δεδουλευμένα τους - Τι λενε για ΔΕΠΑΝΑΛ και χριστουγεννιάτικο στολισμό",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-30T22:47:30.707Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/irakleio-paremvasi-sto-ds-gia-toys-aplirotoys-moysikoys-poy-zitoyn-ta-dedoyleymena-toys-ti-lene-gia-depanal-kai-christoygenniatiko-stolismo",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291427566156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291427566156174",
-          "at": "2026-11-30T22:47:48.435Z"
         }
       }
     }
