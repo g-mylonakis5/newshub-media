@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261211214243-news-kriti-pos-ta-xenodocheia-kerdizoyn-tin-empistosyni-ton-toyriston",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/kriti-pos-ta-xenodocheia-kerdizoyn-tin-empistosyni-ton-toyriston",
-      "title": "Κρήτη: Πώς τα ξενοδοχεία κερδίζουν την εμπιστοσύνη των τουριστών",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/xenodocheio-domatio-kale.jpg",
-      "text": "Κρήτη: Πώς τα ξενοδοχεία κερδίζουν την εμπιστοσύνη των τουριστών",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-11T21:42:43.056Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/kriti-pos-ta-xenodocheia-kerdizoyn-tin-empistosyni-ton-toyriston"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261211214243-news-kriti-pos-ta-xenodocheia-kerdizoyn-tin-empistosyni-ton-toyriston",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/kriti-pos-ta-xenodocheia-kerdizoyn-tin-empistosyni-ton-toyriston",
+      "title": "Κρήτη: Πώς τα ξενοδοχεία κερδίζουν την εμπιστοσύνη των τουριστών",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/xenodocheio-domatio-kale.jpg",
+      "text": "Κρήτη: Πώς τα ξενοδοχεία κερδίζουν την εμπιστοσύνη των τουριστών",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-11T21:42:43.056Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/kriti-pos-ta-xenodocheia-kerdizoyn-tin-empistosyni-ton-toyriston",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292841700156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292841700156174",
+          "at": "2026-12-11T21:43:02.507Z"
+        }
+      }
     },
     {
       "id": "20261211214021-news-dimoskopisi-gpo-sto-27-1-i-nd-provadisma-11-5-monadon-apo-tin-el-a-s-akriveia-kai-diafthora-ta-simantikotera-provlimata",
@@ -4578,29 +4585,6 @@
           "id": "202690759587075_122291522312156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291522312156174",
           "at": "2026-12-01T16:36:37.492Z"
-        }
-      }
-    },
-    {
-      "id": "20261201162247-news-enosi-dikaston-kai-eisaggeleon-oi-diloseis-ypoyrgon-gia-to-entalma-syllipsis-ekdoti-synistoyn-paremvasi-sto-ergo-tis-dikaiosynis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/enosi-dikaston-kai-eisaggeleon-oi-diloseis-ypoyrgon-gia-to-entalma-syllipsis-ekdoti-synistoyn-paremvasi-sto-ergo-tis-dikaiosynis",
-      "title": "Ένωση Δικαστών και Εισαγγελέων: Οι δηλώσεις υπουργών για το ένταλμα σύλληψης εκδότη συνιστούν παρέμβαση στο έργο της Δικαιοσύνης",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/dikaiosini.jpg",
-      "text": "Ένωση Δικαστών και Εισαγγελέων: Οι δηλώσεις υπουργών για το ένταλμα σύλληψης εκδότη συνιστούν παρέμβαση στο έργο της Δικαιοσύνης",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-01T16:22:47.334Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/enosi-dikaston-kai-eisaggeleon-oi-diloseis-ypoyrgon-gia-to-entalma-syllipsis-ekdoti-synistoyn-paremvasi-sto-ergo-tis-dikaiosynis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291521160156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291521160156174",
-          "at": "2026-12-01T16:23:09.179Z"
         }
       }
     }
