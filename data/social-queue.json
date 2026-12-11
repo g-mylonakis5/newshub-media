@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261211175721-news-ypoyrgoi-toy-netaniachoy-arnoyntai-tin-paradosi-paralavi-den-einai-nomimoi-oi-diadochoi-mas",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/ypoyrgoi-toy-netaniachoy-arnoyntai-tin-paradosi-paralavi-den-einai-nomimoi-oi-diadochoi-mas",
+      "title": "Υπουργοί του Νετανιάχου αρνούνται την παράδοση-παραλαβή: «Δεν είναι νόμιμοι οι διάδοχοί μας»",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/gvir_smotrich.jpg",
+      "text": "Υπουργοί του Νετανιάχου αρνούνται την παράδοση-παραλαβή: «Δεν είναι νόμιμοι οι διάδοχοί μας»",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-11T17:57:21.353Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/ypoyrgoi-toy-netaniachoy-arnoyntai-tin-paradosi-paralavi-den-einai-nomimoi-oi-diadochoi-mas"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
