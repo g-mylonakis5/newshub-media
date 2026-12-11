@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261211214405-news-pothen-esches-ti-allazei-me-ti-syndesi-stin-platforma-i-nea-diadikasia",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/pothen-esches-ti-allazei-me-ti-syndesi-stin-platforma-i-nea-diadikasia",
+      "title": "Πόθεν Έσχες: Τι αλλάζει με τη σύνδεση στην πλατφόρμα – Η νέα διαδικασία",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/pothen_144859.jpg",
+      "text": "Πόθεν Έσχες: Τι αλλάζει με τη σύνδεση στην πλατφόρμα – Η νέα διαδικασία",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-11T21:44:05.009Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/pothen-esches-ti-allazei-me-ti-syndesi-stin-platforma-i-nea-diadikasia"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
