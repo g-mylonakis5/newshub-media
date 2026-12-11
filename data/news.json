@@ -1,5 +1,17 @@
 [
   {
+    "id": "nikos-karvelas-gia-anna-vissi-teleiose-apo-emena-ayto-den-mpalonetai",
+    "title": "Νίκος Καρβέλας για Άννα Βίσση: «Τέλειωσε, από εμένα αυτό δεν μπαλώνεται»",
+    "url": "https://www.newshub.gr/el/sugar/nikos-karvelas-gia-anna-vissi-teleiose-apo-emena-ayto-den-mpalonetai",
+    "date": "2026-12-11T18:25:00.000Z",
+    "category": "Sugar",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/karbelas.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/karbelas.jpg",
+    "summary": "Την πρώτη του συνέντευξη μετά τη ρήξη στις σχέσεις του με την Άννα Βίσση παραχώρησε ο Νίκος Καρβέλας. Ο μουσικοσυνθέτης μίλησε για όλα στη Δώρα Αναγνωστοπούλ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "vivlioparoysiasi-sti-dimotiki-vivliothiki-chanion-tin-tetarti-16-dekemvrioy",
     "title": "Βιβλιοπαρουσίαση στη Δημοτική Βιβλιοθήκη Χανίων την Τετάρτη 16 Δεκεμβρίου",
     "url": "https://www.newshub.gr/el/exodos/vivlioparoysiasi-sti-dimotiki-vivliothiki-chanion-tin-tetarti-16-dekemvrioy",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/12_16_mhtrikh_klhronomia_a.jpg",
     "summary": "Ο Δήμος Χανίων, η Δημοτική Βιβλιοθήκη Χανίων και οι Εκδόσεις «Εν Αθήναις» διοργανώνουν την παρουσίαση του βιβλίου «Μητρική Κληρονομιά&raquo...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "voyli-premiera-me-epeisodiako-tropo-tis-triimeris-syzitisis-toy-proypologismoy",
@@ -7212,18 +7224,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/nea-photo.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/7-12/nea-photo.jpg",
     "summary": "Λειτουργεί από σήμερα Δευτέρα 7/12 η νέα έξοδος οχημάτων από το Παγκρήτιο Στάδιο προς την οδό Σπύρου Μουστακλή. \r\n\r\nΗ αυτόματη μπάρα ελέγχου π...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "chania-74chronos-aytopyrovolithike-ki-edose-telos-sti-zoi-toy",
-    "title": "Χανιά: 74χρονος αυτοπυροβολήθηκε κι έδωσε τέλος στη ζωή του",
-    "url": "https://www.newshub.gr/el/kriti/chania-74chronos-aytopyrovolithike-ki-edose-telos-sti-zoi-toy",
-    "date": "2026-12-07T07:30:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/nosokomeio_xanion-.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/7-12/nosokomeio_xanion-.jpg",
-    "summary": "Τέλος στη ζωή του έδωσε ένας 74χρονος σε περιοχή του Δήμου Καντάνου-Σελίνου στα Χανιά το απόγευμα της Κυριακής.\r\n\r\nΟ 74χρονος αυτοπυροβολήθηκε και εντοπ...",
     "author": null,
     "featured": false
   },
