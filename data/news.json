@@ -1,5 +1,17 @@
 [
   {
+    "id": "epistoli-karamalaki-gia-ton-eortastiko-stolismo-sto-irakleio",
+    "title": "Επιστολή Καραμαλάκη για τον εορταστικό στολισμό στο Ηράκλειο",
+    "url": "https://www.newshub.gr/el/kriti/epistoli-karamalaki-gia-ton-eortastiko-stolismo-sto-irakleio",
+    "date": "2026-12-11T09:25:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/photagogese-dentrou-ph1.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/photagogese-dentrou-ph1.jpg",
+    "summary": "«Η δέσμευση δόθηκε τον Ιούλιο. Ο κατάλογος δεν έχει δοθεί ούτε τον Δεκέμβριο.» \r\n\r\nΜε αυτή τη διαπίστωση, ο επικεφαλής της παράταξης «Ηράκλ...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "kyvernoasfaleia-oi-proeidopoiiseis-ta-valtomena-erga-kai-oi-eythynes-kyvernisis-kai-ypoyrgeioy-psifiakis-diakyvernisis",
     "title": "Κυβερνοασφάλεια: Οι προειδοποιήσεις, τα βαλτωμένα έργα και οι ευθύνες κυβέρνησης και υπουργείου Ψηφιακής Διακυβέρνησης",
     "url": "https://www.newshub.gr/el/ellada/kyvernoasfaleia-oi-proeidopoiiseis-ta-valtomena-erga-kai-oi-eythynes-kyvernisis-kai-ypoyrgeioy-psifiakis-diakyvernisis",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/36862e09d7fb44c19182d7c7f7dbbcac.jpg",
     "summary": "Τα καμπανάκια κινδύνου χτυπούσαν εδώ και χρόνια. Η παραβίαση των πληροφοριακών συστημάτων των ΕΛΤΑ το 2022, η κυβερνοεπίθεση στην Τράπεζα Θεμάτων το 2023, η ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "rodos-nekri-vrethike-51chroni-stin-ayli-toy-spitioy-tis-ta-dyo-lykoskyla-tis-den-afinan-kanenan-na-plisiasei",
@@ -189,7 +201,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/936458155_2186967335245545_6151477822428079755_n.jpg",
     "summary": "Μια εντυπωσιακή εικόνα καταγράφεται φέτος στους ορεινούς όγκους της Κρήτης. \r\n\r\nΝέα επεξεργασία δορυφορικών δεδομένων δείχνει ότι στις αρχές Δεκεμβ...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "anaptyxiaki-irakleioy-o-ypothalassios-kosmos-apokta-nea-psifiaki-diastasi-sti-kriti",
@@ -7216,18 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/afrathias-eisodos.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/6-12/afrathias-eisodos.jpg",
     "summary": "Μια βραδιά γεμάτη χαμόγελα, παιδικές φωνές, μουσική, συγκίνηση και πολλή αγάπη έζησαν όσοι βρέθηκαν χθες Σάββατο 5 Δεκεμβρίου στο ΜέλλΟΝ Para Sports Center, ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "oi-treis-simantikes-forologikes-ekkremotites-poy-prepei-na-taktopoiisoyn-oi-forologoymenoi-mechri-31-dekemvrioy",
-    "title": "Οι τρεις σημαντικές φορολογικές εκκρεμότητες που πρέπει  να τακτοποιήσουν οι φορολογούμενοι μέχρι 31 Δεκεμβρίου",
-    "url": "https://www.newshub.gr/el/oikonomia/oi-treis-simantikes-forologikes-ekkremotites-poy-prepei-na-taktopoiisoyn-oi-forologoymenoi-mechri-31-dekemvrioy",
-    "date": "2026-12-06T09:26:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/chremata-pexels.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/6-12/chremata-pexels.jpg",
-    "summary": "Τρεις σημαντικές φορολογικές εκκρεμότητες καλούνται να τακτοποιήσουν οι φορολογούμενοι μέχρι την Πέμπτη 31 Δεκεμβρίου, καθώς το 2026 πλησιάζει στο τέλος του....",
     "author": null,
     "featured": false
   },
