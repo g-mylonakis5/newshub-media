@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261211214021-news-dimoskopisi-gpo-sto-27-1-i-nd-provadisma-11-5-monadon-apo-tin-el-a-s-akriveia-kai-diafthora-ta-simantikotera-provlimata",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/dimoskopisi-gpo-sto-27-1-i-nd-provadisma-11-5-monadon-apo-tin-el-a-s-akriveia-kai-diafthora-ta-simantikotera-provlimata",
-      "title": "Δημοσκόπηση Gpo: Στο 27,1% η ΝΔ, προβάδισμα 11,5 μονάδων από την ΕΛ.Α.Σ – Ακρίβεια και διαφθορά τα σημαντικότερα προβλήματα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/ekloges-kaph-2.jpg",
-      "text": "Δημοσκόπηση Gpo: Στο 27,1% η ΝΔ, προβάδισμα 11,5 μονάδων από την ΕΛ.Α.Σ – Ακρίβεια και διαφθορά τα σημαντικότερα προβλήματα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-11T21:40:21.743Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/dimoskopisi-gpo-sto-27-1-i-nd-provadisma-11-5-monadon-apo-tin-el-a-s-akriveia-kai-diafthora-ta-simantikotera-provlimata"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261211214021-news-dimoskopisi-gpo-sto-27-1-i-nd-provadisma-11-5-monadon-apo-tin-el-a-s-akriveia-kai-diafthora-ta-simantikotera-provlimata",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/dimoskopisi-gpo-sto-27-1-i-nd-provadisma-11-5-monadon-apo-tin-el-a-s-akriveia-kai-diafthora-ta-simantikotera-provlimata",
+      "title": "Δημοσκόπηση Gpo: Στο 27,1% η ΝΔ, προβάδισμα 11,5 μονάδων από την ΕΛ.Α.Σ – Ακρίβεια και διαφθορά τα σημαντικότερα προβλήματα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/ekloges-kaph-2.jpg",
+      "text": "Δημοσκόπηση Gpo: Στο 27,1% η ΝΔ, προβάδισμα 11,5 μονάδων από την ΕΛ.Α.Σ – Ακρίβεια και διαφθορά τα σημαντικότερα προβλήματα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-11T21:40:21.743Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/dimoskopisi-gpo-sto-27-1-i-nd-provadisma-11-5-monadon-apo-tin-el-a-s-akriveia-kai-diafthora-ta-simantikotera-provlimata",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292841472156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292841472156174",
+          "at": "2026-12-11T21:40:41.495Z"
+        }
+      }
     },
     {
       "id": "20261211210201-news-nea-epikoinonia-gerapetriti-ampntelati-symfonia-gia-stirixi-ton-prospatheion-apoklimakosis",
@@ -4578,29 +4585,6 @@
           "id": "202690759587075_122291521160156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291521160156174",
           "at": "2026-12-01T16:23:09.179Z"
-        }
-      }
-    },
-    {
-      "id": "20261201161819-news-travel-tuesday-simera-i-black-friday-ton-aeroporikon-eisitirion",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/travel-tuesday-simera-i-black-friday-ton-aeroporikon-eisitirion",
-      "title": "Travel Tuesday: Σήμερα η Black Friday των αεροπορικών εισιτηρίων",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/tourismos.jpg",
-      "text": "Travel Tuesday: Σήμερα η Black Friday των αεροπορικών εισιτηρίων",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-01T16:18:19.451Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/travel-tuesday-simera-i-black-friday-ton-aeroporikon-eisitirion",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291520866156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291520866156174",
-          "at": "2026-12-01T16:18:37.631Z"
         }
       }
     }
