@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261211180938-news-se-sovari-katastasi-nosileyetai-o-dimarchos-agias-paraskeyis-giannis-mylonakis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/se-sovari-katastasi-nosileyetai-o-dimarchos-agias-paraskeyis-giannis-mylonakis",
+      "title": "Σε σοβαρή κατάσταση νοσηλεύεται ο δήμαρχος Αγίας Παρασκευής Γιάννης Μυλωνάκης",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/maketa-mylwnakis.jpg",
+      "text": "Σε σοβαρή κατάσταση νοσηλεύεται ο δήμαρχος Αγίας Παρασκευής Γιάννης Μυλωνάκης",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-11T18:09:38.418Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/se-sovari-katastasi-nosileyetai-o-dimarchos-agias-paraskeyis-giannis-mylonakis"
+    },
+    {
       "id": "20261211180919-news-anavalletai-gia-ton-ianoyario-i-synodos-koryfis-toy-dekemvrioy-gia-ton-neo-eyropaiko-proypologismo",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/kosmos/anavalletai-gia-ton-ianoyario-i-synodos-koryfis-toy-dekemvrioy-gia-ton-neo-eyropaiko-proypologismo",
