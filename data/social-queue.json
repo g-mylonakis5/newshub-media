@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261211210018-news-kyriakos-pierrakakis-apo-vryxelles-to-psifiako-eyro-einai-kathoristiko-gia-tin-kyriarchia-tis-eyropis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/kyriakos-pierrakakis-apo-vryxelles-to-psifiako-eyro-einai-kathoristiko-gia-tin-kyriarchia-tis-eyropis",
+      "title": "Κυριάκος Πιερρακάκης από Βρυξέλλες: Το ψηφιακό ευρώ είναι καθοριστικό για την κυριαρχία της Ευρώπης",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/pierrakakis.jpg",
+      "text": "Κυριάκος Πιερρακάκης από Βρυξέλλες: Το ψηφιακό ευρώ είναι καθοριστικό για την κυριαρχία της Ευρώπης",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-11T21:00:18.343Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/kyriakos-pierrakakis-apo-vryxelles-to-psifiako-eyro-einai-kathoristiko-gia-tin-kyriarchia-tis-eyropis"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
