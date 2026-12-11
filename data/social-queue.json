@@ -1,54 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261211180959-news-ektos-leitoyrgias-taxis-kai-gov-gr-to-savvato-logo-neas-anavathmisis-oi-ores-tis-diakopis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/ektos-leitoyrgias-taxis-kai-gov-gr-to-savvato-logo-neas-anavathmisis-oi-ores-tis-diakopis",
-      "title": "Εκτός λειτουργίας Taxis και Gov.gr το Σάββατο λόγω νέας αναβάθμισης-Οι ώρες της διακοπής",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/jythg.jpg",
-      "text": "Εκτός λειτουργίας Taxis και Gov.gr το Σάββατο λόγω νέας αναβάθμισης-Οι ώρες της διακοπής",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-11T18:09:59.885Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/ektos-leitoyrgias-taxis-kai-gov-gr-to-savvato-logo-neas-anavathmisis-oi-ores-tis-diakopis"
-    },
-    {
-      "id": "20261211180938-news-se-sovari-katastasi-nosileyetai-o-dimarchos-agias-paraskeyis-giannis-mylonakis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/se-sovari-katastasi-nosileyetai-o-dimarchos-agias-paraskeyis-giannis-mylonakis",
-      "title": "Σε σοβαρή κατάσταση νοσηλεύεται ο δήμαρχος Αγίας Παρασκευής Γιάννης Μυλωνάκης",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/maketa-mylwnakis.jpg",
-      "text": "Σε σοβαρή κατάσταση νοσηλεύεται ο δήμαρχος Αγίας Παρασκευής Γιάννης Μυλωνάκης",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-11T18:09:38.418Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/se-sovari-katastasi-nosileyetai-o-dimarchos-agias-paraskeyis-giannis-mylonakis"
-    },
-    {
-      "id": "20261211180919-news-anavalletai-gia-ton-ianoyario-i-synodos-koryfis-toy-dekemvrioy-gia-ton-neo-eyropaiko-proypologismo",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/anavalletai-gia-ton-ianoyario-i-synodos-koryfis-toy-dekemvrioy-gia-ton-neo-eyropaiko-proypologismo",
-      "title": "Αναβάλλεται για τον Ιανουάριο η Σύνοδος Κορυφής του Δεκεμβρίου για τον νέο ευρωπαϊκό προϋπολογισμό",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/antonio-costa-1200x794.jpg",
-      "text": "Αναβάλλεται για τον Ιανουάριο η Σύνοδος Κορυφής του Δεκεμβρίου για τον νέο ευρωπαϊκό προϋπολογισμό",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-11T18:09:19.301Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/anavalletai-gia-ton-ianoyario-i-synodos-koryfis-toy-dekemvrioy-gia-ton-neo-eyropaiko-proypologismo"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -63,6 +15,75 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261211180959-news-ektos-leitoyrgias-taxis-kai-gov-gr-to-savvato-logo-neas-anavathmisis-oi-ores-tis-diakopis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/ektos-leitoyrgias-taxis-kai-gov-gr-to-savvato-logo-neas-anavathmisis-oi-ores-tis-diakopis",
+      "title": "Εκτός λειτουργίας Taxis και Gov.gr το Σάββατο λόγω νέας αναβάθμισης-Οι ώρες της διακοπής",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/jythg.jpg",
+      "text": "Εκτός λειτουργίας Taxis και Gov.gr το Σάββατο λόγω νέας αναβάθμισης-Οι ώρες της διακοπής",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-11T18:09:59.885Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/ektos-leitoyrgias-taxis-kai-gov-gr-to-savvato-logo-neas-anavathmisis-oi-ores-tis-diakopis",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292824204156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292824204156174",
+          "at": "2026-12-11T18:10:19.625Z"
+        }
+      }
+    },
+    {
+      "id": "20261211180938-news-se-sovari-katastasi-nosileyetai-o-dimarchos-agias-paraskeyis-giannis-mylonakis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/se-sovari-katastasi-nosileyetai-o-dimarchos-agias-paraskeyis-giannis-mylonakis",
+      "title": "Σε σοβαρή κατάσταση νοσηλεύεται ο δήμαρχος Αγίας Παρασκευής Γιάννης Μυλωνάκης",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/maketa-mylwnakis.jpg",
+      "text": "Σε σοβαρή κατάσταση νοσηλεύεται ο δήμαρχος Αγίας Παρασκευής Γιάννης Μυλωνάκης",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-11T18:09:38.418Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/se-sovari-katastasi-nosileyetai-o-dimarchos-agias-paraskeyis-giannis-mylonakis",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292824246156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292824246156174",
+          "at": "2026-12-11T18:10:23.077Z"
+        }
+      }
+    },
+    {
+      "id": "20261211180919-news-anavalletai-gia-ton-ianoyario-i-synodos-koryfis-toy-dekemvrioy-gia-ton-neo-eyropaiko-proypologismo",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/anavalletai-gia-ton-ianoyario-i-synodos-koryfis-toy-dekemvrioy-gia-ton-neo-eyropaiko-proypologismo",
+      "title": "Αναβάλλεται για τον Ιανουάριο η Σύνοδος Κορυφής του Δεκεμβρίου για τον νέο ευρωπαϊκό προϋπολογισμό",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/antonio-costa-1200x794.jpg",
+      "text": "Αναβάλλεται για τον Ιανουάριο η Σύνοδος Κορυφής του Δεκεμβρίου για τον νέο ευρωπαϊκό προϋπολογισμό",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-11T18:09:19.301Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/anavalletai-gia-ton-ianoyario-i-synodos-koryfis-toy-dekemvrioy-gia-ton-neo-eyropaiko-proypologismo",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292824270156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292824270156174",
+          "at": "2026-12-11T18:10:25.995Z"
+        }
+      }
     },
     {
       "id": "20261211180825-news-eody-entopistikan-stin-ellada-tria-kroysmata-tis-neas-ypoparallagis-toy-koronoioy",
@@ -4564,75 +4585,6 @@
           "id": "202690759587075_122291514494156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291514494156174",
           "at": "2026-12-01T15:01:06.452Z"
-        }
-      }
-    },
-    {
-      "id": "20261201122319-news-chorismos-vomva-gia-giorgo-papageorgioy-kai-danai-michalaki",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/sugar/chorismos-vomva-gia-giorgo-papageorgioy-kai-danai-michalaki",
-      "title": "Χωρισμός “βόμβα” για Γιώργο Παπαγεωργίου και Δανάη Μιχαλάκη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/papageorgiou-mixalaki.jpg",
-      "text": "Χωρισμός “βόμβα” για Γιώργο Παπαγεωργίου και Δανάη Μιχαλάκη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-01T12:23:19.946Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/sugar/chorismos-vomva-gia-giorgo-papageorgioy-kai-danai-michalaki",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291499728156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291499728156174",
-          "at": "2026-12-01T12:23:38.584Z"
-        }
-      }
-    },
-    {
-      "id": "20261201114650-news-nosos-altschaimer-neo-chapi-epivradynei-tin-exelixi-tis-nosoy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ygeia/nosos-altschaimer-neo-chapi-epivradynei-tin-exelixi-tis-nosoy",
-      "title": "Νόσος Αλτσχάιμερ: Νέο χάπι επιβραδύνει την εξέλιξη της νόσου",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/altschaimer3.jpg",
-      "text": "Νόσος Αλτσχάιμερ: Νέο χάπι επιβραδύνει την εξέλιξη της νόσου",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-01T11:46:50.846Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ygeia/nosos-altschaimer-neo-chapi-epivradynei-tin-exelixi-tis-nosoy",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291496962156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291496962156174",
-          "at": "2026-12-01T11:47:06.573Z"
-        }
-      }
-    },
-    {
-      "id": "20261201111259-news-soyidia-telos-sto-politiko-adiexodo-deyteri-thiteia-gia-ton-oylf-kristerson",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/soyidia-telos-sto-politiko-adiexodo-deyteri-thiteia-gia-ton-oylf-kristerson",
-      "title": "Σουηδία: Τέλος στο πολιτικό αδιέξοδο – Δεύτερη θητεία για τον Ουλφ Κρίστερσον",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/screenshot-2026-11-30-223254.jpg",
-      "text": "Σουηδία: Τέλος στο πολιτικό αδιέξοδο – Δεύτερη θητεία για τον Ουλφ Κρίστερσον",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-01T11:12:59.481Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kosmos/soyidia-telos-sto-politiko-adiexodo-deyteri-thiteia-gia-ton-oylf-kristerson",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291494394156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291494394156174",
-          "at": "2026-12-01T11:13:16.958Z"
         }
       }
     }
