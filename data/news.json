@@ -1,5 +1,17 @@
 [
   {
+    "id": "anaptyxiaki-irakleioy-o-ypothalassios-kosmos-apokta-nea-psifiaki-diastasi-sti-kriti",
+    "title": "Αναπτυξιακή Ηρακλείου: Ο υποθαλάσσιος κόσμος αποκτά νέα ψηφιακή διάσταση στη Κρήτη",
+    "url": "https://www.newshub.gr/el/kriti/anaptyxiaki-irakleioy-o-ypothalassios-kosmos-apokta-nea-psifiaki-diastasi-sti-kriti",
+    "date": "2026-12-11T07:45:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/cfffff.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/cfffff.jpg",
+    "summary": "Νέες δυνατότητες γνωριμίας με τον υποθαλάσσιο πλούτο της Κρήτης δημιουργεί το ευρωπαϊκό έργο DEEP CONNECTIONS, στο πλαίσιο του οποίου η Αναπτ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "syntaxeis-ianoyarioy-ayxiseis-2-9-kai-pliromes-prin-apo-ta-christoygenna",
     "title": "Συντάξεις Ιανουαρίου: Αυξήσεις 2,9% και πληρωμές πριν από τα Χριστούγεννα",
     "url": "https://www.newshub.gr/el/oikonomia/syntaxeis-ianoyarioy-ayxiseis-2-9-kai-pliromes-prin-apo-ta-christoygenna",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/syn.jpg",
     "summary": "Με αυξήσεις της τάξης του 2,9% οι συντάξεις Ιανουαρίου 2027 αναμένεται να καταβληθούν στους λογαριασμούς των δικαιούχων πριν από τα Χριστούγεννα.\r\n\r\nΗ διαδικ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "to-eggrafo-poy-zita-apo-45-dimoys-stoicheia-gia-ta-exypna-ydrometra",
@@ -7220,18 +7232,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/poto-kai-odegese-pexels-okkkkk.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/6-12/poto-kai-odegese-pexels-okkkkk.jpg",
     "summary": "Στη σύλληψη ενός 54χρονου άνδρα προχώρησαν τις μεσημβρινές ώρες χθες στελέχη του Λιμεναρχείου Ρεθύμνου, καθώς εντοπίστηκε να οδηγεί υπό την επήρεια αλκοόλ κα...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "kriti-erchetai-tsoychtero-kryo-me-chionia-eos-ta-800-metra-pote-ypochorei-i-psychri-eisvoli-1",
-    "title": "Κρήτη: Έρχεται τσουχτερό κρύο με χιόνια έως τα 800 μέτρα – Πότε υποχωρεί η ψυχρή εισβολή",
-    "url": "https://www.newshub.gr/el/kriti/kriti-erchetai-tsoychtero-kryo-me-chionia-eos-ta-800-metra-pote-ypochorei-i-psychri-eisvoli-1",
-    "date": "2026-12-06T06:12:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/chioni-pexels.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/6-12/chioni-pexels.jpg",
-    "summary": "Σε χειμωνιάτικο σκηνικό μπαίνει από σήμερα, Κυριακή 6 Δεκεμβρίου, η Κρήτη, με αισθητή πτώση της θερμοκρασίας, ενίσχυση των βοριάδων και χιονοπτώσεις στα ορει...",
     "author": null,
     "featured": false
   },
