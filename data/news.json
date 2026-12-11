@@ -1,5 +1,17 @@
 [
   {
+    "id": "kyvernoasfaleia-oi-proeidopoiiseis-ta-valtomena-erga-kai-oi-eythynes-kyvernisis-kai-ypoyrgeioy-psifiakis-diakyvernisis",
+    "title": "Κυβερνοασφάλεια: Οι προειδοποιήσεις, τα βαλτωμένα έργα και οι ευθύνες κυβέρνησης και υπουργείου Ψηφιακής Διακυβέρνησης",
+    "url": "https://www.newshub.gr/el/ellada/kyvernoasfaleia-oi-proeidopoiiseis-ta-valtomena-erga-kai-oi-eythynes-kyvernisis-kai-ypoyrgeioy-psifiakis-diakyvernisis",
+    "date": "2026-12-11T09:20:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/36862e09d7fb44c19182d7c7f7dbbcac.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/36862e09d7fb44c19182d7c7f7dbbcac.jpg",
+    "summary": "Τα καμπανάκια κινδύνου χτυπούσαν εδώ και χρόνια. Η παραβίαση των πληροφοριακών συστημάτων των ΕΛΤΑ το 2022, η κυβερνοεπίθεση στην Τράπεζα Θεμάτων το 2023, η ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "rodos-nekri-vrethike-51chroni-stin-ayli-toy-spitioy-tis-ta-dyo-lykoskyla-tis-den-afinan-kanenan-na-plisiasei",
     "title": "Ρόδος: Νεκρή βρέθηκε 51χρονη στην αυλή του σπιτιού της-Τα δύο λυκόσκυλα της δεν άφηναν κανέναν να πλησιάσει",
     "url": "https://www.newshub.gr/el/ellada/rodos-nekri-vrethike-51chroni-stin-ayli-toy-spitioy-tis-ta-dyo-lykoskyla-tis-den-afinan-kanenan-na-plisiasei",
@@ -177,7 +189,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/936458155_2186967335245545_6151477822428079755_n.jpg",
     "summary": "Μια εντυπωσιακή εικόνα καταγράφεται φέτος στους ορεινούς όγκους της Κρήτης. \r\n\r\nΝέα επεξεργασία δορυφορικών δεδομένων δείχνει ότι στις αρχές Δεκεμβ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "anaptyxiaki-irakleioy-o-ypothalassios-kosmos-apokta-nea-psifiaki-diastasi-sti-kriti",
@@ -7216,18 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/chremata-pexels.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/6-12/chremata-pexels.jpg",
     "summary": "Τρεις σημαντικές φορολογικές εκκρεμότητες καλούνται να τακτοποιήσουν οι φορολογούμενοι μέχρι την Πέμπτη 31 Δεκεμβρίου, καθώς το 2026 πλησιάζει στο τέλος του....",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "eortastiko-orario-treis-diadochikes-kyriakes-me-anoichta-emporika-katastimata",
-    "title": "Εορταστικό ωράριο: Τρεις διαδοχικές Κυριακές με ανοιχτά εμπορικά καταστήματα",
-    "url": "https://www.newshub.gr/el/ellada/eortastiko-orario-treis-diadochikes-kyriakes-me-anoichta-emporika-katastimata",
-    "date": "2026-12-06T09:14:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/christougenna-dora--pexels.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/6-12/christougenna-dora--pexels.jpg",
-    "summary": "Τρεις διαδοχικές Κυριακές με ανοιχτά εμπορικά καταστήματα προβλέπει το θεσμικό πλαίσιο για τον Δεκέμβριο του 2026, καθώς η αγορά προετοιμάζεται για την κορύφ...",
     "author": null,
     "featured": false
   },
