@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261211082501-news-mitsotakis-stoichima-i-sygkratisi-ton-timon-enopsei-christoygennon-oi-paremvaseis-gia-ti-viomichania",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/mitsotakis-stoichima-i-sygkratisi-ton-timon-enopsei-christoygennon-oi-paremvaseis-gia-ti-viomichania",
+      "title": "Μητσοτάκης: Στοίχημα η συγκράτηση των τιμών ενόψει Χριστουγέννων – Οι παρεμβάσεις για τη βιομηχανία",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/metsotakes-ypourgiko2.jpg",
+      "text": "Μητσοτάκης: Στοίχημα η συγκράτηση των τιμών ενόψει Χριστουγέννων – Οι παρεμβάσεις για τη βιομηχανία",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-11T08:25:01.712Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/mitsotakis-stoichima-i-sygkratisi-ton-timon-enopsei-christoygennon-oi-paremvaseis-gia-ti-viomichania"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
