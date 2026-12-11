@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261211180540-news-synantisi-tramp-me-erntogan-ti-deytera-sto-maiami-anoikto-to-endechomeno-na-metaferthoyn-sto-irak-oi-s-400",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/synantisi-tramp-me-erntogan-ti-deytera-sto-maiami-anoikto-to-endechomeno-na-metaferthoyn-sto-irak-oi-s-400",
-      "title": "Συνάντηση Τραμπ με Ερντογάν τη Δευτέρα στο Μαϊάμι-Ανοικτό το ενδεχόμενο να μεταφερθούν στο Ιράκ οι S-400",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/maketa-trump-erdogan.jpg",
-      "text": "Συνάντηση Τραμπ με Ερντογάν τη Δευτέρα στο Μαϊάμι-Ανοικτό το ενδεχόμενο να μεταφερθούν στο Ιράκ οι S-400",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-11T18:05:40.602Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/synantisi-tramp-me-erntogan-ti-deytera-sto-maiami-anoikto-to-endechomeno-na-metaferthoyn-sto-irak-oi-s-400"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261211180540-news-synantisi-tramp-me-erntogan-ti-deytera-sto-maiami-anoikto-to-endechomeno-na-metaferthoyn-sto-irak-oi-s-400",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/synantisi-tramp-me-erntogan-ti-deytera-sto-maiami-anoikto-to-endechomeno-na-metaferthoyn-sto-irak-oi-s-400",
+      "title": "Συνάντηση Τραμπ με Ερντογάν τη Δευτέρα στο Μαϊάμι-Ανοικτό το ενδεχόμενο να μεταφερθούν στο Ιράκ οι S-400",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/maketa-trump-erdogan.jpg",
+      "text": "Συνάντηση Τραμπ με Ερντογάν τη Δευτέρα στο Μαϊάμι-Ανοικτό το ενδεχόμενο να μεταφερθούν στο Ιράκ οι S-400",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-11T18:05:40.602Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/synantisi-tramp-me-erntogan-ti-deytera-sto-maiami-anoikto-to-endechomeno-na-metaferthoyn-sto-irak-oi-s-400",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292823676156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292823676156174",
+          "at": "2026-12-11T18:06:00.931Z"
+        }
+      }
     },
     {
       "id": "20261211175745-news-mesara-thlipsi-gia-ton-45chrono-ierea-poy-efyge-apo-ti-zoi",
@@ -4578,29 +4585,6 @@
           "id": "202690759587075_122291494310156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291494310156174",
           "at": "2026-12-01T11:12:19.808Z"
-        }
-      }
-    },
-    {
-      "id": "20261201110711-news-kinezikis-proeleysis-kai-me-chrisi-technitis-noimosynis-i-kyvernoepithesi-sto-ypex",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/kinezikis-proeleysis-kai-me-chrisi-technitis-noimosynis-i-kyvernoepithesi-sto-ypex",
-      "title": "Κινεζικής προέλευσης και με χρήση τεχνητής νοημοσύνης η κυβερνοεπίθεση στο ΥΠΕΞ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/ypourgeio-exoterikon.jpg",
-      "text": "Κινεζικής προέλευσης και με χρήση τεχνητής νοημοσύνης η κυβερνοεπίθεση στο ΥΠΕΞ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-01T11:07:11.514Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/ellada/kinezikis-proeleysis-kai-me-chrisi-technitis-noimosynis-i-kyvernoepithesi-sto-ypex",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291493962156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291493962156174",
-          "at": "2026-12-01T11:07:31.677Z"
         }
       }
     }
