@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261211082336-news-stis-vryxelles-o-k-pierrakakis-oi-proteraiotites-toy-2027-sto-trapezi-toy-eurogroup",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/stis-vryxelles-o-k-pierrakakis-oi-proteraiotites-toy-2027-sto-trapezi-toy-eurogroup",
+      "title": "Στις Βρυξέλλες ο Κ. Πιερρακάκης - Οι προτεραιότητες του 2027 στο τραπέζι του Eurogroup",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/pierrakakes.jpg",
+      "text": "Στις Βρυξέλλες ο Κ. Πιερρακάκης - Οι προτεραιότητες του 2027 στο τραπέζι του Eurogroup",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-11T08:23:36.324Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/stis-vryxelles-o-k-pierrakakis-oi-proteraiotites-toy-2027-sto-trapezi-toy-eurogroup"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
