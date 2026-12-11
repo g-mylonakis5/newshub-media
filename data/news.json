@@ -1,5 +1,17 @@
 [
   {
+    "id": "ekrixi-se-polykatoikia-ston-kolono-to-dna-sta-gantia-kai-ta-vinteo-ekapsan-ton-22chrono",
+    "title": "Έκρηξη σε πολυκατοικία στον Κολωνό: Το Dna στα γάντια και τα βίντεο «έκαψαν» τον 22χρονο",
+    "url": "https://www.newshub.gr/el/ellada/ekrixi-se-polykatoikia-ston-kolono-to-dna-sta-gantia-kai-ta-vinteo-ekapsan-ton-22chrono",
+    "date": "2026-12-11T10:31:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/peripoliko-1068x6001btt.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/peripoliko-1068x6001btt.jpg",
+    "summary": "Με εξονυχιστική έρευνα και συνδυάζοντας εργαστηριακά ευρήματα και οπτικό υλικό, κατάφερε το ελληνικό FBI να ξετυλίξει το κουβάρι της υπόθεσης της έκρηξης σε ...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "kievo-ekrixi-pagideymenoy-aytokinitoy-tesseris-nekroi",
     "title": "Κίεβο: Έκρηξη παγιδευμένου αυτοκινήτου-Τέσσερις νεκροί",
     "url": "https://www.newshub.gr/el/kosmos/kievo-ekrixi-pagideymenoy-aytokinitoy-tesseris-nekroi",
@@ -57,7 +69,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/20261211_astynomia-4.jpg",
     "summary": "Υπογράφηκε σήμερα, Παρασκευή 11 Δεκεμβρίου, από τον Περιφερειάρχη Κρήτης Σταύρο Αρναουτάκη, στον χώρο του Αστυνομικού Μεγάρου Ηρακλείου, η απόφαση ...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "iaponia-pethane-o-pants-to-maimoydaki-poy-egine-viral-me-to-loytrino-zoaki-toy-meta-tin-egkataleipsi-apo-ti-mitera-toy",
@@ -129,7 +141,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/ntilian4.jpg",
     "summary": "Μόνος πελάτης της Intellexa υπήρξε η ΕΥΠ, η οποία αγόρασε το λογισμικό predator από την εταιρεία Intellexa και το χρησιμοποίησε από τα μέσα του 2020 έως και ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "stin-plateia-eleytherias-to-christoygenniatiko-pazari-tis-iliachtidas",
@@ -7216,18 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/souper-market.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/6-12/souper-market.jpg",
     "summary": "Σημαντικές διαφορές στην τιμή μεταξύ επώνυμων προϊόντων και προϊόντων ιδιωτικής ετικέτας καταγράφει συγκριτική έρευνα του PosoKanei, αναδεικνύοντας το περιθώ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "timitiki-diakrisi-ston-dimo-irakleioy-apo-ton-elliniko-erythro-stayro-1",
-    "title": "Τιμητική διάκριση στον Δήμο Ηρακλείου από τον Ελληνικό Ερυθρό Σταυρό",
-    "url": "https://www.newshub.gr/el/ta-en-oiko/timitiki-diakrisi-ston-dimo-irakleioy-apo-ton-elliniko-erythro-stayro-1",
-    "date": "2026-12-06T11:50:00.000Z",
-    "category": "Τα εν οίκω",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/lotzia.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/6-12/lotzia.jpg",
-    "summary": "Η τιμητική διάκριση στον Δήμο Ηρακλείου από τον Ελληνικό Ερυθρό Σταυρό και η συγκινητική αναφορά του Δημάρχου στον εξάδελφό του, στέλεχος του Ερυθρού Σταυρού...",
     "author": null,
     "featured": false
   },
