@@ -1,38 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261211075636-news-kyvernoepithesi-sto-aerodromio-tis-sigkapoyris-ypeklapisan-prosopika-dedomena-1-7-ekat-epivaton",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/kyvernoepithesi-sto-aerodromio-tis-sigkapoyris-ypeklapisan-prosopika-dedomena-1-7-ekat-epivaton",
-      "title": "Κυβερνοεπίθεση στο αεροδρόμιο της Σιγκαπούρης – Υπεκλάπησαν προσωπικά δεδομένα 1,7 εκατ. επιβατών",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/sinkap.jpg",
-      "text": "Κυβερνοεπίθεση στο αεροδρόμιο της Σιγκαπούρης – Υπεκλάπησαν προσωπικά δεδομένα 1,7 εκατ. επιβατών",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-11T07:56:36.495Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/kyvernoepithesi-sto-aerodromio-tis-sigkapoyris-ypeklapisan-prosopika-dedomena-1-7-ekat-epivaton"
-    },
-    {
-      "id": "20261211075621-news-neo-eidiko-ochima-metaforas-amea-paredose-i-perifereia-kritis-sto-nomarchiako-somateio-amea-irakleioy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/neo-eidiko-ochima-metaforas-amea-paredose-i-perifereia-kritis-sto-nomarchiako-somateio-amea-irakleioy",
-      "title": "Νέο ειδικό όχημα μεταφοράς ΑμεΑ παρέδωσε η Περιφέρεια Κρήτης στο Νομαρχιακό Σωματείο ΑμεΑ Ηρακλείου",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/1-1.jpg",
-      "text": "Νέο ειδικό όχημα μεταφοράς ΑμεΑ παρέδωσε η Περιφέρεια Κρήτης στο Νομαρχιακό Σωματείο ΑμεΑ Ηρακλείου",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-11T07:56:21.879Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/neo-eidiko-ochima-metaforas-amea-paredose-i-perifereia-kritis-sto-nomarchiako-somateio-amea-irakleioy"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -47,6 +15,52 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261211075636-news-kyvernoepithesi-sto-aerodromio-tis-sigkapoyris-ypeklapisan-prosopika-dedomena-1-7-ekat-epivaton",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/kyvernoepithesi-sto-aerodromio-tis-sigkapoyris-ypeklapisan-prosopika-dedomena-1-7-ekat-epivaton",
+      "title": "Κυβερνοεπίθεση στο αεροδρόμιο της Σιγκαπούρης – Υπεκλάπησαν προσωπικά δεδομένα 1,7 εκατ. επιβατών",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/sinkap.jpg",
+      "text": "Κυβερνοεπίθεση στο αεροδρόμιο της Σιγκαπούρης – Υπεκλάπησαν προσωπικά δεδομένα 1,7 εκατ. επιβατών",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-11T07:56:36.495Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/kyvernoepithesi-sto-aerodromio-tis-sigkapoyris-ypeklapisan-prosopika-dedomena-1-7-ekat-epivaton",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292765932156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292765932156174",
+          "at": "2026-12-11T07:56:54.688Z"
+        }
+      }
+    },
+    {
+      "id": "20261211075621-news-neo-eidiko-ochima-metaforas-amea-paredose-i-perifereia-kritis-sto-nomarchiako-somateio-amea-irakleioy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/neo-eidiko-ochima-metaforas-amea-paredose-i-perifereia-kritis-sto-nomarchiako-somateio-amea-irakleioy",
+      "title": "Νέο ειδικό όχημα μεταφοράς ΑμεΑ παρέδωσε η Περιφέρεια Κρήτης στο Νομαρχιακό Σωματείο ΑμεΑ Ηρακλείου",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/1-1.jpg",
+      "text": "Νέο ειδικό όχημα μεταφοράς ΑμεΑ παρέδωσε η Περιφέρεια Κρήτης στο Νομαρχιακό Σωματείο ΑμεΑ Ηρακλείου",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-11T07:56:21.879Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/neo-eidiko-ochima-metaforas-amea-paredose-i-perifereia-kritis-sto-nomarchiako-somateio-amea-irakleioy",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292765944156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292765944156174",
+          "at": "2026-12-11T07:56:58.180Z"
+        }
+      }
     },
     {
       "id": "20261210215635-news-epidoma-mitrotitas-anavathmizetai-i-ilektroniki-ypiresia-pote-tha-einai-xana-diathesimi",
@@ -4570,52 +4584,6 @@
           "id": "202690759587075_122291414456156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291414456156174",
           "at": "2026-11-30T19:56:54.189Z"
-        }
-      }
-    },
-    {
-      "id": "20261130195609-news-xekinisan-oi-pliromes-tis-prokatavolis-toy-tsek-se-agrotes-kai-ktinotrofoys-afora-500-000-dikaioychoys",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/agronews/xekinisan-oi-pliromes-tis-prokatavolis-toy-tsek-se-agrotes-kai-ktinotrofoys-afora-500-000-dikaioychoys",
-      "title": "Ξεκίνησαν οι πληρωμές της προκαταβολής του τσεκ σε αγρότες και κτηνοτρόφους-Αφορά 500.000 δικαιούχους",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/epidote.jpg",
-      "text": "Ξεκίνησαν οι πληρωμές της προκαταβολής του τσεκ σε αγρότες και κτηνοτρόφους-Αφορά 500.000 δικαιούχους",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-30T19:56:09.475Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/agronews/xekinisan-oi-pliromes-tis-prokatavolis-toy-tsek-se-agrotes-kai-ktinotrofoys-afora-500-000-dikaioychoys",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291414468156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291414468156174",
-          "at": "2026-11-30T19:56:56.826Z"
-        }
-      }
-    },
-    {
-      "id": "20261130195544-news-reyma-ayxiseis-sta-prasina-timologia-ton-dekemvrio-6os-synechomenos-minas-ayxiseon",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/reyma-ayxiseis-sta-prasina-timologia-ton-dekemvrio-6os-synechomenos-minas-ayxiseon",
-      "title": "Ρεύμα: Αυξήσεις στα «πράσινα» τιμολόγια τον Δεκέμβριο-6ος συνεχόμενος μήνας αυξήσεων",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/phphphph.jpg",
-      "text": "Ρεύμα: Αυξήσεις στα «πράσινα» τιμολόγια τον Δεκέμβριο-6ος συνεχόμενος μήνας αυξήσεων",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-30T19:55:44.842Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/reyma-ayxiseis-sta-prasina-timologia-ton-dekemvrio-6os-synechomenos-minas-ayxiseon",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291414480156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291414480156174",
-          "at": "2026-11-30T19:56:59.421Z"
         }
       }
     }
