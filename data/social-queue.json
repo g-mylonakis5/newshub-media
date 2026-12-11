@@ -1,38 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261211075930-news-poytin-kamia-prosorini-ekecheiria-stin-oykrania-epideixi-stratiotikis-ischyos-kai-minymata-pros-ti-dysi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/poytin-kamia-prosorini-ekecheiria-stin-oykrania-epideixi-stratiotikis-ischyos-kai-minymata-pros-ti-dysi",
-      "title": "Πούτιν: Καμία προσωρινή εκεχειρία στην Ουκρανία – Επίδειξη στρατιωτικής ισχύος και μηνύματα προς τη Δύση",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/ap26344374588207-768x512.jpg",
-      "text": "Πούτιν: Καμία προσωρινή εκεχειρία στην Ουκρανία – Επίδειξη στρατιωτικής ισχύος και μηνύματα προς τη Δύση",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-11T07:59:30.428Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/poytin-kamia-prosorini-ekecheiria-stin-oykrania-epideixi-stratiotikis-ischyos-kai-minymata-pros-ti-dysi"
-    },
-    {
-      "id": "20261211075857-news-aade-synergasia-me-tis-amerikanikes-arches-gia-tin-katapolemisi-toy-lathremporioy-kai-toy-oikonomikoy-egklimatos",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/aade-synergasia-me-tis-amerikanikes-arches-gia-tin-katapolemisi-toy-lathremporioy-kai-toy-oikonomikoy-egklimatos",
-      "title": "ΑΑΔΕ: Συνεργασία με τις αμερικανικές Αρχές για την καταπολέμηση του λαθρεμπορίου και του οικονομικού εγκλήματος",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/photo1_8.jpg",
-      "text": "ΑΑΔΕ: Συνεργασία με τις αμερικανικές Αρχές για την καταπολέμηση του λαθρεμπορίου και του οικονομικού εγκλήματος",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-11T07:58:57.411Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/aade-synergasia-me-tis-amerikanikes-arches-gia-tin-katapolemisi-toy-lathremporioy-kai-toy-oikonomikoy-egklimatos"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -47,6 +15,52 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261211075930-news-poytin-kamia-prosorini-ekecheiria-stin-oykrania-epideixi-stratiotikis-ischyos-kai-minymata-pros-ti-dysi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/poytin-kamia-prosorini-ekecheiria-stin-oykrania-epideixi-stratiotikis-ischyos-kai-minymata-pros-ti-dysi",
+      "title": "Πούτιν: Καμία προσωρινή εκεχειρία στην Ουκρανία – Επίδειξη στρατιωτικής ισχύος και μηνύματα προς τη Δύση",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/ap26344374588207-768x512.jpg",
+      "text": "Πούτιν: Καμία προσωρινή εκεχειρία στην Ουκρανία – Επίδειξη στρατιωτικής ισχύος και μηνύματα προς τη Δύση",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-11T07:59:30.428Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/poytin-kamia-prosorini-ekecheiria-stin-oykrania-epideixi-stratiotikis-ischyos-kai-minymata-pros-ti-dysi",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292766388156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292766388156174",
+          "at": "2026-12-11T07:59:46.383Z"
+        }
+      }
+    },
+    {
+      "id": "20261211075857-news-aade-synergasia-me-tis-amerikanikes-arches-gia-tin-katapolemisi-toy-lathremporioy-kai-toy-oikonomikoy-egklimatos",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/aade-synergasia-me-tis-amerikanikes-arches-gia-tin-katapolemisi-toy-lathremporioy-kai-toy-oikonomikoy-egklimatos",
+      "title": "ΑΑΔΕ: Συνεργασία με τις αμερικανικές Αρχές για την καταπολέμηση του λαθρεμπορίου και του οικονομικού εγκλήματος",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/photo1_8.jpg",
+      "text": "ΑΑΔΕ: Συνεργασία με τις αμερικανικές Αρχές για την καταπολέμηση του λαθρεμπορίου και του οικονομικού εγκλήματος",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-11T07:58:57.411Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/aade-synergasia-me-tis-amerikanikes-arches-gia-tin-katapolemisi-toy-lathremporioy-kai-toy-oikonomikoy-egklimatos",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292766412156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292766412156174",
+          "at": "2026-12-11T07:59:50.883Z"
+        }
+      }
     },
     {
       "id": "20261211075636-news-kyvernoepithesi-sto-aerodromio-tis-sigkapoyris-ypeklapisan-prosopika-dedomena-1-7-ekat-epivaton",
@@ -4570,52 +4584,6 @@
           "id": "202690759587075_122291426552156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291426552156174",
           "at": "2026-11-30T22:33:39.047Z"
-        }
-      }
-    },
-    {
-      "id": "20261130214300-news-to-paraskinio-tis-krisis-stis-scheseis-vartholomaioy-theofiloy-i-moscha-kai-i-prospatheia-epanaproseggisis-poy-nayagise",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/to-paraskinio-tis-krisis-stis-scheseis-vartholomaioy-theofiloy-i-moscha-kai-i-prospatheia-epanaproseggisis-poy-nayagise",
-      "title": "Το παρασκήνιο της κρίσης στις σχέσεις Βαρθολομαίου-Θεοφίλου-Η Μόσχα και η προσπάθεια επαναπροσέγγισης που ναυάγησε",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/vartholomaios_theofilos_maketa.jpg",
-      "text": "Το παρασκήνιο της κρίσης στις σχέσεις Βαρθολομαίου-Θεοφίλου-Η Μόσχα και η προσπάθεια επαναπροσέγγισης που ναυάγησε",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-30T21:43:00.279Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/to-paraskinio-tis-krisis-stis-scheseis-vartholomaioy-theofiloy-i-moscha-kai-i-prospatheia-epanaproseggisis-poy-nayagise",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291422922156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291422922156174",
-          "at": "2026-11-30T21:43:16.949Z"
-        }
-      }
-    },
-    {
-      "id": "20261130195637-news-ispania-paraitithike-apo-tin-igesia-ton-sosialiston-o-santseth-meta-tin-itta-stis-ekloges",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/ispania-paraitithike-apo-tin-igesia-ton-sosialiston-o-santseth-meta-tin-itta-stis-ekloges",
-      "title": "Ισπανία: Παραιτήθηκε από την ηγεσία των Σοσιαλιστών ο Σάντσεθ μετά την ήττα στις εκλογές",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/2026-11-30t102919z_2134308345_rc2ayoaddia7_rtrmadp_3_spain-election-psoe-scaled-1.jpg",
-      "text": "Ισπανία: Παραιτήθηκε από την ηγεσία των Σοσιαλιστών ο Σάντσεθ μετά την ήττα στις εκλογές",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-11-30T19:56:37.342Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/ispania-paraitithike-apo-tin-igesia-ton-sosialiston-o-santseth-meta-tin-itta-stis-ekloges",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291414456156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291414456156174",
-          "at": "2026-11-30T19:56:54.189Z"
         }
       }
     }
