@@ -1,6 +1,54 @@
 {
   "posts": [
     {
+      "id": "20261211170530-news-christoforos-papakaliatis-gia-to-maestro-theoroysa-oti-stoys-iroes-axize-ena-kalytero-finale",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/sugar/christoforos-papakaliatis-gia-to-maestro-theoroysa-oti-stoys-iroes-axize-ena-kalytero-finale",
+      "title": "Χριστόφορος Παπακαλιάτης για το “maestro: «Θεωρούσα ότι στους ήρωες άξιζε ένα καλύτερο φινάλε»",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/papakaliates-chr.jpg",
+      "text": "Χριστόφορος Παπακαλιάτης για το “maestro: «Θεωρούσα ότι στους ήρωες άξιζε ένα καλύτερο φινάλε»",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-11T17:05:30.169Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/sugar/christoforos-papakaliatis-gia-to-maestro-theoroysa-oti-stoys-iroes-axize-ena-kalytero-finale"
+    },
+    {
+      "id": "20261211170457-news-anoikti-ekdilosi-tis-perifereias-kritis-gia-tin-kainotomo-epicheirimatikotita-sto-elmepa",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/anoikti-ekdilosi-tis-perifereias-kritis-gia-tin-kainotomo-epicheirimatikotita-sto-elmepa",
+      "title": "Ανοικτή εκδήλωση της Περιφέρειας Κρήτης  για την καινοτόμο επιχειρηματικότητα στο ΕΛΜΕΠΑ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/apo-tis-idees-2026-1024x576.jpg",
+      "text": "Ανοικτή εκδήλωση της Περιφέρειας Κρήτης  για την καινοτόμο επιχειρηματικότητα στο ΕΛΜΕΠΑ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-11T17:04:57.605Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/anoikti-ekdilosi-tis-perifereias-kritis-gia-tin-kainotomo-epicheirimatikotita-sto-elmepa"
+    },
+    {
+      "id": "20261211170433-news-groilandia-mple-pagos-nea-ekthesi-toy-dr-gianni-tzortzi-ston-agio-nikolao",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/istoria-politismos/groilandia-mple-pagos-nea-ekthesi-toy-dr-gianni-tzortzi-ston-agio-nikolao",
+      "title": "Γροιλανδία «Μπλε Πάγος» Νέα έκθεση του Δρ. Γιάννη Τζώρτζη στον Άγιο Νικόλαο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/dsc_1791.jpg",
+      "text": "Γροιλανδία «Μπλε Πάγος» Νέα έκθεση του Δρ. Γιάννη Τζώρτζη στον Άγιο Νικόλαο",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-11T17:04:33.919Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/istoria-politismos/groilandia-mple-pagos-nea-ekthesi-toy-dr-gianni-tzortzi-ston-agio-nikolao"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -15,52 +63,6 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
-    },
-    {
-      "id": "20261211170457-news-anoikti-ekdilosi-tis-perifereias-kritis-gia-tin-kainotomo-epicheirimatikotita-sto-elmepa",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/anoikti-ekdilosi-tis-perifereias-kritis-gia-tin-kainotomo-epicheirimatikotita-sto-elmepa",
-      "title": "Ανοικτή εκδήλωση της Περιφέρειας Κρήτης  για την καινοτόμο επιχειρηματικότητα στο ΕΛΜΕΠΑ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/apo-tis-idees-2026-1024x576.jpg",
-      "text": "Ανοικτή εκδήλωση της Περιφέρειας Κρήτης  για την καινοτόμο επιχειρηματικότητα στο ΕΛΜΕΠΑ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-11T17:04:57.605Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/anoikti-ekdilosi-tis-perifereias-kritis-gia-tin-kainotomo-epicheirimatikotita-sto-elmepa",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292816110156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292816110156174",
-          "at": "2026-12-11T17:05:16.278Z"
-        }
-      }
-    },
-    {
-      "id": "20261211170433-news-groilandia-mple-pagos-nea-ekthesi-toy-dr-gianni-tzortzi-ston-agio-nikolao",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/istoria-politismos/groilandia-mple-pagos-nea-ekthesi-toy-dr-gianni-tzortzi-ston-agio-nikolao",
-      "title": "Γροιλανδία «Μπλε Πάγος» Νέα έκθεση του Δρ. Γιάννη Τζώρτζη στον Άγιο Νικόλαο",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/dsc_1791.jpg",
-      "text": "Γροιλανδία «Μπλε Πάγος» Νέα έκθεση του Δρ. Γιάννη Τζώρτζη στον Άγιο Νικόλαο",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-11T17:04:33.919Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/istoria-politismos/groilandia-mple-pagos-nea-ekthesi-toy-dr-gianni-tzortzi-ston-agio-nikolao",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292816158156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292816158156174",
-          "at": "2026-12-11T17:05:20.029Z"
-        }
-      }
     },
     {
       "id": "20261211082501-news-mitsotakis-stoichima-i-sygkratisi-ton-timon-enopsei-christoygennon-oi-paremvaseis-gia-ti-viomichania",
@@ -4584,6 +4586,52 @@
           "id": "202690759587075_122291462792156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291462792156174",
           "at": "2026-12-01T05:29:27.413Z"
+        }
+      }
+    },
+    {
+      "id": "20261130224906-news-sta-kagkela-agrotes-kai-ktinotrofoi-gia-to-neo-fiasko-pliromis-tis-prokatavolis-ton-epidotiseon",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/sta-kagkela-agrotes-kai-ktinotrofoi-gia-to-neo-fiasko-pliromis-tis-prokatavolis-ton-epidotiseon",
+      "title": "Στα κάγκελα αγρότες και κτηνοτρόφοι για το νέο φιάσκο πληρωμής της προκαταβολής των επιδοτήσεων",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/shutterstock_1252994416.jpg",
+      "text": "Στα κάγκελα αγρότες και κτηνοτρόφοι για το νέο φιάσκο πληρωμής της προκαταβολής των επιδοτήσεων",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-11-30T22:49:06.640Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/sta-kagkela-agrotes-kai-ktinotrofoi-gia-to-neo-fiasko-pliromis-tis-prokatavolis-ton-epidotiseon",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291427638156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291427638156174",
+          "at": "2026-11-30T22:49:23.319Z"
+        }
+      }
+    },
+    {
+      "id": "20261130224730-news-irakleio-paremvasi-sto-ds-gia-toys-aplirotoys-moysikoys-poy-zitoyn-ta-dedoyleymena-toys-ti-lene-gia-depanal-kai-christoygenniatiko-stolismo",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/irakleio-paremvasi-sto-ds-gia-toys-aplirotoys-moysikoys-poy-zitoyn-ta-dedoyleymena-toys-ti-lene-gia-depanal-kai-christoygenniatiko-stolismo",
+      "title": "Ηράκλειο: Παρέμβαση στο ΔΣ για τους απλήρωτους μουσικούς που ζητούν τα δεδουλευμένα τους - Τι λενε για ΔΕΠΑΝΑΛ και χριστουγεννιάτικο στολισμό",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/lotzia-ds.jpg",
+      "text": "Ηράκλειο: Παρέμβαση στο ΔΣ για τους απλήρωτους μουσικούς που ζητούν τα δεδουλευμένα τους - Τι λενε για ΔΕΠΑΝΑΛ και χριστουγεννιάτικο στολισμό",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-11-30T22:47:30.707Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/irakleio-paremvasi-sto-ds-gia-toys-aplirotoys-moysikoys-poy-zitoyn-ta-dedoyleymena-toys-ti-lene-gia-depanal-kai-christoygenniatiko-stolismo",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291427566156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291427566156174",
+          "at": "2026-11-30T22:47:48.435Z"
         }
       }
     }
