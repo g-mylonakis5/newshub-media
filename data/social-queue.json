@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261211180825-news-eody-entopistikan-stin-ellada-tria-kroysmata-tis-neas-ypoparallagis-toy-koronoioy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ygeia/eody-entopistikan-stin-ellada-tria-kroysmata-tis-neas-ypoparallagis-toy-koronoioy",
+      "title": "ΕΟΔΥ: Εντοπίστηκαν στην Ελλάδα τρία κρούσματα της νέας υποπαραλλαγής του κορονοϊού",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/ios-tehniti-noimosini.jpg",
+      "text": "ΕΟΔΥ: Εντοπίστηκαν στην Ελλάδα τρία κρούσματα της νέας υποπαραλλαγής του κορονοϊού",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-11T18:08:25.001Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ygeia/eody-entopistikan-stin-ellada-tria-kroysmata-tis-neas-ypoparallagis-toy-koronoioy"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
