@@ -1,5 +1,29 @@
 [
   {
+    "id": "domna-michailidoy-epipleon-7-000-paidia-apoktoyn-voucher-gia-vrefonipiakoys-kai-paidikoys-stathmoys",
+    "title": "Δόμνα Μιχαηλίδου: Επιπλέον 7.000 παιδιά αποκτούν Voucher για βρεφονηπιακούς και παιδικούς σταθμούς",
+    "url": "https://www.newshub.gr/el/ellada/domna-michailidoy-epipleon-7-000-paidia-apoktoyn-voucher-gia-vrefonipiakoys-kai-paidikoys-stathmoys",
+    "date": "2026-12-11T21:30:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/mixailidou.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/mixailidou.jpg",
+    "summary": "Επιπλέον 6.996 παιδιά αποκτούν voucher για τη φιλοξενία τους σε βρεφικούς, παιδικούς, βρεφονηπιακούς σταθμούς και σταθμούς ολοκληρωμένης φροντίδας, στο πλαίσ...",
+    "author": null,
+    "featured": false
+  },
+  {
+    "id": "chania-ektelestis-toy-gianni-makri-o-varypoinitis-poy-skotose-ton-kratoymeno-stis-fylakes-agyias",
+    "title": "Χανιά: Εκτελεστής του Γιάννη Μακρή ο βαρυποινίτης που σκότωσε τον κρατούμενο στις φυλακές Αγυιάς",
+    "url": "https://www.newshub.gr/el/kriti/chania-ektelestis-toy-gianni-makri-o-varypoinitis-poy-skotose-ton-kratoymeno-stis-fylakes-agyias",
+    "date": "2026-12-11T21:20:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/fylakes-xania.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/fylakes-xania.jpg",
+    "summary": "Νέα στοιχεία έρχονται στο φως της δημοσιότητας από την δολοφονία που σημειώθηκε στο κατάστημα κράτησης «Κρήτη 1», στην Αγυιά Χανίων (ΔΕΙΤΕ ΕΔΩ).\r...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "mykonos-entopistike-kommati-poy-feretai-na-anikei-se-stratiotiko-drone",
     "title": "Μύκονος: Εντοπίστηκε κομμάτι που φέρεται να ανήκει σε στρατιωτικό Drone",
     "url": "https://www.newshub.gr/el/ellada/mykonos-entopistike-kommati-poy-feretai-na-anikei-se-stratiotiko-drone",
@@ -9,7 +33,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/drone_mykonos_mk.jpg",
     "summary": "Ένα κομμάτι που φέρεται να ανήκει σε στρατιωτικό drone ξεβράστηκε το μεσημέρι της Παρασκευής (11/12) στις ακτές της Μυκόνου.\r\n\r\nΠιο συγκεκριμένα, όπως αναφέρ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "kileler-42chronos-kataplakothike-apo-mpales-zootrofon",
@@ -7200,30 +7224,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/elaiolado-16.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/7-12/elaiolado-16.jpg",
     "summary": "Την ενεργοποίηση του μέτρου της ιδιωτικής αποθεματοποίησης ελαιολάδου ζητά ο πρόεδρος της ΕΑΣ Ηρακλείου Σταύρος Γαβαλάς από τον Υπουργό Αγροτικής Ανάπτυξης μ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "arkalochori-trapeza-kataschese-tin-v-dosi-tis-arogis-seismopliktoy-entoni-diamartyria",
-    "title": "Αρκαλοχώρι: Τράπεζα κατάσχεσε την β δόση της αρωγής σεισμόπληκτου-Έντονη διαμαρτυρία",
-    "url": "https://www.newshub.gr/el/kriti/arkalochori-trapeza-kataschese-tin-v-dosi-tis-arogis-seismopliktoy-entoni-diamartyria",
-    "date": "2026-12-07T09:35:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/seismos-arkalohori-kriti-crete-earthquake2.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/7-12/seismos-arkalohori-kriti-crete-earthquake2.jpg",
-    "summary": "Καταγγελία σεισμόπληκτου πολίτη για κατάσχεση της β αρωγής που έλαβε από τράπεζα έφθασε στα γραφεία του Συλλόγου Σεισμόπληκτων Μινώα Πεδιάδας &quot...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "i-eforia-xananoigei-diloseis-klironomias-ravasakia-gia-palia-e9",
-    "title": "Η εφορία ξανανοίγει δηλώσεις κληρονομιάς-Ραβασάκια για παλιά Ε9",
-    "url": "https://www.newshub.gr/el/oikonomia/i-eforia-xananoigei-diloseis-klironomias-ravasakia-gia-palia-e9",
-    "date": "2026-12-07T09:30:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/1499911-aade_930_3.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/7-12/1499911-aade_930_3.jpg",
-    "summary": "Παλιά Ε9 που υποβλήθηκαν εκπρόθεσμα και φοροαπαλλαγές που χορηγήθηκαν σε 870 δηλώσεις κληρονομιάς μπαίνουν στο στόχαστρο της ΑΑΔΕ.\r\n\r\nΓια τα Ε9 η εφορία έχει...",
     "author": null,
     "featured": false
   },
