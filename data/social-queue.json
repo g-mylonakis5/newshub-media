@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261211082414-news-ite-nea-simantiki-chrimatodotisi-apo-to-eyropaiko-symvoylio-ereynas",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/ite-nea-simantiki-chrimatodotisi-apo-to-eyropaiko-symvoylio-ereynas",
+      "title": "ΙΤΕ: Νέα σημαντική χρηματοδότηση από το Ευρωπαϊκό Συμβούλιο Έρευνας",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/banalopoulou.jpg",
+      "text": "ΙΤΕ: Νέα σημαντική χρηματοδότηση από το Ευρωπαϊκό Συμβούλιο Έρευνας",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-11T08:24:14.340Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/ite-nea-simantiki-chrimatodotisi-apo-to-eyropaiko-symvoylio-ereynas"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
