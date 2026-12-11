@@ -1,70 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261211210201-news-nea-epikoinonia-gerapetriti-ampntelati-symfonia-gia-stirixi-ton-prospatheion-apoklimakosis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/nea-epikoinonia-gerapetriti-ampntelati-symfonia-gia-stirixi-ton-prospatheion-apoklimakosis",
-      "title": "Νέα επικοινωνία Γεραπετρίτη – Αμπντελάτι: Συμφωνία για στήριξη των προσπαθειών αποκλιμάκωσης",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/gerapetritis-abdelatty-mak.jpg",
-      "text": "Νέα επικοινωνία Γεραπετρίτη – Αμπντελάτι: Συμφωνία για στήριξη των προσπαθειών αποκλιμάκωσης",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-11T21:02:01.410Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/nea-epikoinonia-gerapetriti-ampntelati-symfonia-gia-stirixi-ton-prospatheion-apoklimakosis"
-    },
-    {
-      "id": "20261211210142-news-nea-selida-sto-israil-psifo-empistosynis-pire-i-kyvernisi-aizenkot",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/nea-selida-sto-israil-psifo-empistosynis-pire-i-kyvernisi-aizenkot",
-      "title": "Νέα σελίδα στο Ισραήλ: Ψήφο εμπιστοσύνης πήρε η κυβέρνηση Άιζενκοτ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/eisenkot_new_mk.jpg",
-      "text": "Νέα σελίδα στο Ισραήλ: Ψήφο εμπιστοσύνης πήρε η κυβέρνηση Άιζενκοτ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-11T21:01:42.943Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/nea-selida-sto-israil-psifo-empistosynis-pire-i-kyvernisi-aizenkot"
-    },
-    {
-      "id": "20261211210048-news-metanastes-vrethikan-oi-diakinites-ton-proigoymenon-karavanion-8",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/metanastes-vrethikan-oi-diakinites-ton-proigoymenon-karavanion-8",
-      "title": "Μετανάστες: Βρέθηκαν οι διακινητές των προηγούμενων καραβανιών",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/metanastesssssssssss.jpg",
-      "text": "Μετανάστες: Βρέθηκαν οι διακινητές των προηγούμενων καραβανιών",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-11T21:00:48.143Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/metanastes-vrethikan-oi-diakinites-ton-proigoymenon-karavanion-8"
-    },
-    {
-      "id": "20261211210018-news-kyriakos-pierrakakis-apo-vryxelles-to-psifiako-eyro-einai-kathoristiko-gia-tin-kyriarchia-tis-eyropis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/kyriakos-pierrakakis-apo-vryxelles-to-psifiako-eyro-einai-kathoristiko-gia-tin-kyriarchia-tis-eyropis",
-      "title": "Κυριάκος Πιερρακάκης από Βρυξέλλες: Το ψηφιακό ευρώ είναι καθοριστικό για την κυριαρχία της Ευρώπης",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/pierrakakis.jpg",
-      "text": "Κυριάκος Πιερρακάκης από Βρυξέλλες: Το ψηφιακό ευρώ είναι καθοριστικό για την κυριαρχία της Ευρώπης",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-11T21:00:18.343Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/kyriakos-pierrakakis-apo-vryxelles-to-psifiako-eyro-einai-kathoristiko-gia-tin-kyriarchia-tis-eyropis"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -79,6 +15,98 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261211210201-news-nea-epikoinonia-gerapetriti-ampntelati-symfonia-gia-stirixi-ton-prospatheion-apoklimakosis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/nea-epikoinonia-gerapetriti-ampntelati-symfonia-gia-stirixi-ton-prospatheion-apoklimakosis",
+      "title": "Νέα επικοινωνία Γεραπετρίτη – Αμπντελάτι: Συμφωνία για στήριξη των προσπαθειών αποκλιμάκωσης",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/gerapetritis-abdelatty-mak.jpg",
+      "text": "Νέα επικοινωνία Γεραπετρίτη – Αμπντελάτι: Συμφωνία για στήριξη των προσπαθειών αποκλιμάκωσης",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-11T21:02:01.410Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/nea-epikoinonia-gerapetriti-ampntelati-symfonia-gia-stirixi-ton-prospatheion-apoklimakosis",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292838430156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292838430156174",
+          "at": "2026-12-11T21:02:41.658Z"
+        }
+      }
+    },
+    {
+      "id": "20261211210142-news-nea-selida-sto-israil-psifo-empistosynis-pire-i-kyvernisi-aizenkot",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/nea-selida-sto-israil-psifo-empistosynis-pire-i-kyvernisi-aizenkot",
+      "title": "Νέα σελίδα στο Ισραήλ: Ψήφο εμπιστοσύνης πήρε η κυβέρνηση Άιζενκοτ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/eisenkot_new_mk.jpg",
+      "text": "Νέα σελίδα στο Ισραήλ: Ψήφο εμπιστοσύνης πήρε η κυβέρνηση Άιζενκοτ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-11T21:01:42.943Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/nea-selida-sto-israil-psifo-empistosynis-pire-i-kyvernisi-aizenkot",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292838454156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292838454156174",
+          "at": "2026-12-11T21:02:44.626Z"
+        }
+      }
+    },
+    {
+      "id": "20261211210048-news-metanastes-vrethikan-oi-diakinites-ton-proigoymenon-karavanion-8",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/metanastes-vrethikan-oi-diakinites-ton-proigoymenon-karavanion-8",
+      "title": "Μετανάστες: Βρέθηκαν οι διακινητές των προηγούμενων καραβανιών",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/metanastesssssssssss.jpg",
+      "text": "Μετανάστες: Βρέθηκαν οι διακινητές των προηγούμενων καραβανιών",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-11T21:00:48.143Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/metanastes-vrethikan-oi-diakinites-ton-proigoymenon-karavanion-8",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292838478156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292838478156174",
+          "at": "2026-12-11T21:02:47.243Z"
+        }
+      }
+    },
+    {
+      "id": "20261211210018-news-kyriakos-pierrakakis-apo-vryxelles-to-psifiako-eyro-einai-kathoristiko-gia-tin-kyriarchia-tis-eyropis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/kyriakos-pierrakakis-apo-vryxelles-to-psifiako-eyro-einai-kathoristiko-gia-tin-kyriarchia-tis-eyropis",
+      "title": "Κυριάκος Πιερρακάκης από Βρυξέλλες: Το ψηφιακό ευρώ είναι καθοριστικό για την κυριαρχία της Ευρώπης",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/pierrakakis.jpg",
+      "text": "Κυριάκος Πιερρακάκης από Βρυξέλλες: Το ψηφιακό ευρώ είναι καθοριστικό για την κυριαρχία της Ευρώπης",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-11T21:00:18.343Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/kyriakos-pierrakakis-apo-vryxelles-to-psifiako-eyro-einai-kathoristiko-gia-tin-kyriarchia-tis-eyropis",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292838514156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292838514156174",
+          "at": "2026-12-11T21:02:50.878Z"
+        }
+      }
     },
     {
       "id": "20261211182310-news-kampanaki-ellina-epistimona-gia-tin-kriti-se-periptosi-megaloy-tsoynami-den-eimaste-thorakismenoi",
@@ -4557,98 +4585,6 @@
           "id": "202690759587075_122291520866156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291520866156174",
           "at": "2026-12-01T16:18:37.631Z"
-        }
-      }
-    },
-    {
-      "id": "20261201161719-news-epikefalis-ethnikis-archis-kyvernoasfaleias-gnosti-omada-kinezon-chaker-piso-apo-tin-epithesi-sto-ypoyrgeio-exoterikon",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/epikefalis-ethnikis-archis-kyvernoasfaleias-gnosti-omada-kinezon-chaker-piso-apo-tin-epithesi-sto-ypoyrgeio-exoterikon",
-      "title": "Επικεφαλής Εθνικής Αρχής Κυβερνοασφάλειας: Γνωστή ομάδα κινέζων χάκερ πίσω από την επίθεση στο υπουργείο Εξωτερικών",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/ypourgeio-exoterikon.jpg",
-      "text": "Επικεφαλής Εθνικής Αρχής Κυβερνοασφάλειας: Γνωστή ομάδα κινέζων χάκερ πίσω από την επίθεση στο υπουργείο Εξωτερικών",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-01T16:17:19.238Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/epikefalis-ethnikis-archis-kyvernoasfaleias-gnosti-omada-kinezon-chaker-piso-apo-tin-epithesi-sto-ypoyrgeio-exoterikon",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291520794156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291520794156174",
-          "at": "2026-12-01T16:17:47.573Z"
-        }
-      }
-    },
-    {
-      "id": "20261201155920-news-scholeia-pote-kleinoyn-gia-christoygenna-pote-anoigoyn-xana",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/scholeia-pote-kleinoyn-gia-christoygenna-pote-anoigoyn-xana",
-      "title": "Σχολεία: Πότε κλείνουν για Χριστούγεννα - Πότε ανοίγουν ξανά",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/scholeio.jpg",
-      "text": "Σχολεία: Πότε κλείνουν για Χριστούγεννα - Πότε ανοίγουν ξανά",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-01T15:59:20.687Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/scholeia-pote-kleinoyn-gia-christoygenna-pote-anoigoyn-xana",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291519078156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291519078156174",
-          "at": "2026-12-01T15:59:41.472Z"
-        }
-      }
-    },
-    {
-      "id": "20261201154330-news-kriti-kraygi-agonias-apo-toys-astynomikoys-gia-tin-asfyktiki-piesi-poy-dechontai-logo-ton-metanasteytikon-roon",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/kriti-kraygi-agonias-apo-toys-astynomikoys-gia-tin-asfyktiki-piesi-poy-dechontai-logo-ton-metanasteytikon-roon",
-      "title": "Κρήτη: Κραυγή αγωνίας από τους αστυνομικούς για την ασφυκτική πίεση που δέχονται λόγω των μεταναστευτικών ροών",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/errphnrtphn.jpg",
-      "text": "Κρήτη: Κραυγή αγωνίας από τους αστυνομικούς για την ασφυκτική πίεση που δέχονται λόγω των μεταναστευτικών ροών",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-01T15:43:30.773Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/kriti-kraygi-agonias-apo-toys-astynomikoys-gia-tin-asfyktiki-piesi-poy-dechontai-logo-ton-metanasteytikon-roon",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291517866156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291517866156174",
-          "at": "2026-12-01T15:43:48.277Z"
-        }
-      }
-    },
-    {
-      "id": "20261201150154-news-eyropi-kleinoyn-to-ena-meta-to-allo-ta-synora-me-ti-rosia",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/eyropi-kleinoyn-to-ena-meta-to-allo-ta-synora-me-ti-rosia",
-      "title": "Ευρώπη: Κλείνουν το ένα μετά το άλλο τα σύνορα με τη Ρωσία",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/cheimerina-synora-ston-narba.jpg",
-      "text": "Ευρώπη: Κλείνουν το ένα μετά το άλλο τα σύνορα με τη Ρωσία",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-01T15:01:54.933Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/eyropi-kleinoyn-to-ena-meta-to-allo-ta-synora-me-ti-rosia",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291514698156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291514698156174",
-          "at": "2026-12-01T15:02:11.679Z"
         }
       }
     }
