@@ -1,38 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261211175745-news-mesara-thlipsi-gia-ton-45chrono-ierea-poy-efyge-apo-ti-zoi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/mesara-thlipsi-gia-ton-45chrono-ierea-poy-efyge-apo-ti-zoi",
-      "title": "Μεσαρά: Θλίψη για τον 45χρονο ιερέα, που έφυγε από τη ζωή",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/keria_ekklisia.jpg",
-      "text": "Μεσαρά: Θλίψη για τον 45χρονο ιερέα, που έφυγε από τη ζωή",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-11T17:57:45.554Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/mesara-thlipsi-gia-ton-45chrono-ierea-poy-efyge-apo-ti-zoi"
-    },
-    {
-      "id": "20261211175721-news-ypoyrgoi-toy-netaniachoy-arnoyntai-tin-paradosi-paralavi-den-einai-nomimoi-oi-diadochoi-mas",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/ypoyrgoi-toy-netaniachoy-arnoyntai-tin-paradosi-paralavi-den-einai-nomimoi-oi-diadochoi-mas",
-      "title": "Υπουργοί του Νετανιάχου αρνούνται την παράδοση-παραλαβή: «Δεν είναι νόμιμοι οι διάδοχοί μας»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/gvir_smotrich.jpg",
-      "text": "Υπουργοί του Νετανιάχου αρνούνται την παράδοση-παραλαβή: «Δεν είναι νόμιμοι οι διάδοχοί μας»",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-11T17:57:21.353Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/ypoyrgoi-toy-netaniachoy-arnoyntai-tin-paradosi-paralavi-den-einai-nomimoi-oi-diadochoi-mas"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -47,6 +15,52 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261211175745-news-mesara-thlipsi-gia-ton-45chrono-ierea-poy-efyge-apo-ti-zoi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/mesara-thlipsi-gia-ton-45chrono-ierea-poy-efyge-apo-ti-zoi",
+      "title": "Μεσαρά: Θλίψη για τον 45χρονο ιερέα, που έφυγε από τη ζωή",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/keria_ekklisia.jpg",
+      "text": "Μεσαρά: Θλίψη για τον 45χρονο ιερέα, που έφυγε από τη ζωή",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-11T17:57:45.554Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/mesara-thlipsi-gia-ton-45chrono-ierea-poy-efyge-apo-ti-zoi",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292822932156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292822932156174",
+          "at": "2026-12-11T17:58:09.507Z"
+        }
+      }
+    },
+    {
+      "id": "20261211175721-news-ypoyrgoi-toy-netaniachoy-arnoyntai-tin-paradosi-paralavi-den-einai-nomimoi-oi-diadochoi-mas",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/ypoyrgoi-toy-netaniachoy-arnoyntai-tin-paradosi-paralavi-den-einai-nomimoi-oi-diadochoi-mas",
+      "title": "Υπουργοί του Νετανιάχου αρνούνται την παράδοση-παραλαβή: «Δεν είναι νόμιμοι οι διάδοχοί μας»",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/gvir_smotrich.jpg",
+      "text": "Υπουργοί του Νετανιάχου αρνούνται την παράδοση-παραλαβή: «Δεν είναι νόμιμοι οι διάδοχοί μας»",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-11T17:57:21.353Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/ypoyrgoi-toy-netaniachoy-arnoyntai-tin-paradosi-paralavi-den-einai-nomimoi-oi-diadochoi-mas",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292822944156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292822944156174",
+          "at": "2026-12-11T17:58:12.895Z"
+        }
+      }
     },
     {
       "id": "20261211170530-news-christoforos-papakaliatis-gia-to-maestro-theoroysa-oti-stoys-iroes-axize-ena-kalytero-finale",
@@ -4571,51 +4585,6 @@
           "id": "202690759587075_122291493962156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291493962156174",
           "at": "2026-12-01T11:07:31.677Z"
-        }
-      }
-    },
-    {
-      "id": "20261201054140-news-irakleio-se-epifylaki-el-as-kai-limeniko-sto-kleisto-gipedo-ypo-to-fovo-epeisodion-anamesa-stoys-metanastes",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/irakleio-se-epifylaki-el-as-kai-limeniko-sto-kleisto-gipedo-ypo-to-fovo-epeisodion-anamesa-stoys-metanastes",
-      "title": "Ηράκλειο: Σε επιφυλακή ΕΛ.ΑΣ. και Λιμενικό στο κλειστό γήπεδο υπό το φόβο επεισοδίων ανάμεσα στους μετανάστες",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/aaaaa.jpg",
-      "text": "Ηράκλειο: Σε επιφυλακή ΕΛ.ΑΣ. και Λιμενικό στο κλειστό γήπεδο υπό το φόβο επεισοδίων ανάμεσα στους μετανάστες",
-      "targets": [
-        "facebook"
-      ],
-      "status": "done",
-      "at": "2026-12-01T05:41:40.697Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/irakleio-se-epifylaki-el-as-kai-limeniko-sto-kleisto-gipedo-ypo-to-fovo-epeisodion-anamesa-stoys-metanastes",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291464748156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291464748156174",
-          "at": "2026-12-01T05:41:57.980Z"
-        }
-      }
-    },
-    {
-      "id": "20261201054104-news-vretania-o-anti-mpernam-paradechtike-oti-i-kyvernoepithesi-sto-ypoyrgeio-ergasias-egine-me-ti-voitheia-ai",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/vretania-o-anti-mpernam-paradechtike-oti-i-kyvernoepithesi-sto-ypoyrgeio-ergasias-egine-me-ti-voitheia-ai",
-      "title": "Βρετανία: Ο Άντι Μπέρναμ παραδέχτηκε ότι η κυβερνοεπίθεση στο υπουργείο Εργασίας έγινε με τη βοήθεια AΙ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/30-11/bernam.jpg",
-      "text": "Βρετανία: Ο Άντι Μπέρναμ παραδέχτηκε ότι η κυβερνοεπίθεση στο υπουργείο Εργασίας έγινε με τη βοήθεια AΙ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-01T05:41:04.867Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/vretania-o-anti-mpernam-paradechtike-oti-i-kyvernoepithesi-sto-ypoyrgeio-ergasias-egine-me-ti-voitheia-ai",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291464508156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291464508156174",
-          "at": "2026-12-01T05:41:20.413Z"
         }
       }
     }
