@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261211180959-news-ektos-leitoyrgias-taxis-kai-gov-gr-to-savvato-logo-neas-anavathmisis-oi-ores-tis-diakopis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/ektos-leitoyrgias-taxis-kai-gov-gr-to-savvato-logo-neas-anavathmisis-oi-ores-tis-diakopis",
+      "title": "Εκτός λειτουργίας Taxis και Gov.gr το Σάββατο λόγω νέας αναβάθμισης-Οι ώρες της διακοπής",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/jythg.jpg",
+      "text": "Εκτός λειτουργίας Taxis και Gov.gr το Σάββατο λόγω νέας αναβάθμισης-Οι ώρες της διακοπής",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-11T18:09:59.885Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/ektos-leitoyrgias-taxis-kai-gov-gr-to-savvato-logo-neas-anavathmisis-oi-ores-tis-diakopis"
+    },
+    {
       "id": "20261211180938-news-se-sovari-katastasi-nosileyetai-o-dimarchos-agias-paraskeyis-giannis-mylonakis",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/ellada/se-sovari-katastasi-nosileyetai-o-dimarchos-agias-paraskeyis-giannis-mylonakis",
