@@ -1,5 +1,17 @@
 [
   {
+    "id": "nees-draseis-steiroseon-adespoton-kai-despozomenon-zoon-syntrofias-sto-rethymno",
+    "title": "Νέες δράσεις στειρώσεων αδέσποτων και δεσποζόμενων ζώων συντροφιάς στο Ρέθυμνο",
+    "url": "https://www.newshub.gr/el/kriti/nees-draseis-steiroseon-adespoton-kai-despozomenon-zoon-syntrofias-sto-rethymno",
+    "date": "2026-12-11T09:40:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/ta-adespota-zoa-einai-efthyni-olon-i-adiaforia-einai-synenochi.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/ta-adespota-zoa-einai-efthyni-olon-i-adiaforia-einai-synenochi.jpg",
+    "summary": "Η Διεύθυνση Περιβάλλοντος και Αγροτικής Ανάπτυξης του Δήμου Ρεθύμνης, ενημερώνει τους δημότες ότι θα πραγματοποιηθούν νέες δράσεις στειρώσεων αδέ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "stin-plateia-eleytherias-to-christoygenniatiko-pazari-tis-iliachtidas",
     "title": "Στην πλατεία Ελευθερίας το χριστουγεννιάτικο παζάρι της Ηλιαχτίδας",
     "url": "https://www.newshub.gr/el/kriti/stin-plateia-eleytherias-to-christoygenniatiko-pazari-tis-iliachtidas",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/elia.jpg",
     "summary": "Ο Παγκρήτιος Σύλλογος Γονέων και Φίλων Παιδιών με Νεοπλασία ΗΛΙΑΧΤΙΔΑ οργανώνει και φέτος Χριστουγεννιάτικο παζάρι.\r\n\r\nΌπως αναφέρει σε ανακοίνωση του: ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "epistoli-karamalaki-gia-ton-eortastiko-stolismo-sto-irakleio",
@@ -7216,18 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/podosphairo-ethnike-ape.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/6-12/podosphairo-ethnike-ape.jpg",
     "summary": "Η γαλανόλευκη βρίσκεται και πάλι (μετά από 13 χρόνια) στο πρώτο γκρουπ δυναμικότητας, κάτι που αυτομάτως σημαίνει πως θα αποφύγει δυνατούς αντιπάλους στο δρό...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "kyvernoepithesi-sti-geniki-grammateia-pliroforiakon-systimaton-na-allazete-sychna-kodikoys-i-systasi-pros-toys-polites",
-    "title": "Κυβερνοεπίθεση στη Γενική Γραμματεία Πληροφοριακών Συστημάτων: «Να αλλάζετε συχνά κωδικούς» η σύσταση προς τους πολίτες",
-    "url": "https://www.newshub.gr/el/ellada/kyvernoepithesi-sti-geniki-grammateia-pliroforiakon-systimaton-na-allazete-sychna-kodikoys-i-systasi-pros-toys-polites",
-    "date": "2026-12-06T09:50:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/ypologistes-ape.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/6-12/ypologistes-ape.jpg",
-    "summary": "Παραμένει σε εξέλιξη η κυβερνοεπίθεση στη Γενική Γραμματεία Πληροφοριακών Συστημάτων του υπουργείου Ψηφιακής Διακυβέρνησης.\r\n\r\nΌπως ανέφερε ο Γενικός Γραμματ...",
     "author": null,
     "featured": false
   },
