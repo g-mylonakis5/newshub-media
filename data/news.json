@@ -9,6 +9,18 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/12-12/aigyptos-anaskafes.jpg",
     "summary": "Μια αιγυπτιακή αρχαιολογική αποστολή, με επικεφαλής τον παγκοσμίου φήμης αρχαιολόγο Δρ. Ζάχι Χαουάς, πραγματοποίησε μια πρωτοποριακή ανακάλυψη κοντά στο Ναό ...",
     "author": null,
+    "featured": false
+  },
+  {
+    "id": "aprostateytoi-metanastes-sto-limani-toy-irakleioy-sovares-kataggelies-gia-tis-synthikes-filoxenias-toys",
+    "title": "Απροστάτευτοι μετανάστες στο λιμάνι του Ηρακλείου – Σοβαρές καταγγελίες για τις συνθήκες φιλοξενίας τους",
+    "url": "https://www.newshub.gr/el/kriti/aprostateytoi-metanastes-sto-limani-toy-irakleioy-sovares-kataggelies-gia-tis-synthikes-filoxenias-toys",
+    "date": "2026-12-12T21:13:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/957925686_2054788555212208_4346730542145661029_n.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/12-12/957925686_2054788555212208_4346730542145661029_n.jpg",
+    "summary": "Εικόνες που προκαλούν έντονο προβληματισμό για τη διαχείριση των μεταναστευτικών ροών στο λιμάνι του Ηρακλείου φέρνει στη δημοσιότητα η συλλογικότητα «...",
+    "author": null,
     "featured": true
   },
   {
@@ -7212,18 +7224,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/phageto-geuma-scholeio-eurokinissi.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/8-12/phageto-geuma-scholeio-eurokinissi.jpg",
     "summary": "Επεκτείνεται το πρόγραμμα «Σχολικά Γεύματα», καθώς από σήμερα Τρίτη 8 Δεκεμβρίου 2026 εντάσσονται σε αυτό ακόμη 125 σχολικές μονάδες σε όλη τη χώ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "irakleio-se-choro-kinitopoiiseon-kai-simera-oi-mathites-epta-scholeia-kleista",
-    "title": "Ηράκλειο: Σε \"χορό\" κινητοποιήσεων και σήμερα  οι μαθητές – Επτά σχολεία κλειστά",
-    "url": "https://www.newshub.gr/el/kriti/irakleio-se-choro-kinitopoiiseon-kai-simera-oi-mathites-epta-scholeia-kleista",
-    "date": "2026-12-08T07:48:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/scholeio-3.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/8-12/scholeio-3.jpg",
-    "summary": "Νέος κύκλος μαθητικών κινητοποιήσεων βρίσκεται σε εξέλιξη στην ευρύτερη περιοχή του Ηρακλείου, με επτά Γυμνάσια και Λύκεια να παραμένουν σήμερα κλειστά λόγω ...",
     "author": null,
     "featured": false
   },
