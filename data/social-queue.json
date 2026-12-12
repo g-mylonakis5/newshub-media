@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261212173145-news-gaza-treis-nekroi-se-israilina-pligmata-mia-imera-meta-tin-orkomosia-toy-aizenkot",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/gaza-treis-nekroi-se-israilina-pligmata-mia-imera-meta-tin-orkomosia-toy-aizenkot",
+      "title": "Γάζα: Τρεις νεκροί σε ισραηλινά πλήγματα μία ημέρα μετά την ορκωμοσία του Άιζενκοτ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/gaza-mak.jpg",
+      "text": "Γάζα: Τρεις νεκροί σε ισραηλινά πλήγματα μία ημέρα μετά την ορκωμοσία του Άιζενκοτ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-12T17:31:45.446Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/gaza-treis-nekroi-se-israilina-pligmata-mia-imera-meta-tin-orkomosia-toy-aizenkot"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
