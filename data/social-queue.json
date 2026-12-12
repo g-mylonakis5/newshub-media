@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261212071804-news-protathlitria-i-ellada-stis-chores-meli-toy-oosa-sta-esoda-apo-emmesoys-foroys",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/protathlitria-i-ellada-stis-chores-meli-toy-oosa-sta-esoda-apo-emmesoys-foroys",
+      "title": "Πρωταθλήτρια η Ελλάδα στις χώρες μέλη του ΟΟΣΑ στα έσοδα από έμμεσους φόρους",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/24249616bf29487c8840c768c36b5ab7.jpg",
+      "text": "Πρωταθλήτρια η Ελλάδα στις χώρες μέλη του ΟΟΣΑ στα έσοδα από έμμεσους φόρους",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-12T07:18:04.401Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/protathlitria-i-ellada-stis-chores-meli-toy-oosa-sta-esoda-apo-emmesoys-foroys"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
