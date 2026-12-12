@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261212174424-news-m-schoinas-stin-ko-tis-nd-ton-dekemvrio-i-exoflisi-tis-vasikis-enischysis-pros-ekkatharisi-626-ekat-eyro-gia-tin-agrotiki-anaptyxi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/agronews/m-schoinas-stin-ko-tis-nd-ton-dekemvrio-i-exoflisi-tis-vasikis-enischysis-pros-ekkatharisi-626-ekat-eyro-gia-tin-agrotiki-anaptyxi",
+      "title": "Μ. Σχοινάς στην ΚΟ της ΝΔ: Τον Δεκέμβριο η εξόφληση της βασικής ενίσχυσης – Προς εκκαθάριση 626 εκατ. ευρώ για την αγροτική ανάπτυξη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/5349623-768x512.jpg",
+      "text": "Μ. Σχοινάς στην ΚΟ της ΝΔ: Τον Δεκέμβριο η εξόφληση της βασικής ενίσχυσης – Προς εκκαθάριση 626 εκατ. ευρώ για την αγροτική ανάπτυξη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-12T17:44:24.227Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/agronews/m-schoinas-stin-ko-tis-nd-ton-dekemvrio-i-exoflisi-tis-vasikis-enischysis-pros-ekkatharisi-626-ekat-eyro-gia-tin-agrotiki-anaptyxi"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
