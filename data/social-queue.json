@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261212175758-news-praxi-i-charta-ton-dimon-gia-to-dimografiko-provlima-me-ti-symmetochi-dimon-kai-apo-tin-kriti",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/praxi-i-charta-ton-dimon-gia-to-dimografiko-provlima-me-ti-symmetochi-dimon-kai-apo-tin-kriti",
-      "title": "Πράξη η «Χάρτα» των Δήμων για το δημογραφικό πρόβλημα με τη συμμετοχή Δήμων και από την Κρήτη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/biannos222.jpg",
-      "text": "Πράξη η «Χάρτα» των Δήμων για το δημογραφικό πρόβλημα με τη συμμετοχή Δήμων και από την Κρήτη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-12T17:57:58.560Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/praxi-i-charta-ton-dimon-gia-to-dimografiko-provlima-me-ti-symmetochi-dimon-kai-apo-tin-kriti"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261212175758-news-praxi-i-charta-ton-dimon-gia-to-dimografiko-provlima-me-ti-symmetochi-dimon-kai-apo-tin-kriti",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/praxi-i-charta-ton-dimon-gia-to-dimografiko-provlima-me-ti-symmetochi-dimon-kai-apo-tin-kriti",
+      "title": "Πράξη η «Χάρτα» των Δήμων για το δημογραφικό πρόβλημα με τη συμμετοχή Δήμων και από την Κρήτη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/biannos222.jpg",
+      "text": "Πράξη η «Χάρτα» των Δήμων για το δημογραφικό πρόβλημα με τη συμμετοχή Δήμων και από την Κρήτη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-12T17:57:58.560Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/praxi-i-charta-ton-dimon-gia-to-dimografiko-provlima-me-ti-symmetochi-dimon-kai-apo-tin-kriti",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292945866156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292945866156174",
+          "at": "2026-12-12T17:58:15.066Z"
+        }
+      }
     },
     {
       "id": "20261212175302-news-mykonos-entopistike-kommati-poy-feretai-na-anikei-se-stratiotiko-drone",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122291785844156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291785844156174",
           "at": "2026-12-03T21:18:19.323Z"
-        }
-      }
-    },
-    {
-      "id": "20261203205518-news-dendias-anakoinose-metra-prostasias-toy-amachoy-plithysmoy-alla-kai-stratigikon-naytikon-ypodomon",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/dendias-anakoinose-metra-prostasias-toy-amachoy-plithysmoy-alla-kai-stratigikon-naytikon-ypodomon",
-      "title": "Δένδιας: Ανακοίνωσε μέτρα προστασίας του άμαχου πληθυσμού, αλλά και στρατηγικών ναυτικών υποδομών",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/dendias-kret.jpg",
-      "text": "Δένδιας: Ανακοίνωσε μέτρα προστασίας του άμαχου πληθυσμού, αλλά και στρατηγικών ναυτικών υποδομών",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-03T20:55:18.482Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/dendias-anakoinose-metra-prostasias-toy-amachoy-plithysmoy-alla-kai-stratigikon-naytikon-ypodomon",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291784092156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291784092156174",
-          "at": "2026-12-03T20:55:43.872Z"
         }
       }
     }
