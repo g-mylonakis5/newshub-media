@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261212175218-news-domna-michailidoy-epipleon-7-000-paidia-apoktoyn-voucher-gia-vrefonipiakoys-kai-paidikoys-stathmoys",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/domna-michailidoy-epipleon-7-000-paidia-apoktoyn-voucher-gia-vrefonipiakoys-kai-paidikoys-stathmoys",
+      "title": "Δόμνα Μιχαηλίδου: Επιπλέον 7.000 παιδιά αποκτούν Voucher για βρεφονηπιακούς και παιδικούς σταθμούς",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/mixailidou.jpg",
+      "text": "Δόμνα Μιχαηλίδου: Επιπλέον 7.000 παιδιά αποκτούν Voucher για βρεφονηπιακούς και παιδικούς σταθμούς",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-12T17:52:18.942Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/domna-michailidoy-epipleon-7-000-paidia-apoktoyn-voucher-gia-vrefonipiakoys-kai-paidikoys-stathmoys"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
