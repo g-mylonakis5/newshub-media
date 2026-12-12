@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261212071500-news-anaptyxiaki-irakleioy-o-ypothalassios-kosmos-apokta-nea-psifiaki-diastasi-sti-kriti",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/anaptyxiaki-irakleioy-o-ypothalassios-kosmos-apokta-nea-psifiaki-diastasi-sti-kriti",
-      "title": "Αναπτυξιακή Ηρακλείου: Ο υποθαλάσσιος κόσμος αποκτά νέα ψηφιακή διάσταση στη Κρήτη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/cfffff.jpg",
-      "text": "Αναπτυξιακή Ηρακλείου: Ο υποθαλάσσιος κόσμος αποκτά νέα ψηφιακή διάσταση στη Κρήτη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-12T07:15:00.149Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/anaptyxiaki-irakleioy-o-ypothalassios-kosmos-apokta-nea-psifiaki-diastasi-sti-kriti"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261212071500-news-anaptyxiaki-irakleioy-o-ypothalassios-kosmos-apokta-nea-psifiaki-diastasi-sti-kriti",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/anaptyxiaki-irakleioy-o-ypothalassios-kosmos-apokta-nea-psifiaki-diastasi-sti-kriti",
+      "title": "Αναπτυξιακή Ηρακλείου: Ο υποθαλάσσιος κόσμος αποκτά νέα ψηφιακή διάσταση στη Κρήτη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/cfffff.jpg",
+      "text": "Αναπτυξιακή Ηρακλείου: Ο υποθαλάσσιος κόσμος αποκτά νέα ψηφιακή διάσταση στη Κρήτη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-12T07:15:00.149Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/anaptyxiaki-irakleioy-o-ypothalassios-kosmos-apokta-nea-psifiaki-diastasi-sti-kriti",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292887384156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292887384156174",
+          "at": "2026-12-12T07:15:22.918Z"
+        }
+      }
     },
     {
       "id": "20261212071358-news-syntaxeis-ianoyarioy-ayxiseis-2-9-kai-pliromes-prin-apo-ta-christoygenna",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122291607062156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291607062156174",
           "at": "2026-12-02T09:47:11.427Z"
-        }
-      }
-    },
-    {
-      "id": "20261202094540-news-tramp-gia-aizenkot-eimaste-sto-idio-mikos-klimatos",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/tramp-gia-aizenkot-eimaste-sto-idio-mikos-klimatos",
-      "title": "Τραμπ για Άιζενκοτ: «Είμαστε στο ίδιο μήκος κλίματος»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/e827a2d0-ap26335594733728.jpg",
-      "text": "Τραμπ για Άιζενκοτ: «Είμαστε στο ίδιο μήκος κλίματος»",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-02T09:45:40.746Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/tramp-gia-aizenkot-eimaste-sto-idio-mikos-klimatos",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291606954156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291606954156174",
-          "at": "2026-12-02T09:45:59.164Z"
         }
       }
     }
