@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261212182112-news-treis-ekklisies-proini-afixi-40-metanaston-metaferontai-sto-irakleio",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/treis-ekklisies-proini-afixi-40-metanaston-metaferontai-sto-irakleio",
-      "title": "Τρεις Εκκλησιές: Πρωινή άφιξη 40 μεταναστών-Μεταφέρονται στο Ηράκλειο",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/0f8541dd14c6d51fa860319f44e22c64_989336-1-1-1080x607.jpg",
-      "text": "Τρεις Εκκλησιές: Πρωινή άφιξη 40 μεταναστών-Μεταφέρονται στο Ηράκλειο",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-12T18:21:12.196Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/treis-ekklisies-proini-afixi-40-metanaston-metaferontai-sto-irakleio"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261212182112-news-treis-ekklisies-proini-afixi-40-metanaston-metaferontai-sto-irakleio",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/treis-ekklisies-proini-afixi-40-metanaston-metaferontai-sto-irakleio",
+      "title": "Τρεις Εκκλησιές: Πρωινή άφιξη 40 μεταναστών-Μεταφέρονται στο Ηράκλειο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/0f8541dd14c6d51fa860319f44e22c64_989336-1-1-1080x607.jpg",
+      "text": "Τρεις Εκκλησιές: Πρωινή άφιξη 40 μεταναστών-Μεταφέρονται στο Ηράκλειο",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-12T18:21:12.196Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/treis-ekklisies-proini-afixi-40-metanaston-metaferontai-sto-irakleio",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292947690156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292947690156174",
+          "at": "2026-12-12T18:21:32.575Z"
+        }
+      }
     },
     {
       "id": "20261212180944-news-dyo-petrelaiofora-chtypithikan-afoy-prosekroysan-se-narkes-sta-stena-toy-ormoyz",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122291830532156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291830532156174",
           "at": "2026-12-04T05:17:34.916Z"
-        }
-      }
-    },
-    {
-      "id": "20261204051532-news-aade-ayximenes-kata-15-ekat-eyro-sta-idia-afm-oi-enischyseis-pros-toys-agrotes-perissotera-chrimata-stoys-ktinotrofoys-kerdismeni-kai-i-kriti",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/aade-ayximenes-kata-15-ekat-eyro-sta-idia-afm-oi-enischyseis-pros-toys-agrotes-perissotera-chrimata-stoys-ktinotrofoys-kerdismeni-kai-i-kriti",
-      "title": "ΑΑΔΕ: Αυξημένες κατά 15 εκατ. ευρώ στα ίδια ΑΦΜ οι ενισχύσεις προς τους αγρότες, περισσότερα χρήματα στους κτηνοτρόφους – Κερδισμένη και η Κρήτη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/agrotes4447.jpg",
-      "text": "ΑΑΔΕ: Αυξημένες κατά 15 εκατ. ευρώ στα ίδια ΑΦΜ οι ενισχύσεις προς τους αγρότες, περισσότερα χρήματα στους κτηνοτρόφους – Κερδισμένη και η Κρήτη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-04T05:15:32.271Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/aade-ayximenes-kata-15-ekat-eyro-sta-idia-afm-oi-enischyseis-pros-toys-agrotes-perissotera-chrimata-stoys-ktinotrofoys-kerdismeni-kai-i-kriti",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291830382156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291830382156174",
-          "at": "2026-12-04T05:15:50.404Z"
         }
       }
     }
