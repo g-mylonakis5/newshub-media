@@ -1,5 +1,17 @@
 [
   {
+    "id": "servia-epta-nekroi-pano-apo-1-300-oi-traymaties-apo-tis-ekrixeis-sto-ergostasio-pyromachikon-san-na-epese-atomiki-vomva-sygklonizoyn-oi-martyries",
+    "title": "Σερβία: Επτά νεκροί, πάνω από 1.300 οι τραυματίες από τις εκρήξεις στο εργοστάσιο πυρομαχικών - «Σαν να έπεσε ατομική βόμβα», συγκλονίζουν οι μαρτυρίες",
+    "url": "https://www.newshub.gr/el/kosmos/servia-epta-nekroi-pano-apo-1-300-oi-traymaties-apo-tis-ekrixeis-sto-ergostasio-pyromachikon-san-na-epese-atomiki-vomva-sygklonizoyn-oi-martyries",
+    "date": "2026-12-12T13:42:00.000Z",
+    "category": "Κόσμος",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/hzu26sixqaahfqu.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/12-12/hzu26sixqaahfqu.jpg",
+    "summary": "Τουλάχιστον επτά άνθρωποι σκοτώθηκαν στη Σερβία, σύμφωνα με αξιωματούχο της Αστυνομίας, και άνω των 1.300 τραυματίστηκαν από τις ισχυρές εκρήξεις στο εργοστά...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "paylos-geroylanos-mia-kyvernisi-poy-den-ascholeitai-me-ton-politi-den-echei-logo-yparxis",
     "title": "Παύλος Γερουλάνος: Μία κυβέρνηση που δεν ασχολείται με τον πολίτη δεν έχει λόγο ύπαρξης",
     "url": "https://www.newshub.gr/el/ellada/paylos-geroylanos-mia-kyvernisi-poy-den-ascholeitai-me-ton-politi-den-echei-logo-yparxis",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/12-12/geroylanos.jpg",
     "summary": "«Το μόνο τηλέφωνο που αναστατώνει μία υπό κατάρρευση ηγεσία στις 3 η ώρα το πρωί δεν αφορά διεθνείς εξελίξεις, ούτε καν κάποιο εκρηκτικό κοινωνικό πρόβ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "vostoni-paramenei-i-thanatiki-poini-gia-ton-vomvisti-toy-marathonioy",
@@ -7216,18 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/astynomia.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/7-12/astynomia.jpg",
     "summary": "Ένας 22χρονος και μία 20χρονη, υπήκοοι Βουλγαρίας, συνελήφθησαν στην Κηφισιά λίγο μετά τα μεσάνυχτα της Δευτέρας (07.12.2026). Κατηγορούνται για απόπειρα κλο...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "royte-i-techniti-noimosyni-mporei-na-spasei-tin-kryptografisi-toy-nato-noritera-apo-to-anamenomeno",
-    "title": "Ρούτε: Η τεχνητή νοημοσύνη μπορεί να σπάσει την κρυπτογράφηση του ΝΑΤΟ νωρίτερα από το αναμενόμενο",
-    "url": "https://www.newshub.gr/el/kosmos/royte-i-techniti-noimosyni-mporei-na-spasei-tin-kryptografisi-toy-nato-noritera-apo-to-anamenomeno",
-    "date": "2026-12-07T19:48:00.000Z",
-    "category": "Κόσμος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/rutte-1200x800.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/7-12/rutte-1200x800.jpg",
-    "summary": "Ο γενικός γραμματέας του ΝΑΤΟ, Μαρκ Ρούτε, προειδοποιεί ότι η ραγδαία εξέλιξη της τεχνητής νοημοσύνης θα μπορούσε να θέσει σε κίνδυνο τα συστήματα κρυπτογράφ...",
     "author": null,
     "featured": false
   },
