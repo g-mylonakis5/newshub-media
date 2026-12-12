@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261212182112-news-treis-ekklisies-proini-afixi-40-metanaston-metaferontai-sto-irakleio",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/treis-ekklisies-proini-afixi-40-metanaston-metaferontai-sto-irakleio",
+      "title": "Τρεις Εκκλησιές: Πρωινή άφιξη 40 μεταναστών-Μεταφέρονται στο Ηράκλειο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/0f8541dd14c6d51fa860319f44e22c64_989336-1-1-1080x607.jpg",
+      "text": "Τρεις Εκκλησιές: Πρωινή άφιξη 40 μεταναστών-Μεταφέρονται στο Ηράκλειο",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-12T18:21:12.196Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/treis-ekklisies-proini-afixi-40-metanaston-metaferontai-sto-irakleio"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
