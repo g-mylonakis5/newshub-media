@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261212174544-news-tramp-o-poytin-symfonise-se-ekecheiria-me-tin-oykrania-gia-tis-giortes",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/tramp-o-poytin-symfonise-se-ekecheiria-me-tin-oykrania-gia-tis-giortes",
+      "title": "Τραμπ: Ο Πούτιν συμφώνησε σε εκεχειρία με την Ουκρανία για τις γιορτές",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/okyegn.jpg",
+      "text": "Τραμπ: Ο Πούτιν συμφώνησε σε εκεχειρία με την Ουκρανία για τις γιορτές",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-12T17:45:44.876Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/tramp-o-poytin-symfonise-se-ekecheiria-me-tin-oykrania-gia-tis-giortes"
+    },
+    {
       "id": "20261212174527-news-nikos-karvelas-gia-anna-vissi-teleiose-apo-emena-ayto-den-mpalonetai",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/sugar/nikos-karvelas-gia-anna-vissi-teleiose-apo-emena-ayto-den-mpalonetai",
