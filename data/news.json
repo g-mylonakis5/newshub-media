@@ -9,7 +9,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/12-12/geroylanos.jpg",
     "summary": "«Το μόνο τηλέφωνο που αναστατώνει μία υπό κατάρρευση ηγεσία στις 3 η ώρα το πρωί δεν αφορά διεθνείς εξελίξεις, ούτε καν κάποιο εκρηκτικό κοινωνικό πρόβ...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "vostoni-paramenei-i-thanatiki-poini-gia-ton-vomvisti-toy-marathonioy",
@@ -285,7 +285,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/12-12/go.jpg",
     "summary": "Συμβόλαιο θανάτου φαίνεται πως κρύβεται πίσω από τη δολοφονία του 35χρονου Τούρκου κρατούμενου μέσα στις φυλακές Αγυιάς Χανίων, από τον 38χρονο Βούλγαρο διαβ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "m-schoinas-mporoyme-simera-na-koitame-toys-agrotes-sta-matia-toys-dosame-ton-logo-mas-kai-ton-kratisame",
