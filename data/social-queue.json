@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261212175302-news-mykonos-entopistike-kommati-poy-feretai-na-anikei-se-stratiotiko-drone",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/mykonos-entopistike-kommati-poy-feretai-na-anikei-se-stratiotiko-drone",
-      "title": "Μύκονος: Εντοπίστηκε κομμάτι που φέρεται να ανήκει σε στρατιωτικό Drone",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/drone_mykonos_mk.jpg",
-      "text": "Μύκονος: Εντοπίστηκε κομμάτι που φέρεται να ανήκει σε στρατιωτικό Drone",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-12T17:53:02.792Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/mykonos-entopistike-kommati-poy-feretai-na-anikei-se-stratiotiko-drone"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261212175302-news-mykonos-entopistike-kommati-poy-feretai-na-anikei-se-stratiotiko-drone",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/mykonos-entopistike-kommati-poy-feretai-na-anikei-se-stratiotiko-drone",
+      "title": "Μύκονος: Εντοπίστηκε κομμάτι που φέρεται να ανήκει σε στρατιωτικό Drone",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/drone_mykonos_mk.jpg",
+      "text": "Μύκονος: Εντοπίστηκε κομμάτι που φέρεται να ανήκει σε στρατιωτικό Drone",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-12T17:53:02.792Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/mykonos-entopistike-kommati-poy-feretai-na-anikei-se-stratiotiko-drone",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292945524156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292945524156174",
+          "at": "2026-12-12T17:53:21.407Z"
+        }
+      }
     },
     {
       "id": "20261212175218-news-domna-michailidoy-epipleon-7-000-paidia-apoktoyn-voucher-gia-vrefonipiakoys-kai-paidikoys-stathmoys",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122291784092156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291784092156174",
           "at": "2026-12-03T20:55:43.872Z"
-        }
-      }
-    },
-    {
-      "id": "20261203205258-news-ite-dyo-ereynites-sti-lista-ton-epistimonon-me-tin-ypsiloteri-epidrasi-pagkosmios-ston-tomea-toys-fotografia",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/ite-dyo-ereynites-sti-lista-ton-epistimonon-me-tin-ypsiloteri-epidrasi-pagkosmios-ston-tomea-toys-fotografia",
-      "title": "ΙΤΕ: Δύο Ερευνητές στη λίστα των επιστημόνων με την υψηλότερη επίδραση παγκοσμίως στον τομέα τους (Φωτογραφία)",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/ite.jpg",
-      "text": "ΙΤΕ: Δύο Ερευνητές στη λίστα των επιστημόνων με την υψηλότερη επίδραση παγκοσμίως στον τομέα τους (Φωτογραφία)",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-03T20:52:58.582Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/ite-dyo-ereynites-sti-lista-ton-epistimonon-me-tin-ypsiloteri-epidrasi-pagkosmios-ston-tomea-toys-fotografia",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291783924156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291783924156174",
-          "at": "2026-12-03T20:53:16.135Z"
         }
       }
     }
