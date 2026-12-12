@@ -1,38 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261212174544-news-tramp-o-poytin-symfonise-se-ekecheiria-me-tin-oykrania-gia-tis-giortes",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/tramp-o-poytin-symfonise-se-ekecheiria-me-tin-oykrania-gia-tis-giortes",
-      "title": "Τραμπ: Ο Πούτιν συμφώνησε σε εκεχειρία με την Ουκρανία για τις γιορτές",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/okyegn.jpg",
-      "text": "Τραμπ: Ο Πούτιν συμφώνησε σε εκεχειρία με την Ουκρανία για τις γιορτές",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-12T17:45:44.876Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/tramp-o-poytin-symfonise-se-ekecheiria-me-tin-oykrania-gia-tis-giortes"
-    },
-    {
-      "id": "20261212174527-news-nikos-karvelas-gia-anna-vissi-teleiose-apo-emena-ayto-den-mpalonetai",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/sugar/nikos-karvelas-gia-anna-vissi-teleiose-apo-emena-ayto-den-mpalonetai",
-      "title": "Νίκος Καρβέλας για Άννα Βίσση: «Τέλειωσε, από εμένα αυτό δεν μπαλώνεται»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/karbelas.jpg",
-      "text": "Νίκος Καρβέλας για Άννα Βίσση: «Τέλειωσε, από εμένα αυτό δεν μπαλώνεται»",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-12T17:45:27.176Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/sugar/nikos-karvelas-gia-anna-vissi-teleiose-apo-emena-ayto-den-mpalonetai"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -47,6 +15,52 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261212174544-news-tramp-o-poytin-symfonise-se-ekecheiria-me-tin-oykrania-gia-tis-giortes",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/tramp-o-poytin-symfonise-se-ekecheiria-me-tin-oykrania-gia-tis-giortes",
+      "title": "Τραμπ: Ο Πούτιν συμφώνησε σε εκεχειρία με την Ουκρανία για τις γιορτές",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/okyegn.jpg",
+      "text": "Τραμπ: Ο Πούτιν συμφώνησε σε εκεχειρία με την Ουκρανία για τις γιορτές",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-12T17:45:44.876Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/tramp-o-poytin-symfonise-se-ekecheiria-me-tin-oykrania-gia-tis-giortes",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292944768156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292944768156174",
+          "at": "2026-12-12T17:46:12.854Z"
+        }
+      }
+    },
+    {
+      "id": "20261212174527-news-nikos-karvelas-gia-anna-vissi-teleiose-apo-emena-ayto-den-mpalonetai",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/sugar/nikos-karvelas-gia-anna-vissi-teleiose-apo-emena-ayto-den-mpalonetai",
+      "title": "Νίκος Καρβέλας για Άννα Βίσση: «Τέλειωσε, από εμένα αυτό δεν μπαλώνεται»",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/karbelas.jpg",
+      "text": "Νίκος Καρβέλας για Άννα Βίσση: «Τέλειωσε, από εμένα αυτό δεν μπαλώνεται»",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-12T17:45:27.176Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/sugar/nikos-karvelas-gia-anna-vissi-teleiose-apo-emena-ayto-den-mpalonetai",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292944804156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292944804156174",
+          "at": "2026-12-12T17:46:16.151Z"
+        }
+      }
     },
     {
       "id": "20261212174424-news-m-schoinas-stin-ko-tis-nd-ton-dekemvrio-i-exoflisi-tis-vasikis-enischysis-pros-ekkatharisi-626-ekat-eyro-gia-tin-agrotiki-anaptyxi",
@@ -4569,52 +4583,6 @@
           "id": "202690759587075_122291783354156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291783354156174",
           "at": "2026-12-03T20:49:16.177Z"
-        }
-      }
-    },
-    {
-      "id": "20261203161029-news-apo-tis-megalyteres-ayxiseis-paneyropaika-simeiose-toys-teleytaioys-mines-to-fysiko-aerio-sti-chora-mas",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/apo-tis-megalyteres-ayxiseis-paneyropaika-simeiose-toys-teleytaioys-mines-to-fysiko-aerio-sti-chora-mas",
-      "title": "Από τις μεγαλύτερες αυξήσεις πανευρωπαϊκά σημείωσε τους τελευταίους μήνες το φυσικό αέριο στη χώρα μας",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/pha.jpg",
-      "text": "Από τις μεγαλύτερες αυξήσεις πανευρωπαϊκά σημείωσε τους τελευταίους μήνες το φυσικό αέριο στη χώρα μας",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-03T16:10:29.218Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/apo-tis-megalyteres-ayxiseis-paneyropaika-simeiose-toys-teleytaioys-mines-to-fysiko-aerio-sti-chora-mas",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291761868156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291761868156174",
-          "at": "2026-12-03T16:10:48.992Z"
-        }
-      }
-    },
-    {
-      "id": "20261203160807-news-ipa-mpilirakis-antithetos-ypo-opoiesdipote-synthikes-stin-parachorisi-f-35-stin-toyrkia",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/ipa-mpilirakis-antithetos-ypo-opoiesdipote-synthikes-stin-parachorisi-f-35-stin-toyrkia",
-      "title": "ΗΠΑ-Μπιλιράκης: «Αντίθετος υπό οποιεσδήποτε συνθήκες στην παραχώρηση F-35 στην Τουρκία»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/ng.jpg",
-      "text": "ΗΠΑ-Μπιλιράκης: «Αντίθετος υπό οποιεσδήποτε συνθήκες στην παραχώρηση F-35 στην Τουρκία»",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-03T16:08:07.234Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/ipa-mpilirakis-antithetos-ypo-opoiesdipote-synthikes-stin-parachorisi-f-35-stin-toyrkia",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291761550156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291761550156174",
-          "at": "2026-12-03T16:08:34.605Z"
         }
       }
     }
