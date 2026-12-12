@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261212150019-video-tuCz_CBvB9w",
-      "kind": "video",
-      "ref": "tuCz_CBvB9w",
-      "title": "Γιώργος Ατσαλάκης: Έλλειμα παντού στην ΕΕ! Αναπτυξιακό, εμπορικό με Κίνα, καινοτομίας στην ΑΙ!",
-      "image": "https://i.ytimg.com/vi/tuCz_CBvB9w/maxresdefault.jpg",
-      "text": "Γιώργος Ατσαλάκης: Έλλειμα παντού στην ΕΕ! Αναπτυξιακό, εμπορικό με Κίνα, καινοτομίας στην ΑΙ!",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-12T15:00:19.361Z",
-      "by": "ioannisram@hotmail.com"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -30,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261212150019-video-tuCz_CBvB9w",
+      "kind": "video",
+      "ref": "tuCz_CBvB9w",
+      "title": "Γιώργος Ατσαλάκης: Έλλειμα παντού στην ΕΕ! Αναπτυξιακό, εμπορικό με Κίνα, καινοτομίας στην ΑΙ!",
+      "image": "https://i.ytimg.com/vi/tuCz_CBvB9w/maxresdefault.jpg",
+      "text": "Γιώργος Ατσαλάκης: Έλλειμα παντού στην ΕΕ! Αναπτυξιακό, εμπορικό με Κίνα, καινοτομίας στην ΑΙ!",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-12T15:00:19.361Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://newshubmedia.gr/video/tuCz_CBvB9w-giorgos-atsalakis-elleima-pantou-stin-ee-anaptyxiako",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292931688156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292931688156174",
+          "at": "2026-12-12T15:00:37.106Z"
+        }
+      }
     },
     {
       "id": "20261212113549-news-vretania-epeigoysa-ereyna-gia-diarroi-diavatirion-toy-chari-tis-megkan-kai-proin-prothypoyrgon",
@@ -4575,29 +4583,6 @@
           "id": "202690759587075_122291720816156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291720816156174",
           "at": "2026-12-03T08:20:18.773Z"
-        }
-      }
-    },
-    {
-      "id": "20261203074711-news-italia-skandalo-se-akadimia-kataggelies-gia-viasmoys-teletes-kai-sexoyaliki-ekmetalleysi-pente-syllipseis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/italia-skandalo-se-akadimia-kataggelies-gia-viasmoys-teletes-kai-sexoyaliki-ekmetalleysi-pente-syllipseis",
-      "title": "Ιταλία: Σκάνδαλο σε ακαδημία, καταγγελίες για βιασμούς, τελετές και σεξουαλική εκμετάλλευση, πέντε συλλήψεις",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/italikisxolh2-xrm.jpg",
-      "text": "Ιταλία: Σκάνδαλο σε ακαδημία, καταγγελίες για βιασμούς, τελετές και σεξουαλική εκμετάλλευση, πέντε συλλήψεις",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-03T07:47:11.184Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/italia-skandalo-se-akadimia-kataggelies-gia-viasmoys-teletes-kai-sexoyaliki-ekmetalleysi-pente-syllipseis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291720828156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291720828156174",
-          "at": "2026-12-03T08:20:21.856Z"
         }
       }
     }
