@@ -1,5 +1,17 @@
 [
   {
+    "id": "vroches-kai-kataigides-simera-me-thyellodeis-anemoys-stin-kriti-chionoptoseis-sta-voreia-tis-choras",
+    "title": "Βροχές και καταιγίδες σήμερα με θυελλώδεις άνεμους στην Κρήτη. Χιονοπτώσεις στα βόρεια της χώρας",
+    "url": "https://www.newshub.gr/el/ellada/vroches-kai-kataigides-simera-me-thyellodeis-anemoys-stin-kriti-chionoptoseis-sta-voreia-tis-choras",
+    "date": "2026-12-12T06:00:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/br.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/12-12/br.jpg",
+    "summary": "Νέα επιδείνωση θα παρουσιάσει ο καιρός σήμερα Σάββατο (12.12.2026). Βροχές, καταιγίδες κυρίως πάνω από τη θάλασσα και χιονοπτώσεις κυρίως σε τμήματα της βόρε...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "akrivotera-ta-tsigara-stin-eyropi",
     "title": "Ακριβότερα τα τσιγάρα στην Ευρώπη",
     "url": "https://www.newshub.gr/el/oikonomia/akrivotera-ta-tsigara-stin-eyropi",
@@ -7216,18 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/img_8831.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/img_8831.jpg",
     "summary": "Τοπικά...πικάντικα!\r\n\t\r\n\t\r\n\tΚαι εκεί...λάκος;\r\n\t\r\n\t\r\n\tΣτο νέο τμήμα της δικογραφίας για τους οικίσκους ανακύκλωσης, θα περιέχει λέει και την έρευνα για...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "nea-ayxisi-epitokion-stin-eyrozoni-kata-361-ekat-eyro-ftochoteroi-einai-oi-ellines-katathetes",
-    "title": "Νέα αύξηση επιτοκίων στην Ευρωζώνη: Κατά 361 εκατ. ευρώ φτωχότεροι είναι οι Έλληνες καταθέτες",
-    "url": "https://www.newshub.gr/el/oikonomia/nea-ayxisi-epitokion-stin-eyrozoni-kata-361-ekat-eyro-ftochoteroi-einai-oi-ellines-katathetes",
-    "date": "2026-12-07T10:42:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/chrema-euro.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/7-12/chrema-euro.jpg",
-    "summary": "Η Ευρωπαϊκή Κεντρική Τράπεζα εξετάζει το ενδεχόμενο νέας αύξησης των επιτοκίων τον Δεκέμβριο, με στόχο τον περιορισμό του πληθωρισμού και την αποτροπή ενός ν...",
     "author": null,
     "featured": false
   },
