@@ -20,6 +20,12 @@ const SIMEIOMA = 'simeiomatario';
 const NEWSLETTER_WORKFLOW = 'newsletter.yml';
 const NEWSLETTER_SIMEIOMA = 'newsletter-patima';
 
+// Η πρόβα. Δεν υπάρχει σχεδόν ποτέ — μπαίνει με το χέρι στο KV όταν
+// θέλουμε να ΔΟΥΜΕ το ρολόι να χτυπά, χωρίς να περιμένουμε Παρασκευή
+// και χωρίς να ενοχληθεί η λίστα. Σβήνεται μόνη της μόλις πατηθεί.
+// Το «se» είναι υποχρεωτικό: πρόβα που φεύγει σε όλους δεν είναι πρόβα.
+const PROVA = 'newsletter-prova';
+
 export const DELTIA = [
   { eidos: 'podcast', meres: [5], ora: 12 },      // Παρασκευή από 12:00
   { eidos: 'eidiseis', meres: [2, 4], ora: 13 },  // Τρίτη & Πέμπτη από 13:00
@@ -187,19 +193,21 @@ export function athinaTora(stigmi = new Date()) {
   const meri = new Intl.DateTimeFormat('en-GB', {
     timeZone: 'Europe/Athens',
     weekday: 'short', year: 'numeric', month: '2-digit',
-    day: '2-digit', hour: '2-digit', hour12: false,
+    day: '2-digit', hour: '2-digit', minute: '2-digit', hour12: false,
   }).formatToParts(stigmi);
 
   const pare = (t) => meri.find((p) => p.type === t).value;
 
   return {
     mera: IMERES[pare('weekday')],
-    ora: Number(pare('hour')),
+    // Τα 24 τα δίνει το en-GB για τα μεσάνυχτα· για εμάς είναι 0.
+    ora: Number(pare('hour')) % 24,
+    lepto: Number(pare('minute')),
     imerominia: `${pare('year')}-${pare('month')}-${pare('day')}`,
   };
 }
 
-async function pataToDeltio(env, eidos) {
+async function pataToDeltio(env, eidos, extra = {}) {
   const url = `https://api.github.com/repos/${env.GITHUB_REPO}`
     + `/actions/workflows/${NEWSLETTER_WORKFLOW}/dispatches`;
 
@@ -216,7 +224,7 @@ async function pataToDeltio(env, eidos) {
       ref: env.GITHUB_BRANCH || 'main',
       // Συμβολοσειρές, όχι booleans: έτσι τα διαβάζει το shell του
       // workflow. Το «apo» λέει στο workflow να ΜΗΝ περάσει --tora.
-      inputs: { eidos, dokimi: 'false', apo: 'roloi' },
+      inputs: { eidos, dokimi: 'false', apo: 'roloi', ...extra },
     }),
   });
 
@@ -232,6 +240,33 @@ async function koitaTaDeltia(env) {
   }
 
   const tora = athinaTora();
+
+  // Η πρόβα προηγείται: είναι εκεί ακριβώς για να χτυπήσει ΤΩΡΑ, όποια
+  // μέρα κι αν είναι, και να φύγει σε μία διεύθυνση.
+  const provaRaw = await env.ROI.get(PROVA);
+  if (provaRaw) {
+    let p = null;
+    try { p = JSON.parse(provaRaw); } catch (err) { p = null; }
+
+    if (!p || !p.se || !p.eidos) {
+      await env.ROI.delete(PROVA);
+      return 'Πρόβα χωρίς «se» ή «eidos» — την έσβησα.';
+    }
+
+    // Λεπτά, όχι μόνο ώρες: η πρόβα την περιμένει άνθρωπος μπροστά στο
+    // κινητό του. Χωρίς «lepto» σημαίνει «στρογγυλή ώρα».
+    const stoxos = Number(p.ora) * 60 + (Number(p.lepto) || 0);
+    const simeraLepta = tora.ora * 60 + tora.lepto;
+
+    if (p.imerominia === tora.imerominia && simeraLepta >= stoxos) {
+      // Σβήνουμε ΠΡΙΝ πατήσουμε. Αν το GitHub αργήσει να απαντήσει, το
+      // επόμενο λεπτό δεν θα ξαναστείλει την ίδια πρόβα.
+      await env.ROI.delete(PROVA);
+      await pataToDeltio(env, p.eidos, { se: String(p.se), apo: 'prova' });
+      return `ΠΡΟΒΑ «${p.eidos}»: το πάτησα στις `
+        + `${tora.ora}:${String(tora.lepto).padStart(2, '0')} Αθήνας.`;
+    }
+  }
 
   const simera = DELTIA.find((d) => d.meres.includes(tora.mera) && tora.ora >= d.ora);
   if (!simera) return 'Δελτίο: δεν είναι ώρα.';
