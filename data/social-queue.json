@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261212071358-news-syntaxeis-ianoyarioy-ayxiseis-2-9-kai-pliromes-prin-apo-ta-christoygenna",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/syntaxeis-ianoyarioy-ayxiseis-2-9-kai-pliromes-prin-apo-ta-christoygenna",
-      "title": "Συντάξεις Ιανουαρίου: Αυξήσεις 2,9% και πληρωμές πριν από τα Χριστούγεννα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/syn.jpg",
-      "text": "Συντάξεις Ιανουαρίου: Αυξήσεις 2,9% και πληρωμές πριν από τα Χριστούγεννα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-12T07:13:58.081Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/syntaxeis-ianoyarioy-ayxiseis-2-9-kai-pliromes-prin-apo-ta-christoygenna"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261212071358-news-syntaxeis-ianoyarioy-ayxiseis-2-9-kai-pliromes-prin-apo-ta-christoygenna",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/syntaxeis-ianoyarioy-ayxiseis-2-9-kai-pliromes-prin-apo-ta-christoygenna",
+      "title": "Συντάξεις Ιανουαρίου: Αυξήσεις 2,9% και πληρωμές πριν από τα Χριστούγεννα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/syn.jpg",
+      "text": "Συντάξεις Ιανουαρίου: Αυξήσεις 2,9% και πληρωμές πριν από τα Χριστούγεννα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-12T07:13:58.081Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/syntaxeis-ianoyarioy-ayxiseis-2-9-kai-pliromes-prin-apo-ta-christoygenna",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292887300156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292887300156174",
+          "at": "2026-12-12T07:14:19.270Z"
+        }
+      }
     },
     {
       "id": "20261212062924-news-to-eggrafo-poy-zita-apo-45-dimoys-stoicheia-gia-ta-exypna-ydrometra",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122291606954156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291606954156174",
           "at": "2026-12-02T09:45:59.164Z"
-        }
-      }
-    },
-    {
-      "id": "20261201220649-news-eyropaiki-epitropi-prasino-fos-gia-tin-pliri-entaxi-tis-kyproy-sti-zoni-sengken",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/eyropaiki-epitropi-prasino-fos-gia-tin-pliri-entaxi-tis-kyproy-sti-zoni-sengken",
-      "title": "Ευρωπαϊκή Επιτροπή: «Πράσινο φως» για την πλήρη ένταξη της Κύπρου στη ζώνη Σένγκεν",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/4cypruseu.jpg",
-      "text": "Ευρωπαϊκή Επιτροπή: «Πράσινο φως» για την πλήρη ένταξη της Κύπρου στη ζώνη Σένγκεν",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-01T22:06:49.061Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/eyropaiki-epitropi-prasino-fos-gia-tin-pliri-entaxi-tis-kyproy-sti-zoni-sengken",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291550182156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291550182156174",
-          "at": "2026-12-01T22:07:05.437Z"
         }
       }
     }
