@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261212080203-news-nea-karavia-metanaston-ston-agio-nikita-sta-asteroysia-94-atoma-efthasan-kriti-apo-to-proi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/nea-karavia-metanaston-ston-agio-nikita-sta-asteroysia-94-atoma-efthasan-kriti-apo-to-proi",
+      "title": "Νέα καραβιά μεταναστών στον Άγιο Νικήτα στα Αστερούσια-94 άτομα έφθασαν Κρήτη από το πρωί",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/asterrrrr.jpg",
+      "text": "Νέα καραβιά μεταναστών στον Άγιο Νικήτα στα Αστερούσια-94 άτομα έφθασαν Κρήτη από το πρωί",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-12T08:02:03.349Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/nea-karavia-metanaston-ston-agio-nikita-sta-asteroysia-94-atoma-efthasan-kriti-apo-to-proi"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
