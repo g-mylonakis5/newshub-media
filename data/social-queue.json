@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261212175302-news-mykonos-entopistike-kommati-poy-feretai-na-anikei-se-stratiotiko-drone",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/mykonos-entopistike-kommati-poy-feretai-na-anikei-se-stratiotiko-drone",
+      "title": "Μύκονος: Εντοπίστηκε κομμάτι που φέρεται να ανήκει σε στρατιωτικό Drone",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/drone_mykonos_mk.jpg",
+      "text": "Μύκονος: Εντοπίστηκε κομμάτι που φέρεται να ανήκει σε στρατιωτικό Drone",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-12T17:53:02.792Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/mykonos-entopistike-kommati-poy-feretai-na-anikei-se-stratiotiko-drone"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
