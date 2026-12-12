@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261212174812-news-fraport-greece-ptosi-11-6-stin-epivatiki-kinisi-ton-noemvrio-sta-perifereiaka-aerodromia",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/fraport-greece-ptosi-11-6-stin-epivatiki-kinisi-ton-noemvrio-sta-perifereiaka-aerodromia",
+      "title": "Fraport Greece: Πτώση 11,6% στην επιβατική κίνηση τον Νοέμβριο, στα περιφερειακά αεροδρόμια",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/aerodromio-anamone.jpg",
+      "text": "Fraport Greece: Πτώση 11,6% στην επιβατική κίνηση τον Νοέμβριο, στα περιφερειακά αεροδρόμια",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-12T17:48:12.326Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/fraport-greece-ptosi-11-6-stin-epivatiki-kinisi-ton-noemvrio-sta-perifereiaka-aerodromia"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
