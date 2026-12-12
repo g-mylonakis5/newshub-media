@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261212172859-news-archaiologiko-moyseio-irakleioy-dialexi-me-thema-candia-insula-creta-h-kriti-stin-eyropaiki-chartografia-anaparastaseis-kai-taytotites",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/archaiologiko-moyseio-irakleioy-dialexi-me-thema-candia-insula-creta-h-kriti-stin-eyropaiki-chartografia-anaparastaseis-kai-taytotites",
-      "title": "Αρχαιολογικό Μουσείο Ηρακλείου: Διάλεξη με θέμα «candia Insula Creta. H Κρήτη στην ευρωπαϊκή χαρτογραφία: αναπαράστασεις και ταυτότητες»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/seutter_insula-creta-nunc-candia_epichrchalkographia_s.jpg",
-      "text": "Αρχαιολογικό Μουσείο Ηρακλείου: Διάλεξη με θέμα «candia Insula Creta. H Κρήτη στην ευρωπαϊκή χαρτογραφία: αναπαράστασεις και ταυτότητες»",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-12T17:28:59.663Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/archaiologiko-moyseio-irakleioy-dialexi-me-thema-candia-insula-creta-h-kriti-stin-eyropaiki-chartografia-anaparastaseis-kai-taytotites"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261212172859-news-archaiologiko-moyseio-irakleioy-dialexi-me-thema-candia-insula-creta-h-kriti-stin-eyropaiki-chartografia-anaparastaseis-kai-taytotites",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/archaiologiko-moyseio-irakleioy-dialexi-me-thema-candia-insula-creta-h-kriti-stin-eyropaiki-chartografia-anaparastaseis-kai-taytotites",
+      "title": "Αρχαιολογικό Μουσείο Ηρακλείου: Διάλεξη με θέμα «candia Insula Creta. H Κρήτη στην ευρωπαϊκή χαρτογραφία: αναπαράστασεις και ταυτότητες»",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/seutter_insula-creta-nunc-candia_epichrchalkographia_s.jpg",
+      "text": "Αρχαιολογικό Μουσείο Ηρακλείου: Διάλεξη με θέμα «candia Insula Creta. H Κρήτη στην ευρωπαϊκή χαρτογραφία: αναπαράστασεις και ταυτότητες»",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-12T17:28:59.663Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/archaiologiko-moyseio-irakleioy-dialexi-me-thema-candia-insula-creta-h-kriti-stin-eyropaiki-chartografia-anaparastaseis-kai-taytotites",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292942860156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292942860156174",
+          "at": "2026-12-12T17:29:17.132Z"
+        }
+      }
     },
     {
       "id": "20261212150019-video-tuCz_CBvB9w",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122291746670156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291746670156174",
           "at": "2026-12-03T13:26:28.460Z"
-        }
-      }
-    },
-    {
-      "id": "20261203081959-news-gallia-o-makron-afise-anoichto-parathyro-epistrofis-stin-proedria-to-2032-den-apokleiei-triti-thiteia",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/gallia-o-makron-afise-anoichto-parathyro-epistrofis-stin-proedria-to-2032-den-apokleiei-triti-thiteia",
-      "title": "Γαλλία: Ο Μακρόν άφησε ανοιχτό παράθυρο επιστροφής στην προεδρία το 2032 -Δεν αποκλείει τρίτη θητεία",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/makron.jpg",
-      "text": "Γαλλία: Ο Μακρόν άφησε ανοιχτό παράθυρο επιστροφής στην προεδρία το 2032 -Δεν αποκλείει τρίτη θητεία",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-03T08:19:59.751Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/gallia-o-makron-afise-anoichto-parathyro-epistrofis-stin-proedria-to-2032-den-apokleiei-triti-thiteia",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291720816156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291720816156174",
-          "at": "2026-12-03T08:20:18.773Z"
         }
       }
     }
