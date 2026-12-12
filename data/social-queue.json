@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261212071902-news-katepeigoysa-ereyna-gia-diarroi-mamoyth-sta-pliroforiaka-systimata-6-choron-ektetheimena-diavatiria-chari-megkan-makron-gkeits-tzoli",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/katepeigoysa-ereyna-gia-diarroi-mamoyth-sta-pliroforiaka-systimata-6-choron-ektetheimena-diavatiria-chari-megkan-makron-gkeits-tzoli",
-      "title": "Κατεπείγουσα έρευνα για διαρροή μαμούθ στα πληροφοριακά συστήματα 6 χωρών: Εκτεθειμένα διαβατήρια Χάρι, Μέγκαν, Μακρόν, Γκέιτς, Τζολί",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/dddaob.jpg",
-      "text": "Κατεπείγουσα έρευνα για διαρροή μαμούθ στα πληροφοριακά συστήματα 6 χωρών: Εκτεθειμένα διαβατήρια Χάρι, Μέγκαν, Μακρόν, Γκέιτς, Τζολί",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-12T07:19:02.153Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/katepeigoysa-ereyna-gia-diarroi-mamoyth-sta-pliroforiaka-systimata-6-choron-ektetheimena-diavatiria-chari-megkan-makron-gkeits-tzoli"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261212071902-news-katepeigoysa-ereyna-gia-diarroi-mamoyth-sta-pliroforiaka-systimata-6-choron-ektetheimena-diavatiria-chari-megkan-makron-gkeits-tzoli",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/katepeigoysa-ereyna-gia-diarroi-mamoyth-sta-pliroforiaka-systimata-6-choron-ektetheimena-diavatiria-chari-megkan-makron-gkeits-tzoli",
+      "title": "Κατεπείγουσα έρευνα για διαρροή μαμούθ στα πληροφοριακά συστήματα 6 χωρών: Εκτεθειμένα διαβατήρια Χάρι, Μέγκαν, Μακρόν, Γκέιτς, Τζολί",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/dddaob.jpg",
+      "text": "Κατεπείγουσα έρευνα για διαρροή μαμούθ στα πληροφοριακά συστήματα 6 χωρών: Εκτεθειμένα διαβατήρια Χάρι, Μέγκαν, Μακρόν, Γκέιτς, Τζολί",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-12T07:19:02.153Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/katepeigoysa-ereyna-gia-diarroi-mamoyth-sta-pliroforiaka-systimata-6-choron-ektetheimena-diavatiria-chari-megkan-makron-gkeits-tzoli",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292887894156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292887894156174",
+          "at": "2026-12-12T07:19:21.936Z"
+        }
+      }
     },
     {
       "id": "20261212071804-news-protathlitria-i-ellada-stis-chores-meli-toy-oosa-sta-esoda-apo-emmesoys-foroys",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122291631356156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291631356156174",
           "at": "2026-12-02T14:23:22.509Z"
-        }
-      }
-    },
-    {
-      "id": "20261202142021-news-pethane-o-goyoren-mpafet-o-anthropos-thrylos-tis-wall-street",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/pethane-o-goyoren-mpafet-o-anthropos-thrylos-tis-wall-street",
-      "title": "Πέθανε ο Γουόρεν Μπάφετ O άνθρωπος θρύλος της Wall Street",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/4ed5f5d983e6445db2936f3e1420f93b.jpg",
-      "text": "Πέθανε ο Γουόρεν Μπάφετ O άνθρωπος θρύλος της Wall Street",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-02T14:20:21.772Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/pethane-o-goyoren-mpafet-o-anthropos-thrylos-tis-wall-street",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291631194156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291631194156174",
-          "at": "2026-12-02T14:20:42.764Z"
         }
       }
     }
