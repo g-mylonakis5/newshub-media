@@ -116,12 +116,12 @@
       "https://www.newshub.gr/el/kriti/arkalochori-trapeza-kataschese-tin-v-dosi-tis-arogis-seismopliktoy-entoni-diamartyria": "2026-12-07T12:40:37.429Z"
     },
     "opinions": {
+      "https://www.newshub.gr/el/apopseis/oykrania-2027-i-eirini-poy-kathysterei-i-eyropi-poy-aytapatatai-kai-o-polemos-poy-den-mporei-na-kerdithei": "2026-12-12T08:50:14.806Z",
       "https://www.newshub.gr/el/apopseis/pos-didasketai-to-polytechneio": "2026-11-18T10:17:37.464Z",
       "https://www.newshub.gr/el/apopseis/i-moysiki-einai-oikoymeniki-den-gnorizei-teichi-kai-synora": "2026-11-15T12:55:14.421Z",
       "https://www.newshub.gr/el/apopseis/pos-i-ellada-mporei-na-akyrosei-ti-galazia-patrida": "2026-11-12T22:39:55.505Z",
       "https://www.newshub.gr/el/apopseis/i-apeleytherosi-kai-o-apoichos-tis-katochis": "2026-11-12T22:39:55.505Z",
-      "https://www.newshub.gr/el/apopseis/i-krisi-einai-vathyteri-apo-ton-tramp-oi-esoterikes-diaireseis-kai-oi-pagkosmioi-kindynoi": "2026-11-12T22:39:55.505Z",
-      "https://www.newshub.gr/el/apopseis/israil-ilthe-i-ora-tis-politikis-anatropis-toy-netaniachoy": "2026-11-12T22:39:55.505Z"
+      "https://www.newshub.gr/el/apopseis/i-krisi-einai-vathyteri-apo-ton-tramp-oi-esoterikes-diaireseis-kai-oi-pagkosmioi-kindynoi": "2026-11-12T22:39:55.505Z"
     },
     "cat:kriti": {
       "4clF6NWNtso": "2026-11-12T22:46:09.499Z",
@@ -129,12 +129,12 @@
     }
   },
   "opinions": [
+    "https://www.newshub.gr/el/apopseis/oykrania-2027-i-eirini-poy-kathysterei-i-eyropi-poy-aytapatatai-kai-o-polemos-poy-den-mporei-na-kerdithei",
     "https://www.newshub.gr/el/apopseis/pos-didasketai-to-polytechneio",
     "https://www.newshub.gr/el/apopseis/i-moysiki-einai-oikoymeniki-den-gnorizei-teichi-kai-synora",
     "https://www.newshub.gr/el/apopseis/pos-i-ellada-mporei-na-akyrosei-ti-galazia-patrida",
     "https://www.newshub.gr/el/apopseis/i-apeleytherosi-kai-o-apoichos-tis-katochis",
-    "https://www.newshub.gr/el/apopseis/i-krisi-einai-vathyteri-apo-ton-tramp-oi-esoterikes-diaireseis-kai-oi-pagkosmioi-kindynoi",
-    "https://www.newshub.gr/el/apopseis/israil-ilthe-i-ora-tis-politikis-anatropis-toy-netaniachoy"
+    "https://www.newshub.gr/el/apopseis/i-krisi-einai-vathyteri-apo-ton-tramp-oi-esoterikes-diaireseis-kai-oi-pagkosmioi-kindynoi"
   ],
   "categoryPicks": {
     "kriti": [
@@ -166,8 +166,7 @@
   ],
   "hidden": {
     "opinions": {
-      "https://www.newshub.gr/el/apopseis/stoys-dromoys-ergazomenoi-kai-neolaia-tis-italias-enantia-ston-polemo-kai-tin-akriveia": "2026-11-15T11:38:54.193Z",
-      "https://www.newshub.gr/el/apopseis/31-oktovrioy-giorti-toy-chalooyin": "2026-11-15T11:39:09.809Z"
+      "https://www.newshub.gr/el/apopseis/israil-ilthe-i-ora-tis-politikis-anatropis-toy-netaniachoy": "2026-12-12T08:44:21.495Z"
     },
     "mustRead": {
       "https://www.newshub.gr/el/oikonomia/i-oikonomia-anaptyssetai-alla-ta-noikokyria-chanoyn-eisodima": "2026-12-07T12:39:40.410Z",
