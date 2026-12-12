@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261212174527-news-nikos-karvelas-gia-anna-vissi-teleiose-apo-emena-ayto-den-mpalonetai",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/sugar/nikos-karvelas-gia-anna-vissi-teleiose-apo-emena-ayto-den-mpalonetai",
+      "title": "Νίκος Καρβέλας για Άννα Βίσση: «Τέλειωσε, από εμένα αυτό δεν μπαλώνεται»",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/karbelas.jpg",
+      "text": "Νίκος Καρβέλας για Άννα Βίσση: «Τέλειωσε, από εμένα αυτό δεν μπαλώνεται»",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-12T17:45:27.176Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/sugar/nikos-karvelas-gia-anna-vissi-teleiose-apo-emena-ayto-den-mpalonetai"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
