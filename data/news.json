@@ -1,5 +1,17 @@
 [
   {
+    "id": "tessera-ellinika-anti-drone-systimata-mpainoyn-se-grammi-paragogi",
+    "title": "Τέσσερα ελληνικά αντι-drone συστήματα μπαίνουν σε γραμμή παραγωγή",
+    "url": "https://www.newshub.gr/el/geopolitiki/tessera-ellinika-anti-drone-systimata-mpainoyn-se-grammi-paragogi",
+    "date": "2026-12-12T11:00:00.000Z",
+    "category": "Γεωπολιτική",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/10ba08669de94e67ad2f43bc511dcef5.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/12-12/10ba08669de94e67ad2f43bc511dcef5.jpg",
+    "summary": "Σε γραμμή παραγωγής μπαίνει το σύγχρονο και αποτελεσματικό αντι-drone σύστημα \"Κένταυρος\", όπως επιβεβαίωσε σε δηλώσεις του από τη Λευκωσία, ο υπου...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "fylakes-agyias-o-voylgaros-isovitis-machairose-ton-35chrono-se-kardia-kai-laimo-symvolaio-thanatoy-piso-apo-ti-dolofonia",
     "title": "Φυλακές Αγυιάς: Ο Βούλγαρος ισοβίτης μαχαίρωσε τον 35χρονο σε καρδιά και λαιμό-Συμβόλαιο θανάτου πίσω από τη δολοφονία",
     "url": "https://www.newshub.gr/el/kriti/fylakes-agyias-o-voylgaros-isovitis-machairose-ton-35chrono-se-kardia-kai-laimo-symvolaio-thanatoy-piso-apo-ti-dolofonia",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/12-12/go.jpg",
     "summary": "Συμβόλαιο θανάτου φαίνεται πως κρύβεται πίσω από τη δολοφονία του 35χρονου Τούρκου κρατούμενου μέσα στις φυλακές Αγυιάς Χανίων, από τον 38χρονο Βούλγαρο διαβ...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "m-schoinas-mporoyme-simera-na-koitame-toys-agrotes-sta-matia-toys-dosame-ton-logo-mas-kai-ton-kratisame",
@@ -141,7 +153,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/12-12/reth.jpg",
     "summary": "Με το βλέμμα στο 2027, αλλά και με προετοιμασίες που φτάνουν ήδη έως το 2028, οι ξενοδόχοι της Κρήτης αξιοποιούν τη χειμερινή περίοδο για να διεκδικήσουν νέο...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "sta-ypsi-i-zitisi-ilektrikis-energeias-sti-na-eyropi-sta-ypsi-kai-oi-times-tis",
@@ -7216,18 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/elas-paidi-xania.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/7-12/elas-paidi-xania.jpg",
     "summary": "Μια ανθρώπινη και τρυφή στιγμή ανάμεσα σε έναν αστυνομικό και ένα μικρό παιδί στον χώρο προσωρινής παραμονής μεταναστών στα Χανιά καταγράφηκε σε βίντεο που δ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "paremvasi-toy-g-voyrexaki-stin-35i-g-s-tis-edeya-gia-energeia-prosopiko-kai-prostima",
-    "title": "Παρέμβαση του Γ. Βουρεξάκη στην 35η Γ.Σ της ΕΔΕΥΑ για ενέργεια, προσωπικό και πρόστιμα",
-    "url": "https://www.newshub.gr/el/kriti/paremvasi-toy-g-voyrexaki-stin-35i-g-s-tis-edeya-gia-energeia-prosopiko-kai-prostima",
-    "date": "2026-12-07T16:38:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/boyrexakis.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/7-12/boyrexakis.jpg",
-    "summary": "Τα κρίσιμα ζητήματα που απασχολούν τις Δημοτικές Επιχειρήσεις Ύδρευσης και Αποχέτευσης ανέδειξε ο Πρόεδρος της ΔΕΥΑΗ,  Γιώργος Βουρεξάκης, κατά τη συμμε...",
     "author": null,
     "featured": false
   },
