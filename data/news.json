@@ -1,5 +1,17 @@
 [
   {
+    "id": "manolis-achladianakis-i-kriti-krataei-isorropies-dimografika-ostoso-prepei-to-kratos-na-lavei-metra",
+    "title": "Μανώλης Αχλαδιανάκης: Η Κρήτη κρατάει ισορροπίες δημογραφικά, ωστόσο πρέπει το κράτος να λάβει μέτρα",
+    "url": "https://www.newshub.gr/el/kriti/manolis-achladianakis-i-kriti-krataei-isorropies-dimografika-ostoso-prepei-to-kratos-na-lavei-metra",
+    "date": "2026-12-12T05:00:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/oikogeneia-tetra.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/12-12/oikogeneia-tetra.jpg",
+    "summary": "Από το κακό στο χειρότερο βαίνουν οι δείκτες δημογραφικού στη χώρα μας τα τελευταία χρόνια με την υπογεννητικότητα και την αστυφιλία να προκαλούν ερήμωση της...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "lekorni-i-prooptiki-mias-oikonomikis-krisis-sti-gallia-echei-apokleistei-poio-metro-proteinei-i-kyvernisi",
     "title": "Λεκορνί: Η προοπτική μιας οικονομικής κρίσης στη Γαλλία έχει αποκλειστεί - Ποιο μέτρο προτείνει η κυβέρνηση",
     "url": "https://www.newshub.gr/el/geopolitiki/lekorni-i-prooptiki-mias-oikonomikis-krisis-sti-gallia-echei-apokleistei-poio-metro-proteinei-i-kyvernisi",
@@ -45,7 +57,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/fylakes-xania.jpg",
     "summary": "Νέα στοιχεία έρχονται στο φως της δημοσιότητας από την δολοφονία που σημειώθηκε στο κατάστημα κράτησης «Κρήτη 1», στην Αγυιά Χανίων (ΔΕΙΤΕ ΕΔΩ).\r...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "mykonos-entopistike-kommati-poy-feretai-na-anikei-se-stratiotiko-drone",
@@ -7212,18 +7224,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/pascale-frank.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/7-12/pascale-frank.jpg",
     "summary": "Ο «Σύνδεσμος Μελών Γυναικείων Σωματείων Ηρακλείου και Ν. Ηρακλείου» διοργανώνει Εκπαιδευτικό Εργαστήριο με θέμα «Συντονισμένη συν...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "giorgos-peristeris-ta-krisima-stoichimata-stis-ypodomes-to-nero-kai-tin-energeia",
-    "title": "Γιώργος Περιστέρης: Τα κρίσιμα στοιχήματα στις υποδομές, το νερό και την ενέργεια",
-    "url": "https://www.newshub.gr/el/oikonomia/giorgos-peristeris-ta-krisima-stoichimata-stis-ypodomes-to-nero-kai-tin-energeia",
-    "date": "2026-12-07T09:50:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/george_peristeris-666-1-1280x839-1-768x503.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/7-12/george_peristeris-666-1-1280x839-1-768x503.jpg",
-    "summary": "Για την αναβάθμιση των ελληνικών υποδομών τις τελευταίες δεκαετίες, τις προκλήσεις στην ενέργεια, τη διαχείριση υδάτων και τη χρηματοδότη...",
     "author": null,
     "featured": false
   },
