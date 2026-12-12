@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261212174424-news-m-schoinas-stin-ko-tis-nd-ton-dekemvrio-i-exoflisi-tis-vasikis-enischysis-pros-ekkatharisi-626-ekat-eyro-gia-tin-agrotiki-anaptyxi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/agronews/m-schoinas-stin-ko-tis-nd-ton-dekemvrio-i-exoflisi-tis-vasikis-enischysis-pros-ekkatharisi-626-ekat-eyro-gia-tin-agrotiki-anaptyxi",
-      "title": "Μ. Σχοινάς στην ΚΟ της ΝΔ: Τον Δεκέμβριο η εξόφληση της βασικής ενίσχυσης – Προς εκκαθάριση 626 εκατ. ευρώ για την αγροτική ανάπτυξη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/5349623-768x512.jpg",
-      "text": "Μ. Σχοινάς στην ΚΟ της ΝΔ: Τον Δεκέμβριο η εξόφληση της βασικής ενίσχυσης – Προς εκκαθάριση 626 εκατ. ευρώ για την αγροτική ανάπτυξη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-12T17:44:24.227Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/agronews/m-schoinas-stin-ko-tis-nd-ton-dekemvrio-i-exoflisi-tis-vasikis-enischysis-pros-ekkatharisi-626-ekat-eyro-gia-tin-agrotiki-anaptyxi"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261212174424-news-m-schoinas-stin-ko-tis-nd-ton-dekemvrio-i-exoflisi-tis-vasikis-enischysis-pros-ekkatharisi-626-ekat-eyro-gia-tin-agrotiki-anaptyxi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/agronews/m-schoinas-stin-ko-tis-nd-ton-dekemvrio-i-exoflisi-tis-vasikis-enischysis-pros-ekkatharisi-626-ekat-eyro-gia-tin-agrotiki-anaptyxi",
+      "title": "Μ. Σχοινάς στην ΚΟ της ΝΔ: Τον Δεκέμβριο η εξόφληση της βασικής ενίσχυσης – Προς εκκαθάριση 626 εκατ. ευρώ για την αγροτική ανάπτυξη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/5349623-768x512.jpg",
+      "text": "Μ. Σχοινάς στην ΚΟ της ΝΔ: Τον Δεκέμβριο η εξόφληση της βασικής ενίσχυσης – Προς εκκαθάριση 626 εκατ. ευρώ για την αγροτική ανάπτυξη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-12T17:44:24.227Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/agronews/m-schoinas-stin-ko-tis-nd-ton-dekemvrio-i-exoflisi-tis-vasikis-enischysis-pros-ekkatharisi-626-ekat-eyro-gia-tin-agrotiki-anaptyxi",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292944618156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292944618156174",
+          "at": "2026-12-12T17:44:40.412Z"
+        }
+      }
     },
     {
       "id": "20261212173707-news-mploko-24-minon-apo-to-iran-sta-stena-toy-ormoyz-gia-ploia-poy-proseggizoyn-israilina-limania",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122291761550156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291761550156174",
           "at": "2026-12-03T16:08:34.605Z"
-        }
-      }
-    },
-    {
-      "id": "20261203160620-news-epidoma-paidioy-paysi-tis-platformas-tin-paraskeyi-entos-dekemvrioy-oi-pliromes",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/epidoma-paidioy-paysi-tis-platformas-tin-paraskeyi-entos-dekemvrioy-oi-pliromes",
-      "title": "Επίδομα παιδιού: Παύση της πλατφόρμας την Παρασκευή – Εντός Δεκεμβρίου οι πληρωμές",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/oikogeneia-tetra.jpg",
-      "text": "Επίδομα παιδιού: Παύση της πλατφόρμας την Παρασκευή – Εντός Δεκεμβρίου οι πληρωμές",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-03T16:06:20.819Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/epidoma-paidioy-paysi-tis-platformas-tin-paraskeyi-entos-dekemvrioy-oi-pliromes",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291761376156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291761376156174",
-          "at": "2026-12-03T16:06:40.799Z"
         }
       }
     }
