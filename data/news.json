@@ -9,6 +9,18 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/12-12/narkwtika_el_ven.jpg",
     "summary": "Στη σύλληψη τριών αλλοδαπών μελών διεθνικής εγκληματικής ομάδας, οι οποίοι επιχείρησαν να εισάγουν περίπου 86 κιλά κάνναβης που είχαν κρύψει σε βαλίτσες, προ...",
     "author": null,
+    "featured": false
+  },
+  {
+    "id": "irakleio-eleytheros-me-oroys-o-laoytieris-poy-epicheirise-na-taxidepsei-aeroporikos-echontas-oplo-sti-thiki-toy-laoytoy-toy",
+    "title": "Ηράκλειο: Ελεύθερος με… όρους ο λαουτιέρης που επιχείρησε να ταξιδέψει αεροπορικώς έχοντας όπλο στη θήκη του λαούτου του",
+    "url": "https://www.newshub.gr/el/kriti/irakleio-eleytheros-me-oroys-o-laoytieris-poy-epicheirise-na-taxidepsei-aeroporikos-echontas-oplo-sti-thiki-toy-laoytoy-toy",
+    "date": "2026-12-12T16:45:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/dikasthrio-hrakleioy.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/12-12/dikasthrio-hrakleioy.jpg",
+    "summary": "Το κατώφλι του εισαγγελέα πέρασε σήμερα ο 37χρονος λαουτιέρης που συνελήφθη χθες καθώς επιχείρησε να ταξιδέψει μέσω του αεροδρομίου Νίκος Καζαντζάκης έχοντας...",
+    "author": null,
     "featured": true
   },
   {
@@ -7216,18 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/648b574d-ipoundiiiiiiiiii-iiiiii-1486.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/7-12/648b574d-ipoundiiiiiiiiii-iiiiii-1486.jpg",
     "summary": "Μια ιδιαίτερα τρυφερή οικογενειακή στιγμή εκτυλίχθηκε στον αέρα της ραδιοφωνικής εκπομπής της Μέγκαν Μαρκλ, όταν ο πρίγκιπας Χάρι και τα δύο παιδιά τους, ο ε...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "kakokairia-poia-scholeia-tha-parameinoyn-kleista-tin-triti",
-    "title": "Κακοκαιρία: Ποια σχολεία θα παραμείνουν κλειστά την Τρίτη",
-    "url": "https://www.newshub.gr/el/ellada/kakokairia-poia-scholeia-tha-parameinoyn-kleista-tin-triti",
-    "date": "2026-12-07T21:50:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/scholeia-kaerekles.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/7-12/scholeia-kaerekles.jpg",
-    "summary": "Η κακοκαιρία και οι χαμηλές θερμοκρασίες συνεχίζονται αύριο Τρίτη (07/12) και  έτσι παραμένουν κλειστά σχολεία σε αρκετές περιοχές της χώρας για δεύτερη...",
     "author": null,
     "featured": false
   },
