@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261212113335-news-bloomberg-i-marin-le-pen-kerdizei-tin-empistosyni-ton-agoron-kai-proetoimazontai-athoryva-gia-tin-proedria-tis-sti-gallia",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/bloomberg-i-marin-le-pen-kerdizei-tin-empistosyni-ton-agoron-kai-proetoimazontai-athoryva-gia-tin-proedria-tis-sti-gallia",
+      "title": "Bloomberg: Η Μαρίν Λε Πεν κερδίζει την εμπιστοσύνη των αγορών και προετοιμάζονται αθόρυβα για την προεδρία της στη Γαλλία",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/lepen.jpg",
+      "text": "Bloomberg: Η Μαρίν Λε Πεν κερδίζει την εμπιστοσύνη των αγορών και προετοιμάζονται αθόρυβα για την προεδρία της στη Γαλλία",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-12T11:33:35.018Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/bloomberg-i-marin-le-pen-kerdizei-tin-empistosyni-ton-agoron-kai-proetoimazontai-athoryva-gia-tin-proedria-tis-sti-gallia"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
