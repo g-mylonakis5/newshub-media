@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261212172859-news-archaiologiko-moyseio-irakleioy-dialexi-me-thema-candia-insula-creta-h-kriti-stin-eyropaiki-chartografia-anaparastaseis-kai-taytotites",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/archaiologiko-moyseio-irakleioy-dialexi-me-thema-candia-insula-creta-h-kriti-stin-eyropaiki-chartografia-anaparastaseis-kai-taytotites",
+      "title": "Αρχαιολογικό Μουσείο Ηρακλείου: Διάλεξη με θέμα «candia Insula Creta. H Κρήτη στην ευρωπαϊκή χαρτογραφία: αναπαράστασεις και ταυτότητες»",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/seutter_insula-creta-nunc-candia_epichrchalkographia_s.jpg",
+      "text": "Αρχαιολογικό Μουσείο Ηρακλείου: Διάλεξη με θέμα «candia Insula Creta. H Κρήτη στην ευρωπαϊκή χαρτογραφία: αναπαράστασεις και ταυτότητες»",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-12T17:28:59.663Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/archaiologiko-moyseio-irakleioy-dialexi-me-thema-candia-insula-creta-h-kriti-stin-eyropaiki-chartografia-anaparastaseis-kai-taytotites"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
