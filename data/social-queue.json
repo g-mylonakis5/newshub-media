@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261212071942-news-tramp-gia-aizenkot-einai-pragmatika-oraios-typos-tha-synantithoyme-poly-syntoma",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/tramp-gia-aizenkot-einai-pragmatika-oraios-typos-tha-synantithoyme-poly-syntoma",
-      "title": "Τραμπ για Άιζενκοτ: Είναι πραγματικά ωραίος τύπος, θα συναντηθούμε πολύ σύντομα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/eisenkot-trump-mak.jpg",
-      "text": "Τραμπ για Άιζενκοτ: Είναι πραγματικά ωραίος τύπος, θα συναντηθούμε πολύ σύντομα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-12T07:19:42.151Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/tramp-gia-aizenkot-einai-pragmatika-oraios-typos-tha-synantithoyme-poly-syntoma"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261212071942-news-tramp-gia-aizenkot-einai-pragmatika-oraios-typos-tha-synantithoyme-poly-syntoma",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/tramp-gia-aizenkot-einai-pragmatika-oraios-typos-tha-synantithoyme-poly-syntoma",
+      "title": "Τραμπ για Άιζενκοτ: Είναι πραγματικά ωραίος τύπος, θα συναντηθούμε πολύ σύντομα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/eisenkot-trump-mak.jpg",
+      "text": "Τραμπ για Άιζενκοτ: Είναι πραγματικά ωραίος τύπος, θα συναντηθούμε πολύ σύντομα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-12T07:19:42.151Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/tramp-gia-aizenkot-einai-pragmatika-oraios-typos-tha-synantithoyme-poly-syntoma",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292887960156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292887960156174",
+          "at": "2026-12-12T07:20:01.259Z"
+        }
+      }
     },
     {
       "id": "20261212071902-news-katepeigoysa-ereyna-gia-diarroi-mamoyth-sta-pliroforiaka-systimata-6-choron-ektetheimena-diavatiria-chari-megkan-makron-gkeits-tzoli",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122291632862156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291632862156174",
           "at": "2026-12-02T14:38:09.471Z"
-        }
-      }
-    },
-    {
-      "id": "20261202142255-news-irakleio-akomi-mia-vradia-entasis-exo-apo-ti-domi-stoys-athanatoys-ntropiastikes-eikones-lene-oi-katoikoi-vinteo",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/irakleio-akomi-mia-vradia-entasis-exo-apo-ti-domi-stoys-athanatoys-ntropiastikes-eikones-lene-oi-katoikoi-vinteo",
-      "title": "Ηράκλειο: Ακόμη μια βραδιά έντασης έξω από τη Δομή στους Αθανάτους - «Ντροπιαστικές εικόνες» λένε οι κάτοικοι (Βίντεο)",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/entash.jpg",
-      "text": "Ηράκλειο: Ακόμη μια βραδιά έντασης έξω από τη Δομή στους Αθανάτους - «Ντροπιαστικές εικόνες» λένε οι κάτοικοι (Βίντεο)",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-02T14:22:55.404Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/irakleio-akomi-mia-vradia-entasis-exo-apo-ti-domi-stoys-athanatoys-ntropiastikes-eikones-lene-oi-katoikoi-vinteo",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291631356156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291631356156174",
-          "at": "2026-12-02T14:23:22.509Z"
         }
       }
     }
