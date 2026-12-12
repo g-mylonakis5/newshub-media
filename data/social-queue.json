@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261212071902-news-katepeigoysa-ereyna-gia-diarroi-mamoyth-sta-pliroforiaka-systimata-6-choron-ektetheimena-diavatiria-chari-megkan-makron-gkeits-tzoli",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/katepeigoysa-ereyna-gia-diarroi-mamoyth-sta-pliroforiaka-systimata-6-choron-ektetheimena-diavatiria-chari-megkan-makron-gkeits-tzoli",
+      "title": "Κατεπείγουσα έρευνα για διαρροή μαμούθ στα πληροφοριακά συστήματα 6 χωρών: Εκτεθειμένα διαβατήρια Χάρι, Μέγκαν, Μακρόν, Γκέιτς, Τζολί",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/dddaob.jpg",
+      "text": "Κατεπείγουσα έρευνα για διαρροή μαμούθ στα πληροφοριακά συστήματα 6 χωρών: Εκτεθειμένα διαβατήρια Χάρι, Μέγκαν, Μακρόν, Γκέιτς, Τζολί",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-12T07:19:02.153Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/katepeigoysa-ereyna-gia-diarroi-mamoyth-sta-pliroforiaka-systimata-6-choron-ektetheimena-diavatiria-chari-megkan-makron-gkeits-tzoli"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
