@@ -30,6 +30,10 @@ on:
         description: 'Στείλε ΜΟΝΟ σε αυτή τη διεύθυνση (αφήνει τη λίστα ήσυχη)'
         type: string
         default: ''
+      apo:
+        description: 'Ποιος πάτησε — «roloi» μόνο για τον Worker, άδειο για ανθρώπους'
+        type: string
+        default: ''
   schedule:
     - cron: '0 9-20 * * 5'     # podcast  — Παρασκευή, από 11/12 Αθήνας ως αργά
     - cron: '0 10-20 * * 2,4'  # eidiseis — Τρίτη και Πέμπτη
@@ -64,11 +68,20 @@ jobs:
           EIDOS: ${{ inputs.eidos }}
           DOKIMI: ${{ inputs.dokimi }}
           SE: ${{ inputs.se }}
+          APO: ${{ inputs.apo }}
         run: |
           args=()
           if [ "$POTE" = 'workflow_dispatch' ]; then
-            # Με το χέρι σημαίνει «τώρα», όποια ώρα κι αν είναι.
-            args+=(--tora --eidos "$EIDOS")
+            if [ "$APO" = 'roloi' ]; then
+              # Το ρολόι της Cloudflare, που ξυπνά κάθε λεπτό και ξέρει
+              # την ώρα Αθήνας. ΧΩΡΙΣ --tora: το script ξαναελέγχει μέρα
+              # και ώρα μόνο του, ώστε ένα λάθος στο ρολόι να μη στείλει
+              # δελτίο λάθος μέρα.
+              args+=(--eidos "$EIDOS")
+            else
+              # Με το χέρι σημαίνει «τώρα», όποια ώρα κι αν είναι.
+              args+=(--tora --eidos "$EIDOS")
+            fi
             if [ "$DOKIMI" = 'true' ]; then args+=(--dry); fi
             if [ -n "$SE" ]; then args+=(--se "$SE"); fi
           else

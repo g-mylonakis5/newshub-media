@@ -4,6 +4,29 @@ const WORKFLOW = 'fetch.yml';
 
 const SIMEIOMA = 'simeiomatario';
 
+// ---------------------------------------------------------------------
+// Το ρολόι των δελτίων
+// ---------------------------------------------------------------------
+//
+// ΓΙΑΤΙ ΕΔΩ: το cron του GitHub δεν είναι ρολόι. Από τις 2 ως τις 12
+// Δεκ 2026 ΚΑΝΕΝΑ προγραμματισμένο τρέξιμο δεν έστειλε δελτίο — ξυπνούσε
+// 14 ως 16 ώρες αργά, δηλαδή πάντα την επόμενη μέρα, και το script
+// σωστά αρνιόταν. Ο Worker όμως ξυπνά κάθε λεπτό και ξέρει την ώρα.
+// Αυτός πατάει πια το κουμπί, όπως κάνει ήδη για το «Φρέσκο υλικό».
+//
+// Οι μέρες και οι ώρες ΠΡΕΠΕΙ να συμφωνούν με το EIDI του
+// send-newsletter.js. Το script τις ξαναελέγχει μόνο του — γι' αυτό το
+// ρολόι ΔΕΝ περνάει «--tora»: αν διαφωνήσουν, δεν φεύγει τίποτα.
+const NEWSLETTER_WORKFLOW = 'newsletter.yml';
+const NEWSLETTER_SIMEIOMA = 'newsletter-patima';
+
+export const DELTIA = [
+  { eidos: 'podcast', meres: [5], ora: 12 },      // Παρασκευή από 12:00
+  { eidos: 'eidiseis', meres: [2, 4], ora: 13 },  // Τρίτη & Πέμπτη από 13:00
+];
+
+const IMERES = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+
 const PALIA = {
   apotyposi: 'sitemap-apotypoma',
   patima: 'teleftaio-patima',
@@ -156,6 +179,87 @@ async function koitaKaiPata(env, anagkastika = false) {
   return `Το πάτησα. Αποτύπωμα: ${tora}`;
 }
 
+// Τι ώρα είναι στην Αθήνα. Ο Worker τρέχει σε UTC και η Ελλάδα αλλάζει
+// ώρα δύο φορές τον χρόνο — δεν βγάζουμε τη διαφορά με το χέρι.
+//
+// Εξάγεται για να δοκιμάζεται χωρίς να ανέβει ο Worker.
+export function athinaTora(stigmi = new Date()) {
+  const meri = new Intl.DateTimeFormat('en-GB', {
+    timeZone: 'Europe/Athens',
+    weekday: 'short', year: 'numeric', month: '2-digit',
+    day: '2-digit', hour: '2-digit', hour12: false,
+  }).formatToParts(stigmi);
+
+  const pare = (t) => meri.find((p) => p.type === t).value;
+
+  return {
+    mera: IMERES[pare('weekday')],
+    ora: Number(pare('hour')),
+    imerominia: `${pare('year')}-${pare('month')}-${pare('day')}`,
+  };
+}
+
+async function pataToDeltio(env, eidos) {
+  const url = `https://api.github.com/repos/${env.GITHUB_REPO}`
+    + `/actions/workflows/${NEWSLETTER_WORKFLOW}/dispatches`;
+
+  const res = await fetch(url, {
+    method: 'POST',
+    headers: {
+      Authorization: `Bearer ${env.GITHUB_TOKEN}`,
+      Accept: 'application/vnd.github+json',
+      'User-Agent': 'newshub-media-roloi',
+      'X-GitHub-Api-Version': '2022-11-28',
+      'Content-Type': 'application/json',
+    },
+    body: JSON.stringify({
+      ref: env.GITHUB_BRANCH || 'main',
+      // Συμβολοσειρές, όχι booleans: έτσι τα διαβάζει το shell του
+      // workflow. Το «apo» λέει στο workflow να ΜΗΝ περάσει --tora.
+      inputs: { eidos, dokimi: 'false', apo: 'roloi' },
+    }),
+  });
+
+  if (res.status === 204) return;
+
+  const detail = (await res.text()).slice(0, 300);
+  throw new Error(`GitHub ${res.status} στο δελτίο «${eidos}»: ${detail}`);
+}
+
+async function koitaTaDeltia(env) {
+  if (!env.GITHUB_TOKEN || !env.GITHUB_REPO) {
+    throw new Error('Λείπουν ρυθμίσεις: GITHUB_TOKEN, GITHUB_REPO');
+  }
+
+  const tora = athinaTora();
+
+  const simera = DELTIA.find((d) => d.meres.includes(tora.mera) && tora.ora >= d.ora);
+  if (!simera) return 'Δελτίο: δεν είναι ώρα.';
+
+  let istoriko = {};
+  try {
+    istoriko = JSON.parse(await env.ROI.get(NEWSLETTER_SIMEIOMA) || '{}');
+  } catch (err) {
+    // Χαλασμένο σημείωμα. Προχωράμε σαν να μην πατήσαμε ποτέ: το
+    // ιστορικό του ίδιου του script εμποδίζει το διπλό δελτίο.
+  }
+
+  if (istoriko[simera.eidos] === tora.imerominia) {
+    return `Δελτίο «${simera.eidos}»: το πάτησα ήδη σήμερα.`;
+  }
+
+  await pataToDeltio(env, simera.eidos);
+
+  // Μόνο μετά από επιτυχία. Αν το GitHub αρνηθεί, ξαναδοκιμάζουμε το
+  // επόμενο λεπτό αντί να χάσουμε το δελτίο για μια στιγμιαία αστοχία.
+  await env.ROI.put(NEWSLETTER_SIMEIOMA, JSON.stringify({
+    ...istoriko,
+    [simera.eidos]: tora.imerominia,
+  }));
+
+  return `Δελτίο «${simera.eidos}»: το πάτησα (${tora.imerominia}, ${tora.ora}:00 Αθήνας).`;
+}
+
 async function grapseRoi(request, env) {
   if (!env.ROI) {
     return new Response('Δεν υπάρχει σύνδεση με το KV.\n', { status: 500 });
@@ -217,7 +321,15 @@ async function grapseRoi(request, env) {
 
 export default {
   async scheduled(event, env, ctx) {
-    ctx.waitUntil(koitaKaiPata(env).then((ti) => console.log(ti)));
+    // Δύο ξεχωριστές δουλειές στο ίδιο ξύπνημα. Το «catch» σε καθεμιά
+    // χωριστά: μια αστοχία στο ένα δεν σταματά το άλλο.
+    ctx.waitUntil(koitaKaiPata(env)
+      .then((ti) => console.log(ti))
+      .catch((err) => console.log(`Ροή — δεν έγινε: ${err.message}`)));
+
+    ctx.waitUntil(koitaTaDeltia(env)
+      .then((ti) => console.log(ti))
+      .catch((err) => console.log(`Δελτίο — δεν έγινε: ${err.message}`)));
   },
 
   async fetch(request, env) {
