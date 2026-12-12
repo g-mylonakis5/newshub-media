@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261212113436-news-energeiaki-anavathmisi-toy-astynomikoy-megaroy-irakleioy-me-chrimatodotisi-3-32-ekat-eyro-apo-tin-perifereia-kritis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/energeiaki-anavathmisi-toy-astynomikoy-megaroy-irakleioy-me-chrimatodotisi-3-32-ekat-eyro-apo-tin-perifereia-kritis",
-      "title": "Ενεργειακή αναβάθμιση του Αστυνομικού Μεγάρου Ηρακλείου με χρηματοδότηση 3,32 εκατ. ευρώ από την Περιφέρεια Κρήτης",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/20261211_astynomia-4.jpg",
-      "text": "Ενεργειακή αναβάθμιση του Αστυνομικού Μεγάρου Ηρακλείου με χρηματοδότηση 3,32 εκατ. ευρώ από την Περιφέρεια Κρήτης",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-12T11:34:36.150Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/energeiaki-anavathmisi-toy-astynomikoy-megaroy-irakleioy-me-chrimatodotisi-3-32-ekat-eyro-apo-tin-perifereia-kritis"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261212113436-news-energeiaki-anavathmisi-toy-astynomikoy-megaroy-irakleioy-me-chrimatodotisi-3-32-ekat-eyro-apo-tin-perifereia-kritis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/energeiaki-anavathmisi-toy-astynomikoy-megaroy-irakleioy-me-chrimatodotisi-3-32-ekat-eyro-apo-tin-perifereia-kritis",
+      "title": "Ενεργειακή αναβάθμιση του Αστυνομικού Μεγάρου Ηρακλείου με χρηματοδότηση 3,32 εκατ. ευρώ από την Περιφέρεια Κρήτης",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/20261211_astynomia-4.jpg",
+      "text": "Ενεργειακή αναβάθμιση του Αστυνομικού Μεγάρου Ηρακλείου με χρηματοδότηση 3,32 εκατ. ευρώ από την Περιφέρεια Κρήτης",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-12T11:34:36.150Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/energeiaki-anavathmisi-toy-astynomikoy-megaroy-irakleioy-me-chrimatodotisi-3-32-ekat-eyro-apo-tin-perifereia-kritis",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292912686156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292912686156174",
+          "at": "2026-12-12T11:34:52.984Z"
+        }
+      }
     },
     {
       "id": "20261212113356-news-varometriko-chamilo-apo-tin-italia-fernei-vroches-kai-kataigides",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122291718878156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291718878156174",
           "at": "2026-12-03T07:52:07.760Z"
-        }
-      }
-    },
-    {
-      "id": "20261203053402-news-m-manoysakis-admie-epitachynsi-ependyseon-se-diktya-kai-diasyndeseis-gia-tin-energeiaki-aytonomia-tis-eyropis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/m-manoysakis-admie-epitachynsi-ependyseon-se-diktya-kai-diasyndeseis-gia-tin-energeiaki-aytonomia-tis-eyropis",
-      "title": "Μ. Μανουσάκης - ΑΔΜΗΕ: Επιτάχυνση επενδύσεων σε δίκτυα και διασυνδέσεις για την ενεργειακή αυτονομία της Ευρώπης",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/mm_morgan-stanley.jpg",
-      "text": "Μ. Μανουσάκης - ΑΔΜΗΕ: Επιτάχυνση επενδύσεων σε δίκτυα και διασυνδέσεις για την ενεργειακή αυτονομία της Ευρώπης",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-03T05:34:02.797Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/oikonomia/m-manoysakis-admie-epitachynsi-ependyseon-se-diktya-kai-diasyndeseis-gia-tin-energeiaki-aytonomia-tis-eyropis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291706518156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291706518156174",
-          "at": "2026-12-03T05:34:20.930Z"
         }
       }
     }
