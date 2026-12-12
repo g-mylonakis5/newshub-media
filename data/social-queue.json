@@ -1,38 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261212062924-news-to-eggrafo-poy-zita-apo-45-dimoys-stoicheia-gia-ta-exypna-ydrometra",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/to-eggrafo-poy-zita-apo-45-dimoys-stoicheia-gia-ta-exypna-ydrometra",
-      "title": "Το έγγραφο που ζητά από 45 δήμους στοιχεία για τα «έξυπνα» υδρόμετρα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/ydrometra_ii-1200x700.jpg",
-      "text": "Το έγγραφο που ζητά από 45 δήμους στοιχεία για τα «έξυπνα» υδρόμετρα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-12T06:29:24.963Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/to-eggrafo-poy-zita-apo-45-dimoys-stoicheia-gia-ta-exypna-ydrometra"
-    },
-    {
-      "id": "20261212062847-news-spitakia-anakyklosis-apo-to-2022-agnooysan-stin-kyvernisi-tis-antirriseis-tis-e-e",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/spitakia-anakyklosis-apo-to-2022-agnooysan-stin-kyvernisi-tis-antirriseis-tis-e-e",
-      "title": "Σπιτάκια ανακύκλωσης: Από το 2022 αγνοούσαν στην κυβέρνηση τις αντιρρήσεις της Ε.Ε.",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/11d64da96c67e8b9b4fed1007e6a52b1_doc.20240814.29124958.b3-1-1.jpg",
-      "text": "Σπιτάκια ανακύκλωσης: Από το 2022 αγνοούσαν στην κυβέρνηση τις αντιρρήσεις της Ε.Ε.",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-12T06:28:47.346Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/spitakia-anakyklosis-apo-to-2022-agnooysan-stin-kyvernisi-tis-antirriseis-tis-e-e"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -47,6 +15,52 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261212062924-news-to-eggrafo-poy-zita-apo-45-dimoys-stoicheia-gia-ta-exypna-ydrometra",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/to-eggrafo-poy-zita-apo-45-dimoys-stoicheia-gia-ta-exypna-ydrometra",
+      "title": "Το έγγραφο που ζητά από 45 δήμους στοιχεία για τα «έξυπνα» υδρόμετρα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/ydrometra_ii-1200x700.jpg",
+      "text": "Το έγγραφο που ζητά από 45 δήμους στοιχεία για τα «έξυπνα» υδρόμετρα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-12T06:29:24.963Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/to-eggrafo-poy-zita-apo-45-dimoys-stoicheia-gia-ta-exypna-ydrometra",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292883922156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292883922156174",
+          "at": "2026-12-12T06:29:50.724Z"
+        }
+      }
+    },
+    {
+      "id": "20261212062847-news-spitakia-anakyklosis-apo-to-2022-agnooysan-stin-kyvernisi-tis-antirriseis-tis-e-e",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/spitakia-anakyklosis-apo-to-2022-agnooysan-stin-kyvernisi-tis-antirriseis-tis-e-e",
+      "title": "Σπιτάκια ανακύκλωσης: Από το 2022 αγνοούσαν στην κυβέρνηση τις αντιρρήσεις της Ε.Ε.",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/11d64da96c67e8b9b4fed1007e6a52b1_doc.20240814.29124958.b3-1-1.jpg",
+      "text": "Σπιτάκια ανακύκλωσης: Από το 2022 αγνοούσαν στην κυβέρνηση τις αντιρρήσεις της Ε.Ε.",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-12T06:28:47.346Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/spitakia-anakyklosis-apo-to-2022-agnooysan-stin-kyvernisi-tis-antirriseis-tis-e-e",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292883934156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292883934156174",
+          "at": "2026-12-12T06:29:53.417Z"
+        }
+      }
     },
     {
       "id": "20261211220240-news-mparaz-exagoron-ston-xenodocheiako-klado-ta-deals-poy-ekleisan-i-eikona-stin-kriti",
@@ -4569,52 +4583,6 @@
           "id": "202690759587075_122291550182156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291550182156174",
           "at": "2026-12-01T22:07:05.437Z"
-        }
-      }
-    },
-    {
-      "id": "20261201204102-news-mark-royte-i-oykrania-na-lamvanei-ypopsi-tin-asfaleia-se-mesogeio-kai-valtiki",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/mark-royte-i-oykrania-na-lamvanei-ypopsi-tin-asfaleia-se-mesogeio-kai-valtiki",
-      "title": "Μαρκ Ρούτε: «Η Ουκρανία να λαμβάνει υπόψη την ασφάλεια σε Μεσόγειο και Βαλτική»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/rutte-nato-3.jpg",
-      "text": "Μαρκ Ρούτε: «Η Ουκρανία να λαμβάνει υπόψη την ασφάλεια σε Μεσόγειο και Βαλτική»",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-01T20:41:02.282Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/mark-royte-i-oykrania-na-lamvanei-ypopsi-tin-asfaleia-se-mesogeio-kai-valtiki",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291544860156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291544860156174",
-          "at": "2026-12-01T20:41:29.870Z"
-        }
-      }
-    },
-    {
-      "id": "20261201203050-news-gallia-rekor-yperplithysmoy-stis-fylakes-me-91-151kratoymenoys-koimoyntai-sto-patoma",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/gallia-rekor-yperplithysmoy-stis-fylakes-me-91-151kratoymenoys-koimoyntai-sto-patoma",
-      "title": "Γαλλία: Ρεκόρ υπερπληθυσμού στις φυλακές με 91.151κρατούμενους-Κοιμούνται στο πάτωμα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/1-12/fylakh2x.jpg",
-      "text": "Γαλλία: Ρεκόρ υπερπληθυσμού στις φυλακές με 91.151κρατούμενους-Κοιμούνται στο πάτωμα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-01T20:30:50.717Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/gallia-rekor-yperplithysmoy-stis-fylakes-me-91-151kratoymenoys-koimoyntai-sto-patoma",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291544068156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291544068156174",
-          "at": "2026-12-01T20:31:16.049Z"
         }
       }
     }
