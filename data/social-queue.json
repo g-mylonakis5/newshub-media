@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261212080203-news-nea-karavia-metanaston-ston-agio-nikita-sta-asteroysia-94-atoma-efthasan-kriti-apo-to-proi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/nea-karavia-metanaston-ston-agio-nikita-sta-asteroysia-94-atoma-efthasan-kriti-apo-to-proi",
-      "title": "Νέα καραβιά μεταναστών στον Άγιο Νικήτα στα Αστερούσια-94 άτομα έφθασαν Κρήτη από το πρωί",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/asterrrrr.jpg",
-      "text": "Νέα καραβιά μεταναστών στον Άγιο Νικήτα στα Αστερούσια-94 άτομα έφθασαν Κρήτη από το πρωί",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-12T08:02:03.349Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/nea-karavia-metanaston-ston-agio-nikita-sta-asteroysia-94-atoma-efthasan-kriti-apo-to-proi"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261212080203-news-nea-karavia-metanaston-ston-agio-nikita-sta-asteroysia-94-atoma-efthasan-kriti-apo-to-proi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/nea-karavia-metanaston-ston-agio-nikita-sta-asteroysia-94-atoma-efthasan-kriti-apo-to-proi",
+      "title": "Νέα καραβιά μεταναστών στον Άγιο Νικήτα στα Αστερούσια-94 άτομα έφθασαν Κρήτη από το πρωί",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/asterrrrr.jpg",
+      "text": "Νέα καραβιά μεταναστών στον Άγιο Νικήτα στα Αστερούσια-94 άτομα έφθασαν Κρήτη από το πρωί",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-12T08:02:03.349Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/nea-karavia-metanaston-ston-agio-nikita-sta-asteroysia-94-atoma-efthasan-kriti-apo-to-proi",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292890912156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292890912156174",
+          "at": "2026-12-12T08:02:20.376Z"
+        }
+      }
     },
     {
       "id": "20261212074713-news-kyvernoasfaleia-oi-proeidopoiiseis-ta-valtomena-erga-kai-oi-eythynes-kyvernisis-kai-ypoyrgeioy-psifiakis-diakyvernisis",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122291703770156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291703770156174",
           "at": "2026-12-03T05:06:20.929Z"
-        }
-      }
-    },
-    {
-      "id": "20261202143947-news-polemos-elas-pasok-me-fonto-ton-syllifthenta-gia-ta-spitakia-anakyklosis-paylo-ravani",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/polemos-elas-pasok-me-fonto-ton-syllifthenta-gia-ta-spitakia-anakyklosis-paylo-ravani",
-      "title": "Πόλεμος ΕΛΑΣ-ΠΑΣΟΚ με φόντο τον συλληφθέντα για τα «Σπιτάκια Ανακύκλωσης», Παύλο Ραβάνη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/spitakia-anakyklwsis-mak2.jpg",
-      "text": "Πόλεμος ΕΛΑΣ-ΠΑΣΟΚ με φόντο τον συλληφθέντα για τα «Σπιτάκια Ανακύκλωσης», Παύλο Ραβάνη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-02T14:39:47.119Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/polemos-elas-pasok-me-fonto-ton-syllifthenta-gia-ta-spitakia-anakyklosis-paylo-ravani",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291633072156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291633072156174",
-          "at": "2026-12-02T14:40:19.727Z"
         }
       }
     }
