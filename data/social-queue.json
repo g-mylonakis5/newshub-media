@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261212074713-news-kyvernoasfaleia-oi-proeidopoiiseis-ta-valtomena-erga-kai-oi-eythynes-kyvernisis-kai-ypoyrgeioy-psifiakis-diakyvernisis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/kyvernoasfaleia-oi-proeidopoiiseis-ta-valtomena-erga-kai-oi-eythynes-kyvernisis-kai-ypoyrgeioy-psifiakis-diakyvernisis",
-      "title": "Κυβερνοασφάλεια: Οι προειδοποιήσεις, τα βαλτωμένα έργα και οι ευθύνες κυβέρνησης και υπουργείου Ψηφιακής Διακυβέρνησης",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/36862e09d7fb44c19182d7c7f7dbbcac.jpg",
-      "text": "Κυβερνοασφάλεια: Οι προειδοποιήσεις, τα βαλτωμένα έργα και οι ευθύνες κυβέρνησης και υπουργείου Ψηφιακής Διακυβέρνησης",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-12T07:47:13.685Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/kyvernoasfaleia-oi-proeidopoiiseis-ta-valtomena-erga-kai-oi-eythynes-kyvernisis-kai-ypoyrgeioy-psifiakis-diakyvernisis"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261212074713-news-kyvernoasfaleia-oi-proeidopoiiseis-ta-valtomena-erga-kai-oi-eythynes-kyvernisis-kai-ypoyrgeioy-psifiakis-diakyvernisis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/kyvernoasfaleia-oi-proeidopoiiseis-ta-valtomena-erga-kai-oi-eythynes-kyvernisis-kai-ypoyrgeioy-psifiakis-diakyvernisis",
+      "title": "Κυβερνοασφάλεια: Οι προειδοποιήσεις, τα βαλτωμένα έργα και οι ευθύνες κυβέρνησης και υπουργείου Ψηφιακής Διακυβέρνησης",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/36862e09d7fb44c19182d7c7f7dbbcac.jpg",
+      "text": "Κυβερνοασφάλεια: Οι προειδοποιήσεις, τα βαλτωμένα έργα και οι ευθύνες κυβέρνησης και υπουργείου Ψηφιακής Διακυβέρνησης",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-12T07:47:13.685Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/kyvernoasfaleia-oi-proeidopoiiseis-ta-valtomena-erga-kai-oi-eythynes-kyvernisis-kai-ypoyrgeioy-psifiakis-diakyvernisis",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292889766156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292889766156174",
+          "at": "2026-12-12T07:47:34.919Z"
+        }
+      }
     },
     {
       "id": "20261212072004-news-ntario-amontei-prosopo-tis-chronias-gia-to-time-i-idrysi-tis-anthropic-se-ena-parko",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122291633072156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291633072156174",
           "at": "2026-12-02T14:40:19.727Z"
-        }
-      }
-    },
-    {
-      "id": "20261202143918-news-marathonia-akroasi-11-oron-gia-ton-choyangk-sto-kogkreso-arneitai-oti-edose-empisteytikes-plirofories-stin-eromeni-toy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/marathonia-akroasi-11-oron-gia-ton-choyangk-sto-kogkreso-arneitai-oti-edose-empisteytikes-plirofories-stin-eromeni-toy",
-      "title": "Μαραθώνια ακρόαση 11 ωρών για τον Χουάνγκ στο Κογκρέσο: Αρνείται ότι έδωσε εμπιστευτικές πληροφορίες στην ερωμένη του",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/huang_nvidia_congress.jpg",
-      "text": "Μαραθώνια ακρόαση 11 ωρών για τον Χουάνγκ στο Κογκρέσο: Αρνείται ότι έδωσε εμπιστευτικές πληροφορίες στην ερωμένη του",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-02T14:39:18.003Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/marathonia-akroasi-11-oron-gia-ton-choyangk-sto-kogkreso-arneitai-oti-edose-empisteytikes-plirofories-stin-eromeni-toy",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291633084156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291633084156174",
-          "at": "2026-12-02T14:40:23.092Z"
         }
       }
     }
