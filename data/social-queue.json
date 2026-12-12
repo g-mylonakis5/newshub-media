@@ -1,6 +1,38 @@
 {
   "posts": [
     {
+      "id": "20261212113356-news-varometriko-chamilo-apo-tin-italia-fernei-vroches-kai-kataigides",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/varometriko-chamilo-apo-tin-italia-fernei-vroches-kai-kataigides",
+      "title": "Βαρομετρικό χαμηλό από την Ιταλία φέρνει βροχές και καταιγίδες",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/xioni5-1024x683.jpg",
+      "text": "Βαρομετρικό χαμηλό από την Ιταλία φέρνει βροχές και καταιγίδες",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-12T11:33:56.633Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/varometriko-chamilo-apo-tin-italia-fernei-vroches-kai-kataigides"
+    },
+    {
+      "id": "20261212113335-news-bloomberg-i-marin-le-pen-kerdizei-tin-empistosyni-ton-agoron-kai-proetoimazontai-athoryva-gia-tin-proedria-tis-sti-gallia",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/bloomberg-i-marin-le-pen-kerdizei-tin-empistosyni-ton-agoron-kai-proetoimazontai-athoryva-gia-tin-proedria-tis-sti-gallia",
+      "title": "Bloomberg: Η Μαρίν Λε Πεν κερδίζει την εμπιστοσύνη των αγορών και προετοιμάζονται αθόρυβα για την προεδρία της στη Γαλλία",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/lepen.jpg",
+      "text": "Bloomberg: Η Μαρίν Λε Πεν κερδίζει την εμπιστοσύνη των αγορών και προετοιμάζονται αθόρυβα για την προεδρία της στη Γαλλία",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-12T11:33:35.018Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/bloomberg-i-marin-le-pen-kerdizei-tin-empistosyni-ton-agoron-kai-proetoimazontai-athoryva-gia-tin-proedria-tis-sti-gallia"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -15,29 +47,6 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
-    },
-    {
-      "id": "20261212113335-news-bloomberg-i-marin-le-pen-kerdizei-tin-empistosyni-ton-agoron-kai-proetoimazontai-athoryva-gia-tin-proedria-tis-sti-gallia",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/bloomberg-i-marin-le-pen-kerdizei-tin-empistosyni-ton-agoron-kai-proetoimazontai-athoryva-gia-tin-proedria-tis-sti-gallia",
-      "title": "Bloomberg: Η Μαρίν Λε Πεν κερδίζει την εμπιστοσύνη των αγορών και προετοιμάζονται αθόρυβα για την προεδρία της στη Γαλλία",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/lepen.jpg",
-      "text": "Bloomberg: Η Μαρίν Λε Πεν κερδίζει την εμπιστοσύνη των αγορών και προετοιμάζονται αθόρυβα για την προεδρία της στη Γαλλία",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-12T11:33:35.018Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/bloomberg-i-marin-le-pen-kerdizei-tin-empistosyni-ton-agoron-kai-proetoimazontai-athoryva-gia-tin-proedria-tis-sti-gallia",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292912470156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292912470156174",
-          "at": "2026-12-12T11:33:51.249Z"
-        }
-      }
     },
     {
       "id": "20261212095252-news-oykrania-2027-i-eirini-poy-kathysterei-i-eyropi-poy-aytapatatai-kai-o-polemos-poy-den-mporei-na-kerdithei",
@@ -4583,6 +4592,29 @@
           "id": "202690759587075_122291704364156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291704364156174",
           "at": "2026-12-03T05:13:17.864Z"
+        }
+      }
+    },
+    {
+      "id": "20261203051210-news-panagiotis-fasoylas-episima-ypopsifios-gia-tin-proedria-tis-eok",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/athlitika/panagiotis-fasoylas-episima-ypopsifios-gia-tin-proedria-tis-eok",
+      "title": "Παναγιώτης Φασούλας: Επίσημα υποψήφιος για την προεδρία της ΕΟΚ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/2-12/phasoulas-panagiotes.jpg",
+      "text": "Παναγιώτης Φασούλας: Επίσημα υποψήφιος για την προεδρία της ΕΟΚ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-03T05:12:10.293Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/athlitika/panagiotis-fasoylas-episima-ypopsifios-gia-tin-proedria-tis-eok",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122291704238156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122291704238156174",
+          "at": "2026-12-03T05:12:25.855Z"
         }
       }
     }
