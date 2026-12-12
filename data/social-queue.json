@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261212095252-news-oykrania-2027-i-eirini-poy-kathysterei-i-eyropi-poy-aytapatatai-kai-o-polemos-poy-den-mporei-na-kerdithei",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/apopseis/oykrania-2027-i-eirini-poy-kathysterei-i-eyropi-poy-aytapatatai-kai-o-polemos-poy-den-mporei-na-kerdithei",
+      "title": "Ουκρανία 2027: Η ειρήνη που καθυστερεί, η Ευρώπη που αυταπατάται και ο πόλεμος που δεν μπορεί να κερδηθεί",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/fonkostzel.jpg",
+      "text": "Ουκρανία 2027: Η ειρήνη που καθυστερεί, η Ευρώπη που αυταπατάται και ο πόλεμος που δεν μπορεί να κερδηθεί",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-12T09:52:52.728Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/apopseis/oykrania-2027-i-eirini-poy-kathysterei-i-eyropi-poy-aytapatatai-kai-o-polemos-poy-den-mporei-na-kerdithei"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
