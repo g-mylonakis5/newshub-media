@@ -1,5 +1,17 @@
 [
   {
+    "id": "triimero-penthos-sti-servia-meta-ti-foniki-ekrixi",
+    "title": "Τριήμερο πένθος στη Σερβία μετά τη φονική έκρηξη",
+    "url": "https://www.newshub.gr/el/kosmos/triimero-penthos-sti-servia-meta-ti-foniki-ekrixi",
+    "date": "2026-12-12T18:13:00.000Z",
+    "category": "Κόσμος",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/ap26346413864153-1024x683.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/12-12/ap26346413864153-1024x683.jpg",
+    "summary": "Η Σερβία θα τηρήσει τριήμερο εθνικό πένθος μετά τη φονική και καταστροφική έκρηξη που σημειώθηκε στο Σάββατο (12/12), σε εργοστάσιο εκρηκτικών, από την οποία...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "alexis-tsipras-mesa-ston-flevari-vlepo-kalpes-akoma-ki-an-kerdisei-o-mitsotakis-tha-prepei-na-kanei-proanakritiki-gia-tis-ypoklopes",
     "title": "Αλέξης Τσίπρας: Μέσα στον Φλεβάρη βλέπω κάλπες - Ακόμα κι αν κερδίσει ο Μητσοτάκης, θα πρέπει να κάνει Προανακριτική για τις υποκλοπές",
     "url": "https://www.newshub.gr/el/ellada/alexis-tsipras-mesa-ston-flevari-vlepo-kalpes-akoma-ki-an-kerdisei-o-mitsotakis-tha-prepei-na-kanei-proanakritiki-gia-tis-ypoklopes",
@@ -69,7 +81,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/12-12/dikasthrio-hrakleioy.jpg",
     "summary": "Το κατώφλι του εισαγγελέα πέρασε σήμερα ο 37χρονος λαουτιέρης που συνελήφθη χθες καθώς επιχείρησε να ταξιδέψει μέσω του αεροδρομίου Νίκος Καζαντζάκης έχοντας...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "velgio-paraitithike-o-prothypoyrgos-meta-apo-endokyvernitikes-diafonies-gia-tin-katartisi-toy-proypologismoy-toy-2027",
@@ -7212,18 +7224,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/5658898237938948-images-20-7.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/8-12/5658898237938948-images-20-7.jpg",
     "summary": "Διακοπή κυκλοφορίας θα ισχύσει από σημερα μέχρι και την Τετάρτη στην οδό Γερακάρη, για την εγκατάσταση συστήματος υπόγειων κάδων απορριμμάτων. Όπως αναφ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "irakleio-apochairetoyn-ti-mikri-eythymia-efraimia-me-avastachto-pono-foto",
-    "title": "Ηράκλειο: Αποχαιρετούν τη μικρή Ευθυμία – Εφραιμία με αβάσταχτο πόνο (Φωτο)",
-    "url": "https://www.newshub.gr/el/kriti/irakleio-apochairetoyn-ti-mikri-eythymia-efraimia-me-avastachto-pono-foto",
-    "date": "2026-12-08T05:11:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/933422729_10244998236760544_1021096588688524224_n.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/8-12/933422729_10244998236760544_1021096588688524224_n.jpg",
-    "summary": "Σημερα θα αποχαιρετίσουν όλοι τη μικρή Ευθυμία &ndash; Εφραιμία, η οποία «έφυγε» από τη ζωή στις 24 Νοεμβρίου μετά από μια γενναία μάχη για τη ζω...",
     "author": null,
     "featured": false
   },
