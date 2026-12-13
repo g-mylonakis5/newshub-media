@@ -1,5 +1,21 @@
 [
   {
+    "id": "thema-newshub-gr-mono-to-30-ton-epidotiseon-kataligei-stoys-agrotes-ypo-egkataleipsi-oi-kalliergeies-leei-o-priamos-ieronymakis",
+    "title": "Θέμα Newshub.gr: Μόνο το 30% των επιδοτήσεων καταλήγει στους αγρότες - Υπό εγκατάλειψη οι καλλιέργειες λέει ο Πρίαμος Ιερωνυμάκης",
+    "url": "https://www.newshub.gr/el/kriti/thema-newshub-gr-mono-to-30-ton-epidotiseon-kataligei-stoys-agrotes-ypo-egkataleipsi-oi-kalliergeies-leei-o-priamos-ieronymakis",
+    "date": "2026-12-13T05:00:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/13-12/agrotikes-epidotiseis.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/13-12/agrotikes-epidotiseis.jpg",
+    "summary": "Σε μία από τις πιο δύσκολες περιόδους των τελευταίων ετών βρίσκεται η ελληνική ελαιοκομία, με τους παραγωγούς να αντιμετωπίζουν μια πρωτοφανή οικονομική πίεσ...",
+    "author": {
+      "name": "Ανδρέας Κριτσωτάκης",
+      "url": "https://www.newshub.gr/el/andreas-kritsotakis",
+      "photo": "https://static.newshub.gr/files/2020/arthrografoi/kritsotakis.jpg"
+    },
+    "featured": false
+  },
+  {
     "id": "financial-times-o-tramp-protrepei-ton-zelenski-na-paei-sti-moscha-gia-ameses-diapragmateyseis-kai-na-katalixei-se-symfonia-me-ton-poytin",
     "title": "Financial Times: Ο Τραμπ προτρέπει τον Ζελένσκι να πάει στη Μόσχα για άμεσες διαπραγματεύσεις και να καταλήξει σε συμφωνία με τον Πούτιν",
     "url": "https://www.newshub.gr/el/geopolitiki/financial-times-o-tramp-protrepei-ton-zelenski-na-paei-sti-moscha-gia-ameses-diapragmateyseis-kai-na-katalixei-se-symfonia-me-ton-poytin",
@@ -7212,18 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/aerodromio-intime.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/8-12/aerodromio-intime.jpg",
     "summary": "Στα χέρια της αστυνομίας έπεσαν 2 αλλοδαποί ηλικίας 43 και 36 ετών τη στιγμή που προσπαθούσαν να εισάγουν κάνναβη στην Ελλάδα μέσω του αεροδρομίου «Ελε...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "emma-karyotaki-sto-efeteio-i-ypothesi-toy-thanatiforoy-trochaioy-xekina-i-diki-se-deytero-vathmo",
-    "title": "Έμμα Καρυωτάκη: Στο Εφετείο η υπόθεση του θανατηφόρου τροχαίου – Ξεκινά η δίκη σε δεύτερο βαθμό",
-    "url": "https://www.newshub.gr/el/kriti/emma-karyotaki-sto-efeteio-i-ypothesi-toy-thanatiforoy-trochaioy-xekina-i-diki-se-deytero-vathmo",
-    "date": "2026-12-08T08:32:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/emma-karyotake.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/8-12/emma-karyotake.jpg",
-    "summary": "Σήμερα, Τρίτη 8 Δεκεμβρίου 2026, εκδικάζεται σε δεύτερο βαθμό στο Τριμελές Εφετείο Κακουργημάτων Θεσσαλονίκης η υπόθεση του θανάσιμου τραυματισμού και της εγ...",
     "author": null,
     "featured": false
   },
