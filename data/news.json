@@ -1,5 +1,17 @@
 [
   {
+    "id": "synodos-koryfis-g20-archigoi-kraton-kai-kyverniseon-sto-maiami-symmetochi-meso-vinteosyndesis-o-poytin",
+    "title": "Σύνοδος Κορυφής G20: Αρχηγοί κρατών και κυβερνήσεων στο Μαϊάμι – Συμμετοχή μέσω βιντεοσύνδεσης ο Πούτιν",
+    "url": "https://www.newshub.gr/el/kosmos/synodos-koryfis-g20-archigoi-kraton-kai-kyverniseon-sto-maiami-symmetochi-meso-vinteosyndesis-o-poytin",
+    "date": "2026-12-13T12:14:00.000Z",
+    "category": "Κόσμος",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/13-12/g20-fot-1.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/13-12/g20-fot-1.jpg",
+    "summary": "Αρχηγοί κρατών και κυβερνήσεων μεταβαίνουν σήμερα στο Μαϊάμι για τη σύνοδο κορυφής της G20, στην οποία ο πρόεδρος της Ρωσίας Βλαντίμιρ Πούτιν αναμένεται να σ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "viomatiko-ergastirio-toy-kesan-kai-tis-antidimarchias-paideias-gia-tin-antimetopisi-tis-endoscholikis-vias",
     "title": "Βιωματικό εργαστήριο του ΚΕΣΑΝ και της Αντιδημαρχίας Παιδείας για την αντιμετώπιση της ενδοσχολικής βίας",
     "url": "https://www.newshub.gr/el/kriti/viomatiko-ergastirio-toy-kesan-kai-tis-antidimarchias-paideias-gia-tin-antimetopisi-tis-endoscholikis-vias",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/13-12/kesan.jpg",
     "summary": "Με μεγάλη συμμετοχή και ουσιαστικά αποτελέσματα έπεσε η αυλαία του επιμορφωτικού βιωματικού εργαστηρίου με θέμα: «Ο ρόλος των εκπαιδευτικών στην Ενδοσχ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "paiania-thanatiforo-trochaio-me-parasyrsi-kai-egkataleipsi-29chronoy-patera-trion-paidion-stamatise-na-parei-fagito-gia-tin-oikogeneia",
@@ -7216,18 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/1---2026-12-08t153517.643.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/8-12/1---2026-12-08t153517.643.jpg",
     "summary": "Συνάντηση με εκπροσώπους του Αγροτικού Συλλόγου και του Αγροτικού Συνεταιρισμού Οροπεδίου Λασιθίου πραγματοποίησε ο Αντιπεριφερειάρχης Λασιθίου, Γιάννης Ανδρ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "kyranakis-ereynitiki-geotrisi-gia-fysiko-aerio-epeita-apo-40-chronia-ektimiseis-gia-280-dis-kyvika-metra",
-    "title": "Κυρανάκης: Ερευνητική γεώτρηση για φυσικό αέριο έπειτα από 40 χρόνια-Εκτιμήσεις για 280 δισ. κυβικά μέτρα",
-    "url": "https://www.newshub.gr/el/oikonomia/kyranakis-ereynitiki-geotrisi-gia-fysiko-aerio-epeita-apo-40-chronia-ektimiseis-gia-280-dis-kyvika-metra",
-    "date": "2026-12-08T14:05:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/kyranakis-new-ape.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/8-12/kyranakis-new-ape.jpg",
-    "summary": "Η Ελλάδα θα προχωρήσει σε ερευνητική γεώτρηση για φυσικό αέριο, έπειτα από περίπου σαράντα χρόνια, ανέφερε ο γραμματέας της Πολιτικής Επιτροπής της Νέας Δημο...",
     "author": null,
     "featured": false
   },
