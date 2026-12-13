@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261213135850-news-vretania-pethane-sta-117-tis-i-giraioteri-gynaika-ston-kosmo-odigoyse-mechri-ta-100-tis-chronia",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/vretania-pethane-sta-117-tis-i-giraioteri-gynaika-ston-kosmo-odigoyse-mechri-ta-100-tis-chronia",
+      "title": "Βρετανία: Πέθανε στα 117 της η γηραιότερη γυναίκα στον κόσμο-Οδηγούσε μέχρι τα 100 της χρόνια",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/ethel_caterham.jpg",
+      "text": "Βρετανία: Πέθανε στα 117 της η γηραιότερη γυναίκα στον κόσμο-Οδηγούσε μέχρι τα 100 της χρόνια",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-13T13:58:50.441Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/vretania-pethane-sta-117-tis-i-giraioteri-gynaika-ston-kosmo-odigoyse-mechri-ta-100-tis-chronia"
+    },
+    {
       "id": "20261213135826-video-NR4Iixq06Dk",
       "kind": "video",
       "ref": "NR4Iixq06Dk",
