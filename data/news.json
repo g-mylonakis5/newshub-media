@@ -1,5 +1,17 @@
 [
   {
+    "id": "nikolaos-g-stayrakakis-o-aeroporos-ton-anogeion-agonistike-enantia-stoys-germanoys-kai-afise-piso-toy-ploysio-istoriko-yliko",
+    "title": "Νικόλαος Γ. Σταυρακάκης-Ο \"Αεροπόρος\" των Ανωγείων: Αγωνίστηκε ενάντια στους Γερμανούς και άφησε πίσω του πλούσιο ιστορικό υλικό",
+    "url": "https://www.newshub.gr/el/kriti/nikolaos-g-stayrakakis-o-aeroporos-ton-anogeion-agonistike-enantia-stoys-germanoys-kai-afise-piso-toy-ploysio-istoriko-yliko",
+    "date": "2026-12-13T05:05:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/13-12/exophyllo.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/13-12/exophyllo.jpg",
+    "summary": "Τα παιδιά του τον περιγράφουν ως έναν πολύ έξυπνο άνθρωπο, ανήσυχο πνεύμα και ανυπότακτο, με κοινωνική ενσυναίσθηση, ρήτορα στο λόγο του, μα κυρίως αγωνιστή ...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "thema-newshub-gr-mono-to-30-ton-epidotiseon-kataligei-stoys-agrotes-ypo-egkataleipsi-oi-kalliergeies-leei-o-priamos-ieronymakis",
     "title": "Θέμα Newshub.gr: Μόνο το 30% των επιδοτήσεων καταλήγει στους αγρότες - Υπό εγκατάλειψη οι καλλιέργειες λέει ο Πρίαμος Ιερωνυμάκης",
     "url": "https://www.newshub.gr/el/kriti/thema-newshub-gr-mono-to-30-ton-epidotiseon-kataligei-stoys-agrotes-ypo-egkataleipsi-oi-kalliergeies-leei-o-priamos-ieronymakis",
@@ -13,7 +25,7 @@
       "url": "https://www.newshub.gr/el/andreas-kritsotakis",
       "photo": "https://static.newshub.gr/files/2020/arthrografoi/kritsotakis.jpg"
     },
-    "featured": false
+    "featured": true
   },
   {
     "id": "financial-times-o-tramp-protrepei-ton-zelenski-na-paei-sti-moscha-gia-ameses-diapragmateyseis-kai-na-katalixei-se-symfonia-me-ton-poytin",
@@ -61,7 +73,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/12-12/957925686_2054788555212208_4346730542145661029_n.jpg",
     "summary": "Εικόνες που προκαλούν έντονο προβληματισμό για τη διαχείριση των μεταναστευτικών ροών στο λιμάνι του Ηρακλείου φέρνει στη δημοσιότητα η συλλογικότητα «...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "paylos-marinakis-gia-tsipra-epelexe-gia-akoma-mia-fora-na-parastisei-ton-eisaggelea",
@@ -7216,18 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/peripoliko-seirena-astynomoia.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/8-12/peripoliko-seirena-astynomoia.jpg",
     "summary": "Τέλος στην αγωνία της οικογένειας μιας 17χρονης κοπέλας στα Χανιά, η οποία είχε απομακρυνθεί από το σπίτι της στις 30 Νοεμβρίου, χωρίς να έχει έκτοτε επικοιν...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "eleytherios-venizelos-sta-cheria-tis-astynomias-dyo-allodapoi-gia-eisagogi-58-kilon-kannavis",
-    "title": "«Ελευθέριος Βενιζέλος»: Στα χέρια της αστυνομίας, δύο αλλοδαποί για εισαγωγή 58 κιλών κάνναβης",
-    "url": "https://www.newshub.gr/el/ellada/eleytherios-venizelos-sta-cheria-tis-astynomias-dyo-allodapoi-gia-eisagogi-58-kilon-kannavis",
-    "date": "2026-12-08T08:43:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/aerodromio-intime.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/8-12/aerodromio-intime.jpg",
-    "summary": "Στα χέρια της αστυνομίας έπεσαν 2 αλλοδαποί ηλικίας 43 και 36 ετών τη στιγμή που προσπαθούσαν να εισάγουν κάνναβη στην Ελλάδα μέσω του αεροδρομίου «Ελε...",
     "author": null,
     "featured": false
   },
