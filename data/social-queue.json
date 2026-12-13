@@ -1,149 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261213175221-news-rythmisi-120-doseon-poia-chrei-entassontai-oi-pagides-ti-ischyei-gia-osoys-mpikan-stis-72-doseis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/rythmisi-120-doseon-poia-chrei-entassontai-oi-pagides-ti-ischyei-gia-osoys-mpikan-stis-72-doseis",
-      "title": "Ρύθμιση 120 δόσεων: Ποια χρέη εντάσσονται, οι παγίδες-Τι ισχύει για όσους μπήκαν στις 72 δόσεις",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/phphphoo.jpg",
-      "text": "Ρύθμιση 120 δόσεων: Ποια χρέη εντάσσονται, οι παγίδες-Τι ισχύει για όσους μπήκαν στις 72 δόσεις",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-13T17:52:21.548Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/rythmisi-120-doseon-poia-chrei-entassontai-oi-pagides-ti-ischyei-gia-osoys-mpikan-stis-72-doseis"
-    },
-    {
-      "id": "20261213175137-news-servia-nekroi-kai-pano-apo-700-traymaties-apo-tin-ekrixi-sto-ergostasio-amyntikis-viomichanias",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/servia-nekroi-kai-pano-apo-700-traymaties-apo-tin-ekrixi-sto-ergostasio-amyntikis-viomichanias",
-      "title": "Σερβία: Νεκροί και πάνω από 700 τραυματίες από την έκρηξη στο εργοστάσιο αμυντικής βιομηχανίας",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/2026-12-12t071730z_1284408815_rc276pa7yq7m_rtrmadp_3_serbia-blast-scaled-1.jpg",
-      "text": "Σερβία: Νεκροί και πάνω από 700 τραυματίες από την έκρηξη στο εργοστάσιο αμυντικής βιομηχανίας",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-13T17:51:37.432Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/servia-nekroi-kai-pano-apo-700-traymaties-apo-tin-ekrixi-sto-ergostasio-amyntikis-viomichanias"
-    },
-    {
-      "id": "20261213140337-news-irakleio-gnostos-laoytieris-epicheirise-na-taxidepsei-aeroporikos-echontas-oplo-sti-thiki-toy-laoytoy-toy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/irakleio-gnostos-laoytieris-epicheirise-na-taxidepsei-aeroporikos-echontas-oplo-sti-thiki-toy-laoytoy-toy",
-      "title": "Ηράκλειο: Γνωστός λαουτιέρης επιχείρησε να ταξιδέψει αεροπορικώς έχοντας όπλο στη θήκη του λαούτου του",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/thiki-1000h1000f.jpg",
-      "text": "Ηράκλειο: Γνωστός λαουτιέρης επιχείρησε να ταξιδέψει αεροπορικώς έχοντας όπλο στη θήκη του λαούτου του",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-13T14:03:37.024Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/irakleio-gnostos-laoytieris-epicheirise-na-taxidepsei-aeroporikos-echontas-oplo-sti-thiki-toy-laoytoy-toy"
-    },
-    {
-      "id": "20261213140310-news-eythraysto-to-politiko-skiniko-meta-tis-diloseis-ntilian-sto-efeteio-gia-tis-ypoklopes",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/eythraysto-to-politiko-skiniko-meta-tis-diloseis-ntilian-sto-efeteio-gia-tis-ypoklopes",
-      "title": "Εύθραυστο το πολιτικό σκηνικό μετά τις δηλώσεις Ντίλιαν στο εφετείο για τις υποκλοπές",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/4.jpg",
-      "text": "Εύθραυστο το πολιτικό σκηνικό μετά τις δηλώσεις Ντίλιαν στο εφετείο για τις υποκλοπές",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-13T14:03:10.290Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/eythraysto-to-politiko-skiniko-meta-tis-diloseis-ntilian-sto-efeteio-gia-tis-ypoklopes"
-    },
-    {
-      "id": "20261213140254-news-gi-aytes-tis-kallitechnikes-paragoges-toy-politistikoy-kentroy-irakleioy-oi-moysikoi-paramenoyn-aplirotoi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/gi-aytes-tis-kallitechnikes-paragoges-toy-politistikoy-kentroy-irakleioy-oi-moysikoi-paramenoyn-aplirotoi",
-      "title": "Γι αυτές τις καλλιτεχνικές παραγωγές του Πολιτιστικού Κέντρου Ηρακλείου οι μουσικοί παραμένουν απλήρωτοι",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/cultural_and_conference_center_of_crete_heraklion.jpg",
-      "text": "Γι αυτές τις καλλιτεχνικές παραγωγές του Πολιτιστικού Κέντρου Ηρακλείου οι μουσικοί παραμένουν απλήρωτοι",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-13T14:02:54.041Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/gi-aytes-tis-kallitechnikes-paragoges-toy-politistikoy-kentroy-irakleioy-oi-moysikoi-paramenoyn-aplirotoi"
-    },
-    {
-      "id": "20261213140137-news-anatinachthike-ergostasio-ekriktikon-sto-veligradi-pano-apo-300-traymaties",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/anatinachthike-ergostasio-ekriktikon-sto-veligradi-pano-apo-300-traymaties",
-      "title": "Ανατινάχθηκε εργοστάσιο εκρηκτικών στο Βελιγράδι: Πάνω από 300 τραυματίες",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/veligradi_ekrixi_arthrou.jpg",
-      "text": "Ανατινάχθηκε εργοστάσιο εκρηκτικών στο Βελιγράδι: Πάνω από 300 τραυματίες",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-13T14:01:37.791Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/anatinachthike-ergostasio-ekriktikon-sto-veligradi-pano-apo-300-traymaties"
-    },
-    {
-      "id": "20261213140112-news-elaiolado-synechizetai-i-ptosi-timon-mayres-giortes-gia-chiliades-agrotes-poy-piran-epidotiseis-psichoyla",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/agronews/elaiolado-synechizetai-i-ptosi-timon-mayres-giortes-gia-chiliades-agrotes-poy-piran-epidotiseis-psichoyla",
-      "title": "Ελαιόλαδο: Συνεχίζεται η πτώση τιμών-Μαύρες γιορτές για χιλιάδες αγρότες που πήραν επιδοτήσεις ψίχουλα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/elaiolado-23.jpg",
-      "text": "Ελαιόλαδο: Συνεχίζεται η πτώση τιμών-Μαύρες γιορτές για χιλιάδες αγρότες που πήραν επιδοτήσεις ψίχουλα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-13T14:01:12.279Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/agronews/elaiolado-synechizetai-i-ptosi-timon-mayres-giortes-gia-chiliades-agrotes-poy-piran-epidotiseis-psichoyla"
-    },
-    {
-      "id": "20261213135850-news-vretania-pethane-sta-117-tis-i-giraioteri-gynaika-ston-kosmo-odigoyse-mechri-ta-100-tis-chronia",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/vretania-pethane-sta-117-tis-i-giraioteri-gynaika-ston-kosmo-odigoyse-mechri-ta-100-tis-chronia",
-      "title": "Βρετανία: Πέθανε στα 117 της η γηραιότερη γυναίκα στον κόσμο-Οδηγούσε μέχρι τα 100 της χρόνια",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/ethel_caterham.jpg",
-      "text": "Βρετανία: Πέθανε στα 117 της η γηραιότερη γυναίκα στον κόσμο-Οδηγούσε μέχρι τα 100 της χρόνια",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-13T13:58:50.441Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/vretania-pethane-sta-117-tis-i-giraioteri-gynaika-ston-kosmo-odigoyse-mechri-ta-100-tis-chronia"
-    },
-    {
-      "id": "20261213135826-video-NR4Iixq06Dk",
-      "kind": "video",
-      "ref": "NR4Iixq06Dk",
-      "title": "Π. Τασιός: Προσωποκεντρική η διπλωματία Τραμπ! Λόγια αγάπης Τραμπ στον Ερντογάν δεν φέρνουν τα F-35!",
-      "image": "https://i.ytimg.com/vi/NR4Iixq06Dk/maxresdefault.jpg",
-      "text": "Π. Τασιός: Προσωποκεντρική η διπλωματία Τραμπ! Λόγια αγάπης Τραμπ στον Ερντογάν δεν φέρνουν τα F-35!",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-13T13:58:26.108Z",
-      "by": "ioannisram@hotmail.com"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -158,6 +15,213 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261213175221-news-rythmisi-120-doseon-poia-chrei-entassontai-oi-pagides-ti-ischyei-gia-osoys-mpikan-stis-72-doseis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/rythmisi-120-doseon-poia-chrei-entassontai-oi-pagides-ti-ischyei-gia-osoys-mpikan-stis-72-doseis",
+      "title": "Ρύθμιση 120 δόσεων: Ποια χρέη εντάσσονται, οι παγίδες-Τι ισχύει για όσους μπήκαν στις 72 δόσεις",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/phphphoo.jpg",
+      "text": "Ρύθμιση 120 δόσεων: Ποια χρέη εντάσσονται, οι παγίδες-Τι ισχύει για όσους μπήκαν στις 72 δόσεις",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-13T17:52:21.548Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/rythmisi-120-doseon-poia-chrei-entassontai-oi-pagides-ti-ischyei-gia-osoys-mpikan-stis-72-doseis",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293069574156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293069574156174",
+          "at": "2026-12-13T17:52:42.702Z"
+        }
+      }
+    },
+    {
+      "id": "20261213175137-news-servia-nekroi-kai-pano-apo-700-traymaties-apo-tin-ekrixi-sto-ergostasio-amyntikis-viomichanias",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/servia-nekroi-kai-pano-apo-700-traymaties-apo-tin-ekrixi-sto-ergostasio-amyntikis-viomichanias",
+      "title": "Σερβία: Νεκροί και πάνω από 700 τραυματίες από την έκρηξη στο εργοστάσιο αμυντικής βιομηχανίας",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/2026-12-12t071730z_1284408815_rc276pa7yq7m_rtrmadp_3_serbia-blast-scaled-1.jpg",
+      "text": "Σερβία: Νεκροί και πάνω από 700 τραυματίες από την έκρηξη στο εργοστάσιο αμυντικής βιομηχανίας",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-13T17:51:37.432Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/servia-nekroi-kai-pano-apo-700-traymaties-apo-tin-ekrixi-sto-ergostasio-amyntikis-viomichanias",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293069586156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293069586156174",
+          "at": "2026-12-13T17:52:45.683Z"
+        }
+      }
+    },
+    {
+      "id": "20261213140337-news-irakleio-gnostos-laoytieris-epicheirise-na-taxidepsei-aeroporikos-echontas-oplo-sti-thiki-toy-laoytoy-toy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/irakleio-gnostos-laoytieris-epicheirise-na-taxidepsei-aeroporikos-echontas-oplo-sti-thiki-toy-laoytoy-toy",
+      "title": "Ηράκλειο: Γνωστός λαουτιέρης επιχείρησε να ταξιδέψει αεροπορικώς έχοντας όπλο στη θήκη του λαούτου του",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/thiki-1000h1000f.jpg",
+      "text": "Ηράκλειο: Γνωστός λαουτιέρης επιχείρησε να ταξιδέψει αεροπορικώς έχοντας όπλο στη θήκη του λαούτου του",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-13T14:03:37.024Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/irakleio-gnostos-laoytieris-epicheirise-na-taxidepsei-aeroporikos-echontas-oplo-sti-thiki-toy-laoytoy-toy",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293069610156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293069610156174",
+          "at": "2026-12-13T17:52:48.961Z"
+        }
+      }
+    },
+    {
+      "id": "20261213140310-news-eythraysto-to-politiko-skiniko-meta-tis-diloseis-ntilian-sto-efeteio-gia-tis-ypoklopes",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/eythraysto-to-politiko-skiniko-meta-tis-diloseis-ntilian-sto-efeteio-gia-tis-ypoklopes",
+      "title": "Εύθραυστο το πολιτικό σκηνικό μετά τις δηλώσεις Ντίλιαν στο εφετείο για τις υποκλοπές",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/4.jpg",
+      "text": "Εύθραυστο το πολιτικό σκηνικό μετά τις δηλώσεις Ντίλιαν στο εφετείο για τις υποκλοπές",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-13T14:03:10.290Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/eythraysto-to-politiko-skiniko-meta-tis-diloseis-ntilian-sto-efeteio-gia-tis-ypoklopes",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293069646156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293069646156174",
+          "at": "2026-12-13T17:52:51.852Z"
+        }
+      }
+    },
+    {
+      "id": "20261213140254-news-gi-aytes-tis-kallitechnikes-paragoges-toy-politistikoy-kentroy-irakleioy-oi-moysikoi-paramenoyn-aplirotoi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/gi-aytes-tis-kallitechnikes-paragoges-toy-politistikoy-kentroy-irakleioy-oi-moysikoi-paramenoyn-aplirotoi",
+      "title": "Γι αυτές τις καλλιτεχνικές παραγωγές του Πολιτιστικού Κέντρου Ηρακλείου οι μουσικοί παραμένουν απλήρωτοι",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/cultural_and_conference_center_of_crete_heraklion.jpg",
+      "text": "Γι αυτές τις καλλιτεχνικές παραγωγές του Πολιτιστικού Κέντρου Ηρακλείου οι μουσικοί παραμένουν απλήρωτοι",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-13T14:02:54.041Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/gi-aytes-tis-kallitechnikes-paragoges-toy-politistikoy-kentroy-irakleioy-oi-moysikoi-paramenoyn-aplirotoi",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293069670156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293069670156174",
+          "at": "2026-12-13T17:52:54.518Z"
+        }
+      }
+    },
+    {
+      "id": "20261213140137-news-anatinachthike-ergostasio-ekriktikon-sto-veligradi-pano-apo-300-traymaties",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/anatinachthike-ergostasio-ekriktikon-sto-veligradi-pano-apo-300-traymaties",
+      "title": "Ανατινάχθηκε εργοστάσιο εκρηκτικών στο Βελιγράδι: Πάνω από 300 τραυματίες",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/veligradi_ekrixi_arthrou.jpg",
+      "text": "Ανατινάχθηκε εργοστάσιο εκρηκτικών στο Βελιγράδι: Πάνω από 300 τραυματίες",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-13T14:01:37.791Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/anatinachthike-ergostasio-ekriktikon-sto-veligradi-pano-apo-300-traymaties",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293069694156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293069694156174",
+          "at": "2026-12-13T17:52:57.782Z"
+        }
+      }
+    },
+    {
+      "id": "20261213140112-news-elaiolado-synechizetai-i-ptosi-timon-mayres-giortes-gia-chiliades-agrotes-poy-piran-epidotiseis-psichoyla",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/agronews/elaiolado-synechizetai-i-ptosi-timon-mayres-giortes-gia-chiliades-agrotes-poy-piran-epidotiseis-psichoyla",
+      "title": "Ελαιόλαδο: Συνεχίζεται η πτώση τιμών-Μαύρες γιορτές για χιλιάδες αγρότες που πήραν επιδοτήσεις ψίχουλα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/elaiolado-23.jpg",
+      "text": "Ελαιόλαδο: Συνεχίζεται η πτώση τιμών-Μαύρες γιορτές για χιλιάδες αγρότες που πήραν επιδοτήσεις ψίχουλα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-13T14:01:12.279Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/agronews/elaiolado-synechizetai-i-ptosi-timon-mayres-giortes-gia-chiliades-agrotes-poy-piran-epidotiseis-psichoyla",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293069754156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293069754156174",
+          "at": "2026-12-13T17:53:02.434Z"
+        }
+      }
+    },
+    {
+      "id": "20261213135850-news-vretania-pethane-sta-117-tis-i-giraioteri-gynaika-ston-kosmo-odigoyse-mechri-ta-100-tis-chronia",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/vretania-pethane-sta-117-tis-i-giraioteri-gynaika-ston-kosmo-odigoyse-mechri-ta-100-tis-chronia",
+      "title": "Βρετανία: Πέθανε στα 117 της η γηραιότερη γυναίκα στον κόσμο-Οδηγούσε μέχρι τα 100 της χρόνια",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/ethel_caterham.jpg",
+      "text": "Βρετανία: Πέθανε στα 117 της η γηραιότερη γυναίκα στον κόσμο-Οδηγούσε μέχρι τα 100 της χρόνια",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-13T13:58:50.441Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/vretania-pethane-sta-117-tis-i-giraioteri-gynaika-ston-kosmo-odigoyse-mechri-ta-100-tis-chronia",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293069772156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293069772156174",
+          "at": "2026-12-13T17:53:06.533Z"
+        }
+      }
+    },
+    {
+      "id": "20261213135826-video-NR4Iixq06Dk",
+      "kind": "video",
+      "ref": "NR4Iixq06Dk",
+      "title": "Π. Τασιός: Προσωποκεντρική η διπλωματία Τραμπ! Λόγια αγάπης Τραμπ στον Ερντογάν δεν φέρνουν τα F-35!",
+      "image": "https://i.ytimg.com/vi/NR4Iixq06Dk/maxresdefault.jpg",
+      "text": "Π. Τασιός: Προσωποκεντρική η διπλωματία Τραμπ! Λόγια αγάπης Τραμπ στον Ερντογάν δεν φέρνουν τα F-35!",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-13T13:58:26.108Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://newshubmedia.gr/video/NR4Iixq06Dk-p-tasios-prosopokentriki-i-diplomatia-tramp-logia",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293069808156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293069808156174",
+          "at": "2026-12-13T17:53:10.848Z"
+        }
+      }
     },
     {
       "id": "20261213105309-news-prosklisi-zelenski-ston-tramp-na-episkefthei-to-kievo-oi-oykranoi-theloyn-pragmatika-tin-eirini",
@@ -4519,213 +4583,6 @@
           "id": "202690759587075_122291994980156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291994980156174",
           "at": "2026-12-05T08:43:57.389Z"
-        }
-      }
-    },
-    {
-      "id": "20261205081523-news-programma-kata-tis-pachysarkias-neos-kyklos-therapeion-gia-43-500-polites-apo-to-2027",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/programma-kata-tis-pachysarkias-neos-kyklos-therapeion-gia-43-500-polites-apo-to-2027",
-      "title": "Πρόγραμμα κατά της παχυσαρκίας: Νέος κύκλος θεραπειών για 43.500 πολίτες από το 2027",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/pachy.jpg",
-      "text": "Πρόγραμμα κατά της παχυσαρκίας: Νέος κύκλος θεραπειών για 43.500 πολίτες από το 2027",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-05T08:15:23.470Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/programma-kata-tis-pachysarkias-neos-kyklos-therapeion-gia-43-500-polites-apo-to-2027",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291992598156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291992598156174",
-          "at": "2026-12-05T08:15:42.155Z"
-        }
-      }
-    },
-    {
-      "id": "20261205073151-news-i-voreia-korea-plisiazei-stin-oloklirosi-kataskeyis-toy-protoy-pyrinokinitoy-ypovrychioy-tis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/i-voreia-korea-plisiazei-stin-oloklirosi-kataskeyis-toy-protoy-pyrinokinitoy-ypovrychioy-tis",
-      "title": "Η Βόρεια Κορέα πλησιάζει στην ολοκλήρωση κατασκευής του πρώτου πυρηνοκίνητου υποβρυχίου της",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/korea.jpg",
-      "text": "Η Βόρεια Κορέα πλησιάζει στην ολοκλήρωση κατασκευής του πρώτου πυρηνοκίνητου υποβρυχίου της",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-05T07:31:51.505Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/i-voreia-korea-plisiazei-stin-oloklirosi-kataskeyis-toy-protoy-pyrinokinitoy-ypovrychioy-tis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291988482156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291988482156174",
-          "at": "2026-12-05T07:32:12.287Z"
-        }
-      }
-    },
-    {
-      "id": "20261205065206-news-xakers-apo-ti-voreia-korea-piso-apo-tin-kyvernoepithesi-stoys-servers-tis-genikis-grammateias-pliroforiakon-systimaton",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/xakers-apo-ti-voreia-korea-piso-apo-tin-kyvernoepithesi-stoys-servers-tis-genikis-grammateias-pliroforiakon-systimaton",
-      "title": "Xάκερς από τη Βόρεια Κορέα πίσω από την κυβερνοεπίθεση στους Servers της Γενικής Γραμματείας Πληροφοριακών Συστημάτων",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/xak.jpg",
-      "text": "Xάκερς από τη Βόρεια Κορέα πίσω από την κυβερνοεπίθεση στους Servers της Γενικής Γραμματείας Πληροφοριακών Συστημάτων",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-05T06:52:06.524Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/ellada/xakers-apo-ti-voreia-korea-piso-apo-tin-kyvernoepithesi-stoys-servers-tis-genikis-grammateias-pliroforiakon-systimaton",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291984546156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291984546156174",
-          "at": "2026-12-05T06:52:22.028Z"
-        }
-      }
-    },
-    {
-      "id": "20261204215110-news-diereynontai-i-fysi-kai-i-ektasi-toy-peristatikoy-anaferei-to-ypoyrgeio-gia-tin-epithesi-epese-to-pothen-esches-den-yparchoyn-endeixeis-diarrois-eyaisthiton-dedomenon",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/diereynontai-i-fysi-kai-i-ektasi-toy-peristatikoy-anaferei-to-ypoyrgeio-gia-tin-epithesi-epese-to-pothen-esches-den-yparchoyn-endeixeis-diarrois-eyaisthiton-dedomenon",
-      "title": "«Διερευνώνται η φύση και η έκταση του περιστατικού», αναφέρει το υπουργείο για την επίθεση - Έπεσε το «Πόθεν Έσχες», δεν υπάρχουν ενδείξεις διαρροής ευαίσθητων δεδομένων",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/xaker1.jpg",
-      "text": "«Διερευνώνται η φύση και η έκταση του περιστατικού», αναφέρει το υπουργείο για την επίθεση - Έπεσε το «Πόθεν Έσχες», δεν υπάρχουν ενδείξεις διαρροής ευαίσθητων δεδομένων",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-04T21:51:10.424Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/diereynontai-i-fysi-kai-i-ektasi-toy-peristatikoy-anaferei-to-ypoyrgeio-gia-tin-epithesi-epese-to-pothen-esches-den-yparchoyn-endeixeis-diarrois-eyaisthiton-dedomenon",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291932334156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291932334156174",
-          "at": "2026-12-04T21:51:26.313Z"
-        }
-      }
-    },
-    {
-      "id": "20261204214515-news-giorgos-karampelias-ellines-polites-sta-gkoylagk-einai-ena-vivlio-grothia-sto-stomachi-podcast",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/istoria-politismos/giorgos-karampelias-ellines-polites-sta-gkoylagk-einai-ena-vivlio-grothia-sto-stomachi-podcast",
-      "title": "Γιώργος Καραμπελιάς: “Έλληνες Πολίτες στα Γκουλάγκ”, είναι ένα βιβλίο «γροθιά στο στομάχι»! (podcast)",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/karampel.jpg",
-      "text": "Γιώργος Καραμπελιάς: “Έλληνες Πολίτες στα Γκουλάγκ”, είναι ένα βιβλίο «γροθιά στο στομάχι»! (podcast)",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-04T21:45:15.471Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/istoria-politismos/giorgos-karampelias-ellines-polites-sta-gkoylagk-einai-ena-vivlio-grothia-sto-stomachi-podcast",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291931050156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291931050156174",
-          "at": "2026-12-04T21:45:33.334Z"
-        }
-      }
-    },
-    {
-      "id": "20261204192337-news-voles-sto-kentro-tis-paraskeyis-148",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ta-en-oiko/voles-sto-kentro-tis-paraskeyis-148",
-      "title": "Βολές στο κέντρο.... της Παρασκευής!",
-      "image": "https://static.newshub.gr/765x435/img_8831.jpg",
-      "text": "Βολές στο κέντρο.... της Παρασκευής!",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-04T19:23:37.405Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ta-en-oiko/voles-sto-kentro-tis-paraskeyis-148",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291914340156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291914340156174",
-          "at": "2026-12-04T19:23:55.422Z"
-        }
-      }
-    },
-    {
-      "id": "20261204192303-news-tessera-chronia-eimai-edo-tessera-spitia-echo-allaxei-o-golgothas-mias-anaplirotrias-daskalas-stin-kriti",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/tessera-chronia-eimai-edo-tessera-spitia-echo-allaxei-o-golgothas-mias-anaplirotrias-daskalas-stin-kriti",
-      "title": "«Τέσσερα χρόνια είμαι εδώ, τέσσερα σπίτια έχω αλλάξει»-Ο \"Γολγοθάς\" μιας αναπληρώτριας δασκάλας στην Κρήτη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/scholeio-kale.jpg",
-      "text": "«Τέσσερα χρόνια είμαι εδώ, τέσσερα σπίτια έχω αλλάξει»-Ο \"Γολγοθάς\" μιας αναπληρώτριας δασκάλας στην Κρήτη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-04T19:23:03.756Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/tessera-chronia-eimai-edo-tessera-spitia-echo-allaxei-o-golgothas-mias-anaplirotrias-daskalas-stin-kriti",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291914352156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291914352156174",
-          "at": "2026-12-04T19:23:58.879Z"
-        }
-      }
-    },
-    {
-      "id": "20261204183802-news-rosia-synagermos-se-pyriniko-ereynitiko-kentro-simeiothike-peristatiko-me-sovares-synepeies",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/rosia-synagermos-se-pyriniko-ereynitiko-kentro-simeiothike-peristatiko-me-sovares-synepeies",
-      "title": "Ρωσία: Συναγερμός σε πυρηνικό ερευνητικό κέντρο - Σημειώθηκε περιστατικό με «σοβαρές συνέπειες»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/lgtu.jpg",
-      "text": "Ρωσία: Συναγερμός σε πυρηνικό ερευνητικό κέντρο - Σημειώθηκε περιστατικό με «σοβαρές συνέπειες»",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-04T18:38:02.264Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/rosia-synagermos-se-pyriniko-ereynitiko-kentro-simeiothike-peristatiko-me-sovares-synepeies",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291910098156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291910098156174",
-          "at": "2026-12-04T18:38:22.099Z"
-        }
-      }
-    },
-    {
-      "id": "20261204175804-news-dimitris-kamoyzis-o-gnostos-kai-agnostos-ellinikos-mesopolemos-podcast",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/istoria-politismos/dimitris-kamoyzis-o-gnostos-kai-agnostos-ellinikos-mesopolemos-podcast",
-      "title": "Δημήτρης Καμούζης: Ο γνωστός και άγνωστος ελληνικός Μεσοπόλεμος (podcast)",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/kamoyzis.jpg",
-      "text": "Δημήτρης Καμούζης: Ο γνωστός και άγνωστος ελληνικός Μεσοπόλεμος (podcast)",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-04T17:58:04.781Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/istoria-politismos/dimitris-kamoyzis-o-gnostos-kai-agnostos-ellinikos-mesopolemos-podcast",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291906648156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291906648156174",
-          "at": "2026-12-04T17:58:22.523Z"
         }
       }
     }
