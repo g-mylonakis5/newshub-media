@@ -1,5 +1,17 @@
 [
   {
+    "id": "tragodia-stin-parga-nekri-entopistike-36chroni-poy-agnooyntan",
+    "title": "Τραγωδία στην Πάργα: Νεκρή εντοπίστηκε 36χρονη που αγνοούνταν",
+    "url": "https://www.newshub.gr/el/ellada/tragodia-stin-parga-nekri-entopistike-36chroni-poy-agnooyntan",
+    "date": "2026-12-13T13:35:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/13-12/limeniko111ntthyn.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/13-12/limeniko111ntthyn.jpg",
+    "summary": "Χωρίς τις αισθήσεις της εντοπίστηκε στη θαλάσσια περιοχή «Άγιος Σώστης» της Πάργας 36χρονη ημεδαπή, η εξαφάνιση της οποίας είχε δηλωθεί από τους ...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "dimos-archanon-asteroysion-i-entoni-vrochoptosi-ekleise-to-dromo-damania-melidochori",
     "title": "Δήμος Αρχανών - Αστερουσίων: Η έντονη βροχόπτωση έκλεισε το δρόμο Δαμάνια-Μελιδοχώρι",
     "url": "https://www.newshub.gr/el/kriti/dimos-archanon-asteroysion-i-entoni-vrochoptosi-ekleise-to-dromo-damania-melidochori",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/13-12/932715541_3916899108453123_7817122973088772577_n.jpg",
     "summary": "Έκλεισε ο δρόμος  που συνδέει τα Δαμάνια με το Μελιδοχώρι, στον Δήμο Αρχανών &ndash; Αστερουσίων, εξαιτίας των έντονων βροχοπτώσεων και της αυξημένης ρο...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "serena-goyiliams-daskala-kolymvisis-katethese-agogi-eis-varos-tis-tenistrias-kai-toy-syzygoy-tis-gia-epithesi-apo-skylo",
@@ -129,7 +141,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/13-12/phrama-plakiotissa.jpg",
     "summary": "Το φράγμα Πλακιώτισσας Μονοφατσίου γεμίζει, αλλά μέχρι σήμερα δεν έχουν κατασκευαστεί δίκτυα άρδευσης, ώστε το πολύτιμο νερό του να αξιοποιηθεί στις καλλιέ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "viomatiko-ergastirio-toy-kesan-kai-tis-antidimarchias-paideias-gia-tin-antimetopisi-tis-endoscholikis-vias",
@@ -7216,18 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/8-11/pyrosbestika-pyrosbestiko-new.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/8-11/pyrosbestika-pyrosbestiko-new.jpg",
     "summary": "Μια γυναίκα έπεσε σε απόκρημνο σημείο στα Χανιά σημαίνοντας «συναγερμό» στις αρχές.\r\n\r\nΣύμφωνα με πληροφορίες του newshub.gr, όλα συνέβησαν σήμερ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "toyrkia-sfodri-epithesi-antipoliteysis-kata-erntogan-mas-apekleisan-apo-tin-eyropaiki-amyna-ekanan-tin-ellada-stratigiko-etairo",
-    "title": "Τουρκία: Σφοδρή επίθεση αντιπολίτευσης κατά Ερντογάν: Μας απέκλεισαν από την ευρωπαϊκή άμυνα, έκαναν την Ελλάδα στρατηγικό εταίρο",
-    "url": "https://www.newshub.gr/el/geopolitiki/toyrkia-sfodri-epithesi-antipoliteysis-kata-erntogan-mas-apekleisan-apo-tin-eyropaiki-amyna-ekanan-tin-ellada-stratigiko-etairo",
-    "date": "2026-12-08T15:48:00.000Z",
-    "category": "Γεωπολιτική",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/8-11/maketa-ozel.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/noembrios/8-11/maketa-ozel.jpg",
-    "summary": "Σφοδρή επίθεση στον Ρετζέπ Ταγίπ Ερντογάν για την εξωτερική πολιτική της Τουρκίας, άσκησε ο ηγέτης της τουρκικής αντιπολίτευσης, Οζγκιούρ Οζέλ, κατά τη διάρκ...",
     "author": null,
     "featured": false
   },
