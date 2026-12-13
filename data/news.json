@@ -1,5 +1,29 @@
 [
   {
+    "id": "aimilios-veakis-o-koryfaios-ithopoios-poy-anedeixe-to-neoelliniko-theatro",
+    "title": "Αιμίλιος Βεάκης: Ο κορυφαίος ηθοποιός που ανέδειξε το νεοελληνικό θέατρο",
+    "url": "https://www.newshub.gr/el/prosopografies/aimilios-veakis-o-koryfaios-ithopoios-poy-anedeixe-to-neoelliniko-theatro",
+    "date": "2026-12-13T06:00:00.000Z",
+    "category": "Προσωπογραφίες",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/13-12/emilios_veakis.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/13-12/emilios_veakis.jpg",
+    "summary": "Σπουδαίος Ελληνας ηθοποιός, για πολλούς ο κορυφαίος ηθοποιός που ανέδειξε το νεοελληνικό θέατρο.\r\n\r\nΟ Αιμίλιος Βεάκης γεννήθηκε στις 13 Δεκεμβρίου 1884 στον ...",
+    "author": null,
+    "featured": false
+  },
+  {
+    "id": "kairos-kryo-chamiles-thermokrasies-vrochi-simera-stin-kriti-nea-epideinosi-apo-tin-triti-i-prognosi-kolyda",
+    "title": "Καιρός: Κρύο, χαμηλές θερμοκρασίες, βροχή, σήμερα στην Κρήτη- Νέα επιδείνωση από την Τρίτη- Η πρόγνωση Κολυδά",
+    "url": "https://www.newshub.gr/el/kriti/kairos-kryo-chamiles-thermokrasies-vrochi-simera-stin-kriti-nea-epideinosi-apo-tin-triti-i-prognosi-kolyda",
+    "date": "2026-12-13T05:51:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/13-12/kairos-broche-omprela.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/13-12/kairos-broche-omprela.jpg",
+    "summary": "Το κρύο και οι χαμηλές θερμοκρασίες θα αποτελέσουν τα κύρια χαρακτηριστικά του καιρού την Κυριακή, με τον υετό να περιορίζεται κυρίως στα ανατολικά και νότια...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "kleistos-o-dimos-viannoy-se-endeixi-diamartyrias-gia-tin-aneparki-chrimatodotisi-ton-dimon-olis-tis-choras",
     "title": "Κλειστός ο Δήμος Βιάννου σε ένδειξη διαμαρτυρίας για την ανεπαρκή χρηματοδότηση των Δήμων όλης της χώρας",
     "url": "https://www.newshub.gr/el/kriti/kleistos-o-dimos-viannoy-se-endeixi-diamartyrias-gia-tin-aneparki-chrimatodotisi-ton-dimon-olis-tis-choras",
@@ -7204,30 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/christougenna.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/8-12/christougenna.jpg",
     "summary": "Μια μεγάλη Χριστουγεννιάτικη γιορτή, αφιερωμένη στα παιδιά, θα πραγματοποιηθεί αύριο, Τετάρτη 9 Δεκεμβρίου, στην πλατεία Μιχ. Κατσαμάνη στο Γάζι, με τη φωταγ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "tin-tetarti-i-omilia-toy-omotimoy-kathigiti-toy-emp-manoli-papadrakaki-sti-vikelaia-vivliothiki",
-    "title": "Την Τετάρτη η ομιλία του Ομότιμου Καθηγητή του ΕΜΠ Μανόλη Παπαδρακάκη στη Βικελαία  Βιβλιοθήκη",
-    "url": "https://www.newshub.gr/el/istoria-politismos/tin-tetarti-i-omilia-toy-omotimoy-kathigiti-toy-emp-manoli-papadrakaki-sti-vikelaia-vivliothiki",
-    "date": "2026-12-08T09:32:00.000Z",
-    "category": "Ιστορία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/bikelaia.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/8-12/bikelaia.jpg",
-    "summary": "Την Τετάρτη 9 Δεκεμβρίου στις 19:00 θα πραγματοποιηθεί η, ανοικτή για το κοινό, ομιλία του Ομότιμου Καθηγητή του Εθνικού Μετσόβιου Πολυτεχνείου Μανόλη Παπαδρ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "profylakistike-o-giannis-koyrtakis-gia-tin-ypothesi-me-ta-spitakia-anakyklosis-to-skeptiko-tis-dikastikis-apofasis",
-    "title": "Προφυλακίστηκε  ο Γιάννης Κουρτάκης για την υπόθεση με τα σπιτάκια» ανακύκλωσης: Το σκεπτικό της δικαστικής απόφασης",
-    "url": "https://www.newshub.gr/el/ellada/profylakistike-o-giannis-koyrtakis-gia-tin-ypothesi-me-ta-spitakia-anakyklosis-to-skeptiko-tis-dikastikis-apofasis",
-    "date": "2026-12-08T09:27:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/kourtakes-eurokinissi.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/8-12/kourtakes-eurokinissi.jpg",
-    "summary": "Το δρόμο για τη φυλακή παίρνει τελικώς ο Γιάννης Κουρτάκης, με βούλευμα του Συμβουλίου Πλημμελειοδικών Αθηνών, που ανέλαβε να «λύσει» τη διαφωνία...",
     "author": null,
     "featured": false
   },
