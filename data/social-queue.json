@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261213055211-news-giatroi-kai-ergazomenoi-sto-venizeleio-nosokomeio-poso-akomi-tha-antexoyme-ektakti-geniki-syneleysi-kai-stasi-ergasias-tin-tetarti",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ygeia/giatroi-kai-ergazomenoi-sto-venizeleio-nosokomeio-poso-akomi-tha-antexoyme-ektakti-geniki-syneleysi-kai-stasi-ergasias-tin-tetarti",
-      "title": "Γιατροί και εργαζόμενοι στο Βενιζέλειο Νοσοκομείο: «Πόσο ακόμη θα αντέξουμε;» - Έκτακτη Γενική Συνέλευση και στάση εργασίας την Τετάρτη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/benizeleio.jpg",
-      "text": "Γιατροί και εργαζόμενοι στο Βενιζέλειο Νοσοκομείο: «Πόσο ακόμη θα αντέξουμε;» - Έκτακτη Γενική Συνέλευση και στάση εργασίας την Τετάρτη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-13T05:52:11.489Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ygeia/giatroi-kai-ergazomenoi-sto-venizeleio-nosokomeio-poso-akomi-tha-antexoyme-ektakti-geniki-syneleysi-kai-stasi-ergasias-tin-tetarti"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261213055211-news-giatroi-kai-ergazomenoi-sto-venizeleio-nosokomeio-poso-akomi-tha-antexoyme-ektakti-geniki-syneleysi-kai-stasi-ergasias-tin-tetarti",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ygeia/giatroi-kai-ergazomenoi-sto-venizeleio-nosokomeio-poso-akomi-tha-antexoyme-ektakti-geniki-syneleysi-kai-stasi-ergasias-tin-tetarti",
+      "title": "Γιατροί και εργαζόμενοι στο Βενιζέλειο Νοσοκομείο: «Πόσο ακόμη θα αντέξουμε;» - Έκτακτη Γενική Συνέλευση και στάση εργασίας την Τετάρτη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/benizeleio.jpg",
+      "text": "Γιατροί και εργαζόμενοι στο Βενιζέλειο Νοσοκομείο: «Πόσο ακόμη θα αντέξουμε;» - Έκτακτη Γενική Συνέλευση και στάση εργασίας την Τετάρτη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-13T05:52:11.489Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ygeia/giatroi-kai-ergazomenoi-sto-venizeleio-nosokomeio-poso-akomi-tha-antexoyme-ektakti-geniki-syneleysi-kai-stasi-ergasias-tin-tetarti",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293002458156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293002458156174",
+          "at": "2026-12-13T05:52:35.578Z"
+        }
+      }
     },
     {
       "id": "20261212182112-news-treis-ekklisies-proini-afixi-40-metanaston-metaferontai-sto-irakleio",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122291831450156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291831450156174",
           "at": "2026-12-04T05:31:34.060Z"
-        }
-      }
-    },
-    {
-      "id": "20261204051715-news-i-rosia-katigorei-tin-eyropi-oti-epidiokei-tin-paratasi-toy-polemoy-stin-oykrania",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/i-rosia-katigorei-tin-eyropi-oti-epidiokei-tin-paratasi-toy-polemoy-stin-oykrania",
-      "title": "Η Ρωσία κατηγορεί την Ευρώπη ότι επιδιώκει την παράταση του πολέμου στην Ουκρανία",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/oukrania-kievo-epithesi.jpg",
-      "text": "Η Ρωσία κατηγορεί την Ευρώπη ότι επιδιώκει την παράταση του πολέμου στην Ουκρανία",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-04T05:17:15.207Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/i-rosia-katigorei-tin-eyropi-oti-epidiokei-tin-paratasi-toy-polemoy-stin-oykrania",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291830532156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291830532156174",
-          "at": "2026-12-04T05:17:34.916Z"
         }
       }
     }
