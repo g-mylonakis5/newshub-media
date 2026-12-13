@@ -29,6 +29,14 @@ jobs:
         continue-on-error: true
         run: node check-live.js
 
+      # Φτηνός έλεγχος, πριν από το χτίσιμο: διαβάζει ένα json και
+      # κοιτάζει το ημερολόγιο. Δέκα μέρες σιωπηλής αποτυχίας του
+      # δελτίου ήταν ο λόγος που μπήκε.
+      - name: Έφυγε το δελτίο;
+        id: deltio
+        continue-on-error: true
+        run: node check-newsletter.js
+
       - name: Το προηγούμενο public/
         uses: actions/cache/restore@v4
         with:
@@ -59,35 +67,49 @@ jobs:
 
       # ---- the alert ----
       - name: Ειδοποίηση αν κάτι έπεσε
-        if: steps.zontano.outcome == 'failure' || steps.eikones.outcome == 'failure'
+        if: steps.zontano.outcome == 'failure' || steps.eikones.outcome == 'failure' || steps.deltio.outcome == 'failure'
         env:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
           RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          ZONTANO: ${{ steps.zontano.outcome }}
+          EIKONES: ${{ steps.eikones.outcome }}
+          DELTIO: ${{ steps.deltio.outcome }}
         run: |
-          if [ '${{ steps.zontano.outcome }}' = 'failure' ]; then
-            ETIKETA='pagoma-site'
-            TITLE='Το site δεν ανανεώνεται'
-            PERIGRAFI='Το ζωντανό site έχει παγώσει'
-          else
-            ETIKETA='kommenes-eikones'
-            TITLE='Κόβονται εικόνες στο site'
-            PERIGRAFI='Κάποια εικόνα μπαίνει κομμένη'
+          # Ένα issue ΑΝΑ πρόβλημα, όχι ένα για όλα: δύο ανεξάρτητες
+          # βλάβες δεν κλείνουν μαζί, και η ετικέτα λέει τι έσπασε.
+          eidopoiise() {
+            ETIKETA="$1"; TITLE="$2"; PERIGRAFI="$3"
+
+            gh label create "$ETIKETA" --repo "$REPO" --color B60205 \
+              --description "$PERIGRAFI" 2>/dev/null || true
+
+            OPEN=$(gh issue list --repo "$REPO" --state open --label "$ETIKETA" \
+                     --json number --jq '.[0].number // empty' 2>/dev/null || true)
+
+            if [ -z "$OPEN" ]; then
+              gh issue create --repo "$REPO" --title "$TITLE" --label "$ETIKETA" \
+                --body "Ο φύλακας βρήκε πρόβλημα. Το τρέξιμο με τις λεπτομέρειες: $RUN"
+            else
+              SINCE=$(date -u '+%Y-%m-%d %H:%M UTC')
+              gh issue comment "$OPEN" --repo "$REPO" \
+                --body "$SINCE — συνεχίζεται. Τελευταίο τρέξιμο: $RUN"
+            fi
+          }
+
+          if [ "$ZONTANO" = 'failure' ]; then
+            eidopoiise 'pagoma-site' 'Το site δεν ανανεώνεται' \
+              'Το ζωντανό site έχει παγώσει'
           fi
 
-          gh label create "$ETIKETA" --repo "$REPO" --color B60205 \
-            --description "$PERIGRAFI" 2>/dev/null || true
+          if [ "$EIKONES" = 'failure' ]; then
+            eidopoiise 'kommenes-eikones' 'Κόβονται εικόνες στο site' \
+              'Κάποια εικόνα μπαίνει κομμένη'
+          fi
 
-          OPEN=$(gh issue list --repo "$REPO" --state open --label "$ETIKETA" \
-                   --json number --jq '.[0].number // empty' 2>/dev/null || true)
-
-          if [ -z "$OPEN" ]; then
-            gh issue create --repo "$REPO" --title "$TITLE" --label "$ETIKETA" \
-              --body "Ο φύλακας βρήκε πρόβλημα. Το τρέξιμο με τις λεπτομέρειες: $RUN"
-          else
-            SINCE=$(date -u '+%Y-%m-%d %H:%M UTC')
-            gh issue comment "$OPEN" --repo "$REPO" \
-              --body "$SINCE — συνεχίζεται. Τελευταίο τρέξιμο: $RUN"
+          if [ "$DELTIO" = 'failure' ]; then
+            eidopoiise 'deltio-den-efyge' 'Το δελτίο δεν έφυγε' \
+              'Πέρασε μέρα δελτίου χωρίς αποστολή'
           fi
 
       # The run goes red at the end, after the issue is written. A green
@@ -98,9 +120,10 @@ jobs:
           BAD=''
           if [ '${{ steps.zontano.outcome }}' = 'failure' ]; then BAD="$BAD ζωντανό-site"; fi
           if [ '${{ steps.eikones.outcome }}' = 'failure' ]; then BAD="$BAD εικόνες"; fi
+          if [ '${{ steps.deltio.outcome }}' = 'failure' ]; then BAD="$BAD δελτίο"; fi
 
           if [ -n "$BAD" ]; then
             echo "Έπεσαν:$BAD" >&2
             exit 1
           fi
-          echo 'Όλα καλά: το site ανανεώνεται και καμία εικόνα δεν κόβεται.'
+          echo 'Όλα καλά: το site ανανεώνεται, καμία εικόνα δεν κόβεται και το δελτίο φεύγει.'

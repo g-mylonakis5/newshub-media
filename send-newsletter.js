@@ -609,7 +609,14 @@ async function main() {
   console.log(`Γράφτηκε το ${path.relative(__dirname, ARXEIO)}.`);
 }
 
-main().catch((err) => {
-  console.error(`Το δελτίο δεν έφυγε: ${err.message}`);
-  process.exit(1);
-});
+// Μόνο όταν μας τρέχουν κατευθείαν. Ο φύλακας (check-newsletter.js)
+// ζητάει το EIDI από εδώ, ώστε οι μέρες να ΜΗΝ ξαναγραφτούν αλλού —
+// χωρίς αυτή τη γραμμή, σκέτο «require» θα έστελνε δελτίο.
+if (require.main === module) {
+  main().catch((err) => {
+    console.error(`Το δελτίο δεν έφυγε: ${err.message}`);
+    process.exit(1);
+  });
+}
+
+module.exports = { EIDI, ARXEIO };
