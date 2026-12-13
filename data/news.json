@@ -1,5 +1,17 @@
 [
   {
+    "id": "telos-topikis-anaptyxis-se-efarmogi-apo-tin-1i-ianoyarioy-2027-antidroyn-oi-enoikiastes-ti-ypostirizoyn-oi-idioktites",
+    "title": "Τέλος Τοπικής Ανάπτυξης: Σε εφαρμογή από την 1η Ιανουαρίου 2027 – Αντιδρούν οι ενοικιαστές - Τι υποστηρίζουν οι ιδιοκτήτες",
+    "url": "https://www.newshub.gr/el/oikonomia/telos-topikis-anaptyxis-se-efarmogi-apo-tin-1i-ianoyarioy-2027-antidroyn-oi-enoikiastes-ti-ypostirizoyn-oi-idioktites",
+    "date": "2026-12-13T08:02:00.000Z",
+    "category": "Οικονομία",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/13-12/ktiria.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/13-12/ktiria.jpg",
+    "summary": "Νέα δεδομένα στις σχέσεις ιδιοκτητών και ενοικιαστών ακινήτων φέρνει το Τέλος Τοπικής Ανάπτυξης, το οποίο προβλέπεται να τεθεί σε εφαρμογή από την 1η Ιανουαρ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "india-aichmalotistike-o-tigris-poy-eiche-drapeteysei-ton-kynigoysan-me-drones-kai-elefantes-vinteo",
     "title": "Ινδία: Αιχμαλωτίστηκε ο τίγρης που είχε δραπετεύσει – Τον κυνηγούσαν με Drones και ελέφαντες (βίντεο)",
     "url": "https://www.newshub.gr/el/kosmos/india-aichmalotistike-o-tigris-poy-eiche-drapeteysei-ton-kynigoysan-me-drones-kai-elefantes-vinteo",
@@ -265,7 +277,7 @@
       "url": "https://www.newshub.gr/el/andreas-kritsotakis",
       "photo": "https://static.newshub.gr/files/2020/arthrografoi/kritsotakis.jpg"
     },
-    "featured": true
+    "featured": false
   },
   {
     "id": "financial-times-o-tramp-protrepei-ton-zelenski-na-paei-sti-moscha-gia-ameses-diapragmateyseis-kai-na-katalixei-se-symfonia-me-ton-poytin",
@@ -7216,18 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/ejet.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/8-12/ejet.jpg",
     "summary": "Θέσεις μάχης λαμβάνουν τα κόμματα ενόψει της έναρξης των εργασιών της Εξεταστικής Επιτροπής για τα κόκκινα δάνεια, με την πρώτη κοινοβουλευτική σύγκρουση να ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "syndesmos-exagogeon-kritis-to-neo-aerodromio-irakleioy-os-pyli-exostrefeias-kai-anaptyxis-tis-efodiastikis-alysidas-sto-nisi",
-    "title": "Σύνδεσμος Εξαγωγέων Κρήτης: Το νέο Αεροδρόμιο Ηρακλείου ως πύλη εξωστρέφειας και ανάπτυξης της εφοδιαστικής αλυσίδας στο νησί",
-    "url": "https://www.newshub.gr/el/oikonomia/syndesmos-exagogeon-kritis-to-neo-aerodromio-irakleioy-os-pyli-exostrefeias-kai-anaptyxis-tis-efodiastikis-alysidas-sto-nisi",
-    "date": "2026-12-08T11:45:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/3.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/8-12/3.jpg",
-    "summary": "Με τη συμμετοχή 40 εκπροσώπων επιχειρήσεων και φορέων πραγματοποιήθηκε τη Δευτέρα 7 Δεκεμβρίου 2026 οργανωμένη επίσκεψη στο εργοτάξιο του νέου Αεροδρομίου Ηρ...",
     "author": null,
     "featured": false
   },
