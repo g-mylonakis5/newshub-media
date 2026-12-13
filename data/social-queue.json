@@ -1,38 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261213105309-news-prosklisi-zelenski-ston-tramp-na-episkefthei-to-kievo-oi-oykranoi-theloyn-pragmatika-tin-eirini",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/prosklisi-zelenski-ston-tramp-na-episkefthei-to-kievo-oi-oykranoi-theloyn-pragmatika-tin-eirini",
-      "title": "Πρόσκληση Ζελένσκι στον Τραμπ να επισκεφθεί το Κίεβο: Οι Ουκρανοί θέλουν πραγματικά την ειρήνη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/trump-zelensky-white-xrm.jpg",
-      "text": "Πρόσκληση Ζελένσκι στον Τραμπ να επισκεφθεί το Κίεβο: Οι Ουκρανοί θέλουν πραγματικά την ειρήνη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-13T10:53:09.177Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/prosklisi-zelenski-ston-tramp-na-episkefthei-to-kievo-oi-oykranoi-theloyn-pragmatika-tin-eirini"
-    },
-    {
-      "id": "20261213105249-news-ypoklopes-thyella-sto-politiko-skiniko-apo-tis-voles-ntilian",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/ypoklopes-thyella-sto-politiko-skiniko-apo-tis-voles-ntilian",
-      "title": "Υποκλοπές: «Θύελλα» στο πολιτικό σκηνικό από τις βολές Ντίλιαν",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/0312ebcefc8ec0f0555858a533016310_5492109-1-1.jpg",
-      "text": "Υποκλοπές: «Θύελλα» στο πολιτικό σκηνικό από τις βολές Ντίλιαν",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-13T10:52:49.863Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/ypoklopes-thyella-sto-politiko-skiniko-apo-tis-voles-ntilian"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -47,6 +15,52 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261213105309-news-prosklisi-zelenski-ston-tramp-na-episkefthei-to-kievo-oi-oykranoi-theloyn-pragmatika-tin-eirini",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/prosklisi-zelenski-ston-tramp-na-episkefthei-to-kievo-oi-oykranoi-theloyn-pragmatika-tin-eirini",
+      "title": "Πρόσκληση Ζελένσκι στον Τραμπ να επισκεφθεί το Κίεβο: Οι Ουκρανοί θέλουν πραγματικά την ειρήνη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/trump-zelensky-white-xrm.jpg",
+      "text": "Πρόσκληση Ζελένσκι στον Τραμπ να επισκεφθεί το Κίεβο: Οι Ουκρανοί θέλουν πραγματικά την ειρήνη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-13T10:53:09.177Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/prosklisi-zelenski-ston-tramp-na-episkefthei-to-kievo-oi-oykranoi-theloyn-pragmatika-tin-eirini",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293028834156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293028834156174",
+          "at": "2026-12-13T10:53:24.432Z"
+        }
+      }
+    },
+    {
+      "id": "20261213105249-news-ypoklopes-thyella-sto-politiko-skiniko-apo-tis-voles-ntilian",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/ypoklopes-thyella-sto-politiko-skiniko-apo-tis-voles-ntilian",
+      "title": "Υποκλοπές: «Θύελλα» στο πολιτικό σκηνικό από τις βολές Ντίλιαν",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/0312ebcefc8ec0f0555858a533016310_5492109-1-1.jpg",
+      "text": "Υποκλοπές: «Θύελλα» στο πολιτικό σκηνικό από τις βολές Ντίλιαν",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-13T10:52:49.863Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/ypoklopes-thyella-sto-politiko-skiniko-apo-tis-voles-ntilian",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293028858156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293028858156174",
+          "at": "2026-12-13T10:53:27.901Z"
+        }
+      }
     },
     {
       "id": "20261213104743-news-aigialitida-zoni-aoz-yfalokripida-kai-kypros-oi-stratigikes-epiloges-tis-elladas-kai-i-diethnis-kai-eyropaiki-nomimotita",
@@ -4569,52 +4583,6 @@
           "id": "202690759587075_122291906648156174",
           "url": "https://www.facebook.com/202690759587075/posts/122291906648156174",
           "at": "2026-12-04T17:58:22.523Z"
-        }
-      }
-    },
-    {
-      "id": "20261204133746-news-noemvrios-2026-gia-proti-fora-i-pagkosmia-thermokrasia-xeperase-toys-2-c-se-enan-mina",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/noemvrios-2026-gia-proti-fora-i-pagkosmia-thermokrasia-xeperase-toys-2-c-se-enan-mina",
-      "title": "Νοέμβριος 2026: Για πρώτη φορά η παγκόσμια θερμοκρασία ξεπέρασε τους +2 °c σε έναν μήνα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/rrrrrrrrrr.jpg",
-      "text": "Νοέμβριος 2026: Για πρώτη φορά η παγκόσμια θερμοκρασία ξεπέρασε τους +2 °c σε έναν μήνα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-04T13:37:46.860Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/noemvrios-2026-gia-proti-fora-i-pagkosmia-thermokrasia-xeperase-toys-2-c-se-enan-mina",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291877296156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291877296156174",
-          "at": "2026-12-04T13:38:06.052Z"
-        }
-      }
-    },
-    {
-      "id": "20261204132810-news-techniti-noimosyni-pos-allazei-ton-pagkosmio-charti-tis-ergasias-ti-apokalyptei-i-nea-ekthesi-toy-pagkosmioy-oikonomikoy-foroym",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/techniti-noimosyni-pos-allazei-ton-pagkosmio-charti-tis-ergasias-ti-apokalyptei-i-nea-ekthesi-toy-pagkosmioy-oikonomikoy-foroym",
-      "title": "Τεχνητή νοημοσύνη: Πώς αλλάζει τον παγκόσμιο «χάρτη» της εργασίας-Τι αποκαλύπτει η νέα έκθεση του Παγκόσμιου Οικονομικού Φόρουμ.",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/3-12/dhmosioi_ypallhloi.jpg",
-      "text": "Τεχνητή νοημοσύνη: Πώς αλλάζει τον παγκόσμιο «χάρτη» της εργασίας-Τι αποκαλύπτει η νέα έκθεση του Παγκόσμιου Οικονομικού Φόρουμ.",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-04T13:28:10.180Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/oikonomia/techniti-noimosyni-pos-allazei-ton-pagkosmio-charti-tis-ergasias-ti-apokalyptei-i-nea-ekthesi-toy-pagkosmioy-oikonomikoy-foroym",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122291876516156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122291876516156174",
-          "at": "2026-12-04T13:28:28.912Z"
         }
       }
     }
