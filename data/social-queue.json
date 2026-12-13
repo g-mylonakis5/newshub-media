@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261213140337-news-irakleio-gnostos-laoytieris-epicheirise-na-taxidepsei-aeroporikos-echontas-oplo-sti-thiki-toy-laoytoy-toy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/irakleio-gnostos-laoytieris-epicheirise-na-taxidepsei-aeroporikos-echontas-oplo-sti-thiki-toy-laoytoy-toy",
+      "title": "Ηράκλειο: Γνωστός λαουτιέρης επιχείρησε να ταξιδέψει αεροπορικώς έχοντας όπλο στη θήκη του λαούτου του",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/thiki-1000h1000f.jpg",
+      "text": "Ηράκλειο: Γνωστός λαουτιέρης επιχείρησε να ταξιδέψει αεροπορικώς έχοντας όπλο στη θήκη του λαούτου του",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-13T14:03:37.024Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/irakleio-gnostos-laoytieris-epicheirise-na-taxidepsei-aeroporikos-echontas-oplo-sti-thiki-toy-laoytoy-toy"
+    },
+    {
       "id": "20261213140310-news-eythraysto-to-politiko-skiniko-meta-tis-diloseis-ntilian-sto-efeteio-gia-tis-ypoklopes",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/ellada/eythraysto-to-politiko-skiniko-meta-tis-diloseis-ntilian-sto-efeteio-gia-tis-ypoklopes",
