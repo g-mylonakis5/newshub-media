@@ -1,5 +1,17 @@
 [
   {
+    "id": "chania-simera-ston-anakriti-i-proti-omada-ton-katigoroymenon-gia-to-kykloma-emporias-oplon",
+    "title": "Χανιά: Σήμερα στον ανακριτή η πρώτη ομάδα των κατηγορουμένων για το κύκλωμα εμπορίας όπλων",
+    "url": "https://www.newshub.gr/el/kriti/chania-simera-ston-anakriti-i-proti-omada-ton-katigoroymenon-gia-to-kykloma-emporias-oplon",
+    "date": "2026-12-13T10:30:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/13-12/maketa-xania.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/13-12/maketa-xania.jpg",
+    "summary": "Στον ανακριτή Χανίων προκειμένου να απολογηθούν οδηγήθηκαν, λίγο πριν από τις 12.00, οι πρώτοι 8 από τους 22 συλληφθέντες για την υπόθεση της εγκληματικής ορ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "tsoykalas-pros-mitsotaki-paraititheite-na-anapneysei-i-chora",
     "title": "Τσουκαλάς προς Μητσοτάκη: Παραιτηθείτε να αναπνεύσει η χώρα",
     "url": "https://www.newshub.gr/el/ellada/tsoykalas-pros-mitsotaki-paraititheite-na-anapneysei-i-chora",
@@ -165,7 +177,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/13-12/taro.jpg",
     "summary": "Υπόθεση διαδικτυακής απάτης αποκαλύφθηκε στο Ηράκλειο, με θύμα μια 45χρονη γυναίκα, η οποία ζήτησε προβλέψεις για το μέλλον της και έπεσε στα δίχτυα απατεώνω...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "mazonakis-agogi-apo-toys-klironomoys-se-etaireia-logiston-gia-ta-pneymatika-dikaiomata",
@@ -7216,18 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/20261208_epa_dromoi_ierapetra.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/8-12/20261208_epa_dromoi_ierapetra.jpg",
     "summary": "Την απόφαση ένταξης του έργου «Βελτίωση οδοστρωμάτων στην πόλη της Ιεράπετρας», προϋπολογισμού 2.000.000 ευρώ, στο Περιφερειακό Πρόγραμ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "manolis-k-kefalogiannis-paremvasi-gia-ton-elga-me-to-vlemma-sto-elaiolado",
-    "title": "Μανώλης Κ. Κεφαλογιάννης: Παρέμβαση για τον ΕΛΓΑ με το βλέμμα στο ελαιόλαδο",
-    "url": "https://www.newshub.gr/el/agronews/manolis-k-kefalogiannis-paremvasi-gia-ton-elga-me-to-vlemma-sto-elaiolado",
-    "date": "2026-12-08T13:20:00.000Z",
-    "category": "Agronews",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/elaiolado-3.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/8-12/elaiolado-3.jpg",
-    "summary": "«Ο Μανώλης Κ. Κεφαλογιάννης πάντα στην πρώτη γραμμή\r\n\r\nγια το κρητικό ελαιόλαδο και τη στήριξη του εισοδήματος του παραγωγού.»\r\n\r\n \r\n\r\nΌταν ...",
     "author": null,
     "featured": false
   },
