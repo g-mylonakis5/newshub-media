@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261213140137-news-anatinachthike-ergostasio-ekriktikon-sto-veligradi-pano-apo-300-traymaties",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/anatinachthike-ergostasio-ekriktikon-sto-veligradi-pano-apo-300-traymaties",
+      "title": "Ανατινάχθηκε εργοστάσιο εκρηκτικών στο Βελιγράδι: Πάνω από 300 τραυματίες",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/veligradi_ekrixi_arthrou.jpg",
+      "text": "Ανατινάχθηκε εργοστάσιο εκρηκτικών στο Βελιγράδι: Πάνω από 300 τραυματίες",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-13T14:01:37.791Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/anatinachthike-ergostasio-ekriktikon-sto-veligradi-pano-apo-300-traymaties"
+    },
+    {
       "id": "20261213140112-news-elaiolado-synechizetai-i-ptosi-timon-mayres-giortes-gia-chiliades-agrotes-poy-piran-epidotiseis-psichoyla",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/agronews/elaiolado-synechizetai-i-ptosi-timon-mayres-giortes-gia-chiliades-agrotes-poy-piran-epidotiseis-psichoyla",
