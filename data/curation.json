@@ -56,15 +56,15 @@
     "",
     "Ό,τι αφήσεις κενό ή σβήσεις, το αποφασίζει μόνο του το build."
   ],
-  "featured": "arthro/zacharias-michas-oi-geopolitikes-isorropies-kai-ta-symferonta-poy-kathorizoyn-ti.html",
-  "featuredUntil": "2026-12-14",
+  "featured": "arthro/kostas-pikramenos-me-eyropaika-chrimata-agorastike-to-predator-olo-to-paraskinio.html",
+  "featuredUntil": "2026-12-20",
   "secondary": [],
   "latest": [],
   "mustRead": [
-    "https://www.newshub.gr/el/ta-en-oiko/voles-sto-kentro-tis-deyteras-158",
     "https://www.newshub.gr/el/oikonomia/ymnoi-tis-washington-post-gia-tin-elliniki-oikonomia-ti-mporei-na-didachthei-o-kosmos-apo-tin-poreia-tis",
     "https://www.newshub.gr/el/kriti/sta-leyka-oreines-perioches-tis-kritis-omorfes-eikones-apo-ano-asites-se-ypsometro-1-100-metron",
-    "https://www.newshub.gr/el/kriti/arkalochori-trapeza-kataschese-tin-v-dosi-tis-arogis-seismopliktoy-entoni-diamartyria"
+    "https://www.newshub.gr/el/kriti/arkalochori-trapeza-kataschese-tin-v-dosi-tis-arogis-seismopliktoy-entoni-diamartyria",
+    "https://www.newshub.gr/el/ellada/ypoklopes-nea-ereyna-me-entoli-toy-eisaggelea-toy-areioy-pagoy-meta-tis-apokalypseis-ntilian"
   ],
   "categories": {
     "Buzzsprout-20066192": [
@@ -144,6 +144,10 @@
   },
   "featuredPrev": [
     {
+      "ref": "arthro/zacharias-michas-oi-geopolitikes-isorropies-kai-ta-symferonta-poy-kathorizoyn-ti.html",
+      "hero": ""
+    },
+    {
       "ref": "arthro/stelios-iatroy-fakelos-nvidia-i-eromeni-kataskopos-i-koyrsa-tis-ai-to-watergate.html",
       "hero": ""
     },
@@ -158,10 +162,6 @@
     {
       "ref": "https://www.newshub.gr/el/geopolitiki/petros-papakonstantinoy-ta-cheirotera-einai-mprosta-mas-yparchei-kindynos-oi-eyropaikes-chores-na-metatrapoyn-se-akyvernites-politeies-podcast",
       "hero": ""
-    },
-    {
-      "ref": "Buzzsprout-20224268",
-      "hero": ""
     }
   ],
   "hidden": {
@@ -173,7 +173,8 @@
       "https://www.newshub.gr/el/kriti/irakleio-prasino-fos-gia-1-2-ekat-eyro-sto-eaki-nea-pisina-25-metron-kai-anavathmisi-tis-yfistamenis": "2026-12-07T12:39:59.890Z",
       "https://www.newshub.gr/el/kriti/apokleistiko-stoicheia-vomva-gia-katafani-paratypia-gia-ti-monada-exartimenon-atomon-edose-o-perifereiarchis": "2026-12-07T12:40:11.740Z",
       "https://www.newshub.gr/el/ta-en-oiko/voles-sto-kentro-tis-tetartis-126": "2026-12-07T12:40:32.476Z",
-      "https://www.newshub.gr/el/kriti/i-enosi-irakleioy-zita-apo-to-ypaat-tin-energopoiisi-toy-metroy-tis-idiotikis-apothematopoiisis-elaioladoy": "2026-12-09T10:38:34.155Z"
+      "https://www.newshub.gr/el/kriti/i-enosi-irakleioy-zita-apo-to-ypaat-tin-energopoiisi-toy-metroy-tis-idiotikis-apothematopoiisis-elaioladoy": "2026-12-09T10:38:34.155Z",
+      "https://www.newshub.gr/el/ta-en-oiko/voles-sto-kentro-tis-deyteras-158": "2026-12-12T17:25:21.747Z"
     }
   }
 }
