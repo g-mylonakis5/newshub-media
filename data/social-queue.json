@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261213140310-news-eythraysto-to-politiko-skiniko-meta-tis-diloseis-ntilian-sto-efeteio-gia-tis-ypoklopes",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/eythraysto-to-politiko-skiniko-meta-tis-diloseis-ntilian-sto-efeteio-gia-tis-ypoklopes",
+      "title": "Εύθραυστο το πολιτικό σκηνικό μετά τις δηλώσεις Ντίλιαν στο εφετείο για τις υποκλοπές",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/4.jpg",
+      "text": "Εύθραυστο το πολιτικό σκηνικό μετά τις δηλώσεις Ντίλιαν στο εφετείο για τις υποκλοπές",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-13T14:03:10.290Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/eythraysto-to-politiko-skiniko-meta-tis-diloseis-ntilian-sto-efeteio-gia-tis-ypoklopes"
+    },
+    {
       "id": "20261213140254-news-gi-aytes-tis-kallitechnikes-paragoges-toy-politistikoy-kentroy-irakleioy-oi-moysikoi-paramenoyn-aplirotoi",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/kriti/gi-aytes-tis-kallitechnikes-paragoges-toy-politistikoy-kentroy-irakleioy-oi-moysikoi-paramenoyn-aplirotoi",
