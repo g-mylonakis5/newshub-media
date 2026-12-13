@@ -1,5 +1,17 @@
 [
   {
+    "id": "irakleio-ypothesi-diadiktyakis-apatis-me-mellontologo-apascholei-tis-astynomikes-arches",
+    "title": "Ηράκλειο: Υπόθεση διαδικτυακής απάτης με «μελλοντολόγο», απασχολεί τις αστυνομικές αρχές",
+    "url": "https://www.newshub.gr/el/kriti/irakleio-ypothesi-diadiktyakis-apatis-me-mellontologo-apascholei-tis-astynomikes-arches",
+    "date": "2026-12-13T08:38:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/13-12/taro.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/13-12/taro.jpg",
+    "summary": "Υπόθεση διαδικτυακής απάτης αποκαλύφθηκε στο Ηράκλειο, με θύμα μια 45χρονη γυναίκα, η οποία ζήτησε προβλέψεις για το μέλλον της και έπεσε στα δίχτυα απατεώνω...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "mazonakis-agogi-apo-toys-klironomoys-se-etaireia-logiston-gia-ta-pneymatika-dikaiomata",
     "title": "Μαζωνάκης: Αγωγή από τους κληρονόμους σε εταιρεία λογιστών για τα πνευματικά δικαιώματα",
     "url": "https://www.newshub.gr/el/ellada/mazonakis-agogi-apo-toys-klironomoys-se-etaireia-logiston-gia-ta-pneymatika-dikaiomata",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/13-12/mazo.jpg",
     "summary": "Νομικές διαστάσεις παίρνει η αντιπαράθεση γύρω από την κυκλοφορία του τραγουδιού «Θέλημα Θεού», σε μουσική και στίχους του Φοίβου, με την οικογέν...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "wall-street-journal-i-eyropi-vrisketai-sta-prothyra-polemoy-me-ti-rosia",
@@ -7216,18 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/ger.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/8-12/ger.jpg",
     "summary": "Την επικείμενη έναρξη της πόντισης του καλωδίου για την ηλεκτρική διασύνδεση Ελλάδας &ndash; Κύπρου προανήγγειλε ο υπουργός Εξωτερικών, Γιώργος Γεραπετρίτης,...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "giannis-koyrtakis-pantelos-anaitiologito-to-voyleyma-gia-tin-profylakisi-moy",
-    "title": "Γιάννης Κουρτάκης: Παντελώς αναιτιολόγητο το βούλευμα για την προφυλάκισή μου",
-    "url": "https://www.newshub.gr/el/ellada/giannis-koyrtakis-pantelos-anaitiologito-to-voyleyma-gia-tin-profylakisi-moy",
-    "date": "2026-12-08T12:03:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/kourt.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/8-12/kourt.jpg",
-    "summary": "«Παντελώς αναιτιολόγητο» χαρακτηρίζει ο Γιάννης Κουρτάκηςτο βούλευμα για την προσωρινή κράτησή του και δηλώνει ότι θα συνεχίσει να αγωνίζεται για...",
     "author": null,
     "featured": false
   },
