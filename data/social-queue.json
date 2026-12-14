@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261214123354-news-si-tzinpingk-eftase-sto-maiami-gia-ti-synodo-koryfis-tis-g20",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/si-tzinpingk-eftase-sto-maiami-gia-ti-synodo-koryfis-tis-g20",
+      "title": "Σι Τζινπίνγκ: Έφτασε στο Μαϊάμι για τη σύνοδο κορυφής της G20",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/13-12/xi-jinping-reuters-1200x675.jpg",
+      "text": "Σι Τζινπίνγκ: Έφτασε στο Μαϊάμι για τη σύνοδο κορυφής της G20",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-14T12:33:54.070Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/si-tzinpingk-eftase-sto-maiami-gia-ti-synodo-koryfis-tis-g20"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
