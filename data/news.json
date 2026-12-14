@@ -1,5 +1,17 @@
 [
   {
+    "id": "ollandia-enas-nekros-apo-epithesi-me-machairi-mesa-se-epaggelmatiki-scholi-synelifthisan-dyo-ypoptoi",
+    "title": "Ολλανδία: Ένας νεκρός από επίθεση με μαχαίρι μέσα σε επαγγελματική σχολή -Συνελήφθησαν δύο ύποπτοι",
+    "url": "https://www.newshub.gr/el/kosmos/ollandia-enas-nekros-apo-epithesi-me-machairi-mesa-se-epaggelmatiki-scholi-synelifthisan-dyo-ypoptoi",
+    "date": "2026-12-14T15:37:00.000Z",
+    "category": "Κόσμος",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/astynomiaollandai2-mkt.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/14-12/astynomiaollandai2-mkt.jpg",
+    "summary": "Ένα άτομο σκοτώθηκε σήμερα σε επίθεση με μαχαίρι που σημειώθηκε μέσα σε σχολή επαγγελματικής κατάρτισης στο Ντόρντρεχτ, στη δυτική Ολλανδία, ανακοίνωσε η ολλ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "o-tramp-vazei-sta-dexia-toy-ton-si-kai-sta-aristera-toy-ton-erntogan-i-simeiologia-ton-theseon-stin-g20",
     "title": "Ο Τραμπ βάζει στα δεξιά του τον Σι και στα αριστερά του τον Ερντογάν - Η σημειολογία των θέσεων στην G20",
     "url": "https://www.newshub.gr/el/geopolitiki/o-tramp-vazei-sta-dexia-toy-ton-si-kai-sta-aristera-toy-ton-erntogan-i-simeiologia-ton-theseon-stin-g20",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/14-12/g20-mkt.jpg",
     "summary": "Ανάμεσα στον Κινέζο πρόεδρο Σι Τζινπίνγκ και τον Τούρκο ομόλογό του Ρετζέπ Ταγίπ Ερντογάν θα καθίσει ο Πρόεδρος των ΗΠΑ Ντόναλντ Τραμπ κατά την πρώτη συνεδρί...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "i-dimografiki-proklisi-os-zitima-anthektikotitas-ton-topikon-koinonion-oi-protaseis-toy-dimoy-platania",
@@ -7216,18 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/2affc0c5-ap26334573348662.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/9-12/2affc0c5-ap26334573348662.jpg",
     "summary": "Ο influencer Άντριου Τέιτ κατηγορείται για τέσσερα αδικήματα σεξουαλικής δραστηριότητας με μια 15χρονη το 2012, όπως ανακοίνωσε η Εισαγγελική Υπηρεσία της Βρ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "aade-anoixe-i-platforma-ypovolis-enstaseon-gia-agrotikes-pliromes-toy-2025-kai-2026",
-    "title": "ΑΑΔΕ: Άνοιξε η πλατφόρμα υποβολής ενστάσεων για αγροτικές πληρωμές του 2025 και 2026",
-    "url": "https://www.newshub.gr/el/oikonomia/aade-anoixe-i-platforma-ypovolis-enstaseon-gia-agrotikes-pliromes-toy-2025-kai-2026",
-    "date": "2026-12-09T19:38:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/agrotes-reuters-1200x675.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/9-12/agrotes-reuters-1200x675.jpg",
-    "summary": "Προθεσμία έως τις 15 και 22 Δεκεμβρίου 2026, ανάλογα με την παρέμβαση, έχουν οι γεωργοί και οι κτηνοτρόφοι για να υποβάλουν ενδικοφανείς προσφυγές κατά των α...",
     "author": null,
     "featured": false
   },
