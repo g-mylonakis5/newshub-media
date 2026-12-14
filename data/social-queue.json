@@ -1,37 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261214141853-video-HpN6HhlDlC8",
-      "kind": "video",
-      "ref": "HpN6HhlDlC8",
-      "title": "Κώστας Πικραμένος: Με ευρωπαϊκά χρήματα αγοράστηκε το Predator; Όλο το παρασκήνιο των υποκλοπών!",
-      "image": "https://i.ytimg.com/vi/HpN6HhlDlC8/maxresdefault.jpg",
-      "text": "Κώστας Πικραμένος: Με ευρωπαϊκά χρήματα αγοράστηκε το Predator; Όλο το παρασκήνιο των υποκλοπών!",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-14T14:18:53.284Z",
-      "by": "ioannisram@hotmail.com"
-    },
-    {
-      "id": "20261214141827-news-proklitiko-arthro-vretanoy-politikoy-ston-telegraph-o-elgin-den-eklepse-ta-glypta-toy-parthenona",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/proklitiko-arthro-vretanoy-politikoy-ston-telegraph-o-elgin-den-eklepse-ta-glypta-toy-parthenona",
-      "title": "Προκλητικό άρθρο Βρετανού πολιτικού στον Telegraph: «Ο Έλγιν δεν έκλεψε τα Γλυπτά του Παρθενώνα»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/13-12/glypta-ef-mak.jpg",
-      "text": "Προκλητικό άρθρο Βρετανού πολιτικού στον Telegraph: «Ο Έλγιν δεν έκλεψε τα Γλυπτά του Παρθενώνα»",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-14T14:18:27.868Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/proklitiko-arthro-vretanoy-politikoy-ston-telegraph-o-elgin-den-eklepse-ta-glypta-toy-parthenona"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -46,6 +15,52 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261214141853-video-HpN6HhlDlC8",
+      "kind": "video",
+      "ref": "HpN6HhlDlC8",
+      "title": "Κώστας Πικραμένος: Με ευρωπαϊκά χρήματα αγοράστηκε το Predator; Όλο το παρασκήνιο των υποκλοπών!",
+      "image": "https://i.ytimg.com/vi/HpN6HhlDlC8/maxresdefault.jpg",
+      "text": "Κώστας Πικραμένος: Με ευρωπαϊκά χρήματα αγοράστηκε το Predator; Όλο το παρασκήνιο των υποκλοπών!",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-14T14:18:53.284Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://newshubmedia.gr/video/HpN6HhlDlC8-kostas-pikramenos-me-evropaika-chrimata-agorastike-to",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293173488156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293173488156174",
+          "at": "2026-12-14T14:19:14.357Z"
+        }
+      }
+    },
+    {
+      "id": "20261214141827-news-proklitiko-arthro-vretanoy-politikoy-ston-telegraph-o-elgin-den-eklepse-ta-glypta-toy-parthenona",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/proklitiko-arthro-vretanoy-politikoy-ston-telegraph-o-elgin-den-eklepse-ta-glypta-toy-parthenona",
+      "title": "Προκλητικό άρθρο Βρετανού πολιτικού στον Telegraph: «Ο Έλγιν δεν έκλεψε τα Γλυπτά του Παρθενώνα»",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/13-12/glypta-ef-mak.jpg",
+      "text": "Προκλητικό άρθρο Βρετανού πολιτικού στον Telegraph: «Ο Έλγιν δεν έκλεψε τα Γλυπτά του Παρθενώνα»",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-14T14:18:27.868Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/proklitiko-arthro-vretanoy-politikoy-ston-telegraph-o-elgin-den-eklepse-ta-glypta-toy-parthenona",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293173506156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293173506156174",
+          "at": "2026-12-14T14:19:17.325Z"
+        }
+      }
     },
     {
       "id": "20261214123631-news-treis-dikografies-echei-schimatisei-i-dioxi-ilektronikoy-egklimatos-gia-tis-kyvernoepitheseis-se-farmakeia",
@@ -4567,52 +4582,6 @@
           "id": "202690759587075_122292109580156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292109580156174",
           "at": "2026-12-06T07:13:09.249Z"
-        }
-      }
-    },
-    {
-      "id": "20261206070622-news-oaka-kai-neo-karaiskaki-olos-o-schediasmos-toy-olympiakoy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/athlitika/oaka-kai-neo-karaiskaki-olos-o-schediasmos-toy-olympiakoy",
-      "title": "ΟΑΚΑ και νέο Καραϊσκάκη: Όλος ο σχεδιασμός του Ολυμπιακού",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/8-3.jpg",
-      "text": "ΟΑΚΑ και νέο Καραϊσκάκη: Όλος ο σχεδιασμός του Ολυμπιακού",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-06T07:06:22.242Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/athlitika/oaka-kai-neo-karaiskaki-olos-o-schediasmos-toy-olympiakoy",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292108950156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292108950156174",
-          "at": "2026-12-06T07:06:37.236Z"
-        }
-      }
-    },
-    {
-      "id": "20261206064802-news-christoygenna-pote-kleinoyn-ta-scholeia-kai-oi-paidikoi-stathmoi-pote-anoigoyn-poies-oi-argies-toy-2027",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/christoygenna-pote-kleinoyn-ta-scholeia-kai-oi-paidikoi-stathmoi-pote-anoigoyn-poies-oi-argies-toy-2027",
-      "title": "Χριστούγεννα: Πότε κλείνουν τα σχολεία και οι παιδικοί σταθμοί – Πότε ανοίγουν, ποιες οι αργίες του 2027",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/scholeio.jpg",
-      "text": "Χριστούγεννα: Πότε κλείνουν τα σχολεία και οι παιδικοί σταθμοί – Πότε ανοίγουν, ποιες οι αργίες του 2027",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-06T06:48:02.544Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/christoygenna-pote-kleinoyn-ta-scholeia-kai-oi-paidikoi-stathmoi-pote-anoigoyn-poies-oi-argies-toy-2027",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292107528156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292107528156174",
-          "at": "2026-12-06T06:48:17.987Z"
         }
       }
     }
