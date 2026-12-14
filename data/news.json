@@ -1,5 +1,17 @@
 [
   {
+    "id": "seismos-5-8-richter-stin-kina-dekades-nekroi-kai-egklovismenoi-sta-syntrimmia",
+    "title": "Σεισμός 5,8 Ρίχτερ στην Κίνα: Δεκάδες νεκροί και εγκλωβισμένοι στα συντρίμμια",
+    "url": "https://www.newshub.gr/el/kosmos/seismos-5-8-richter-stin-kina-dekades-nekroi-kai-egklovismenoi-sta-syntrimmia",
+    "date": "2026-12-14T06:30:00.000Z",
+    "category": "Κόσμος",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/kina_seismos.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/14-12/kina_seismos.jpg",
+    "summary": "Τουλάχιστον 61 άνθρωποι έχασαν τη ζωή τους, δεκάδες τραυματίστηκαν και πολλοί παραμένουν εγκλωβισμένοι στα συντρίμμια κτιρίων μετά τον ισχυρό σεισμ...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "se-eortastikoys-rythmoys-apo-simera-ta-emporika-katastimata-toy-irakleioy-1",
     "title": "Σε εορταστικούς ρυθμούς από σήμερα τα εμπορικά καταστήματα του Ηρακλείου",
     "url": "https://www.newshub.gr/el/kriti/se-eortastikoys-rythmoys-apo-simera-ta-emporika-katastimata-toy-irakleioy-1",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/13-12/christougenniatike-agora-erakleio.jpg",
     "summary": "Από σήμερα τίθεται σε ισχύ το εορταστικό ωράριο στα καταστήματα του Ηρακλείου το οποίο θα διαρκέσει ως τις 7 Ιανουαρίου.\r\n\r\nΤα καταστήματα θα λειτουργήσουν τ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "etoimos-gia-ekloges-o-mitsotakis-ta-senaria-gia-kalpes-ton-genari-o-grifos-ton-apodeiktikon-stoicheion-ntilian",
@@ -137,7 +149,7 @@
       "url": "https://www.newshub.gr/el/andreas-kritsotakis",
       "photo": "https://static.newshub.gr/files/2020/arthrografoi/kritsotakis.jpg"
     },
-    "featured": false
+    "featured": true
   },
   {
     "id": "danai-mparka-i-sygkinitiki-exomologisi-gia-ti-giagia-tis-ligo-prin-ginei-mitera-eisai-i-pio-oraia-moy-kyriaki",
@@ -7220,18 +7232,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/analyseis-7.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/9-12/analyseis-7.jpg",
     "summary": "Ο Παντελής Οικονόμου, Δρ Πυρηνικής Φυσικής του Πανεπιστημίου της Βιέννης, πρώην επιθεωρητής του Διεθνούς Οργανισμού Ατομικής Ενέργειας και συγγραφέας, μ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "israil-thriler-me-tin-kyvernisi-aizenkot-choris-symfonia-me-toys-yperorthodoxoys",
-    "title": "Ισραήλ: Θρίλερ με την κυβέρνηση Άιζενκοτ -Χωρίς συμφωνία με τους υπερορθόδοξους",
-    "url": "https://www.newshub.gr/el/kosmos/israil-thriler-me-tin-kyvernisi-aizenkot-choris-symfonia-me-toys-yperorthodoxoys",
-    "date": "2026-12-09T08:40:00.000Z",
-    "category": "Κόσμος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/isr.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/9-12/isr.jpg",
-    "summary": "Σε αγώνα δρόμου εξελίσσονται οι διαπραγματεύσεις για τον σχηματισμό κυβέρνησης στο Ισραήλ, καθώς ο Γκάντι ΄Αιζενκοτ εξακολουθεί να μην έχει καταλήξει σε συμφ...",
     "author": null,
     "featured": false
   },
