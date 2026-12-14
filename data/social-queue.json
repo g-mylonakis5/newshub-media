@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261214074730-news-o-giorgos-katsaoynis-analamvanei-tin-epopteia-toy-grafeioy-toy-prothypoyrgoy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/o-giorgos-katsaoynis-analamvanei-tin-epopteia-toy-grafeioy-toy-prothypoyrgoy",
-      "title": "Ο Γιώργος Κατσαούνης αναλαμβάνει την εποπτεία του γραφείου του Πρωθυπουργού",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/giorgos_katsaounos_arthrou.jpg",
-      "text": "Ο Γιώργος Κατσαούνης αναλαμβάνει την εποπτεία του γραφείου του Πρωθυπουργού",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-14T07:47:30.897Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/o-giorgos-katsaoynis-analamvanei-tin-epopteia-toy-grafeioy-toy-prothypoyrgoy"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261214074730-news-o-giorgos-katsaoynis-analamvanei-tin-epopteia-toy-grafeioy-toy-prothypoyrgoy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/o-giorgos-katsaoynis-analamvanei-tin-epopteia-toy-grafeioy-toy-prothypoyrgoy",
+      "title": "Ο Γιώργος Κατσαούνης αναλαμβάνει την εποπτεία του γραφείου του Πρωθυπουργού",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/giorgos_katsaounos_arthrou.jpg",
+      "text": "Ο Γιώργος Κατσαούνης αναλαμβάνει την εποπτεία του γραφείου του Πρωθυπουργού",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-14T07:47:30.897Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/o-giorgos-katsaoynis-analamvanei-tin-epopteia-toy-grafeioy-toy-prothypoyrgoy",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293133276156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293133276156174",
+          "at": "2026-12-14T07:47:46.578Z"
+        }
+      }
     },
     {
       "id": "20261214074650-news-oi-kritikoi-xenodochoi-den-katevazoyn-rola-ton-cheimona-alla-schediazoyn-idi-to-2028",
@@ -4575,29 +4582,6 @@
           "id": "202690759587075_122292051104156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292051104156174",
           "at": "2026-12-05T19:19:53.902Z"
-        }
-      }
-    },
-    {
-      "id": "20261205191913-news-poy-to-kapnisma-kannavis-pithanos-prokalei-karkino-stoys-orcheis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ygeia/poy-to-kapnisma-kannavis-pithanos-prokalei-karkino-stoys-orcheis",
-      "title": "ΠΟΥ: Το κάπνισμα κάνναβης πιθανώς προκαλεί καρκίνο στους όρχεις",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/kapnisma-kannabes.jpg",
-      "text": "ΠΟΥ: Το κάπνισμα κάνναβης πιθανώς προκαλεί καρκίνο στους όρχεις",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-05T19:19:13.755Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ygeia/poy-to-kapnisma-kannavis-pithanos-prokalei-karkino-stoys-orcheis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292051128156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292051128156174",
-          "at": "2026-12-05T19:19:56.489Z"
         }
       }
     }
