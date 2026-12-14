@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261214202236-news-seismos-5-8-richter-stin-kina-dekades-nekroi-kai-egklovismenoi-sta-syntrimmia",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/seismos-5-8-richter-stin-kina-dekades-nekroi-kai-egklovismenoi-sta-syntrimmia",
+      "title": "Σεισμός 5,8 Ρίχτερ στην Κίνα: Δεκάδες νεκροί και εγκλωβισμένοι στα συντρίμμια",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/kina_seismos.jpg",
+      "text": "Σεισμός 5,8 Ρίχτερ στην Κίνα: Δεκάδες νεκροί και εγκλωβισμένοι στα συντρίμμια",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-14T20:22:36.441Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/seismos-5-8-richter-stin-kina-dekades-nekroi-kai-egklovismenoi-sta-syntrimmia"
+    },
+    {
       "id": "20261214202217-news-etoimos-gia-ekloges-o-mitsotakis-ta-senaria-gia-kalpes-ton-genari-o-grifos-ton-apodeiktikon-stoicheion-ntilian",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/ellada/etoimos-gia-ekloges-o-mitsotakis-ta-senaria-gia-kalpes-ton-genari-o-grifos-ton-apodeiktikon-stoicheion-ntilian",
