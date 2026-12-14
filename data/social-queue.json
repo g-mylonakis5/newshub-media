@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261214202035-news-apo-ton-fovo-stin-elpida-to-stayrodromi-tis-politikis-allagis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/apopseis/apo-ton-fovo-stin-elpida-to-stayrodromi-tis-politikis-allagis",
+      "title": "Από τον φόβο στην ελπίδα: Το σταυροδρόμι της πολιτικής αλλαγής",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/boule-genike.jpg",
+      "text": "Από τον φόβο στην ελπίδα: Το σταυροδρόμι της πολιτικής αλλαγής",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-14T20:20:35.045Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/apopseis/apo-ton-fovo-stin-elpida-to-stayrodromi-tis-politikis-allagis"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
