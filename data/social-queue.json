@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261214051623-news-sta-skaria-megali-toyristiki-ependysi-109-ekat-stin-periochi-toy-lenta-me-xenodocheio-kai-toyristikes-katoikies",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/sta-skaria-megali-toyristiki-ependysi-109-ekat-stin-periochi-toy-lenta-me-xenodocheio-kai-toyristikes-katoikies",
+      "title": "Στα σκαριά μεγάλη τουριστική επένδυση 109 εκατ. στην περιοχή του Λέντα με ξενοδοχείο και τουριστικές κατοικίες",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/atese-lenta-irakleiou-ksenodoxeiaki-mon.jpg",
+      "text": "Στα σκαριά μεγάλη τουριστική επένδυση 109 εκατ. στην περιοχή του Λέντα με ξενοδοχείο και τουριστικές κατοικίες",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-14T05:16:23.100Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/sta-skaria-megali-toyristiki-ependysi-109-ekat-stin-periochi-toy-lenta-me-xenodocheio-kai-toyristikes-katoikies"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
