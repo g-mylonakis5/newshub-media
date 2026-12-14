@@ -56,7 +56,7 @@
     "",
     "Ό,τι αφήσεις κενό ή σβήσεις, το αποφασίζει μόνο του το build."
   ],
-  "featured": "arthro/stelios-iatroy-epithesi-stin-esthonia-schedia-senaria-gia-ena-polemo-rosias-eyro.html",
+  "featured": "arthro/nikolas-farantoyris-megali-katantia-tis-choras-kai-diolisthisi-to-skandalo-ton-p.html",
   "featuredUntil": "2026-12-21",
   "secondary": [],
   "latest": [],
@@ -144,6 +144,10 @@
   },
   "featuredPrev": [
     {
+      "ref": "arthro/stelios-iatroy-epithesi-stin-esthonia-schedia-senaria-gia-ena-polemo-rosias-eyro.html",
+      "hero": ""
+    },
+    {
       "ref": "arthro/kostas-pikramenos-me-eyropaika-chrimata-agorastike-to-predator-olo-to-paraskinio.html",
       "hero": ""
     },
@@ -157,10 +161,6 @@
     },
     {
       "ref": "arthro/stelios-iatroy-fakelos-nvidia-i-eromeni-kataskopos-i-koyrsa-tis-ai-kai-to-waterg.html",
-      "hero": ""
-    },
-    {
-      "ref": "NWD8NC64qBg",
       "hero": ""
     }
   ],
