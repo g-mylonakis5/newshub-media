@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261214074730-news-o-giorgos-katsaoynis-analamvanei-tin-epopteia-toy-grafeioy-toy-prothypoyrgoy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/o-giorgos-katsaoynis-analamvanei-tin-epopteia-toy-grafeioy-toy-prothypoyrgoy",
+      "title": "Ο Γιώργος Κατσαούνης αναλαμβάνει την εποπτεία του γραφείου του Πρωθυπουργού",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/giorgos_katsaounos_arthrou.jpg",
+      "text": "Ο Γιώργος Κατσαούνης αναλαμβάνει την εποπτεία του γραφείου του Πρωθυπουργού",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-14T07:47:30.897Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/o-giorgos-katsaoynis-analamvanei-tin-epopteia-toy-grafeioy-toy-prothypoyrgoy"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
