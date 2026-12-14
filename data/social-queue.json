@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261214202157-news-proeidopoiitiki-klisi-tis-kinas-se-amerikanikes-aytokinitoviomichanies",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/proeidopoiitiki-klisi-tis-kinas-se-amerikanikes-aytokinitoviomichanies",
+      "title": "Προειδοποιητική κλήση της Κίνας σε αμερικανικές αυτοκινητοβιομηχανίες",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/shutterstock_automation_automatopoiisi_autokinita-1-768x480.jpg",
+      "text": "Προειδοποιητική κλήση της Κίνας σε αμερικανικές αυτοκινητοβιομηχανίες",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-14T20:21:57.525Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/proeidopoiitiki-klisi-tis-kinas-se-amerikanikes-aytokinitoviomichanies"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
