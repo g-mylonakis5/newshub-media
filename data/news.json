@@ -1,5 +1,17 @@
 [
   {
+    "id": "lasithi-andras-entopistike-nekros-exo-apo-xenodocheio",
+    "title": "Λασίθι: Άνδρας εντοπίστηκε νεκρός έξω από ξενοδοχείο",
+    "url": "https://www.newshub.gr/el/kriti/lasithi-andras-entopistike-nekros-exo-apo-xenodocheio",
+    "date": "2026-12-14T13:03:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/nekros-2-696x361l.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/14-12/nekros-2-696x361l.jpg",
+    "summary": "Νεκρός εντοπίστηκε ένας 70χρονος άνδρας το μεσημέρι της Δευτέρας στο Σίσι Λασιθίου, σημαίνοντας συναγερμό στις Αρχές. \r\n\r\nΣύμφωνα με πληροφορίες, ο άνδρ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "vary-penthos-gia-ton-dimarcho-rethymnis-giorgo-marinaki-efyge-apo-ti-zoi-i-mitera-toy",
     "title": "Βαρύ πένθος για τον δήμαρχο Ρεθύμνης Γιώργο Μαρινάκη-Έφυγε από τη ζωή η μητέρα του",
     "url": "https://www.newshub.gr/el/kriti/vary-penthos-gia-ton-dimarcho-rethymnis-giorgo-marinaki-efyge-apo-ti-zoi-i-mitera-toy",
@@ -93,7 +105,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/14-12/kyriakos-mitsotakis-larko.jpg",
     "summary": "Την ώρα που οι εξελίξεις στην υπόθεση των υποκλοπών έχουν αναζωπυρώσει τα σενάρια πρόωρων εκλογών, ο Κυριάκος Μητσοτάκης αναφέρθηκε στις κάλπες του 2027, επα...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "synelifthi-23chronos-sti-rodo-gia-paraviasi-perioristikon-oron-kai-katochi-kannavis",
@@ -7216,18 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/rythmise-chreon.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/9-12/rythmise-chreon.jpg",
     "summary": "Υψηλό εξαμήνου σημείωσαν οι επιτυχείς ρυθμίσεις στην πλατφόρμα του εξωδικαστικού μηχανισμού τον Νοέμβριο, φθάνοντας τις 2.332.\r\n\r\nΕκ των ρυθμίσεων αυτών, ο...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "ektos-leitoyrgias-gia-epeigoysa-anavathmisi-oi-psifiakes-ypiresies-toy-dimosioy-apopse-apo-21-00-eos-00-00",
-    "title": "Εκτός λειτουργίας για επείγουσα αναβάθμιση οι ψηφιακές υπηρεσίες του Δημοσίου απόψε από 21:00 έως 00:00",
-    "url": "https://www.newshub.gr/el/ellada/ektos-leitoyrgias-gia-epeigoysa-anavathmisi-oi-psifiakes-ypiresies-toy-dimosioy-apopse-apo-21-00-eos-00-00",
-    "date": "2026-12-09T17:21:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/cyber23.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/9-12/cyber23.jpg",
-    "summary": "Εκτός λειτουργίας τίθενται απόψε, από τις εννέα το βράδυ ως τα μεσάνυχτα, μια σειρά υπηρεσιών της Γενικής Γραμματείας Πληροφοριακών Συστημάτων. Η διακοπή των...",
     "author": null,
     "featured": false
   },
