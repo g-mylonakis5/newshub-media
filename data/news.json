@@ -1,5 +1,21 @@
 [
   {
+    "id": "apo-ton-fovo-stin-elpida-to-stayrodromi-tis-politikis-allagis",
+    "title": "Από τον φόβο στην ελπίδα: Το σταυροδρόμι της πολιτικής αλλαγής",
+    "url": "https://www.newshub.gr/el/apopseis/apo-ton-fovo-stin-elpida-to-stayrodromi-tis-politikis-allagis",
+    "date": "2026-12-14T05:34:00.000Z",
+    "category": "Απόψεις",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/boule-genike.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/14-12/boule-genike.jpg",
+    "summary": "Πόλεμοι, ακρίβεια, φτώχεια, ανισότητες, τραγωδίες, σκάνδαλα και υποβάθμιση της καθημερινότητας συνθέτουν ένα περιβάλλον διαρκούς ανασφάλειας. Ο πολίτης αισθά...",
+    "author": {
+      "name": "Χάρης Τσιόκας",
+      "url": "https://www.newshub.gr/el/charis-tsiokas",
+      "photo": "https://static.newshub.gr/files/2020/arthrografoi/chares-tsiokas.jpg"
+    },
+    "featured": false
+  },
+  {
     "id": "telos-topikis-anaptyxis-ti-allazei-apo-tin-1i-ianoyarioy-2027",
     "title": "Τέλος Τοπικής Ανάπτυξης: Τι αλλάζει από την 1η Ιανουαρίου 2027",
     "url": "https://www.newshub.gr/el/oikonomia/telos-topikis-anaptyxis-ti-allazei-apo-tin-1i-ianoyarioy-2027",
@@ -7216,18 +7232,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/ts.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/9-12/ts.jpg",
     "summary": "Η παραίτηση του Αλέξανδρου Μεϊκόπουλου από τη βουλευτική έδρα επαναφέρει στο προσκήνιο τις πολιτικές διαδρομές των βουλευτών που αποχώρησαν από τον ΣΥΡΙΖΑ κα...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "rethymno-to-katharistirio-kai-to-spiti-33chronoy-ekryvan-kokaini",
-    "title": "Ρέθυμνο: Το καθαριστήριο και το σπίτι 33χρονου έκρυβαν κοκαΐνη",
-    "url": "https://www.newshub.gr/el/kriti/rethymno-to-katharistirio-kai-to-spiti-33chronoy-ekryvan-kokaini",
-    "date": "2026-12-09T07:40:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/astynomia-peripoliko-eksw.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/9-12/astynomia-peripoliko-eksw.jpg",
-    "summary": "Σημαντική ποσότητα κοκαϊνης κατασχέθηκε από την ΕΛΑΣ σε έρευνα που πραγματοποίησε σε καθαριστήριο και στο σπίτι 33χρονου στο Ρέθυμνο.\r\n\r\nΑξιοποιώντας σχ...",
     "author": null,
     "featured": false
   },
