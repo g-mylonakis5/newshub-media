@@ -1,5 +1,17 @@
 [
   {
+    "id": "se-eortastikoys-rythmoys-apo-simera-ta-emporika-katastimata-toy-irakleioy-1",
+    "title": "Σε εορταστικούς ρυθμούς από σήμερα τα εμπορικά καταστήματα του Ηρακλείου",
+    "url": "https://www.newshub.gr/el/kriti/se-eortastikoys-rythmoys-apo-simera-ta-emporika-katastimata-toy-irakleioy-1",
+    "date": "2026-12-14T06:20:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/13-12/christougenniatike-agora-erakleio.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/13-12/christougenniatike-agora-erakleio.jpg",
+    "summary": "Από σήμερα τίθεται σε ισχύ το εορταστικό ωράριο στα καταστήματα του Ηρακλείου το οποίο θα διαρκέσει ως τις 7 Ιανουαρίου.\r\n\r\nΤα καταστήματα θα λειτουργήσουν τ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "etoimos-gia-ekloges-o-mitsotakis-ta-senaria-gia-kalpes-ton-genari-o-grifos-ton-apodeiktikon-stoicheion-ntilian",
     "title": "Έτοιμος για εκλογές ο Μητσοτάκης: Τα σενάρια για κάλπες τον Γενάρη-o «γρίφος» των αποδεικτικών στοιχείων Ντίλιαν",
     "url": "https://www.newshub.gr/el/ellada/etoimos-gia-ekloges-o-mitsotakis-ta-senaria-gia-kalpes-ton-genari-o-grifos-ton-apodeiktikon-stoicheion-ntilian",
@@ -125,7 +137,7 @@
       "url": "https://www.newshub.gr/el/andreas-kritsotakis",
       "photo": "https://static.newshub.gr/files/2020/arthrografoi/kritsotakis.jpg"
     },
-    "featured": true
+    "featured": false
   },
   {
     "id": "danai-mparka-i-sygkinitiki-exomologisi-gia-ti-giagia-tis-ligo-prin-ginei-mitera-eisai-i-pio-oraia-moy-kyriaki",
@@ -7220,18 +7232,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/isr.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/9-12/isr.jpg",
     "summary": "Σε αγώνα δρόμου εξελίσσονται οι διαπραγματεύσεις για τον σχηματισμό κυβέρνησης στο Ισραήλ, καθώς ο Γκάντι ΄Αιζενκοτ εξακολουθεί να μην έχει καταλήξει σε συμφ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "ypo-tin-aigida-toy-tmimatos-nosileytikis-toy-elmepa-pragmatopoiithike-i-4i-pagkritia-epistimoniki-synantisi-nosileyton",
-    "title": "Υπό την αιγίδα του Τμήματος Νοσηλευτικής του ΕΛΜΕΠΑ πραγματοποιήθηκε η 4η Παγκρήτια Επιστημονική Συνάντηση Νοσηλευτών",
-    "url": "https://www.newshub.gr/el/kriti/ypo-tin-aigida-toy-tmimatos-nosileytikis-toy-elmepa-pragmatopoiithike-i-4i-pagkritia-epistimoniki-synantisi-nosileyton",
-    "date": "2026-12-09T08:35:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/1a.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/9-12/1a.jpg",
-    "summary": "Στις 4 και 5 Δεκεμβρίου 2026 πραγματοποιήθηκε στην αίθουσα «Καστελλάκη» του Επιμελητηρίου Ηρακλείου η 4η Παγκρήτια Επιστημονική Σ...",
     "author": null,
     "featured": false
   },
