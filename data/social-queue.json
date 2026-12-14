@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261214074553-news-el-a-s-game-over-gia-tin-kyvernisi-toy-k-mitsotaki-yparchei-meizon-zitima-dimokratias",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/el-a-s-game-over-gia-tin-kyvernisi-toy-k-mitsotaki-yparchei-meizon-zitima-dimokratias",
+      "title": "ΕΛ.Α.Σ: Game Over για την κυβέρνηση του Κ. Μητσοτάκη - Υπάρχει μείζον ζήτημα Δημοκρατίας",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/elas-3.jpg",
+      "text": "ΕΛ.Α.Σ: Game Over για την κυβέρνηση του Κ. Μητσοτάκη - Υπάρχει μείζον ζήτημα Δημοκρατίας",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-14T07:45:53.696Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/el-a-s-game-over-gia-tin-kyvernisi-toy-k-mitsotaki-yparchei-meizon-zitima-dimokratias"
+    },
+    {
       "id": "20261214074530-news-paylos-geroylanos-mia-kyvernisi-poy-den-ascholeitai-me-ton-politi-den-echei-logo-yparxis",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/ellada/paylos-geroylanos-mia-kyvernisi-poy-den-ascholeitai-me-ton-politi-den-echei-logo-yparxis",
