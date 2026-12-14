@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261214074454-news-tessera-ellinika-anti-drone-systimata-mpainoyn-se-grammi-paragogi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/tessera-ellinika-anti-drone-systimata-mpainoyn-se-grammi-paragogi",
+      "title": "Τέσσερα ελληνικά αντι-drone συστήματα μπαίνουν σε γραμμή παραγωγή",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/10ba08669de94e67ad2f43bc511dcef5.jpg",
+      "text": "Τέσσερα ελληνικά αντι-drone συστήματα μπαίνουν σε γραμμή παραγωγή",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-14T07:44:54.330Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/tessera-ellinika-anti-drone-systimata-mpainoyn-se-grammi-paragogi"
+    },
+    {
       "id": "20261214074430-news-m-schoinas-mporoyme-simera-na-koitame-toys-agrotes-sta-matia-toys-dosame-ton-logo-mas-kai-ton-kratisame",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/agronews/m-schoinas-mporoyme-simera-na-koitame-toys-agrotes-sta-matia-toys-dosame-ton-logo-mas-kai-ton-kratisame",
