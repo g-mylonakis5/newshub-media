@@ -1,5 +1,17 @@
 [
   {
+    "id": "kleisto-to-apogeyma-tis-tetartis-to-k-e-p-agioy-nikolaoy",
+    "title": "Κλειστό το απόγευμα της Τετάρτης το Κ.Ε.Π Αγίου Νικολάου",
+    "url": "https://www.newshub.gr/el/kriti/kleisto-to-apogeyma-tis-tetartis-to-k-e-p-agioy-nikolaoy",
+    "date": "2026-12-14T12:21:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/f791d02c-6344-4f2a-ad61-6c3d28049d12.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/14-12/f791d02c-6344-4f2a-ad61-6c3d28049d12.jpg",
+    "summary": "Ο Δήμος Αγίου Νικολάου ενημερώνει τους πολίτες ότι το Κέντρο Εξυπηρέτησης Πολιτών (Κ.Ε.Π.) που στεγάζεται στο κτίριο του παλαιού δημαρχείου (οδός Ρούσσου Καπ...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "kyriakos-mitsotakis-en-meso-eklogikon-senarion-petychame-polla-mporoyme-perissotera-to-2027",
     "title": "Κυριάκος Μητσοτάκης εν μέσω εκλογικών σεναρίων: «Πετύχαμε πολλά, μπορούμε περισσότερα το 2027»",
     "url": "https://www.newshub.gr/el/politiki/kyriakos-mitsotakis-en-meso-eklogikon-senarion-petychame-polla-mporoyme-perissotera-to-2027",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/14-12/kyriakos-mitsotakis-larko.jpg",
     "summary": "Την ώρα που οι εξελίξεις στην υπόθεση των υποκλοπών έχουν αναζωπυρώσει τα σενάρια πρόωρων εκλογών, ο Κυριάκος Μητσοτάκης αναφέρθηκε στις κάλπες του 2027, επα...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "synelifthi-23chronos-sti-rodo-gia-paraviasi-perioristikon-oron-kai-katochi-kannavis",
@@ -153,7 +165,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/14-12/metanastes2.jpg",
     "summary": "Μια ακόμη ομάδα μεταναστών, περίπου 40 ατόμων, αποχώρησε το πρωί της Δευτέρας 14 Δεκεμβρίου από τον χώρο του παλιού εργοστασίου «Μίνως» στον Περι...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "synechizontai-oi-sygkentroseis-diamartyrias-ston-livano-ypostiriktes-tis-chezmpolach-apekleisan-dromoys",
@@ -7216,18 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/ddrphphphph.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/9-12/ddrphphphph.jpg",
     "summary": "Με αφορμή την Παγκόσμια Ημέρα Ατόμων με Αναπηρία (3 Δεκεμβρίου), το Τμήμα Κοινωνικής Προστασίας και Παιδείας και το Κέντρο Κοινότητας Δήμου Αγίου Νικολάου σε...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "elgo-dimitra-nea-selida-gia-ton-organismo-topothetithikan-dyo-neoi-antiproedroi",
-    "title": "ΕΛΓΟ ΔΗΜΗΤΡΑ: Νέα σελίδα για τον Οργανισμό – Τοποθετήθηκαν δύο νέοι αντιπρόεδροι",
-    "url": "https://www.newshub.gr/el/agronews/elgo-dimitra-nea-selida-gia-ton-organismo-topothetithikan-dyo-neoi-antiproedroi",
-    "date": "2026-12-09T16:19:00.000Z",
-    "category": "Agronews",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/2-5-768x511.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/9-12/2-5-768x511.jpg",
-    "summary": "Νέα σελίδα ανοίγει για στον ΕΛΓΟ ΔΗΜΗΤΡΑ με διαφανείς αποτελεσματικούς και αδιάβλητους ελέγχους. Αυτό τόνισε ο υπουργός Αγροτικής Ανάπτυξης Μαργαρίτης Σχοινά...",
     "author": null,
     "featured": false
   },
