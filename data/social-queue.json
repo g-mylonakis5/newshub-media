@@ -1,37 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261214074553-news-el-a-s-game-over-gia-tin-kyvernisi-toy-k-mitsotaki-yparchei-meizon-zitima-dimokratias",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/el-a-s-game-over-gia-tin-kyvernisi-toy-k-mitsotaki-yparchei-meizon-zitima-dimokratias",
-      "title": "ΕΛ.Α.Σ: Game Over για την κυβέρνηση του Κ. Μητσοτάκη - Υπάρχει μείζον ζήτημα Δημοκρατίας",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/elas-3.jpg",
-      "text": "ΕΛ.Α.Σ: Game Over για την κυβέρνηση του Κ. Μητσοτάκη - Υπάρχει μείζον ζήτημα Δημοκρατίας",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-14T07:45:53.696Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/el-a-s-game-over-gia-tin-kyvernisi-toy-k-mitsotaki-yparchei-meizon-zitima-dimokratias"
-    },
-    {
-      "id": "20261214074530-news-paylos-geroylanos-mia-kyvernisi-poy-den-ascholeitai-me-ton-politi-den-echei-logo-yparxis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/paylos-geroylanos-mia-kyvernisi-poy-den-ascholeitai-me-ton-politi-den-echei-logo-yparxis",
-      "title": "Παύλος Γερουλάνος: Μία κυβέρνηση που δεν ασχολείται με τον πολίτη δεν έχει λόγο ύπαρξης",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/geroylanos.jpg",
-      "text": "Παύλος Γερουλάνος: Μία κυβέρνηση που δεν ασχολείται με τον πολίτη δεν έχει λόγο ύπαρξης",
-      "targets": [
-        "facebook"
-      ],
-      "status": "pending",
-      "at": "2026-12-14T07:45:30.196Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/paylos-geroylanos-mia-kyvernisi-poy-den-ascholeitai-me-ton-politi-den-echei-logo-yparxis"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -46,6 +15,51 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261214074553-news-el-a-s-game-over-gia-tin-kyvernisi-toy-k-mitsotaki-yparchei-meizon-zitima-dimokratias",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/el-a-s-game-over-gia-tin-kyvernisi-toy-k-mitsotaki-yparchei-meizon-zitima-dimokratias",
+      "title": "ΕΛ.Α.Σ: Game Over για την κυβέρνηση του Κ. Μητσοτάκη - Υπάρχει μείζον ζήτημα Δημοκρατίας",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/elas-3.jpg",
+      "text": "ΕΛ.Α.Σ: Game Over για την κυβέρνηση του Κ. Μητσοτάκη - Υπάρχει μείζον ζήτημα Δημοκρατίας",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-14T07:45:53.696Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/el-a-s-game-over-gia-tin-kyvernisi-toy-k-mitsotaki-yparchei-meizon-zitima-dimokratias",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293132952156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293132952156174",
+          "at": "2026-12-14T07:46:13.588Z"
+        }
+      }
+    },
+    {
+      "id": "20261214074530-news-paylos-geroylanos-mia-kyvernisi-poy-den-ascholeitai-me-ton-politi-den-echei-logo-yparxis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/paylos-geroylanos-mia-kyvernisi-poy-den-ascholeitai-me-ton-politi-den-echei-logo-yparxis",
+      "title": "Παύλος Γερουλάνος: Μία κυβέρνηση που δεν ασχολείται με τον πολίτη δεν έχει λόγο ύπαρξης",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/geroylanos.jpg",
+      "text": "Παύλος Γερουλάνος: Μία κυβέρνηση που δεν ασχολείται με τον πολίτη δεν έχει λόγο ύπαρξης",
+      "targets": [
+        "facebook"
+      ],
+      "status": "done",
+      "at": "2026-12-14T07:45:30.196Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/paylos-geroylanos-mia-kyvernisi-poy-den-ascholeitai-me-ton-politi-den-echei-logo-yparxis",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293132964156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293132964156174",
+          "at": "2026-12-14T07:46:16.458Z"
+        }
+      }
     },
     {
       "id": "20261214074454-news-tessera-ellinika-anti-drone-systimata-mpainoyn-se-grammi-paragogi",
@@ -4568,52 +4582,6 @@
           "id": "202690759587075_122292050918156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292050918156174",
           "at": "2026-12-05T19:18:33.031Z"
-        }
-      }
-    },
-    {
-      "id": "20261205142749-news-foros-eisodimatos-enfia-teli-kykloforias-kai-ilektronikes-apodeixeis-eos-tin-protochronia",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/foros-eisodimatos-enfia-teli-kykloforias-kai-ilektronikes-apodeixeis-eos-tin-protochronia",
-      "title": "Φόρος εισοδήματος, ΕΝΦΙΑ, τέλη κυκλοφορίας και ηλεκτρονικές αποδείξεις έως την Πρωτοχρονιά",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/ypologismoi.jpg",
-      "text": "Φόρος εισοδήματος, ΕΝΦΙΑ, τέλη κυκλοφορίας και ηλεκτρονικές αποδείξεις έως την Πρωτοχρονιά",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-05T14:27:49.805Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/oikonomia/foros-eisodimatos-enfia-teli-kykloforias-kai-ilektronikes-apodeixeis-eos-tin-protochronia",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292026636156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292026636156174",
-          "at": "2026-12-05T14:28:13.451Z"
-        }
-      }
-    },
-    {
-      "id": "20261205100534-news-o-chose-kareras-einai-enas-apo-toys-koryfaioys-tenoroys-toy-20oy-aiona",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/prosopografies/o-chose-kareras-einai-enas-apo-toys-koryfaioys-tenoroys-toy-20oy-aiona",
-      "title": "Ο Χοσέ Καρέρας είναι ένας από τους κορυφαίους τενόρους του 20ου αιώνα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/jose_carreras.jpg",
-      "text": "Ο Χοσέ Καρέρας είναι ένας από τους κορυφαίους τενόρους του 20ου αιώνα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-05T10:05:34.478Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/prosopografies/o-chose-kareras-einai-enas-apo-toys-koryfaioys-tenoroys-toy-20oy-aiona",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292002882156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292002882156174",
-          "at": "2026-12-05T10:05:50.296Z"
         }
       }
     }
