@@ -9,6 +9,18 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/14-12/astynomiaollandai2-mkt.jpg",
     "summary": "Ένα άτομο σκοτώθηκε σήμερα σε επίθεση με μαχαίρι που σημειώθηκε μέσα σε σχολή επαγγελματικής κατάρτισης στο Ντόρντρεχτ, στη δυτική Ολλανδία, ανακοίνωσε η ολλ...",
     "author": null,
+    "featured": false
+  },
+  {
+    "id": "agrotes-se-kathestos-omirias-pliromes-ston-aera-apokleismoi-kai-oratos-kindynos-apoleias-koinotikon-poron",
+    "title": "Αγρότες σε καθεστώς ομηρίας: Πληρωμές στον αέρα, αποκλεισμοί και ορατός κίνδυνος απώλειας κοινοτικών πόρων",
+    "url": "https://www.newshub.gr/el/kriti/agrotes-se-kathestos-omirias-pliromes-ston-aera-apokleismoi-kai-oratos-kindynos-apoleias-koinotikon-poron",
+    "date": "2026-12-14T15:33:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/myagrotes-neoi-agrotes-1.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/14-12/myagrotes-neoi-agrotes-1.jpg",
+    "summary": "Περίπου 1.000 εγκεκριμένοι Νέοι Αγρότες κινδυνεύουν να μείνουν απλήρωτοι, με τους κτηνοτρόφους να βρίσκονται στο επίκεντρο του προβλήματος. Στην Κρήτη εκτιμά...",
+    "author": null,
     "featured": true
   },
   {
@@ -7216,18 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/kamatero.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/9-12/kamatero.jpg",
     "summary": "Ένα πλήρως εξοπλισμένο εργαστήριο καλλιέργειας κάνναβης εντοπίστηκε μετά από επιχείρηση της ΕΛ.ΑΣ. μέσα σε σπίτι στο Καματερό. \r\n\r\nΠιο συγκεκριμένα, κατ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "o-antrioy-teit-katigoreitai-gia-sexoyalika-adikimata-se-varos-15chronis",
-    "title": "Ο Άντριου Τέιτ κατηγορείται για σεξουαλικά αδικήματα σε βάρος 15χρονης",
-    "url": "https://www.newshub.gr/el/kosmos/o-antrioy-teit-katigoreitai-gia-sexoyalika-adikimata-se-varos-15chronis",
-    "date": "2026-12-09T19:46:00.000Z",
-    "category": "Κόσμος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/2affc0c5-ap26334573348662.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/9-12/2affc0c5-ap26334573348662.jpg",
-    "summary": "Ο influencer Άντριου Τέιτ κατηγορείται για τέσσερα αδικήματα σεξουαλικής δραστηριότητας με μια 15χρονη το 2012, όπως ανακοίνωσε η Εισαγγελική Υπηρεσία της Βρ...",
     "author": null,
     "featured": false
   },
