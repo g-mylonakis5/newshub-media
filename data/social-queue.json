@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261214074650-news-oi-kritikoi-xenodochoi-den-katevazoyn-rola-ton-cheimona-alla-schediazoyn-idi-to-2028",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/oi-kritikoi-xenodochoi-den-katevazoyn-rola-ton-cheimona-alla-schediazoyn-idi-to-2028",
+      "title": "Οι Κρητικοί ξενοδόχοι δεν «κατεβάζουν ρολά» τον χειμώνα αλλά σχεδιάζουν ήδη το 2028",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/reth.jpg",
+      "text": "Οι Κρητικοί ξενοδόχοι δεν «κατεβάζουν ρολά» τον χειμώνα αλλά σχεδιάζουν ήδη το 2028",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-14T07:46:50.296Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/oi-kritikoi-xenodochoi-den-katevazoyn-rola-ton-cheimona-alla-schediazoyn-idi-to-2028"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
