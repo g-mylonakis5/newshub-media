@@ -1,5 +1,17 @@
 [
   {
+    "id": "irakleio-efodos-tis-el-as-stis-fylakes-tis-n-alikarnassoy-kai-syllipsi-2-toyrkon-kratoymenon",
+    "title": "Ηράκλειο: “Έφοδος” της ΕΛ.ΑΣ. στις φυλακές της Ν. Αλικαρνασσού και σύλληψη 2 Τούρκων κρατουμένων",
+    "url": "https://www.newshub.gr/el/kriti/irakleio-efodos-tis-el-as-stis-fylakes-tis-n-alikarnassoy-kai-syllipsi-2-toyrkon-kratoymenon",
+    "date": "2026-12-14T19:39:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/dikasterio-erakleiou.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/14-12/dikasterio-erakleiou.jpg",
+    "summary": "Ενώπιον της ανακρίτριας Ηρακλείου οδηγήθηκαν δύο κρατούμενοι του σωφρονιστικού καταστήματος της Νέας Αλικαρνασσού, οι οποίοι συνελήφθησαν μετά από αιφνί...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "super-league-isopalo-2-2-to-paichnidi-kifisia-ofi",
     "title": "Super League: Ισόπαλο 2-2 το παιχνίδι Κηφισιά - ΟΦΗ",
     "url": "https://www.newshub.gr/el/athlitika/super-league-isopalo-2-2-to-paichnidi-kifisia-ofi",
@@ -177,7 +189,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/14-12/gtphdogt.jpg",
     "summary": "Το κατώφλι του ανακριτή πέρασαν σήμερα έξι άτομα για την υπόθεση της εγκληματικής οργάνωσης, που φέρεται να δραστηριοποιούνταν στην παράνομη διακίνηση και εμ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "thermoteros-toy-kanonikoy-anamenetai-o-ianoyarios-ti-deichnoyn-oi-makroprothesmes-prognoseis",
@@ -7216,18 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/christougenna-agora.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/10-12/christougenna-agora.jpg",
     "summary": "Αντίστροφη μέτρηση για το  εορταστικό ωράριο λειτουργίας των εμπορικών καταστημάτων του Ηρακλείου για την περίοδο των Χριστουγέννων και της Πρωτοχρονιάς...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "tragodia-sti-zakyntho-skotose-tin-proin-syzygo-toy-kai-aytoktonise-i-18i-gynaikoktonia-gia-fetos",
-    "title": "Τραγωδία στη Ζάκυνθο: Σκότωσε την πρώην σύζυγό του και αυτοκτόνησε – Η 18η γυναικοκτονία για φέτος",
-    "url": "https://www.newshub.gr/el/ellada/tragodia-sti-zakyntho-skotose-tin-proin-syzygo-toy-kai-aytoktonise-i-18i-gynaikoktonia-gia-fetos",
-    "date": "2026-12-10T07:26:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/peripoliko-seirena-astynomoia.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/10-12/peripoliko-seirena-astynomoia.jpg",
-    "summary": "Νεκρή από σφαίρα του πρώην συζύγου της φέρεται να έπεσε μία 53χρονη γυναίκα στη Ζάκυνθο, το πρωί της Πέμπτης (10.12.2026) με τον φερόμενο ως δράστη να βάζει ...",
     "author": null,
     "featured": false
   },
