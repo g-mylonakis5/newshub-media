@@ -1,54 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261214074454-news-tessera-ellinika-anti-drone-systimata-mpainoyn-se-grammi-paragogi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/tessera-ellinika-anti-drone-systimata-mpainoyn-se-grammi-paragogi",
-      "title": "Τέσσερα ελληνικά αντι-drone συστήματα μπαίνουν σε γραμμή παραγωγή",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/10ba08669de94e67ad2f43bc511dcef5.jpg",
-      "text": "Τέσσερα ελληνικά αντι-drone συστήματα μπαίνουν σε γραμμή παραγωγή",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-14T07:44:54.330Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/tessera-ellinika-anti-drone-systimata-mpainoyn-se-grammi-paragogi"
-    },
-    {
-      "id": "20261214074430-news-m-schoinas-mporoyme-simera-na-koitame-toys-agrotes-sta-matia-toys-dosame-ton-logo-mas-kai-ton-kratisame",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/agronews/m-schoinas-mporoyme-simera-na-koitame-toys-agrotes-sta-matia-toys-dosame-ton-logo-mas-kai-ton-kratisame",
-      "title": "M. Σχοινάς: Μπορούμε σήμερα να κοιτάμε τους αγρότες στα μάτια-Τους δώσαμε τον λόγο μας και τον κρατήσαμε",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/830ccf432669442ca7bac8acf6fc8c15.jpg",
-      "text": "M. Σχοινάς: Μπορούμε σήμερα να κοιτάμε τους αγρότες στα μάτια-Τους δώσαμε τον λόγο μας και τον κρατήσαμε",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-14T07:44:30.413Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/agronews/m-schoinas-mporoyme-simera-na-koitame-toys-agrotes-sta-matia-toys-dosame-ton-logo-mas-kai-ton-kratisame"
-    },
-    {
-      "id": "20261214074413-news-oi-okto-krisimes-anatropes-se-israil-kai-m-anatoli-poy-vlepei-to-atlantic-council-meta-tin-ptosi-netaniachoy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/oi-okto-krisimes-anatropes-se-israil-kai-m-anatoli-poy-vlepei-to-atlantic-council-meta-tin-ptosi-netaniachoy",
-      "title": "Οι οκτώ κρίσιμες ανατροπές σε Ισραήλ και Μ. Ανατολή που βλέπει το Atlantic Council μετά την πτώση Νετανιάχου",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/eisenkot_maketa.jpg",
-      "text": "Οι οκτώ κρίσιμες ανατροπές σε Ισραήλ και Μ. Ανατολή που βλέπει το Atlantic Council μετά την πτώση Νετανιάχου",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-14T07:44:13.486Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/oi-okto-krisimes-anatropes-se-israil-kai-m-anatoli-poy-vlepei-to-atlantic-council-meta-tin-ptosi-netaniachoy"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -63,6 +15,75 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261214074454-news-tessera-ellinika-anti-drone-systimata-mpainoyn-se-grammi-paragogi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/tessera-ellinika-anti-drone-systimata-mpainoyn-se-grammi-paragogi",
+      "title": "Τέσσερα ελληνικά αντι-drone συστήματα μπαίνουν σε γραμμή παραγωγή",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/10ba08669de94e67ad2f43bc511dcef5.jpg",
+      "text": "Τέσσερα ελληνικά αντι-drone συστήματα μπαίνουν σε γραμμή παραγωγή",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-14T07:44:54.330Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/tessera-ellinika-anti-drone-systimata-mpainoyn-se-grammi-paragogi",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293132766156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293132766156174",
+          "at": "2026-12-14T07:45:15.244Z"
+        }
+      }
+    },
+    {
+      "id": "20261214074430-news-m-schoinas-mporoyme-simera-na-koitame-toys-agrotes-sta-matia-toys-dosame-ton-logo-mas-kai-ton-kratisame",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/agronews/m-schoinas-mporoyme-simera-na-koitame-toys-agrotes-sta-matia-toys-dosame-ton-logo-mas-kai-ton-kratisame",
+      "title": "M. Σχοινάς: Μπορούμε σήμερα να κοιτάμε τους αγρότες στα μάτια-Τους δώσαμε τον λόγο μας και τον κρατήσαμε",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/830ccf432669442ca7bac8acf6fc8c15.jpg",
+      "text": "M. Σχοινάς: Μπορούμε σήμερα να κοιτάμε τους αγρότες στα μάτια-Τους δώσαμε τον λόγο μας και τον κρατήσαμε",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-14T07:44:30.413Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/agronews/m-schoinas-mporoyme-simera-na-koitame-toys-agrotes-sta-matia-toys-dosame-ton-logo-mas-kai-ton-kratisame",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293132784156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293132784156174",
+          "at": "2026-12-14T07:45:18.692Z"
+        }
+      }
+    },
+    {
+      "id": "20261214074413-news-oi-okto-krisimes-anatropes-se-israil-kai-m-anatoli-poy-vlepei-to-atlantic-council-meta-tin-ptosi-netaniachoy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/oi-okto-krisimes-anatropes-se-israil-kai-m-anatoli-poy-vlepei-to-atlantic-council-meta-tin-ptosi-netaniachoy",
+      "title": "Οι οκτώ κρίσιμες ανατροπές σε Ισραήλ και Μ. Ανατολή που βλέπει το Atlantic Council μετά την πτώση Νετανιάχου",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/eisenkot_maketa.jpg",
+      "text": "Οι οκτώ κρίσιμες ανατροπές σε Ισραήλ και Μ. Ανατολή που βλέπει το Atlantic Council μετά την πτώση Νετανιάχου",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-14T07:44:13.486Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/oi-okto-krisimes-anatropes-se-israil-kai-m-anatoli-poy-vlepei-to-atlantic-council-meta-tin-ptosi-netaniachoy",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293132820156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293132820156174",
+          "at": "2026-12-14T07:45:21.658Z"
+        }
+      }
     },
     {
       "id": "20261214051645-news-skertsos-gia-ton-proypologismo-pleonasma-stin-ellada-elleimmata-se-23-chores-tis-ee",
@@ -4562,75 +4583,6 @@
           "id": "202690759587075_122292002882156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292002882156174",
           "at": "2026-12-05T10:05:50.296Z"
-        }
-      }
-    },
-    {
-      "id": "20261205100359-news-eos-tis-11-12-oi-aitiseis-gia-enischysi-ton-ktinotrofon-logo-eylogias-kai-afthodoys-pyretoy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/agronews/eos-tis-11-12-oi-aitiseis-gia-enischysi-ton-ktinotrofon-logo-eylogias-kai-afthodoys-pyretoy",
-      "title": "Έως τις 11/12 οι αιτήσεις για ενίσχυση των κτηνοτρόφων λόγω ευλογιάς και αφθώδους πυρετού",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/intimenews_provata-768x480.jpg",
-      "text": "Έως τις 11/12 οι αιτήσεις για ενίσχυση των κτηνοτρόφων λόγω ευλογιάς και αφθώδους πυρετού",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-05T10:03:59.761Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/agronews/eos-tis-11-12-oi-aitiseis-gia-enischysi-ton-ktinotrofon-logo-eylogias-kai-afthodoys-pyretoy",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292002720156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292002720156174",
-          "at": "2026-12-05T10:04:17.290Z"
-        }
-      }
-    },
-    {
-      "id": "20261205100050-news-oi-ependytikes-epiloges-tis-bofa-gia-to-2027-poioys-kladoys-agorazei",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/oi-ependytikes-epiloges-tis-bofa-gia-to-2027-poioys-kladoys-agorazei",
-      "title": "Οι επενδυτικές επιλογές της Bofa για το 2027 – Ποιους κλάδους αγοράζει",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/enknk.jpg",
-      "text": "Οι επενδυτικές επιλογές της Bofa για το 2027 – Ποιους κλάδους αγοράζει",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-05T10:00:50.381Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/oi-ependytikes-epiloges-tis-bofa-gia-to-2027-poioys-kladoys-agorazei",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292002282156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292002282156174",
-          "at": "2026-12-05T10:01:16.957Z"
-        }
-      }
-    },
-    {
-      "id": "20261205094943-news-irakleio-apochoroyn-aron-aron-oi-mathites-logo-toy-kryoy-choris-thermansi-to-52o-dimotiko-scholeio",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/irakleio-apochoroyn-aron-aron-oi-mathites-logo-toy-kryoy-choris-thermansi-to-52o-dimotiko-scholeio",
-      "title": "Ηράκλειο: Αποχωρούν άρον - άρον οι μαθητές λόγω του κρύου - Χωρίς θέρμανση το 52ο Δημοτικό σχολείο",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/brbrb.jpg",
-      "text": "Ηράκλειο: Αποχωρούν άρον - άρον οι μαθητές λόγω του κρύου - Χωρίς θέρμανση το 52ο Δημοτικό σχολείο",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-05T09:49:43.813Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/irakleio-apochoroyn-aron-aron-oi-mathites-logo-toy-kryoy-choris-thermansi-to-52o-dimotiko-scholeio",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292000956156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292000956156174",
-          "at": "2026-12-05T09:50:01.429Z"
         }
       }
     }
