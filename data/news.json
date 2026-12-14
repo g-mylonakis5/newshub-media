@@ -12,6 +12,18 @@
     "featured": false
   },
   {
+    "id": "chania-eleytheroi-me-oroys-dyo-akoma-atoma-gia-to-kykloma-emporias-oplon-synechizontai-oi-apologies",
+    "title": "Χανιά: Ελεύθεροι με… όρους δύο ακόμα άτομα για το κύκλωμα εμπορίας όπλων – Συνεχίζονται οι απολογίες",
+    "url": "https://www.newshub.gr/el/kriti/chania-eleytheroi-me-oroys-dyo-akoma-atoma-gia-to-kykloma-emporias-oplon-synechizontai-oi-apologies",
+    "date": "2026-12-14T16:54:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/opla-xania-1.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/14-12/opla-xania-1.jpg",
+    "summary": "Ελεύθεροι με&hellip; όρους αφέθηκαν δύο άτομα από την δεύτερη ομάδα των έξι συλληφθέντων για την υπόθεση της εγκληματικής οργάνωσης, που φέρεται να δραστηριο...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "dendias-se-dimosiografoys-sti-voyli-oi-ekloges-einai-thema-toy-prothypoyrgoy-irtha-gia-chronia-polla-ochi-gia-mnimosyno",
     "title": "Δένδιας σε δημοσιογράφους στη Βουλή: Οι εκλογές είναι θέμα του πρωθυπουργού - Ήρθα για χρόνια πολλά, όχι για μνημόσυνο",
     "url": "https://www.newshub.gr/el/ellada/dendias-se-dimosiografoys-sti-voyli-oi-ekloges-einai-thema-toy-prothypoyrgoy-irtha-gia-chronia-polla-ochi-gia-mnimosyno",
@@ -117,7 +129,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/14-12/myagrotes-neoi-agrotes-1.jpg",
     "summary": "Περίπου 1.000 εγκεκριμένοι Νέοι Αγρότες κινδυνεύουν να μείνουν απλήρωτοι, με τους κτηνοτρόφους να βρίσκονται στο επίκεντρο του προβλήματος. Στην Κρήτη εκτιμά...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "o-tramp-vazei-sta-dexia-toy-ton-si-kai-sta-aristera-toy-ton-erntogan-i-simeiologia-ton-theseon-stin-g20",
@@ -7216,18 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/taxi-okk.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/9-12/taxi-okk.jpg",
     "summary": "Χωρίς ταξί θα μείνει η Αττική την Τρίτη 15 Δεκεμβρίου, μετά την απόφαση του Συνδικάτου Αυτοκινητιστών Ταξί Αττικής (ΣΑΤΑ) να προχωρήσει σε 24ωρη προειδοποιητ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "konstantinoypoli-katerreyse-meros-pentaorofoy-ktirioy-diasothikan-35-anthropoi-vinteo",
-    "title": "Κωνσταντινούπολη: Κατέρρευσε μέρος πενταώροφου κτηρίου-Διασώθηκαν 35 άνθρωποι (Βίντεο)",
-    "url": "https://www.newshub.gr/el/kosmos/konstantinoypoli-katerreyse-meros-pentaorofoy-ktirioy-diasothikan-35-anthropoi-vinteo",
-    "date": "2026-12-09T21:10:00.000Z",
-    "category": "Κόσμος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/kwnstantinoupoli_ktirio_mk.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/9-12/kwnstantinoupoli_ktirio_mk.jpg",
-    "summary": "Συναγερμός σήμανε γύρω στις 16:00 (τοπική ώρα) το μεσημέρι της Τετάρτης (9/12) στο Μπαϊραμπάσα της Κωνσταντινούπολης, καθώς ένα τμήμα ενός πενταώροφου κτηρίο...",
     "author": null,
     "featured": false
   },
