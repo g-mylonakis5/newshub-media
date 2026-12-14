@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261214123631-news-treis-dikografies-echei-schimatisei-i-dioxi-ilektronikoy-egklimatos-gia-tis-kyvernoepitheseis-se-farmakeia",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/treis-dikografies-echei-schimatisei-i-dioxi-ilektronikoy-egklimatos-gia-tis-kyvernoepitheseis-se-farmakeia",
-      "title": "Τρεις δικογραφίες έχει σχηματίσει η Δίωξη Ηλεκτρονικού Εγκλήματος για τις κυβερνοεπιθέσεις σε φαρμακεία",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/xaker1.jpg",
-      "text": "Τρεις δικογραφίες έχει σχηματίσει η Δίωξη Ηλεκτρονικού Εγκλήματος για τις κυβερνοεπιθέσεις σε φαρμακεία",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-14T12:36:31.590Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/treis-dikografies-echei-schimatisei-i-dioxi-ilektronikoy-egklimatos-gia-tis-kyvernoepitheseis-se-farmakeia"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261214123631-news-treis-dikografies-echei-schimatisei-i-dioxi-ilektronikoy-egklimatos-gia-tis-kyvernoepitheseis-se-farmakeia",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/treis-dikografies-echei-schimatisei-i-dioxi-ilektronikoy-egklimatos-gia-tis-kyvernoepitheseis-se-farmakeia",
+      "title": "Τρεις δικογραφίες έχει σχηματίσει η Δίωξη Ηλεκτρονικού Εγκλήματος για τις κυβερνοεπιθέσεις σε φαρμακεία",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/xaker1.jpg",
+      "text": "Τρεις δικογραφίες έχει σχηματίσει η Δίωξη Ηλεκτρονικού Εγκλήματος για τις κυβερνοεπιθέσεις σε φαρμακεία",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-14T12:36:31.590Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/treis-dikografies-echei-schimatisei-i-dioxi-ilektronikoy-egklimatos-gia-tis-kyvernoepitheseis-se-farmakeia",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293162796156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293162796156174",
+          "at": "2026-12-14T12:36:51.260Z"
+        }
+      }
     },
     {
       "id": "20261214123354-news-si-tzinpingk-eftase-sto-maiami-gia-ti-synodo-koryfis-tis-g20",
@@ -4575,29 +4582,6 @@
           "id": "202690759587075_122292107528156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292107528156174",
           "at": "2026-12-06T06:48:17.987Z"
-        }
-      }
-    },
-    {
-      "id": "20261206064715-news-spitakia-anakyklosis-ereyna-se-parartima-toy-ypes-gia-to-programma-ant-tritsis-epeita-apo-aitima-tis-eyropaikis-eisaggelias",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/spitakia-anakyklosis-ereyna-se-parartima-toy-ypes-gia-to-programma-ant-tritsis-epeita-apo-aitima-tis-eyropaikis-eisaggelias",
-      "title": "Σπιτάκια ανακύκλωσης: Έρευνα σε παράρτημα του ΥΠΕΣ για το πρόγραμμα Αντ. Τρίτσης, έπειτα από αίτημα της Ευρωπαϊκής εισαγγελίας",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/spitakia-anakykl.jpg",
-      "text": "Σπιτάκια ανακύκλωσης: Έρευνα σε παράρτημα του ΥΠΕΣ για το πρόγραμμα Αντ. Τρίτσης, έπειτα από αίτημα της Ευρωπαϊκής εισαγγελίας",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-06T06:47:15.497Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/spitakia-anakyklosis-ereyna-se-parartima-toy-ypes-gia-to-programma-ant-tritsis-epeita-apo-aitima-tis-eyropaikis-eisaggelias",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292107450156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292107450156174",
-          "at": "2026-12-06T06:47:31.521Z"
         }
       }
     }
