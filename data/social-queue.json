@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261214074849-news-kostas-vardavas-to-diko-toy-minyma-gia-to-mpasket-meta-tin-episkepsi-toy-p-fasoyla-sto-irakleio-foto",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/kostas-vardavas-to-diko-toy-minyma-gia-to-mpasket-meta-tin-episkepsi-toy-p-fasoyla-sto-irakleio-foto",
-      "title": "Κώστας Βαρδαβάς: Το δικό του μήνυμα για το μπασκετ, μετα την επίσκεψη του Π. Φασούλα στο Ηράκλειο (Φωτο)",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/13-12/937649034_1712358934017778_2430642010189751845_n.jpg",
-      "text": "Κώστας Βαρδαβάς: Το δικό του μήνυμα για το μπασκετ, μετα την επίσκεψη του Π. Φασούλα στο Ηράκλειο (Φωτο)",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-14T07:48:49.229Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/kostas-vardavas-to-diko-toy-minyma-gia-to-mpasket-meta-tin-episkepsi-toy-p-fasoyla-sto-irakleio-foto"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261214074849-news-kostas-vardavas-to-diko-toy-minyma-gia-to-mpasket-meta-tin-episkepsi-toy-p-fasoyla-sto-irakleio-foto",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/kostas-vardavas-to-diko-toy-minyma-gia-to-mpasket-meta-tin-episkepsi-toy-p-fasoyla-sto-irakleio-foto",
+      "title": "Κώστας Βαρδαβάς: Το δικό του μήνυμα για το μπασκετ, μετα την επίσκεψη του Π. Φασούλα στο Ηράκλειο (Φωτο)",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/13-12/937649034_1712358934017778_2430642010189751845_n.jpg",
+      "text": "Κώστας Βαρδαβάς: Το δικό του μήνυμα για το μπασκετ, μετα την επίσκεψη του Π. Φασούλα στο Ηράκλειο (Φωτο)",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-14T07:48:49.229Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/kostas-vardavas-to-diko-toy-minyma-gia-to-mpasket-meta-tin-episkepsi-toy-p-fasoyla-sto-irakleio-foto",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293133360156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293133360156174",
+          "at": "2026-12-14T07:49:05.962Z"
+        }
+      }
     },
     {
       "id": "20261214074730-news-o-giorgos-katsaoynis-analamvanei-tin-epopteia-toy-grafeioy-toy-prothypoyrgoy",
@@ -4575,29 +4582,6 @@
           "id": "202690759587075_122292063824156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292063824156174",
           "at": "2026-12-05T21:58:58.574Z"
-        }
-      }
-    },
-    {
-      "id": "20261205191938-news-fragma-aposelemi-ypo-synechi-epitirisi-enopsei-epikeimenis-ypercheilisis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/fragma-aposelemi-ypo-synechi-epitirisi-enopsei-epikeimenis-ypercheilisis",
-      "title": "Φράγμα Αποσελέμη: Υπό συνεχή επιτήρηση ενόψει επικείμενης υπερχείλισης",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/phragma-aposeleme.jpg",
-      "text": "Φράγμα Αποσελέμη: Υπό συνεχή επιτήρηση ενόψει επικείμενης υπερχείλισης",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-05T19:19:38.185Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/fragma-aposelemi-ypo-synechi-epitirisi-enopsei-epikeimenis-ypercheilisis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292051104156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292051104156174",
-          "at": "2026-12-05T19:19:53.902Z"
         }
       }
     }
