@@ -1,5 +1,17 @@
 [
   {
+    "id": "se-trochia-synechisis-kai-anavathmisis-tithetai-to-systima-noisereth-ston-dimo-rethymnis",
+    "title": "Σε τροχιά συνέχισης και αναβάθμισης τίθεται το σύστημα Noisereth στον Δήμο Ρεθύμνης",
+    "url": "https://www.newshub.gr/el/kriti/se-trochia-synechisis-kai-anavathmisis-tithetai-to-systima-noisereth-ston-dimo-rethymnis",
+    "date": "2026-12-14T13:53:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/dt-2.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/14-12/dt-2.jpg",
+    "summary": "Στην υπογραφή Προγραμματικής Σύμβασης για τη συντήρηση και λειτουργία του συστήματος επίβλεψης και καταγραφής του περιβαλλοντικού θορύβου στο Ρέθυμνο, NoiseR...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "paros-entopistike-soros-se-prochorimeni-sipsi-se-vrachodi-akti",
     "title": "Πάρος: Εντοπίστηκε σορός σε προχωρημένη σήψη σε βραχώδη ακτή",
     "url": "https://www.newshub.gr/el/ellada/paros-entopistike-soros-se-prochorimeni-sipsi-se-vrachodi-akti",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/14-12/3735939eb6fd4b1fa2be1732dc0690fbju.jpg",
     "summary": "Συναγερμός σήμανε στις αρμόδιες Αρχές στην Πάρο, μετά τον εντοπισμό μίας σορού σε κατάσταση προχωρημένης σήψης σε βραχώδες σημείο στις βορειοδυτικές ακτές το...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "chrimatodotisi-3-ekat-eyro-apo-tin-perifereia-kritis-gia-scholeia-koinonikes-domes-kai-odopoiia-ston-dimo-viannoy",
@@ -7216,18 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/kontis_6.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/9-12/kontis_6.jpg",
     "summary": "Ο ΟΦΗ ετοιμάζεται για μια σπουδαία ευρωπαϊκή πρόκληση, καθώς το βράδυ της Πέμπτης (10/12) θα βρεθεί αντιμέτωπος με τη Μπενφίκα στη Λισαβόνα, στο πλαίσιο της ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "aade-anoixe-i-efarmogi-gia-enstaseis-stis-agrotikes-pliromes-toy-2025-kai-toy-2026",
-    "title": "ΑΑΔΕ: Άνοιξε η εφαρμογή για ενστάσεις στις αγροτικές πληρωμές του 2025 και του 2026",
-    "url": "https://www.newshub.gr/el/agronews/aade-anoixe-i-efarmogi-gia-enstaseis-stis-agrotikes-pliromes-toy-2025-kai-toy-2026",
-    "date": "2026-12-09T18:18:00.000Z",
-    "category": "Agronews",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/agrotes-trakter.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/9-12/agrotes-trakter.jpg",
-    "summary": "Προθεσμία έως τις 15 και 22 Δεκεμβρίου, ανάλογα με την παρέμβαση, έχουν οι αγρότες για να υποβάλουν ενδικοφανείς προσφυγές κατά των αποτελεσμάτων των πληρωμώ...",
     "author": null,
     "featured": false
   },
