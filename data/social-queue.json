@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261215165217-news-entoni-antidrasi-apo-pasok-stin-paradochi-kyranaki-pos-pithanon-na-apodeichthei-oti-i-eyp-echei-agorasei-ena-logismiko",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/entoni-antidrasi-apo-pasok-stin-paradochi-kyranaki-pos-pithanon-na-apodeichthei-oti-i-eyp-echei-agorasei-ena-logismiko",
+      "title": "Έντονη αντίδραση από ΠΑΣΟΚ στην παραδοχή Κυρανάκη πως «πιθανόν να αποδειχθεί ότι η ΕΥΠ έχει αγοράσει ένα λογισμικό»",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/rrrph.jpg",
+      "text": "Έντονη αντίδραση από ΠΑΣΟΚ στην παραδοχή Κυρανάκη πως «πιθανόν να αποδειχθεί ότι η ΕΥΠ έχει αγοράσει ένα λογισμικό»",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-15T16:52:17.920Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/entoni-antidrasi-apo-pasok-stin-paradochi-kyranaki-pos-pithanon-na-apodeichthei-oti-i-eyp-echei-agorasei-ena-logismiko"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
