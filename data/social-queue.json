@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261215151027-news-epanaleitoyrgei-epeita-apo-schedon-20-chronia-i-scholi-archipyrosveston-ti-perilamvanei-to-programma-spoydon",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/epanaleitoyrgei-epeita-apo-schedon-20-chronia-i-scholi-archipyrosveston-ti-perilamvanei-to-programma-spoydon",
+      "title": "Eπαναλειτουργεί έπειτα από σχεδόν 20 χρόνια η Σχολή Αρχιπυροσβεστών – Τι περιλαμβάνει το πρόγραμμα σπουδών",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/pyrosbestikh-akadhmia.jpg",
+      "text": "Eπαναλειτουργεί έπειτα από σχεδόν 20 χρόνια η Σχολή Αρχιπυροσβεστών – Τι περιλαμβάνει το πρόγραμμα σπουδών",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-15T15:10:27.709Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/epanaleitoyrgei-epeita-apo-schedon-20-chronia-i-scholi-archipyrosveston-ti-perilamvanei-to-programma-spoydon"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
