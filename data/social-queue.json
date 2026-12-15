@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261215152818-news-ayta-einai-ta-nea-chartonomismata-toy-eyro-pote-tha-kykloforisoyn",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/ayta-einai-ta-nea-chartonomismata-toy-eyro-pote-tha-kykloforisoyn",
+      "title": "Αυτά είναι τα νέα χαρτονομίσματα του ευρώ – Πότε θα κυκλοφορήσουν",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/ekt_1.jpg",
+      "text": "Αυτά είναι τα νέα χαρτονομίσματα του ευρώ – Πότε θα κυκλοφορήσουν",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-15T15:28:18.369Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/ayta-einai-ta-nea-chartonomismata-toy-eyro-pote-tha-kykloforisoyn"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
