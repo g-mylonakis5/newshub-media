@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261215181013-news-tramp-gia-erntogan-oloi-sto-nato-ton-fovoyntai-kaloyn-emena-otan-echoyn-provlima-mazi-toy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/tramp-gia-erntogan-oloi-sto-nato-ton-fovoyntai-kaloyn-emena-otan-echoyn-provlima-mazi-toy",
-      "title": "Τραμπ για Ερντογάν: Όλοι στο ΝΑΤΟ τον φοβούνται, καλούν εμένα όταν έχουν πρόβλημα μαζί του",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/5d6df01c408544eebfe765952240c2f4.jpg",
-      "text": "Τραμπ για Ερντογάν: Όλοι στο ΝΑΤΟ τον φοβούνται, καλούν εμένα όταν έχουν πρόβλημα μαζί του",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-15T18:10:13.542Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/tramp-gia-erntogan-oloi-sto-nato-ton-fovoyntai-kaloyn-emena-otan-echoyn-provlima-mazi-toy"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261215181013-news-tramp-gia-erntogan-oloi-sto-nato-ton-fovoyntai-kaloyn-emena-otan-echoyn-provlima-mazi-toy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/tramp-gia-erntogan-oloi-sto-nato-ton-fovoyntai-kaloyn-emena-otan-echoyn-provlima-mazi-toy",
+      "title": "Τραμπ για Ερντογάν: Όλοι στο ΝΑΤΟ τον φοβούνται, καλούν εμένα όταν έχουν πρόβλημα μαζί του",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/5d6df01c408544eebfe765952240c2f4.jpg",
+      "text": "Τραμπ για Ερντογάν: Όλοι στο ΝΑΤΟ τον φοβούνται, καλούν εμένα όταν έχουν πρόβλημα μαζί του",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-15T18:10:13.542Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/tramp-gia-erntogan-oloi-sto-nato-ton-fovoyntai-kaloyn-emena-otan-echoyn-provlima-mazi-toy",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293338224156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293338224156174",
+          "at": "2026-12-15T18:10:34.771Z"
+        }
+      }
     },
     {
       "id": "20261215180858-news-d-papastergioy-efialtis-oi-kyvernoepitheseis-thorakismeni-i-eklogiki-diadikasia",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122292486164156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292486164156174",
           "at": "2026-12-09T07:44:58.119Z"
-        }
-      }
-    },
-    {
-      "id": "20261209074358-news-alma-36-toy-emporikoy-elleimmatos-ton-oktovrio-mikri-meiosi-sto-dekamino",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/alma-36-toy-emporikoy-elleimmatos-ton-oktovrio-mikri-meiosi-sto-dekamino",
-      "title": "Άλμα 36% του εμπορικού ελλείμματος τον Οκτώβριο-Μικρή μείωση στο δεκάμηνο",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/e0c9f2c9ea0a4fcba6dbdecdba98b5a3.jpg",
-      "text": "Άλμα 36% του εμπορικού ελλείμματος τον Οκτώβριο-Μικρή μείωση στο δεκάμηνο",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-09T07:43:58.166Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/alma-36-toy-emporikoy-elleimmatos-ton-oktovrio-mikri-meiosi-sto-dekamino",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292486122156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292486122156174",
-          "at": "2026-12-09T07:44:24.335Z"
         }
       }
     }
