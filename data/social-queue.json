@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261215052857-news-sto-pasok-epimenoyn-stin-paraitisi-toy-kyriakoy-mitsotaki-anoichto-to-endechomeno-protasis-dyspistias",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/sto-pasok-epimenoyn-stin-paraitisi-toy-kyriakoy-mitsotaki-anoichto-to-endechomeno-protasis-dyspistias",
+      "title": "Στο ΠΑΣΟΚ επιμένουν στην παραίτηση του Κυριάκου Μητσοτάκη: Ανοιχτό το ενδεχόμενο πρότασης δυσπιστίας",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/yge.jpg",
+      "text": "Στο ΠΑΣΟΚ επιμένουν στην παραίτηση του Κυριάκου Μητσοτάκη: Ανοιχτό το ενδεχόμενο πρότασης δυσπιστίας",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-15T05:28:57.585Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/sto-pasok-epimenoyn-stin-paraitisi-toy-kyriakoy-mitsotaki-anoichto-to-endechomeno-protasis-dyspistias"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
