@@ -1,5 +1,17 @@
 [
   {
+    "id": "chania-apologoyntai-kai-oi-teleytaioi-apo-toys-syllifthentes-gia-to-kykloma-emporias-oplon",
+    "title": "Χανιά: Απολογούνται και οι τελευταίοι από τους συλληφθέντες για το κύκλωμα εμπορίας όπλων",
+    "url": "https://www.newshub.gr/el/kriti/chania-apologoyntai-kai-oi-teleytaioi-apo-toys-syllifthentes-gia-to-kykloma-emporias-oplon",
+    "date": "2026-12-15T07:22:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/epheteio-chania.gif",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/15-12/epheteio-chania.gif",
+    "summary": "Το κατώφλι του ανακριτή πέρασαν χθες έξι άτομα για την υπόθεση της εγκληματικής οργάνωσης, που φέρεται να δραστηριοποιούνταν στην παράνομη διακίνηση και εμπο...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "airbnb-anodos-10-8-sta-esoda-sto-11mino-ptosi-tis-zitisis-ton-noemvrio",
     "title": "Airbnb: Άνοδος 10,8% στα έσοδα  στο 11μηνο – Πτώση της ζήτησης τον Νοέμβριο",
     "url": "https://www.newshub.gr/el/oikonomia/airbnb-anodos-10-8-sta-esoda-sto-11mino-ptosi-tis-zitisis-ton-noemvrio",
@@ -169,7 +181,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/15-12/skordiles-giorgos.jpg",
     "summary": "Μονόδρομος για την προστασία της ανθρώπινης ζωής, του περιβάλλοντος και των υποδομών απέναντι στα ακραία καιρικά φαινόμενα είναι η μετάβαση από την καταστολή...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "mia-proteini-poy-syndeetai-me-giransi-kai-apoleia-varoys-prospathoyn-na-elegxoyn-ereynites",
@@ -7220,18 +7232,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/banalopoulou.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/10-12/banalopoulou.jpg",
     "summary": "Νέα σημαντική χρηματοδότηση στο ΙΤΕ από το Ευρωπαϊκό Συμβούλιο Έρευνας (ERC). \r\n\r\nΗ Χριστίνα Μπαναλοπούλου, Επισκέπτρια Επίκουρη Καθηγήτρια ορισμένου ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "gaza-treis-nekroi-apo-sfodres-vrochoptoseis-plimmyrisan-chiliades-skines-ektopismenon",
-    "title": "Γάζα: Τρεις νεκροί, από σφοδρές βροχοπτώσεις – Πλημμύρισαν χιλιάδες σκηνές εκτοπισμένων",
-    "url": "https://www.newshub.gr/el/kosmos/gaza-treis-nekroi-apo-sfodres-vrochoptoseis-plimmyrisan-chiliades-skines-ektopismenon",
-    "date": "2026-12-10T12:29:00.000Z",
-    "category": "Κόσμος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/gaza.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/10-12/gaza.jpg",
-    "summary": "Τρεις άνθρωποι, μεταξύ των οποίων ένα παιδί, έχασαν τη ζωή τους στη Λωρίδα της Γάζας σε ξεχωριστά περιστατικά που οφείλονται στις σφοδρές βροχοπτώσεις και στ...",
     "author": null,
     "featured": false
   },
