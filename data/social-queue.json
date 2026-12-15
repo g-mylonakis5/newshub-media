@@ -1,85 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261215163504-news-teli-kykloforias-2027-pote-diplasiazetai-i-ofeili-pos-tha-apofygete-tin-pliromi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/teli-kykloforias-2027-pote-diplasiazetai-i-ofeili-pos-tha-apofygete-tin-pliromi",
-      "title": "Τέλη Κυκλοφορίας 2027: Πότε διπλασιάζεται η οφειλή, πώς θα αποφύγετε την πληρωμή",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/autokineta.jpg",
-      "text": "Τέλη Κυκλοφορίας 2027: Πότε διπλασιάζεται η οφειλή, πώς θα αποφύγετε την πληρωμή",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-15T16:35:04.611Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/teli-kykloforias-2027-pote-diplasiazetai-i-ofeili-pos-tha-apofygete-tin-pliromi"
-    },
-    {
-      "id": "20261215163347-news-airbnb-anodos-10-8-sta-esoda-sto-11mino-ptosi-tis-zitisis-ton-noemvrio",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/airbnb-anodos-10-8-sta-esoda-sto-11mino-ptosi-tis-zitisis-ton-noemvrio",
-      "title": "Airbnb: Άνοδος 10,8% στα έσοδα  στο 11μηνο – Πτώση της ζήτησης τον Νοέμβριο",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/airbnb-pexels.jpg",
-      "text": "Airbnb: Άνοδος 10,8% στα έσοδα  στο 11μηνο – Πτώση της ζήτησης τον Νοέμβριο",
-      "targets": [
-        "facebook"
-      ],
-      "status": "pending",
-      "at": "2026-12-15T16:33:47.944Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/airbnb-anodos-10-8-sta-esoda-sto-11mino-ptosi-tis-zitisis-ton-noemvrio"
-    },
-    {
-      "id": "20261215163325-news-anna-vissi-neo-vinteo-apo-to-taxidi-poy-ekane-sto-malimpoy-liga-24ora-meta-ti-synenteyxi-karvela-vinteo",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/sugar/anna-vissi-neo-vinteo-apo-to-taxidi-poy-ekane-sto-malimpoy-liga-24ora-meta-ti-synenteyxi-karvela-vinteo",
-      "title": "Άννα Βίσση: Νέο βίντεο από το ταξίδι που έκανε στο Μαλιμπού λίγα 24ωρα μετά τη συνέντευξη Καρβέλα (βίντεο)",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/anna-bisse-fannatics.jpg",
-      "text": "Άννα Βίσση: Νέο βίντεο από το ταξίδι που έκανε στο Μαλιμπού λίγα 24ωρα μετά τη συνέντευξη Καρβέλα (βίντεο)",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-15T16:33:25.311Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/sugar/anna-vissi-neo-vinteo-apo-to-taxidi-poy-ekane-sto-malimpoy-liga-24ora-meta-ti-synenteyxi-karvela-vinteo"
-    },
-    {
-      "id": "20261215163312-news-senaria-gia-ilektroniki-polisi-mi-syntagografoymenon-farmakon-meso-pistopoiimenon-online-farmakeion",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ygeia/senaria-gia-ilektroniki-polisi-mi-syntagografoymenon-farmakon-meso-pistopoiimenon-online-farmakeion",
-      "title": "Σενάρια για ηλεκτρονική πώληση Μη Συνταγογραφούμενων Φαρμάκων μέσω πιστοποιημένων Online φαρμακείων",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/pharmaka-chapia-pexels.jpg",
-      "text": "Σενάρια για ηλεκτρονική πώληση Μη Συνταγογραφούμενων Φαρμάκων μέσω πιστοποιημένων Online φαρμακείων",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-15T16:33:12.178Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ygeia/senaria-gia-ilektroniki-polisi-mi-syntagografoymenon-farmakon-meso-pistopoiimenon-online-farmakeion"
-    },
-    {
-      "id": "20261215163250-news-ekloges-ta-senaria-akomi-kai-gia-ianoyario-i-fevroyario-na-stithoyn-oi-kalpes",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/politiki/ekloges-ta-senaria-akomi-kai-gia-ianoyario-i-fevroyario-na-stithoyn-oi-kalpes",
-      "title": "Εκλογές: Τα σενάρια ακόμη και για Ιανουάριο η Φεβρουάριο να στηθούν οι κάλπες",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/ekloges-kalpeeee.jpg",
-      "text": "Εκλογές: Τα σενάρια ακόμη και για Ιανουάριο η Φεβρουάριο να στηθούν οι κάλπες",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-15T16:32:50.528Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/politiki/ekloges-ta-senaria-akomi-kai-gia-ianoyario-i-fevroyario-na-stithoyn-oi-kalpes"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -94,6 +15,120 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261215163504-news-teli-kykloforias-2027-pote-diplasiazetai-i-ofeili-pos-tha-apofygete-tin-pliromi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/teli-kykloforias-2027-pote-diplasiazetai-i-ofeili-pos-tha-apofygete-tin-pliromi",
+      "title": "Τέλη Κυκλοφορίας 2027: Πότε διπλασιάζεται η οφειλή, πώς θα αποφύγετε την πληρωμή",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/autokineta.jpg",
+      "text": "Τέλη Κυκλοφορίας 2027: Πότε διπλασιάζεται η οφειλή, πώς θα αποφύγετε την πληρωμή",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-15T16:35:04.611Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/teli-kykloforias-2027-pote-diplasiazetai-i-ofeili-pos-tha-apofygete-tin-pliromi",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293327388156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293327388156174",
+          "at": "2026-12-15T16:35:25.224Z"
+        }
+      }
+    },
+    {
+      "id": "20261215163347-news-airbnb-anodos-10-8-sta-esoda-sto-11mino-ptosi-tis-zitisis-ton-noemvrio",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/airbnb-anodos-10-8-sta-esoda-sto-11mino-ptosi-tis-zitisis-ton-noemvrio",
+      "title": "Airbnb: Άνοδος 10,8% στα έσοδα  στο 11μηνο – Πτώση της ζήτησης τον Νοέμβριο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/airbnb-pexels.jpg",
+      "text": "Airbnb: Άνοδος 10,8% στα έσοδα  στο 11μηνο – Πτώση της ζήτησης τον Νοέμβριο",
+      "targets": [
+        "facebook"
+      ],
+      "status": "done",
+      "at": "2026-12-15T16:33:47.944Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/airbnb-anodos-10-8-sta-esoda-sto-11mino-ptosi-tis-zitisis-ton-noemvrio",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293327448156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293327448156174",
+          "at": "2026-12-15T16:35:29.281Z"
+        }
+      }
+    },
+    {
+      "id": "20261215163325-news-anna-vissi-neo-vinteo-apo-to-taxidi-poy-ekane-sto-malimpoy-liga-24ora-meta-ti-synenteyxi-karvela-vinteo",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/sugar/anna-vissi-neo-vinteo-apo-to-taxidi-poy-ekane-sto-malimpoy-liga-24ora-meta-ti-synenteyxi-karvela-vinteo",
+      "title": "Άννα Βίσση: Νέο βίντεο από το ταξίδι που έκανε στο Μαλιμπού λίγα 24ωρα μετά τη συνέντευξη Καρβέλα (βίντεο)",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/anna-bisse-fannatics.jpg",
+      "text": "Άννα Βίσση: Νέο βίντεο από το ταξίδι που έκανε στο Μαλιμπού λίγα 24ωρα μετά τη συνέντευξη Καρβέλα (βίντεο)",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-15T16:33:25.311Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/sugar/anna-vissi-neo-vinteo-apo-to-taxidi-poy-ekane-sto-malimpoy-liga-24ora-meta-ti-synenteyxi-karvela-vinteo",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293327466156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293327466156174",
+          "at": "2026-12-15T16:35:33.320Z"
+        }
+      }
+    },
+    {
+      "id": "20261215163312-news-senaria-gia-ilektroniki-polisi-mi-syntagografoymenon-farmakon-meso-pistopoiimenon-online-farmakeion",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ygeia/senaria-gia-ilektroniki-polisi-mi-syntagografoymenon-farmakon-meso-pistopoiimenon-online-farmakeion",
+      "title": "Σενάρια για ηλεκτρονική πώληση Μη Συνταγογραφούμενων Φαρμάκων μέσω πιστοποιημένων Online φαρμακείων",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/pharmaka-chapia-pexels.jpg",
+      "text": "Σενάρια για ηλεκτρονική πώληση Μη Συνταγογραφούμενων Φαρμάκων μέσω πιστοποιημένων Online φαρμακείων",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-15T16:33:12.178Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ygeia/senaria-gia-ilektroniki-polisi-mi-syntagografoymenon-farmakon-meso-pistopoiimenon-online-farmakeion",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293327538156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293327538156174",
+          "at": "2026-12-15T16:35:36.193Z"
+        }
+      }
+    },
+    {
+      "id": "20261215163250-news-ekloges-ta-senaria-akomi-kai-gia-ianoyario-i-fevroyario-na-stithoyn-oi-kalpes",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/politiki/ekloges-ta-senaria-akomi-kai-gia-ianoyario-i-fevroyario-na-stithoyn-oi-kalpes",
+      "title": "Εκλογές: Τα σενάρια ακόμη και για Ιανουάριο η Φεβρουάριο να στηθούν οι κάλπες",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/ekloges-kalpeeee.jpg",
+      "text": "Εκλογές: Τα σενάρια ακόμη και για Ιανουάριο η Φεβρουάριο να στηθούν οι κάλπες",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-15T16:32:50.528Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/politiki/ekloges-ta-senaria-akomi-kai-gia-ianoyario-i-fevroyario-na-stithoyn-oi-kalpes",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293327568156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293327568156174",
+          "at": "2026-12-15T16:35:40.361Z"
+        }
+      }
     },
     {
       "id": "20261215163135-video-TpkgsUXAUyk",
@@ -4548,121 +4583,6 @@
           "id": "202690759587075_122292370484156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292370484156174",
           "at": "2026-12-08T10:04:24.894Z"
-        }
-      }
-    },
-    {
-      "id": "20261208074955-news-i-nestle-diereyna-pithani-kyvernoepithesi-chaker-zitoyn-80-ekat-dolaria-se-kryptonomismata-gia-lytra",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/i-nestle-diereyna-pithani-kyvernoepithesi-chaker-zitoyn-80-ekat-dolaria-se-kryptonomismata-gia-lytra",
-      "title": "Η Nestlé διερευνά πιθανή κυβερνοεπίθεση: Χάκερ ζητούν 80 εκατ. δολάρια σε κρυπτονομίσματα για λύτρα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/chaker.jpg",
-      "text": "Η Nestlé διερευνά πιθανή κυβερνοεπίθεση: Χάκερ ζητούν 80 εκατ. δολάρια σε κρυπτονομίσματα για λύτρα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-08T07:49:55.878Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/i-nestle-diereyna-pithani-kyvernoepithesi-chaker-zitoyn-80-ekat-dolaria-se-kryptonomismata-gia-lytra",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292357632156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292357632156174",
-          "at": "2026-12-08T07:50:13.335Z"
-        }
-      }
-    },
-    {
-      "id": "20261208074913-news-ierapetra-to-kryo-kai-oi-kakes-synthikes-diaviosis-oi-logoi-poy-apochorisan-apo-to-minos-oi-metanastes",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/ierapetra-to-kryo-kai-oi-kakes-synthikes-diaviosis-oi-logoi-poy-apochorisan-apo-to-minos-oi-metanastes",
-      "title": "Ιεράπετρα: Το κρύο και οι κακές συνθήκες διαβίωσης οι λόγοι που αποχώρησαν από το «Μίνως» οι μετανάστες",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/metanastes-minos-1024x576-1.jpg",
-      "text": "Ιεράπετρα: Το κρύο και οι κακές συνθήκες διαβίωσης οι λόγοι που αποχώρησαν από το «Μίνως» οι μετανάστες",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-08T07:49:13.812Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/ierapetra-to-kryo-kai-oi-kakes-synthikes-diaviosis-oi-logoi-poy-apochorisan-apo-to-minos-oi-metanastes",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292357368156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292357368156174",
-          "at": "2026-12-08T07:49:30.356Z"
-        }
-      }
-    },
-    {
-      "id": "20261208074842-news-dimoskopisi-alco-sto-23-3-i-nd-sto-13-8-i-elas-kai-sto-11-4-to-pasok",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/politiki/dimoskopisi-alco-sto-23-3-i-nd-sto-13-8-i-elas-kai-sto-11-4-to-pasok",
-      "title": "Δημοσκόπηση Alco: Στο 23,3% η ΝΔ, στο 13,8% η ΕΛΑΣ και στο 11,4% το ΠΑΣΟΚ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/ddddddddddddddddd.jpg",
-      "text": "Δημοσκόπηση Alco: Στο 23,3% η ΝΔ, στο 13,8% η ΕΛΑΣ και στο 11,4% το ΠΑΣΟΚ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-08T07:48:42.179Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/politiki/dimoskopisi-alco-sto-23-3-i-nd-sto-13-8-i-elas-kai-sto-11-4-to-pasok",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292357380156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292357380156174",
-          "at": "2026-12-08T07:49:33.372Z"
-        }
-      }
-    },
-    {
-      "id": "20261208074823-news-kykloforise-to-proto-treiler-toy-spider-man-beyond-the-spider-verse-deite-to",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/sugar/kykloforise-to-proto-treiler-toy-spider-man-beyond-the-spider-verse-deite-to",
-      "title": "Κυκλοφόρησε το πρώτο τρέιλερ του «spider-man: Beyond The Spider-verse» - Δείτε το",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/spider-man__beyond_the_spider-verse.jpg",
-      "text": "Κυκλοφόρησε το πρώτο τρέιλερ του «spider-man: Beyond The Spider-verse» - Δείτε το",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-08T07:48:23.845Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/sugar/kykloforise-to-proto-treiler-toy-spider-man-beyond-the-spider-verse-deite-to",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292357416156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292357416156174",
-          "at": "2026-12-08T07:49:36.935Z"
-        }
-      }
-    },
-    {
-      "id": "20261208074758-news-o-anamorfotis-toy-ellinikoy-theatroy-karolos-koyn-apokta-to-diko-toy-moyseio-stin-plaka",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/istoria-politismos/o-anamorfotis-toy-ellinikoy-theatroy-karolos-koyn-apokta-to-diko-toy-moyseio-stin-plaka",
-      "title": "Ο αναμορφωτής του ελληνικού θεάτρου Κάρολος Κουν αποκτά το δικό του μουσείο στην Πλάκα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/moyseio-karolos-koyn.jpg",
-      "text": "Ο αναμορφωτής του ελληνικού θεάτρου Κάρολος Κουν αποκτά το δικό του μουσείο στην Πλάκα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-08T07:47:58.729Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/istoria-politismos/o-anamorfotis-toy-ellinikoy-theatroy-karolos-koyn-apokta-to-diko-toy-moyseio-stin-plaka",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292357452156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292357452156174",
-          "at": "2026-12-08T07:49:40.204Z"
         }
       }
     }
