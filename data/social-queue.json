@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261215162850-news-meteora-vrethikan-meta-apo-5-aiones-aftharta-ta-leipsana-ton-osion-ktitoron-tis-monis-varlaam-foto",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/istoria-politismos/meteora-vrethikan-meta-apo-5-aiones-aftharta-ta-leipsana-ton-osion-ktitoron-tis-monis-varlaam-foto",
-      "title": "Μετέωρα: Βρέθηκαν μετά από 5 αιώνες άφθαρτα τα λείψανα των Οσίων Κτιτόρων της Μονής Βαρλαάμ (φωτό)",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/tafosmeteora2-mkt.jpg",
-      "text": "Μετέωρα: Βρέθηκαν μετά από 5 αιώνες άφθαρτα τα λείψανα των Οσίων Κτιτόρων της Μονής Βαρλαάμ (φωτό)",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-15T16:28:50.614Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/istoria-politismos/meteora-vrethikan-meta-apo-5-aiones-aftharta-ta-leipsana-ton-osion-ktitoron-tis-monis-varlaam-foto"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261215162850-news-meteora-vrethikan-meta-apo-5-aiones-aftharta-ta-leipsana-ton-osion-ktitoron-tis-monis-varlaam-foto",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/istoria-politismos/meteora-vrethikan-meta-apo-5-aiones-aftharta-ta-leipsana-ton-osion-ktitoron-tis-monis-varlaam-foto",
+      "title": "Μετέωρα: Βρέθηκαν μετά από 5 αιώνες άφθαρτα τα λείψανα των Οσίων Κτιτόρων της Μονής Βαρλαάμ (φωτό)",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/tafosmeteora2-mkt.jpg",
+      "text": "Μετέωρα: Βρέθηκαν μετά από 5 αιώνες άφθαρτα τα λείψανα των Οσίων Κτιτόρων της Μονής Βαρλαάμ (φωτό)",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-15T16:28:50.614Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/istoria-politismos/meteora-vrethikan-meta-apo-5-aiones-aftharta-ta-leipsana-ton-osion-ktitoron-tis-monis-varlaam-foto",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293326494156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293326494156174",
+          "at": "2026-12-15T16:29:16.402Z"
+        }
+      }
     },
     {
       "id": "20261215154346-news-kina-chalaronei-toys-periorismoys-ston-exoteriko-daneismo",
@@ -4577,29 +4584,6 @@
           "id": "202690759587075_122292355124156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292355124156174",
           "at": "2026-12-08T07:24:20.898Z"
-        }
-      }
-    },
-    {
-      "id": "20261208070035-news-chryses-sfaires-2027-proigeitai-i-odysseia-toy-kristofer-nolan-me-9-ypopsifiotites-analytika-i-lista",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/istoria-politismos/chryses-sfaires-2027-proigeitai-i-odysseia-toy-kristofer-nolan-me-9-ypopsifiotites-analytika-i-lista",
-      "title": "Χρυσές Σφαίρες 2027: Προηγείται η «Οδύσσεια» του Κρίστοφερ Νόλαν με 9 υποψηφιότητες - Αναλυτικά η λίστα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/odyssey.jpg",
-      "text": "Χρυσές Σφαίρες 2027: Προηγείται η «Οδύσσεια» του Κρίστοφερ Νόλαν με 9 υποψηφιότητες - Αναλυτικά η λίστα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-08T07:00:35.206Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/istoria-politismos/chryses-sfaires-2027-proigeitai-i-odysseia-toy-kristofer-nolan-me-9-ypopsifiotites-analytika-i-lista",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292353726156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292353726156174",
-          "at": "2026-12-08T07:01:02.028Z"
         }
       }
     }
