@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261215224819-news-tramp-se-erntogan-ta-f-35-kai-ta-f-16-sas-einai-etoima-tha-ta-paralavete-syntoma",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/tramp-se-erntogan-ta-f-35-kai-ta-f-16-sas-einai-etoima-tha-ta-paralavete-syntoma",
+      "title": "Τραμπ σε Ερντογάν: Τα F-35 και τα F-16 σας είναι έτοιμα, θα τα παραλάβετε σύντομα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/arthou-trump-erdogan.jpg",
+      "text": "Τραμπ σε Ερντογάν: Τα F-35 και τα F-16 σας είναι έτοιμα, θα τα παραλάβετε σύντομα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-15T22:48:19.507Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/geopolitiki/tramp-se-erntogan-ta-f-35-kai-ta-f-16-sas-einai-etoima-tha-ta-paralavete-syntoma"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
