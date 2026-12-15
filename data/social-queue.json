@@ -1,6 +1,37 @@
 {
   "posts": [
     {
+      "id": "20261215164329-video-ksgDPti9C8k",
+      "kind": "video",
+      "ref": "ksgDPti9C8k",
+      "title": "Στέλιος Ιατρού: Επίθεση στην Εσθονία! Σχέδια & σενάρια για ένα πόλεμο Ρωσίας - Ευρώπης! (Μέρος Α)",
+      "image": "https://i.ytimg.com/vi/ksgDPti9C8k/maxresdefault.jpg",
+      "text": "Στέλιος Ιατρού: Επίθεση στην Εσθονία! Σχέδια & σενάρια για ένα πόλεμο Ρωσίας - Ευρώπης! (Μέρος Α)",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-15T16:43:29.704Z",
+      "by": "ioannisram@hotmail.com"
+    },
+    {
+      "id": "20261215164300-news-elaiolado-o-rolos-tis-technitis-noimosynis-apo-tin-paragogi-mechri-tin-apothikeysi-kai-tin-apolaysi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/agronews/elaiolado-o-rolos-tis-technitis-noimosynis-apo-tin-paragogi-mechri-tin-apothikeysi-kai-tin-apolaysi",
+      "title": "Ελαιόλαδο: Ο ρόλος της τεχνητής νοημοσύνης από την παραγωγή μέχρι την αποθήκευση και την απόλαυση",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/elaiolado.jpg",
+      "text": "Ελαιόλαδο: Ο ρόλος της τεχνητής νοημοσύνης από την παραγωγή μέχρι την αποθήκευση και την απόλαυση",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-15T16:43:00.903Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/agronews/elaiolado-o-rolos-tis-technitis-noimosynis-apo-tin-paragogi-mechri-tin-apothikeysi-kai-tin-apolaysi"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -15,29 +46,6 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
-    },
-    {
-      "id": "20261215164300-news-elaiolado-o-rolos-tis-technitis-noimosynis-apo-tin-paragogi-mechri-tin-apothikeysi-kai-tin-apolaysi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/agronews/elaiolado-o-rolos-tis-technitis-noimosynis-apo-tin-paragogi-mechri-tin-apothikeysi-kai-tin-apolaysi",
-      "title": "Ελαιόλαδο: Ο ρόλος της τεχνητής νοημοσύνης από την παραγωγή μέχρι την αποθήκευση και την απόλαυση",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/elaiolado.jpg",
-      "text": "Ελαιόλαδο: Ο ρόλος της τεχνητής νοημοσύνης από την παραγωγή μέχρι την αποθήκευση και την απόλαυση",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-15T16:43:00.903Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/agronews/elaiolado-o-rolos-tis-technitis-noimosynis-apo-tin-paragogi-mechri-tin-apothikeysi-kai-tin-apolaysi",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293328792156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293328792156174",
-          "at": "2026-12-15T16:43:18.477Z"
-        }
-      }
     },
     {
       "id": "20261215163504-news-teli-kykloforias-2027-pote-diplasiazetai-i-ofeili-pos-tha-apofygete-tin-pliromi",
@@ -4583,6 +4591,29 @@
           "id": "202690759587075_122292370580156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292370580156174",
           "at": "2026-12-08T10:05:15.721Z"
+        }
+      }
+    },
+    {
+      "id": "20261208100401-news-royte-i-techniti-noimosyni-mporei-na-spasei-tin-kryptografisi-toy-nato-noritera-apo-to-anamenomeno",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/royte-i-techniti-noimosyni-mporei-na-spasei-tin-kryptografisi-toy-nato-noritera-apo-to-anamenomeno",
+      "title": "Ρούτε: Η τεχνητή νοημοσύνη μπορεί να σπάσει την κρυπτογράφηση του ΝΑΤΟ νωρίτερα από το αναμενόμενο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/rutte-1200x800.jpg",
+      "text": "Ρούτε: Η τεχνητή νοημοσύνη μπορεί να σπάσει την κρυπτογράφηση του ΝΑΤΟ νωρίτερα από το αναμενόμενο",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-08T10:04:01.230Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/royte-i-techniti-noimosyni-mporei-na-spasei-tin-kryptografisi-toy-nato-noritera-apo-to-anamenomeno",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292370484156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292370484156174",
+          "at": "2026-12-08T10:04:24.894Z"
         }
       }
     }
