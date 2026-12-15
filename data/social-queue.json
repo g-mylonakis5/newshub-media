@@ -1,38 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261215154043-news-eurostat-sta-55-6-dis-eyro-ta-emvasmata-apo-tin-ee-se-trites-chores-ypertetraplasies-apo-to-2016-oi-ekroes-apo-tin-ellada",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/eurostat-sta-55-6-dis-eyro-ta-emvasmata-apo-tin-ee-se-trites-chores-ypertetraplasies-apo-to-2016-oi-ekroes-apo-tin-ellada",
-      "title": "Eurostat: Στα 55,6 δισ. ευρώ τα εμβάσματα από την ΕΕ σε τρίτες χώρες, υπερτετραπλάσιες από το 2016 οι εκροές από την Ελλάδα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/chremata-.jpg",
-      "text": "Eurostat: Στα 55,6 δισ. ευρώ τα εμβάσματα από την ΕΕ σε τρίτες χώρες, υπερτετραπλάσιες από το 2016 οι εκροές από την Ελλάδα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-15T15:40:43.934Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/eurostat-sta-55-6-dis-eyro-ta-emvasmata-apo-tin-ee-se-trites-chores-ypertetraplasies-apo-to-2016-oi-ekroes-apo-tin-ellada"
-    },
-    {
-      "id": "20261215154011-news-tramp-echoyme-symfonia-me-tin-toyrkia-gia-ta-f-35-xero-poy-tha-pane-oi-s-400-alla-den-to-leo",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/tramp-echoyme-symfonia-me-tin-toyrkia-gia-ta-f-35-xero-poy-tha-pane-oi-s-400-alla-den-to-leo",
-      "title": "Τραμπ: Έχουμε συμφωνία με την Τουρκία για τα F-35, ξέρω πού θα πάνε οι S-400 αλλά δεν το λέω",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/maketa-trump-erdogan-g20-2.jpg",
-      "text": "Τραμπ: Έχουμε συμφωνία με την Τουρκία για τα F-35, ξέρω πού θα πάνε οι S-400 αλλά δεν το λέω",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-15T15:40:11.035Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/tramp-echoyme-symfonia-me-tin-toyrkia-gia-ta-f-35-xero-poy-tha-pane-oi-s-400-alla-den-to-leo"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -47,6 +15,52 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261215154043-news-eurostat-sta-55-6-dis-eyro-ta-emvasmata-apo-tin-ee-se-trites-chores-ypertetraplasies-apo-to-2016-oi-ekroes-apo-tin-ellada",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/eurostat-sta-55-6-dis-eyro-ta-emvasmata-apo-tin-ee-se-trites-chores-ypertetraplasies-apo-to-2016-oi-ekroes-apo-tin-ellada",
+      "title": "Eurostat: Στα 55,6 δισ. ευρώ τα εμβάσματα από την ΕΕ σε τρίτες χώρες, υπερτετραπλάσιες από το 2016 οι εκροές από την Ελλάδα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/chremata-.jpg",
+      "text": "Eurostat: Στα 55,6 δισ. ευρώ τα εμβάσματα από την ΕΕ σε τρίτες χώρες, υπερτετραπλάσιες από το 2016 οι εκροές από την Ελλάδα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-15T15:40:43.934Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/eurostat-sta-55-6-dis-eyro-ta-emvasmata-apo-tin-ee-se-trites-chores-ypertetraplasies-apo-to-2016-oi-ekroes-apo-tin-ellada",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293321250156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293321250156174",
+          "at": "2026-12-15T15:41:05.759Z"
+        }
+      }
+    },
+    {
+      "id": "20261215154011-news-tramp-echoyme-symfonia-me-tin-toyrkia-gia-ta-f-35-xero-poy-tha-pane-oi-s-400-alla-den-to-leo",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/tramp-echoyme-symfonia-me-tin-toyrkia-gia-ta-f-35-xero-poy-tha-pane-oi-s-400-alla-den-to-leo",
+      "title": "Τραμπ: Έχουμε συμφωνία με την Τουρκία για τα F-35, ξέρω πού θα πάνε οι S-400 αλλά δεν το λέω",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/maketa-trump-erdogan-g20-2.jpg",
+      "text": "Τραμπ: Έχουμε συμφωνία με την Τουρκία για τα F-35, ξέρω πού θα πάνε οι S-400 αλλά δεν το λέω",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-15T15:40:11.035Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/tramp-echoyme-symfonia-me-tin-toyrkia-gia-ta-f-35-xero-poy-tha-pane-oi-s-400-alla-den-to-leo",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293321274156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293321274156174",
+          "at": "2026-12-15T15:41:08.643Z"
+        }
+      }
     },
     {
       "id": "20261215153422-news-teli-kykloforias-2027-antistrofi-metrisi-gia-tin-exoflisi",
@@ -4570,52 +4584,6 @@
           "id": "202690759587075_122292346604156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292346604156174",
           "at": "2026-12-08T05:49:45.282Z"
-        }
-      }
-    },
-    {
-      "id": "20261208054741-news-nikos-karvelas-i-proti-synenteyxi-me-anafora-stin-krisi-stin-anna-vissi-kai-ti-nea-toy-diskografiki-synergasia",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/sugar/nikos-karvelas-i-proti-synenteyxi-me-anafora-stin-krisi-stin-anna-vissi-kai-ti-nea-toy-diskografiki-synergasia",
-      "title": "Νίκος Καρβέλας: Η πρώτη συνέντευξη με αναφορά στην κρίση στην Άννα Βίσση και τη νέα του δισκογραφική συνεργασία",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/karbelas-bisse.jpg",
-      "text": "Νίκος Καρβέλας: Η πρώτη συνέντευξη με αναφορά στην κρίση στην Άννα Βίσση και τη νέα του δισκογραφική συνεργασία",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-08T05:47:41.241Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/sugar/nikos-karvelas-i-proti-synenteyxi-me-anafora-stin-krisi-stin-anna-vissi-kai-ti-nea-toy-diskografiki-synergasia",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292346484156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292346484156174",
-          "at": "2026-12-08T05:48:08.889Z"
-        }
-      }
-    },
-    {
-      "id": "20261208054700-news-voylgaria-chiliades-noikokyria-sto-kryo-sti-sofia-vlaves-kai-chamili-piesi-sto-systima-tilethermansis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/voylgaria-chiliades-noikokyria-sto-kryo-sti-sofia-vlaves-kai-chamili-piesi-sto-systima-tilethermansis",
-      "title": "Βουλγαρία: Χιλιάδες νοικοκυριά στο κρύο στη Σόφια – Βλάβες και χαμηλή πίεση στο σύστημα τηλεθέρμανσης",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/chionia.jpg",
-      "text": "Βουλγαρία: Χιλιάδες νοικοκυριά στο κρύο στη Σόφια – Βλάβες και χαμηλή πίεση στο σύστημα τηλεθέρμανσης",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-08T05:47:00.142Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kosmos/voylgaria-chiliades-noikokyria-sto-kryo-sti-sofia-vlaves-kai-chamili-piesi-sto-systima-tilethermansis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292346400156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292346400156174",
-          "at": "2026-12-08T05:47:15.226Z"
         }
       }
     }
