@@ -92,20 +92,31 @@ function main() {
 
   E.vima(4, 'Το ψαλίδι');
   const j = JSON.parse(fs.readFileSync(lexeis, 'utf8'));
-  const { kopes, gia_anthropo } = vima4.vresKopes(j.segments || [],
-    { tolmiro, diples: process.argv.includes('--diples') });
+  const { kopes, gia_anthropo, metrisi } = vima4.vresKopes(j.segments || [], {
+    tolmiro,
+    diples: process.argv.includes('--diples'),
+    kena: !process.argv.includes('--choris-kena'),
+    ichos: choris,
+    ergasia,
+  });
   const kerdosKopon = kopes.reduce((s, k) => s + (k.eos - k.apo), 0);
 
   fs.writeFileSync(listaKopon, `${JSON.stringify({
-    plithos: kopes.length, kerdos: kerdosKopon, kopes, gia_anthropo,
+    plithos: kopes.length, kerdos: kerdosKopon, metrisi, kopes, gia_anthropo,
   }, null, 1)}\n`);
+
+  if (metrisi) {
+    console.log(`  φωνή ${metrisi.stathmiFonis.toFixed(1)} dB,`
+      + ` θόρυβος ${metrisi.pato.toFixed(1)} dB`);
+  }
 
   if (kopes.length) {
     vima4.kopseMeFfmpeg(choris, kathara, vima4.kratimena(kopes, metaSiopes));
-    console.log(`  ${kopes.length} γεμίσματα, ${E.lepta(kerdosKopon)}`);
+    console.log(`  ${kopes.length} κοπές, ${E.lepta(kerdosKopon)}`
+      + ` (${(100 * kerdosKopon / metaSiopes).toFixed(1)}%)`);
   } else {
     fs.copyFileSync(choris, kathara);
-    console.log('  κανένα γέμισμα δεν βρέθηκε');
+    console.log('  τίποτα δεν βρέθηκε να κοπεί');
   }
   if (gia_anthropo.length) {
     console.log(`  ${gia_anthropo.length} διπλές λέξεις αφέθηκαν στον μοντέρ`
