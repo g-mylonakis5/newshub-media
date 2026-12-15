@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261215180858-news-d-papastergioy-efialtis-oi-kyvernoepitheseis-thorakismeni-i-eklogiki-diadikasia",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/d-papastergioy-efialtis-oi-kyvernoepitheseis-thorakismeni-i-eklogiki-diadikasia",
+      "title": "Δ. Παπαστεργίου: Εφιάλτης οι κυβερνοεπιθέσεις, θωρακισμένη η εκλογική διαδικασία",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/papast.jpg",
+      "text": "Δ. Παπαστεργίου: Εφιάλτης οι κυβερνοεπιθέσεις, θωρακισμένη η εκλογική διαδικασία",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-15T18:08:58.141Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/d-papastergioy-efialtis-oi-kyvernoepitheseis-thorakismeni-i-eklogiki-diadikasia"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
