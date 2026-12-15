@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261215052857-news-sto-pasok-epimenoyn-stin-paraitisi-toy-kyriakoy-mitsotaki-anoichto-to-endechomeno-protasis-dyspistias",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/sto-pasok-epimenoyn-stin-paraitisi-toy-kyriakoy-mitsotaki-anoichto-to-endechomeno-protasis-dyspistias",
-      "title": "Στο ΠΑΣΟΚ επιμένουν στην παραίτηση του Κυριάκου Μητσοτάκη: Ανοιχτό το ενδεχόμενο πρότασης δυσπιστίας",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/yge.jpg",
-      "text": "Στο ΠΑΣΟΚ επιμένουν στην παραίτηση του Κυριάκου Μητσοτάκη: Ανοιχτό το ενδεχόμενο πρότασης δυσπιστίας",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-15T05:28:57.585Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/sto-pasok-epimenoyn-stin-paraitisi-toy-kyriakoy-mitsotaki-anoichto-to-endechomeno-protasis-dyspistias"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261215052857-news-sto-pasok-epimenoyn-stin-paraitisi-toy-kyriakoy-mitsotaki-anoichto-to-endechomeno-protasis-dyspistias",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/sto-pasok-epimenoyn-stin-paraitisi-toy-kyriakoy-mitsotaki-anoichto-to-endechomeno-protasis-dyspistias",
+      "title": "Στο ΠΑΣΟΚ επιμένουν στην παραίτηση του Κυριάκου Μητσοτάκη: Ανοιχτό το ενδεχόμενο πρότασης δυσπιστίας",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/yge.jpg",
+      "text": "Στο ΠΑΣΟΚ επιμένουν στην παραίτηση του Κυριάκου Μητσοτάκη: Ανοιχτό το ενδεχόμενο πρότασης δυσπιστίας",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-15T05:28:57.585Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/sto-pasok-epimenoyn-stin-paraitisi-toy-kyriakoy-mitsotaki-anoichto-to-endechomeno-protasis-dyspistias",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293260890156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293260890156174",
+          "at": "2026-12-15T05:29:17.784Z"
+        }
+      }
     },
     {
       "id": "20261215052752-news-skandalo-ypoklopon-ta-stoicheia-toy-ntilian-sto-mikroskopio-toy-areioy-pagoy",
@@ -4575,29 +4582,6 @@
           "id": "202690759587075_122292167834156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292167834156174",
           "at": "2026-12-06T17:26:02.992Z"
-        }
-      }
-    },
-    {
-      "id": "20261206163909-news-syndromo-orasis-ypologisti-pos-prokaleitai-ta-charaktiristika-toy-kai-pos-antimetopizetai",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ygeia/syndromo-orasis-ypologisti-pos-prokaleitai-ta-charaktiristika-toy-kai-pos-antimetopizetai",
-      "title": "Σύνδρομο όρασης υπολογιστή: Πως προκαλείται, τα χαρακτηριστικά του και πως αντιμετωπίζεται",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/matia-ypologistes-orase-pexels.jpg",
-      "text": "Σύνδρομο όρασης υπολογιστή: Πως προκαλείται, τα χαρακτηριστικά του και πως αντιμετωπίζεται",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-06T16:39:09.199Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ygeia/syndromo-orasis-ypologisti-pos-prokaleitai-ta-charaktiristika-toy-kai-pos-antimetopizetai",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292163688156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292163688156174",
-          "at": "2026-12-06T16:39:27.472Z"
         }
       }
     }
