@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261215152818-news-ayta-einai-ta-nea-chartonomismata-toy-eyro-pote-tha-kykloforisoyn",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/ayta-einai-ta-nea-chartonomismata-toy-eyro-pote-tha-kykloforisoyn",
-      "title": "Αυτά είναι τα νέα χαρτονομίσματα του ευρώ – Πότε θα κυκλοφορήσουν",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/ekt_1.jpg",
-      "text": "Αυτά είναι τα νέα χαρτονομίσματα του ευρώ – Πότε θα κυκλοφορήσουν",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-15T15:28:18.369Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/ayta-einai-ta-nea-chartonomismata-toy-eyro-pote-tha-kykloforisoyn"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261215152818-news-ayta-einai-ta-nea-chartonomismata-toy-eyro-pote-tha-kykloforisoyn",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/ayta-einai-ta-nea-chartonomismata-toy-eyro-pote-tha-kykloforisoyn",
+      "title": "Αυτά είναι τα νέα χαρτονομίσματα του ευρώ – Πότε θα κυκλοφορήσουν",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/ekt_1.jpg",
+      "text": "Αυτά είναι τα νέα χαρτονομίσματα του ευρώ – Πότε θα κυκλοφορήσουν",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-15T15:28:18.369Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/ayta-einai-ta-nea-chartonomismata-toy-eyro-pote-tha-kykloforisoyn",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293319666156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293319666156174",
+          "at": "2026-12-15T15:28:37.630Z"
+        }
+      }
     },
     {
       "id": "20261215152212-news-irakleio-efodos-tis-el-as-stis-fylakes-tis-n-alikarnassoy-kai-syllipsi-2-toyrkon-kratoymenon",
@@ -4577,29 +4584,6 @@
           "id": "202690759587075_122292345488156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292345488156174",
           "at": "2026-12-08T05:44:53.460Z"
-        }
-      }
-    },
-    {
-      "id": "20261207214953-news-irakleio-me-dakrya-sta-matia-apochairetisan-ton-panagioti-fragkioydaki-foto",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/irakleio-me-dakrya-sta-matia-apochairetisan-ton-panagioti-fragkioydaki-foto",
-      "title": "Ηράκλειο: Με δάκρυα στα μάτια αποχαιρέτησαν τον Παναγιώτη Φραγκιουδάκη (Φωτο)",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/9ade17c8-7e10-4461-a7ad-25fdd7bd6110.jpg",
-      "text": "Ηράκλειο: Με δάκρυα στα μάτια αποχαιρέτησαν τον Παναγιώτη Φραγκιουδάκη (Φωτο)",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-07T21:49:53.498Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/irakleio-me-dakrya-sta-matia-apochairetisan-ton-panagioti-fragkioydaki-foto",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292306212156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292306212156174",
-          "at": "2026-12-07T21:50:09.793Z"
         }
       }
     }
