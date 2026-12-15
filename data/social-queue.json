@@ -1,38 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261215224933-news-kostis-chatzidakis-apo-ti-voyli-i-ellada-den-prepei-na-gyrisei-piso",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/kostis-chatzidakis-apo-ti-voyli-i-ellada-den-prepei-na-gyrisei-piso",
-      "title": "Κωστής Χατζηδάκης από τη Βουλή: Η Ελλάδα δεν πρέπει να γυρίσει πίσω",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/xatzhdakhs-boylh.jpg",
-      "text": "Κωστής Χατζηδάκης από τη Βουλή: Η Ελλάδα δεν πρέπει να γυρίσει πίσω",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-15T22:49:33.721Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/ellada/kostis-chatzidakis-apo-ti-voyli-i-ellada-den-prepei-na-gyrisei-piso"
-    },
-    {
-      "id": "20261215224903-news-dimitris-koytsoympas-pros-kyvernisi-tha-logodotisete-thelete-den-thelete-kai-tha-logodotisete-gia-ola",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/dimitris-koytsoympas-pros-kyvernisi-tha-logodotisete-thelete-den-thelete-kai-tha-logodotisete-gia-ola",
-      "title": "Δημήτρης Κουτσούμπας προς κυβέρνηση: Θα λογοδοτήσετε θέλετε δεν θέλετε και θα λογοδοτήσετε για όλα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/doc-20261215-32753326-261215proypologismos21-1024x683.jpg",
-      "text": "Δημήτρης Κουτσούμπας προς κυβέρνηση: Θα λογοδοτήσετε θέλετε δεν θέλετε και θα λογοδοτήσετε για όλα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-15T22:49:03.803Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/ellada/dimitris-koytsoympas-pros-kyvernisi-tha-logodotisete-thelete-den-thelete-kai-tha-logodotisete-gia-ola"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -47,6 +15,52 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261215224933-news-kostis-chatzidakis-apo-ti-voyli-i-ellada-den-prepei-na-gyrisei-piso",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/kostis-chatzidakis-apo-ti-voyli-i-ellada-den-prepei-na-gyrisei-piso",
+      "title": "Κωστής Χατζηδάκης από τη Βουλή: Η Ελλάδα δεν πρέπει να γυρίσει πίσω",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/xatzhdakhs-boylh.jpg",
+      "text": "Κωστής Χατζηδάκης από τη Βουλή: Η Ελλάδα δεν πρέπει να γυρίσει πίσω",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-15T22:49:33.721Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ellada/kostis-chatzidakis-apo-ti-voyli-i-ellada-den-prepei-na-gyrisei-piso",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293360268156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293360268156174",
+          "at": "2026-12-15T22:49:54.670Z"
+        }
+      }
+    },
+    {
+      "id": "20261215224903-news-dimitris-koytsoympas-pros-kyvernisi-tha-logodotisete-thelete-den-thelete-kai-tha-logodotisete-gia-ola",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/dimitris-koytsoympas-pros-kyvernisi-tha-logodotisete-thelete-den-thelete-kai-tha-logodotisete-gia-ola",
+      "title": "Δημήτρης Κουτσούμπας προς κυβέρνηση: Θα λογοδοτήσετε θέλετε δεν θέλετε και θα λογοδοτήσετε για όλα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/doc-20261215-32753326-261215proypologismos21-1024x683.jpg",
+      "text": "Δημήτρης Κουτσούμπας προς κυβέρνηση: Θα λογοδοτήσετε θέλετε δεν θέλετε και θα λογοδοτήσετε για όλα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-15T22:49:03.803Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ellada/dimitris-koytsoympas-pros-kyvernisi-tha-logodotisete-thelete-den-thelete-kai-tha-logodotisete-gia-ola",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293360280156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293360280156174",
+          "at": "2026-12-15T22:49:57.923Z"
+        }
+      }
     },
     {
       "id": "20261215224819-news-tramp-se-erntogan-ta-f-35-kai-ta-f-16-sas-einai-etoima-tha-ta-paralavete-syntoma",
@@ -4570,52 +4584,6 @@
           "id": "202690759587075_122292528404156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292528404156174",
           "at": "2026-12-09T14:33:16.752Z"
-        }
-      }
-    },
-    {
-      "id": "20261209143150-video-ooEg-5cnabA",
-      "kind": "video",
-      "ref": "ooEg-5cnabA",
-      "title": "Κ. Λουκόπουλος: Γερμανία χωρίς «τείχος προστασίας» απέναντι στην ακροδεξιά, επηρεάζει όλη την Ευρώπη",
-      "image": "https://i.ytimg.com/vi/ooEg-5cnabA/maxresdefault.jpg",
-      "text": "Κ. Λουκόπουλος: Γερμανία χωρίς «τείχος προστασίας» απέναντι στην ακροδεξιά, επηρεάζει όλη την Ευρώπη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-09T14:31:50.781Z",
-      "by": "",
-      "link": "https://newshubmedia.gr/video/ooEg-5cnabA-k-loukopoulos-germania-choris-teichos-prostasias",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292528314156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292528314156174",
-          "at": "2026-12-09T14:32:20.921Z"
-        }
-      }
-    },
-    {
-      "id": "20261209095503-news-forologikes-ekkremotites-eos-to-telos-toy-2026-tropopoiitikes-diloseis-kai-kalypsi-tekmirion",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/forologikes-ekkremotites-eos-to-telos-toy-2026-tropopoiitikes-diloseis-kai-kalypsi-tekmirion",
-      "title": "Φορολογικές εκκρεμότητες έως το τέλος του 2026: Τροποποιητικές δηλώσεις και κάλυψη τεκμηρίων",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/demosio-phorologika.jpg",
-      "text": "Φορολογικές εκκρεμότητες έως το τέλος του 2026: Τροποποιητικές δηλώσεις και κάλυψη τεκμηρίων",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-09T09:55:03.954Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/forologikes-ekkremotites-eos-to-telos-toy-2026-tropopoiitikes-diloseis-kai-kalypsi-tekmirion",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292500594156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292500594156174",
-          "at": "2026-12-09T09:55:19.295Z"
         }
       }
     }
