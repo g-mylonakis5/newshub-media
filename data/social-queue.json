@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261215181510-news-kyvernoepithesi-sti-megalyteri-platforma-ilektronikon-pliromon-tis-ispanias",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/kyvernoepithesi-sti-megalyteri-platforma-ilektronikon-pliromon-tis-ispanias",
+      "title": "Κυβερνοεπίθεση στη μεγαλύτερη πλατφόρμα ηλεκτρονικών πληρωμών της Ισπανίας",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/kivernoepithesi-rende.jpg",
+      "text": "Κυβερνοεπίθεση στη μεγαλύτερη πλατφόρμα ηλεκτρονικών πληρωμών της Ισπανίας",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-15T18:15:10.641Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/kyvernoepithesi-sti-megalyteri-platforma-ilektronikon-pliromon-tis-ispanias"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
