@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261215150647-news-tameio-anakampsis-prasino-fos-tis-komision-gia-11-32-dis-eyro-stin-ellada-sto-100-i-aporrofisi-kondylion",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/tameio-anakampsis-prasino-fos-tis-komision-gia-11-32-dis-eyro-stin-ellada-sto-100-i-aporrofisi-kondylion",
+      "title": "Ταμείο Ανάκαμψης: «Πράσινο φως» της Κομισιόν για 11,32 δισ. ευρώ στην Ελλάδα - Στο 100% η απορρόφηση κονδυλίων",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/comission_arthro.jpg",
+      "text": "Ταμείο Ανάκαμψης: «Πράσινο φως» της Κομισιόν για 11,32 δισ. ευρώ στην Ελλάδα - Στο 100% η απορρόφηση κονδυλίων",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-15T15:06:47.901Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/tameio-anakampsis-prasino-fos-tis-komision-gia-11-32-dis-eyro-stin-ellada-sto-100-i-aporrofisi-kondylion"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
