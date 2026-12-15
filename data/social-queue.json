@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261215150358-news-i-proti-antidrasi-netaniachoy-gia-tin-exetastiki-tis-7is-oktovrioy-prokathorismena-ta-symperasmata-tis-thelei-na-dichasei-ton-lao-anaferei",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/i-proti-antidrasi-netaniachoy-gia-tin-exetastiki-tis-7is-oktovrioy-prokathorismena-ta-symperasmata-tis-thelei-na-dichasei-ton-lao-anaferei",
+      "title": "Η πρώτη αντίδραση Νετανιάχου για την εξεταστική της 7ης Οκτωβρίου: Προκαθορισμένα τα συμπεράσματά της, θέλει να διχάσει τον λαό, αναφέρει",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/maketa-netanyahu.jpg",
+      "text": "Η πρώτη αντίδραση Νετανιάχου για την εξεταστική της 7ης Οκτωβρίου: Προκαθορισμένα τα συμπεράσματά της, θέλει να διχάσει τον λαό, αναφέρει",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-15T15:03:58.734Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/i-proti-antidrasi-netaniachoy-gia-tin-exetastiki-tis-7is-oktovrioy-prokathorismena-ta-symperasmata-tis-thelei-na-dichasei-ton-lao-anaferei"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
