@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261215053003-news-meta-to-skandalo-me-ta-spitakia-erchontai-ta-ydrometra-sto-mikroskopio-erga-500-ekat-eyro-anoigoyn-xana-oi-fakeloi-ton-symvaseon",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/meta-to-skandalo-me-ta-spitakia-erchontai-ta-ydrometra-sto-mikroskopio-erga-500-ekat-eyro-anoigoyn-xana-oi-fakeloi-ton-symvaseon",
+      "title": "Μετά το σκάνδαλο με τα \"σπιτάκια\" έρχονται τα υδρόμετρα-Στο μικροσκόπιο έργα 500 εκατ. ευρώ-Ανοίγουν ξανά οι φάκελοι των συμβάσεων",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/njyhssyhnjnjs-m.jpg",
+      "text": "Μετά το σκάνδαλο με τα \"σπιτάκια\" έρχονται τα υδρόμετρα-Στο μικροσκόπιο έργα 500 εκατ. ευρώ-Ανοίγουν ξανά οι φάκελοι των συμβάσεων",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-15T05:30:03.652Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/meta-to-skandalo-me-ta-spitakia-erchontai-ta-ydrometra-sto-mikroskopio-erga-500-ekat-eyro-anoigoyn-xana-oi-fakeloi-ton-symvaseon"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
