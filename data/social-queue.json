@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261215154346-news-kina-chalaronei-toys-periorismoys-ston-exoteriko-daneismo",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/kina-chalaronei-toys-periorismoys-ston-exoteriko-daneismo",
+      "title": "Κίνα: Χαλαρώνει τους περιορισμούς στον εξωτερικό δανεισμό",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/fjyygf.jpg",
+      "text": "Κίνα: Χαλαρώνει τους περιορισμούς στον εξωτερικό δανεισμό",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-15T15:43:46.567Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/kina-chalaronei-toys-periorismoys-ston-exoteriko-daneismo"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
