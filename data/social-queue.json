@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261215224731-news-o-nikos-androylakis-zitise-apo-to-vima-tis-voylis-paraitisi-mitsotaki-alla-ochi-ekloges-to-paichnidi-teleiose-i-eyp-leitoyrgise-to-predator-nai-i-ochi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/o-nikos-androylakis-zitise-apo-to-vima-tis-voylis-paraitisi-mitsotaki-alla-ochi-ekloges-to-paichnidi-teleiose-i-eyp-leitoyrgise-to-predator-nai-i-ochi",
-      "title": "Ο Νίκος Ανδρουλάκης ζήτησε από το βήμα της Βουλής παραίτηση Μητσοτάκη αλλά όχι εκλογές: «Το παιχνίδι τελείωσε, η ΕΥΠ λειτούργησε το Predator ναι ή όχι;»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/andrukais56-xrm.jpg",
-      "text": "Ο Νίκος Ανδρουλάκης ζήτησε από το βήμα της Βουλής παραίτηση Μητσοτάκη αλλά όχι εκλογές: «Το παιχνίδι τελείωσε, η ΕΥΠ λειτούργησε το Predator ναι ή όχι;»",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-15T22:47:31.274Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/ellada/o-nikos-androylakis-zitise-apo-to-vima-tis-voylis-paraitisi-mitsotaki-alla-ochi-ekloges-to-paichnidi-teleiose-i-eyp-leitoyrgise-to-predator-nai-i-ochi"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261215224731-news-o-nikos-androylakis-zitise-apo-to-vima-tis-voylis-paraitisi-mitsotaki-alla-ochi-ekloges-to-paichnidi-teleiose-i-eyp-leitoyrgise-to-predator-nai-i-ochi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/o-nikos-androylakis-zitise-apo-to-vima-tis-voylis-paraitisi-mitsotaki-alla-ochi-ekloges-to-paichnidi-teleiose-i-eyp-leitoyrgise-to-predator-nai-i-ochi",
+      "title": "Ο Νίκος Ανδρουλάκης ζήτησε από το βήμα της Βουλής παραίτηση Μητσοτάκη αλλά όχι εκλογές: «Το παιχνίδι τελείωσε, η ΕΥΠ λειτούργησε το Predator ναι ή όχι;»",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/andrukais56-xrm.jpg",
+      "text": "Ο Νίκος Ανδρουλάκης ζήτησε από το βήμα της Βουλής παραίτηση Μητσοτάκη αλλά όχι εκλογές: «Το παιχνίδι τελείωσε, η ΕΥΠ λειτούργησε το Predator ναι ή όχι;»",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-15T22:47:31.274Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ellada/o-nikos-androylakis-zitise-apo-to-vima-tis-voylis-paraitisi-mitsotaki-alla-ochi-ekloges-to-paichnidi-teleiose-i-eyp-leitoyrgise-to-predator-nai-i-ochi",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293359956156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293359956156174",
+          "at": "2026-12-15T22:47:47.955Z"
+        }
+      }
     },
     {
       "id": "20261215224627-news-i-prosvlitiki-ataka-tramp-sto-deipno-ton-g20-yparchoyn-kapoioi-igetes-poy-den-toys-sevomai-oyte-sto-elachisto",
@@ -4577,29 +4584,6 @@
           "id": "202690759587075_122292500504156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292500504156174",
           "at": "2026-12-09T09:54:43.656Z"
-        }
-      }
-    },
-    {
-      "id": "20261209093719-news-nvidia-sti-dimosiotita-oi-dialogoi-gia-tin-paranomi-metafora-ton-tsip-sti-kina-o-rolos-tis-omorfis-afentikinas",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/nvidia-sti-dimosiotita-oi-dialogoi-gia-tin-paranomi-metafora-ton-tsip-sti-kina-o-rolos-tis-omorfis-afentikinas",
-      "title": "Nvidia: Στη δημοσιότητα οι διάλογοι για την παράνομη μεταφορά των τσιπ στη Κίνα -Ο ρόλος της «όμορφης αφεντικίνας»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/nvidia-tsip.jpg",
-      "text": "Nvidia: Στη δημοσιότητα οι διάλογοι για την παράνομη μεταφορά των τσιπ στη Κίνα -Ο ρόλος της «όμορφης αφεντικίνας»",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-09T09:37:19.220Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/nvidia-sti-dimosiotita-oi-dialogoi-gia-tin-paranomi-metafora-ton-tsip-sti-kina-o-rolos-tis-omorfis-afentikinas",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292499418156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292499418156174",
-          "at": "2026-12-09T09:37:36.486Z"
         }
       }
     }
