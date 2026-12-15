@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261215151728-news-tessera-erga-ydreysis-kai-apocheteysis-proypologismoy-12-86-ekat-eyro-diekdikei-i-deya-malevizioy-meso-toy-espa",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/tessera-erga-ydreysis-kai-apocheteysis-proypologismoy-12-86-ekat-eyro-diekdikei-i-deya-malevizioy-meso-toy-espa",
-      "title": "Τέσσερα έργα ύδρευσης και αποχέτευσης προϋπολογισμού 12,86 εκατ. ευρώ διεκδικεί η ΔΕΥΑ Μαλεβιζίου μέσω του ΕΣΠΑ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/ypoboles-deuam-1.jpg",
-      "text": "Τέσσερα έργα ύδρευσης και αποχέτευσης προϋπολογισμού 12,86 εκατ. ευρώ διεκδικεί η ΔΕΥΑ Μαλεβιζίου μέσω του ΕΣΠΑ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-15T15:17:28.486Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/tessera-erga-ydreysis-kai-apocheteysis-proypologismoy-12-86-ekat-eyro-diekdikei-i-deya-malevizioy-meso-toy-espa"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261215151728-news-tessera-erga-ydreysis-kai-apocheteysis-proypologismoy-12-86-ekat-eyro-diekdikei-i-deya-malevizioy-meso-toy-espa",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/tessera-erga-ydreysis-kai-apocheteysis-proypologismoy-12-86-ekat-eyro-diekdikei-i-deya-malevizioy-meso-toy-espa",
+      "title": "Τέσσερα έργα ύδρευσης και αποχέτευσης προϋπολογισμού 12,86 εκατ. ευρώ διεκδικεί η ΔΕΥΑ Μαλεβιζίου μέσω του ΕΣΠΑ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/ypoboles-deuam-1.jpg",
+      "text": "Τέσσερα έργα ύδρευσης και αποχέτευσης προϋπολογισμού 12,86 εκατ. ευρώ διεκδικεί η ΔΕΥΑ Μαλεβιζίου μέσω του ΕΣΠΑ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-15T15:17:28.486Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/tessera-erga-ydreysis-kai-apocheteysis-proypologismoy-12-86-ekat-eyro-diekdikei-i-deya-malevizioy-meso-toy-espa",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293317590156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293317590156174",
+          "at": "2026-12-15T15:17:57.509Z"
+        }
+      }
     },
     {
       "id": "20261215151627-news-epekteinetai-i-epidotisi-kaysimon-mechri-tis-7-ianoyarioy-2027-eos-40-lepta-to-litro-sto-petrelaio-thermansis",
@@ -4577,28 +4584,6 @@
           "id": "202690759587075_122292305714156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292305714156174",
           "at": "2026-12-07T21:47:20.443Z"
-        }
-      }
-    },
-    {
-      "id": "20261207211817-news-i-perifereia-kritis-ston-eyropaiko-dialogo-gia-to-mellon-ton-ydatinon-poron-tis-mesogeioy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/i-perifereia-kritis-ston-eyropaiko-dialogo-gia-to-mellon-ton-ydatinon-poron-tis-mesogeioy",
-      "title": "Η Περιφέρεια Κρήτης στον ευρωπαϊκό διάλογο για το μέλλον των υδάτινων πόρων της Μεσογείου",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/dialogue4nature2.jpg",
-      "text": "Η Περιφέρεια Κρήτης στον ευρωπαϊκό διάλογο για το μέλλον των υδάτινων πόρων της Μεσογείου",
-      "targets": [
-        "facebook"
-      ],
-      "status": "done",
-      "at": "2026-12-07T21:18:17.997Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/i-perifereia-kritis-ston-eyropaiko-dialogo-gia-to-mellon-ton-ydatinon-poron-tis-mesogeioy",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292303014156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292303014156174",
-          "at": "2026-12-07T21:18:36.937Z"
         }
       }
     }
