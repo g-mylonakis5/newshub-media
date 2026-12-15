@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261215153048-news-ecofin-ayxisi-foron-sta-tsigara-forologisi-gia-proti-fora-sta-ilektronika-tsigara",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/ecofin-ayxisi-foron-sta-tsigara-forologisi-gia-proti-fora-sta-ilektronika-tsigara",
+      "title": "Ecofin: Αύξηση φόρων στα τσιγάρα – Φορολόγηση για πρώτη φορά στα ηλεκτρονικά τσιγάρα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/kapnika.jpg",
+      "text": "Ecofin: Αύξηση φόρων στα τσιγάρα – Φορολόγηση για πρώτη φορά στα ηλεκτρονικά τσιγάρα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-15T15:30:48.236Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/ecofin-ayxisi-foron-sta-tsigara-forologisi-gia-proti-fora-sta-ilektronika-tsigara"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
