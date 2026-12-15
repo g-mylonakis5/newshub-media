@@ -47,15 +47,25 @@ jobs:
       - name: Τα πηγαία του public/ πίσω στην έκδοση του git
         run: git checkout -- public/
 
+      # ΠΡΙΝ το χτίσιμο, όχι μετά. Ήταν ανάποδα και ο Φύλακας έσκαγε σε
+      # κάθε τρέξιμο με «Cannot find module 'sharp'» — από τις 5 Δεκ 2026
+      # ως τις 13 καμία επιτυχία, άρα καμία εικόνα δεν μετρήθηκε ποτέ.
+      - name: Εξαρτήσεις
+        id: exartiseis
+        continue-on-error: true
+        run: npm ci
+
+      # «continue-on-error» και εδώ: αν σκάσει το χτίσιμο, ο Φύλακας
+      # πέθαινε ΠΡΙΝ φτάσει στην ειδοποίηση — δηλαδή η βλάβη του ίδιου
+      # του φύλακα ήταν αόρατη. Ακριβώς αυτό έγινε για 8 μέρες.
       - name: Χτίσιμο
+        id: xtisimo
+        continue-on-error: true
         env:
           ADMIN_PUBLIC: '1'
           # The index does not matter here — we are measuring images.
           EVRETIRIO_LEPTA: '10000'
         run: npm run build
-
-      - name: Εξαρτήσεις
-        run: npm ci
 
       - name: Chromium
         run: npx playwright install --with-deps chromium
@@ -67,7 +77,7 @@ jobs:
 
       # ---- the alert ----
       - name: Ειδοποίηση αν κάτι έπεσε
-        if: steps.zontano.outcome == 'failure' || steps.eikones.outcome == 'failure' || steps.deltio.outcome == 'failure'
+        if: always() && (steps.zontano.outcome == 'failure' || steps.eikones.outcome == 'failure' || steps.deltio.outcome == 'failure' || steps.xtisimo.outcome == 'failure' || steps.exartiseis.outcome == 'failure')
         env:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
@@ -75,6 +85,8 @@ jobs:
           ZONTANO: ${{ steps.zontano.outcome }}
           EIKONES: ${{ steps.eikones.outcome }}
           DELTIO: ${{ steps.deltio.outcome }}
+          XTISIMO: ${{ steps.xtisimo.outcome }}
+          EXARTISEIS: ${{ steps.exartiseis.outcome }}
         run: |
           # Ένα issue ΑΝΑ πρόβλημα, όχι ένα για όλα: δύο ανεξάρτητες
           # βλάβες δεν κλείνουν μαζί, και η ετικέτα λέει τι έσπασε.
@@ -112,6 +124,13 @@ jobs:
               'Πέρασε μέρα δελτίου χωρίς αποστολή'
           fi
 
+          # Ο φύλακας που φυλάει τον εαυτό του. Αν δεν χτίζεται το site
+          # εδώ, ΚΑΝΕΝΑΣ από τους υπόλοιπους ελέγχους δεν τρέχει.
+          if [ "$XTISIMO" = 'failure' ] || [ "$EXARTISEIS" = 'failure' ]; then
+            eidopoiise 'fylakas-espase' 'Ο Φύλακας δεν τρέχει' \
+              'Ο ίδιος ο έλεγχος σκάει — οι υπόλοιποι έλεγχοι δεν γίνονται'
+          fi
+
       # The run goes red at the end, after the issue is written. A green
       # run over a real fault is worse than no check at all.
       - name: Το αποτέλεσμα
@@ -121,6 +140,8 @@ jobs:
           if [ '${{ steps.zontano.outcome }}' = 'failure' ]; then BAD="$BAD ζωντανό-site"; fi
           if [ '${{ steps.eikones.outcome }}' = 'failure' ]; then BAD="$BAD εικόνες"; fi
           if [ '${{ steps.deltio.outcome }}' = 'failure' ]; then BAD="$BAD δελτίο"; fi
+          if [ '${{ steps.xtisimo.outcome }}' = 'failure' ]; then BAD="$BAD χτίσιμο"; fi
+          if [ '${{ steps.exartiseis.outcome }}' = 'failure' ]; then BAD="$BAD εξαρτήσεις"; fi
 
           if [ -n "$BAD" ]; then
             echo "Έπεσαν:$BAD" >&2
