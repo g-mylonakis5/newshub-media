@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261215224627-news-i-prosvlitiki-ataka-tramp-sto-deipno-ton-g20-yparchoyn-kapoioi-igetes-poy-den-toys-sevomai-oyte-sto-elachisto",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/i-prosvlitiki-ataka-tramp-sto-deipno-ton-g20-yparchoyn-kapoioi-igetes-poy-den-toys-sevomai-oyte-sto-elachisto",
-      "title": "Η προσβλητική ατάκα Τραμπ στο δείπνο των G20: «Υπάρχουν κάποιοι ηγέτες που δεν τους σέβομαι ούτε στο ελάχιστο»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/trr.jpg",
-      "text": "Η προσβλητική ατάκα Τραμπ στο δείπνο των G20: «Υπάρχουν κάποιοι ηγέτες που δεν τους σέβομαι ούτε στο ελάχιστο»",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-15T22:46:27.549Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kosmos/i-prosvlitiki-ataka-tramp-sto-deipno-ton-g20-yparchoyn-kapoioi-igetes-poy-den-toys-sevomai-oyte-sto-elachisto"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261215224627-news-i-prosvlitiki-ataka-tramp-sto-deipno-ton-g20-yparchoyn-kapoioi-igetes-poy-den-toys-sevomai-oyte-sto-elachisto",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/i-prosvlitiki-ataka-tramp-sto-deipno-ton-g20-yparchoyn-kapoioi-igetes-poy-den-toys-sevomai-oyte-sto-elachisto",
+      "title": "Η προσβλητική ατάκα Τραμπ στο δείπνο των G20: «Υπάρχουν κάποιοι ηγέτες που δεν τους σέβομαι ούτε στο ελάχιστο»",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/trr.jpg",
+      "text": "Η προσβλητική ατάκα Τραμπ στο δείπνο των G20: «Υπάρχουν κάποιοι ηγέτες που δεν τους σέβομαι ούτε στο ελάχιστο»",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-15T22:46:27.549Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kosmos/i-prosvlitiki-ataka-tramp-sto-deipno-ton-g20-yparchoyn-kapoioi-igetes-poy-den-toys-sevomai-oyte-sto-elachisto",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293359872156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293359872156174",
+          "at": "2026-12-15T22:46:43.793Z"
+        }
+      }
     },
     {
       "id": "20261215224549-news-allazoyn-ta-dedomena-sto-eyropaiko-podosfairo-oi-epta-arches-tis-uefa",
@@ -4577,29 +4584,6 @@
           "id": "202690759587075_122292499418156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292499418156174",
           "at": "2026-12-09T09:37:36.486Z"
-        }
-      }
-    },
-    {
-      "id": "20261209093631-news-vraveia-psat-2026-tentogloy-kai-karalis-moirastikan-ton-titlo-toy-kalyteroy-athliti-tis-chronias",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/athlitika/vraveia-psat-2026-tentogloy-kai-karalis-moirastikan-ton-titlo-toy-kalyteroy-athliti-tis-chronias",
-      "title": "Βραβεία ΠΣΑΤ 2026: Τεντόγλου και Καραλής μοιράστηκαν τον τίτλο του καλύτερου αθλητή της χρονιάς",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/7197480-1024x682.jpg",
-      "text": "Βραβεία ΠΣΑΤ 2026: Τεντόγλου και Καραλής μοιράστηκαν τον τίτλο του καλύτερου αθλητή της χρονιάς",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-09T09:36:31.320Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/athlitika/vraveia-psat-2026-tentogloy-kai-karalis-moirastikan-ton-titlo-toy-kalyteroy-athliti-tis-chronias",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292499304156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292499304156174",
-          "at": "2026-12-09T09:36:49.876Z"
         }
       }
     }
