@@ -1,5 +1,29 @@
 [
   {
+    "id": "meteora-i-anakalypsi-ton-leipsanon-ton-dyo-osion-ktitoron-tis-monis-varlaam-theofanoys-kai-nektarioy",
+    "title": "Μετέωρα: Η ανακάλυψη των λειψάνων των δύο Οσίων κτητόρων της Μονής Βαρλαάμ, Θεοφάνους και Νεκταρίου",
+    "url": "https://www.newshub.gr/el/ellada/meteora-i-anakalypsi-ton-leipsanon-ton-dyo-osion-ktitoron-tis-monis-varlaam-theofanoys-kai-nektarioy",
+    "date": "2026-12-15T12:50:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/barlall.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/15-12/barlall.jpg",
+    "summary": "Μια φθορά στο δάπεδο ενός παρεκκλησιού, που προκλήθηκε από την υγρασία, στάθηκε η αφορμή για μια σημαντική ανακάλυψη στην εκκλησιαστική ιστορία των Μετεώρων....",
+    "author": null,
+    "featured": false
+  },
+  {
+    "id": "mnimonio-synergasias-ite-kai-emy-akrivesteri-prognosi-gia-ti-thalassa-kai-tis-aktes-tis-kritis",
+    "title": "Μνημόνιο Συνεργασίας ΙΤΕ και ΕΜΥ: Ακριβέστερη πρόγνωση για τη θάλασσα και τις ακτές της Κρήτης",
+    "url": "https://www.newshub.gr/el/kriti/mnimonio-synergasias-ite-kai-emy-akrivesteri-prognosi-gia-ti-thalassa-kai-tis-aktes-tis-kritis",
+    "date": "2026-12-15T12:45:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/1---2026-12-15t143615.693.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/15-12/1---2026-12-15t143615.693.jpg",
+    "summary": "Το Ίδρυμα Τεχνολογίας και Έρευνας (ΙΤΕ) και η Εθνική Μετεωρολογική Υπηρεσία (ΕΜΥ) υπέγραψαν Μνημόνιο Συνεργασίας την Παρασκευή 11 Δεκεμβρίου 2026, ...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "enteinontai-ta-senaria-poy-theloyn-ton-marko-roympio-na-diekdikei-tin-proedria-stis-ipa-to-2028",
     "title": "Εντείνονται τα σενάρια που θέλουν τον Μάρκο Ρούμπιο να διεκδικεί την προεδρία στις ΗΠΑ το 2028",
     "url": "https://www.newshub.gr/el/kosmos/enteinontai-ta-senaria-poy-theloyn-ton-marko-roympio-na-diekdikei-tin-proedria-stis-ipa-to-2028",
@@ -7204,30 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/ekrixi-sximatari.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/10-12/ekrixi-sximatari.jpg",
     "summary": "Σε δύο συλλήψεις προχώρησε η Αστυνομία για την έκρηξη που σημειώθηκε σε εργοστάσιο υγραερίου στο Σχηματάρι. Σύμφωνα με πληροφορίες πρόκειται για τον ιδιοκτήτ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "eody-entopistikan-stin-ellada-tria-kroysmata-tis-neas-ypoparallagis-toy-koronoioy",
-    "title": "ΕΟΔΥ: Εντοπίστηκαν στην Ελλάδα τρία κρούσματα της νέας υποπαραλλαγής του κορονοϊού",
-    "url": "https://www.newshub.gr/el/ygeia/eody-entopistikan-stin-ellada-tria-kroysmata-tis-neas-ypoparallagis-toy-koronoioy",
-    "date": "2026-12-10T17:38:00.000Z",
-    "category": "Υγεία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/ios-tehniti-noimosini.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/10-12/ios-tehniti-noimosini.jpg",
-    "summary": "Εντοπίστηκε και στην Ελλάδα η υποπαραλλαγή PJ.2.1 (Perijove), του κορονοϊού και συγκεκριμένα, τρία δείγματα βρέθηκαν θετικά, σύμφωνα με την επιδημιολογική έκ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "tsoytsoyras-synelifthi-andras-gia-paranomo-kynigi-lagoy-kataschethike-klemmeno-kai-parapoiimeno-oplo",
-    "title": "Τσούτσουρας: Συνελήφθη άνδρας για παράνομο κυνήγι λαγού-Κατασχέθηκε κλεμμένο και παραποιημένο όπλο",
-    "url": "https://www.newshub.gr/el/kriti/tsoytsoyras-synelifthi-andras-gia-paranomo-kynigi-lagoy-kataschethike-klemmeno-kai-parapoiimeno-oplo",
-    "date": "2026-12-10T17:30:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/930664410_1172386121840909_3228255429458452881_n.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/10-12/930664410_1172386121840909_3228255429458452881_n.jpg",
-    "summary": "Στη σύλληψη ενός άνδρα, ο οποίος εντοπίστηκε να κινείται με προβολέα σε περιοχή του Τσούτσουρα του Δήμου Μίνωα Πεδιάδας, προχώρησε Ομοσπονδιακός Θηροφύλακας ...",
     "author": null,
     "featured": false
   },
