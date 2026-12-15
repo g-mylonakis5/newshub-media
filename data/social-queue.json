@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261215152212-news-irakleio-efodos-tis-el-as-stis-fylakes-tis-n-alikarnassoy-kai-syllipsi-2-toyrkon-kratoymenon",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/irakleio-efodos-tis-el-as-stis-fylakes-tis-n-alikarnassoy-kai-syllipsi-2-toyrkon-kratoymenon",
-      "title": "Ηράκλειο: “Έφοδος” της ΕΛ.ΑΣ. στις φυλακές της Ν. Αλικαρνασσού και σύλληψη 2 Τούρκων κρατουμένων",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/dikasterio-erakleiou.jpg",
-      "text": "Ηράκλειο: “Έφοδος” της ΕΛ.ΑΣ. στις φυλακές της Ν. Αλικαρνασσού και σύλληψη 2 Τούρκων κρατουμένων",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-15T15:22:12.425Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/irakleio-efodos-tis-el-as-stis-fylakes-tis-n-alikarnassoy-kai-syllipsi-2-toyrkon-kratoymenon"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261215152212-news-irakleio-efodos-tis-el-as-stis-fylakes-tis-n-alikarnassoy-kai-syllipsi-2-toyrkon-kratoymenon",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/irakleio-efodos-tis-el-as-stis-fylakes-tis-n-alikarnassoy-kai-syllipsi-2-toyrkon-kratoymenon",
+      "title": "Ηράκλειο: “Έφοδος” της ΕΛ.ΑΣ. στις φυλακές της Ν. Αλικαρνασσού και σύλληψη 2 Τούρκων κρατουμένων",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/dikasterio-erakleiou.jpg",
+      "text": "Ηράκλειο: “Έφοδος” της ΕΛ.ΑΣ. στις φυλακές της Ν. Αλικαρνασσού και σύλληψη 2 Τούρκων κρατουμένων",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-15T15:22:12.425Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/irakleio-efodos-tis-el-as-stis-fylakes-tis-n-alikarnassoy-kai-syllipsi-2-toyrkon-kratoymenon",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293318484156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293318484156174",
+          "at": "2026-12-15T15:22:30.185Z"
+        }
+      }
     },
     {
       "id": "20261215152005-news-super-league-isopalo-2-2-to-paichnidi-kifisia-ofi",
@@ -4577,29 +4584,6 @@
           "id": "202690759587075_122292306212156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292306212156174",
           "at": "2026-12-07T21:50:09.793Z"
-        }
-      }
-    },
-    {
-      "id": "20261207214804-news-irakleio-kali-orexi-ena-vivlio-gia-tin-kritiki-diatrofi-tin-oikogeneia-kai-to-koino-trapezi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/istoria-politismos/irakleio-kali-orexi-ena-vivlio-gia-tin-kritiki-diatrofi-tin-oikogeneia-kai-to-koino-trapezi",
-      "title": "Ηράκλειο: «Καλή Όρεξη» – Ένα βιβλίο για την κρητική διατροφή, την οικογένεια και το κοινό τραπέζι",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/biblio.jpg",
-      "text": "Ηράκλειο: «Καλή Όρεξη» – Ένα βιβλίο για την κρητική διατροφή, την οικογένεια και το κοινό τραπέζι",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-07T21:48:04.879Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/istoria-politismos/irakleio-kali-orexi-ena-vivlio-gia-tin-kritiki-diatrofi-tin-oikogeneia-kai-to-koino-trapezi",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292305882156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292305882156174",
-          "at": "2026-12-07T21:48:22.911Z"
         }
       }
     }
