@@ -1,5 +1,29 @@
 [
   {
+    "id": "kyriakos-pierrakakis-apo-ti-voyli-i-ellada-ezise-tin-tragodia-den-axizei-na-zisei-kai-ti-farsa",
+    "title": "Κυριάκος Πιερρακάκης από τη Βουλή: Η Ελλάδα έζησε την τραγωδία, δεν αξίζει να ζήσει και τη φάρσα",
+    "url": "https://www.newshub.gr/el/ellada/kyriakos-pierrakakis-apo-ti-voyli-i-ellada-ezise-tin-tragodia-den-axizei-na-zisei-kai-ti-farsa",
+    "date": "2026-12-15T17:23:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/pierrakakis2-xrm.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/15-12/pierrakakis2-xrm.jpg",
+    "summary": "Με μια φράση που συμπυκνώνει το πολιτικό μήνυμα της ομιλίας του, «η Ελλάδα έζησε την τραγωδία, δεν αντέχει να ζήσει και τη φάρσα», ο υπουργός Εθν...",
+    "author": null,
+    "featured": false
+  },
+  {
+    "id": "kostis-chatzidakis-apo-ti-voyli-i-ellada-den-prepei-na-gyrisei-piso",
+    "title": "Κωστής Χατζηδάκης από τη Βουλή: Η Ελλάδα δεν πρέπει να γυρίσει πίσω",
+    "url": "https://www.newshub.gr/el/ellada/kostis-chatzidakis-apo-ti-voyli-i-ellada-den-prepei-na-gyrisei-piso",
+    "date": "2026-12-15T17:12:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/xatzhdakhs-boylh.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/15-12/xatzhdakhs-boylh.jpg",
+    "summary": "«Η Νέα Δημοκρατία δεν έχει τίποτα να κρύψει και κανέναν να καλύψει», τόνισε στην ομιλία του στη Βουλή, κατά τη συζήτηση για τον προϋπολογισμό, ο ...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "chania-apokalyptikes-martyries-sti-diki-gia-to-kykloma-emporias-vrefon-zeygari-katevale-30-000-eyro-kai-i-emvryometafora-den-egine-pote",
     "title": "Χανιά: Αποκαλυπτικές μαρτυρίες στη δίκη για το κύκλωμα εμπορίας βρεφών -Ζευγάρι κατέβαλε 30.000 ευρώ και η εμβρυομεταφορά δεν έγινε ποτέ",
     "url": "https://www.newshub.gr/el/kriti/chania-apokalyptikes-martyries-sti-diki-gia-to-kykloma-emporias-vrefon-zeygari-katevale-30-000-eyro-kai-i-emvryometafora-den-egine-pote",
@@ -7200,30 +7224,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/sakis-arnaoutoglou-epitropi-2026_-_rethymno_nea_1796896466.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/sakis-arnaoutoglou-epitropi-2026_-_rethymno_nea_1796896466.jpg",
     "summary": "Την παρατεταμένη αδράνεια της Ελληνικής Κυβέρνησης στην εφαρμογή του ευρωπαϊκού νομοθετικού πλαισίου για την ερασιτεχνική αλιεία αναφορικά με την καταχώριση,...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "toyrkia-ametavlita-ta-epitokia-en-meso-ragdaias-ptosis-ton-apothematikon",
-    "title": "Τουρκία: Αμετάβλητα τα επιτόκια εν μέσω ραγδαίας πτώσης των αποθεματικών",
-    "url": "https://www.newshub.gr/el/oikonomia/toyrkia-ametavlita-ta-epitokia-en-meso-ragdaias-ptosis-ton-apothematikon",
-    "date": "2026-12-11T05:34:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/cb_turkey-768x480.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/cb_turkey-768x480.jpg",
-    "summary": "Η κεντρική τράπεζα της Τουρκίας διατήρησε τα επιτόκια αμετάβλητα μετά την αύξηση του κόστους δανεισμού τον περασμένο μήνα με φόντο την απότομη πτώση των αποθ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "rethymno-kinitopoiisi-sto-dimarcheio-gia-tin-ayxisi-stin-timi-toy-ardeytikoy-neroy",
-    "title": "Ρέθυμνο: Κινητοποίηση στο Δημαρχείο για την αύξηση στην τιμή του αρδευτικού νερού",
-    "url": "https://www.newshub.gr/el/kriti/rethymno-kinitopoiisi-sto-dimarcheio-gia-tin-ayxisi-stin-timi-toy-ardeytikoy-neroy",
-    "date": "2026-12-11T05:27:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/nero-bryse-poteri.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/nero-bryse-poteri.jpg",
-    "summary": "Στο επίκεντρο της τοπικής επικαιρότητας βρίσκεται το ζήτημα της αύξησης της τιμής του αρδευτικού νερού στον Δήμο Ρεθύμνου, με παραγωγούς, φορείς και συλλογικ...",
     "author": null,
     "featured": false
   },
