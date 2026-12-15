@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261215180858-news-d-papastergioy-efialtis-oi-kyvernoepitheseis-thorakismeni-i-eklogiki-diadikasia",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/d-papastergioy-efialtis-oi-kyvernoepitheseis-thorakismeni-i-eklogiki-diadikasia",
-      "title": "Δ. Παπαστεργίου: Εφιάλτης οι κυβερνοεπιθέσεις, θωρακισμένη η εκλογική διαδικασία",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/papast.jpg",
-      "text": "Δ. Παπαστεργίου: Εφιάλτης οι κυβερνοεπιθέσεις, θωρακισμένη η εκλογική διαδικασία",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-15T18:08:58.141Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/d-papastergioy-efialtis-oi-kyvernoepitheseis-thorakismeni-i-eklogiki-diadikasia"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261215180858-news-d-papastergioy-efialtis-oi-kyvernoepitheseis-thorakismeni-i-eklogiki-diadikasia",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/d-papastergioy-efialtis-oi-kyvernoepitheseis-thorakismeni-i-eklogiki-diadikasia",
+      "title": "Δ. Παπαστεργίου: Εφιάλτης οι κυβερνοεπιθέσεις, θωρακισμένη η εκλογική διαδικασία",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/papast.jpg",
+      "text": "Δ. Παπαστεργίου: Εφιάλτης οι κυβερνοεπιθέσεις, θωρακισμένη η εκλογική διαδικασία",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-15T18:08:58.141Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/d-papastergioy-efialtis-oi-kyvernoepitheseis-thorakismeni-i-eklogiki-diadikasia",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293338086156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293338086156174",
+          "at": "2026-12-15T18:09:18.771Z"
+        }
+      }
     },
     {
       "id": "20261215180746-video-ORqedX7-anc",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122292486122156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292486122156174",
           "at": "2026-12-09T07:44:24.335Z"
-        }
-      }
-    },
-    {
-      "id": "20261209065204-news-kyvernoepitheseis-plithainoyn-ta-kroysmata-apo-tin-jp-morgan-mechri-tin-lg-ti-nestle-kai-toys-katapsyktes",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/kyvernoepitheseis-plithainoyn-ta-kroysmata-apo-tin-jp-morgan-mechri-tin-lg-ti-nestle-kai-toys-katapsyktes",
-      "title": "Κυβερνοεπιθέσεις: Πληθαίνουν τα κρούσματα-Από την Jp Morgan μέχρι την Lg, τη Nestle και τους καταψύκτες",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/9999.jpg",
-      "text": "Κυβερνοεπιθέσεις: Πληθαίνουν τα κρούσματα-Από την Jp Morgan μέχρι την Lg, τη Nestle και τους καταψύκτες",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-09T06:52:04.449Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kosmos/kyvernoepitheseis-plithainoyn-ta-kroysmata-apo-tin-jp-morgan-mechri-tin-lg-ti-nestle-kai-toys-katapsyktes",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292482498156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292482498156174",
-          "at": "2026-12-09T06:52:22.444Z"
         }
       }
     }
