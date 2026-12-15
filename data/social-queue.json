@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261215150647-news-tameio-anakampsis-prasino-fos-tis-komision-gia-11-32-dis-eyro-stin-ellada-sto-100-i-aporrofisi-kondylion",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/tameio-anakampsis-prasino-fos-tis-komision-gia-11-32-dis-eyro-stin-ellada-sto-100-i-aporrofisi-kondylion",
-      "title": "Ταμείο Ανάκαμψης: «Πράσινο φως» της Κομισιόν για 11,32 δισ. ευρώ στην Ελλάδα - Στο 100% η απορρόφηση κονδυλίων",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/comission_arthro.jpg",
-      "text": "Ταμείο Ανάκαμψης: «Πράσινο φως» της Κομισιόν για 11,32 δισ. ευρώ στην Ελλάδα - Στο 100% η απορρόφηση κονδυλίων",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-15T15:06:47.901Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/tameio-anakampsis-prasino-fos-tis-komision-gia-11-32-dis-eyro-stin-ellada-sto-100-i-aporrofisi-kondylion"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261215150647-news-tameio-anakampsis-prasino-fos-tis-komision-gia-11-32-dis-eyro-stin-ellada-sto-100-i-aporrofisi-kondylion",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/tameio-anakampsis-prasino-fos-tis-komision-gia-11-32-dis-eyro-stin-ellada-sto-100-i-aporrofisi-kondylion",
+      "title": "Ταμείο Ανάκαμψης: «Πράσινο φως» της Κομισιόν για 11,32 δισ. ευρώ στην Ελλάδα - Στο 100% η απορρόφηση κονδυλίων",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/comission_arthro.jpg",
+      "text": "Ταμείο Ανάκαμψης: «Πράσινο φως» της Κομισιόν για 11,32 δισ. ευρώ στην Ελλάδα - Στο 100% η απορρόφηση κονδυλίων",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-15T15:06:47.901Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/tameio-anakampsis-prasino-fos-tis-komision-gia-11-32-dis-eyro-stin-ellada-sto-100-i-aporrofisi-kondylion",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293315940156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293315940156174",
+          "at": "2026-12-15T15:07:06.463Z"
+        }
+      }
     },
     {
       "id": "20261215150528-news-ti-epsaxe-o-planitis-fetos-sti-wikipedia-ayta-einai-25-limmata-me-tis-perissoteres-provoles-moyntial-sinema-kai-politiki",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122292302888156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292302888156174",
           "at": "2026-12-07T21:16:15.592Z"
-        }
-      }
-    },
-    {
-      "id": "20261207211508-news-social-media-poso-apotelesmatikoi-einai-oi-aystiroi-periorismoi-eos-kai-i-apagoreysi-prosvasis-gia-paidia-kato-ton-15-eton",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/tech-hub/social-media-poso-apotelesmatikoi-einai-oi-aystiroi-periorismoi-eos-kai-i-apagoreysi-prosvasis-gia-paidia-kato-ton-15-eton",
-      "title": "Social Media: Πόσο αποτελεσματικοί είναι οι αυστηροί περιορισμοί έως και η απαγόρευση πρόσβασης για παιδιά κάτω των 15 ετών;",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/kineto-pexels-okkk.jpg",
-      "text": "Social Media: Πόσο αποτελεσματικοί είναι οι αυστηροί περιορισμοί έως και η απαγόρευση πρόσβασης για παιδιά κάτω των 15 ετών;",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-07T21:15:08.387Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/tech-hub/social-media-poso-apotelesmatikoi-einai-oi-aystiroi-periorismoi-eos-kai-i-apagoreysi-prosvasis-gia-paidia-kato-ton-15-eton",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292302810156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292302810156174",
-          "at": "2026-12-07T21:15:35.545Z"
         }
       }
     }
