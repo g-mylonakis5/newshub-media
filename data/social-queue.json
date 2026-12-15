@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261215224903-news-dimitris-koytsoympas-pros-kyvernisi-tha-logodotisete-thelete-den-thelete-kai-tha-logodotisete-gia-ola",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/dimitris-koytsoympas-pros-kyvernisi-tha-logodotisete-thelete-den-thelete-kai-tha-logodotisete-gia-ola",
+      "title": "Δημήτρης Κουτσούμπας προς κυβέρνηση: Θα λογοδοτήσετε θέλετε δεν θέλετε και θα λογοδοτήσετε για όλα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/doc-20261215-32753326-261215proypologismos21-1024x683.jpg",
+      "text": "Δημήτρης Κουτσούμπας προς κυβέρνηση: Θα λογοδοτήσετε θέλετε δεν θέλετε και θα λογοδοτήσετε για όλα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-15T22:49:03.803Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ellada/dimitris-koytsoympas-pros-kyvernisi-tha-logodotisete-thelete-den-thelete-kai-tha-logodotisete-gia-ola"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
