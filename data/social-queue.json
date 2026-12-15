@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261215145924-news-i-rosia-kiryssei-ekecheiria-stin-oykrania-gia-christoygenna-kai-protochronia-me-entoli-poytin-den-dieykrinizontai-oi-akriveis-imerominies",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/i-rosia-kiryssei-ekecheiria-stin-oykrania-gia-christoygenna-kai-protochronia-me-entoli-poytin-den-dieykrinizontai-oi-akriveis-imerominies",
-      "title": "Η Ρωσία κηρύσσει εκεχειρία στην Ουκρανία για Χριστούγεννα και Πρωτοχρονιά με εντολή Πούτιν - Δεν διευκρινίζονται οι ακριβείς ημερομηνίες",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/maketa-putin-1.jpg",
-      "text": "Η Ρωσία κηρύσσει εκεχειρία στην Ουκρανία για Χριστούγεννα και Πρωτοχρονιά με εντολή Πούτιν - Δεν διευκρινίζονται οι ακριβείς ημερομηνίες",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-15T14:59:24.551Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/i-rosia-kiryssei-ekecheiria-stin-oykrania-gia-christoygenna-kai-protochronia-me-entoli-poytin-den-dieykrinizontai-oi-akriveis-imerominies"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261215145924-news-i-rosia-kiryssei-ekecheiria-stin-oykrania-gia-christoygenna-kai-protochronia-me-entoli-poytin-den-dieykrinizontai-oi-akriveis-imerominies",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/i-rosia-kiryssei-ekecheiria-stin-oykrania-gia-christoygenna-kai-protochronia-me-entoli-poytin-den-dieykrinizontai-oi-akriveis-imerominies",
+      "title": "Η Ρωσία κηρύσσει εκεχειρία στην Ουκρανία για Χριστούγεννα και Πρωτοχρονιά με εντολή Πούτιν - Δεν διευκρινίζονται οι ακριβείς ημερομηνίες",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/maketa-putin-1.jpg",
+      "text": "Η Ρωσία κηρύσσει εκεχειρία στην Ουκρανία για Χριστούγεννα και Πρωτοχρονιά με εντολή Πούτιν - Δεν διευκρινίζονται οι ακριβείς ημερομηνίες",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-15T14:59:24.551Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/i-rosia-kiryssei-ekecheiria-stin-oykrania-gia-christoygenna-kai-protochronia-me-entoli-poytin-den-dieykrinizontai-oi-akriveis-imerominies",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293315130156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293315130156174",
+          "at": "2026-12-15T14:59:49.911Z"
+        }
+      }
     },
     {
       "id": "20261215145837-news-agrotes-se-kathestos-omirias-pliromes-ston-aera-apokleismoi-kai-oratos-kindynos-apoleias-koinotikon-poron",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122292299462156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292299462156174",
           "at": "2026-12-07T20:40:49.941Z"
-        }
-      }
-    },
-    {
-      "id": "20261207203801-news-karagkoynis-stochos-o-mesos-misthos-ton-1-800-eyro-ayxisi-2-9-stis-syntaxeis-to-2027",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/karagkoynis-stochos-o-mesos-misthos-ton-1-800-eyro-ayxisi-2-9-stis-syntaxeis-to-2027",
-      "title": "Καραγκούνης: Στόχος ο μέσος μισθός των 1.800 ευρώ – Αύξηση 2,9% στις συντάξεις το 2027",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/ergazomenoi-pexels-grapheio-ergasia.jpg",
-      "text": "Καραγκούνης: Στόχος ο μέσος μισθός των 1.800 ευρώ – Αύξηση 2,9% στις συντάξεις το 2027",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-07T20:38:01.821Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/karagkoynis-stochos-o-mesos-misthos-ton-1-800-eyro-ayxisi-2-9-stis-syntaxeis-to-2027",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292299174156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292299174156174",
-          "at": "2026-12-07T20:38:18.368Z"
         }
       }
     }
