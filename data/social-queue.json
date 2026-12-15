@@ -1,6 +1,21 @@
 {
   "posts": [
     {
+      "id": "20261215163347-news-airbnb-anodos-10-8-sta-esoda-sto-11mino-ptosi-tis-zitisis-ton-noemvrio",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/airbnb-anodos-10-8-sta-esoda-sto-11mino-ptosi-tis-zitisis-ton-noemvrio",
+      "title": "Airbnb: Άνοδος 10,8% στα έσοδα  στο 11μηνο – Πτώση της ζήτησης τον Νοέμβριο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/airbnb-pexels.jpg",
+      "text": "Airbnb: Άνοδος 10,8% στα έσοδα  στο 11μηνο – Πτώση της ζήτησης τον Νοέμβριο",
+      "targets": [
+        "facebook"
+      ],
+      "status": "pending",
+      "at": "2026-12-15T16:33:47.944Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/airbnb-anodos-10-8-sta-esoda-sto-11mino-ptosi-tis-zitisis-ton-noemvrio"
+    },
+    {
       "id": "20261215163325-news-anna-vissi-neo-vinteo-apo-to-taxidi-poy-ekane-sto-malimpoy-liga-24ora-meta-ti-synenteyxi-karvela-vinteo",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/sugar/anna-vissi-neo-vinteo-apo-to-taxidi-poy-ekane-sto-malimpoy-liga-24ora-meta-ti-synenteyxi-karvela-vinteo",
