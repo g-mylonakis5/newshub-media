@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261215164512-news-syntaxeis-ianoyarioy-2027-o-chartis-ton-pliromon-apo-ton-e-efka-kai-i-ayxisi-ana-tameio-1",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/syntaxeis-ianoyarioy-2027-o-chartis-ton-pliromon-apo-ton-e-efka-kai-i-ayxisi-ana-tameio-1",
-      "title": "Συντάξεις Ιανουαρίου 2027: Ο χάρτης των πληρωμών από τον E-ΕΦΚΑ και η αύξηση ανά ταμείο",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/chreamta-lephta.jpg",
-      "text": "Συντάξεις Ιανουαρίου 2027: Ο χάρτης των πληρωμών από τον E-ΕΦΚΑ και η αύξηση ανά ταμείο",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-15T16:45:12.487Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/syntaxeis-ianoyarioy-2027-o-chartis-ton-pliromon-apo-ton-e-efka-kai-i-ayxisi-ana-tameio-1"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261215164512-news-syntaxeis-ianoyarioy-2027-o-chartis-ton-pliromon-apo-ton-e-efka-kai-i-ayxisi-ana-tameio-1",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/syntaxeis-ianoyarioy-2027-o-chartis-ton-pliromon-apo-ton-e-efka-kai-i-ayxisi-ana-tameio-1",
+      "title": "Συντάξεις Ιανουαρίου 2027: Ο χάρτης των πληρωμών από τον E-ΕΦΚΑ και η αύξηση ανά ταμείο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/chreamta-lephta.jpg",
+      "text": "Συντάξεις Ιανουαρίου 2027: Ο χάρτης των πληρωμών από τον E-ΕΦΚΑ και η αύξηση ανά ταμείο",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-15T16:45:12.487Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/syntaxeis-ianoyarioy-2027-o-chartis-ton-pliromon-apo-ton-e-efka-kai-i-ayxisi-ana-tameio-1",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293329212156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293329212156174",
+          "at": "2026-12-15T16:45:30.036Z"
+        }
+      }
     },
     {
       "id": "20261215164401-news-ypothesi-moyrtzoykoy-synechizetai-sto-mikto-orkoto-dikastirio-patron-i-diki-poioi-katathetoyn-simera",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122292474884156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292474884156174",
           "at": "2026-12-09T05:38:43.172Z"
-        }
-      }
-    },
-    {
-      "id": "20261209053734-news-to-fthinoporo-toy-2026-itan-to-4o-pio-vrochero-apo-to-1960-stin-ellada-i-kriti-stis-perioches-me-ta-megalytera-ypsi-vrochis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/to-fthinoporo-toy-2026-itan-to-4o-pio-vrochero-apo-to-1960-stin-ellada-i-kriti-stis-perioches-me-ta-megalytera-ypsi-vrochis",
-      "title": "To φθινόπωρο του 2026 ήταν το 4ο πιο βροχερό από το 1960 στην Ελλάδα-Η Κρήτη στις περιοχές με τα μεγαλύτερα ύψη βροχής",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/kakokairia_kriti-8-696x464.jpg",
-      "text": "To φθινόπωρο του 2026 ήταν το 4ο πιο βροχερό από το 1960 στην Ελλάδα-Η Κρήτη στις περιοχές με τα μεγαλύτερα ύψη βροχής",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-09T05:37:34.457Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kriti/to-fthinoporo-toy-2026-itan-to-4o-pio-vrochero-apo-to-1960-stin-ellada-i-kriti-stis-perioches-me-ta-megalytera-ypsi-vrochis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292474590156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292474590156174",
-          "at": "2026-12-09T05:37:51.476Z"
         }
       }
     }
