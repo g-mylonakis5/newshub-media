@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261215163135-video-TpkgsUXAUyk",
-      "kind": "video",
-      "ref": "TpkgsUXAUyk",
-      "title": "Νικόλας Φαραντούρης: «Μεγάλη κατάντια» της χώρας και διολίσθηση, το σκάνδαλο των παρακολουθήσεων!",
-      "image": "https://i.ytimg.com/vi/TpkgsUXAUyk/maxresdefault.jpg",
-      "text": "Νικόλας Φαραντούρης: «Μεγάλη κατάντια» της χώρας και διολίσθηση, το σκάνδαλο των παρακολουθήσεων!",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-15T16:31:35.462Z",
-      "by": "ioannisram@hotmail.com"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -30,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261215163135-video-TpkgsUXAUyk",
+      "kind": "video",
+      "ref": "TpkgsUXAUyk",
+      "title": "Νικόλας Φαραντούρης: «Μεγάλη κατάντια» της χώρας και διολίσθηση, το σκάνδαλο των παρακολουθήσεων!",
+      "image": "https://i.ytimg.com/vi/TpkgsUXAUyk/maxresdefault.jpg",
+      "text": "Νικόλας Φαραντούρης: «Μεγάλη κατάντια» της χώρας και διολίσθηση, το σκάνδαλο των παρακολουθήσεων!",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-15T16:31:35.462Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://newshubmedia.gr/video/TpkgsUXAUyk-nikolas-farantouris-megali-katantia-tis-choras-kai",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293326800156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293326800156174",
+          "at": "2026-12-15T16:32:09.463Z"
+        }
+      }
     },
     {
       "id": "20261215163055-news-se-ypsilo-dyo-minon-i-timi-tis-akatergastis-zacharis",
@@ -4576,29 +4584,6 @@
           "id": "202690759587075_122292357452156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292357452156174",
           "at": "2026-12-08T07:49:40.204Z"
-        }
-      }
-    },
-    {
-      "id": "20261208073652-news-kyriakos-mitsotakis-i-ellada-ginetai-pyli-gia-to-amerikaniko-lng-pros-tin-kentriki-kai-anatoliki-eyropi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/kyriakos-mitsotakis-i-ellada-ginetai-pyli-gia-to-amerikaniko-lng-pros-tin-kentriki-kai-anatoliki-eyropi",
-      "title": "Κυριάκος Μητσοτάκης: Η Ελλάδα γίνεται πύλη για το αμερικανικό Lng προς την Κεντρική και Ανατολική Ευρώπη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/5442608-1024x683.jpg",
-      "text": "Κυριάκος Μητσοτάκης: Η Ελλάδα γίνεται πύλη για το αμερικανικό Lng προς την Κεντρική και Ανατολική Ευρώπη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-08T07:36:52.662Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/kyriakos-mitsotakis-i-ellada-ginetai-pyli-gia-to-amerikaniko-lng-pros-tin-kentriki-kai-anatoliki-eyropi",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292356144156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292356144156174",
-          "at": "2026-12-08T07:37:07.287Z"
         }
       }
     }
