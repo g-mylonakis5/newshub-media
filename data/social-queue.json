@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261215152212-news-irakleio-efodos-tis-el-as-stis-fylakes-tis-n-alikarnassoy-kai-syllipsi-2-toyrkon-kratoymenon",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/irakleio-efodos-tis-el-as-stis-fylakes-tis-n-alikarnassoy-kai-syllipsi-2-toyrkon-kratoymenon",
+      "title": "Ηράκλειο: “Έφοδος” της ΕΛ.ΑΣ. στις φυλακές της Ν. Αλικαρνασσού και σύλληψη 2 Τούρκων κρατουμένων",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/dikasterio-erakleiou.jpg",
+      "text": "Ηράκλειο: “Έφοδος” της ΕΛ.ΑΣ. στις φυλακές της Ν. Αλικαρνασσού και σύλληψη 2 Τούρκων κρατουμένων",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-15T15:22:12.425Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/irakleio-efodos-tis-el-as-stis-fylakes-tis-n-alikarnassoy-kai-syllipsi-2-toyrkon-kratoymenon"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
