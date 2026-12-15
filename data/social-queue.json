@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261215165217-news-entoni-antidrasi-apo-pasok-stin-paradochi-kyranaki-pos-pithanon-na-apodeichthei-oti-i-eyp-echei-agorasei-ena-logismiko",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/entoni-antidrasi-apo-pasok-stin-paradochi-kyranaki-pos-pithanon-na-apodeichthei-oti-i-eyp-echei-agorasei-ena-logismiko",
-      "title": "Έντονη αντίδραση από ΠΑΣΟΚ στην παραδοχή Κυρανάκη πως «πιθανόν να αποδειχθεί ότι η ΕΥΠ έχει αγοράσει ένα λογισμικό»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/rrrph.jpg",
-      "text": "Έντονη αντίδραση από ΠΑΣΟΚ στην παραδοχή Κυρανάκη πως «πιθανόν να αποδειχθεί ότι η ΕΥΠ έχει αγοράσει ένα λογισμικό»",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-15T16:52:17.920Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/entoni-antidrasi-apo-pasok-stin-paradochi-kyranaki-pos-pithanon-na-apodeichthei-oti-i-eyp-echei-agorasei-ena-logismiko"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261215165217-news-entoni-antidrasi-apo-pasok-stin-paradochi-kyranaki-pos-pithanon-na-apodeichthei-oti-i-eyp-echei-agorasei-ena-logismiko",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/entoni-antidrasi-apo-pasok-stin-paradochi-kyranaki-pos-pithanon-na-apodeichthei-oti-i-eyp-echei-agorasei-ena-logismiko",
+      "title": "Έντονη αντίδραση από ΠΑΣΟΚ στην παραδοχή Κυρανάκη πως «πιθανόν να αποδειχθεί ότι η ΕΥΠ έχει αγοράσει ένα λογισμικό»",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/rrrph.jpg",
+      "text": "Έντονη αντίδραση από ΠΑΣΟΚ στην παραδοχή Κυρανάκη πως «πιθανόν να αποδειχθεί ότι η ΕΥΠ έχει αγοράσει ένα λογισμικό»",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-15T16:52:17.920Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/entoni-antidrasi-apo-pasok-stin-paradochi-kyranaki-pos-pithanon-na-apodeichthei-oti-i-eyp-echei-agorasei-ena-logismiko",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293329908156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293329908156174",
+          "at": "2026-12-15T16:52:36.448Z"
+        }
+      }
     },
     {
       "id": "20261215165007-news-pos-oi-voylgaroi-agorazoyn-fthino-elliniko-reyma-kai-to-poloyn-me-kerdos",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122292475346156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292475346156174",
           "at": "2026-12-09T05:43:34.238Z"
-        }
-      }
-    },
-    {
-      "id": "20261209054247-news-syndesmos-exagogeon-kritis-to-neo-aerodromio-irakleioy-os-pyli-exostrefeias-kai-anaptyxis-tis-efodiastikis-alysidas-sto-nisi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/syndesmos-exagogeon-kritis-to-neo-aerodromio-irakleioy-os-pyli-exostrefeias-kai-anaptyxis-tis-efodiastikis-alysidas-sto-nisi",
-      "title": "Σύνδεσμος Εξαγωγέων Κρήτης: Το νέο Αεροδρόμιο Ηρακλείου ως πύλη εξωστρέφειας και ανάπτυξης της εφοδιαστικής αλυσίδας στο νησί",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/3.jpg",
-      "text": "Σύνδεσμος Εξαγωγέων Κρήτης: Το νέο Αεροδρόμιο Ηρακλείου ως πύλη εξωστρέφειας και ανάπτυξης της εφοδιαστικής αλυσίδας στο νησί",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-09T05:42:47.619Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/oikonomia/syndesmos-exagogeon-kritis-to-neo-aerodromio-irakleioy-os-pyli-exostrefeias-kai-anaptyxis-tis-efodiastikis-alysidas-sto-nisi",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292475358156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292475358156174",
-          "at": "2026-12-09T05:43:37.428Z"
         }
       }
     }
