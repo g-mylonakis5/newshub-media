@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261215224454-news-unicef-triplasioi-apo-ton-pagkosmio-meso-oro-oi-fonoi-paidion-sti-latiniki-ameriki-kai-tin-karaiviki-to-2025",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/unicef-triplasioi-apo-ton-pagkosmio-meso-oro-oi-fonoi-paidion-sti-latiniki-ameriki-kai-tin-karaiviki-to-2025",
-      "title": "Unicef: Τριπλάσιοι από τον παγκόσμιο μέσο όρο οι φόνοι παιδιών στη Λατινική Αμερική και την Καραϊβική το 2025",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/ap831504023745-1024x683.jpg",
-      "text": "Unicef: Τριπλάσιοι από τον παγκόσμιο μέσο όρο οι φόνοι παιδιών στη Λατινική Αμερική και την Καραϊβική το 2025",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-15T22:44:54.632Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kosmos/unicef-triplasioi-apo-ton-pagkosmio-meso-oro-oi-fonoi-paidion-sti-latiniki-ameriki-kai-tin-karaiviki-to-2025"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261215224454-news-unicef-triplasioi-apo-ton-pagkosmio-meso-oro-oi-fonoi-paidion-sti-latiniki-ameriki-kai-tin-karaiviki-to-2025",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/unicef-triplasioi-apo-ton-pagkosmio-meso-oro-oi-fonoi-paidion-sti-latiniki-ameriki-kai-tin-karaiviki-to-2025",
+      "title": "Unicef: Τριπλάσιοι από τον παγκόσμιο μέσο όρο οι φόνοι παιδιών στη Λατινική Αμερική και την Καραϊβική το 2025",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/ap831504023745-1024x683.jpg",
+      "text": "Unicef: Τριπλάσιοι από τον παγκόσμιο μέσο όρο οι φόνοι παιδιών στη Λατινική Αμερική και την Καραϊβική το 2025",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-15T22:44:54.632Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kosmos/unicef-triplasioi-apo-ton-pagkosmio-meso-oro-oi-fonoi-paidion-sti-latiniki-ameriki-kai-tin-karaiviki-to-2025",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293359632156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293359632156174",
+          "at": "2026-12-15T22:45:13.978Z"
+        }
+      }
     },
     {
       "id": "20261215223506-news-ligo-prin-ta-christoygenna-i-exoflisi-tis-vasikis-enischysis-pithani-imerominia-i-23i-dekemvrioy",
@@ -4577,29 +4584,6 @@
           "id": "202690759587075_122292499316156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292499316156174",
           "at": "2026-12-09T09:36:53.058Z"
-        }
-      }
-    },
-    {
-      "id": "20261209093053-news-papathanasis-nea-drasi-20-ekat-eyro-gia-tin-anavathmisi-ton-dexiotiton-ton-ergazomenon-poioi-oi-dikaioychoi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/papathanasis-nea-drasi-20-ekat-eyro-gia-tin-anavathmisi-ton-dexiotiton-ton-ergazomenon-poioi-oi-dikaioychoi",
-      "title": "Παπαθανάσης: Νέα δράση 20 εκατ. ευρώ για την αναβάθμιση των δεξιοτήτων των εργαζομένων – Ποιοι οι δικαιούχοι",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/papathanasis.jpg",
-      "text": "Παπαθανάσης: Νέα δράση 20 εκατ. ευρώ για την αναβάθμιση των δεξιοτήτων των εργαζομένων – Ποιοι οι δικαιούχοι",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-09T09:30:53.892Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/papathanasis-nea-drasi-20-ekat-eyro-gia-tin-anavathmisi-ton-dexiotiton-ton-ergazomenon-poioi-oi-dikaioychoi",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292498650156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292498650156174",
-          "at": "2026-12-09T09:31:12.052Z"
         }
       }
     }
