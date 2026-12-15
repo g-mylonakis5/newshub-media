@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261215224819-news-tramp-se-erntogan-ta-f-35-kai-ta-f-16-sas-einai-etoima-tha-ta-paralavete-syntoma",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/tramp-se-erntogan-ta-f-35-kai-ta-f-16-sas-einai-etoima-tha-ta-paralavete-syntoma",
-      "title": "Τραμπ σε Ερντογάν: Τα F-35 και τα F-16 σας είναι έτοιμα, θα τα παραλάβετε σύντομα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/arthou-trump-erdogan.jpg",
-      "text": "Τραμπ σε Ερντογάν: Τα F-35 και τα F-16 σας είναι έτοιμα, θα τα παραλάβετε σύντομα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-15T22:48:19.507Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/geopolitiki/tramp-se-erntogan-ta-f-35-kai-ta-f-16-sas-einai-etoima-tha-ta-paralavete-syntoma"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261215224819-news-tramp-se-erntogan-ta-f-35-kai-ta-f-16-sas-einai-etoima-tha-ta-paralavete-syntoma",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/tramp-se-erntogan-ta-f-35-kai-ta-f-16-sas-einai-etoima-tha-ta-paralavete-syntoma",
+      "title": "Τραμπ σε Ερντογάν: Τα F-35 και τα F-16 σας είναι έτοιμα, θα τα παραλάβετε σύντομα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/arthou-trump-erdogan.jpg",
+      "text": "Τραμπ σε Ερντογάν: Τα F-35 και τα F-16 σας είναι έτοιμα, θα τα παραλάβετε σύντομα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-15T22:48:19.507Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/geopolitiki/tramp-se-erntogan-ta-f-35-kai-ta-f-16-sas-einai-etoima-tha-ta-paralavete-syntoma",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293360046156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293360046156174",
+          "at": "2026-12-15T22:48:36.572Z"
+        }
+      }
     },
     {
       "id": "20261215224731-news-o-nikos-androylakis-zitise-apo-to-vima-tis-voylis-paraitisi-mitsotaki-alla-ochi-ekloges-to-paichnidi-teleiose-i-eyp-leitoyrgise-to-predator-nai-i-ochi",
@@ -4577,29 +4584,6 @@
           "id": "202690759587075_122292500594156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292500594156174",
           "at": "2026-12-09T09:55:19.295Z"
-        }
-      }
-    },
-    {
-      "id": "20261209095425-news-koryfaia-tragoydistria-toy-2026-i-anna-vissi-symfona-me-to-spotify-pasignostos-tragoydistis-tis-echei-grapsei-nea-kommatia",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/sugar/koryfaia-tragoydistria-toy-2026-i-anna-vissi-symfona-me-to-spotify-pasignostos-tragoydistis-tis-echei-grapsei-nea-kommatia",
-      "title": "Κορυφαία τραγουδίστρια του 2026 η Άννα Βίσση σύμφωνα με το Spotify -Πασίγνωστος τραγουδιστής της έχει γράψει νέα κομμάτια",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/bisse.jpg",
-      "text": "Κορυφαία τραγουδίστρια του 2026 η Άννα Βίσση σύμφωνα με το Spotify -Πασίγνωστος τραγουδιστής της έχει γράψει νέα κομμάτια",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-09T09:54:25.504Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/sugar/koryfaia-tragoydistria-toy-2026-i-anna-vissi-symfona-me-to-spotify-pasignostos-tragoydistis-tis-echei-grapsei-nea-kommatia",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292500504156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292500504156174",
-          "at": "2026-12-09T09:54:43.656Z"
         }
       }
     }
