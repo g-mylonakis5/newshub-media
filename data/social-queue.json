@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261215181227-news-iran-poylame-petrelaio-para-ton-amerikaniko-apokleismo",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/iran-poylame-petrelaio-para-ton-amerikaniko-apokleismo",
+      "title": "Ιράν: Πουλάμε πετρέλαιο παρά τον αμερικανικό αποκλεισμό",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/530d8958e5374253bb69efe78c2a46e9.jpg",
+      "text": "Ιράν: Πουλάμε πετρέλαιο παρά τον αμερικανικό αποκλεισμό",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-15T18:12:27.499Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/iran-poylame-petrelaio-para-ton-amerikaniko-apokleismo"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
