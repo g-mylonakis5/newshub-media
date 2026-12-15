@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261215164828-news-pos-droyse-to-kykloma-me-plokamia-kai-stin-kriti-poy-fesose-ton-eopyy-me-2-ekat-eyro",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/pos-droyse-to-kykloma-me-plokamia-kai-stin-kriti-poy-fesose-ton-eopyy-me-2-ekat-eyro",
-      "title": "Πώς δρούσε το κύκλωμα, με πλοκάμια και στην Κρήτη, που «φέσωσε» τον ΕΟΠΥΥ με 2 εκατ. ευρώ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/bennnet.jpg",
-      "text": "Πώς δρούσε το κύκλωμα, με πλοκάμια και στην Κρήτη, που «φέσωσε» τον ΕΟΠΥΥ με 2 εκατ. ευρώ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-15T16:48:28.420Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/pos-droyse-to-kykloma-me-plokamia-kai-stin-kriti-poy-fesose-ton-eopyy-me-2-ekat-eyro"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261215164828-news-pos-droyse-to-kykloma-me-plokamia-kai-stin-kriti-poy-fesose-ton-eopyy-me-2-ekat-eyro",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/pos-droyse-to-kykloma-me-plokamia-kai-stin-kriti-poy-fesose-ton-eopyy-me-2-ekat-eyro",
+      "title": "Πώς δρούσε το κύκλωμα, με πλοκάμια και στην Κρήτη, που «φέσωσε» τον ΕΟΠΥΥ με 2 εκατ. ευρώ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/bennnet.jpg",
+      "text": "Πώς δρούσε το κύκλωμα, με πλοκάμια και στην Κρήτη, που «φέσωσε» τον ΕΟΠΥΥ με 2 εκατ. ευρώ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-15T16:48:28.420Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/pos-droyse-to-kykloma-me-plokamia-kai-stin-kriti-poy-fesose-ton-eopyy-me-2-ekat-eyro",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293329572156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293329572156174",
+          "at": "2026-12-15T16:48:44.399Z"
+        }
+      }
     },
     {
       "id": "20261215164512-news-syntaxeis-ianoyarioy-2027-o-chartis-ton-pliromon-apo-ton-e-efka-kai-i-ayxisi-ana-tameio-1",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122292475004156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292475004156174",
           "at": "2026-12-09T05:39:44.326Z"
-        }
-      }
-    },
-    {
-      "id": "20261209053825-news-mpenfika-ofi-me-peripoy-2-000-opadoys-tis-i-kritiki-omada-sto-mats-gia-to-europa-league",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/athlitika/mpenfika-ofi-me-peripoy-2-000-opadoys-tis-i-kritiki-omada-sto-mats-gia-to-europa-league",
-      "title": "Μπενφίκα-ΟΦΗ: Με περίπου 2.000 οπαδούς της η Κρητική ομάδα στο ματς για το Europa League",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/ophe.jpg",
-      "text": "Μπενφίκα-ΟΦΗ: Με περίπου 2.000 οπαδούς της η Κρητική ομάδα στο ματς για το Europa League",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-09T05:38:25.771Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/athlitika/mpenfika-ofi-me-peripoy-2-000-opadoys-tis-i-kritiki-omada-sto-mats-gia-to-europa-league",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292474884156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292474884156174",
-          "at": "2026-12-09T05:38:43.172Z"
         }
       }
     }
