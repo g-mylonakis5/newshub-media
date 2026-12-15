@@ -1,6 +1,54 @@
 {
   "posts": [
     {
+      "id": "20261215144308-news-maiami-synantisi-erntogan-me-ton-proedro-tis-indonisias",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/maiami-synantisi-erntogan-me-ton-proedro-tis-indonisias",
+      "title": "Μαϊάμι: Συνάντηση Ερντογάν με τον πρόεδρο της Ινδονησίας",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/g-3-1200x800.jpg",
+      "text": "Μαϊάμι: Συνάντηση Ερντογάν με τον πρόεδρο της Ινδονησίας",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-15T14:43:08.429Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/maiami-synantisi-erntogan-me-ton-proedro-tis-indonisias"
+    },
+    {
+      "id": "20261215144239-news-vary-penthos-gia-ton-dimarcho-rethymnis-giorgo-marinaki-efyge-apo-ti-zoi-i-mitera-toy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/vary-penthos-gia-ton-dimarcho-rethymnis-giorgo-marinaki-efyge-apo-ti-zoi-i-mitera-toy",
+      "title": "Βαρύ πένθος για τον δήμαρχο Ρεθύμνης Γιώργο Μαρινάκη-Έφυγε από τη ζωή η μητέρα του",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/marinaki-eyaggelia.jpg",
+      "text": "Βαρύ πένθος για τον δήμαρχο Ρεθύμνης Γιώργο Μαρινάκη-Έφυγε από τη ζωή η μητέρα του",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-15T14:42:39.229Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/vary-penthos-gia-ton-dimarcho-rethymnis-giorgo-marinaki-efyge-apo-ti-zoi-i-mitera-toy"
+    },
+    {
+      "id": "20261215144212-news-seismos-5-8-richter-stin-kina-stoys-62-oi-nekroi-machi-me-ton-chrono-kai-to-psychos",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/seismos-5-8-richter-stin-kina-stoys-62-oi-nekroi-machi-me-ton-chrono-kai-to-psychos",
+      "title": "Σεισμός 5,8 Ρίχτερ στην Κίνα: Στους 62 οι νεκροί-Μάχη με τον χρόνο και το ψύχος",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/china-seismos3.jpg",
+      "text": "Σεισμός 5,8 Ρίχτερ στην Κίνα: Στους 62 οι νεκροί-Μάχη με τον χρόνο και το ψύχος",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-15T14:42:12.579Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/seismos-5-8-richter-stin-kina-stoys-62-oi-nekroi-machi-me-ton-chrono-kai-to-psychos"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -15,52 +63,6 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
-    },
-    {
-      "id": "20261215144239-news-vary-penthos-gia-ton-dimarcho-rethymnis-giorgo-marinaki-efyge-apo-ti-zoi-i-mitera-toy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/vary-penthos-gia-ton-dimarcho-rethymnis-giorgo-marinaki-efyge-apo-ti-zoi-i-mitera-toy",
-      "title": "Βαρύ πένθος για τον δήμαρχο Ρεθύμνης Γιώργο Μαρινάκη-Έφυγε από τη ζωή η μητέρα του",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/marinaki-eyaggelia.jpg",
-      "text": "Βαρύ πένθος για τον δήμαρχο Ρεθύμνης Γιώργο Μαρινάκη-Έφυγε από τη ζωή η μητέρα του",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-15T14:42:39.229Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/vary-penthos-gia-ton-dimarcho-rethymnis-giorgo-marinaki-efyge-apo-ti-zoi-i-mitera-toy",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293311566156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293311566156174",
-          "at": "2026-12-15T14:42:58.064Z"
-        }
-      }
-    },
-    {
-      "id": "20261215144212-news-seismos-5-8-richter-stin-kina-stoys-62-oi-nekroi-machi-me-ton-chrono-kai-to-psychos",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/seismos-5-8-richter-stin-kina-stoys-62-oi-nekroi-machi-me-ton-chrono-kai-to-psychos",
-      "title": "Σεισμός 5,8 Ρίχτερ στην Κίνα: Στους 62 οι νεκροί-Μάχη με τον χρόνο και το ψύχος",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/china-seismos3.jpg",
-      "text": "Σεισμός 5,8 Ρίχτερ στην Κίνα: Στους 62 οι νεκροί-Μάχη με τον χρόνο και το ψύχος",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-15T14:42:12.579Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/seismos-5-8-richter-stin-kina-stoys-62-oi-nekroi-machi-me-ton-chrono-kai-to-psychos",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293311578156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293311578156174",
-          "at": "2026-12-15T14:43:00.898Z"
-        }
-      }
     },
     {
       "id": "20261215144107-news-foniki-parasyrsi-stin-paiania-sygklonizei-i-syzygos-toy-29chronoy-prospatho-na-mazepso-ta-kommatia-moy",
@@ -4582,6 +4584,52 @@
           "id": "202690759587075_122292228038156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292228038156174",
           "at": "2026-12-07T06:39:15.060Z"
+        }
+      }
+    },
+    {
+      "id": "20261207053459-news-i-cia-provlepei-oikonomiki-asfyxia-gia-to-iran-mechri-to-telos-toy-etoys-stereyoyn-ta-petrelaika-esoda-plisiazei-sto-100-o-plithorismos",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/i-cia-provlepei-oikonomiki-asfyxia-gia-to-iran-mechri-to-telos-toy-etoys-stereyoyn-ta-petrelaika-esoda-plisiazei-sto-100-o-plithorismos",
+      "title": "Η Cia προβλέπει οικονομική ασφυξία για το Ιράν: Μέχρι το τέλος του έτους «στερεύουν» τα πετρελαϊκά έσοδα, πλησιάζει στο 100% ο πληθωρισμός",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/ratcliffe2-xrm.jpg",
+      "text": "Η Cia προβλέπει οικονομική ασφυξία για το Ιράν: Μέχρι το τέλος του έτους «στερεύουν» τα πετρελαϊκά έσοδα, πλησιάζει στο 100% ο πληθωρισμός",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-07T05:34:59.564Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/i-cia-provlepei-oikonomiki-asfyxia-gia-to-iran-mechri-to-telos-toy-etoys-stereyoyn-ta-petrelaika-esoda-plisiazei-sto-100-o-plithorismos",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292224090156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292224090156174",
+          "at": "2026-12-07T05:35:17.821Z"
+        }
+      }
+    },
+    {
+      "id": "20261206231357-news-i-ereyna-diexagetai-gia-tin-nvidia-kai-ochi-gia-alla-pithana-egklimata-dilose-o-genikos-eisaggeleas-ton-ipa",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/i-ereyna-diexagetai-gia-tin-nvidia-kai-ochi-gia-alla-pithana-egklimata-dilose-o-genikos-eisaggeleas-ton-ipa",
+      "title": "«Η έρευνα διεξάγεται για την Nvidia και όχι για άλλα πιθανά εγκλήματα», δήλωσε ο Γενικός Εισαγγελέας των ΗΠΑ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/todd-blanche.jpg",
+      "text": "«Η έρευνα διεξάγεται για την Nvidia και όχι για άλλα πιθανά εγκλήματα», δήλωσε ο Γενικός Εισαγγελέας των ΗΠΑ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-06T23:13:57.463Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/i-ereyna-diexagetai-gia-tin-nvidia-kai-ochi-gia-alla-pithana-egklimata-dilose-o-genikos-eisaggeleas-ton-ipa",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292195080156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292195080156174",
+          "at": "2026-12-06T23:14:14.098Z"
         }
       }
     }
