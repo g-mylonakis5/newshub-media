@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261215165745-news-diki-tempon-sfodri-sygkroysi-karystianoy-plakia-poylimene-edo-einai-dikastirio-i-mpoyzoyxidiko",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/diki-tempon-sfodri-sygkroysi-karystianoy-plakia-poylimene-edo-einai-dikastirio-i-mpoyzoyxidiko",
+      "title": "Δίκη Τεμπών: Σφοδρή σύγκρουση Καρυστιανού-Πλακιά, «Πουλημένε»-«Εδώ είναι δικαστήριο ή μπουζουξίδικο;»",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/karystianoy-plakias-mak.jpg",
+      "text": "Δίκη Τεμπών: Σφοδρή σύγκρουση Καρυστιανού-Πλακιά, «Πουλημένε»-«Εδώ είναι δικαστήριο ή μπουζουξίδικο;»",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-15T16:57:45.154Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/diki-tempon-sfodri-sygkroysi-karystianoy-plakia-poylimene-edo-einai-dikastirio-i-mpoyzoyxidiko"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
