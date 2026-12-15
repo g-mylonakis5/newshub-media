@@ -1,5 +1,17 @@
 [
   {
+    "id": "syntaxeis-ianoyarioy-2027-o-chartis-ton-pliromon-apo-ton-e-efka-kai-i-ayxisi-ana-tameio-1",
+    "title": "Συντάξεις Ιανουαρίου 2027: Ο χάρτης των πληρωμών από τον E-ΕΦΚΑ και η αύξηση ανά ταμείο",
+    "url": "https://www.newshub.gr/el/oikonomia/syntaxeis-ianoyarioy-2027-o-chartis-ton-pliromon-apo-ton-e-efka-kai-i-ayxisi-ana-tameio-1",
+    "date": "2026-12-15T09:55:00.000Z",
+    "category": "Οικονομία",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/chreamta-lephta.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/15-12/chreamta-lephta.jpg",
+    "summary": "Νωρίτερα λόγω Χριστουγέννων θα πιστωθούν σε 2,5 εκατομμύρια συνταξιούχους οι συντάξεις Ιανουαρίου που εμπεριέχουν την αύξηση 2.9%.\r\n\r\nΈτσι, σύμφωνα με την αν...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "perifereia-kritis-prosomoiosi-tis-olomeleias-toy-eyropaikoy-koinovoylioy-apo-42-mathites",
     "title": "Περιφέρεια Κρήτης: Προσομοίωση της Ολομέλειας του Ευρωπαϊκού Κοινοβουλίου από 42 μαθητές",
     "url": "https://www.newshub.gr/el/kriti/perifereia-kritis-prosomoiosi-tis-olomeleias-toy-eyropaikoy-koinovoylioy-apo-42-mathites",
@@ -105,7 +117,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/15-12/kymata-limani-poly-kale-.jpg",
     "summary": "Σε χειμωνιάτικους ρυθμούς κινείται ο καιρός στην Κρήτη σήμερα, Τρίτη, και αύριο, Τετάρτη, με αισθητή πτώση της θερμοκρασίας, ενισχυμένους βοριάδες και τοπικέ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "stelios-iatroy-epithesi-stin-esthonia-schedia-senaria-gia-ena-polemo-rosias-eyropis-meros-a-podcast",
@@ -7216,18 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/apo-tis-idees-2026-1024x576.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/10-12/apo-tis-idees-2026-1024x576.jpg",
     "summary": "Ανοικτή εκδήλωση με τίτλο «Από τις Ιδέες στις Συνεργασίες και την Καινοτόμο Επιχειρηματικότητα» διοργανώνει η Περιφέρεια Κρήτης, μέσω του Παρατηρ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "rethymno-synechizontai-oi-eortastikes-ekdiloseis",
-    "title": "Ρέθυμνο: Συνεχίζονται οι εορταστικές εκδηλώσεις",
-    "url": "https://www.newshub.gr/el/exodos/rethymno-synechizontai-oi-eortastikes-ekdiloseis",
-    "date": "2026-12-10T14:18:00.000Z",
-    "category": "Έξοδος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/apo-ten-persine-antistoiche-ekdelose-photagogeses-tou-demotikou-kepou.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/10-12/apo-ten-persine-antistoiche-ekdelose-photagogeses-tou-demotikou-kepou.jpg",
-    "summary": "Σε εξέλιξη βρίσκεται το εορταστικό πρόγραμμα εκδηλώσεων για τα Χριστούγεννα και την Πρωτοχρονιά στην πόλη και τους οικισμούς του Δήμου Ρεθύμνης. \r\n\r\nΑνά...",
     "author": null,
     "featured": false
   },
