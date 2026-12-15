@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261215143831-news-paylos-marinakis-gia-ekloges-den-echei-allaxei-o-schediasmos-toy-prothypoyrgoy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/politiki/paylos-marinakis-gia-ekloges-den-echei-allaxei-o-schediasmos-toy-prothypoyrgoy",
+      "title": "Παύλος Μαρινάκης για εκλογές: Δεν έχει αλλάξει ο σχεδιασμός του πρωθυπουργού",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/marinakis-pavlos-1.jpg",
+      "text": "Παύλος Μαρινάκης για εκλογές: Δεν έχει αλλάξει ο σχεδιασμός του πρωθυπουργού",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-15T14:38:31.732Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/politiki/paylos-marinakis-gia-ekloges-den-echei-allaxei-o-schediasmos-toy-prothypoyrgoy"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
