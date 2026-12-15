@@ -1,6 +1,38 @@
 {
   "posts": [
     {
+      "id": "20261215163312-news-senaria-gia-ilektroniki-polisi-mi-syntagografoymenon-farmakon-meso-pistopoiimenon-online-farmakeion",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ygeia/senaria-gia-ilektroniki-polisi-mi-syntagografoymenon-farmakon-meso-pistopoiimenon-online-farmakeion",
+      "title": "Σενάρια για ηλεκτρονική πώληση Μη Συνταγογραφούμενων Φαρμάκων μέσω πιστοποιημένων Online φαρμακείων",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/pharmaka-chapia-pexels.jpg",
+      "text": "Σενάρια για ηλεκτρονική πώληση Μη Συνταγογραφούμενων Φαρμάκων μέσω πιστοποιημένων Online φαρμακείων",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-15T16:33:12.178Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ygeia/senaria-gia-ilektroniki-polisi-mi-syntagografoymenon-farmakon-meso-pistopoiimenon-online-farmakeion"
+    },
+    {
+      "id": "20261215163250-news-ekloges-ta-senaria-akomi-kai-gia-ianoyario-i-fevroyario-na-stithoyn-oi-kalpes",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/politiki/ekloges-ta-senaria-akomi-kai-gia-ianoyario-i-fevroyario-na-stithoyn-oi-kalpes",
+      "title": "Εκλογές: Τα σενάρια ακόμη και για Ιανουάριο η Φεβρουάριο να στηθούν οι κάλπες",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/ekloges-kalpeeee.jpg",
+      "text": "Εκλογές: Τα σενάρια ακόμη και για Ιανουάριο η Φεβρουάριο να στηθούν οι κάλπες",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-15T16:32:50.528Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/politiki/ekloges-ta-senaria-akomi-kai-gia-ianoyario-i-fevroyario-na-stithoyn-oi-kalpes"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -15,29 +47,6 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
-    },
-    {
-      "id": "20261215163250-news-ekloges-ta-senaria-akomi-kai-gia-ianoyario-i-fevroyario-na-stithoyn-oi-kalpes",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/politiki/ekloges-ta-senaria-akomi-kai-gia-ianoyario-i-fevroyario-na-stithoyn-oi-kalpes",
-      "title": "Εκλογές: Τα σενάρια ακόμη και για Ιανουάριο η Φεβρουάριο να στηθούν οι κάλπες",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/ekloges-kalpeeee.jpg",
-      "text": "Εκλογές: Τα σενάρια ακόμη και για Ιανουάριο η Φεβρουάριο να στηθούν οι κάλπες",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-15T16:32:50.528Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/politiki/ekloges-ta-senaria-akomi-kai-gia-ianoyario-i-fevroyario-na-stithoyn-oi-kalpes",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293326884156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293326884156174",
-          "at": "2026-12-15T16:33:08.813Z"
-        }
-      }
     },
     {
       "id": "20261215163135-video-TpkgsUXAUyk",
@@ -4584,6 +4593,29 @@
           "id": "202690759587075_122292357416156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292357416156174",
           "at": "2026-12-08T07:49:36.935Z"
+        }
+      }
+    },
+    {
+      "id": "20261208074758-news-o-anamorfotis-toy-ellinikoy-theatroy-karolos-koyn-apokta-to-diko-toy-moyseio-stin-plaka",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/istoria-politismos/o-anamorfotis-toy-ellinikoy-theatroy-karolos-koyn-apokta-to-diko-toy-moyseio-stin-plaka",
+      "title": "Ο αναμορφωτής του ελληνικού θεάτρου Κάρολος Κουν αποκτά το δικό του μουσείο στην Πλάκα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/moyseio-karolos-koyn.jpg",
+      "text": "Ο αναμορφωτής του ελληνικού θεάτρου Κάρολος Κουν αποκτά το δικό του μουσείο στην Πλάκα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-08T07:47:58.729Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/istoria-politismos/o-anamorfotis-toy-ellinikoy-theatroy-karolos-koyn-apokta-to-diko-toy-moyseio-stin-plaka",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292357452156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292357452156174",
+          "at": "2026-12-08T07:49:40.204Z"
         }
       }
     }
