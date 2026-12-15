@@ -1,37 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261215170320-video-MlSwQviXpgs",
-      "kind": "video",
-      "ref": "MlSwQviXpgs",
-      "title": "Ο Καθηγητής Πανεπιστημίου Νίκος Παπαδάκης για την αγορά εργασίας στην Κρήτη σήμερα",
-      "image": "https://i.ytimg.com/vi/MlSwQviXpgs/sddefault.jpg",
-      "text": "Ο Καθηγητής Πανεπιστημίου Νίκος Παπαδάκης για την αγορά εργασίας στην Κρήτη σήμερα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-15T17:03:20.403Z",
-      "by": "ioannisram@hotmail.com"
-    },
-    {
-      "id": "20261215170249-news-sto-epikentro-i-agora-ergasias-stin-kriti-imerida-me-ti-symmetochi-epistimonikon-kai-topikon-foreon-foto",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/sto-epikentro-i-agora-ergasias-stin-kriti-imerida-me-ti-symmetochi-epistimonikon-kai-topikon-foreon-foto",
-      "title": "Στο επίκεντρο η αγορά εργασίας στην Κρήτη - Ημερίδα με τη συμμετοχή επιστημονικών και τοπικών φορέων (Φωτο)",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/b55d2e5a-f376-4945-a7c2-9da8481b34c7.jpg",
-      "text": "Στο επίκεντρο η αγορά εργασίας στην Κρήτη - Ημερίδα με τη συμμετοχή επιστημονικών και τοπικών φορέων (Φωτο)",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-15T17:02:49.721Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/sto-epikentro-i-agora-ergasias-stin-kriti-imerida-me-ti-symmetochi-epistimonikon-kai-topikon-foreon-foto"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -46,6 +15,52 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261215170320-video-MlSwQviXpgs",
+      "kind": "video",
+      "ref": "MlSwQviXpgs",
+      "title": "Ο Καθηγητής Πανεπιστημίου Νίκος Παπαδάκης για την αγορά εργασίας στην Κρήτη σήμερα",
+      "image": "https://i.ytimg.com/vi/MlSwQviXpgs/sddefault.jpg",
+      "text": "Ο Καθηγητής Πανεπιστημίου Νίκος Παπαδάκης για την αγορά εργασίας στην Κρήτη σήμερα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-15T17:03:20.403Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://newshubmedia.gr/video/MlSwQviXpgs-o-kathigitis-panepistimiou-nikos-papadakis-gia-tin",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293330922156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293330922156174",
+          "at": "2026-12-15T17:03:49.328Z"
+        }
+      }
+    },
+    {
+      "id": "20261215170249-news-sto-epikentro-i-agora-ergasias-stin-kriti-imerida-me-ti-symmetochi-epistimonikon-kai-topikon-foreon-foto",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/sto-epikentro-i-agora-ergasias-stin-kriti-imerida-me-ti-symmetochi-epistimonikon-kai-topikon-foreon-foto",
+      "title": "Στο επίκεντρο η αγορά εργασίας στην Κρήτη - Ημερίδα με τη συμμετοχή επιστημονικών και τοπικών φορέων (Φωτο)",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/b55d2e5a-f376-4945-a7c2-9da8481b34c7.jpg",
+      "text": "Στο επίκεντρο η αγορά εργασίας στην Κρήτη - Ημερίδα με τη συμμετοχή επιστημονικών και τοπικών φορέων (Φωτο)",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-15T17:02:49.721Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/sto-epikentro-i-agora-ergasias-stin-kriti-imerida-me-ti-symmetochi-epistimonikon-kai-topikon-foreon-foto",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293330934156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293330934156174",
+          "at": "2026-12-15T17:03:51.864Z"
+        }
+      }
     },
     {
       "id": "20261215165745-news-diki-tempon-sfodri-sygkroysi-karystianoy-plakia-poylimene-edo-einai-dikastirio-i-mpoyzoyxidiko",
@@ -4568,52 +4583,6 @@
           "id": "202690759587075_122292482510156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292482510156174",
           "at": "2026-12-09T06:52:25.537Z"
-        }
-      }
-    },
-    {
-      "id": "20261209063846-news-eyropaikos-organismos-kyvernoasfaleias-kindynos-apostatheropoiisis-kai-epireasmoy-eklogon-apo-tis-epitheseis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/eyropaikos-organismos-kyvernoasfaleias-kindynos-apostatheropoiisis-kai-epireasmoy-eklogon-apo-tis-epitheseis",
-      "title": "Ευρωπαϊκός Οργανισμός Κυβερνοασφάλειας: Κίνδυνος αποσταθεροποίησης και επηρεασμού εκλογών από τις επιθέσεις",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/hackers-1.jpg",
-      "text": "Ευρωπαϊκός Οργανισμός Κυβερνοασφάλειας: Κίνδυνος αποσταθεροποίησης και επηρεασμού εκλογών από τις επιθέσεις",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-09T06:38:46.262Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kosmos/eyropaikos-organismos-kyvernoasfaleias-kindynos-apostatheropoiisis-kai-epireasmoy-eklogon-apo-tis-epitheseis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292479606156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292479606156174",
-          "at": "2026-12-09T06:39:02.098Z"
-        }
-      }
-    },
-    {
-      "id": "20261209054508-news-irakleio-zoi-me-to-thanato-toy-prosefere-41chronos-poy-nosileyotan-egkefalika-nekros-sto-venizeleio",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/irakleio-zoi-me-to-thanato-toy-prosefere-41chronos-poy-nosileyotan-egkefalika-nekros-sto-venizeleio",
-      "title": "Ηράκλειο: Ζωή με το θάνατο του προσέφερε 41χρονος που νοσηλευόταν εγκεφαλικά νεκρός στο Βενιζέλειο",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/8-12/org.jpg",
-      "text": "Ηράκλειο: Ζωή με το θάνατο του προσέφερε 41χρονος που νοσηλευόταν εγκεφαλικά νεκρός στο Βενιζέλειο",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-09T05:45:08.175Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kriti/irakleio-zoi-me-to-thanato-toy-prosefere-41chronos-poy-nosileyotan-egkefalika-nekros-sto-venizeleio",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292475724156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292475724156174",
-          "at": "2026-12-09T05:45:23.383Z"
         }
       }
     }
