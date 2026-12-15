@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261215225047-news-erntogan-i-toyrkia-etoimi-na-symvalei-energa-stin-ylopoiisi-toy-dromoy-tramp-ston-notio-kaykaso",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/erntogan-i-toyrkia-etoimi-na-symvalei-energa-stin-ylopoiisi-toy-dromoy-tramp-ston-notio-kaykaso",
+      "title": "Ερντογάν: Η Τουρκία έτοιμη να συμβάλει ενεργά στην υλοποίηση του «Δρόμου Τραμπ» στον Νότιο Καύκασο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/trump_erdogan_mk.jpg",
+      "text": "Ερντογάν: Η Τουρκία έτοιμη να συμβάλει ενεργά στην υλοποίηση του «Δρόμου Τραμπ» στον Νότιο Καύκασο",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-15T22:50:47.841Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/geopolitiki/erntogan-i-toyrkia-etoimi-na-symvalei-energa-stin-ylopoiisi-toy-dromoy-tramp-ston-notio-kaykaso"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
