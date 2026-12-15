@@ -1,6 +1,21 @@
 {
   "posts": [
     {
+      "id": "20261215180746-video-ORqedX7-anc",
+      "kind": "video",
+      "ref": "ORqedX7-anc",
+      "title": "Στέλιος Βοργιάς για την αγορα εργασίας στην Κρήτη: Οι αριθμοί δε λένε πάντα την αλήθεια",
+      "image": "https://i.ytimg.com/vi/ORqedX7-anc/sddefault.jpg",
+      "text": "Στέλιος Βοργιάς για την αγορα εργασίας στην Κρήτη: Οι αριθμοί δε λένε πάντα την αλήθεια",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-15T18:07:46.143Z",
+      "by": "ioannisram@hotmail.com"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
