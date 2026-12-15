@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261215152005-news-super-league-isopalo-2-2-to-paichnidi-kifisia-ofi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/athlitika/super-league-isopalo-2-2-to-paichnidi-kifisia-ofi",
-      "title": "Super League: Ισόπαλο 2-2 το παιχνίδι Κηφισιά - ΟΦΗ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/athanasiou_ofi.jpg",
-      "text": "Super League: Ισόπαλο 2-2 το παιχνίδι Κηφισιά - ΟΦΗ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-15T15:20:05.853Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/athlitika/super-league-isopalo-2-2-to-paichnidi-kifisia-ofi"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261215152005-news-super-league-isopalo-2-2-to-paichnidi-kifisia-ofi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/athlitika/super-league-isopalo-2-2-to-paichnidi-kifisia-ofi",
+      "title": "Super League: Ισόπαλο 2-2 το παιχνίδι Κηφισιά - ΟΦΗ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/athanasiou_ofi.jpg",
+      "text": "Super League: Ισόπαλο 2-2 το παιχνίδι Κηφισιά - ΟΦΗ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-15T15:20:05.853Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/athlitika/super-league-isopalo-2-2-to-paichnidi-kifisia-ofi",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293318184156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293318184156174",
+          "at": "2026-12-15T15:20:26.555Z"
+        }
+      }
     },
     {
       "id": "20261215151728-news-tessera-erga-ydreysis-kai-apocheteysis-proypologismoy-12-86-ekat-eyro-diekdikei-i-deya-malevizioy-meso-toy-espa",
@@ -4577,29 +4584,6 @@
           "id": "202690759587075_122292305882156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292305882156174",
           "at": "2026-12-07T21:48:22.911Z"
-        }
-      }
-    },
-    {
-      "id": "20261207214703-news-arkalochori-trapeza-kataschese-tin-v-dosi-tis-arogis-seismopliktoy-entoni-diamartyria",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/arkalochori-trapeza-kataschese-tin-v-dosi-tis-arogis-seismopliktoy-entoni-diamartyria",
-      "title": "Αρκαλοχώρι: Τράπεζα κατάσχεσε την β δόση της αρωγής σεισμόπληκτου-Έντονη διαμαρτυρία",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/seismos-arkalohori-kriti-crete-earthquake2.jpg",
-      "text": "Αρκαλοχώρι: Τράπεζα κατάσχεσε την β δόση της αρωγής σεισμόπληκτου-Έντονη διαμαρτυρία",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-07T21:47:03.896Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/arkalochori-trapeza-kataschese-tin-v-dosi-tis-arogis-seismopliktoy-entoni-diamartyria",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292305714156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292305714156174",
-          "at": "2026-12-07T21:47:20.443Z"
         }
       }
     }
