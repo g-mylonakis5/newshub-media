@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261215223442-news-to-epimelitirio-irakleioy-efista-tin-prosochi-ton-epicheiriseon-melon-toy-gia-apati-phishing-idi-exapatithikan-epicheirimaties",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/to-epimelitirio-irakleioy-efista-tin-prosochi-ton-epicheiriseon-melon-toy-gia-apati-phishing-idi-exapatithikan-epicheirimaties",
-      "title": "Το Επιμελητήριο Ηρακλείου εφιστά την προσοχή των επιχειρήσεων μελών του για απάτη Phishing-Ήδη εξαπατήθηκαν επιχειρηματίες",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/epimelitiro-irakleiou.jpg",
-      "text": "Το Επιμελητήριο Ηρακλείου εφιστά την προσοχή των επιχειρήσεων μελών του για απάτη Phishing-Ήδη εξαπατήθηκαν επιχειρηματίες",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-15T22:34:42.515Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/oikonomia/to-epimelitirio-irakleioy-efista-tin-prosochi-ton-epicheiriseon-melon-toy-gia-apati-phishing-idi-exapatithikan-epicheirimaties"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261215223442-news-to-epimelitirio-irakleioy-efista-tin-prosochi-ton-epicheiriseon-melon-toy-gia-apati-phishing-idi-exapatithikan-epicheirimaties",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/to-epimelitirio-irakleioy-efista-tin-prosochi-ton-epicheiriseon-melon-toy-gia-apati-phishing-idi-exapatithikan-epicheirimaties",
+      "title": "Το Επιμελητήριο Ηρακλείου εφιστά την προσοχή των επιχειρήσεων μελών του για απάτη Phishing-Ήδη εξαπατήθηκαν επιχειρηματίες",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/epimelitiro-irakleiou.jpg",
+      "text": "Το Επιμελητήριο Ηρακλείου εφιστά την προσοχή των επιχειρήσεων μελών του για απάτη Phishing-Ήδη εξαπατήθηκαν επιχειρηματίες",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-15T22:34:42.515Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/oikonomia/to-epimelitirio-irakleioy-efista-tin-prosochi-ton-epicheiriseon-melon-toy-gia-apati-phishing-idi-exapatithikan-epicheirimaties",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293359134156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293359134156174",
+          "at": "2026-12-15T22:35:06.703Z"
+        }
+      }
     },
     {
       "id": "20261215181510-news-kyvernoepithesi-sti-megalyteri-platforma-ilektronikon-pliromon-tis-ispanias",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122292498662156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292498662156174",
           "at": "2026-12-09T09:31:15.367Z"
-        }
-      }
-    },
-    {
-      "id": "20261209092945-news-choris-thermansi-mathites-toy-2oy-dimotikoy-scholeioy-alikarnassoy-ti-anaferei-mitera-se-anartisi-tis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/choris-thermansi-mathites-toy-2oy-dimotikoy-scholeioy-alikarnassoy-ti-anaferei-mitera-se-anartisi-tis",
-      "title": "Χωρίς θέρμανση μαθητές του 2ου Δημοτικού Σχολείου Αλικαρνασσού – Τι αναφέρει μητέρα σε ανάρτησή της",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/noembrios/8-11/mathites-sxoleio-kryo.jpg",
-      "text": "Χωρίς θέρμανση μαθητές του 2ου Δημοτικού Σχολείου Αλικαρνασσού – Τι αναφέρει μητέρα σε ανάρτησή της",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-09T09:29:45.422Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/choris-thermansi-mathites-toy-2oy-dimotikoy-scholeioy-alikarnassoy-ti-anaferei-mitera-se-anartisi-tis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292498404156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292498404156174",
-          "at": "2026-12-09T09:30:03.236Z"
         }
       }
     }
