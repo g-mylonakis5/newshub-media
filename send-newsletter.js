@@ -504,6 +504,20 @@ async function main() {
 
   if (!deltio.items.length) {
     console.log('Τίποτα καινούργιο. Δεν στέλνω άδειο δελτίο.');
+
+    // Το σημειώνουμε. Ο φύλακας (check-newsletter.js) κοιτάζει αν ο
+    // μηχανισμός ΕΤΡΕΞΕ τη μέρα του δελτίου — χωρίς αυτή την εγγραφή,
+    // μια ήσυχη μέρα χωρίς must read θα φαινόταν ίδια με βλάβη και θα
+    // άνοιγε issue για το τίποτα.
+    if (!DRY && !MONO_SE) {
+      arxeio.istoriko.unshift({
+        pote: new Date().toISOString(), eidos: EIDOS,
+        thema: '(τίποτα καινούργιο)', kommatia: 0, paralipes: 0,
+      });
+      arxeio.istoriko = arxeio.istoriko.slice(0, 60);
+      fs.writeFileSync(ARXEIO, `${JSON.stringify(arxeio, null, 2)}\n`);
+      console.log(`Γράφτηκε το ${path.relative(__dirname, ARXEIO)}.`);
+    }
     return;
   }
 

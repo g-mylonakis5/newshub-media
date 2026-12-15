@@ -109,12 +109,17 @@ function main() {
       continue;
     }
 
-    const vrethike = istoriko.some(
+    // Ψάχνουμε αν ο μηχανισμός ΕΤΡΕΞΕ, όχι αν έφυγε μήνυμα. Μέρα χωρίς
+    // καινούργιο υλικό γράφει κι αυτή εγγραφή, με kommatia 0: σιωπή από
+    // επιλογή δεν είναι βλάβη.
+    const eggrafi = istoriko.find(
       (it) => it && it.eidos === eidos && imerominiaAthinas(it.pote) === mera,
     );
 
-    if (vrethike) {
-      console.log(`${eidos}: έφυγε κανονικά στις ${mera}. ✓`);
+    if (eggrafi) {
+      console.log(eggrafi.kommatia
+        ? `${eidos}: έφυγε κανονικά στις ${mera} (${eggrafi.paralipes} παραλήπτες). ✓`
+        : `${eidos}: έτρεξε στις ${mera}, δεν είχε τίποτα καινούργιο. ✓`);
     } else {
       provlimata.push(`${eidos}: ΔΕΝ έφυγε στις ${mera} (${orismos.ora}:00 Αθήνας).`);
     }
