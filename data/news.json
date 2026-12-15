@@ -1,5 +1,17 @@
 [
   {
+    "id": "gazi-nekros-ilikiomenos-meta-apo-ptosi-apo-tin-taratsa-toy-spitioy-toy",
+    "title": "Γάζι: Νεκρός ηλικιωμένος μετά από πτώση από την ταράτσα του σπιτιού του",
+    "url": "https://www.newshub.gr/el/kriti/gazi-nekros-ilikiomenos-meta-apo-ptosi-apo-tin-taratsa-toy-spitioy-toy",
+    "date": "2026-12-15T07:34:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/asthenophoro-ape-mpe.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/15-12/asthenophoro-ape-mpe.jpg",
+    "summary": "Τραγικό τέλος είχε το περιστατικό που σημειώθηκε το μεσημέρι της Δευτέρας  στο Γάζι, όταν ένας ηλικιωμένος άνδρας έπεσε από την ταράτσα της κατοικίας το...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "chania-apologoyntai-kai-oi-teleytaioi-apo-toys-syllifthentes-gia-to-kykloma-emporias-oplon",
     "title": "Χανιά: Απολογούνται και οι τελευταίοι από τους συλληφθέντες για το κύκλωμα εμπορίας όπλων",
     "url": "https://www.newshub.gr/el/kriti/chania-apologoyntai-kai-oi-teleytaioi-apo-toys-syllifthentes-gia-to-kykloma-emporias-oplon",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/15-12/epheteio-chania.gif",
     "summary": "Το κατώφλι του ανακριτή πέρασαν χθες έξι άτομα για την υπόθεση της εγκληματικής οργάνωσης, που φέρεται να δραστηριοποιούνταν στην παράνομη διακίνηση και εμπο...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "airbnb-anodos-10-8-sta-esoda-sto-11mino-ptosi-tis-zitisis-ton-noemvrio",
@@ -7220,18 +7232,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/aphisa.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/10-12/aphisa.jpg",
     "summary": "Ο Δήμος Πλατανιά και το Κέντρο Κοινότητας, σε συνεργασία με το Σωματείο για την Οδική Ασφάλεια «Με Οδηγό τη Ζωή», διοργανώνουν το Σά...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "ite-nea-simantiki-chrimatodotisi-apo-to-eyropaiko-symvoylio-ereynas",
-    "title": "ΙΤΕ: Νέα σημαντική χρηματοδότηση από το Ευρωπαϊκό Συμβούλιο Έρευνας",
-    "url": "https://www.newshub.gr/el/kriti/ite-nea-simantiki-chrimatodotisi-apo-to-eyropaiko-symvoylio-ereynas",
-    "date": "2026-12-10T12:38:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/banalopoulou.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/10-12/banalopoulou.jpg",
-    "summary": "Νέα σημαντική χρηματοδότηση στο ΙΤΕ από το Ευρωπαϊκό Συμβούλιο Έρευνας (ERC). \r\n\r\nΗ Χριστίνα Μπαναλοπούλου, Επισκέπτρια Επίκουρη Καθηγήτρια ορισμένου ...",
     "author": null,
     "featured": false
   },
