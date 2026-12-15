@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261215153315-news-chania-synelifthi-axiomatikos-toy-polemikoy-naytikoy-gia-revenge-porn",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/chania-synelifthi-axiomatikos-toy-polemikoy-naytikoy-gia-revenge-porn",
+      "title": "Χανιά: Συνελήφθη αξιωματικός του Πολεμικού Ναυτικού για Revenge Porn",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/kompiouter.jpg",
+      "text": "Χανιά: Συνελήφθη αξιωματικός του Πολεμικού Ναυτικού για Revenge Porn",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-15T15:33:15.551Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/chania-synelifthi-axiomatikos-toy-polemikoy-naytikoy-gia-revenge-porn"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
