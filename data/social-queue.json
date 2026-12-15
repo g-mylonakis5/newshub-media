@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261215143831-news-paylos-marinakis-gia-ekloges-den-echei-allaxei-o-schediasmos-toy-prothypoyrgoy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/politiki/paylos-marinakis-gia-ekloges-den-echei-allaxei-o-schediasmos-toy-prothypoyrgoy",
-      "title": "Παύλος Μαρινάκης για εκλογές: Δεν έχει αλλάξει ο σχεδιασμός του πρωθυπουργού",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/marinakis-pavlos-1.jpg",
-      "text": "Παύλος Μαρινάκης για εκλογές: Δεν έχει αλλάξει ο σχεδιασμός του πρωθυπουργού",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-15T14:38:31.732Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/politiki/paylos-marinakis-gia-ekloges-den-echei-allaxei-o-schediasmos-toy-prothypoyrgoy"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261215143831-news-paylos-marinakis-gia-ekloges-den-echei-allaxei-o-schediasmos-toy-prothypoyrgoy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/politiki/paylos-marinakis-gia-ekloges-den-echei-allaxei-o-schediasmos-toy-prothypoyrgoy",
+      "title": "Παύλος Μαρινάκης για εκλογές: Δεν έχει αλλάξει ο σχεδιασμός του πρωθυπουργού",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/marinakis-pavlos-1.jpg",
+      "text": "Παύλος Μαρινάκης για εκλογές: Δεν έχει αλλάξει ο σχεδιασμός του πρωθυπουργού",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-15T14:38:31.732Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/politiki/paylos-marinakis-gia-ekloges-den-echei-allaxei-o-schediasmos-toy-prothypoyrgoy",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293311158156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293311158156174",
+          "at": "2026-12-15T14:38:49.573Z"
+        }
+      }
     },
     {
       "id": "20261215142850-news-sti-synantisi-erntogan-tramp-oi-s-400-i-indonisia-os-kleidi-gia-tin-epistrofi-tis-toyrkias-sta-f-35",
@@ -4575,29 +4582,6 @@
           "id": "202690759587075_122292195098156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292195098156174",
           "at": "2026-12-06T23:14:17.407Z"
-        }
-      }
-    },
-    {
-      "id": "20261206231155-news-taxisnet-pos-mporeite-na-allaxete-toys-kodikoys-sas-oi-odigies-pros-toys-polites-meta-tin-kyvernoepithesi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/taxisnet-pos-mporeite-na-allaxete-toys-kodikoys-sas-oi-odigies-pros-toys-polites-meta-tin-kyvernoepithesi",
-      "title": "Taxisnet: Πώς μπορείτε να αλλάξετε τους κωδικούς σας -Οι οδηγίες προς τους πολίτες μετά την κυβερνοεπίθεση",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/eidopoiisi-asfaleias-sto-taxisnet1.jpg",
-      "text": "Taxisnet: Πώς μπορείτε να αλλάξετε τους κωδικούς σας -Οι οδηγίες προς τους πολίτες μετά την κυβερνοεπίθεση",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-06T23:11:55.646Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/taxisnet-pos-mporeite-na-allaxete-toys-kodikoys-sas-oi-odigies-pros-toys-polites-meta-tin-kyvernoepithesi",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292194786156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292194786156174",
-          "at": "2026-12-06T23:12:13.075Z"
         }
       }
     }
