@@ -9,6 +9,8 @@ on:
 
 permissions:
   contents: read
+  # Για την καμπάνα των ορίων: ανοίγει issue πριν παγώσει το site.
+  issues: write
 
 # When several stack up only the last one counts: it uploads the whole
 # folder, so the one before it is missing from nowhere.
@@ -56,6 +58,61 @@ jobs:
           ADMIN_PUBLIC: '1'
           EVRETIRIO_LEPTA: '15'
         run: npm run build
+
+      # Πριν ξοδέψουμε τρεις προσπάθειες σε κάτι που θα αποτύχει.
+      # Έξοδος 1 = πάνω από το όριο (κόβουμε εδώ), 2 = κοντά (περνάμε,
+      # αλλά ανοίγει issue παρακάτω).
+      - name: Πόσα αρχεία ανεβαίνουν
+        id: arxeia
+        run: |
+          # Το «|| KODIKOS=$?» κρατάει τον κωδικό χωρίς να σκάσει το βήμα:
+          # το continue-on-error θα έλεγε μόνο «απέτυχε», όχι ΠΟΣΟ.
+          KODIKOS=0
+          node check-arxeia.js || KODIKOS=$?
+          case "$KODIKOS" in
+            0) echo 'katastasi=entaxei' >> "$GITHUB_OUTPUT" ;;
+            2) echo 'katastasi=kampana' >> "$GITHUB_OUTPUT" ;;
+            *) echo 'katastasi=freno'   >> "$GITHUB_OUTPUT" ;;
+          esac
+
+      - name: Καμπάνα για τα αρχεία
+        if: steps.arxeia.outputs.katastasi != 'entaxei'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          ETIKETA='oria-cloudflare'
+          gh label create "$ETIKETA" --repo "$REPO" --color B60205 \
+            --description 'Πλησιάζουμε ή περάσαμε το όριο αρχείων της Cloudflare' 2>/dev/null || true
+
+          OPEN=$(gh issue list --repo "$REPO" --state open --label "$ETIKETA" \
+                   --json number --jq '.[0].number // empty' 2>/dev/null || true)
+
+          if [ -z "$OPEN" ]; then
+            # Το κείμενο χτίζεται με printf, όχι με πολλές γραμμές μέσα
+            # στο YAML: εκεί οι εσοχές θα έμπαιναν ΜΕΣΑ στο μήνυμα και το
+            # GitHub θα το έδειχνε ως κώδικα.
+            SOMA=$(printf '%s\n\n%s\n\n%s' \
+              'Η Cloudflare Pages δέχεται 20.000 αρχεία στο δωρεάν πλάνο. Όταν τα περάσουμε, ΚΑΘΕ ανέβασμα αποτυγχάνει και ο ζωντανός ιστότοπος παγώνει — έγινε στις 14 Δεκ 2026 και κράτησε 16 ώρες.' \
+              'Το site δεν έχει σταματήσει ακόμα. Αυτή η ειδοποίηση έρχεται νωρίς επίτηδες, όσο υπάρχει χρόνος.' \
+              "Τα νούμερα και τι να κοιτάξεις, στο τρέξιμο: $RUN")
+
+            gh issue create --repo "$REPO" --label "$ETIKETA" \
+              --title 'Πλησιάζουμε το όριο αρχείων της Cloudflare' \
+              --body "$SOMA"
+          else
+            gh issue comment "$OPEN" --repo "$REPO" \
+              --body "$(date -u '+%Y-%m-%d %H:%M UTC') — συνεχίζεται. Τελευταία μέτρηση: $RUN"
+          fi
+
+      # Το φρένο: πάνω από το όριο δεν προσπαθούμε καν.
+      - name: Φρένο αν ξεπεράσαμε το όριο
+        if: steps.arxeia.outputs.katastasi == 'freno'
+        run: |
+          echo 'Το ανέβασμα σταμάτησε: ξεπεράσαμε το όριο αρχείων.' >&2
+          echo "Δες το issue με την ετικέτα «oria-cloudflare»." >&2
+          exit 1
 
       - name: Ανέβασμα στο Cloudflare
         env:

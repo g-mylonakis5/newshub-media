@@ -2,6 +2,8 @@ const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 
+const videosIndex = require('./videos-index.js');
+
 const DATA_FILE = path.join(__dirname, 'data/episodes.json');
 const PUBLIC_DIR = path.join(__dirname, 'public');
 const EPISODE_DIR = path.join(PUBLIC_DIR, 'episode');
@@ -5912,6 +5914,16 @@ function searchPage(episodes, catGroups){
     <p class="guest-count">Σε όλα τα επεισόδια και τα βίντεο</p>
 
     <div id="search"></div>
+
+    ${/* Τα βίντεο ΔΕΝ είναι στο pagefind — δες videos-index.js. Έχουν
+         δικό τους ευρετήριο, ένα αρχείο, που κατεβαίνει μόνο όταν
+         κάποιος αρχίσει να γράφει. Όποιος δεν ψάξει δεν πληρώνει
+         τίποτα σε κατέβασμα. */ ''}
+    <section id="video-results" hidden>
+      <h2 class="section-head">Βίντεο</h2>
+      <div class="grid" id="video-grid"></div>
+      <p class="flow-all" id="video-more" hidden></p>
+    </section>
   </main>
 
   ${topics ? `<section class="search-extra">
@@ -5951,6 +5963,107 @@ ${latest}
         }
       });
 
+      // --- τα βίντεο, από το δικό μας ευρετήριο -------------------
+      //
+      // Ένα αρχείο, κατεβαίνει μία φορά, με το πρώτο γράμμα που θα
+      // γράψει κάποιος. Όλα γίνονται στον browser: δεν υπάρχει
+      // διακομιστής αναζήτησης και δεν χρεώνεται τίποτα ανά επισκέπτη.
+      var evretirio = null;
+      var katevainei = null;
+      var DEIXNO = 12;
+
+      function aplo(s) {
+        return String(s || '').normalize('NFD').replace(/[\\u0300-\\u036f]/g, '')
+          .toLowerCase().replace(/ς/g, 'σ');
+      }
+
+      function fere() {
+        if (evretirio) return Promise.resolve(evretirio);
+        if (katevainei) return katevainei;
+        katevainei = fetch('anazitisi-video.json')
+          .then(function (r) { return r.json(); })
+          .then(function (j) {
+            // Το κείμενο της αναζήτησης φτιάχνεται ΕΔΩ, όχι στο αρχείο:
+            // έτσι το κατέβασμα είναι μισό.
+            j.v.forEach(function (x) {
+              x.psaxno = aplo(x[0] + ' ' + (j.ekpompes[x[1]] || '') + ' ' + x[3]);
+            });
+            evretirio = j;
+            return j;
+          })
+          .catch(function () { katevainei = null; return null; });
+        return katevainei;
+      }
+
+      // Ο τίτλος μπαίνει σε HTML, άρα τα <, > και & θέλουν φυλάκιση.
+      // Με σκέτο σβήσιμο το «Σχέδια & σενάρια» γινόταν «Σχέδια σενάρια».
+      function fylakisi(s) {
+        return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+      }
+
+      function karta(x, ekpompes) {
+        // Ο κωδικός του YouTube είναι το κομμάτι ανάμεσα στο «video/»
+        // και την πρώτη παύλα: «video/ksgDPti9C8k-stelios-...html».
+        var kodikos = x[4].slice(6).split('-')[0];
+        var eikona = 'https://i.ytimg.com/vi/' + kodikos + '/mqdefault.jpg';
+        var imera = x[2] ? x[2].split('-').reverse().join('/') : '';
+        return '<a class="card" href="' + fylakisi(x[4]) + '">'
+          + '<div class="card-art"><img src="' + eikona + '" alt="" loading="lazy" width="320" height="180"></div>'
+          + '<p class="card-label">' + fylakisi(ekpompes[x[1]] || 'Βίντεο') + '</p>'
+          + '<h3 class="card-title">' + fylakisi(x[0]) + '</h3>'
+          + '<p class="card-meta">' + imera + '</p>'
+          + '</a>';
+      }
+
+      function psakseVinteo(oros) {
+        var zoni = document.getElementById('video-results');
+        var plegma = document.getElementById('video-grid');
+        var allo = document.getElementById('video-more');
+        if (!zoni) return;
+
+        var katharo = aplo(oros).trim();
+        if (katharo.length < 2) { zoni.hidden = true; return; }
+
+        fere().then(function (j) {
+          if (!j) return;
+          // Όλες οι λέξεις του όρου, όχι η φράση: «ιατρού εσθονία»
+          // βρίσκει και όταν απέχουν μέσα στον τίτλο.
+          var lexeis = katharo.split(/\\s+/).filter(Boolean);
+          var vrethikan = j.v.filter(function (x) {
+            for (var i = 0; i < lexeis.length; i++) {
+              if (x.psaxno.indexOf(lexeis[i]) === -1) return false;
+            }
+            return true;
+          });
+
+          if (!vrethikan.length) { zoni.hidden = true; return; }
+
+          plegma.innerHTML = vrethikan.slice(0, DEIXNO).map(function (x) {
+            return karta(x, j.ekpompes);
+          }).join('');
+
+          if (vrethikan.length > DEIXNO) {
+            allo.textContent = 'και άλλα ' + (vrethikan.length - DEIXNO)
+              + ' βίντεο — γράψε κάτι πιο συγκεκριμένο';
+            allo.hidden = false;
+          } else {
+            allo.hidden = true;
+          }
+          zoni.hidden = false;
+        });
+      }
+
+      // Ακούμε το ίδιο πλαίσιο με το pagefind, ώστε ο επισκέπτης να
+      // γράφει μία φορά και να ψάχνονται και τα δύο.
+      var chronos = null;
+      document.addEventListener('input', function (e) {
+        if (!e.target || !e.target.matches('#search input')) return;
+        var oros = e.target.value;
+        clearTimeout(chronos);
+        chronos = setTimeout(function () { psakseVinteo(oros); }, 180);
+      });
+
       try {
         // Search from the URL: /search?q=κρήτη runs on its own.
         //
@@ -5958,7 +6071,7 @@ ${latest}
         // Google may show a search box inside our results (SearchAction
         // on the homepage) — which points at exactly this address.
         var q = new URLSearchParams(location.search).get('q');
-        if (q) ui.triggerSearch(q);
+        if (q) { ui.triggerSearch(q); psakseVinteo(q); }
       } catch (e) {}
     });
   </script>`;
@@ -7861,6 +7974,10 @@ ${intro(episodes[0], videos[0])}`,
   ];
   writeIfChanged(path.join(PUBLIC_DIR, 'sitemap.xml'), sitemapXml(sitemap));
   console.log(`Κατάλογος sitemap.xml: ${sitemap.length} διευθύνσεις`);
+
+  // Η αναζήτηση των βίντεο. ΕΝΑ αρχείο αντί για 3.206 του pagefind —
+  // δες videos-index.js για το γιατί.
+  videosIndex.grapse(videos, PUBLIC_DIR, videoUrl);
 
   console.log('Η αρχική δημιουργήθηκε στο public/index.html');
   console.log(`Σελίδες βίντεο: ${videosWritten} γράφτηκαν, ${videosRemoved} σβήστηκαν`);
