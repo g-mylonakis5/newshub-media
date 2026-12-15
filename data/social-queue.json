@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261215150239-news-synodos-tis-g20-sto-maiami-geloios-o-polemos-stin-oykrania-leei-o-tramp-poytin-o-kosmos-mas-einai-se-stayrodromi-live",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/synodos-tis-g20-sto-maiami-geloios-o-polemos-stin-oykrania-leei-o-tramp-poytin-o-kosmos-mas-einai-se-stayrodromi-live",
+      "title": "Σύνοδος της G20 στο Μαϊάμι: Γελοίος ο πόλεμος στην Ουκρανία, λέει ο Τραμπ - Πούτιν: Ο κόσμος μας είναι σε σταυροδρόμι (live)",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/g20-1.jpg",
+      "text": "Σύνοδος της G20 στο Μαϊάμι: Γελοίος ο πόλεμος στην Ουκρανία, λέει ο Τραμπ - Πούτιν: Ο κόσμος μας είναι σε σταυροδρόμι (live)",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-15T15:02:39.818Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/synodos-tis-g20-sto-maiami-geloios-o-polemos-stin-oykrania-leei-o-tramp-poytin-o-kosmos-mas-einai-se-stayrodromi-live"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
