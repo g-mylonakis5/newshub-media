@@ -1,5 +1,29 @@
 [
   {
+    "id": "pyrovolismoi-se-emporiko-kentro-sti-notia-karolina-toylachiston-enas-nekros-kai-4-traymaties",
+    "title": "Πυροβολισμοί σε εμπορικό κέντρο στη Νότια Καρολίνα: Τουλάχιστον ένας νεκρός και 4 τραυματίες",
+    "url": "https://www.newshub.gr/el/kosmos/pyrovolismoi-se-emporiko-kentro-sti-notia-karolina-toylachiston-enas-nekros-kai-4-traymaties",
+    "date": "2026-12-15T20:12:00.000Z",
+    "category": "Κόσμος",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/maketa-south-carolina.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/15-12/maketa-south-carolina.jpg",
+    "summary": "Συναγερμός σήμανε το απόγευμα της Τρίτης (15/12, τοπική ώρα) μετά από πυροβολισμούς στο εμπορικό κέντρο West Ashley στη Νότια Καρολίνα.\r\n\r\nΣύμφωνα με το abcn...",
+    "author": null,
+    "featured": false
+  },
+  {
+    "id": "marinakis-gia-prokatavoli-foroy-etsi-chtizetai-i-schesi-empistosynis-me-toys-polites",
+    "title": "Μαρινάκης για προκαταβολή φόρου: Έτσι χτίζεται η σχέση εμπιστοσύνης με τους πολίτες",
+    "url": "https://www.newshub.gr/el/politiki/marinakis-gia-prokatavoli-foroy-etsi-chtizetai-i-schesi-empistosynis-me-toys-polites",
+    "date": "2026-12-15T20:04:00.000Z",
+    "category": "Πολιτική",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/marinakis-1200x675-1-768x432.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/15-12/marinakis-1200x675-1-768x432.jpg",
+    "summary": "Στη σταδιακή κατάργηση της προκαταβολής φόρου αναφέρεται με βίντεο που ανάρτησε στα μέσα κοινωνικής δικτύωσης ο κυβερνητικός εκπρόσωπος, Παύλος Μαρινάκης, εξ...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "irakleio-ekdilosi-mnimis-gia-ti-despoina-skalochoriti",
     "title": "Ηράκλειο: Εκδήλωση μνήμης για τη Δέσποινα Σκαλοχωρίτη",
     "url": "https://www.newshub.gr/el/kriti/irakleio-ekdilosi-mnimis-gia-ti-despoina-skalochoriti",
@@ -7200,30 +7224,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/pspspspspspspspspspspspss.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/pspspspspspspspspspspspss.jpg",
     "summary": "Στον Εισαγγελέα οδηγούνται σήμερα τα μέλη της εγκληματικής ομάδας που εξαρθρώθηκε στα Χανιά τα οποία δραστηριοποιούνταν στην παράνομη εμπορία και διακίν...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "protathlitria-i-ellada-stis-chores-meli-toy-oosa-sta-esoda-apo-emmesoys-foroys",
-    "title": "Πρωταθλήτρια η Ελλάδα στις χώρες μέλη του ΟΟΣΑ στα έσοδα από έμμεσους φόρους",
-    "url": "https://www.newshub.gr/el/oikonomia/protathlitria-i-ellada-stis-chores-meli-toy-oosa-sta-esoda-apo-emmesoys-foroys",
-    "date": "2026-12-11T08:20:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/24249616bf29487c8840c768c36b5ab7.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/24249616bf29487c8840c768c36b5ab7.jpg",
-    "summary": "Στην κορυφή των χωρών του ΟΟΣΑ βρίσκεται η Ελλάδα ως προς τα έσοδα από έμμεσους φόρους  ενώ την ίδια ώρα καταγράφει τη δεύτερη μεγαλύτερη αύξηση στα &nb...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "kypriako-nayagio-gia-dieyrymeni-synodo-symfonia-gia-dianoixi-dyo-neon-odofragmaton",
-    "title": "Κυπριακό: Ναυάγιο για διευρυμένη σύνοδο, συμφωνία για διάνοιξη δύο νέων οδοφραγμάτων",
-    "url": "https://www.newshub.gr/el/geopolitiki/kypriako-nayagio-gia-dieyrymeni-synodo-symfonia-gia-dianoixi-dyo-neon-odofragmaton",
-    "date": "2026-12-11T08:10:00.000Z",
-    "category": "Γεωπολιτική",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/tripartite-summit_xrm.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/tripartite-summit_xrm.jpg",
-    "summary": "Με συμφωνία για τη διάνοιξη δύο νέων σημείων διέλευσης μεταξύ των ελεύθερων και των κατεχόμενων περιοχών της Κύπρου, αλλά χωρίς απόφαση για επανέναρξη των δι...",
     "author": null,
     "featured": false
   },
