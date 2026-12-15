@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261215152005-news-super-league-isopalo-2-2-to-paichnidi-kifisia-ofi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/athlitika/super-league-isopalo-2-2-to-paichnidi-kifisia-ofi",
+      "title": "Super League: Ισόπαλο 2-2 το παιχνίδι Κηφισιά - ΟΦΗ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/athanasiou_ofi.jpg",
+      "text": "Super League: Ισόπαλο 2-2 το παιχνίδι Κηφισιά - ΟΦΗ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-15T15:20:05.853Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/athlitika/super-league-isopalo-2-2-to-paichnidi-kifisia-ofi"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
