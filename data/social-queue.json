@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261215053003-news-meta-to-skandalo-me-ta-spitakia-erchontai-ta-ydrometra-sto-mikroskopio-erga-500-ekat-eyro-anoigoyn-xana-oi-fakeloi-ton-symvaseon",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/meta-to-skandalo-me-ta-spitakia-erchontai-ta-ydrometra-sto-mikroskopio-erga-500-ekat-eyro-anoigoyn-xana-oi-fakeloi-ton-symvaseon",
-      "title": "Μετά το σκάνδαλο με τα \"σπιτάκια\" έρχονται τα υδρόμετρα-Στο μικροσκόπιο έργα 500 εκατ. ευρώ-Ανοίγουν ξανά οι φάκελοι των συμβάσεων",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/njyhssyhnjnjs-m.jpg",
-      "text": "Μετά το σκάνδαλο με τα \"σπιτάκια\" έρχονται τα υδρόμετρα-Στο μικροσκόπιο έργα 500 εκατ. ευρώ-Ανοίγουν ξανά οι φάκελοι των συμβάσεων",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-15T05:30:03.652Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/meta-to-skandalo-me-ta-spitakia-erchontai-ta-ydrometra-sto-mikroskopio-erga-500-ekat-eyro-anoigoyn-xana-oi-fakeloi-ton-symvaseon"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261215053003-news-meta-to-skandalo-me-ta-spitakia-erchontai-ta-ydrometra-sto-mikroskopio-erga-500-ekat-eyro-anoigoyn-xana-oi-fakeloi-ton-symvaseon",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/meta-to-skandalo-me-ta-spitakia-erchontai-ta-ydrometra-sto-mikroskopio-erga-500-ekat-eyro-anoigoyn-xana-oi-fakeloi-ton-symvaseon",
+      "title": "Μετά το σκάνδαλο με τα \"σπιτάκια\" έρχονται τα υδρόμετρα-Στο μικροσκόπιο έργα 500 εκατ. ευρώ-Ανοίγουν ξανά οι φάκελοι των συμβάσεων",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/njyhssyhnjnjs-m.jpg",
+      "text": "Μετά το σκάνδαλο με τα \"σπιτάκια\" έρχονται τα υδρόμετρα-Στο μικροσκόπιο έργα 500 εκατ. ευρώ-Ανοίγουν ξανά οι φάκελοι των συμβάσεων",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-15T05:30:03.652Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/meta-to-skandalo-me-ta-spitakia-erchontai-ta-ydrometra-sto-mikroskopio-erga-500-ekat-eyro-anoigoyn-xana-oi-fakeloi-ton-symvaseon",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293261124156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293261124156174",
+          "at": "2026-12-15T05:30:22.169Z"
+        }
+      }
     },
     {
       "id": "20261215052917-news-tragodia-sti-servia-stoys-14-oi-nekroi-isopedothike-to-mparits-anoichta-ola-ta-senaria-gia-t",
@@ -4575,29 +4582,6 @@
           "id": "202690759587075_122292168182156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292168182156174",
           "at": "2026-12-06T17:30:06.157Z"
-        }
-      }
-    },
-    {
-      "id": "20261206172904-news-dieythyntis-cia-o-poytin-den-prokeitai-na-teleiosei-ton-polemo-prin-apo-tin-anoixi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/dieythyntis-cia-o-poytin-den-prokeitai-na-teleiosei-ton-polemo-prin-apo-tin-anoixi",
-      "title": "Διευθυντής Cia: Ο Πούτιν δεν πρόκειται να τελειώσει τον πόλεμο πριν από την άνοιξη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/poytin.jpg",
-      "text": "Διευθυντής Cia: Ο Πούτιν δεν πρόκειται να τελειώσει τον πόλεμο πριν από την άνοιξη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-06T17:29:04.047Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/dieythyntis-cia-o-poytin-den-prokeitai-na-teleiosei-ton-polemo-prin-apo-tin-anoixi",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292168086156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292168086156174",
-          "at": "2026-12-06T17:29:20.571Z"
         }
       }
     }
