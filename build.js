@@ -3,6 +3,7 @@ const path = require('path');
 const crypto = require('crypto');
 
 const videosIndex = require('./videos-index.js');
+const arthraIndex = require('./arthra-index.js');
 
 const DATA_FILE = path.join(__dirname, 'data/episodes.json');
 const PUBLIC_DIR = path.join(__dirname, 'public');
@@ -5924,6 +5925,14 @@ function searchPage(episodes, catGroups){
       <div class="grid" id="video-grid"></div>
       <p class="flow-all" id="video-more" hidden></p>
     </section>
+
+    ${/* Τα άρθρα που έχουν φύγει από τη ροή. Η σελίδα τους ζει κανονικά
+         — δες arthra-index.js — αλλά δεν είναι στο pagefind. */ ''}
+    <section id="arthra-results" hidden>
+      <h2 class="section-head">Παλιότερα άρθρα</h2>
+      <div class="grid" id="arthra-grid"></div>
+      <p class="flow-all" id="arthra-more" hidden></p>
+    </section>
   </main>
 
   ${topics ? `<section class="search-extra">
@@ -5968,8 +5977,6 @@ ${latest}
       // Ένα αρχείο, κατεβαίνει μία φορά, με το πρώτο γράμμα που θα
       // γράψει κάποιος. Όλα γίνονται στον browser: δεν υπάρχει
       // διακομιστής αναζήτησης και δεν χρεώνεται τίποτα ανά επισκέπτη.
-      var evretirio = null;
-      var katevainei = null;
       var DEIXNO = 12;
 
       function aplo(s) {
@@ -5977,22 +5984,59 @@ ${latest}
           .toLowerCase().replace(/ς/g, 'σ');
       }
 
-      function fere() {
-        if (evretirio) return Promise.resolve(evretirio);
-        if (katevainei) return katevainei;
-        katevainei = fetch('anazitisi-video.json')
+      // Δύο ευρετήρια, ίδια δουλειά: τα βίντεο και τα παλιά άρθρα. Το
+      // καθένα κατεβαίνει το πολύ μία φορά, με το πρώτο γράψιμο.
+      var mnimi = {};
+
+      function fere(onoma, ftiaxeKeimeno) {
+        var m = mnimi[onoma] || (mnimi[onoma] = {});
+        if (m.etoimo) return Promise.resolve(m.etoimo);
+        if (m.katevainei) return m.katevainei;
+
+        m.katevainei = fetch(onoma)
           .then(function (r) { return r.json(); })
           .then(function (j) {
             // Το κείμενο της αναζήτησης φτιάχνεται ΕΔΩ, όχι στο αρχείο:
             // έτσι το κατέβασμα είναι μισό.
-            j.v.forEach(function (x) {
-              x.psaxno = aplo(x[0] + ' ' + (j.ekpompes[x[1]] || '') + ' ' + x[3]);
-            });
-            evretirio = j;
+            j.v.forEach(function (x) { x.psaxno = ftiaxeKeimeno(x, j); });
+            m.etoimo = j;
             return j;
           })
-          .catch(function () { katevainei = null; return null; });
-        return katevainei;
+          .catch(function () { m.katevainei = null; return null; });
+
+        return m.katevainei;
+      }
+
+      // Όλες οι λέξεις του όρου πρέπει να υπάρχουν, όχι η φράση ολόκληρη:
+      // «ιατρού εσθονία» βρίσκει και όταν απέχουν μέσα στον τίτλο.
+      function tairiazoun(lista, lexeis) {
+        return lista.filter(function (x) {
+          for (var i = 0; i < lexeis.length; i++) {
+            if (x.psaxno.indexOf(lexeis[i]) === -1) return false;
+          }
+          return true;
+        });
+      }
+
+      // Ένα τμήμα αποτελεσμάτων: γέμισε, δείξε, ή κρύψε.
+      function deixe(idZonis, idPlegmatos, idAllou, vrethikan, kane, onomaPragmatos) {
+        var zoni = document.getElementById(idZonis);
+        if (!zoni) return;
+
+        if (!vrethikan.length) { zoni.hidden = true; return; }
+
+        document.getElementById(idPlegmatos).innerHTML =
+          vrethikan.slice(0, DEIXNO).map(kane).join('');
+
+        var allo = document.getElementById(idAllou);
+        if (vrethikan.length > DEIXNO) {
+          allo.textContent = 'και άλλα ' + (vrethikan.length - DEIXNO) + ' '
+            + onomaPragmatos + ' — γράψε κάτι πιο συγκεκριμένο';
+          allo.hidden = false;
+        } else {
+          allo.hidden = true;
+        }
+        zoni.hidden = false;
       }
 
       // Ο τίτλος μπαίνει σε HTML, άρα τα <, > και & θέλουν φυλάκιση.
@@ -6016,52 +6060,56 @@ ${latest}
           + '</a>';
       }
 
-      function psakseVinteo(oros) {
-        var zoni = document.getElementById('video-results');
-        var plegma = document.getElementById('video-grid');
-        var allo = document.getElementById('video-more');
-        if (!zoni) return;
+      // Η κάρτα ενός παλιού άρθρου. Χωρίς εικόνα: δεν την έχουμε στο
+      // ευρετήριο και δεν αξίζει 3.869 διευθύνσεις παραπάνω.
+      function kartaArthrou(x) {
+        var imera = x[1] ? x[1].split('-').reverse().join('/') : '';
+        return '<a class="card" href="' + fylakisi(x[2]) + '">'
+          + '<p class="card-label">Άρθρο</p>'
+          + '<h3 class="card-title">' + fylakisi(x[0]) + '</h3>'
+          + '<p class="card-meta">' + imera + '</p>'
+          + '</a>';
+      }
 
+      function psakse(oros) {
         var katharo = aplo(oros).trim();
-        if (katharo.length < 2) { zoni.hidden = true; return; }
 
-        fere().then(function (j) {
-          if (!j) return;
-          // Όλες οι λέξεις του όρου, όχι η φράση: «ιατρού εσθονία»
-          // βρίσκει και όταν απέχουν μέσα στον τίτλο.
-          var lexeis = katharo.split(/\\s+/).filter(Boolean);
-          var vrethikan = j.v.filter(function (x) {
-            for (var i = 0; i < lexeis.length; i++) {
-              if (x.psaxno.indexOf(lexeis[i]) === -1) return false;
-            }
-            return true;
+        if (katharo.length < 2) {
+          ['video-results', 'arthra-results'].forEach(function (id) {
+            var z = document.getElementById(id);
+            if (z) z.hidden = true;
           });
+          return;
+        }
 
-          if (!vrethikan.length) { zoni.hidden = true; return; }
+        var lexeis = katharo.split(/\\s+/).filter(Boolean);
 
-          plegma.innerHTML = vrethikan.slice(0, DEIXNO).map(function (x) {
-            return karta(x, j.ekpompes);
-          }).join('');
+        fere('anazitisi-video.json', function (x, j) {
+          return aplo(x[0] + ' ' + (j.ekpompes[x[1]] || '') + ' ' + x[3]);
+        }).then(function (j) {
+          if (!j) return;
+          deixe('video-results', 'video-grid', 'video-more',
+            tairiazoun(j.v, lexeis),
+            function (x) { return karta(x, j.ekpompes); }, 'βίντεο');
+        });
 
-          if (vrethikan.length > DEIXNO) {
-            allo.textContent = 'και άλλα ' + (vrethikan.length - DEIXNO)
-              + ' βίντεο — γράψε κάτι πιο συγκεκριμένο';
-            allo.hidden = false;
-          } else {
-            allo.hidden = true;
-          }
-          zoni.hidden = false;
+        fere('anazitisi-arthra.json', function (x) {
+          return aplo(x[0]);
+        }).then(function (j) {
+          if (!j) return;
+          deixe('arthra-results', 'arthra-grid', 'arthra-more',
+            tairiazoun(j.v, lexeis), kartaArthrou, 'άρθρα');
         });
       }
 
       // Ακούμε το ίδιο πλαίσιο με το pagefind, ώστε ο επισκέπτης να
-      // γράφει μία φορά και να ψάχνονται και τα δύο.
+      // γράφει μία φορά και να ψάχνονται όλα.
       var chronos = null;
       document.addEventListener('input', function (e) {
         if (!e.target || !e.target.matches('#search input')) return;
         var oros = e.target.value;
         clearTimeout(chronos);
-        chronos = setTimeout(function () { psakseVinteo(oros); }, 180);
+        chronos = setTimeout(function () { psakse(oros); }, 180);
       });
 
       try {
@@ -6071,7 +6119,7 @@ ${latest}
         // Google may show a search box inside our results (SearchAction
         // on the homepage) — which points at exactly this address.
         var q = new URLSearchParams(location.search).get('q');
-        if (q) { ui.triggerSearch(q); psakseVinteo(q); }
+        if (q) { ui.triggerSearch(q); psakse(q); }
       } catch (e) {}
     });
   </script>`;
@@ -7881,18 +7929,64 @@ ${intro(episodes[0], videos[0])}`,
     .map((f) => `  <link rel="preload" href="../fonts/${f}" as="font" type="font/woff2" crossorigin>`)
     .join('\n')}\n`;
 
+  // ---- Και η έξοδος των ορφανών από το pagefind ----
+  //
+  // Οι σελίδες ΜΕΝΟΥΝ — καμία δεν γίνεται 404, η απόφαση παραπάνω
+  // ισχύει. Αυτό που φεύγει είναι η συμμετοχή τους στο pagefind, που
+  // κόστιζε ένα αρχείο η καθεμία: 3.861 αρχεία, ο μισός λόγος που στις
+  // 14 Δεκ περάσαμε το όριο της Cloudflare και πάγωσε το site.
+  //
+  // Τα ΖΩΝΤΑΝΑ άρθρα μένουν στο pagefind με πλήρη αναζήτηση μέσα στο
+  // κείμενο. Τα ορφανά βρίσκονται από τον τίτλο και την αρχή τους, μέσα
+  // από το δικό τους ευρετήριο — δες arthra-index.js.
+  const zontana = new Set([
+    ...ownArticles.map((a) => `${a.id}.html`),
+    ...articles.map((a) => `${a.id}.html`),
+  ]);
+  const orfana = [];
+
+  // Το άνοιγμα της ετικέτας, όπως το γράφει το articlePage(). Το
+  // σβήνουμε, δεν το αντικαθιστούμε: χωρίς data-pagefind-body το
+  // pagefind αγνοεί τελείως τη σελίδα.
+  //
+  // Το «\s» και όχι «[ >]»: στις σελίδες η ετικέτα έχει από κάτω της κι
+  // άλλα γνωρίσματα, οπότε ακολουθείται από ΑΛΛΑΓΗ ΓΡΑΜΜΗΣ. Με το
+  // στενότερο μοτίβο βγήκαν μόνο 1.853 από τις 3.869 — τα υπόλοιπα
+  // 2.016 έμεναν σιωπηλά μέσα στο pagefind.
+  const pagefindSoma = / data-pagefind-body(?=[\s>])/;
+
   let artFixed = 0;
+  let artEktos = 0;
   for (const name of fs.readdirSync(ARTICLE_DIR)) {
     if (!name.endsWith('.html')) continue;
+
+    const einaiOrfano = !zontana.has(name);
+    if (einaiOrfano) orfana.push(name);
+
     const file = path.join(ARTICLE_DIR, name);
     const html = fs.readFileSync(file, 'utf8');
-    if (!paliesFonts.test(html)) continue;
-    fs.writeFileSync(file, html.replace(paliesFonts, neesFonts), 'utf8');
-    artFixed++;
+    let neo = html;
+
+    if (paliesFonts.test(neo)) {
+      neo = neo.replace(paliesFonts, neesFonts);
+      artFixed++;
+    }
+    if (einaiOrfano && pagefindSoma.test(neo)) {
+      neo = neo.replace(pagefindSoma, '');
+      artEktos++;
+    }
+
+    if (neo !== html) fs.writeFileSync(file, neo, 'utf8');
   }
+
   if (artFixed) {
     console.log(`  ${artFixed} παλιές σελίδες άρθρων: η κεφαλίδα τους δεν ζητά πια γραμματοσειρές από τη Google`);
   }
+  if (artEktos) {
+    console.log(`  ${artEktos} παλιές σελίδες βγήκαν από το pagefind (μένουν ζωντανές)`);
+  }
+
+  arthraIndex.grapse(orfana, PUBLIC_DIR, path.join(__dirname, 'data/news-bodies'));
 
   // Show pages — same pattern: write what changed, delete the orphans.
   fs.mkdirSync(SHOW_DIR, { recursive: true });
