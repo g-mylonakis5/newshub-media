@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261215154011-news-tramp-echoyme-symfonia-me-tin-toyrkia-gia-ta-f-35-xero-poy-tha-pane-oi-s-400-alla-den-to-leo",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/tramp-echoyme-symfonia-me-tin-toyrkia-gia-ta-f-35-xero-poy-tha-pane-oi-s-400-alla-den-to-leo",
+      "title": "Τραμπ: Έχουμε συμφωνία με την Τουρκία για τα F-35, ξέρω πού θα πάνε οι S-400 αλλά δεν το λέω",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/maketa-trump-erdogan-g20-2.jpg",
+      "text": "Τραμπ: Έχουμε συμφωνία με την Τουρκία για τα F-35, ξέρω πού θα πάνε οι S-400 αλλά δεν το λέω",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-15T15:40:11.035Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/tramp-echoyme-symfonia-me-tin-toyrkia-gia-ta-f-35-xero-poy-tha-pane-oi-s-400-alla-den-to-leo"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
