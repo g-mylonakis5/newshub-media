@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261215150528-news-ti-epsaxe-o-planitis-fetos-sti-wikipedia-ayta-einai-25-limmata-me-tis-perissoteres-provoles-moyntial-sinema-kai-politiki",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/ti-epsaxe-o-planitis-fetos-sti-wikipedia-ayta-einai-25-limmata-me-tis-perissoteres-provoles-moyntial-sinema-kai-politiki",
-      "title": "Τι έψαξε ο πλανήτης φέτος στη Wikipedia: Αυτά είναι 25 λήμματα με τις περισσότερες προβολές -Μουντιάλ, σινεμά και πολιτική",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/wikipedia.jpg",
-      "text": "Τι έψαξε ο πλανήτης φέτος στη Wikipedia: Αυτά είναι 25 λήμματα με τις περισσότερες προβολές -Μουντιάλ, σινεμά και πολιτική",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-15T15:05:28.167Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/ti-epsaxe-o-planitis-fetos-sti-wikipedia-ayta-einai-25-limmata-me-tis-perissoteres-provoles-moyntial-sinema-kai-politiki"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261215150528-news-ti-epsaxe-o-planitis-fetos-sti-wikipedia-ayta-einai-25-limmata-me-tis-perissoteres-provoles-moyntial-sinema-kai-politiki",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/ti-epsaxe-o-planitis-fetos-sti-wikipedia-ayta-einai-25-limmata-me-tis-perissoteres-provoles-moyntial-sinema-kai-politiki",
+      "title": "Τι έψαξε ο πλανήτης φέτος στη Wikipedia: Αυτά είναι 25 λήμματα με τις περισσότερες προβολές -Μουντιάλ, σινεμά και πολιτική",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/wikipedia.jpg",
+      "text": "Τι έψαξε ο πλανήτης φέτος στη Wikipedia: Αυτά είναι 25 λήμματα με τις περισσότερες προβολές -Μουντιάλ, σινεμά και πολιτική",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-15T15:05:28.167Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/ti-epsaxe-o-planitis-fetos-sti-wikipedia-ayta-einai-25-limmata-me-tis-perissoteres-provoles-moyntial-sinema-kai-politiki",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293315778156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293315778156174",
+          "at": "2026-12-15T15:05:44.080Z"
+        }
+      }
     },
     {
       "id": "20261215150358-news-i-proti-antidrasi-netaniachoy-gia-tin-exetastiki-tis-7is-oktovrioy-prokathorismena-ta-symperasmata-tis-thelei-na-dichasei-ton-lao-anaferei",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122292302810156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292302810156174",
           "at": "2026-12-07T21:15:35.545Z"
-        }
-      }
-    },
-    {
-      "id": "20261207210847-news-to-pasok-kleinei-tin-porta-se-synergasia-me-ti-nd-diaforetiki-i-stasi-toy-pros-tin-elas-oi-polites-tha-apofasisoyn",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/to-pasok-kleinei-tin-porta-se-synergasia-me-ti-nd-diaforetiki-i-stasi-toy-pros-tin-elas-oi-polites-tha-apofasisoyn",
-      "title": "Το ΠΑΣΟΚ κλείνει την πόρτα σε συνεργασία με τη ΝΔ-Διαφορετική η στάση του προς την ΕΛΑΣ: «Οι πολίτες θα αποφασίσουν»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/eee.jpg",
-      "text": "Το ΠΑΣΟΚ κλείνει την πόρτα σε συνεργασία με τη ΝΔ-Διαφορετική η στάση του προς την ΕΛΑΣ: «Οι πολίτες θα αποφασίσουν»",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-07T21:08:47.413Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/to-pasok-kleinei-tin-porta-se-synergasia-me-ti-nd-diaforetiki-i-stasi-toy-pros-tin-elas-oi-polites-tha-apofasisoyn",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292302480156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292302480156174",
-          "at": "2026-12-07T21:09:01.615Z"
         }
       }
     }
