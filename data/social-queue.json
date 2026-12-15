@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261215154307-news-ktinotrofoi-kritis-to-chronodiagramma-ton-kinitopoiiseon-poy-tha-apofeychthoyn-mono-an-ginoyn-dikaia-oi-pliromes-ton-enischyseon",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/ktinotrofoi-kritis-to-chronodiagramma-ton-kinitopoiiseon-poy-tha-apofeychthoyn-mono-an-ginoyn-dikaia-oi-pliromes-ton-enischyseon",
+      "title": "Κτηνοτρόφοι Κρήτης: Το χρονοδιάγραμμα των κινητοποιήσεων που θα αποφευχθούν μόνο αν γίνουν δίκαια οι πληρωμές των ενισχύσεων",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/phrogakes-ktenotrophos.jpg",
+      "text": "Κτηνοτρόφοι Κρήτης: Το χρονοδιάγραμμα των κινητοποιήσεων που θα αποφευχθούν μόνο αν γίνουν δίκαια οι πληρωμές των ενισχύσεων",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-15T15:43:07.600Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/ktinotrofoi-kritis-to-chronodiagramma-ton-kinitopoiiseon-poy-tha-apofeychthoyn-mono-an-ginoyn-dikaia-oi-pliromes-ton-enischyseon"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
