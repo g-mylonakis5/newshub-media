@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261215164512-news-syntaxeis-ianoyarioy-2027-o-chartis-ton-pliromon-apo-ton-e-efka-kai-i-ayxisi-ana-tameio-1",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/syntaxeis-ianoyarioy-2027-o-chartis-ton-pliromon-apo-ton-e-efka-kai-i-ayxisi-ana-tameio-1",
+      "title": "Συντάξεις Ιανουαρίου 2027: Ο χάρτης των πληρωμών από τον E-ΕΦΚΑ και η αύξηση ανά ταμείο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/chreamta-lephta.jpg",
+      "text": "Συντάξεις Ιανουαρίου 2027: Ο χάρτης των πληρωμών από τον E-ΕΦΚΑ και η αύξηση ανά ταμείο",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-15T16:45:12.487Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/syntaxeis-ianoyarioy-2027-o-chartis-ton-pliromon-apo-ton-e-efka-kai-i-ayxisi-ana-tameio-1"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
