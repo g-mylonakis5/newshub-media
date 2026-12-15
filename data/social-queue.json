@@ -1,38 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261215150307-news-thermoteros-toy-kanonikoy-anamenetai-o-ianoyarios-ti-deichnoyn-oi-makroprothesmes-prognoseis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/perivallon/thermoteros-toy-kanonikoy-anamenetai-o-ianoyarios-ti-deichnoyn-oi-makroprothesmes-prognoseis",
-      "title": "Θερμότερος του κανονικού αναμένεται ο Ιανουάριος-Τι δείχνουν οι μακροπρόθεσμες προγνώσεις",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/hliofaneia-xeimonas.jpg",
-      "text": "Θερμότερος του κανονικού αναμένεται ο Ιανουάριος-Τι δείχνουν οι μακροπρόθεσμες προγνώσεις",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-15T15:03:07.020Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/perivallon/thermoteros-toy-kanonikoy-anamenetai-o-ianoyarios-ti-deichnoyn-oi-makroprothesmes-prognoseis"
-    },
-    {
-      "id": "20261215150239-news-synodos-tis-g20-sto-maiami-geloios-o-polemos-stin-oykrania-leei-o-tramp-poytin-o-kosmos-mas-einai-se-stayrodromi-live",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/synodos-tis-g20-sto-maiami-geloios-o-polemos-stin-oykrania-leei-o-tramp-poytin-o-kosmos-mas-einai-se-stayrodromi-live",
-      "title": "Σύνοδος της G20 στο Μαϊάμι: Γελοίος ο πόλεμος στην Ουκρανία, λέει ο Τραμπ - Πούτιν: Ο κόσμος μας είναι σε σταυροδρόμι (live)",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/g20-1.jpg",
-      "text": "Σύνοδος της G20 στο Μαϊάμι: Γελοίος ο πόλεμος στην Ουκρανία, λέει ο Τραμπ - Πούτιν: Ο κόσμος μας είναι σε σταυροδρόμι (live)",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-15T15:02:39.818Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/synodos-tis-g20-sto-maiami-geloios-o-polemos-stin-oykrania-leei-o-tramp-poytin-o-kosmos-mas-einai-se-stayrodromi-live"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -47,6 +15,52 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261215150307-news-thermoteros-toy-kanonikoy-anamenetai-o-ianoyarios-ti-deichnoyn-oi-makroprothesmes-prognoseis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/perivallon/thermoteros-toy-kanonikoy-anamenetai-o-ianoyarios-ti-deichnoyn-oi-makroprothesmes-prognoseis",
+      "title": "Θερμότερος του κανονικού αναμένεται ο Ιανουάριος-Τι δείχνουν οι μακροπρόθεσμες προγνώσεις",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/hliofaneia-xeimonas.jpg",
+      "text": "Θερμότερος του κανονικού αναμένεται ο Ιανουάριος-Τι δείχνουν οι μακροπρόθεσμες προγνώσεις",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-15T15:03:07.020Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/perivallon/thermoteros-toy-kanonikoy-anamenetai-o-ianoyarios-ti-deichnoyn-oi-makroprothesmes-prognoseis",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293315418156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293315418156174",
+          "at": "2026-12-15T15:03:24.973Z"
+        }
+      }
+    },
+    {
+      "id": "20261215150239-news-synodos-tis-g20-sto-maiami-geloios-o-polemos-stin-oykrania-leei-o-tramp-poytin-o-kosmos-mas-einai-se-stayrodromi-live",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/synodos-tis-g20-sto-maiami-geloios-o-polemos-stin-oykrania-leei-o-tramp-poytin-o-kosmos-mas-einai-se-stayrodromi-live",
+      "title": "Σύνοδος της G20 στο Μαϊάμι: Γελοίος ο πόλεμος στην Ουκρανία, λέει ο Τραμπ - Πούτιν: Ο κόσμος μας είναι σε σταυροδρόμι (live)",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/g20-1.jpg",
+      "text": "Σύνοδος της G20 στο Μαϊάμι: Γελοίος ο πόλεμος στην Ουκρανία, λέει ο Τραμπ - Πούτιν: Ο κόσμος μας είναι σε σταυροδρόμι (live)",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-15T15:02:39.818Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/synodos-tis-g20-sto-maiami-geloios-o-polemos-stin-oykrania-leei-o-tramp-poytin-o-kosmos-mas-einai-se-stayrodromi-live",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293315442156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293315442156174",
+          "at": "2026-12-15T15:03:28.678Z"
+        }
+      }
     },
     {
       "id": "20261215145924-news-i-rosia-kiryssei-ekecheiria-stin-oykrania-gia-christoygenna-kai-protochronia-me-entoli-poytin-den-dieykrinizontai-oi-akriveis-imerominies",
@@ -4569,52 +4583,6 @@
           "id": "202690759587075_122292299810156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292299810156174",
           "at": "2026-12-07T20:44:48.271Z"
-        }
-      }
-    },
-    {
-      "id": "20261207204312-news-ydrogonanthrakes-o-odikos-chartis-ton-seismikon-ereynon-mechri-to-pascha-oi-ereynes-stin-kriti",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/ydrogonanthrakes-o-odikos-chartis-ton-seismikon-ereynon-mechri-to-pascha-oi-ereynes-stin-kriti",
-      "title": "Υδρογονάνθρακες-Ο οδικός χάρτης των σεισμικών ερευνών: Μέχρι το Πάσχα οι έρευνες στην Κρήτη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/7-12/ydrogonanthrakes-mak.jpg",
-      "text": "Υδρογονάνθρακες-Ο οδικός χάρτης των σεισμικών ερευνών: Μέχρι το Πάσχα οι έρευνες στην Κρήτη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-07T20:43:12.103Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/ydrogonanthrakes-o-odikos-chartis-ton-seismikon-ereynon-mechri-to-pascha-oi-ereynes-stin-kriti",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292299654156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292299654156174",
-          "at": "2026-12-07T20:43:32.569Z"
-        }
-      }
-    },
-    {
-      "id": "20261207204034-news-kriti-thlipsi-gia-ton-thanato-toy-panagioti-fragkioydaki-i-synenteyxi-sto-newshub-gr-enos-protoporoy-tis-rok-skinis-toy-irakleioy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/kriti-thlipsi-gia-ton-thanato-toy-panagioti-fragkioydaki-i-synenteyxi-sto-newshub-gr-enos-protoporoy-tis-rok-skinis-toy-irakleioy",
-      "title": "Κρήτη: Θλίψη για τον θάνατο του Παναγιώτη Φραγκιουδάκη – Η συνέντευξή στο Newshub.gr ενός πρωτοπόρου της ροκ σκηνής του Ηρακλείου",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/6-12/panagiotes-phrankioudakes.jpg",
-      "text": "Κρήτη: Θλίψη για τον θάνατο του Παναγιώτη Φραγκιουδάκη – Η συνέντευξή στο Newshub.gr ενός πρωτοπόρου της ροκ σκηνής του Ηρακλείου",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-07T20:40:34.320Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/kriti-thlipsi-gia-ton-thanato-toy-panagioti-fragkioydaki-i-synenteyxi-sto-newshub-gr-enos-protoporoy-tis-rok-skinis-toy-irakleioy",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292299462156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292299462156174",
-          "at": "2026-12-07T20:40:49.941Z"
         }
       }
     }
