@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261216065416-news-mas-xypnoyse-gia-na-doyme-ton-agio-vasili-sto-saloni-thymatai-i-kori-toy-mproys-goyilis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/sugar/mas-xypnoyse-gia-na-doyme-ton-agio-vasili-sto-saloni-thymatai-i-kori-toy-mproys-goyilis",
-      "title": "«Μας ξυπνούσε για να δούμε τον Άγιο Βασίλη στο σαλόνι», θυμάται η κόρη του Μπρους Γουίλις",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/rumer-willis-associated-1200x675.jpg",
-      "text": "«Μας ξυπνούσε για να δούμε τον Άγιο Βασίλη στο σαλόνι», θυμάται η κόρη του Μπρους Γουίλις",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-16T06:54:16.392Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/sugar/mas-xypnoyse-gia-na-doyme-ton-agio-vasili-sto-saloni-thymatai-i-kori-toy-mproys-goyilis"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261216065416-news-mas-xypnoyse-gia-na-doyme-ton-agio-vasili-sto-saloni-thymatai-i-kori-toy-mproys-goyilis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/sugar/mas-xypnoyse-gia-na-doyme-ton-agio-vasili-sto-saloni-thymatai-i-kori-toy-mproys-goyilis",
+      "title": "«Μας ξυπνούσε για να δούμε τον Άγιο Βασίλη στο σαλόνι», θυμάται η κόρη του Μπρους Γουίλις",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/rumer-willis-associated-1200x675.jpg",
+      "text": "«Μας ξυπνούσε για να δούμε τον Άγιο Βασίλη στο σαλόνι», θυμάται η κόρη του Μπρους Γουίλις",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-16T06:54:16.392Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/sugar/mas-xypnoyse-gia-na-doyme-ton-agio-vasili-sto-saloni-thymatai-i-kori-toy-mproys-goyilis",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293399406156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293399406156174",
+          "at": "2026-12-16T06:54:33.024Z"
+        }
+      }
     },
     {
       "id": "20261216065314-news-irakleio-ekdilosi-mnimis-gia-ti-despoina-skalochoriti",
@@ -4575,29 +4582,6 @@
           "id": "202690759587075_122292541670156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292541670156174",
           "at": "2026-12-09T16:32:18.061Z"
-        }
-      }
-    },
-    {
-      "id": "20261209162917-news-to-pasok-anevazei-strofes-enopsei-proypologismoy-to-stoichima-tis-prothypoyrgisimotitas-toy-androylaki",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/to-pasok-anevazei-strofes-enopsei-proypologismoy-to-stoichima-tis-prothypoyrgisimotitas-toy-androylaki",
-      "title": "Το ΠΑΣΟΚ ανεβάζει στροφές ενόψει προϋπολογισμού: Το στοίχημα της «πρωθυπουργησιμότητας» του Ανδρουλάκη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/and.jpg",
-      "text": "Το ΠΑΣΟΚ ανεβάζει στροφές ενόψει προϋπολογισμού: Το στοίχημα της «πρωθυπουργησιμότητας» του Ανδρουλάκη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-09T16:29:17.709Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/to-pasok-anevazei-strofes-enopsei-proypologismoy-to-stoichima-tis-prothypoyrgisimotitas-toy-androylaki",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292541256156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292541256156174",
-          "at": "2026-12-09T16:29:35.935Z"
         }
       }
     }
