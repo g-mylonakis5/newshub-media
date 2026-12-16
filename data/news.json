@@ -1,5 +1,17 @@
 [
   {
+    "id": "chania-to-dikaioma-tis-siopis-epikalestike-o-38chronos-voylgaros-gia-tin-dolofonia-toy-toyrkoy-sygkratoymenoy-toy",
+    "title": "Χανιά: Το δικαίωμα της σιωπής επικαλέστηκε ο 38χρονος Βούλγαρος για την δολοφονία του Τούρκου συγκρατούμενου του",
+    "url": "https://www.newshub.gr/el/kriti/chania-to-dikaioma-tis-siopis-epikalestike-o-38chronos-voylgaros-gia-tin-dolofonia-toy-toyrkoy-sygkratoymenoy-toy",
+    "date": "2026-12-16T15:59:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/gote.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/16-12/gote.jpg",
+    "summary": "Το δικαίωμα της σιωπής επικαλέστηκε ενώπιον του ανακριτή Χανίων ο 38χρονος Βούλγαρος που δολοφόνησε μέσα στις φυλακές της Αγυιάς στα Χανιά Τούρκο συγκρατούμε...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "israilino-vlima-eplixe-egkatastasi-toy-oie-sti-notia-syria-anafores-gia-thymata",
     "title": "Ισραηλινό βλήμα έπληξε εγκατάσταση του ΟΗΕ στη νότια Συρία–Αναφορές για θύματα",
     "url": "https://www.newshub.gr/el/geopolitiki/israilino-vlima-eplixe-egkatastasi-toy-oie-sti-notia-syria-anafores-gia-thymata",
@@ -93,7 +105,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/16-12/dikasthrio-hrakleioynt.jpg",
     "summary": "Απολογήθηκαν σήμερα Τετάρτη 16/12 ενώπιον της ανακρίτριας Ηρακλείου οι δύο κρατούμενοι, οι οποίοι συνελήφθησαν προ ημερών, μετά από αιφνίδιες έρευνες της Αστ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "ispania-ekryvan-100-kila-kokainis-mesa-se-pseytika-kremmydia-anamesa-se-20-tonoys-pragmatika",
@@ -7228,18 +7240,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/taksh-sxoleio.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/taksh-sxoleio.jpg",
     "summary": "Την άμεση παρέμβαση της διεύθυνσης σχολικής μονάδας στον δήμο Ωραιοκάστρου στη Θεσσαλονίκη προκάλεσε η εμφάνιση μιας επικίνδυνης πρακτικής μεταξύ μαθητών, το...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "zaporizia-toylachiston-25-nekroi-apo-rosika-pligmata-se-dyo-leoforeia-zelenski-ixeran-poy-chtypoysan",
-    "title": "Ζαπορίζια: Τουλάχιστον 25 νεκροί από ρωσικά πλήγματα σε δύο λεωφορεία – Ζελένσκι: «Ήξεραν πού χτυπούσαν»",
-    "url": "https://www.newshub.gr/el/kosmos/zaporizia-toylachiston-25-nekroi-apo-rosika-pligmata-se-dyo-leoforeia-zelenski-ixeran-poy-chtypoysan",
-    "date": "2026-12-11T18:45:00.000Z",
-    "category": "Κόσμος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/photo_2026-12-11_15-46-33_20261211-144851a.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/photo_2026-12-11_15-46-33_20261211-144851a.jpg",
-    "summary": "Τουλάχιστον 25 άμαχοι σκοτώθηκαν και 16 άνθρωποι τραυματίστηκαν, ανάμεσά τους ένα παιδί, σε δύο ρωσικές επιθέσεις σε μέσα μεταφοράς στη Ζαπορίζια της νότιας ...",
     "author": null,
     "featured": false
   },
