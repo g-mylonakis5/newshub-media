@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261216051253-news-tragodia-sti-servia-480-tonoi-ekriktikon-pano-apo-to-epitrepomeno-orio-sto-ergostasio-poy-exerragi-stoys-14-oi-nekroi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/tragodia-sti-servia-480-tonoi-ekriktikon-pano-apo-to-epitrepomeno-orio-sto-ergostasio-poy-exerragi-stoys-14-oi-nekroi",
-      "title": "Τραγωδία στη Σερβία: 480 τόνοι εκρηκτικών πάνω από το επιτρεπόμενο όριο στο εργοστάσιο που εξερράγη -Στους 14 οι νεκροί",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/serbia.jpg",
-      "text": "Τραγωδία στη Σερβία: 480 τόνοι εκρηκτικών πάνω από το επιτρεπόμενο όριο στο εργοστάσιο που εξερράγη -Στους 14 οι νεκροί",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-16T05:12:53.035Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kosmos/tragodia-sti-servia-480-tonoi-ekriktikon-pano-apo-to-epitrepomeno-orio-sto-ergostasio-poy-exerragi-stoys-14-oi-nekroi"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261216051253-news-tragodia-sti-servia-480-tonoi-ekriktikon-pano-apo-to-epitrepomeno-orio-sto-ergostasio-poy-exerragi-stoys-14-oi-nekroi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/tragodia-sti-servia-480-tonoi-ekriktikon-pano-apo-to-epitrepomeno-orio-sto-ergostasio-poy-exerragi-stoys-14-oi-nekroi",
+      "title": "Τραγωδία στη Σερβία: 480 τόνοι εκρηκτικών πάνω από το επιτρεπόμενο όριο στο εργοστάσιο που εξερράγη -Στους 14 οι νεκροί",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/serbia.jpg",
+      "text": "Τραγωδία στη Σερβία: 480 τόνοι εκρηκτικών πάνω από το επιτρεπόμενο όριο στο εργοστάσιο που εξερράγη -Στους 14 οι νεκροί",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-16T05:12:53.035Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kosmos/tragodia-sti-servia-480-tonoi-ekriktikon-pano-apo-to-epitrepomeno-orio-sto-ergostasio-poy-exerragi-stoys-14-oi-nekroi",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293391414156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293391414156174",
+          "at": "2026-12-16T05:13:12.626Z"
+        }
+      }
     },
     {
       "id": "20261215225047-news-erntogan-i-toyrkia-etoimi-na-symvalei-energa-stin-ylopoiisi-toy-dromoy-tramp-ston-notio-kaykaso",
@@ -4577,29 +4584,6 @@
           "id": "202690759587075_122292529322156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292529322156174",
           "at": "2026-12-09T14:37:12.261Z"
-        }
-      }
-    },
-    {
-      "id": "20261209143440-news-saxonia-anchalt-neonazi-chrimatodotes-tis-akrodexias-kai-opadoi-toy-tramp-sto-ypoyrgiko-symvoylio-toy-oylrich-zigkmoynt",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/saxonia-anchalt-neonazi-chrimatodotes-tis-akrodexias-kai-opadoi-toy-tramp-sto-ypoyrgiko-symvoylio-toy-oylrich-zigkmoynt",
-      "title": "Σαξονία-Άνχαλτ: Νεοναζί, χρηματοδότες της ακροδεξιάς και οπαδοί του Τραμπ στο υπουργικό συμβούλιο του Ούλριχ Ζίγκμουντ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/ourl.jpg",
-      "text": "Σαξονία-Άνχαλτ: Νεοναζί, χρηματοδότες της ακροδεξιάς και οπαδοί του Τραμπ στο υπουργικό συμβούλιο του Ούλριχ Ζίγκμουντ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-09T14:34:40.948Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kosmos/saxonia-anchalt-neonazi-chrimatodotes-tis-akrodexias-kai-opadoi-toy-tramp-sto-ypoyrgiko-symvoylio-toy-oylrich-zigkmoynt",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292528848156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292528848156174",
-          "at": "2026-12-09T14:34:56.862Z"
         }
       }
     }
