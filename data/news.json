@@ -1,5 +1,17 @@
 [
   {
+    "id": "venizeleio-oi-ergazomenoi-klimakonoyn-tis-kinitopoiiseis-toys-gia-tin-ypostelechosi-toy-nosokomeioy",
+    "title": "Βενιζέλειο: Οι εργαζόμενοι κλιμακώνουν τις κινητοποιήσεις τους για την υποστελέχωση του νοσοκομείου",
+    "url": "https://www.newshub.gr/el/kriti/venizeleio-oi-ergazomenoi-klimakonoyn-tis-kinitopoiiseis-toys-gia-tin-ypostelechosi-toy-nosokomeioy",
+    "date": "2026-12-16T17:44:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/venizeleio.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/16-12/venizeleio.jpg",
+    "summary": "Κλιμακώνουν τις κινητοποιήσεις τους οι εργαζόμενοι του Βενιζελείου Νοσοκομείου Ηρακλείουμε φόντο την υποστελέχωση του νοσηλευτικού ιδρύματος.\r\n\r\nΑκ...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "kozani-paristanan-ta-eggonia-kai-arpazan-chrimata-kai-kosmimata-apo-ilikiomenes",
     "title": "Κοζάνη: Παρίσταναν τα εγγόνια και άρπαζαν χρήματα και κοσμήματα από ηλικιωμένες",
     "url": "https://www.newshub.gr/el/ellada/kozani-paristanan-ta-eggonia-kai-arpazan-chrimata-kai-kosmimata-apo-ilikiomenes",
@@ -21,7 +33,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/16-12/laptop-1-1.jpg",
     "summary": "Τον πολύμηνο αποκλεισμό της από τη διαδικασία εξέτασης του αιτήματός της για συνέχιση της εργασίας της στη ΔΕΠΑΝΑΛ καταγγέλλει εργαζόμενη ΑΜΕΑ, η οποία ζητά ...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "aade-enischysi-47-66-ekat-eyro-se-26-382-ktinotrofoys-gia-ton-egkleismo-ton-zoon-logo-eylogias",
@@ -69,7 +81,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/16-12/bennnnnnngt.jpg",
     "summary": "Δεσμεύονται όλα τα περιουσιακά στοιχεία των 30 συλληφθέντων και των εταιρειών τους, για την υπόθεση απάτης 2 εκατομμυρίων ευρώ σε βάρος του ΕΟΠΥΥ.\r\n\r\nΜε εντο...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "ileia-69chronos-traymatistike-thanasima-apo-agrotiko-michanima-1",
@@ -7228,18 +7240,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/drone_mykonos_mk.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/drone_mykonos_mk.jpg",
     "summary": "Ένα κομμάτι που φέρεται να ανήκει σε στρατιωτικό drone ξεβράστηκε το μεσημέρι της Παρασκευής (11/12) στις ακτές της Μυκόνου.\r\n\r\nΠιο συγκεκριμένα, όπως αναφέρ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "kileler-42chronos-kataplakothike-apo-mpales-zootrofon",
-    "title": "Κιλελέρ: 42χρονος καταπλακώθηκε από μπάλες ζωοτροφών",
-    "url": "https://www.newshub.gr/el/ellada/kileler-42chronos-kataplakothike-apo-mpales-zootrofon",
-    "date": "2026-12-11T21:08:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/trakter_mk.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/trakter_mk.jpg",
-    "summary": "Εργατικό δυστύχημα σημειώθηκε το μεσημέρι της Παρασκευής (11/12) στο Καλό Νερό του Δήμου Κιλελέρ, με θύμα έναν 42χρονο, ο οποίος έχασε τη ζωή του κατά τη διά...",
     "author": null,
     "featured": false
   },
