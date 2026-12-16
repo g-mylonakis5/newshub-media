@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261216173431-news-g20-symfonia-gia-ton-diadromo-tramp-me-toyrkia-kai-alles-chores",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/g20-symfonia-gia-ton-diadromo-tramp-me-toyrkia-kai-alles-chores",
+      "title": "G20: Συμφωνία για τον \"Διάδρομο Τραμπ\" με Τουρκία και άλλες χώρες",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/6031d51e4e6348f285f170ebd70b6546.jpg",
+      "text": "G20: Συμφωνία για τον \"Διάδρομο Τραμπ\" με Τουρκία και άλλες χώρες",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-16T17:34:31.929Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/g20-symfonia-gia-ton-diadromo-tramp-me-toyrkia-kai-alles-chores"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
