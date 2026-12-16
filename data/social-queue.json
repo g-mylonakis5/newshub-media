@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261216065314-news-irakleio-ekdilosi-mnimis-gia-ti-despoina-skalochoriti",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/irakleio-ekdilosi-mnimis-gia-ti-despoina-skalochoriti",
-      "title": "Ηράκλειο: Εκδήλωση μνήμης για τη Δέσποινα Σκαλοχωρίτη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/skalochoriti-despoina.jpg",
-      "text": "Ηράκλειο: Εκδήλωση μνήμης για τη Δέσποινα Σκαλοχωρίτη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-16T06:53:14.824Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kriti/irakleio-ekdilosi-mnimis-gia-ti-despoina-skalochoriti"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261216065314-news-irakleio-ekdilosi-mnimis-gia-ti-despoina-skalochoriti",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/irakleio-ekdilosi-mnimis-gia-ti-despoina-skalochoriti",
+      "title": "Ηράκλειο: Εκδήλωση μνήμης για τη Δέσποινα Σκαλοχωρίτη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/skalochoriti-despoina.jpg",
+      "text": "Ηράκλειο: Εκδήλωση μνήμης για τη Δέσποινα Σκαλοχωρίτη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-16T06:53:14.824Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kriti/irakleio-ekdilosi-mnimis-gia-ti-despoina-skalochoriti",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293399334156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293399334156174",
+          "at": "2026-12-16T06:53:30.094Z"
+        }
+      }
     },
     {
       "id": "20261216061739-news-katargeitai-stadiaka-i-prokatavoli-foroy-pote-kai-pos-tha-midenistei-paradeigmata",
@@ -4575,29 +4582,6 @@
           "id": "202690759587075_122292541256156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292541256156174",
           "at": "2026-12-09T16:29:35.935Z"
-        }
-      }
-    },
-    {
-      "id": "20261209162703-news-apo-ton-syriza-stin-elas-o-chartis-ton-paraitiseon-oi-ypopsifioi-toy-tsipra-kai-oi-8-anexartitoi-tis-voylis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/apo-ton-syriza-stin-elas-o-chartis-ton-paraitiseon-oi-ypopsifioi-toy-tsipra-kai-oi-8-anexartitoi-tis-voylis",
-      "title": "Από τον ΣΥΡΙΖΑ στην ΕΛΑΣ: Ο χάρτης των παραιτήσεων, οι υποψήφιοι του Τσίπρα και οι 8 ανεξάρτητοι της Βουλής",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/ts.jpg",
-      "text": "Από τον ΣΥΡΙΖΑ στην ΕΛΑΣ: Ο χάρτης των παραιτήσεων, οι υποψήφιοι του Τσίπρα και οι 8 ανεξάρτητοι της Βουλής",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-09T16:27:03.076Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/apo-ton-syriza-stin-elas-o-chartis-ton-paraitiseon-oi-ypopsifioi-toy-tsipra-kai-oi-8-anexartitoi-tis-voylis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292541004156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292541004156174",
-          "at": "2026-12-09T16:27:19.978Z"
         }
       }
     }
