@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261216070409-news-michalis-sfakianakis-o-limenikos-piso-apo-ti-fotografia-poy-egine-viral-me-to-mikro-paidi-metanaston-sta-cheria",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/michalis-sfakianakis-o-limenikos-piso-apo-ti-fotografia-poy-egine-viral-me-to-mikro-paidi-metanaston-sta-cheria",
-      "title": "Μιχάλης Σφακιανάκης: Ο Λιμενικός πίσω από τη φωτογραφία που έγινε Viral, με το μικρό παιδί μεταναστών στα χέρια",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/iiii.jpg",
-      "text": "Μιχάλης Σφακιανάκης: Ο Λιμενικός πίσω από τη φωτογραφία που έγινε Viral, με το μικρό παιδί μεταναστών στα χέρια",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-16T07:04:09.401Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kriti/michalis-sfakianakis-o-limenikos-piso-apo-ti-fotografia-poy-egine-viral-me-to-mikro-paidi-metanaston-sta-cheria"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261216070409-news-michalis-sfakianakis-o-limenikos-piso-apo-ti-fotografia-poy-egine-viral-me-to-mikro-paidi-metanaston-sta-cheria",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/michalis-sfakianakis-o-limenikos-piso-apo-ti-fotografia-poy-egine-viral-me-to-mikro-paidi-metanaston-sta-cheria",
+      "title": "Μιχάλης Σφακιανάκης: Ο Λιμενικός πίσω από τη φωτογραφία που έγινε Viral, με το μικρό παιδί μεταναστών στα χέρια",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/iiii.jpg",
+      "text": "Μιχάλης Σφακιανάκης: Ο Λιμενικός πίσω από τη φωτογραφία που έγινε Viral, με το μικρό παιδί μεταναστών στα χέρια",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-16T07:04:09.401Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kriti/michalis-sfakianakis-o-limenikos-piso-apo-ti-fotografia-poy-egine-viral-me-to-mikro-paidi-metanaston-sta-cheria",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293400558156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293400558156174",
+          "at": "2026-12-16T07:04:38.114Z"
+        }
+      }
     },
     {
       "id": "20261216065416-news-mas-xypnoyse-gia-na-doyme-ton-agio-vasili-sto-saloni-thymatai-i-kori-toy-mproys-goyilis",
@@ -4575,29 +4582,6 @@
           "id": "202690759587075_122292541652156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292541652156174",
           "at": "2026-12-09T16:32:15.368Z"
-        }
-      }
-    },
-    {
-      "id": "20261209163055-news-sto-rantar-tis-eforias-gamoi-kai-vaptiseis-me-to-psifiako-pelatologio",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/sto-rantar-tis-eforias-gamoi-kai-vaptiseis-me-to-psifiako-pelatologio",
-      "title": "Στο «ραντάρ» της εφορίας γάμοι και βαπτίσεις με το ψηφιακό πελατολόγιο",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/symvosi.jpg",
-      "text": "Στο «ραντάρ» της εφορίας γάμοι και βαπτίσεις με το ψηφιακό πελατολόγιο",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-09T16:30:55.592Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/sto-rantar-tis-eforias-gamoi-kai-vaptiseis-me-to-psifiako-pelatologio",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292541670156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292541670156174",
-          "at": "2026-12-09T16:32:18.061Z"
         }
       }
     }
