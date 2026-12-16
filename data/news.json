@@ -1,5 +1,21 @@
 [
   {
+    "id": "apo-ta-orycheia-tis-norvigias-stin-odo-toy-ilektroy",
+    "title": "Από τα ορυχεία της Νορβηγίας στην οδό του Ήλεκτρου",
+    "url": "https://www.newshub.gr/el/apopseis/apo-ta-orycheia-tis-norvigias-stin-odo-toy-ilektroy",
+    "date": "2026-12-16T06:00:00.000Z",
+    "category": "Απόψεις",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/2.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/16-12/2.jpg",
+    "summary": "Αιγαιακά ίχνη γραφής και αστρονομίας στη Βόρεια και Κεντρική Ευρώπη (1800&ndash;1400 π.Χ.) και οι υδάτινοι δρόμοι από και προς το Αιγαίο\r\n\r\nΣε συνέχεια της μ...",
+    "author": {
+      "name": "Μηνάς Τσικριτσής",
+      "url": "https://www.newshub.gr/el/minas-tsikritsis",
+      "photo": "https://static.newshub.gr/files/2020/arthrografoi/tsikritsis-minas.jpg"
+    },
+    "featured": false
+  },
+  {
     "id": "techniti-noimosyni-diplasiastike-i-chrisi-tis-stis-ellinikes-epicheiriseis-i-thesi-tis-elladas-stin-ee",
     "title": "Τεχνητή νοημοσύνη: Διπλασιάστηκε η χρήση της στις ελληνικές επιχειρήσεις – Η θέση της Ελλάδας στην ΕΕ",
     "url": "https://www.newshub.gr/el/oikonomia/techniti-noimosyni-diplasiastike-i-chrisi-tis-stis-ellinikes-epicheiriseis-i-thesi-tis-elladas-stin-ee",
@@ -7216,18 +7232,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/20261211_astynomia-4.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/20261211_astynomia-4.jpg",
     "summary": "Υπογράφηκε σήμερα, Παρασκευή 11 Δεκεμβρίου, από τον Περιφερειάρχη Κρήτης Σταύρο Αρναουτάκη, στον χώρο του Αστυνομικού Μεγάρου Ηρακλείου, η απόφαση ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "iaponia-pethane-o-pants-to-maimoydaki-poy-egine-viral-me-to-loytrino-zoaki-toy-meta-tin-egkataleipsi-apo-ti-mitera-toy",
-    "title": "Ιαπωνία: Πέθανε ο Παντς, το μαϊμουδάκι που έγινε Viral με το λούτρινο ζωάκι του μετά την εγκατάλειψη από τη μητέρα του",
-    "url": "https://www.newshub.gr/el/kosmos/iaponia-pethane-o-pants-to-maimoydaki-poy-egine-viral-me-to-loytrino-zoaki-toy-meta-tin-egkataleipsi-apo-ti-mitera-toy",
-    "date": "2026-12-11T09:55:00.000Z",
-    "category": "Κόσμος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/maketa-punch-the-mankey.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/maketa-punch-the-mankey.jpg",
-    "summary": "Πέθανε ο Παντς, ο μικρός μακάκος που είχε συγκινήσει εκατομμύρια ανθρώπους σε όλο τον κόσμο, όταν έγινε γνωστή η ιστορία του και ο ιδιαίτερος δεσμός που είχε...",
     "author": null,
     "featured": false
   },
