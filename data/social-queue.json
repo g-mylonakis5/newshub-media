@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261216051331-news-g20-kanadas-vrazilia-kai-mexiko-symfonoyn-na-dieyrynoyn-ti-synergasia-toys",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/g20-kanadas-vrazilia-kai-mexiko-symfonoyn-na-dieyrynoyn-ti-synergasia-toys",
-      "title": "G20: Καναδάς, Βραζιλία και Μεξικό συμφωνούν να διευρύνουν τη συνεργασία τους",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/w15-182706doc.20261214.32750737.13453317.jpg",
-      "text": "G20: Καναδάς, Βραζιλία και Μεξικό συμφωνούν να διευρύνουν τη συνεργασία τους",
-      "targets": [
-        "facebook"
-      ],
-      "status": "pending",
-      "at": "2026-12-16T05:13:31.676Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kosmos/g20-kanadas-vrazilia-kai-mexiko-symfonoyn-na-dieyrynoyn-ti-synergasia-toys"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -30,6 +15,28 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261216051331-news-g20-kanadas-vrazilia-kai-mexiko-symfonoyn-na-dieyrynoyn-ti-synergasia-toys",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/g20-kanadas-vrazilia-kai-mexiko-symfonoyn-na-dieyrynoyn-ti-synergasia-toys",
+      "title": "G20: Καναδάς, Βραζιλία και Μεξικό συμφωνούν να διευρύνουν τη συνεργασία τους",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/w15-182706doc.20261214.32750737.13453317.jpg",
+      "text": "G20: Καναδάς, Βραζιλία και Μεξικό συμφωνούν να διευρύνουν τη συνεργασία τους",
+      "targets": [
+        "facebook"
+      ],
+      "status": "done",
+      "at": "2026-12-16T05:13:31.676Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kosmos/g20-kanadas-vrazilia-kai-mexiko-symfonoyn-na-dieyrynoyn-ti-synergasia-toys",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293391486156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293391486156174",
+          "at": "2026-12-16T05:13:46.294Z"
+        }
+      }
     },
     {
       "id": "20261216051253-news-tragodia-sti-servia-480-tonoi-ekriktikon-pano-apo-to-epitrepomeno-orio-sto-ergostasio-poy-exerragi-stoys-14-oi-nekroi",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122292539294156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292539294156174",
           "at": "2026-12-09T16:12:51.516Z"
-        }
-      }
-    },
-    {
-      "id": "20261209143649-news-saoydiki-aravia-oi-choythi-chtypisan-ton-emvlimatiko-pyrgo-kingdom-center",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/saoydiki-aravia-oi-choythi-chtypisan-ton-emvlimatiko-pyrgo-kingdom-center",
-      "title": "Σαουδική Αραβία: Οι Χούθι χτύπησαν τον εμβληματικό Πύργο Kingdom Center",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/ch.jpg",
-      "text": "Σαουδική Αραβία: Οι Χούθι χτύπησαν τον εμβληματικό Πύργο Kingdom Center",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-09T14:36:49.907Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/geopolitiki/saoydiki-aravia-oi-choythi-chtypisan-ton-emvlimatiko-pyrgo-kingdom-center",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292529322156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292529322156174",
-          "at": "2026-12-09T14:37:12.261Z"
         }
       }
     }
