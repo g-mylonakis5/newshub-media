@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261216214414-news-stin-ellada-epistrefei-gallida-29-archaiotites-eichan-apoktithei-apo-ton-patera-tis-to-1941",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/istoria-politismos/stin-ellada-epistrefei-gallida-29-archaiotites-eichan-apoktithei-apo-ton-patera-tis-to-1941",
+      "title": "Στην Ελλάδα επιστρέφει Γαλλίδα 29 αρχαιότητες: Είχαν αποκτηθεί από τον πατέρα της το 1941",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/psevdostomos-amforeas-1-1200x675.jpg",
+      "text": "Στην Ελλάδα επιστρέφει Γαλλίδα 29 αρχαιότητες: Είχαν αποκτηθεί από τον πατέρα της το 1941",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-16T21:44:14.231Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/istoria-politismos/stin-ellada-epistrefei-gallida-29-archaiotites-eichan-apoktithei-apo-ton-patera-tis-to-1941"
+    },
+    {
       "id": "20261216214357-news-iatrikos-syllogos-irakleioy-zita-episimi-enimerosi-gia-ypothesi-poy-feretai-na-afora-melos-toy",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/kriti/iatrikos-syllogos-irakleioy-zita-episimi-enimerosi-gia-ypothesi-poy-feretai-na-afora-melos-toy",
