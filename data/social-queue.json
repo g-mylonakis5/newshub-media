@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261216214357-news-iatrikos-syllogos-irakleioy-zita-episimi-enimerosi-gia-ypothesi-poy-feretai-na-afora-melos-toy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/iatrikos-syllogos-irakleioy-zita-episimi-enimerosi-gia-ypothesi-poy-feretai-na-afora-melos-toy",
+      "title": "Ιατρικός Σύλλογος Ηρακλείου: Ζητά επίσημη ενημέρωση για υπόθεση που φέρεται να αφορά μέλος του",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/giatros2.jpg",
+      "text": "Ιατρικός Σύλλογος Ηρακλείου: Ζητά επίσημη ενημέρωση για υπόθεση που φέρεται να αφορά μέλος του",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-16T21:43:57.782Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/iatrikos-syllogos-irakleioy-zita-episimi-enimerosi-gia-ypothesi-poy-feretai-na-afora-melos-toy"
+    },
+    {
       "id": "20261216214339-news-nees-apokalypseis-gia-to-kykloma-exapatisis-toy-eopyy-lista-me-perissotera-apo-1-300-onomata-giatron",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/ellada/nees-apokalypseis-gia-to-kykloma-exapatisis-toy-eopyy-lista-me-perissotera-apo-1-300-onomata-giatron",
