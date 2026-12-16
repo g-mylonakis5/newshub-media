@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261216051253-news-tragodia-sti-servia-480-tonoi-ekriktikon-pano-apo-to-epitrepomeno-orio-sto-ergostasio-poy-exerragi-stoys-14-oi-nekroi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/tragodia-sti-servia-480-tonoi-ekriktikon-pano-apo-to-epitrepomeno-orio-sto-ergostasio-poy-exerragi-stoys-14-oi-nekroi",
+      "title": "Τραγωδία στη Σερβία: 480 τόνοι εκρηκτικών πάνω από το επιτρεπόμενο όριο στο εργοστάσιο που εξερράγη -Στους 14 οι νεκροί",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/serbia.jpg",
+      "text": "Τραγωδία στη Σερβία: 480 τόνοι εκρηκτικών πάνω από το επιτρεπόμενο όριο στο εργοστάσιο που εξερράγη -Στους 14 οι νεκροί",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-16T05:12:53.035Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kosmos/tragodia-sti-servia-480-tonoi-ekriktikon-pano-apo-to-epitrepomeno-orio-sto-ergostasio-poy-exerragi-stoys-14-oi-nekroi"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
