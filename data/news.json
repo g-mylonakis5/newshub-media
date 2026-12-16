@@ -1,5 +1,17 @@
 [
   {
+    "id": "sev-i-chrimatodotisi-meta-to-tameio-anakampsis-prepei-na-stocheyei-stin-paragogikotita-kai-na-ftanei-se-oles-tis-epicheiriseis",
+    "title": "ΣΕΒ: Η χρηματοδότηση μετά το Ταμείο Ανάκαμψης πρέπει να στοχεύει στην παραγωγικότητα και να φτάνει σε όλες τις επιχειρήσεις",
+    "url": "https://www.newshub.gr/el/oikonomia/sev-i-chrimatodotisi-meta-to-tameio-anakampsis-prepei-na-stocheyei-stin-paragogikotita-kai-na-ftanei-se-oles-tis-epicheiriseis",
+    "date": "2026-12-16T09:25:00.000Z",
+    "category": "Οικονομία",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/seb.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/16-12/seb.jpg",
+    "summary": "Η πρόσβαση των επιχειρήσεων στη χρηματοδότηση μετά την ολοκλήρωση του Ταμείου Ανάκαμψης, η αξιοποίηση των ευκαιριών της νέας ευρωπαϊκής προγραμματικής περιόδ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "nea-erythraia-syllipsi-ofthalmiatroy-gia-sexoyaliki-parenochlisi-oi-kataggelies-kai-i-palia-katadiki",
     "title": "Νέα Ερυθραία: Σύλληψη οφθαλμίατρου για σεξουαλική παρενόχληση-Οι καταγγελίες και η παλιά καταδίκη",
     "url": "https://www.newshub.gr/el/ellada/nea-erythraia-syllipsi-ofthalmiatroy-gia-sexoyaliki-parenochlisi-oi-kataggelies-kai-i-palia-katadiki",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/16-12/ophth.jpg",
     "summary": "Τέσσερις καταγγελίες για σεξουαλικές παρενοχλήσεις έχουν γίνει εναντίον του οφθαλμίατρου της Νέας Ερυθραίας, ο οποίος είχε τρυπήσει στο επίμαχο σημείο τις ια...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "i-rosia-exapelyse-maziko-pligma-se-oykranikes-amyntikes-kai-energeiakes-egkatastaseis",
@@ -7220,18 +7232,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/16o_aphisa-telike-me-logo-.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/16o_aphisa-telike-me-logo-.jpg",
     "summary": "Το 16ο Δημοτικό Σχολείο Χανίων Διαπολιτισμικής Εκπαίδευσης και το 17ο Δημοτικό Σχολείο Χανίων ενώνουν τις δυνάμεις τους και παρουσιάζουν μια ξεχωριστή χριστο...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "metanasteytiko-sta-oria-toys-oi-limenikoi-tis-kritis-zitoyn-aposafinisi-armodiotiton-kai-enischysi-ton-domon",
-    "title": "Μεταναστευτικό: Στα όριά τους οι Λιμενικοί της Κρήτης-Ζητούν αποσαφήνιση αρμοδιοτήτων και ενίσχυση των δομών",
-    "url": "https://www.newshub.gr/el/kriti/metanasteytiko-sta-oria-toys-oi-limenikoi-tis-kritis-zitoyn-aposafinisi-armodiotiton-kai-enischysi-ton-domon",
-    "date": "2026-12-11T13:12:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/gbefgvd.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/gbefgvd.jpg",
-    "summary": "Στην ιδιαίτερα αυξημένη μεταναστευτική πίεση που αντιμετωπίζει η Κρήτη και στις υπεράνθρωπες προσπάθειες που καταβάλλουν τα στελέχη του Λιμενικού Σώματος για...",
     "author": null,
     "featured": false
   },
