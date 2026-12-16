@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261216215210-news-epitimos-proedros-toy-dioikitikoy-symvoylioy-toy-moyseioy-kazantzaki-o-omotimos-kathigitis-michalis-taroydakis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/epitimos-proedros-toy-dioikitikoy-symvoylioy-toy-moyseioy-kazantzaki-o-omotimos-kathigitis-michalis-taroydakis",
-      "title": "Επίτιμος Πρόεδρος του Διοικητικού Συμβουλίου του Μουσείου Καζαντζάκη ο Ομότιμος Καθηγητής Μιχάλης Ταρουδάκης",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/7.jpg",
-      "text": "Επίτιμος Πρόεδρος του Διοικητικού Συμβουλίου του Μουσείου Καζαντζάκη ο Ομότιμος Καθηγητής Μιχάλης Ταρουδάκης",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-16T21:52:10.127Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/epitimos-proedros-toy-dioikitikoy-symvoylioy-toy-moyseioy-kazantzaki-o-omotimos-kathigitis-michalis-taroydakis"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261216215210-news-epitimos-proedros-toy-dioikitikoy-symvoylioy-toy-moyseioy-kazantzaki-o-omotimos-kathigitis-michalis-taroydakis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/epitimos-proedros-toy-dioikitikoy-symvoylioy-toy-moyseioy-kazantzaki-o-omotimos-kathigitis-michalis-taroydakis",
+      "title": "Επίτιμος Πρόεδρος του Διοικητικού Συμβουλίου του Μουσείου Καζαντζάκη ο Ομότιμος Καθηγητής Μιχάλης Ταρουδάκης",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/7.jpg",
+      "text": "Επίτιμος Πρόεδρος του Διοικητικού Συμβουλίου του Μουσείου Καζαντζάκη ο Ομότιμος Καθηγητής Μιχάλης Ταρουδάκης",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-16T21:52:10.127Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/epitimos-proedros-toy-dioikitikoy-symvoylioy-toy-moyseioy-kazantzaki-o-omotimos-kathigitis-michalis-taroydakis",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293480712156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293480712156174",
+          "at": "2026-12-16T21:52:30.092Z"
+        }
+      }
     },
     {
       "id": "20261216214414-news-stin-ellada-epistrefei-gallida-29-archaiotites-eichan-apoktithei-apo-ton-patera-tis-to-1941",
@@ -4575,29 +4582,6 @@
           "id": "202690759587075_122292603950156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292603950156174",
           "at": "2026-12-10T05:25:57.030Z"
-        }
-      }
-    },
-    {
-      "id": "20261210052502-news-aade-anoixe-i-rythmisi-ton-120-doseon-gia-chrei-stin-eforia-dieyrynontai-oi-dynatotites-apopliromis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/aade-anoixe-i-rythmisi-ton-120-doseon-gia-chrei-stin-eforia-dieyrynontai-oi-dynatotites-apopliromis",
-      "title": "ΑΑΔΕ: Άνοιξε η ρύθμιση των 120 δόσεων για χρέη στην εφορία-Διευρύνονται οι δυνατότητες αποπληρωμής",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/chrema-euro.jpg",
-      "text": "ΑΑΔΕ: Άνοιξε η ρύθμιση των 120 δόσεων για χρέη στην εφορία-Διευρύνονται οι δυνατότητες αποπληρωμής",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-10T05:25:02.566Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/aade-anoixe-i-rythmisi-ton-120-doseon-gia-chrei-stin-eforia-dieyrynontai-oi-dynatotites-apopliromis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292603794156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292603794156174",
-          "at": "2026-12-10T05:25:20.042Z"
         }
       }
     }
