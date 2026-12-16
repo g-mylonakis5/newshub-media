@@ -1,102 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261216214414-news-stin-ellada-epistrefei-gallida-29-archaiotites-eichan-apoktithei-apo-ton-patera-tis-to-1941",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/istoria-politismos/stin-ellada-epistrefei-gallida-29-archaiotites-eichan-apoktithei-apo-ton-patera-tis-to-1941",
-      "title": "Στην Ελλάδα επιστρέφει Γαλλίδα 29 αρχαιότητες: Είχαν αποκτηθεί από τον πατέρα της το 1941",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/psevdostomos-amforeas-1-1200x675.jpg",
-      "text": "Στην Ελλάδα επιστρέφει Γαλλίδα 29 αρχαιότητες: Είχαν αποκτηθεί από τον πατέρα της το 1941",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-16T21:44:14.231Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/istoria-politismos/stin-ellada-epistrefei-gallida-29-archaiotites-eichan-apoktithei-apo-ton-patera-tis-to-1941"
-    },
-    {
-      "id": "20261216214357-news-iatrikos-syllogos-irakleioy-zita-episimi-enimerosi-gia-ypothesi-poy-feretai-na-afora-melos-toy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/iatrikos-syllogos-irakleioy-zita-episimi-enimerosi-gia-ypothesi-poy-feretai-na-afora-melos-toy",
-      "title": "Ιατρικός Σύλλογος Ηρακλείου: Ζητά επίσημη ενημέρωση για υπόθεση που φέρεται να αφορά μέλος του",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/giatros2.jpg",
-      "text": "Ιατρικός Σύλλογος Ηρακλείου: Ζητά επίσημη ενημέρωση για υπόθεση που φέρεται να αφορά μέλος του",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-16T21:43:57.782Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/iatrikos-syllogos-irakleioy-zita-episimi-enimerosi-gia-ypothesi-poy-feretai-na-afora-melos-toy"
-    },
-    {
-      "id": "20261216214339-news-nees-apokalypseis-gia-to-kykloma-exapatisis-toy-eopyy-lista-me-perissotera-apo-1-300-onomata-giatron",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/nees-apokalypseis-gia-to-kykloma-exapatisis-toy-eopyy-lista-me-perissotera-apo-1-300-onomata-giatron",
-      "title": "Νέες αποκαλύψεις για το κύκλωμα εξαπάτησης του ΕΟΠΥΥ: Λίστα με περισσότερα από 1.300 ονόματα γιατρών",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/bennett-mak.jpg",
-      "text": "Νέες αποκαλύψεις για το κύκλωμα εξαπάτησης του ΕΟΠΥΥ: Λίστα με περισσότερα από 1.300 ονόματα γιατρών",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-16T21:43:39.281Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/nees-apokalypseis-gia-to-kykloma-exapatisis-toy-eopyy-lista-me-perissotera-apo-1-300-onomata-giatron"
-    },
-    {
-      "id": "20261216214144-news-o-tzensen-choyangk-tis-nvidia-paradechthike-kai-alles-exosyzygikes-scheseis-me-allodapes",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/o-tzensen-choyangk-tis-nvidia-paradechthike-kai-alles-exosyzygikes-scheseis-me-allodapes",
-      "title": "Ο Τζένσεν Χουάνγκ της Nvidia παραδέχθηκε και άλλες εξωσυζυγικές σχέσεις με αλλοδαπές",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/nvidia_huang_.jpg",
-      "text": "Ο Τζένσεν Χουάνγκ της Nvidia παραδέχθηκε και άλλες εξωσυζυγικές σχέσεις με αλλοδαπές",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-16T21:41:44.168Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/o-tzensen-choyangk-tis-nvidia-paradechthike-kai-alles-exosyzygikes-scheseis-me-allodapes"
-    },
-    {
-      "id": "20261216174533-news-techniti-noimosyni-diplasiastike-i-chrisi-tis-stis-ellinikes-epicheiriseis-i-thesi-tis-elladas-stin-ee",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/techniti-noimosyni-diplasiastike-i-chrisi-tis-stis-ellinikes-epicheiriseis-i-thesi-tis-elladas-stin-ee",
-      "title": "Τεχνητή νοημοσύνη: Διπλασιάστηκε η χρήση της στις ελληνικές επιχειρήσεις – Η θέση της Ελλάδας στην ΕΕ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/ergazomenos-ypologistes-pontiki.jpg",
-      "text": "Τεχνητή νοημοσύνη: Διπλασιάστηκε η χρήση της στις ελληνικές επιχειρήσεις – Η θέση της Ελλάδας στην ΕΕ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-16T17:45:33.897Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/techniti-noimosyni-diplasiastike-i-chrisi-tis-stis-ellinikes-epicheiriseis-i-thesi-tis-elladas-stin-ee"
-    },
-    {
-      "id": "20261216174512-news-ston-eisaggelea-simera-o-idioktitis-tis-bennett-kai-akomi-29-atoma-gia-tin-apati-se-varos-toy-eopyy-anamesa-toys-kai-oi-kritikoi-emplekomenoi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/ston-eisaggelea-simera-o-idioktitis-tis-bennett-kai-akomi-29-atoma-gia-tin-apati-se-varos-toy-eopyy-anamesa-toys-kai-oi-kritikoi-emplekomenoi",
-      "title": "Στον εισαγγελέα σήμερα ο ιδιοκτήτης της Bennett και ακόμη 29 άτομα για την απάτη σε βάρος του ΕΟΠΥΥ-Ανάμεσα τους και οι Κρητικοί εμπλεκόμενοι",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/bennn.jpg",
-      "text": "Στον εισαγγελέα σήμερα ο ιδιοκτήτης της Bennett και ακόμη 29 άτομα για την απάτη σε βάρος του ΕΟΠΥΥ-Ανάμεσα τους και οι Κρητικοί εμπλεκόμενοι",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-16T17:45:12.261Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/ston-eisaggelea-simera-o-idioktitis-tis-bennett-kai-akomi-29-atoma-gia-tin-apati-se-varos-toy-eopyy-anamesa-toys-kai-oi-kritikoi-emplekomenoi"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -111,6 +15,144 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261216214414-news-stin-ellada-epistrefei-gallida-29-archaiotites-eichan-apoktithei-apo-ton-patera-tis-to-1941",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/istoria-politismos/stin-ellada-epistrefei-gallida-29-archaiotites-eichan-apoktithei-apo-ton-patera-tis-to-1941",
+      "title": "Στην Ελλάδα επιστρέφει Γαλλίδα 29 αρχαιότητες: Είχαν αποκτηθεί από τον πατέρα της το 1941",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/psevdostomos-amforeas-1-1200x675.jpg",
+      "text": "Στην Ελλάδα επιστρέφει Γαλλίδα 29 αρχαιότητες: Είχαν αποκτηθεί από τον πατέρα της το 1941",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-16T21:44:14.231Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/istoria-politismos/stin-ellada-epistrefei-gallida-29-archaiotites-eichan-apoktithei-apo-ton-patera-tis-to-1941",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293479518156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293479518156174",
+          "at": "2026-12-16T21:44:39.094Z"
+        }
+      }
+    },
+    {
+      "id": "20261216214357-news-iatrikos-syllogos-irakleioy-zita-episimi-enimerosi-gia-ypothesi-poy-feretai-na-afora-melos-toy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/iatrikos-syllogos-irakleioy-zita-episimi-enimerosi-gia-ypothesi-poy-feretai-na-afora-melos-toy",
+      "title": "Ιατρικός Σύλλογος Ηρακλείου: Ζητά επίσημη ενημέρωση για υπόθεση που φέρεται να αφορά μέλος του",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/giatros2.jpg",
+      "text": "Ιατρικός Σύλλογος Ηρακλείου: Ζητά επίσημη ενημέρωση για υπόθεση που φέρεται να αφορά μέλος του",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-16T21:43:57.782Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/iatrikos-syllogos-irakleioy-zita-episimi-enimerosi-gia-ypothesi-poy-feretai-na-afora-melos-toy",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293479536156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293479536156174",
+          "at": "2026-12-16T21:44:42.557Z"
+        }
+      }
+    },
+    {
+      "id": "20261216214339-news-nees-apokalypseis-gia-to-kykloma-exapatisis-toy-eopyy-lista-me-perissotera-apo-1-300-onomata-giatron",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/nees-apokalypseis-gia-to-kykloma-exapatisis-toy-eopyy-lista-me-perissotera-apo-1-300-onomata-giatron",
+      "title": "Νέες αποκαλύψεις για το κύκλωμα εξαπάτησης του ΕΟΠΥΥ: Λίστα με περισσότερα από 1.300 ονόματα γιατρών",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/bennett-mak.jpg",
+      "text": "Νέες αποκαλύψεις για το κύκλωμα εξαπάτησης του ΕΟΠΥΥ: Λίστα με περισσότερα από 1.300 ονόματα γιατρών",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-16T21:43:39.281Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/nees-apokalypseis-gia-to-kykloma-exapatisis-toy-eopyy-lista-me-perissotera-apo-1-300-onomata-giatron",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293479578156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293479578156174",
+          "at": "2026-12-16T21:44:45.668Z"
+        }
+      }
+    },
+    {
+      "id": "20261216214144-news-o-tzensen-choyangk-tis-nvidia-paradechthike-kai-alles-exosyzygikes-scheseis-me-allodapes",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/o-tzensen-choyangk-tis-nvidia-paradechthike-kai-alles-exosyzygikes-scheseis-me-allodapes",
+      "title": "Ο Τζένσεν Χουάνγκ της Nvidia παραδέχθηκε και άλλες εξωσυζυγικές σχέσεις με αλλοδαπές",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/nvidia_huang_.jpg",
+      "text": "Ο Τζένσεν Χουάνγκ της Nvidia παραδέχθηκε και άλλες εξωσυζυγικές σχέσεις με αλλοδαπές",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-16T21:41:44.168Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/o-tzensen-choyangk-tis-nvidia-paradechthike-kai-alles-exosyzygikes-scheseis-me-allodapes",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293479668156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293479668156174",
+          "at": "2026-12-16T21:44:47.703Z"
+        }
+      }
+    },
+    {
+      "id": "20261216174533-news-techniti-noimosyni-diplasiastike-i-chrisi-tis-stis-ellinikes-epicheiriseis-i-thesi-tis-elladas-stin-ee",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/techniti-noimosyni-diplasiastike-i-chrisi-tis-stis-ellinikes-epicheiriseis-i-thesi-tis-elladas-stin-ee",
+      "title": "Τεχνητή νοημοσύνη: Διπλασιάστηκε η χρήση της στις ελληνικές επιχειρήσεις – Η θέση της Ελλάδας στην ΕΕ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/ergazomenos-ypologistes-pontiki.jpg",
+      "text": "Τεχνητή νοημοσύνη: Διπλασιάστηκε η χρήση της στις ελληνικές επιχειρήσεις – Η θέση της Ελλάδας στην ΕΕ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-16T17:45:33.897Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/techniti-noimosyni-diplasiastike-i-chrisi-tis-stis-ellinikes-epicheiriseis-i-thesi-tis-elladas-stin-ee",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293479794156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293479794156174",
+          "at": "2026-12-16T21:44:50.335Z"
+        }
+      }
+    },
+    {
+      "id": "20261216174512-news-ston-eisaggelea-simera-o-idioktitis-tis-bennett-kai-akomi-29-atoma-gia-tin-apati-se-varos-toy-eopyy-anamesa-toys-kai-oi-kritikoi-emplekomenoi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/ston-eisaggelea-simera-o-idioktitis-tis-bennett-kai-akomi-29-atoma-gia-tin-apati-se-varos-toy-eopyy-anamesa-toys-kai-oi-kritikoi-emplekomenoi",
+      "title": "Στον εισαγγελέα σήμερα ο ιδιοκτήτης της Bennett και ακόμη 29 άτομα για την απάτη σε βάρος του ΕΟΠΥΥ-Ανάμεσα τους και οι Κρητικοί εμπλεκόμενοι",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/bennn.jpg",
+      "text": "Στον εισαγγελέα σήμερα ο ιδιοκτήτης της Bennett και ακόμη 29 άτομα για την απάτη σε βάρος του ΕΟΠΥΥ-Ανάμεσα τους και οι Κρητικοί εμπλεκόμενοι",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-16T17:45:12.261Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/ston-eisaggelea-simera-o-idioktitis-tis-bennett-kai-akomi-29-atoma-gia-tin-apati-se-varos-toy-eopyy-anamesa-toys-kai-oi-kritikoi-emplekomenoi",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293479818156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293479818156174",
+          "at": "2026-12-16T21:44:53.117Z"
+        }
+      }
     },
     {
       "id": "20261216173431-news-g20-symfonia-gia-ton-diadromo-tramp-me-toyrkia-kai-alles-chores",
@@ -4540,144 +4582,6 @@
           "id": "202690759587075_122292603794156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292603794156174",
           "at": "2026-12-10T05:25:20.042Z"
-        }
-      }
-    },
-    {
-      "id": "20261209222103-news-volos-xechasan-cheiroyrgiko-psalidi-16-ekatoston-stin-koilia-70chronis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/volos-xechasan-cheiroyrgiko-psalidi-16-ekatoston-stin-koilia-70chronis",
-      "title": "Βόλος: Ξέχασαν χειρουργικό ψαλίδι 16 εκατοστών στην κοιλιά 70χρονης",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/cheirourgeio2.jpg",
-      "text": "Βόλος: Ξέχασαν χειρουργικό ψαλίδι 16 εκατοστών στην κοιλιά 70χρονης",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-09T22:21:03.369Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/volos-xechasan-cheiroyrgiko-psalidi-16-ekatoston-stin-koilia-70chronis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292571376156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292571376156174",
-          "at": "2026-12-09T22:21:20.813Z"
-        }
-      }
-    },
-    {
-      "id": "20261209222028-news-karkinos-pneymona-oikonomikes-dyskolies-gia-7-stoys-10-astheneis-stin-ellada",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ygeia/karkinos-pneymona-oikonomikes-dyskolies-gia-7-stoys-10-astheneis-stin-ellada",
-      "title": "Καρκίνος πνεύμονα: Οικονομικές δυσκολίες για 7 στους 10 ασθενείς στην Ελλάδα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/karkinos-pneumona.jpg",
-      "text": "Καρκίνος πνεύμονα: Οικονομικές δυσκολίες για 7 στους 10 ασθενείς στην Ελλάδα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-09T22:20:28.603Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ygeia/karkinos-pneymona-oikonomikes-dyskolies-gia-7-stoys-10-astheneis-stin-ellada",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292571406156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292571406156174",
-          "at": "2026-12-09T22:21:23.649Z"
-        }
-      }
-    },
-    {
-      "id": "20261209221732-news-aade-anoixe-i-efarmogi-gia-enstaseis-stis-agrotikes-pliromes-toy-2025-kai-toy-2026",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/agronews/aade-anoixe-i-efarmogi-gia-enstaseis-stis-agrotikes-pliromes-toy-2025-kai-toy-2026",
-      "title": "ΑΑΔΕ: Άνοιξε η εφαρμογή για ενστάσεις στις αγροτικές πληρωμές του 2025 και του 2026",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/agrotes-trakter.jpg",
-      "text": "ΑΑΔΕ: Άνοιξε η εφαρμογή για ενστάσεις στις αγροτικές πληρωμές του 2025 και του 2026",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-09T22:17:32.137Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/agronews/aade-anoixe-i-efarmogi-gia-enstaseis-stis-agrotikes-pliromes-toy-2025-kai-toy-2026",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292571166156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292571166156174",
-          "at": "2026-12-09T22:17:50.140Z"
-        }
-      }
-    },
-    {
-      "id": "20261209221408-news-kriti-to-pio-vrochero-fthinoporo-apo-to-1950-to-psychrotero-ton-teleytaion-15-eton-grafimata",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/kriti-to-pio-vrochero-fthinoporo-apo-to-1950-to-psychrotero-ton-teleytaion-15-eton-grafimata",
-      "title": "Κρήτη: Το πιο βροχερό φθινόπωρο από το 1950 – Το ψυχρότερο των τελευταίων 15 ετών (γραφήματα)",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/ok222222.jpg",
-      "text": "Κρήτη: Το πιο βροχερό φθινόπωρο από το 1950 – Το ψυχρότερο των τελευταίων 15 ετών (γραφήματα)",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-09T22:14:08.887Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/kriti-to-pio-vrochero-fthinoporo-apo-to-1950-to-psychrotero-ton-teleytaion-15-eton-grafimata",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292570872156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292570872156174",
-          "at": "2026-12-09T22:14:28.011Z"
-        }
-      }
-    },
-    {
-      "id": "20261209205159-news-tsipras-exiggeile-tin-katavoli-epidomatos-anthygieinon-synthikon-200-eyro-ton-mina-stoys-pyrosvestes",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/politiki/tsipras-exiggeile-tin-katavoli-epidomatos-anthygieinon-synthikon-200-eyro-ton-mina-stoys-pyrosvestes",
-      "title": "Τσίπρας: Eξήγγειλε την καταβολή επιδόματος ανθυγιεινών συνθηκών 200 ευρώ τον μήνα στους πυροσβέστες",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/tsipras-elas.jpg",
-      "text": "Τσίπρας: Eξήγγειλε την καταβολή επιδόματος ανθυγιεινών συνθηκών 200 ευρώ τον μήνα στους πυροσβέστες",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-09T20:51:59.815Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/politiki/tsipras-exiggeile-tin-katavoli-epidomatos-anthygieinon-synthikon-200-eyro-ton-mina-stoys-pyrosvestes",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292565340156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292565340156174",
-          "at": "2026-12-09T20:52:20.975Z"
-        }
-      }
-    },
-    {
-      "id": "20261209194613-news-nikos-karvelas-gia-anna-vissi-den-ti-gnorizo-i-alli-anna-einai-san-na-akyrothike",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/sugar/nikos-karvelas-gia-anna-vissi-den-ti-gnorizo-i-alli-anna-einai-san-na-akyrothike",
-      "title": "Νίκος Καρβέλας για Άννα Βίσση: Δεν τη γνωρίζω, η άλλη Άννα είναι σαν να ακυρώθηκε",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/karb.jpg",
-      "text": "Νίκος Καρβέλας για Άννα Βίσση: Δεν τη γνωρίζω, η άλλη Άννα είναι σαν να ακυρώθηκε",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-09T19:46:13.739Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/sugar/nikos-karvelas-gia-anna-vissi-den-ti-gnorizo-i-alli-anna-einai-san-na-akyrothike",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292559304156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292559304156174",
-          "at": "2026-12-09T19:46:35.776Z"
         }
       }
     }
