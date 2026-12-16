@@ -1,5 +1,21 @@
 [
   {
+    "id": "michalis-sfakianakis-o-limenikos-piso-apo-ti-fotografia-poy-egine-viral-me-to-mikro-paidi-metanaston-sta-cheria",
+    "title": "Μιχάλης Σφακιανάκης: Ο Λιμενικός πίσω από τη φωτογραφία που έγινε Viral, με το μικρό παιδί μεταναστών στα χέρια",
+    "url": "https://www.newshub.gr/el/kriti/michalis-sfakianakis-o-limenikos-piso-apo-ti-fotografia-poy-egine-viral-me-to-mikro-paidi-metanaston-sta-cheria",
+    "date": "2026-12-16T05:00:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/iiii.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/16-12/iiii.jpg",
+    "summary": "Μια ακόμη «καραβιά» μεταναστών φτάνει στις ακτές της νότιας Κρήτης, με τη βάρκα να είναι γεμάτη μετανάστες σουδανικής καταγωγής.\r\nΑνάμεσα τους κα...",
+    "author": {
+      "name": "Ανδρέας Κριτσωτάκης",
+      "url": "https://www.newshub.gr/el/andreas-kritsotakis",
+      "photo": "https://static.newshub.gr/files/2020/arthrografoi/kritsotakis.jpg"
+    },
+    "featured": true
+  },
+  {
     "id": "mas-xypnoyse-gia-na-doyme-ton-agio-vasili-sto-saloni-thymatai-i-kori-toy-mproys-goyilis",
     "title": "«Μας ξυπνούσε για να δούμε τον Άγιο Βασίλη στο σαλόνι», θυμάται η κόρη του Μπρους Γουίλις",
     "url": "https://www.newshub.gr/el/sugar/mas-xypnoyse-gia-na-doyme-ton-agio-vasili-sto-saloni-thymatai-i-kori-toy-mproys-goyilis",
@@ -249,7 +265,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/15-12/5501844-1024x683.jpg",
     "summary": "Με πολυτελή αυτοκίνητα, ταξίδια και χρηματικά ποσά φέρονται να δωροδοκούνταν γιατροί και φαρμακοποιοί, προκειμένου να συνταγογραφούν σκευάσματα συγκεκριμένης...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "dimitris-flytzanis-i-allileggyi-einai-i-dynami-mas-kanenas-anthropos-den-perisseyei",
@@ -7212,18 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/photagogese-dentrou-ph1.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/photagogese-dentrou-ph1.jpg",
     "summary": "«Η δέσμευση δόθηκε τον Ιούλιο. Ο κατάλογος δεν έχει δοθεί ούτε τον Δεκέμβριο.» \r\n\r\nΜε αυτή τη διαπίστωση, ο επικεφαλής της παράταξης «Ηράκλ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "kyvernoasfaleia-oi-proeidopoiiseis-ta-valtomena-erga-kai-oi-eythynes-kyvernisis-kai-ypoyrgeioy-psifiakis-diakyvernisis",
-    "title": "Κυβερνοασφάλεια: Οι προειδοποιήσεις, τα βαλτωμένα έργα και οι ευθύνες κυβέρνησης και υπουργείου Ψηφιακής Διακυβέρνησης",
-    "url": "https://www.newshub.gr/el/ellada/kyvernoasfaleia-oi-proeidopoiiseis-ta-valtomena-erga-kai-oi-eythynes-kyvernisis-kai-ypoyrgeioy-psifiakis-diakyvernisis",
-    "date": "2026-12-11T09:20:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/36862e09d7fb44c19182d7c7f7dbbcac.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/36862e09d7fb44c19182d7c7f7dbbcac.jpg",
-    "summary": "Τα καμπανάκια κινδύνου χτυπούσαν εδώ και χρόνια. Η παραβίαση των πληροφοριακών συστημάτων των ΕΛΤΑ το 2022, η κυβερνοεπίθεση στην Τράπεζα Θεμάτων το 2023, η ...",
     "author": null,
     "featured": false
   },
