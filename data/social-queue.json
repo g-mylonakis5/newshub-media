@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261216121911-news-georgia-ktinotrofia-ayxithikan-kata-6-oi-times-eisroon-ton-oktovrio",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/georgia-ktinotrofia-ayxithikan-kata-6-oi-times-eisroon-ton-oktovrio",
+      "title": "Γεωργία – Kτηνοτροφία: Αυξήθηκαν κατά 6% οι τιμές εισροών τον Οκτώβριο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/agrotes-trakter-elg.jpg",
+      "text": "Γεωργία – Kτηνοτροφία: Αυξήθηκαν κατά 6% οι τιμές εισροών τον Οκτώβριο",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-16T12:19:11.065Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/georgia-ktinotrofia-ayxithikan-kata-6-oi-times-eisroon-ton-oktovrio"
+    },
+    {
       "id": "20261216121900-news-bitcoin-i-apeili-poy-tromazei-ti-wall-street",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/oikonomia/bitcoin-i-apeili-poy-tromazei-ti-wall-street",
