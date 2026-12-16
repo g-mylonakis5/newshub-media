@@ -1,5 +1,17 @@
 [
   {
+    "id": "nea-erythraia-syllipsi-ofthalmiatroy-gia-sexoyaliki-parenochlisi-oi-kataggelies-kai-i-palia-katadiki",
+    "title": "Νέα Ερυθραία: Σύλληψη οφθαλμίατρου για σεξουαλική παρενόχληση-Οι καταγγελίες και η παλιά καταδίκη",
+    "url": "https://www.newshub.gr/el/ellada/nea-erythraia-syllipsi-ofthalmiatroy-gia-sexoyaliki-parenochlisi-oi-kataggelies-kai-i-palia-katadiki",
+    "date": "2026-12-16T09:20:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/ophth.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/16-12/ophth.jpg",
+    "summary": "Τέσσερις καταγγελίες για σεξουαλικές παρενοχλήσεις έχουν γίνει εναντίον του οφθαλμίατρου της Νέας Ερυθραίας, ο οποίος είχε τρυπήσει στο επίμαχο σημείο τις ια...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "i-rosia-exapelyse-maziko-pligma-se-oykranikes-amyntikes-kai-energeiakes-egkatastaseis",
     "title": "Η Ρωσία εξαπέλυσε μαζικό πλήγμα σε ουκρανικές αμυντικές και ενεργειακές εγκαταστάσεις",
     "url": "https://www.newshub.gr/el/geopolitiki/i-rosia-exapelyse-maziko-pligma-se-oykranikes-amyntikes-kai-energeiakes-egkatastaseis",
@@ -189,7 +201,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/16-12/bennn.jpg",
     "summary": "Στον εισαγγελέα αναμένεται να οδηγηθούν μέσα στην ημέρα ο ιδιοκτήτης της φαρμακευτικής εταιρείας Bennett, Νίκος Μπουφίδης, και ακόμη 29 άτομα (4 γυναίκες και...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "me-paroches-epicheirei-exodo-apo-to-adiexodo-ton-skandalon-o-k-mitsotakis",
@@ -7220,18 +7232,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/gbefgvd.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/gbefgvd.jpg",
     "summary": "Στην ιδιαίτερα αυξημένη μεταναστευτική πίεση που αντιμετωπίζει η Κρήτη και στις υπεράνθρωπες προσπάθειες που καταβάλλουν τα στελέχη του Λιμενικού Σώματος για...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "archaiologiko-moyseio-irakleioy-dialexi-me-thema-candia-insula-creta-h-kriti-stin-eyropaiki-chartografia-anaparastaseis-kai-taytotites",
-    "title": "Αρχαιολογικό Μουσείο Ηρακλείου: Διάλεξη με θέμα «candia Insula Creta. H Κρήτη στην ευρωπαϊκή χαρτογραφία: αναπαράστασεις και ταυτότητες»",
-    "url": "https://www.newshub.gr/el/kriti/archaiologiko-moyseio-irakleioy-dialexi-me-thema-candia-insula-creta-h-kriti-stin-eyropaiki-chartografia-anaparastaseis-kai-taytotites",
-    "date": "2026-12-11T13:05:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/seutter_insula-creta-nunc-candia_epichrchalkographia_s.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/seutter_insula-creta-nunc-candia_epichrchalkographia_s.jpg",
-    "summary": "Το Αρχαιολογικό Μουσείο Ηρακλείου σας προσαλεί την Τετάρτη 16 Δεκεμβρίου 2026, σε μία ακόμη εκδήλωση στο πλαίσιο της περιοδικής έκθεσης Στη μέση του κόσμου. ...",
     "author": null,
     "featured": false
   },
