@@ -1,5 +1,17 @@
 [
   {
+    "id": "me-doryforiko-mati-o-elegchos-stis-agrotikes-diloseis-kai-oi-pliromes-epidotiseon",
+    "title": "Με δορυφορικό «μάτι» ο έλεγχος στις αγροτικές δηλώσεις και οι πληρωμές επιδοτήσεων",
+    "url": "https://www.newshub.gr/el/ellada/me-doryforiko-mati-o-elegchos-stis-agrotikes-diloseis-kai-oi-pliromes-epidotiseon",
+    "date": "2026-12-16T07:00:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/agrotes-ktima.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/16-12/agrotes-ktima.jpg",
+    "summary": "Ποιος θα περίμενε ότι θα ερχόταν μια μέρα που οι Ελληνες αγρότες θα εξαρτόνταν από τις φωτογραφίες που έχουν τραβήξει οι υπερσύγχρονοι μικροδορυφόροι της χώρ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "epitimos-proedros-toy-dioikitikoy-symvoylioy-toy-moyseioy-kazantzaki-o-omotimos-kathigitis-michalis-taroydakis",
     "title": "Επίτιμος Πρόεδρος του Διοικητικού Συμβουλίου του Μουσείου Καζαντζάκη ο Ομότιμος Καθηγητής Μιχάλης Ταρουδάκης",
     "url": "https://www.newshub.gr/el/kriti/epitimos-proedros-toy-dioikitikoy-symvoylioy-toy-moyseioy-kazantzaki-o-omotimos-kathigitis-michalis-taroydakis",
@@ -185,7 +197,7 @@
       "url": "https://www.newshub.gr/el/andreas-kritsotakis",
       "photo": "https://static.newshub.gr/files/2020/arthrografoi/kritsotakis.jpg"
     },
-    "featured": true
+    "featured": false
   },
   {
     "id": "mas-xypnoyse-gia-na-doyme-ton-agio-vasili-sto-saloni-thymatai-i-kori-toy-mproys-goyilis",
@@ -7220,18 +7232,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/trgfv.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/trgfv.jpg",
     "summary": "Μια μοναδική Χριστουγεννιάτικη γιορτή γεμάτη κέφι, μουσική, χορό και δημιουργικές δράσεις για τα παιδιά διοργανώνει «Το Χαμόγελο του Παιδιού» σε ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "ekrixi-se-polykatoikia-ston-kolono-to-dna-sta-gantia-kai-ta-vinteo-ekapsan-ton-22chrono",
-    "title": "Έκρηξη σε πολυκατοικία στον Κολωνό: Το Dna στα γάντια και τα βίντεο «έκαψαν» τον 22χρονο",
-    "url": "https://www.newshub.gr/el/ellada/ekrixi-se-polykatoikia-ston-kolono-to-dna-sta-gantia-kai-ta-vinteo-ekapsan-ton-22chrono",
-    "date": "2026-12-11T10:31:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/peripoliko-1068x6001btt.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/peripoliko-1068x6001btt.jpg",
-    "summary": "Με εξονυχιστική έρευνα και συνδυάζοντας εργαστηριακά ευρήματα και οπτικό υλικό, κατάφερε το ελληνικό FBI να ξετυλίξει το κουβάρι της υπόθεσης της έκρηξης σε ...",
     "author": null,
     "featured": false
   },
