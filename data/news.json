@@ -1,5 +1,17 @@
 [
   {
+    "id": "irakleio-apologithikan-oi-2-toyrkoi-kratoymenoi-ton-fylakon-tis-n-alikarnassoy-ti-ischyristikan",
+    "title": "Ηράκλειο: Απολογήθηκαν οι 2 Τούρκοι κρατούμενοι των φυλακών της Ν. Αλικαρνασσού - Τι ισχυρίστηκαν",
+    "url": "https://www.newshub.gr/el/kriti/irakleio-apologithikan-oi-2-toyrkoi-kratoymenoi-ton-fylakon-tis-n-alikarnassoy-ti-ischyristikan",
+    "date": "2026-12-16T15:03:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/dikasthrio-hrakleioynt.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/16-12/dikasthrio-hrakleioynt.jpg",
+    "summary": "Απολογήθηκαν σήμερα Τετάρτη 16/12 ενώπιον της ανακρίτριας Ηρακλείου οι δύο κρατούμενοι, οι οποίοι συνελήφθησαν προ ημερών, μετά από αιφνίδιες έρευνες της Αστ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "ispania-ekryvan-100-kila-kokainis-mesa-se-pseytika-kremmydia-anamesa-se-20-tonoys-pragmatika",
     "title": "Ισπανία: Έκρυβαν 100 κιλά κοκαΐνης μέσα σε ψεύτικα κρεμμύδια ανάμεσα σε 20 τόνους πραγματικά",
     "url": "https://www.newshub.gr/el/kosmos/ispania-ekryvan-100-kila-kokainis-mesa-se-pseytika-kremmydia-anamesa-se-20-tonoys-pragmatika",
@@ -117,7 +129,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/16-12/giatros-pexels-okk.jpg",
     "summary": "Βαρύτατες ποινικές διώξεις για εννέα κακουργηματικές πράξεις άσκησε η Εισαγγελία Πρωτοδικών Αθηνών σε βάρος των 30 συλληφθέντων που φέρονται να εμπλέκονται σ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "eopyy-kykloma-apatis-140-atoma-chrisimopoiithikan-en-agnoia-toys-gia-na-syntagografithoyn-farmaka-apo-giatroys-toy-dimosioy",
@@ -7228,18 +7240,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/ekab-brady.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/ekab-brady.jpg",
     "summary": "Νεκροί στο σπίτι τους στη Χαλκηδόνα Θεσσαλονίκης εντοπίστηκαν το μεσημέρι της Παρασκευής (11/12) ένας πατέρας και ο γιος του.\r\n\r\nΣύμφωνα με πληροφορίες, το Κ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "pierrakakis-nea-proori-apopliromi-chreoys-oi-ayxiseis-ton-katotaton-misthon-eos-kai-to-2028",
-    "title": "Πιερρακάκης: Νέα πρόωρη αποπληρωμή χρέους – Οι αυξήσεις των κατώτατων μισθών έως και το 2028",
-    "url": "https://www.newshub.gr/el/oikonomia/pierrakakis-nea-proori-apopliromi-chreoys-oi-ayxiseis-ton-katotaton-misthon-eos-kai-to-2028",
-    "date": "2026-12-11T17:49:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/pierak.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/pierak.jpg",
-    "summary": "Τις βασικές προτεραιότητες της οικονομικής πολιτικής και τον οδικό χάρτη για την περαιτέρω αποκλιμάκωση του δημόσιου χρέους, παρουσίασε ο υπουργός Εθνικής Οι...",
     "author": null,
     "featured": false
   },
