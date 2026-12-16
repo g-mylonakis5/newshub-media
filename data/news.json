@@ -1,5 +1,17 @@
 [
   {
+    "id": "oi-apofaseis-tis-chthesinis-synedriasis-tis-dimotikis-epitropis-chersonisoy",
+    "title": "Οι αποφάσεις της χθεσινής συνεδρίασης της Δημοτικής Επιτροπής Χερσονήσου",
+    "url": "https://www.newshub.gr/el/kriti/oi-apofaseis-tis-chthesinis-synedriasis-tis-dimotikis-epitropis-chersonisoy",
+    "date": "2026-12-16T09:30:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/dch.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/16-12/dch.jpg",
+    "summary": "Θέματα που αφορούν σε έργα υποδομής, κοινωνικές δομές, πολιτική προστασία, δημοτικές εγκαταστάσεις και τη λειτουργία των υπηρεσιών του Δήμου ενέκρι...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "sev-i-chrimatodotisi-meta-to-tameio-anakampsis-prepei-na-stocheyei-stin-paragogikotita-kai-na-ftanei-se-oles-tis-epicheiriseis",
     "title": "ΣΕΒ: Η χρηματοδότηση μετά το Ταμείο Ανάκαμψης πρέπει να στοχεύει στην παραγωγικότητα και να φτάνει σε όλες τις επιχειρήσεις",
     "url": "https://www.newshub.gr/el/oikonomia/sev-i-chrimatodotisi-meta-to-tameio-anakampsis-prepei-na-stocheyei-stin-paragogikotita-kai-na-ftanei-se-oles-tis-epicheiriseis",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/16-12/seb.jpg",
     "summary": "Η πρόσβαση των επιχειρήσεων στη χρηματοδότηση μετά την ολοκλήρωση του Ταμείου Ανάκαμψης, η αξιοποίηση των ευκαιριών της νέας ευρωπαϊκής προγραμματικής περιόδ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "nea-erythraia-syllipsi-ofthalmiatroy-gia-sexoyaliki-parenochlisi-oi-kataggelies-kai-i-palia-katadiki",
@@ -22,6 +34,22 @@
     "summary": "Τέσσερις καταγγελίες για σεξουαλικές παρενοχλήσεις έχουν γίνει εναντίον του οφθαλμίατρου της Νέας Ερυθραίας, ο οποίος είχε τρυπήσει στο επίμαχο σημείο τις ια...",
     "author": null,
     "featured": false
+  },
+  {
+    "id": "tee-tak-krisimi-syskepsi-gia-tis-katastrofes-sto-oropedio-lasithioy-kai-tin-ierapetra-stin-athina-simera-o-g-athanasakis",
+    "title": "ΤΕΕ/ΤΑΚ: Κρίσιμη σύσκεψη για τις καταστροφές στο Οροπέδιο Λασιθίου και την Ιεράπετρα – Στην Αθήνα σήμερα ο Γ. Αθανασάκης",
+    "url": "https://www.newshub.gr/el/kriti/tee-tak-krisimi-syskepsi-gia-tis-katastrofes-sto-oropedio-lasithioy-kai-tin-ierapetra-stin-athina-simera-o-g-athanasakis",
+    "date": "2026-12-16T09:17:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/las.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/16-12/las.jpg",
+    "summary": "Όλα τα ζητήματα αποκατάστασης των ζημιών στο Οροπέδιο Λασιθίου αλλά και σε άλλες περιοχές της Ανατολικής Κρήτης θα μπουν στο τραπέζι των συζητήσεων που διοργ...",
+    "author": {
+      "name": "Χριστόφορος Παπαδάκης",
+      "url": "https://www.newshub.gr/el/christoforos-papadakis",
+      "photo": "https://static.newshub.gr/files/2020/arthrografoi/437541844_1861797820927193_3188064257127102048_n.jpg"
+    },
+    "featured": true
   },
   {
     "id": "i-rosia-exapelyse-maziko-pligma-se-oykranikes-amyntikes-kai-energeiakes-egkatastaseis",
@@ -7208,30 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/chaniabg.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/chaniabg.jpg",
     "summary": "Από τη Διεύθυνση Προσχολικής Αγωγής του Δήμου Χανίων ανακοινώνεται ότι μετά την ανακοίνωση από την Ε.Ε.Τ.Α.Α των τελικών αποτελεσμάτων ( 11/12/2026 ) χορήγησ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "gaza-treis-nekroi-se-israilina-pligmata-mia-imera-meta-tin-orkomosia-toy-aizenkot",
-    "title": "Γάζα: Τρεις νεκροί σε ισραηλινά πλήγματα μία ημέρα μετά την ορκωμοσία του Άιζενκοτ",
-    "url": "https://www.newshub.gr/el/geopolitiki/gaza-treis-nekroi-se-israilina-pligmata-mia-imera-meta-tin-orkomosia-toy-aizenkot",
-    "date": "2026-12-11T13:25:00.000Z",
-    "category": "Γεωπολιτική",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/gaza-mak.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/gaza-mak.jpg",
-    "summary": "Τρεις Παλαιστίνιοι σκοτώθηκαν σήμερα σε πλήγματα ισραηλινών drones στη Λωρίδα της Γάζας, όπως ανακοίνωσαν οι υπηρεσίες διάσωσης, μερικές ώρες μετά την ορκωμο...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "ena-diaforetiko-agapite-agie-vasili-christoygenniatiki-sympraxi-toy-16oy-kai-toy-17oy-dimotikoy-scholeioy-chanion",
-    "title": "«Ένα διαφορετικό “Αγαπητέ Άγιε Βασίλη”» – Χριστουγεννιάτικη σύμπραξη του 16ου και του 17ου Δημοτικού Σχολείου Χανίων",
-    "url": "https://www.newshub.gr/el/kriti/ena-diaforetiko-agapite-agie-vasili-christoygenniatiki-sympraxi-toy-16oy-kai-toy-17oy-dimotikoy-scholeioy-chanion",
-    "date": "2026-12-11T13:19:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/16o_aphisa-telike-me-logo-.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/16o_aphisa-telike-me-logo-.jpg",
-    "summary": "Το 16ο Δημοτικό Σχολείο Χανίων Διαπολιτισμικής Εκπαίδευσης και το 17ο Δημοτικό Σχολείο Χανίων ενώνουν τις δυνάμεις τους και παρουσιάζουν μια ξεχωριστή χριστο...",
     "author": null,
     "featured": false
   },
