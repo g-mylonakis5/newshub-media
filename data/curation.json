@@ -56,7 +56,7 @@
     "",
     "Ό,τι αφήσεις κενό ή σβήσεις, το αποφασίζει μόνο του το build."
   ],
-  "featured": "arthro/giannis-koytsomytis-i-toyrkia-pithanotata-tha-parei-ta-etoima-f-35-kai-vlepoyme.html",
+  "featured": "hPaGrabpP0Y",
   "featuredUntil": "2026-12-23",
   "secondary": [],
   "latest": [],
@@ -144,6 +144,10 @@
   },
   "featuredPrev": [
     {
+      "ref": "arthro/giannis-koytsomytis-i-toyrkia-pithanotata-tha-parei-ta-etoima-f-35-kai-vlepoyme.html",
+      "hero": ""
+    },
+    {
       "ref": "arthro/stelios-iatroy-epithesi-stin-esthonia-schedia-senaria-gia-ena-polemo-rosias-eyro.html",
       "hero": ""
     },
@@ -157,10 +161,6 @@
     },
     {
       "ref": "arthro/zacharias-michas-oi-geopolitikes-isorropies-kai-ta-symferonta-poy-kathorizoyn-ti.html",
-      "hero": ""
-    },
-    {
-      "ref": "arthro/stelios-iatroy-fakelos-nvidia-i-eromeni-kataskopos-i-koyrsa-tis-ai-to-watergate.html",
       "hero": ""
     }
   ],
