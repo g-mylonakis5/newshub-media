@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261216215304-news-toyrkika-f-35-ta-etoimoparadota-to-synoliko-programma-kai-ta-empodia-oles-oi-leptomereies-podcast",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/toyrkika-f-35-ta-etoimoparadota-to-synoliko-programma-kai-ta-empodia-oles-oi-leptomereies-podcast",
-      "title": "Τουρκικά F-35: Τα ετοιμοπαράδοτα, το συνολικό πρόγραμμα και τα εμπόδια - Όλες οι λεπτομέρειες! (podcast)",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/f35-2-1200x674.jpg",
-      "text": "Τουρκικά F-35: Τα ετοιμοπαράδοτα, το συνολικό πρόγραμμα και τα εμπόδια - Όλες οι λεπτομέρειες! (podcast)",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-16T21:53:04.516Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/toyrkika-f-35-ta-etoimoparadota-to-synoliko-programma-kai-ta-empodia-oles-oi-leptomereies-podcast"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261216215304-news-toyrkika-f-35-ta-etoimoparadota-to-synoliko-programma-kai-ta-empodia-oles-oi-leptomereies-podcast",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/toyrkika-f-35-ta-etoimoparadota-to-synoliko-programma-kai-ta-empodia-oles-oi-leptomereies-podcast",
+      "title": "Τουρκικά F-35: Τα ετοιμοπαράδοτα, το συνολικό πρόγραμμα και τα εμπόδια - Όλες οι λεπτομέρειες! (podcast)",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/f35-2-1200x674.jpg",
+      "text": "Τουρκικά F-35: Τα ετοιμοπαράδοτα, το συνολικό πρόγραμμα και τα εμπόδια - Όλες οι λεπτομέρειες! (podcast)",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-16T21:53:04.516Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/toyrkika-f-35-ta-etoimoparadota-to-synoliko-programma-kai-ta-empodia-oles-oi-leptomereies-podcast",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293480880156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293480880156174",
+          "at": "2026-12-16T21:53:36.857Z"
+        }
+      }
     },
     {
       "id": "20261216215210-news-epitimos-proedros-toy-dioikitikoy-symvoylioy-toy-moyseioy-kazantzaki-o-omotimos-kathigitis-michalis-taroydakis",
@@ -4576,28 +4583,6 @@
           "id": "202690759587075_122292604178156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292604178156174",
           "at": "2026-12-10T05:26:48.565Z"
-        }
-      }
-    },
-    {
-      "id": "20261210052540-news-kontis-den-echoyme-erthei-edo-na-thaymasoyme-tin-mpenfika-kai-ti-lisavona-na-min-fovithoyn-ton-antipalo",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/athlitika/kontis-den-echoyme-erthei-edo-na-thaymasoyme-tin-mpenfika-kai-ti-lisavona-na-min-fovithoyn-ton-antipalo",
-      "title": "Κόντης: «Δεν έχουμε έρθει εδώ να θαυμάσουμε την Μπενφίκα και τη Λισαβόνα-Να μην φοβηθούν τον αντίπαλο»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/xrhstos-konths-ofh-1.jpg",
-      "text": "Κόντης: «Δεν έχουμε έρθει εδώ να θαυμάσουμε την Μπενφίκα και τη Λισαβόνα-Να μην φοβηθούν τον αντίπαλο»",
-      "targets": [
-        "facebook"
-      ],
-      "status": "done",
-      "at": "2026-12-10T05:25:40.149Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/athlitika/kontis-den-echoyme-erthei-edo-na-thaymasoyme-tin-mpenfika-kai-ti-lisavona-na-min-fovithoyn-ton-antipalo",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292603950156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292603950156174",
-          "at": "2026-12-10T05:25:57.030Z"
         }
       }
     }
