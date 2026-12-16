@@ -1,6 +1,38 @@
 {
   "posts": [
     {
+      "id": "20261216121613-news-etsi-droyse-to-kykloma-me-tis-mizes-ston-eopyy-o-idioktitis-tis-bennett-kai-oi-ypoloipoi-syllifthentes",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/etsi-droyse-to-kykloma-me-tis-mizes-ston-eopyy-o-idioktitis-tis-bennett-kai-oi-ypoloipoi-syllifthentes",
+      "title": "Έτσι δρούσε το κύκλωμα με τις μίζες στον ΕΟΠΥΥ: Ο ιδιοκτήτης της Bennett και οι υπόλοιποι συλληφθέντες",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/farmakeio-1024x683.jpg",
+      "text": "Έτσι δρούσε το κύκλωμα με τις μίζες στον ΕΟΠΥΥ: Ο ιδιοκτήτης της Bennett και οι υπόλοιποι συλληφθέντες",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-16T12:16:13.982Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/etsi-droyse-to-kykloma-me-tis-mizes-ston-eopyy-o-idioktitis-tis-bennett-kai-oi-ypoloipoi-syllifthentes"
+    },
+    {
+      "id": "20261216121540-news-o-mitsotakis-deichnei-ekloges-ton-martio-minymata-sto-esoteriko-tis-nd-pyra-stin-antipoliteysi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/o-mitsotakis-deichnei-ekloges-ton-martio-minymata-sto-esoteriko-tis-nd-pyra-stin-antipoliteysi",
+      "title": "Ο Μητσοτάκης δείχνει εκλογές τον Μάρτιο: Μηνύματα στο εσωτερικό της ΝΔ-Πυρά στην αντιπολίτευση",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/mmmm.jpg",
+      "text": "Ο Μητσοτάκης δείχνει εκλογές τον Μάρτιο: Μηνύματα στο εσωτερικό της ΝΔ-Πυρά στην αντιπολίτευση",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-16T12:15:40.401Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/o-mitsotakis-deichnei-ekloges-ton-martio-minymata-sto-esoteriko-tis-nd-pyra-stin-antipoliteysi"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -15,29 +47,6 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
-    },
-    {
-      "id": "20261216121540-news-o-mitsotakis-deichnei-ekloges-ton-martio-minymata-sto-esoteriko-tis-nd-pyra-stin-antipoliteysi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/o-mitsotakis-deichnei-ekloges-ton-martio-minymata-sto-esoteriko-tis-nd-pyra-stin-antipoliteysi",
-      "title": "Ο Μητσοτάκης δείχνει εκλογές τον Μάρτιο: Μηνύματα στο εσωτερικό της ΝΔ-Πυρά στην αντιπολίτευση",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/mmmm.jpg",
-      "text": "Ο Μητσοτάκης δείχνει εκλογές τον Μάρτιο: Μηνύματα στο εσωτερικό της ΝΔ-Πυρά στην αντιπολίτευση",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-16T12:15:40.401Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/o-mitsotakis-deichnei-ekloges-ton-martio-minymata-sto-esoteriko-tis-nd-pyra-stin-antipoliteysi",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293426796156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293426796156174",
-          "at": "2026-12-16T12:15:57.621Z"
-        }
-      }
     },
     {
       "id": "20261216070409-news-michalis-sfakianakis-o-limenikos-piso-apo-ti-fotografia-poy-egine-viral-me-to-mikro-paidi-metanaston-sta-cheria",
@@ -4582,6 +4591,29 @@
           "id": "202690759587075_122292541622156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292541622156174",
           "at": "2026-12-09T16:32:12.395Z"
+        }
+      }
+    },
+    {
+      "id": "20261209163122-news-ypo-tin-aigida-toy-tmimatos-nosileytikis-toy-elmepa-pragmatopoiithike-i-4i-pagkritia-epistimoniki-synantisi-nosileyton",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/ypo-tin-aigida-toy-tmimatos-nosileytikis-toy-elmepa-pragmatopoiithike-i-4i-pagkritia-epistimoniki-synantisi-nosileyton",
+      "title": "Υπό την αιγίδα του Τμήματος Νοσηλευτικής του ΕΛΜΕΠΑ πραγματοποιήθηκε η 4η Παγκρήτια Επιστημονική Συνάντηση Νοσηλευτών",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/1a.jpg",
+      "text": "Υπό την αιγίδα του Τμήματος Νοσηλευτικής του ΕΛΜΕΠΑ πραγματοποιήθηκε η 4η Παγκρήτια Επιστημονική Συνάντηση Νοσηλευτών",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-09T16:31:22.492Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/ypo-tin-aigida-toy-tmimatos-nosileytikis-toy-elmepa-pragmatopoiithike-i-4i-pagkritia-epistimoniki-synantisi-nosileyton",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292541652156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292541652156174",
+          "at": "2026-12-09T16:32:15.368Z"
         }
       }
     }
