@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261216174512-news-ston-eisaggelea-simera-o-idioktitis-tis-bennett-kai-akomi-29-atoma-gia-tin-apati-se-varos-toy-eopyy-anamesa-toys-kai-oi-kritikoi-emplekomenoi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/ston-eisaggelea-simera-o-idioktitis-tis-bennett-kai-akomi-29-atoma-gia-tin-apati-se-varos-toy-eopyy-anamesa-toys-kai-oi-kritikoi-emplekomenoi",
-      "title": "Στον εισαγγελέα σήμερα ο ιδιοκτήτης της Bennett και ακόμη 29 άτομα για την απάτη σε βάρος του ΕΟΠΥΥ-Ανάμεσα τους και οι Κρητικοί εμπλεκόμενοι",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/bennn.jpg",
-      "text": "Στον εισαγγελέα σήμερα ο ιδιοκτήτης της Bennett και ακόμη 29 άτομα για την απάτη σε βάρος του ΕΟΠΥΥ-Ανάμεσα τους και οι Κρητικοί εμπλεκόμενοι",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-16T17:45:12.261Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/ston-eisaggelea-simera-o-idioktitis-tis-bennett-kai-akomi-29-atoma-gia-tin-apati-se-varos-toy-eopyy-anamesa-toys-kai-oi-kritikoi-emplekomenoi"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261216174512-news-ston-eisaggelea-simera-o-idioktitis-tis-bennett-kai-akomi-29-atoma-gia-tin-apati-se-varos-toy-eopyy-anamesa-toys-kai-oi-kritikoi-emplekomenoi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/ston-eisaggelea-simera-o-idioktitis-tis-bennett-kai-akomi-29-atoma-gia-tin-apati-se-varos-toy-eopyy-anamesa-toys-kai-oi-kritikoi-emplekomenoi",
+      "title": "Στον εισαγγελέα σήμερα ο ιδιοκτήτης της Bennett και ακόμη 29 άτομα για την απάτη σε βάρος του ΕΟΠΥΥ-Ανάμεσα τους και οι Κρητικοί εμπλεκόμενοι",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/bennn.jpg",
+      "text": "Στον εισαγγελέα σήμερα ο ιδιοκτήτης της Bennett και ακόμη 29 άτομα για την απάτη σε βάρος του ΕΟΠΥΥ-Ανάμεσα τους και οι Κρητικοί εμπλεκόμενοι",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-16T17:45:12.261Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/ston-eisaggelea-simera-o-idioktitis-tis-bennett-kai-akomi-29-atoma-gia-tin-apati-se-varos-toy-eopyy-anamesa-toys-kai-oi-kritikoi-emplekomenoi",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293457648156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293457648156174",
+          "at": "2026-12-16T17:45:32.819Z"
+        }
+      }
     },
     {
       "id": "20261216173431-news-g20-symfonia-gia-ton-diadromo-tramp-me-toyrkia-kai-alles-chores",
@@ -4575,29 +4582,6 @@
           "id": "202690759587075_122292565340156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292565340156174",
           "at": "2026-12-09T20:52:20.975Z"
-        }
-      }
-    },
-    {
-      "id": "20261209194613-news-nikos-karvelas-gia-anna-vissi-den-ti-gnorizo-i-alli-anna-einai-san-na-akyrothike",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/sugar/nikos-karvelas-gia-anna-vissi-den-ti-gnorizo-i-alli-anna-einai-san-na-akyrothike",
-      "title": "Νίκος Καρβέλας για Άννα Βίσση: Δεν τη γνωρίζω, η άλλη Άννα είναι σαν να ακυρώθηκε",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/karb.jpg",
-      "text": "Νίκος Καρβέλας για Άννα Βίσση: Δεν τη γνωρίζω, η άλλη Άννα είναι σαν να ακυρώθηκε",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-09T19:46:13.739Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/sugar/nikos-karvelas-gia-anna-vissi-den-ti-gnorizo-i-alli-anna-einai-san-na-akyrothike",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292559304156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292559304156174",
-          "at": "2026-12-09T19:46:35.776Z"
         }
       }
     }
