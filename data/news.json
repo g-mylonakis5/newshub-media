@@ -9,6 +9,18 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/16-12/lotzia.jpg",
     "summary": "Σε κινητοποίηση προχωρά το Παράρτημα Κρήτης του Πανελλήνιου Μουσικού Συλλόγου, διεκδικώντας την εξόφληση των οφειλών προς καλλιτέχνες που έχουν εργαστεί σε π...",
     "author": null,
+    "featured": true
+  },
+  {
+    "id": "7i-ype-kritis-protes-voitheies-sto-voyno-apo-to-peristatiko-sti-diasosi",
+    "title": "7η ΥΠΕ Κρήτης: «Πρώτες Βοήθειες στο Βουνό – Από το Περιστατικό στη Διάσωση»",
+    "url": "https://www.newshub.gr/el/ygeia/7i-ype-kritis-protes-voitheies-sto-voyno-apo-to-peristatiko-sti-diasosi",
+    "date": "2026-12-16T11:03:00.000Z",
+    "category": "Υγεία",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/karpa.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/16-12/karpa.jpg",
+    "summary": "«Πρώτες Βοήθειες στο Βουνό &ndash; Από το Περιστατικό στη Διάσωση» ήταν το θέμα εκπαιδευτικού σεμιναρίου που πραγματοποιήθηκε χθες Τρίτη 15 Δεκεμ...",
+    "author": null,
     "featured": false
   },
   {
@@ -205,7 +217,7 @@
       "url": "https://www.newshub.gr/el/christoforos-papadakis",
       "photo": "https://static.newshub.gr/files/2020/arthrografoi/437541844_1861797820927193_3188064257127102048_n.jpg"
     },
-    "featured": true
+    "featured": false
   },
   {
     "id": "i-rosia-exapelyse-maziko-pligma-se-oykranikes-amyntikes-kai-energeiakes-egkatastaseis",
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/androulakes.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/androulakes.jpg",
     "summary": "Ο Νίκος Ανδρουλάκης στην ομιλία του στην Κοινοβουλευτική Ομάδα του ΠΑΣΟΚ &ndash; Κινήματος Αλλαγής, από την αίθουσα της Γερουσίας στη Βουλή, κάλεσε σε παραίτ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "attiki-narkone-kai-viaze-gynaikes-kata-syrroi-cheiropedes-se-50chrono",
-    "title": "Αττική: Νάρκωνε και βίαζε γυναίκες κατά συρροή – Χειροπέδες σε 50χρονο",
-    "url": "https://www.newshub.gr/el/ellada/attiki-narkone-kai-viaze-gynaikes-kata-syrroi-cheiropedes-se-50chrono",
-    "date": "2026-12-11T15:06:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/peripoliko3.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/11-12/peripoliko3.jpg",
-    "summary": "Στα χέρια αστυνομικών του Τμήματος Δίωξης και Εξιχνίασης Εγκλημάτων Αχαρνών/Δ.Δ.Ε.Ε.Α./ΓΑΔΑ έπεσε 50χρονος Πακιστανός, για βιασμό κατά συρροή και παραβίαση α...",
     "author": null,
     "featured": false
   },
