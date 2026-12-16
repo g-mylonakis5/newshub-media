@@ -1,6 +1,21 @@
 {
   "posts": [
     {
+      "id": "20261216121644-video-HE3f5rxhgng",
+      "kind": "video",
+      "ref": "HE3f5rxhgng",
+      "title": "Ο Θόδωρος Τσίκας περιγράφει το ρευστό πολιτικό σκηνικό: Υποκλοπές, Σαμαράς και…τρίτες κάλπες!",
+      "image": "https://i.ytimg.com/vi/HE3f5rxhgng/maxresdefault.jpg",
+      "text": "Ο Θόδωρος Τσίκας περιγράφει το ρευστό πολιτικό σκηνικό: Υποκλοπές, Σαμαράς και…τρίτες κάλπες!",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-16T12:16:44.634Z",
+      "by": "ioannisram@hotmail.com"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -15,29 +30,6 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
-    },
-    {
-      "id": "20261216121613-news-etsi-droyse-to-kykloma-me-tis-mizes-ston-eopyy-o-idioktitis-tis-bennett-kai-oi-ypoloipoi-syllifthentes",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/etsi-droyse-to-kykloma-me-tis-mizes-ston-eopyy-o-idioktitis-tis-bennett-kai-oi-ypoloipoi-syllifthentes",
-      "title": "Έτσι δρούσε το κύκλωμα με τις μίζες στον ΕΟΠΥΥ: Ο ιδιοκτήτης της Bennett και οι υπόλοιποι συλληφθέντες",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/farmakeio-1024x683.jpg",
-      "text": "Έτσι δρούσε το κύκλωμα με τις μίζες στον ΕΟΠΥΥ: Ο ιδιοκτήτης της Bennett και οι υπόλοιποι συλληφθέντες",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-16T12:16:13.982Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/etsi-droyse-to-kykloma-me-tis-mizes-ston-eopyy-o-idioktitis-tis-bennett-kai-oi-ypoloipoi-syllifthentes",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293426862156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293426862156174",
-          "at": "2026-12-16T12:16:30.539Z"
-        }
-      }
     },
     {
       "id": "20261216121540-news-o-mitsotakis-deichnei-ekloges-ton-martio-minymata-sto-esoteriko-tis-nd-pyra-stin-antipoliteysi",
@@ -56,9 +48,9 @@
       "link": "https://www.newshub.gr/el/ellada/o-mitsotakis-deichnei-ekloges-ton-martio-minymata-sto-esoteriko-tis-nd-pyra-stin-antipoliteysi",
       "results": {
         "facebook": {
-          "id": "202690759587075_122293426874156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293426874156174",
-          "at": "2026-12-16T12:16:34.093Z"
+          "id": "202690759587075_122293426796156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293426796156174",
+          "at": "2026-12-16T12:15:57.621Z"
         }
       }
     },
@@ -4582,6 +4574,29 @@
           "id": "202690759587075_122292541808156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292541808156174",
           "at": "2026-12-09T16:32:55.319Z"
+        }
+      }
+    },
+    {
+      "id": "20261209163153-news-israil-thriler-me-tin-kyvernisi-aizenkot-choris-symfonia-me-toys-yperorthodoxoys",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/israil-thriler-me-tin-kyvernisi-aizenkot-choris-symfonia-me-toys-yperorthodoxoys",
+      "title": "Ισραήλ: Θρίλερ με την κυβέρνηση Άιζενκοτ -Χωρίς συμφωνία με τους υπερορθόδοξους",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/isr.jpg",
+      "text": "Ισραήλ: Θρίλερ με την κυβέρνηση Άιζενκοτ -Χωρίς συμφωνία με τους υπερορθόδοξους",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-09T16:31:53.996Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/israil-thriler-me-tin-kyvernisi-aizenkot-choris-symfonia-me-toys-yperorthodoxoys",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292541622156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292541622156174",
+          "at": "2026-12-09T16:32:12.395Z"
         }
       }
     }
