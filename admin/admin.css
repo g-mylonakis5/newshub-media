@@ -945,8 +945,10 @@ video.adpic-thumb{ background: var(--bg); }
   display: flex;
   flex-direction: column;
   gap: 0.9rem;
-  width: min(900px, 100%);
-  max-height: min(80vh, 760px);
+  /* Ζητήθηκε μεγαλύτερο πλαίσιο, 16 Δεκ 2026: στα 900px οι φωτογραφίες
+     έβγαιναν μικρές και ο δημοσιογράφος δεν ξεχώριζε ποια διαλέγει. */
+  width: min(1400px, 100%);
+  max-height: min(90vh, 1000px);
   padding: 1.1rem 1.2rem 1.2rem;
   border: 1px solid var(--line);
   border-radius: var(--radius);
@@ -1041,6 +1043,19 @@ video.adpic-thumb{ background: var(--bg); }
 
 /* The thumbnails here are buttons, not plain images. */
 .picker-shots .shot{ cursor: pointer; }
+
+/* Και οι ίδιες οι φωτογραφίες μεγαλύτερες, 16 Δεκ 2026. Το πλαίσιο
+   μόνο του δεν έφτανε: με minmax(170px) ένα πλατύτερο πλαίσιο απλώς
+   έβαζε περισσότερες μικρές φωτογραφίες στη σειρά. Εδώ μεγαλώνει η
+   καθεμία, που είναι το ζητούμενο — να ξεχωρίζεις τι διαλέγεις.
+
+   Το ύψος ΔΕΝ ορίζεται εδώ: η βάση κρατάει αναλογία 4:3 και η εικόνα
+   μεγαλώνει μόνη της μαζί με τη στήλη. Ρητό ύψος θα έσπαγε την
+   αναλογία και θα παραμόρφωνε τις φωτογραφίες. */
+.picker-shots{
+  grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr));
+  gap: 1rem;
+}
 
 .picker-shots .shot:hover,
 .picker-shots .shot:focus-visible{

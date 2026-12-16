@@ -6447,8 +6447,13 @@ body:has(.bar:not([hidden])) #page{ padding-bottom: 5.5rem; }
   margin: 0 auto;
 }
 
+/* Το πλάτος της στήλης του άρθρου. Ζητήθηκε πιο πλατύ, 16 Δεκ 2026.
+   Από 44rem σε 56rem — περίπου 27% παραπάνω. Δεν πάει άλλο: πάνω από
+   ~75 χαρακτήρες τη γραμμή το μάτι χάνει τη σειρά όταν γυρίζει
+   αριστερά, και το κείμενο διαβάζεται χειρότερα παρότι χωράει
+   περισσότερο. */
 .art-wrap{
-  max-width: 44rem;
+  max-width: 56rem;
   margin: 0 auto;
 }
 
@@ -6456,11 +6461,15 @@ body:has(.bar:not([hidden])) #page{ padding-bottom: 5.5rem; }
   margin-bottom: 2rem;
 }
 
+/* Ζητήθηκε μικρότερος τίτλος, 16 Δεκ 2026.
+   Από clamp(1.9 → 2.9) σε clamp(1.6 → 2.25). Και οι τρεις τιμές
+   μικραίνουν μαζί, αλλιώς ο τίτλος θα μίκραινε στον υπολογιστή και θα
+   έμενε ίδιος στο κινητό. */
 .art-title{
   font-family: var(--serif);
   font-weight: 600;
-  font-size: clamp(1.9rem, 4vw, 2.9rem);
-  line-height: 1.2;
+  font-size: clamp(1.6rem, 3vw, 2.25rem);
+  line-height: 1.25;
   margin: 0.4rem 0 0.8rem;
   color: var(--text);
 }
