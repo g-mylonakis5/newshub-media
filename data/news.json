@@ -1,5 +1,17 @@
 [
   {
+    "id": "chania-entasi-sti-domi-metanaston-stin-agyia-16-atoma-epicheirisan-na-fygoyn-synelifthisan-argotera",
+    "title": "Χανιά: Ένταση στη δομή μεταναστών στην Αγυιά, 16 άτομα επιχείρησαν να φύγουν - Συνελήφθησαν αργότερα",
+    "url": "https://www.newshub.gr/el/kriti/chania-entasi-sti-domi-metanaston-stin-agyia-16-atoma-epicheirisan-na-fygoyn-synelifthisan-argotera",
+    "date": "2026-12-16T19:00:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/dome-chania.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/16-12/dome-chania.jpg",
+    "summary": "Ένταση επικράτησε το απόγευμα της Τετάρτης στη δομή μεταναστών στην Αγυιά Χανίων, όταν δεκαέξι αλλοδαποί επιχείρησαν να φύγουν, σπάζοντας το λουκέτο της βορε...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "irakleio-ektakti-podilatovolta-stis-geitonies-toy-kentroy-to-savvato-19-12",
     "title": "Ηράκλειο: Έκτακτη ποδηλατοβόλτα στις γειτονιές του κέντρου, το Σάββατο 19/12",
     "url": "https://www.newshub.gr/el/kriti/irakleio-ektakti-podilatovolta-stis-geitonies-toy-kentroy-to-savvato-19-12",
@@ -129,7 +141,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/16-12/laptop-1-1.jpg",
     "summary": "Τον πολύμηνο αποκλεισμό της από τη διαδικασία εξέτασης του αιτήματός της για συνέχιση της εργασίας της στη ΔΕΠΑΝΑΛ καταγγέλλει εργαζόμενη ΑΜΕΑ, η οποία ζητά ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "aade-enischysi-47-66-ekat-eyro-se-26-382-ktinotrofoys-gia-ton-egkleismo-ton-zoon-logo-eylogias",
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/aerodromio-750x375.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/12-12/aerodromio-750x375.jpg",
     "summary": "Κατά 11,6% υποχώρησε σε ετήσια βάση η επιβατική κίνηση τον Νοέμβριο στα 14 περιφερειακά αεροδρόμια της χώρας που βρίσκονται υπό τη διαχείριση της Fraport Gre...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "rethymno-ekdilosi-me-aformi-tin-pagkosmia-imera-atomon-me-anapiria-sto-14o-dimotiko-scholeio",
-    "title": "Ρέθυμνο: Εκδήλωσή με αφορμή την Παγκόσμια Ημέρα Ατόμων με Αναπηρία στο 14ο Δημοτικό Σχολείο",
-    "url": "https://www.newshub.gr/el/kriti/rethymno-ekdilosi-me-aformi-tin-pagkosmia-imera-atomon-me-anapiria-sto-14o-dimotiko-scholeio",
-    "date": "2026-12-12T05:27:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/ameaaa.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/12-12/ameaaa.jpg",
-    "summary": "Με αφορμή την Παγκόσμια Ημέρα Ατόμων με Αναπηρία (3 Δεκεμβρίου) και στο πλαίσιο της συμπερίληψης που καλλιεργούν καθημερινά με ευαισθησία και ενσυναίσθηση οι...",
     "author": null,
     "featured": false
   },
