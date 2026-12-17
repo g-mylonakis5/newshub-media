@@ -1,37 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261217051118-news-i-google-tha-katavalei-1-dis-dolaria-kai-tha-epitrepsei-sta-scholeia-na-exairethoyn-apo-ti-leitoyrgia-ai",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/tech-hub/i-google-tha-katavalei-1-dis-dolaria-kai-tha-epitrepsei-sta-scholeia-na-exairethoyn-apo-ti-leitoyrgia-ai",
-      "title": "Η Google θα καταβάλει 1 δισ. δολάρια και θα επιτρέψει στα σχολεία να εξαιρεθούν από τη λειτουργία ΑΙ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/nkounkl.jpg",
-      "text": "Η Google θα καταβάλει 1 δισ. δολάρια και θα επιτρέψει στα σχολεία να εξαιρεθούν από τη λειτουργία ΑΙ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-17T05:11:18.408Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/tech-hub/i-google-tha-katavalei-1-dis-dolaria-kai-tha-epitrepsei-sta-scholeia-na-exairethoyn-apo-ti-leitoyrgia-ai"
-    },
-    {
-      "id": "20261217051059-news-emporiki-symfonia-ee-indias-krasi-elaiolado-aytokinita-kai-farmaka-choris-dasmoys",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/emporiki-symfonia-ee-indias-krasi-elaiolado-aytokinita-kai-farmaka-choris-dasmoys",
-      "title": "Εμπορική συμφωνία ΕΕ-Ινδίας: Κρασί, ελαιόλαδο, αυτοκίνητα και φάρμακα χωρίς δασμούς",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/plkxe.jpg",
-      "text": "Εμπορική συμφωνία ΕΕ-Ινδίας: Κρασί, ελαιόλαδο, αυτοκίνητα και φάρμακα χωρίς δασμούς",
-      "targets": [
-        "facebook"
-      ],
-      "status": "pending",
-      "at": "2026-12-17T05:10:59.252Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/emporiki-symfonia-ee-indias-krasi-elaiolado-aytokinita-kai-farmaka-choris-dasmoys"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -46,6 +15,51 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261217051118-news-i-google-tha-katavalei-1-dis-dolaria-kai-tha-epitrepsei-sta-scholeia-na-exairethoyn-apo-ti-leitoyrgia-ai",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/tech-hub/i-google-tha-katavalei-1-dis-dolaria-kai-tha-epitrepsei-sta-scholeia-na-exairethoyn-apo-ti-leitoyrgia-ai",
+      "title": "Η Google θα καταβάλει 1 δισ. δολάρια και θα επιτρέψει στα σχολεία να εξαιρεθούν από τη λειτουργία ΑΙ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/nkounkl.jpg",
+      "text": "Η Google θα καταβάλει 1 δισ. δολάρια και θα επιτρέψει στα σχολεία να εξαιρεθούν από τη λειτουργία ΑΙ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-17T05:11:18.408Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/tech-hub/i-google-tha-katavalei-1-dis-dolaria-kai-tha-epitrepsei-sta-scholeia-na-exairethoyn-apo-ti-leitoyrgia-ai",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293516730156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293516730156174",
+          "at": "2026-12-17T05:11:40.219Z"
+        }
+      }
+    },
+    {
+      "id": "20261217051059-news-emporiki-symfonia-ee-indias-krasi-elaiolado-aytokinita-kai-farmaka-choris-dasmoys",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/emporiki-symfonia-ee-indias-krasi-elaiolado-aytokinita-kai-farmaka-choris-dasmoys",
+      "title": "Εμπορική συμφωνία ΕΕ-Ινδίας: Κρασί, ελαιόλαδο, αυτοκίνητα και φάρμακα χωρίς δασμούς",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/plkxe.jpg",
+      "text": "Εμπορική συμφωνία ΕΕ-Ινδίας: Κρασί, ελαιόλαδο, αυτοκίνητα και φάρμακα χωρίς δασμούς",
+      "targets": [
+        "facebook"
+      ],
+      "status": "done",
+      "at": "2026-12-17T05:10:59.252Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/emporiki-symfonia-ee-indias-krasi-elaiolado-aytokinita-kai-farmaka-choris-dasmoys",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293516778156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293516778156174",
+          "at": "2026-12-17T05:11:43.399Z"
+        }
+      }
     },
     {
       "id": "20261217051024-news-christoforos-papakaliatis-klelia-andriolatoy-to-pathiasmeno-fili-mprosta-stis-kameres",
@@ -4569,52 +4583,6 @@
           "id": "202690759587075_122292679046156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292679046156174",
           "at": "2026-12-10T17:11:14.549Z"
-        }
-      }
-    },
-    {
-      "id": "20261210143148-news-paidia-kai-othones-pos-syndeetai-i-ypervoliki-chrisi-me-tin-prosochi-ti-mathisi-kai-tin-koinonikopoiisi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/paidia-kai-othones-pos-syndeetai-i-ypervoliki-chrisi-me-tin-prosochi-ti-mathisi-kai-tin-koinonikopoiisi",
-      "title": "Παιδιά και οθόνες: Πώς συνδέεται η υπερβολική χρήση με την προσοχή, τη μάθηση και την κοινωνικοποίηση",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/lap-top-epicheirese-pexels.jpg",
-      "text": "Παιδιά και οθόνες: Πώς συνδέεται η υπερβολική χρήση με την προσοχή, τη μάθηση και την κοινωνικοποίηση",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-10T14:31:48.446Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/paidia-kai-othones-pos-syndeetai-i-ypervoliki-chrisi-me-tin-prosochi-ti-mathisi-kai-tin-koinonikopoiisi",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292663752156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292663752156174",
-          "at": "2026-12-10T14:32:12.372Z"
-        }
-      }
-    },
-    {
-      "id": "20261210143125-news-chania-deka-syllipseis-gia-kykloma-paranomis-diakinisis-oplismoy-megali-astynomiki-epicheirisi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/chania-deka-syllipseis-gia-kykloma-paranomis-diakinisis-oplismoy-megali-astynomiki-epicheirisi",
-      "title": "Χανιά: Δέκα συλλήψεις για κύκλωμα παράνομης διακίνησης οπλισμού – Μεγάλη αστυνομική επιχείρηση",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/astynomia-3.jpg",
-      "text": "Χανιά: Δέκα συλλήψεις για κύκλωμα παράνομης διακίνησης οπλισμού – Μεγάλη αστυνομική επιχείρηση",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-10T14:31:25.763Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/chania-deka-syllipseis-gia-kykloma-paranomis-diakinisis-oplismoy-megali-astynomiki-epicheirisi",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292663794156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292663794156174",
-          "at": "2026-12-10T14:32:15.484Z"
         }
       }
     }
