@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261217180756-news-nikolaos-i-saripolos-o-themeliotis-toy-dimosioy-dikaioy-stin-ellada-1",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/prosopografies/nikolaos-i-saripolos-o-themeliotis-toy-dimosioy-dikaioy-stin-ellada-1",
+      "title": "Νικόλαος Ι. Σαρίπολος: O θεμελιώτης του Δημοσίου Δικαίου στην Ελλάδα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/nikolaos_i_saripolos.jpg",
+      "text": "Νικόλαος Ι. Σαρίπολος: O θεμελιώτης του Δημοσίου Δικαίου στην Ελλάδα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-17T18:07:56.727Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/prosopografies/nikolaos-i-saripolos-o-themeliotis-toy-dimosioy-dikaioy-stin-ellada-1"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
