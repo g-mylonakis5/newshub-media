@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261217065748-news-israil-epizon-tis-sfagis-tis-7is-oktovrioy-kerdise-4-5-ekat-eyro-sti-lotaria",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/israil-epizon-tis-sfagis-tis-7is-oktovrioy-kerdise-4-5-ekat-eyro-sti-lotaria",
+      "title": "Ισραήλ: Επιζών της σφαγής της 7ης Οκτωβρίου κέρδισε 4,5 εκατ. ευρώ στη λοταρία",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/74cc246e-ap24281156985252.jpg",
+      "text": "Ισραήλ: Επιζών της σφαγής της 7ης Οκτωβρίου κέρδισε 4,5 εκατ. ευρώ στη λοταρία",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-17T06:57:48.678Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kosmos/israil-epizon-tis-sfagis-tis-7is-oktovrioy-kerdise-4-5-ekat-eyro-sti-lotaria"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
