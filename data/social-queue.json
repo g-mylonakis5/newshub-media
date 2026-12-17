@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261217065457-news-aade-enischysi-47-66-ekat-eyro-se-26-382-ktinotrofoys-gia-ton-egkleismo-ton-zoon-logo-eylogias",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/agronews/aade-enischysi-47-66-ekat-eyro-se-26-382-ktinotrofoys-gia-ton-egkleismo-ton-zoon-logo-eylogias",
+      "title": "ΑΑΔΕ: Ενίσχυση 47,66 εκατ. ευρώ σε 26.382 κτηνοτρόφους για τον εγκλεισμό των ζώων λόγω ευλογιάς",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/probata-kteoto.jpg",
+      "text": "ΑΑΔΕ: Ενίσχυση 47,66 εκατ. ευρώ σε 26.382 κτηνοτρόφους για τον εγκλεισμό των ζώων λόγω ευλογιάς",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-17T06:54:57.713Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/agronews/aade-enischysi-47-66-ekat-eyro-se-26-382-ktinotrofoys-gia-ton-egkleismo-ton-zoon-logo-eylogias"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
