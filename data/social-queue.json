@@ -1,6 +1,38 @@
 {
   "posts": [
     {
+      "id": "20261217050848-news-soyidia-katadikastike-ekpaideytikos-poy-evale-kollitiki-tainia-sto-stoma-paidion-nipiagogeioy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/soyidia-katadikastike-ekpaideytikos-poy-evale-kollitiki-tainia-sto-stoma-paidion-nipiagogeioy",
+      "title": "Σουηδία: Καταδικάστηκε εκπαιδευτικός που έβαλε κολλητική ταινία στο στόμα παιδιών νηπιαγωγείου",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/paidi_zografia_xrm.jpg",
+      "text": "Σουηδία: Καταδικάστηκε εκπαιδευτικός που έβαλε κολλητική ταινία στο στόμα παιδιών νηπιαγωγείου",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-17T05:08:48.136Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/soyidia-katadikastike-ekpaideytikos-poy-evale-kollitiki-tainia-sto-stoma-paidion-nipiagogeioy"
+    },
+    {
+      "id": "20261217050814-news-koyva-apofylakizontai-politikoi-kratoymenoi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/koyva-apofylakizontai-politikoi-kratoymenoi",
+      "title": "Κούβα: Αποφυλακίζονται πολιτικοί κρατούμενοι",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/cuba-fylaki.jpg",
+      "text": "Κούβα: Αποφυλακίζονται πολιτικοί κρατούμενοι",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-17T05:08:14.036Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/koyva-apofylakizontai-politikoi-kratoymenoi"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -15,29 +47,6 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
-    },
-    {
-      "id": "20261217050814-news-koyva-apofylakizontai-politikoi-kratoymenoi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/koyva-apofylakizontai-politikoi-kratoymenoi",
-      "title": "Κούβα: Αποφυλακίζονται πολιτικοί κρατούμενοι",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/cuba-fylaki.jpg",
-      "text": "Κούβα: Αποφυλακίζονται πολιτικοί κρατούμενοι",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-17T05:08:14.036Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/koyva-apofylakizontai-politikoi-kratoymenoi",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293516238156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293516238156174",
-          "at": "2026-12-17T05:08:35.398Z"
-        }
-      }
     },
     {
       "id": "20261217050702-news-eopyy-kykloma-apatis-140-atoma-chrisimopoiithikan-en-agnoia-toys-gia-na-syntagografithoyn-farmaka-apo-giatroys-toy-dimosioy",
@@ -4583,6 +4592,29 @@
           "id": "202690759587075_122292620096156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292620096156174",
           "at": "2026-12-10T08:50:14.218Z"
+        }
+      }
+    },
+    {
+      "id": "20261210084928-news-epithesi-enoplon-se-scholeio-sti-nigiria-enas-ekpaideytikos-skotothike-kai-19-mathites-apichthisan",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/epithesi-enoplon-se-scholeio-sti-nigiria-enas-ekpaideytikos-skotothike-kai-19-mathites-apichthisan",
+      "title": "Επίθεση ενόπλων σε σχολείο στη Νιγηρία: Ένας εκπαιδευτικός σκοτώθηκε και 19 μαθητές απήχθησαν",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/nigeriaarmy-xrm.jpg",
+      "text": "Επίθεση ενόπλων σε σχολείο στη Νιγηρία: Ένας εκπαιδευτικός σκοτώθηκε και 19 μαθητές απήχθησαν",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-10T08:49:28.460Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/epithesi-enoplon-se-scholeio-sti-nigiria-enas-ekpaideytikos-skotothike-kai-19-mathites-apichthisan",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292620108156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292620108156174",
+          "at": "2026-12-10T08:50:17.190Z"
         }
       }
     }
