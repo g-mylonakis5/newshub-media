@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261217050647-news-ispania-ekryvan-100-kila-kokainis-mesa-se-pseytika-kremmydia-anamesa-se-20-tonoys-pragmatika",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/ispania-ekryvan-100-kila-kokainis-mesa-se-pseytika-kremmydia-anamesa-se-20-tonoys-pragmatika",
+      "title": "Ισπανία: Έκρυβαν 100 κιλά κοκαΐνης μέσα σε ψεύτικα κρεμμύδια ανάμεσα σε 20 τόνους πραγματικά",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/europol2-mkt.jpg",
+      "text": "Ισπανία: Έκρυβαν 100 κιλά κοκαΐνης μέσα σε ψεύτικα κρεμμύδια ανάμεσα σε 20 τόνους πραγματικά",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-17T05:06:47.827Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/ispania-ekryvan-100-kila-kokainis-mesa-se-pseytika-kremmydia-anamesa-se-20-tonoys-pragmatika"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
