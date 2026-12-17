@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261217172401-news-vomves-mamoylaki-akoma-kai-to-diasimotero-skandalo-ton-ipa-me-tin-onomasia-watergate-xeperase-to-elliniko-pradatorgate",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/vomves-mamoylaki-akoma-kai-to-diasimotero-skandalo-ton-ipa-me-tin-onomasia-watergate-xeperase-to-elliniko-pradatorgate",
+      "title": "«Βόμβες» Μαμουλάκη:  «Ακόμα και το διασημότερο σκάνδαλο των ΗΠΑ με την ονομασία Watergate ξεπέρασε το Ελληνικό Pradatorgate",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/vouli-olomeleia-proypologismos-15-12-2026.jpg",
+      "text": "«Βόμβες» Μαμουλάκη:  «Ακόμα και το διασημότερο σκάνδαλο των ΗΠΑ με την ονομασία Watergate ξεπέρασε το Ελληνικό Pradatorgate",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-17T17:24:01.395Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ellada/vomves-mamoylaki-akoma-kai-to-diasimotero-skandalo-ton-ipa-me-tin-onomasia-watergate-xeperase-to-elliniko-pradatorgate"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
