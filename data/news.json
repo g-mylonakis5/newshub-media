@@ -1,5 +1,17 @@
 [
   {
+    "id": "orkomosia-neas-monimis-ypalliloy-ston-dimo-platania",
+    "title": "Ορκωμοσία νέας μόνιμης υπαλλήλου στον Δήμο Πλατανιά",
+    "url": "https://www.newshub.gr/el/kriti/orkomosia-neas-monimis-ypalliloy-ston-dimo-platania",
+    "date": "2026-12-17T11:11:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/img_5792.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/17-12/img_5792.jpg",
+    "summary": "Τις προηγούμενες ημέρες πραγματοποιήθηκε, ενώπιον του Δημάρχου Πλατανιά, κ. Ιωάννη Μαλανδράκη, η ορκωμοσία νέας μόνιμης υπαλλήλου του Δήμου, η οποία διορίστη...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "dimos-agioy-nikolaoy-synechizontai-oi-fyteyseis-kai-oi-paremvaseis-gia-tin-anavathmisi-ton-koinochriston-choron",
     "title": "Δήμος Αγίου Νικολάου: Συνεχίζονται οι φυτεύσεις και οι παρεμβάσεις για την αναβάθμιση των κοινόχρηστων χώρων",
     "url": "https://www.newshub.gr/el/kriti/dimos-agioy-nikolaoy-synechizontai-oi-fyteyseis-kai-oi-paremvaseis-gia-tin-anavathmisi-ton-koinochriston-choron",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/17-12/1-4-5.jpg",
     "summary": "Ο Δήμος Αγίου Νικολάου, μέσω της Υπηρεσίας Πρασίνου, συνεχίζει την υλοποίηση παρεμβάσεων για την αναβάθμιση του αστικού περιβάλλοντος και τη βελτίωση των κοι...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "ispania-efodos-tis-eyropaikis-eisaggelias-sta-grafeia-toy-akrodexioy-vox-sti-madriti-gia-ypexairesi",
@@ -7232,18 +7244,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/xeiropedes2.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/12-12/xeiropedes2.jpg",
     "summary": "Στη σύλληψη δύο συνολικά ατόμων ως τους διακινητές δύο καραβανιών&hellip; μεταναστών που εντοπίστηκαν τις προηγούμενες μέρες ανοιχτά της Κρήτης προχώρησαν οι...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "ypothesi-ypoklopon-oi-nees-dikastikes-exelixeis-meta-ti-dilosi-toy-tal-ntilian-i-apantisi-tis-kyvernisis-kai-i-periorismeni-ereyna-tis-ead",
-    "title": "Υπόθεση υποκλοπών: Οι νέες δικαστικές εξελίξεις μετά τη δήλωση του Ταλ Ντίλιαν - Η απάντηση της κυβέρνησης και η περιορισμένη έρευνα της ΕΑΔ",
-    "url": "https://www.newshub.gr/el/ellada/ypothesi-ypoklopon-oi-nees-dikastikes-exelixeis-meta-ti-dilosi-toy-tal-ntilian-i-apantisi-tis-kyvernisis-kai-i-periorismeni-ereyna-tis-ead",
-    "date": "2026-12-12T15:34:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/dilian.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/12-12/dilian.jpg",
-    "summary": "Τα όσα είπε ο Ταλ Ντίλιαν ενώπιον του δικαστηρίου δρομολογούν εξελίξεις, και μάλιστα πριν ακόμη προσκομίσει τα στοιχεία εκείνα που υποστηρίζει ότι διαθέτει κ...",
     "author": null,
     "featured": false
   },
