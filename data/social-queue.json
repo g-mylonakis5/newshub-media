@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261217050858-news-eopyy-kykloma-apatis-na-plirosei-ti-feromeni-zimia-se-varos-toy-organismoy-protithetai-o-nikos-mpoyfidis-tis-bennett",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/eopyy-kykloma-apatis-na-plirosei-ti-feromeni-zimia-se-varos-toy-organismoy-protithetai-o-nikos-mpoyfidis-tis-bennett",
-      "title": "ΕΟΠΥΥ - Κύκλωμα απάτης: Να πληρώσει τη φερόμενη ζημιά σε βάρος του οργανισμού, προτίθεται ο Νίκος Μπουφίδης της Bennett",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/bennett2_mesa-782x440.jpg",
-      "text": "ΕΟΠΥΥ - Κύκλωμα απάτης: Να πληρώσει τη φερόμενη ζημιά σε βάρος του οργανισμού, προτίθεται ο Νίκος Μπουφίδης της Bennett",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-17T05:08:58.169Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/eopyy-kykloma-apatis-na-plirosei-ti-feromeni-zimia-se-varos-toy-organismoy-protithetai-o-nikos-mpoyfidis-tis-bennett"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261217050858-news-eopyy-kykloma-apatis-na-plirosei-ti-feromeni-zimia-se-varos-toy-organismoy-protithetai-o-nikos-mpoyfidis-tis-bennett",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/eopyy-kykloma-apatis-na-plirosei-ti-feromeni-zimia-se-varos-toy-organismoy-protithetai-o-nikos-mpoyfidis-tis-bennett",
+      "title": "ΕΟΠΥΥ - Κύκλωμα απάτης: Να πληρώσει τη φερόμενη ζημιά σε βάρος του οργανισμού, προτίθεται ο Νίκος Μπουφίδης της Bennett",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/bennett2_mesa-782x440.jpg",
+      "text": "ΕΟΠΥΥ - Κύκλωμα απάτης: Να πληρώσει τη φερόμενη ζημιά σε βάρος του οργανισμού, προτίθεται ο Νίκος Μπουφίδης της Bennett",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-17T05:08:58.169Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/eopyy-kykloma-apatis-na-plirosei-ti-feromeni-zimia-se-varos-toy-organismoy-protithetai-o-nikos-mpoyfidis-tis-bennett",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293516394156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293516394156174",
+          "at": "2026-12-17T05:09:28.167Z"
+        }
+      }
     },
     {
       "id": "20261217050814-news-koyva-apofylakizontai-politikoi-kratoymenoi",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122292620282156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292620282156174",
           "at": "2026-12-10T08:50:59.100Z"
-        }
-      }
-    },
-    {
-      "id": "20261210084955-news-aystralia-prostimo-220-000-eyro-sto-tiktok-gia-paraviasi-nomoy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/aystralia-prostimo-220-000-eyro-sto-tiktok-gia-paraviasi-nomoy",
-      "title": "Αυστραλία: Πρόστιμο 220.000 ευρώ στο Tiktok για παραβίαση νόμου",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/tiktok-2-1200x800.jpg",
-      "text": "Αυστραλία: Πρόστιμο 220.000 ευρώ στο Tiktok για παραβίαση νόμου",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-10T08:49:55.327Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/aystralia-prostimo-220-000-eyro-sto-tiktok-gia-paraviasi-nomoy",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292620096156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292620096156174",
-          "at": "2026-12-10T08:50:14.218Z"
         }
       }
     }
