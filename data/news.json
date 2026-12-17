@@ -9,7 +9,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/17-12/kalpe-kale.jpg",
     "summary": "Τον πολιτικό αντίκτυπο από τις υποθέσεις που έχουν δει το τελευταίο διάστημα το φως της δημοσιότητας αποτυπώνει η δημοσκόπηση της Alco η οποία έγινε από τις ...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "dose-toy-mia-deyteri-zoi-i-syllogi-vivlion-synechizetai-kai-ginetai-monimi-synitheia-ston-dimo-chanion",
@@ -117,7 +117,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/aplerotoi.jpg",
     "summary": "«Υπομονή και κατανόηση». Αυτό ζήτησε ο πρόεδρος της ΔΕΠΑΝΑΛ ο κ. Κώστας Βαρβεράκης από τους καλλιτέχνες του Παραρτηματος Κρήτης του Πανελλήνιου Μ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "diadromos-tramp-ti-einai-kai-pos-allazei-toys-geopolitikoys-syschetismoys-stin-eyrasia-1",
