@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261217084639-news-theloyme-na-allaxoyme-to-paragogiko-montelo",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/apopseis/theloyme-na-allaxoyme-to-paragogiko-montelo",
+      "title": "Θέλουμε να αλλάξουμε το παραγωγικό μοντέλο;",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/images-3.jpg",
+      "text": "Θέλουμε να αλλάξουμε το παραγωγικό μοντέλο;",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-17T08:46:39.648Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/apopseis/theloyme-na-allaxoyme-to-paragogiko-montelo"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
