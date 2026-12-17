@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261217050540-news-to-ena-chryso-meta-to-allo-gia-ton-agapito-apostolo-kameki",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/to-ena-chryso-meta-to-allo-gia-ton-agapito-apostolo-kameki",
-      "title": "Το ένα χρυσό μετά το άλλο, για τον αγαπητό Απόστολο Καμέκη!",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/img_0415.jpg",
-      "text": "Το ένα χρυσό μετά το άλλο, για τον αγαπητό Απόστολο Καμέκη!",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-17T05:05:40.071Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/to-ena-chryso-meta-to-allo-gia-ton-agapito-apostolo-kameki"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261217050540-news-to-ena-chryso-meta-to-allo-gia-ton-agapito-apostolo-kameki",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/to-ena-chryso-meta-to-allo-gia-ton-agapito-apostolo-kameki",
+      "title": "Το ένα χρυσό μετά το άλλο, για τον αγαπητό Απόστολο Καμέκη!",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/img_0415.jpg",
+      "text": "Το ένα χρυσό μετά το άλλο, για τον αγαπητό Απόστολο Καμέκη!",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-17T05:05:40.071Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/to-ena-chryso-meta-to-allo-gia-ton-agapito-apostolo-kameki",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293515908156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293515908156174",
+          "at": "2026-12-17T05:05:56.985Z"
+        }
+      }
     },
     {
       "id": "20261216215304-news-toyrkika-f-35-ta-etoimoparadota-to-synoliko-programma-kai-ta-empodia-oles-oi-leptomereies-podcast",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122292604256156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292604256156174",
           "at": "2026-12-10T05:27:25.372Z"
-        }
-      }
-    },
-    {
-      "id": "20261210052630-news-aade-anoixe-i-platforma-ypovolis-enstaseon-gia-agrotikes-pliromes-toy-2025-kai-2026",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/aade-anoixe-i-platforma-ypovolis-enstaseon-gia-agrotikes-pliromes-toy-2025-kai-2026",
-      "title": "ΑΑΔΕ: Άνοιξε η πλατφόρμα υποβολής ενστάσεων για αγροτικές πληρωμές του 2025 και 2026",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/agrotes-reuters-1200x675.jpg",
-      "text": "ΑΑΔΕ: Άνοιξε η πλατφόρμα υποβολής ενστάσεων για αγροτικές πληρωμές του 2025 και 2026",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-10T05:26:30.999Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/aade-anoixe-i-platforma-ypovolis-enstaseon-gia-agrotikes-pliromes-toy-2025-kai-2026",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292604178156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292604178156174",
-          "at": "2026-12-10T05:26:48.565Z"
         }
       }
     }
