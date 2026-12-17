@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261217051024-news-christoforos-papakaliatis-klelia-andriolatoy-to-pathiasmeno-fili-mprosta-stis-kameres",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/sugar/christoforos-papakaliatis-klelia-andriolatoy-to-pathiasmeno-fili-mprosta-stis-kameres",
+      "title": "Χριστόφορος Παπακαλιάτης – Κλέλια Ανδριολάτου: Το παθιασμένο φιλί μπροστά στις κάμερες",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/papakaliates.jpg",
+      "text": "Χριστόφορος Παπακαλιάτης – Κλέλια Ανδριολάτου: Το παθιασμένο φιλί μπροστά στις κάμερες",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-17T05:10:24.785Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/sugar/christoforos-papakaliatis-klelia-andriolatoy-to-pathiasmeno-fili-mprosta-stis-kameres"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
