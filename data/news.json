@@ -1,5 +1,17 @@
 [
   {
+    "id": "o-dimos-agioy-nikolaoy-ependyei-sti-nea-genia-kathieronei-etisio-thesmo-vraveysis-ton-epitychonton-stin-tritovathmia-ekpaideysi-1",
+    "title": "Ο Δήμος Αγίου Νικολάου επενδύει στη νέα γενιά – Καθιερώνει ετήσιο θεσμό βράβευσης των επιτυχόντων στην τριτοβάθμια εκπαίδευση",
+    "url": "https://www.newshub.gr/el/kriti/o-dimos-agioy-nikolaoy-ependyei-sti-nea-genia-kathieronei-etisio-thesmo-vraveysis-ton-epitychonton-stin-tritovathmia-ekpaideysi-1",
+    "date": "2026-12-17T17:31:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/panelladikes-panellenies-kale.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/17-12/panelladikes-panellenies-kale.jpg",
+    "summary": "Έναν νέο, μόνιμο θεσμό με επίκεντρο την Παιδεία, τη νέα γενιά και την έμπρακτη αναγνώριση της εκπαιδευτικής προσπάθειας καθιερώνει ο Δήμος Αγίου Νικολάου, επ...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "eody-anisychitiki-ayxisi-ton-eisagogon-sta-nosokomeia-me-455-logo-gripis-kai-372-logo-covid-19",
     "title": "ΕΟΔΥ: Ανησυχητική αύξηση των εισαγωγών στα νοσοκομεία με 455 λόγω γρίπης και 372 λόγω Covid-19",
     "url": "https://www.newshub.gr/el/ygeia/eody-anisychitiki-ayxisi-ton-eisagogon-sta-nosokomeia-me-455-logo-gripis-kai-372-logo-covid-19",
@@ -21,7 +33,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/lotzia-ds.jpg",
     "summary": "Στην τελική ευθεία μπαίνει ο «Γρύπας», η νέα Αναπτυξιακή Εταιρεία του Δήμου Ηρακλείου. Πρόκειται για μια εξελιξη που ακολουθησε την έγκριση η οπο...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "synechizetai-to-eortastiko-programma-ekdiloseon-ston-dimo-rethymnis",
@@ -81,7 +93,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/17-12/papoura.jpg",
     "summary": "Ομόφωνα εγκρίθηκε από το Περιφερειακό Συμβούλιο Κρήτης το σχέδιο ψηφίσματος της Επιτροπής Πολιτών για τη διάσωση της Παπούρας, με στόχο την προστασία και ανά...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "dimoskopisi-alco-to-endiaferon-me-toys-anapofasistoys-o-antiktypos-apo-tin-ypothesi-ton-ypoklopon",
@@ -7228,18 +7240,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/13-12/go.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/13-12/go.jpg",
     "summary": "Ο 38χρονος «Σεραφείμ», ο Βούλγαρος εκτελεστής συμβολαίων θανάτου, φαίνεται να συνεχίζει την εγκληματική του δραστηριότητα ακόμη και μέσα στις φυλ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "syntaxeis-ianoyarioy-2027-noritera-oi-pliromes-me-ayxisi-2-9",
-    "title": "Συντάξεις Ιανουαρίου 2027: Νωρίτερα οι πληρωμές με αύξηση 2,9%",
-    "url": "https://www.newshub.gr/el/oikonomia/syntaxeis-ianoyarioy-2027-noritera-oi-pliromes-me-ayxisi-2-9",
-    "date": "2026-12-13T06:50:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/13-12/syntaxe.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/13-12/syntaxe.jpg",
-    "summary": "Πριν από τα Χριστούγεννα θα καταβληθούν οι συντάξεις Ιανουαρίου 2027, νωρίτερα από τον καθιερωμένο προγραμματισμό. Οι πληρωμές θα πραγματοποιηθούν την Τρίτη,...",
     "author": null,
     "featured": false
   },
