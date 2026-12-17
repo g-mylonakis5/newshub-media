@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261217180756-news-nikolaos-i-saripolos-o-themeliotis-toy-dimosioy-dikaioy-stin-ellada-1",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/prosopografies/nikolaos-i-saripolos-o-themeliotis-toy-dimosioy-dikaioy-stin-ellada-1",
-      "title": "Νικόλαος Ι. Σαρίπολος: O θεμελιώτης του Δημοσίου Δικαίου στην Ελλάδα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/nikolaos_i_saripolos.jpg",
-      "text": "Νικόλαος Ι. Σαρίπολος: O θεμελιώτης του Δημοσίου Δικαίου στην Ελλάδα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-17T18:07:56.727Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/prosopografies/nikolaos-i-saripolos-o-themeliotis-toy-dimosioy-dikaioy-stin-ellada-1"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261217180756-news-nikolaos-i-saripolos-o-themeliotis-toy-dimosioy-dikaioy-stin-ellada-1",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/prosopografies/nikolaos-i-saripolos-o-themeliotis-toy-dimosioy-dikaioy-stin-ellada-1",
+      "title": "Νικόλαος Ι. Σαρίπολος: O θεμελιώτης του Δημοσίου Δικαίου στην Ελλάδα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/nikolaos_i_saripolos.jpg",
+      "text": "Νικόλαος Ι. Σαρίπολος: O θεμελιώτης του Δημοσίου Δικαίου στην Ελλάδα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-17T18:07:56.727Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/prosopografies/nikolaos-i-saripolos-o-themeliotis-toy-dimosioy-dikaioy-stin-ellada-1",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293589246156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293589246156174",
+          "at": "2026-12-17T18:08:12.815Z"
+        }
+      }
     },
     {
       "id": "20261217180648-video-7-wxhxJoO3w",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122292768350156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292768350156174",
           "at": "2026-12-11T08:24:30.380Z"
-        }
-      }
-    },
-    {
-      "id": "20261211082336-news-stis-vryxelles-o-k-pierrakakis-oi-proteraiotites-toy-2027-sto-trapezi-toy-eurogroup",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/stis-vryxelles-o-k-pierrakakis-oi-proteraiotites-toy-2027-sto-trapezi-toy-eurogroup",
-      "title": "Στις Βρυξέλλες ο Κ. Πιερρακάκης - Οι προτεραιότητες του 2027 στο τραπέζι του Eurogroup",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/pierrakakes.jpg",
-      "text": "Στις Βρυξέλλες ο Κ. Πιερρακάκης - Οι προτεραιότητες του 2027 στο τραπέζι του Eurogroup",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-11T08:23:36.324Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/stis-vryxelles-o-k-pierrakakis-oi-proteraiotites-toy-2027-sto-trapezi-toy-eurogroup",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292768278156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292768278156174",
-          "at": "2026-12-11T08:23:51.793Z"
         }
       }
     }
