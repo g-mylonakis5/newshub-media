@@ -1,5 +1,17 @@
 [
   {
+    "id": "mesa-stoys-epomenoys-mines-i-stadiaki-pliromi-ton-kallitechnon-vazoyme-taxi-para-tis-dyskolies-eipe-o-varverakis-gia-ti-depanal",
+    "title": "Μέσα στους επόμενους μήνες η σταδιακή πληρωμή των καλλιτεχνών - «Βάζουμε τάξη παρά τις δυσκολίες», είπε ο Βαρβεράκης για τη ΔΕΠΑΝΑΛ",
+    "url": "https://www.newshub.gr/el/kriti/mesa-stoys-epomenoys-mines-i-stadiaki-pliromi-ton-kallitechnon-vazoyme-taxi-para-tis-dyskolies-eipe-o-varverakis-gia-ti-depanal",
+    "date": "2026-12-17T14:35:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/aplerotoi.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/aplerotoi.jpg",
+    "summary": "«Υπομονή και κατανόηση». Αυτό ζήτησε ο πρόεδρος της ΔΕΠΑΝΑΛ ο κ. Κώστας Βαρβεράκης από τους καλλιτέχνες του Παραρτηματος Κρήτης του Πανελλήνιου Μ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "diadromos-tramp-ti-einai-kai-pos-allazei-toys-geopolitikoys-syschetismoys-stin-eyrasia-1",
     "title": "«Διάδρομος Τραμπ»: Τι είναι και πώς αλλάζει τους γεωπολιτικούς συσχετισμούς στην Ευρασία!",
     "url": "https://www.newshub.gr/el/geopolitiki/diadromos-tramp-ti-einai-kai-pos-allazei-toys-geopolitikoys-syschetismoys-stin-eyrasia-1",
@@ -61,7 +73,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/17-12/akinita-crete.jpg",
     "summary": "Ανοδική πορεία συνεχίζουν να καταγράφουν οι τιμές πώλησης κατοικιών στην Κρήτη, με την ενίσχυση της ζήτησης και το αυξημένο επενδυτικό ενδιαφέρον να ασκούν π...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "opekepe-apologithikan-papakosta-kai-melas-dialyete-anthropoys-kai-prosopikotites-eipe-i-voyleytis",
@@ -7232,18 +7244,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/063-2253837394-1024x683.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/12-12/063-2253837394-1024x683.jpg",
     "summary": "Ο πρόεδρος των ΗΠΑ Ντόναλντ Τραμπ κατηγόρησε τον Ουκρανό πρόεδρο Βολοντίμιρ Ζελένσκι ότι παρεμποδίζει τις ειρηνευτικές προσπάθειες και αμφισβήτησε εάν το Κίε...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "tzei-nti-vans-an-den-antimetopisoyme-tis-anisotites-tha-echoyme-epanastasi-stis-ipa",
-    "title": "Τζέι Ντι Βανς: «Αν δεν αντιμετωπίσουμε τις ανισότητες, θα έχουμε επανάσταση στις ΗΠΑ»",
-    "url": "https://www.newshub.gr/el/geopolitiki/tzei-nti-vans-an-den-antimetopisoyme-tis-anisotites-tha-echoyme-epanastasi-stis-ipa",
-    "date": "2026-12-12T21:40:00.000Z",
-    "category": "Γεωπολιτική",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/bans.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/12-12/bans.jpg",
-    "summary": "Με μια ηχηρή προειδοποίηση για τον κίνδυνο κοινωνικής έκρηξης στις ΗΠΑ, ο αντιπρόεδρος Τζέι Ντι Βανς επιχειρεί να θέσει τις βάσεις για τη μελλοντική πολιτική...",
     "author": null,
     "featured": false
   },
