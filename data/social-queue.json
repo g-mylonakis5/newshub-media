@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261217180149-news-profil-ygeias-ellinon-psychiki-ygeia-pachysarkia-somatiki-adraneia-kai-anthygieini-diatrofi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ygeia/profil-ygeias-ellinon-psychiki-ygeia-pachysarkia-somatiki-adraneia-kai-anthygieini-diatrofi",
+      "title": "Προφίλ υγείας Ελλήνων: ψυχική υγεία, παχυσαρκία, σωματική αδράνεια και ανθυγιεινή διατροφή",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/polites.jpg",
+      "text": "Προφίλ υγείας Ελλήνων: ψυχική υγεία, παχυσαρκία, σωματική αδράνεια και ανθυγιεινή διατροφή",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-17T18:01:49.972Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ygeia/profil-ygeias-ellinon-psychiki-ygeia-pachysarkia-somatiki-adraneia-kai-anthygieini-diatrofi"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
