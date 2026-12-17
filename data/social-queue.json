@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261217220750-news-ee-india-emporiki-symfonia-orosimo-gia-mia-agora-2-dis-anthropon",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/ee-india-emporiki-symfonia-orosimo-gia-mia-agora-2-dis-anthropon",
-      "title": "ΕΕ – Ινδία: Εμπορική συμφωνία-ορόσημο για μια αγορά 2 δισ. ανθρώπων",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/berbtb.jpg",
-      "text": "ΕΕ – Ινδία: Εμπορική συμφωνία-ορόσημο για μια αγορά 2 δισ. ανθρώπων",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-17T22:07:50.524Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/oikonomia/ee-india-emporiki-symfonia-orosimo-gia-mia-agora-2-dis-anthropon"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261217220750-news-ee-india-emporiki-symfonia-orosimo-gia-mia-agora-2-dis-anthropon",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/ee-india-emporiki-symfonia-orosimo-gia-mia-agora-2-dis-anthropon",
+      "title": "ΕΕ – Ινδία: Εμπορική συμφωνία-ορόσημο για μια αγορά 2 δισ. ανθρώπων",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/berbtb.jpg",
+      "text": "ΕΕ – Ινδία: Εμπορική συμφωνία-ορόσημο για μια αγορά 2 δισ. ανθρώπων",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-17T22:07:50.524Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/oikonomia/ee-india-emporiki-symfonia-orosimo-gia-mia-agora-2-dis-anthropon",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293606838156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293606838156174",
+          "at": "2026-12-17T22:08:11.939Z"
+        }
+      }
     },
     {
       "id": "20261217180756-news-nikolaos-i-saripolos-o-themeliotis-toy-dimosioy-dikaioy-stin-ellada-1",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122292768428156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292768428156174",
           "at": "2026-12-11T08:25:18.843Z"
-        }
-      }
-    },
-    {
-      "id": "20261211082414-news-ite-nea-simantiki-chrimatodotisi-apo-to-eyropaiko-symvoylio-ereynas",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/ite-nea-simantiki-chrimatodotisi-apo-to-eyropaiko-symvoylio-ereynas",
-      "title": "ΙΤΕ: Νέα σημαντική χρηματοδότηση από το Ευρωπαϊκό Συμβούλιο Έρευνας",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/banalopoulou.jpg",
-      "text": "ΙΤΕ: Νέα σημαντική χρηματοδότηση από το Ευρωπαϊκό Συμβούλιο Έρευνας",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-11T08:24:14.340Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/ite-nea-simantiki-chrimatodotisi-apo-to-eyropaiko-symvoylio-ereynas",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292768350156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292768350156174",
-          "at": "2026-12-11T08:24:30.380Z"
         }
       }
     }
