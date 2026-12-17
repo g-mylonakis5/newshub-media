@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261217220906-news-apochorei-o-gkoyteres-apo-ton-oie-choris-na-echei-vrethei-diadochos-pithani-i-epilogi-ypiresiakoy-genikoy-grammatea",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/apochorei-o-gkoyteres-apo-ton-oie-choris-na-echei-vrethei-diadochos-pithani-i-epilogi-ypiresiakoy-genikoy-grammatea",
+      "title": "Αποχωρεί ο Γκουτέρες από τον ΟΗΕ, χωρίς να έχει βρεθεί διάδοχος – Πιθανή η επιλογή υπηρεσιακού γενικού γραμματέα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/oee.jpg",
+      "text": "Αποχωρεί ο Γκουτέρες από τον ΟΗΕ, χωρίς να έχει βρεθεί διάδοχος – Πιθανή η επιλογή υπηρεσιακού γενικού γραμματέα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-17T22:09:06.762Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kosmos/apochorei-o-gkoyteres-apo-ton-oie-choris-na-echei-vrethei-diadochos-pithani-i-epilogi-ypiresiakoy-genikoy-grammatea"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
