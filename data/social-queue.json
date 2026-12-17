@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261217051024-news-christoforos-papakaliatis-klelia-andriolatoy-to-pathiasmeno-fili-mprosta-stis-kameres",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/sugar/christoforos-papakaliatis-klelia-andriolatoy-to-pathiasmeno-fili-mprosta-stis-kameres",
-      "title": "Χριστόφορος Παπακαλιάτης – Κλέλια Ανδριολάτου: Το παθιασμένο φιλί μπροστά στις κάμερες",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/papakaliates.jpg",
-      "text": "Χριστόφορος Παπακαλιάτης – Κλέλια Ανδριολάτου: Το παθιασμένο φιλί μπροστά στις κάμερες",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-17T05:10:24.785Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/sugar/christoforos-papakaliatis-klelia-andriolatoy-to-pathiasmeno-fili-mprosta-stis-kameres"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261217051024-news-christoforos-papakaliatis-klelia-andriolatoy-to-pathiasmeno-fili-mprosta-stis-kameres",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/sugar/christoforos-papakaliatis-klelia-andriolatoy-to-pathiasmeno-fili-mprosta-stis-kameres",
+      "title": "Χριστόφορος Παπακαλιάτης – Κλέλια Ανδριολάτου: Το παθιασμένο φιλί μπροστά στις κάμερες",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/papakaliates.jpg",
+      "text": "Χριστόφορος Παπακαλιάτης – Κλέλια Ανδριολάτου: Το παθιασμένο φιλί μπροστά στις κάμερες",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-17T05:10:24.785Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/sugar/christoforos-papakaliatis-klelia-andriolatoy-to-pathiasmeno-fili-mprosta-stis-kameres",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293516514156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293516514156174",
+          "at": "2026-12-17T05:10:39.341Z"
+        }
+      }
     },
     {
       "id": "20261217050858-news-eopyy-kykloma-apatis-na-plirosei-ti-feromeni-zimia-se-varos-toy-organismoy-protithetai-o-nikos-mpoyfidis-tis-bennett",
@@ -4577,28 +4584,6 @@
           "id": "202690759587075_122292663794156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292663794156174",
           "at": "2026-12-10T14:32:15.484Z"
-        }
-      }
-    },
-    {
-      "id": "20261210085031-news-pote-katavalletai-to-doro-christoygennon-pos-ypologizetai",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/pote-katavalletai-to-doro-christoygennon-pos-ypologizetai",
-      "title": "Πότε καταβάλλεται το Δώρο Χριστουγέννων – Πώς υπολογίζεται",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/dfdfdf.jpg",
-      "text": "Πότε καταβάλλεται το Δώρο Χριστουγέννων – Πώς υπολογίζεται",
-      "targets": [
-        "facebook"
-      ],
-      "status": "done",
-      "at": "2026-12-10T08:50:31.677Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/pote-katavalletai-to-doro-christoygennon-pos-ypologizetai",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292620282156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292620282156174",
-          "at": "2026-12-10T08:50:59.100Z"
         }
       }
     }
