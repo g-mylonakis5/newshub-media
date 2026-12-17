@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261217084639-news-theloyme-na-allaxoyme-to-paragogiko-montelo",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/apopseis/theloyme-na-allaxoyme-to-paragogiko-montelo",
-      "title": "Θέλουμε να αλλάξουμε το παραγωγικό μοντέλο;",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/images-3.jpg",
-      "text": "Θέλουμε να αλλάξουμε το παραγωγικό μοντέλο;",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-17T08:46:39.648Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/apopseis/theloyme-na-allaxoyme-to-paragogiko-montelo"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261217084639-news-theloyme-na-allaxoyme-to-paragogiko-montelo",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/apopseis/theloyme-na-allaxoyme-to-paragogiko-montelo",
+      "title": "Θέλουμε να αλλάξουμε το παραγωγικό μοντέλο;",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/images-3.jpg",
+      "text": "Θέλουμε να αλλάξουμε το παραγωγικό μοντέλο;",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-17T08:46:39.648Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/apopseis/theloyme-na-allaxoyme-to-paragogiko-montelo",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293537928156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293537928156174",
+          "at": "2026-12-17T08:47:06.311Z"
+        }
+      }
     },
     {
       "id": "20261217065748-news-israil-epizon-tis-sfagis-tis-7is-oktovrioy-kerdise-4-5-ekat-eyro-sti-lotaria",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122292765944156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292765944156174",
           "at": "2026-12-11T07:56:58.180Z"
-        }
-      }
-    },
-    {
-      "id": "20261210215635-news-epidoma-mitrotitas-anavathmizetai-i-ilektroniki-ypiresia-pote-tha-einai-xana-diathesimi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/epidoma-mitrotitas-anavathmizetai-i-ilektroniki-ypiresia-pote-tha-einai-xana-diathesimi",
-      "title": "Επίδομα Μητρότητας: Αναβαθμίζεται η ηλεκτρονική υπηρεσία – Πότε θα είναι ξανά διαθέσιμη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/ephka1.jpg",
-      "text": "Επίδομα Μητρότητας: Αναβαθμίζεται η ηλεκτρονική υπηρεσία – Πότε θα είναι ξανά διαθέσιμη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-10T21:56:35.642Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/epidoma-mitrotitas-anavathmizetai-i-ilektroniki-ypiresia-pote-tha-einai-xana-diathesimi",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292714452156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292714452156174",
-          "at": "2026-12-10T21:56:52.946Z"
         }
       }
     }
