@@ -1,5 +1,21 @@
 [
   {
+    "id": "giorgos-athanasakis-meta-tis-giortes-oi-apozimioseis-stoys-agrotes-toy-oropedioy-kai-ektimo-oti-tha-dothoyn-os-ta-teli-ianoyarioy",
+    "title": "Γιώργος Αθανασάκης: «Μετά τις γιορτές οι αποζημιώσεις στους αγρότες του Οροπεδίου και εκτιμώ ότι θα δοθούν ως τα τέλη Ιανουαρίου»",
+    "url": "https://www.newshub.gr/el/kriti/giorgos-athanasakis-meta-tis-giortes-oi-apozimioseis-stoys-agrotes-toy-oropedioy-kai-ektimo-oti-tha-dothoyn-os-ta-teli-ianoyarioy",
+    "date": "2026-12-17T10:00:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/oropedio-lasithiou-nera.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/oropedio-lasithiou-nera.jpg",
+    "summary": "Ως τα τέλη Ιανουαρίου θα έχουν λάβει αποζημιώσεις στο 100% για την πατάτα και στα ποσοστά που έχει εκτιμήσει ο συνεταιρισμός της περιοχής για τα υπόλοιπα κηπ...",
+    "author": {
+      "name": "Χριστόφορος Παπαδάκης",
+      "url": "https://www.newshub.gr/el/christoforos-papadakis",
+      "photo": "https://static.newshub.gr/files/2020/arthrografoi/437541844_1861797820927193_3188064257127102048_n.jpg"
+    },
+    "featured": true
+  },
+  {
     "id": "aystralia-kyvernoepithesi-paralyei-ti-megalyteri-alysida-soyper-market-adeia-rafia-kai-trofima-poy-sapizoyn",
     "title": "Αυστραλία: Κυβερνοεπίθεση παραλύει τη μεγαλύτερη αλυσίδα σούπερ μάρκετ, άδεια ράφια και τρόφιμα που σαπίζουν",
     "url": "https://www.newshub.gr/el/kosmos/aystralia-kyvernoepithesi-paralyei-ti-megalyteri-alysida-soyper-market-adeia-rafia-kai-trofima-poy-sapizoyn",
@@ -20,6 +36,18 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/demos-agiou-nikolaou.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/17-12/demos-agiou-nikolaou.jpg",
     "summary": "Οι συνεχείς και έντονες βροχοπτώσεις των τελευταίων ημερών έχουν προκαλέσει προβλήματα στη λειτουργία του δικτύου δημοτικού φωτισμού σε διάφορες περιοχές του...",
+    "author": null,
+    "featured": false
+  },
+  {
+    "id": "dimotiki-epitropi-irakleioy-synedriazei-tin-paraskeyi-18-dekemvrioy",
+    "title": "Δημοτική Επιτροπή Ηρακλείου: Συνεδριάζει την Παρασκευή 18 Δεκεμβρίου",
+    "url": "https://www.newshub.gr/el/kriti/dimotiki-epitropi-irakleioy-synedriazei-tin-paraskeyi-18-dekemvrioy",
+    "date": "2026-12-17T09:45:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/lotzia.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/17-12/lotzia.jpg",
+    "summary": "Την Παρασκευή 18 Δεκεμβρίου στις 11:30 συνεδριάζει η Δημοτική Επιτροπή Ηρακλείου με θέματα στην ημερήσια διάταξη:\r\n\r\n1.Γνωμοδότηση της Δημοτικής Επιτροπής ...",
     "author": null,
     "featured": false
   },
@@ -81,7 +109,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/17-12/papoura-kala.jpg",
     "summary": "Σχέδιο ψηφίσματος  συντάχθηκε από την \"Επιτροπή Πολιτών για την Διάσωση της Παπούρας\" για την προστασία του μοναδικού μνημείου στην Παπού...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "irakleio-toys-prostates-tis-giortazei-simera-i-pyrosvestiki-doxologia-ston-agio-tito-kai-paroysiasi-meros-toy-exoplismoy-foto",
@@ -7216,30 +7244,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/geroylanos.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/12-12/geroylanos.jpg",
     "summary": "«Το μόνο τηλέφωνο που αναστατώνει μία υπό κατάρρευση ηγεσία στις 3 η ώρα το πρωί δεν αφορά διεθνείς εξελίξεις, ούτε καν κάποιο εκρηκτικό κοινωνικό πρόβ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "vostoni-paramenei-i-thanatiki-poini-gia-ton-vomvisti-toy-marathonioy",
-    "title": "Βοστώνη: Παραμένει η θανατική ποινή για τον βομβιστή του Μαραθωνίου",
-    "url": "https://www.newshub.gr/el/kosmos/vostoni-paramenei-i-thanatiki-poini-gia-ton-vomvisti-toy-marathonioy",
-    "date": "2026-12-12T13:10:00.000Z",
-    "category": "Κόσμος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/bomb.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/12-12/bomb.jpg",
-    "summary": "Νέα δικαστική ήττα για τον Τζοχάρ Τσαρνάεφ, έναν από τους δράστες της πολύνεκρης βομβιστικής επίθεσης στον Μαραθώνιο της Βοστώνης το 2013.\r\n\r\nΑμερικανός δικα...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "kapnika-proionta-antidraseis-gia-tin-politiki-tis-ee-kai-ta-kena-stin-antimetopisi-toy-paranomoy-kapnoy",
-    "title": "Καπνικά προϊόντα: Αντιδράσεις για την πολιτική της ΕΕ και τα κενά στην αντιμετώπιση του παράνομου καπνού",
-    "url": "https://www.newshub.gr/el/oikonomia/kapnika-proionta-antidraseis-gia-tin-politiki-tis-ee-kai-ta-kena-stin-antimetopisi-toy-paranomoy-kapnoy",
-    "date": "2026-12-12T13:00:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/kapn.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/12-12/kapn.jpg",
-    "summary": "Νέα ερωτήματα δημιουργούνται για την ευρωπαϊκή πολιτική στον καπνό, στον απόηχο της αναθεώρησης της φορολογικής Οδηγίας, καθώς σύμφωνα με πηγές της αγοράς δη...",
     "author": null,
     "featured": false
   },
