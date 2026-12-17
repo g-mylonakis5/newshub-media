@@ -1,5 +1,17 @@
 [
   {
+    "id": "kykloma-paranomon-syntagografiseon-ereynes-se-ellada-kai-kriti-gia-tin-emploki-kai-allon-atomon",
+    "title": "Κύκλωμα παράνομων συνταγογραφήσεων: Έρευνες για την εμπλοκή και άλλων ατόμων",
+    "url": "https://www.newshub.gr/el/kriti/kykloma-paranomon-syntagografiseon-ereynes-se-ellada-kai-kriti-gia-tin-emploki-kai-allon-atomon",
+    "date": "2026-12-17T05:06:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/fbdfnfg.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/17-12/fbdfnfg.jpg",
+    "summary": "Έναν δαιδαλώδη, καλοστημένο μηχανισμό διαφθοράς, εικονικών συνταγογραφήσεων και ξεπλύματος μαύρου χρήματος με επίκεντρο τον ΕΟΠΥΥ αποκαλύπτει η πολυσέλιδη υπ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "vomves-mamoylaki-akoma-kai-to-diasimotero-skandalo-ton-ipa-me-tin-onomasia-watergate-xeperase-to-elliniko-pradatorgate",
     "title": "«Βόμβες» Μαμουλάκη:  «Ακόμα και το διασημότερο σκάνδαλο των ΗΠΑ με την ονομασία Watergate ξεπέρασε το Ελληνικό Pradatorgate",
     "url": "https://www.newshub.gr/el/ellada/vomves-mamoylaki-akoma-kai-to-diasimotero-skandalo-ton-ipa-me-tin-onomasia-watergate-xeperase-to-elliniko-pradatorgate",
@@ -145,7 +157,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/16-12/7209527-768x511.jpg",
     "summary": "Με εντολή του επικεφαλής της Ανεξάρτητης Αρχής για το Ξέπλυμα Μαύρου Χρήματος επίτιμου αντεισαγγελέα του Αρείου Πάγου, Χαράλαμπου Βουρλιώτη, δεσμεύονται όλα ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "volei-o-panathinaikos-ekane-to-proto-vima-gia-to-ligk-kap",
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/2026-12-12t071730z_1284408815_rc276pa7yq7m_rtrmadp_3_serbia-blast-scaled-1.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/12-12/2026-12-12t071730z_1284408815_rc276pa7yq7m_rtrmadp_3_serbia-blast-scaled-1.jpg",
     "summary": "Ισχυρές εκρήξεις σημειώθηκαν τα ξημερώματα στην αποθήκη του εργοστασίου αμυντικής βιομηχανίας «Prva iskra Namenska» στον οικισμό Μπάριτς του δήμο...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "thriler-me-toys-treis-thanatoys-sto-elliniko-i-ypopsia-oxeias-dilitiriasis-kai-to-mystirio-tis-perioysias",
-    "title": "Θρίλερ με τους τρεις θανάτους στο Ελληνικό: Η υποψία οξείας δηλητηρίασης και το μυστήριο της περιουσίας",
-    "url": "https://www.newshub.gr/el/ellada/thriler-me-toys-treis-thanatoys-sto-elliniko-i-ypopsia-oxeias-dilitiriasis-kai-to-mystirio-tis-perioysias",
-    "date": "2026-12-12T08:30:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/sidiropoyloi-ef-mak.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/12-12/sidiropoyloi-ef-mak.jpg",
-    "summary": "Νέα διάσταση στο θρίλερ με τους διαδοχικούς θανάτους των τριών μελών της οικογένειας Σιδηρόπουλου στο Ελληνικό δίνουν τα ευρήματα των τοξικολογικών εξετάσεων...",
     "author": null,
     "featured": false
   },
