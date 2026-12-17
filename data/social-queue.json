@@ -1,38 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261217050702-news-eopyy-kykloma-apatis-140-atoma-chrisimopoiithikan-en-agnoia-toys-gia-na-syntagografithoyn-farmaka-apo-giatroys-toy-dimosioy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/eopyy-kykloma-apatis-140-atoma-chrisimopoiithikan-en-agnoia-toys-gia-na-syntagografithoyn-farmaka-apo-giatroys-toy-dimosioy",
-      "title": "ΕΟΠΥΥ- Κύκλωμα απάτης: 140 άτομα χρησιμοποιήθηκαν εν αγνοία τους για να συνταγογραφηθούν φάρμακα από γιατρούς του δημοσίου",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/ergazomenoi-synergasia-cheria.jpg",
-      "text": "ΕΟΠΥΥ- Κύκλωμα απάτης: 140 άτομα χρησιμοποιήθηκαν εν αγνοία τους για να συνταγογραφηθούν φάρμακα από γιατρούς του δημοσίου",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-17T05:07:02.937Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/eopyy-kykloma-apatis-140-atoma-chrisimopoiithikan-en-agnoia-toys-gia-na-syntagografithoyn-farmaka-apo-giatroys-toy-dimosioy"
-    },
-    {
-      "id": "20261217050647-news-ispania-ekryvan-100-kila-kokainis-mesa-se-pseytika-kremmydia-anamesa-se-20-tonoys-pragmatika",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/ispania-ekryvan-100-kila-kokainis-mesa-se-pseytika-kremmydia-anamesa-se-20-tonoys-pragmatika",
-      "title": "Ισπανία: Έκρυβαν 100 κιλά κοκαΐνης μέσα σε ψεύτικα κρεμμύδια ανάμεσα σε 20 τόνους πραγματικά",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/europol2-mkt.jpg",
-      "text": "Ισπανία: Έκρυβαν 100 κιλά κοκαΐνης μέσα σε ψεύτικα κρεμμύδια ανάμεσα σε 20 τόνους πραγματικά",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-17T05:06:47.827Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/ispania-ekryvan-100-kila-kokainis-mesa-se-pseytika-kremmydia-anamesa-se-20-tonoys-pragmatika"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -47,6 +15,52 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261217050702-news-eopyy-kykloma-apatis-140-atoma-chrisimopoiithikan-en-agnoia-toys-gia-na-syntagografithoyn-farmaka-apo-giatroys-toy-dimosioy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/eopyy-kykloma-apatis-140-atoma-chrisimopoiithikan-en-agnoia-toys-gia-na-syntagografithoyn-farmaka-apo-giatroys-toy-dimosioy",
+      "title": "ΕΟΠΥΥ- Κύκλωμα απάτης: 140 άτομα χρησιμοποιήθηκαν εν αγνοία τους για να συνταγογραφηθούν φάρμακα από γιατρούς του δημοσίου",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/ergazomenoi-synergasia-cheria.jpg",
+      "text": "ΕΟΠΥΥ- Κύκλωμα απάτης: 140 άτομα χρησιμοποιήθηκαν εν αγνοία τους για να συνταγογραφηθούν φάρμακα από γιατρούς του δημοσίου",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-17T05:07:02.937Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/eopyy-kykloma-apatis-140-atoma-chrisimopoiithikan-en-agnoia-toys-gia-na-syntagografithoyn-farmaka-apo-giatroys-toy-dimosioy",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293516046156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293516046156174",
+          "at": "2026-12-17T05:07:23.323Z"
+        }
+      }
+    },
+    {
+      "id": "20261217050647-news-ispania-ekryvan-100-kila-kokainis-mesa-se-pseytika-kremmydia-anamesa-se-20-tonoys-pragmatika",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/ispania-ekryvan-100-kila-kokainis-mesa-se-pseytika-kremmydia-anamesa-se-20-tonoys-pragmatika",
+      "title": "Ισπανία: Έκρυβαν 100 κιλά κοκαΐνης μέσα σε ψεύτικα κρεμμύδια ανάμεσα σε 20 τόνους πραγματικά",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/europol2-mkt.jpg",
+      "text": "Ισπανία: Έκρυβαν 100 κιλά κοκαΐνης μέσα σε ψεύτικα κρεμμύδια ανάμεσα σε 20 τόνους πραγματικά",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-17T05:06:47.827Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/ispania-ekryvan-100-kila-kokainis-mesa-se-pseytika-kremmydia-anamesa-se-20-tonoys-pragmatika",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293516064156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293516064156174",
+          "at": "2026-12-17T05:07:26.650Z"
+        }
+      }
     },
     {
       "id": "20261217050540-news-to-ena-chryso-meta-to-allo-gia-ton-agapito-apostolo-kameki",
@@ -4569,52 +4583,6 @@
           "id": "202690759587075_122292620108156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292620108156174",
           "at": "2026-12-10T08:50:17.190Z"
-        }
-      }
-    },
-    {
-      "id": "20261210084638-news-sfodri-epithesi-roympio-se-zelenski-acharistes-oi-diloseis-toy-na-deichnei-eygnomosyni-stis-ipa",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/sfodri-epithesi-roympio-se-zelenski-acharistes-oi-diloseis-toy-na-deichnei-eygnomosyni-stis-ipa",
-      "title": "Σφοδρή επίθεση Ρούμπιο σε Ζελένσκι: «Αχάριστες οι δηλώσεις του - Να δείχνει ευγνωμοσύνη στις ΗΠΑ»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/1ea3dee6-ap26343653324896.jpg",
-      "text": "Σφοδρή επίθεση Ρούμπιο σε Ζελένσκι: «Αχάριστες οι δηλώσεις του - Να δείχνει ευγνωμοσύνη στις ΗΠΑ»",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-10T08:46:38.428Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/sfodri-epithesi-roympio-se-zelenski-acharistes-oi-diloseis-toy-na-deichnei-eygnomosyni-stis-ipa",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292620132156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292620132156174",
-          "at": "2026-12-10T08:50:20.948Z"
-        }
-      }
-    },
-    {
-      "id": "20261210052709-news-kyvernoepithesi-sti-geniki-grammateia-pliroforiakon-systimaton-exetazontai-oi-epiptoseis-den-apokleiontai-nees-epitheseis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/kyvernoepithesi-sti-geniki-grammateia-pliroforiakon-systimaton-exetazontai-oi-epiptoseis-den-apokleiontai-nees-epitheseis",
-      "title": "Κυβερνοεπίθεση στη Γενική Γραμματεία Πληροφοριακών Συστημάτων: Εξετάζονται οι επιπτώσεις, δεν αποκλείονται νέες επιθέσεις",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/9-12/chakerph.jpg",
-      "text": "Κυβερνοεπίθεση στη Γενική Γραμματεία Πληροφοριακών Συστημάτων: Εξετάζονται οι επιπτώσεις, δεν αποκλείονται νέες επιθέσεις",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-10T05:27:09.415Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/kyvernoepithesi-sti-geniki-grammateia-pliroforiakon-systimaton-exetazontai-oi-epiptoseis-den-apokleiontai-nees-epitheseis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292604256156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292604256156174",
-          "at": "2026-12-10T05:27:25.372Z"
         }
       }
     }
