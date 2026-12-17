@@ -1,54 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261217221004-news-eos-tis-31-dekemvrioy-i-pliromi-ton-telon-kykloforias-ta-prostima-kai-i-diadikasia-psifiakis-akinisias",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/eos-tis-31-dekemvrioy-i-pliromi-ton-telon-kykloforias-ta-prostima-kai-i-diadikasia-psifiakis-akinisias",
-      "title": "Έως τις 31 Δεκεμβρίου η πληρωμή των τελών κυκλοφορίας– Τα πρόστιμα και η διαδικασία ψηφιακής ακινησίας",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/autokineta.jpg",
-      "text": "Έως τις 31 Δεκεμβρίου η πληρωμή των τελών κυκλοφορίας– Τα πρόστιμα και η διαδικασία ψηφιακής ακινησίας",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-17T22:10:04.316Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/oikonomia/eos-tis-31-dekemvrioy-i-pliromi-ton-telon-kykloforias-ta-prostima-kai-i-diadikasia-psifiakis-akinisias"
-    },
-    {
-      "id": "20261217220936-news-h-perioysia-ton-ellinon-ayxanetai-alla-ochi-kai-oi-apotamieyseis-toys",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/h-perioysia-ton-ellinon-ayxanetai-alla-ochi-kai-oi-apotamieyseis-toys",
-      "title": "H περιουσία των Ελλήνων αυξάνεται, αλλά όχι και οι αποταμιεύσεις τους",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/euro-50arika.jpg",
-      "text": "H περιουσία των Ελλήνων αυξάνεται, αλλά όχι και οι αποταμιεύσεις τους",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-17T22:09:36.911Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/oikonomia/h-perioysia-ton-ellinon-ayxanetai-alla-ochi-kai-oi-apotamieyseis-toys"
-    },
-    {
-      "id": "20261217220906-news-apochorei-o-gkoyteres-apo-ton-oie-choris-na-echei-vrethei-diadochos-pithani-i-epilogi-ypiresiakoy-genikoy-grammatea",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/apochorei-o-gkoyteres-apo-ton-oie-choris-na-echei-vrethei-diadochos-pithani-i-epilogi-ypiresiakoy-genikoy-grammatea",
-      "title": "Αποχωρεί ο Γκουτέρες από τον ΟΗΕ, χωρίς να έχει βρεθεί διάδοχος – Πιθανή η επιλογή υπηρεσιακού γενικού γραμματέα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/oee.jpg",
-      "text": "Αποχωρεί ο Γκουτέρες από τον ΟΗΕ, χωρίς να έχει βρεθεί διάδοχος – Πιθανή η επιλογή υπηρεσιακού γενικού γραμματέα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-17T22:09:06.762Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kosmos/apochorei-o-gkoyteres-apo-ton-oie-choris-na-echei-vrethei-diadochos-pithani-i-epilogi-ypiresiakoy-genikoy-grammatea"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -63,6 +15,75 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261217221004-news-eos-tis-31-dekemvrioy-i-pliromi-ton-telon-kykloforias-ta-prostima-kai-i-diadikasia-psifiakis-akinisias",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/eos-tis-31-dekemvrioy-i-pliromi-ton-telon-kykloforias-ta-prostima-kai-i-diadikasia-psifiakis-akinisias",
+      "title": "Έως τις 31 Δεκεμβρίου η πληρωμή των τελών κυκλοφορίας– Τα πρόστιμα και η διαδικασία ψηφιακής ακινησίας",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/autokineta.jpg",
+      "text": "Έως τις 31 Δεκεμβρίου η πληρωμή των τελών κυκλοφορίας– Τα πρόστιμα και η διαδικασία ψηφιακής ακινησίας",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-17T22:10:04.316Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/oikonomia/eos-tis-31-dekemvrioy-i-pliromi-ton-telon-kykloforias-ta-prostima-kai-i-diadikasia-psifiakis-akinisias",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293607186156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293607186156174",
+          "at": "2026-12-17T22:10:22.081Z"
+        }
+      }
+    },
+    {
+      "id": "20261217220936-news-h-perioysia-ton-ellinon-ayxanetai-alla-ochi-kai-oi-apotamieyseis-toys",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/h-perioysia-ton-ellinon-ayxanetai-alla-ochi-kai-oi-apotamieyseis-toys",
+      "title": "H περιουσία των Ελλήνων αυξάνεται, αλλά όχι και οι αποταμιεύσεις τους",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/euro-50arika.jpg",
+      "text": "H περιουσία των Ελλήνων αυξάνεται, αλλά όχι και οι αποταμιεύσεις τους",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-17T22:09:36.911Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/oikonomia/h-perioysia-ton-ellinon-ayxanetai-alla-ochi-kai-oi-apotamieyseis-toys",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293607210156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293607210156174",
+          "at": "2026-12-17T22:10:25.366Z"
+        }
+      }
+    },
+    {
+      "id": "20261217220906-news-apochorei-o-gkoyteres-apo-ton-oie-choris-na-echei-vrethei-diadochos-pithani-i-epilogi-ypiresiakoy-genikoy-grammatea",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/apochorei-o-gkoyteres-apo-ton-oie-choris-na-echei-vrethei-diadochos-pithani-i-epilogi-ypiresiakoy-genikoy-grammatea",
+      "title": "Αποχωρεί ο Γκουτέρες από τον ΟΗΕ, χωρίς να έχει βρεθεί διάδοχος – Πιθανή η επιλογή υπηρεσιακού γενικού γραμματέα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/oee.jpg",
+      "text": "Αποχωρεί ο Γκουτέρες από τον ΟΗΕ, χωρίς να έχει βρεθεί διάδοχος – Πιθανή η επιλογή υπηρεσιακού γενικού γραμματέα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-17T22:09:06.762Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kosmos/apochorei-o-gkoyteres-apo-ton-oie-choris-na-echei-vrethei-diadochos-pithani-i-epilogi-ypiresiakoy-genikoy-grammatea",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293607228156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293607228156174",
+          "at": "2026-12-17T22:10:28.991Z"
+        }
+      }
     },
     {
       "id": "20261217220750-news-ee-india-emporiki-symfonia-orosimo-gia-mia-agora-2-dis-anthropon",
@@ -4562,75 +4583,6 @@
           "id": "202690759587075_122292816536156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292816536156174",
           "at": "2026-12-11T17:05:48.134Z"
-        }
-      }
-    },
-    {
-      "id": "20261211170457-news-anoikti-ekdilosi-tis-perifereias-kritis-gia-tin-kainotomo-epicheirimatikotita-sto-elmepa",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/anoikti-ekdilosi-tis-perifereias-kritis-gia-tin-kainotomo-epicheirimatikotita-sto-elmepa",
-      "title": "Ανοικτή εκδήλωση της Περιφέρειας Κρήτης  για την καινοτόμο επιχειρηματικότητα στο ΕΛΜΕΠΑ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/apo-tis-idees-2026-1024x576.jpg",
-      "text": "Ανοικτή εκδήλωση της Περιφέρειας Κρήτης  για την καινοτόμο επιχειρηματικότητα στο ΕΛΜΕΠΑ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-11T17:04:57.605Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/anoikti-ekdilosi-tis-perifereias-kritis-gia-tin-kainotomo-epicheirimatikotita-sto-elmepa",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292816554156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292816554156174",
-          "at": "2026-12-11T17:05:51.185Z"
-        }
-      }
-    },
-    {
-      "id": "20261211170433-news-groilandia-mple-pagos-nea-ekthesi-toy-dr-gianni-tzortzi-ston-agio-nikolao",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/istoria-politismos/groilandia-mple-pagos-nea-ekthesi-toy-dr-gianni-tzortzi-ston-agio-nikolao",
-      "title": "Γροιλανδία «Μπλε Πάγος» Νέα έκθεση του Δρ. Γιάννη Τζώρτζη στον Άγιο Νικόλαο",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/dsc_1791.jpg",
-      "text": "Γροιλανδία «Μπλε Πάγος» Νέα έκθεση του Δρ. Γιάννη Τζώρτζη στον Άγιο Νικόλαο",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-11T17:04:33.919Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/istoria-politismos/groilandia-mple-pagos-nea-ekthesi-toy-dr-gianni-tzortzi-ston-agio-nikolao",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292816578156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292816578156174",
-          "at": "2026-12-11T17:05:54.118Z"
-        }
-      }
-    },
-    {
-      "id": "20261211082501-news-mitsotakis-stoichima-i-sygkratisi-ton-timon-enopsei-christoygennon-oi-paremvaseis-gia-ti-viomichania",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/mitsotakis-stoichima-i-sygkratisi-ton-timon-enopsei-christoygennon-oi-paremvaseis-gia-ti-viomichania",
-      "title": "Μητσοτάκης: Στοίχημα η συγκράτηση των τιμών ενόψει Χριστουγέννων – Οι παρεμβάσεις για τη βιομηχανία",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/metsotakes-ypourgiko2.jpg",
-      "text": "Μητσοτάκης: Στοίχημα η συγκράτηση των τιμών ενόψει Χριστουγέννων – Οι παρεμβάσεις για τη βιομηχανία",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-11T08:25:01.712Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/mitsotakis-stoichima-i-sygkratisi-ton-timon-enopsei-christoygennon-oi-paremvaseis-gia-ti-viomichania",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292768428156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292768428156174",
-          "at": "2026-12-11T08:25:18.843Z"
         }
       }
     }
