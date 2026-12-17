@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261217065457-news-aade-enischysi-47-66-ekat-eyro-se-26-382-ktinotrofoys-gia-ton-egkleismo-ton-zoon-logo-eylogias",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/agronews/aade-enischysi-47-66-ekat-eyro-se-26-382-ktinotrofoys-gia-ton-egkleismo-ton-zoon-logo-eylogias",
-      "title": "ΑΑΔΕ: Ενίσχυση 47,66 εκατ. ευρώ σε 26.382 κτηνοτρόφους για τον εγκλεισμό των ζώων λόγω ευλογιάς",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/probata-kteoto.jpg",
-      "text": "ΑΑΔΕ: Ενίσχυση 47,66 εκατ. ευρώ σε 26.382 κτηνοτρόφους για τον εγκλεισμό των ζώων λόγω ευλογιάς",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-17T06:54:57.713Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/agronews/aade-enischysi-47-66-ekat-eyro-se-26-382-ktinotrofoys-gia-ton-egkleismo-ton-zoon-logo-eylogias"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261217065457-news-aade-enischysi-47-66-ekat-eyro-se-26-382-ktinotrofoys-gia-ton-egkleismo-ton-zoon-logo-eylogias",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/agronews/aade-enischysi-47-66-ekat-eyro-se-26-382-ktinotrofoys-gia-ton-egkleismo-ton-zoon-logo-eylogias",
+      "title": "ΑΑΔΕ: Ενίσχυση 47,66 εκατ. ευρώ σε 26.382 κτηνοτρόφους για τον εγκλεισμό των ζώων λόγω ευλογιάς",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/probata-kteoto.jpg",
+      "text": "ΑΑΔΕ: Ενίσχυση 47,66 εκατ. ευρώ σε 26.382 κτηνοτρόφους για τον εγκλεισμό των ζώων λόγω ευλογιάς",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-17T06:54:57.713Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/agronews/aade-enischysi-47-66-ekat-eyro-se-26-382-ktinotrofoys-gia-ton-egkleismo-ton-zoon-logo-eylogias",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293526756156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293526756156174",
+          "at": "2026-12-17T06:55:15.025Z"
+        }
+      }
     },
     {
       "id": "20261217051118-news-i-google-tha-katavalei-1-dis-dolaria-kai-tha-epitrepsei-sta-scholeia-na-exairethoyn-apo-ti-leitoyrgia-ai",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122292679010156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292679010156174",
           "at": "2026-12-10T17:11:10.946Z"
-        }
-      }
-    },
-    {
-      "id": "20261210143227-news-irakleio-sto-nosokomeio-15chroni-meta-apo-katanalosi-alkool-synelifthi-i-giagia-tis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/irakleio-sto-nosokomeio-15chroni-meta-apo-katanalosi-alkool-synelifthi-i-giagia-tis",
-      "title": "Ηράκλειο: Στο νοσοκομείο 15χρονη μετά από κατανάλωση αλκοόλ – Συνελήφθη η γιαγιά της",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/potoo.jpg",
-      "text": "Ηράκλειο: Στο νοσοκομείο 15χρονη μετά από κατανάλωση αλκοόλ – Συνελήφθη η γιαγιά της",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-10T14:32:27.996Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/irakleio-sto-nosokomeio-15chroni-meta-apo-katanalosi-alkool-synelifthi-i-giagia-tis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292679046156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292679046156174",
-          "at": "2026-12-10T17:11:14.549Z"
         }
       }
     }
