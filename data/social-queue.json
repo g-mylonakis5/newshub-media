@@ -1,38 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261217172454-news-kykloma-paranomon-syntagografiseon-ereynes-se-ellada-kai-kriti-gia-tin-emploki-kai-allon-atomon",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/kykloma-paranomon-syntagografiseon-ereynes-se-ellada-kai-kriti-gia-tin-emploki-kai-allon-atomon",
-      "title": "Κύκλωμα παράνομων συνταγογραφήσεων: Έρευνες για την εμπλοκή και άλλων ατόμων",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/fbdfnfg.jpg",
-      "text": "Κύκλωμα παράνομων συνταγογραφήσεων: Έρευνες για την εμπλοκή και άλλων ατόμων",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-17T17:24:54.770Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kriti/kykloma-paranomon-syntagografiseon-ereynes-se-ellada-kai-kriti-gia-tin-emploki-kai-allon-atomon"
-    },
-    {
-      "id": "20261217172401-news-vomves-mamoylaki-akoma-kai-to-diasimotero-skandalo-ton-ipa-me-tin-onomasia-watergate-xeperase-to-elliniko-pradatorgate",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/vomves-mamoylaki-akoma-kai-to-diasimotero-skandalo-ton-ipa-me-tin-onomasia-watergate-xeperase-to-elliniko-pradatorgate",
-      "title": "«Βόμβες» Μαμουλάκη:  «Ακόμα και το διασημότερο σκάνδαλο των ΗΠΑ με την ονομασία Watergate ξεπέρασε το Ελληνικό Pradatorgate",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/vouli-olomeleia-proypologismos-15-12-2026.jpg",
-      "text": "«Βόμβες» Μαμουλάκη:  «Ακόμα και το διασημότερο σκάνδαλο των ΗΠΑ με την ονομασία Watergate ξεπέρασε το Ελληνικό Pradatorgate",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-17T17:24:01.395Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/ellada/vomves-mamoylaki-akoma-kai-to-diasimotero-skandalo-ton-ipa-me-tin-onomasia-watergate-xeperase-to-elliniko-pradatorgate"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -47,6 +15,52 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261217172454-news-kykloma-paranomon-syntagografiseon-ereynes-se-ellada-kai-kriti-gia-tin-emploki-kai-allon-atomon",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/kykloma-paranomon-syntagografiseon-ereynes-se-ellada-kai-kriti-gia-tin-emploki-kai-allon-atomon",
+      "title": "Κύκλωμα παράνομων συνταγογραφήσεων: Έρευνες για την εμπλοκή και άλλων ατόμων",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/fbdfnfg.jpg",
+      "text": "Κύκλωμα παράνομων συνταγογραφήσεων: Έρευνες για την εμπλοκή και άλλων ατόμων",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-17T17:24:54.770Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kriti/kykloma-paranomon-syntagografiseon-ereynes-se-ellada-kai-kriti-gia-tin-emploki-kai-allon-atomon",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293583948156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293583948156174",
+          "at": "2026-12-17T17:25:13.527Z"
+        }
+      }
+    },
+    {
+      "id": "20261217172401-news-vomves-mamoylaki-akoma-kai-to-diasimotero-skandalo-ton-ipa-me-tin-onomasia-watergate-xeperase-to-elliniko-pradatorgate",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/vomves-mamoylaki-akoma-kai-to-diasimotero-skandalo-ton-ipa-me-tin-onomasia-watergate-xeperase-to-elliniko-pradatorgate",
+      "title": "«Βόμβες» Μαμουλάκη:  «Ακόμα και το διασημότερο σκάνδαλο των ΗΠΑ με την ονομασία Watergate ξεπέρασε το Ελληνικό Pradatorgate",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/vouli-olomeleia-proypologismos-15-12-2026.jpg",
+      "text": "«Βόμβες» Μαμουλάκη:  «Ακόμα και το διασημότερο σκάνδαλο των ΗΠΑ με την ονομασία Watergate ξεπέρασε το Ελληνικό Pradatorgate",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-17T17:24:01.395Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ellada/vomves-mamoylaki-akoma-kai-to-diasimotero-skandalo-ton-ipa-me-tin-onomasia-watergate-xeperase-to-elliniko-pradatorgate",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293583984156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293583984156174",
+          "at": "2026-12-17T17:25:16.490Z"
+        }
+      }
     },
     {
       "id": "20261217084639-news-theloyme-na-allaxoyme-to-paragogiko-montelo",
@@ -4569,52 +4583,6 @@
           "id": "202690759587075_122292766412156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292766412156174",
           "at": "2026-12-11T07:59:50.883Z"
-        }
-      }
-    },
-    {
-      "id": "20261211075636-news-kyvernoepithesi-sto-aerodromio-tis-sigkapoyris-ypeklapisan-prosopika-dedomena-1-7-ekat-epivaton",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/kyvernoepithesi-sto-aerodromio-tis-sigkapoyris-ypeklapisan-prosopika-dedomena-1-7-ekat-epivaton",
-      "title": "Κυβερνοεπίθεση στο αεροδρόμιο της Σιγκαπούρης – Υπεκλάπησαν προσωπικά δεδομένα 1,7 εκατ. επιβατών",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/sinkap.jpg",
-      "text": "Κυβερνοεπίθεση στο αεροδρόμιο της Σιγκαπούρης – Υπεκλάπησαν προσωπικά δεδομένα 1,7 εκατ. επιβατών",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-11T07:56:36.495Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/kyvernoepithesi-sto-aerodromio-tis-sigkapoyris-ypeklapisan-prosopika-dedomena-1-7-ekat-epivaton",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292765932156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292765932156174",
-          "at": "2026-12-11T07:56:54.688Z"
-        }
-      }
-    },
-    {
-      "id": "20261211075621-news-neo-eidiko-ochima-metaforas-amea-paredose-i-perifereia-kritis-sto-nomarchiako-somateio-amea-irakleioy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/neo-eidiko-ochima-metaforas-amea-paredose-i-perifereia-kritis-sto-nomarchiako-somateio-amea-irakleioy",
-      "title": "Νέο ειδικό όχημα μεταφοράς ΑμεΑ παρέδωσε η Περιφέρεια Κρήτης στο Νομαρχιακό Σωματείο ΑμεΑ Ηρακλείου",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/1-1.jpg",
-      "text": "Νέο ειδικό όχημα μεταφοράς ΑμεΑ παρέδωσε η Περιφέρεια Κρήτης στο Νομαρχιακό Σωματείο ΑμεΑ Ηρακλείου",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-11T07:56:21.879Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/neo-eidiko-ochima-metaforas-amea-paredose-i-perifereia-kritis-sto-nomarchiako-somateio-amea-irakleioy",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292765944156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292765944156174",
-          "at": "2026-12-11T07:56:58.180Z"
         }
       }
     }
