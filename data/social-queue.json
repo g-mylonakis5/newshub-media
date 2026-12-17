@@ -1,6 +1,21 @@
 {
   "posts": [
     {
+      "id": "20261217180648-video-7-wxhxJoO3w",
+      "kind": "video",
+      "ref": "7-wxhxJoO3w",
+      "title": "Σοφία Καλαμαντή: Η ήττα Σάντσεθ, ο φόβος της Ακροδεξιάς και η Ευρώπη",
+      "image": "https://i.ytimg.com/vi/7-wxhxJoO3w/maxresdefault.jpg",
+      "text": "Σοφία Καλαμαντή: Η ήττα Σάντσεθ, ο φόβος της Ακροδεξιάς και η Ευρώπη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-17T18:06:48.400Z",
+      "by": ""
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
