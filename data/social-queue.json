@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261217220750-news-ee-india-emporiki-symfonia-orosimo-gia-mia-agora-2-dis-anthropon",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/ee-india-emporiki-symfonia-orosimo-gia-mia-agora-2-dis-anthropon",
+      "title": "ΕΕ – Ινδία: Εμπορική συμφωνία-ορόσημο για μια αγορά 2 δισ. ανθρώπων",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/berbtb.jpg",
+      "text": "ΕΕ – Ινδία: Εμπορική συμφωνία-ορόσημο για μια αγορά 2 δισ. ανθρώπων",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-17T22:07:50.524Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/oikonomia/ee-india-emporiki-symfonia-orosimo-gia-mia-agora-2-dis-anthropon"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
