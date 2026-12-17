@@ -9,7 +9,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/17-12/1-4-5.jpg",
     "summary": "Ο Δήμος Αγίου Νικολάου, μέσω της Υπηρεσίας Πρασίνου, συνεχίζει την υλοποίηση παρεμβάσεων για την αναβάθμιση του αστικού περιβάλλοντος και τη βελτίωση των κοι...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "ispania-efodos-tis-eyropaikis-eisaggelias-sta-grafeia-toy-akrodexioy-vox-sti-madriti-gia-ypexairesi",
@@ -121,7 +121,7 @@
       "url": "https://www.newshub.gr/el/christoforos-papadakis",
       "photo": "https://static.newshub.gr/files/2020/arthrografoi/437541844_1861797820927193_3188064257127102048_n.jpg"
     },
-    "featured": true
+    "featured": false
   },
   {
     "id": "aystralia-kyvernoepithesi-paralyei-ti-megalyteri-alysida-soyper-market-adeia-rafia-kai-trofima-poy-sapizoyn",
