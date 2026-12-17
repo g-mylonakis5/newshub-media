@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261217180648-video-7-wxhxJoO3w",
-      "kind": "video",
-      "ref": "7-wxhxJoO3w",
-      "title": "Σοφία Καλαμαντή: Η ήττα Σάντσεθ, ο φόβος της Ακροδεξιάς και η Ευρώπη",
-      "image": "https://i.ytimg.com/vi/7-wxhxJoO3w/maxresdefault.jpg",
-      "text": "Σοφία Καλαμαντή: Η ήττα Σάντσεθ, ο φόβος της Ακροδεξιάς και η Ευρώπη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-17T18:06:48.400Z",
-      "by": ""
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -30,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261217180648-video-7-wxhxJoO3w",
+      "kind": "video",
+      "ref": "7-wxhxJoO3w",
+      "title": "Σοφία Καλαμαντή: Η ήττα Σάντσεθ, ο φόβος της Ακροδεξιάς και η Ευρώπη",
+      "image": "https://i.ytimg.com/vi/7-wxhxJoO3w/maxresdefault.jpg",
+      "text": "Σοφία Καλαμαντή: Η ήττα Σάντσεθ, ο φόβος της Ακροδεξιάς και η Ευρώπη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-17T18:06:48.400Z",
+      "by": "",
+      "link": "https://newshubmedia.gr/video/7-wxhxJoO3w-sofia-kalamanti-i-itta-santseth-o-fovos-tis-akrodexias",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293589108156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293589108156174",
+          "at": "2026-12-17T18:07:10.824Z"
+        }
+      }
     },
     {
       "id": "20261217180149-news-profil-ygeias-ellinon-psychiki-ygeia-pachysarkia-somatiki-adraneia-kai-anthygieini-diatrofi",
@@ -4575,29 +4583,6 @@
           "id": "202690759587075_122292768278156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292768278156174",
           "at": "2026-12-11T08:23:51.793Z"
-        }
-      }
-    },
-    {
-      "id": "20261211075930-news-poytin-kamia-prosorini-ekecheiria-stin-oykrania-epideixi-stratiotikis-ischyos-kai-minymata-pros-ti-dysi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/poytin-kamia-prosorini-ekecheiria-stin-oykrania-epideixi-stratiotikis-ischyos-kai-minymata-pros-ti-dysi",
-      "title": "Πούτιν: Καμία προσωρινή εκεχειρία στην Ουκρανία – Επίδειξη στρατιωτικής ισχύος και μηνύματα προς τη Δύση",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/ap26344374588207-768x512.jpg",
-      "text": "Πούτιν: Καμία προσωρινή εκεχειρία στην Ουκρανία – Επίδειξη στρατιωτικής ισχύος και μηνύματα προς τη Δύση",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-11T07:59:30.428Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/poytin-kamia-prosorini-ekecheiria-stin-oykrania-epideixi-stratiotikis-ischyos-kai-minymata-pros-ti-dysi",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292766388156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292766388156174",
-          "at": "2026-12-11T07:59:46.383Z"
         }
       }
     }
