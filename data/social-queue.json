@@ -1,6 +1,54 @@
 {
   "posts": [
     {
+      "id": "20261218175835-news-kriti-polites-apo-ellada-kai-exoteriko-sygkentronoyn-ypografes-gia-tis-epicheiriseis-toy-keratokampoy-poy-paramenoyn-kleistes",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/kriti-polites-apo-ellada-kai-exoteriko-sygkentronoyn-ypografes-gia-tis-epicheiriseis-toy-keratokampoy-poy-paramenoyn-kleistes",
+      "title": "Κρήτη: Πολίτες από Ελλάδα και εξωτερικό συγκεντρώνουν υπογραφές για τις επιχειρήσεις του Κερατόκαμπου που παραμένουν κλειστές",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/keratokampos.jpg",
+      "text": "Κρήτη: Πολίτες από Ελλάδα και εξωτερικό συγκεντρώνουν υπογραφές για τις επιχειρήσεις του Κερατόκαμπου που παραμένουν κλειστές",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-18T17:58:35.672Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/kriti-polites-apo-ellada-kai-exoteriko-sygkentronoyn-ypografes-gia-tis-epicheiriseis-toy-keratokampoy-poy-paramenoyn-kleistes"
+    },
+    {
+      "id": "20261218175751-news-ipa-syntriptiki-itta-tramp-i-voyli-psifise-yper-tis-parakampsis-toy-veto-gia-tin-ypothesi-epstain",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/ipa-syntriptiki-itta-tramp-i-voyli-psifise-yper-tis-parakampsis-toy-veto-gia-tin-ypothesi-epstain",
+      "title": "ΗΠΑ: Συντριπτική ήττα Τραμπ – Η Βουλή ψήφισε υπέρ της παράκαμψης του βέτο για την υπόθεση Έπσταϊν",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/trump-tar-2.jpg",
+      "text": "ΗΠΑ: Συντριπτική ήττα Τραμπ – Η Βουλή ψήφισε υπέρ της παράκαμψης του βέτο για την υπόθεση Έπσταϊν",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-18T17:57:51.453Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/ipa-syntriptiki-itta-tramp-i-voyli-psifise-yper-tis-parakampsis-toy-veto-gia-tin-ypothesi-epstain"
+    },
+    {
+      "id": "20261218175736-news-nikos-kokolakis-tha-kanoyme-kai-fetos-o-ti-kalytero-mporoyme-gia-ta-meli-mas-dyo-simantikes-ekdiloseis-allileggyis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/nikos-kokolakis-tha-kanoyme-kai-fetos-o-ti-kalytero-mporoyme-gia-ta-meli-mas-dyo-simantikes-ekdiloseis-allileggyis",
+      "title": "Νίκος Κοκολάκης: «Θα κάνουμε και φέτος ό,τι καλύτερο μπορούμε για τα μέλη μας» - Δύο σημαντικές εκδηλώσεις αλληλεγγύης",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/xenodocheio-ergazomene.jpg",
+      "text": "Νίκος Κοκολάκης: «Θα κάνουμε και φέτος ό,τι καλύτερο μπορούμε για τα μέλη μας» - Δύο σημαντικές εκδηλώσεις αλληλεγγύης",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-18T17:57:36.720Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/nikos-kokolakis-tha-kanoyme-kai-fetos-o-ti-kalytero-mporoyme-gia-ta-meli-mas-dyo-simantikes-ekdiloseis-allileggyis"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -15,52 +63,6 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
-    },
-    {
-      "id": "20261218175751-news-ipa-syntriptiki-itta-tramp-i-voyli-psifise-yper-tis-parakampsis-toy-veto-gia-tin-ypothesi-epstain",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/ipa-syntriptiki-itta-tramp-i-voyli-psifise-yper-tis-parakampsis-toy-veto-gia-tin-ypothesi-epstain",
-      "title": "ΗΠΑ: Συντριπτική ήττα Τραμπ – Η Βουλή ψήφισε υπέρ της παράκαμψης του βέτο για την υπόθεση Έπσταϊν",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/trump-tar-2.jpg",
-      "text": "ΗΠΑ: Συντριπτική ήττα Τραμπ – Η Βουλή ψήφισε υπέρ της παράκαμψης του βέτο για την υπόθεση Έπσταϊν",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-18T17:57:51.453Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/ipa-syntriptiki-itta-tramp-i-voyli-psifise-yper-tis-parakampsis-toy-veto-gia-tin-ypothesi-epstain",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293713356156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293713356156174",
-          "at": "2026-12-18T17:58:33.176Z"
-        }
-      }
-    },
-    {
-      "id": "20261218175736-news-nikos-kokolakis-tha-kanoyme-kai-fetos-o-ti-kalytero-mporoyme-gia-ta-meli-mas-dyo-simantikes-ekdiloseis-allileggyis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/nikos-kokolakis-tha-kanoyme-kai-fetos-o-ti-kalytero-mporoyme-gia-ta-meli-mas-dyo-simantikes-ekdiloseis-allileggyis",
-      "title": "Νίκος Κοκολάκης: «Θα κάνουμε και φέτος ό,τι καλύτερο μπορούμε για τα μέλη μας» - Δύο σημαντικές εκδηλώσεις αλληλεγγύης",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/xenodocheio-ergazomene.jpg",
-      "text": "Νίκος Κοκολάκης: «Θα κάνουμε και φέτος ό,τι καλύτερο μπορούμε για τα μέλη μας» - Δύο σημαντικές εκδηλώσεις αλληλεγγύης",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-18T17:57:36.720Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/nikos-kokolakis-tha-kanoyme-kai-fetos-o-ti-kalytero-mporoyme-gia-ta-meli-mas-dyo-simantikes-ekdiloseis-allileggyis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293713368156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293713368156174",
-          "at": "2026-12-18T17:58:35.667Z"
-        }
-      }
     },
     {
       "id": "20261218175620-news-nea-zilandia-ellinas-archimandritis-paizei-piano-kai-tragoyda-to-let-it-be-ton-beatles",
@@ -4583,6 +4585,52 @@
           "id": "202690759587075_122292765944156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292765944156174",
           "at": "2026-12-11T07:56:58.180Z"
+        }
+      }
+    },
+    {
+      "id": "20261210215635-news-epidoma-mitrotitas-anavathmizetai-i-ilektroniki-ypiresia-pote-tha-einai-xana-diathesimi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/epidoma-mitrotitas-anavathmizetai-i-ilektroniki-ypiresia-pote-tha-einai-xana-diathesimi",
+      "title": "Επίδομα Μητρότητας: Αναβαθμίζεται η ηλεκτρονική υπηρεσία – Πότε θα είναι ξανά διαθέσιμη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/ephka1.jpg",
+      "text": "Επίδομα Μητρότητας: Αναβαθμίζεται η ηλεκτρονική υπηρεσία – Πότε θα είναι ξανά διαθέσιμη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-10T21:56:35.642Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/epidoma-mitrotitas-anavathmizetai-i-ilektroniki-ypiresia-pote-tha-einai-xana-diathesimi",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292714452156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292714452156174",
+          "at": "2026-12-10T21:56:52.946Z"
+        }
+      }
+    },
+    {
+      "id": "20261210215253-news-paroysiazetai-to-vivlio-tis-ntoras-mpakogianni-mia-gynaika-live",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/paroysiazetai-to-vivlio-tis-ntoras-mpakogianni-mia-gynaika-live",
+      "title": "Παρουσιάζεται το βιβλίο της Ντόρας Μπακογιάννη «Μια Γυναίκα» (live)",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/mpakogiannh-biblio-paroysiash.jpg",
+      "text": "Παρουσιάζεται το βιβλίο της Ντόρας Μπακογιάννη «Μια Γυναίκα» (live)",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-10T21:52:53.092Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/paroysiazetai-to-vivlio-tis-ntoras-mpakogianni-mia-gynaika-live",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292714002156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292714002156174",
+          "at": "2026-12-10T21:53:09.629Z"
         }
       }
     }
