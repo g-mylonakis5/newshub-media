@@ -1,5 +1,29 @@
 [
   {
+    "id": "oi-protoi-kalantistes-stin-iera-mitropoli-rethymnis-kai-aylopotamoy",
+    "title": "Οι πρώτοι «καλαντιστές» στην Ιερά Μητρόπολη Ρεθύμνης και Αυλοποτάμου",
+    "url": "https://www.newshub.gr/el/kriti/oi-protoi-kalantistes-stin-iera-mitropoli-rethymnis-kai-aylopotamoy",
+    "date": "2026-12-18T05:27:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/prwtoi.kalantistes.2026-4.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/prwtoi.kalantistes.2026-4.jpg",
+    "summary": "Την Πέμπτη, 17 Δεκεμβρίου 2026, με πολλή χαρά ο Σεβασμιώτατος Μητροπολίτης Ρεθύμνης και Αυλοποτάμου κ. Πρόδρομος υποδέχθηκε στα Γραφεία της Ιεράς Μητροπόλεως...",
+    "author": null,
+    "featured": false
+  },
+  {
+    "id": "ligei-i-prothesmia-gia-ypovoli-aitisis-symmetochis-stis-panelladikes-exetaseis",
+    "title": "Λήγει η προθεσμία για υποβολή αίτησης συμμετοχής στις Πανελλαδικές Εξετάσεις",
+    "url": "https://www.newshub.gr/el/ellada/ligei-i-prothesmia-gia-ypovoli-aitisis-symmetochis-stis-panelladikes-exetaseis",
+    "date": "2026-12-18T05:20:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/panelladikes_intime-768x480.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/panelladikes_intime-768x480.jpg",
+    "summary": "Στις 22 Δεκεμβρίου 2026 επνέει η προθεσμία για υποβολή αίτησης&ndash;δήλωσης για συμμετοχή στις Πανελλαδικές Εξετάσεις των ΓΕΛ ή ΕΠΑΛ έτους 2027.\r\n\r\nΌπως υπε...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "kriti-polites-apo-ellada-kai-exoteriko-sygkentronoyn-ypografes-gia-tis-epicheiriseis-toy-keratokampoy-poy-paramenoyn-kleistes",
     "title": "Κρήτη: Πολίτες από Ελλάδα και εξωτερικό συγκεντρώνουν υπογραφές για τις επιχειρήσεις του Κερατόκαμπου που παραμένουν κλειστές",
     "url": "https://www.newshub.gr/el/kriti/kriti-polites-apo-ellada-kai-exoteriko-sygkentronoyn-ypografes-gia-tis-epicheiriseis-toy-keratokampoy-poy-paramenoyn-kleistes",
@@ -7220,30 +7244,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/13-12/etxklop.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/13-12/etxklop.jpg",
     "summary": "Ο αριθμός των νεκρών από την έκρηξη που σημειώθηκε χθες σε εργοστάσιο πυρομαχικών στο Μπάριτς ανήλθε στους 13, σύμφωνα με τον Ντράγκαν Μίκοβιτς, αξιωματούχο ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "lamia-odigos-porsche-karfothike-se-stathmeymeno-taxi-mesa-stin-piatsa-sto-nosokomeio-o-taxitzis",
-    "title": "Λαμία: Οδηγός Porsche «καρφώθηκε» σε σταθμευμένο ταξί μέσα στην πιάτσα -Στο νοσοκομείο ο ταξιτζής",
-    "url": "https://www.newshub.gr/el/ellada/lamia-odigos-porsche-karfothike-se-stathmeymeno-taxi-mesa-stin-piatsa-sto-nosokomeio-o-taxitzis",
-    "date": "2026-12-13T11:13:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/13-12/point-blur_dec132026_105726.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/13-12/point-blur_dec132026_105726.jpg",
-    "summary": "Τροχαίο ατύχημα με έναν τραυματία σημειώθηκε στη Λαμία, όταν αυτοκίνητο προσέκρουσε σε σταθμευμένο ταξί στην οδό Φλέμινγκ, στο σημείο όπου βρίσκεται η πιάτσα...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "giorgos-vlachos-den-tha-eimai-ypopsifios-stis-epomenes-ekloges-me-ti-nd-dieyrynsi-chasmatos-se-themata-axion-kai-ithoys",
-    "title": "Γιώργος Βλάχος: «Δεν θα είμαι υποψήφιος στις επόμενες εκλογές με τη ΝΔ – Διεύρυνση χάσματος σε θέματα αξιών και ήθους»",
-    "url": "https://www.newshub.gr/el/ellada/giorgos-vlachos-den-tha-eimai-ypopsifios-stis-epomenes-ekloges-me-ti-nd-dieyrynsi-chasmatos-se-themata-axion-kai-ithoys",
-    "date": "2026-12-13T11:04:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/13-12/blachos.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/13-12/blachos.jpg",
-    "summary": "Την απόφασή του να μην είναι υποψήφιος στις ερχόμενες εκλογές ανακοίνωσε από το βήμα της Βουλής ο βουλευτής Ανατολικής Αττικής της ΝΔ, Γιώργος Βλάχος, κατά τ...",
     "author": null,
     "featured": false
   },
