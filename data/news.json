@@ -1,5 +1,17 @@
 [
   {
+    "id": "antistrofi-metrisi-gia-to-christoygenniatiko-pazari-ton-aggelon-sti-lotzia",
+    "title": "Αντίστροφη μέτρηση για το «Χριστουγεννιάτικο Παζάρι των Αγγέλων» στη Λότζια",
+    "url": "https://www.newshub.gr/el/kriti/antistrofi-metrisi-gia-to-christoygenniatiko-pazari-ton-aggelon-sti-lotzia",
+    "date": "2026-12-18T10:10:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/ngbbbbbbbbbbbbbbbbbbbbbb.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/ngbbbbbbbbbbbbbbbbbbbbbb.jpg",
+    "summary": "Το καθιερωμένο χριστουγεννιάτικο ραντεβού του «Συνδέσμου Μελών Γυναικείων Σωματείων Ηρακλείου και Ν. Ηρακλείου» δίνεται και πάλι στο Αί...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "fovoi-gia-kataskopeia-ston-leyko-oiko-israilini-prospathise-na-apoplanisei-voitho-toy-tramp",
     "title": "Φόβοι για κατασκοπεία στον Λευκό Οίκο: Ισραηλινή προσπάθησε να αποπλανήσει βοηθό του Τραμπ",
     "url": "https://www.newshub.gr/el/kosmos/fovoi-gia-kataskopeia-ston-leyko-oiko-israilini-prospathise-na-apoplanisei-voitho-toy-tramp",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/lo.jpg",
     "summary": "Υπόθεση κατασκοπείας με πρωταγωνιστές μία εντυπωσιακή Ισραηλινή και έναν νεαρό βοηθό του Ντόναλντ Τραμπ, εξετάζει CIA και FBI προκαλώντας ανησυχία στον Λευκό...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "toyrkia-gia-made-in-europe-tha-prostateysoyme-ta-symferonta-mas",
@@ -7236,18 +7248,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/13-12/ekab-bradyneg.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/13-12/ekab-bradyneg.jpg",
     "summary": "Προβληματισμό προκαλεί η υπόθεση με μία ανήλικη στη Σύρο που μεταφέρθηκε για νοσηλεία στο Γενικό Νοσοκομείο του νησιού. Το κορίτσι φέρεται να είχε κάνει χρήσ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "sti-livyi-o-aragtsi-i-proti-episimi-episkepsi-iranoy-ypex-edo-kai-15-chronia",
-    "title": "Στη Λιβύη ο Αραγτσί-Η πρώτη επίσημη επίσκεψη Ιρανού ΥΠΕΞ εδώ και 15 χρόνια",
-    "url": "https://www.newshub.gr/el/kosmos/sti-livyi-o-aragtsi-i-proti-episimi-episkepsi-iranoy-ypex-edo-kai-15-chronia",
-    "date": "2026-12-13T16:32:00.000Z",
-    "category": "Κόσμος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/13-12/f2fc198a-ap26347422026725.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/13-12/f2fc198a-ap26347422026725.jpg",
-    "summary": "Διπλωματικό «μαραθώνιο» τρέχει η Τεχεράνη, σε μία προσπάθεια να εμβαθύνει τις σχέσεις της με τις χώρες της Αφρικής, με πρώτο «σταθμό»...",
     "author": null,
     "featured": false
   },
