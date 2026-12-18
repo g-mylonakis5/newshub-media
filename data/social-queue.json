@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261218170836-news-dimoskopisi-marc-gia-ton-ant1-12-2-monades-i-diafora-nd-elas-to-54-6-thelei-politiki-allagi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/dimoskopisi-marc-gia-ton-ant1-12-2-monades-i-diafora-nd-elas-to-54-6-thelei-politiki-allagi",
+      "title": "Δημοσκόπηση Marc για τον ΑΝΤ1: 12,2 μονάδες η διαφορά ΝΔ-ΕΛΑΣ, το 54,6% θέλει πολιτική αλλαγή",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/teaser-4-1200x754.jpg",
+      "text": "Δημοσκόπηση Marc για τον ΑΝΤ1: 12,2 μονάδες η διαφορά ΝΔ-ΕΛΑΣ, το 54,6% θέλει πολιτική αλλαγή",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-18T17:08:36.146Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ellada/dimoskopisi-marc-gia-ton-ant1-12-2-monades-i-diafora-nd-elas-to-54-6-thelei-politiki-allagi"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
