@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261218042300-news-choriatiko-porisma-voyrlioti-pos-droyse-i-egklimatiki-organosi-apokomise-toylachiston-100-ekat-eyro",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/choriatiko-porisma-voyrlioti-pos-droyse-i-egklimatiki-organosi-apokomise-toylachiston-100-ekat-eyro",
-      "title": "«Χωριάτικο»: Πόρισμα Βουρλιώτη - Πώς δρούσε η εγκληματική οργάνωση, αποκόμισε τουλάχιστον 100 εκατ. ευρώ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/choriatiko.jpg",
-      "text": "«Χωριάτικο»: Πόρισμα Βουρλιώτη - Πώς δρούσε η εγκληματική οργάνωση, αποκόμισε τουλάχιστον 100 εκατ. ευρώ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-18T04:23:00.054Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/ellada/choriatiko-porisma-voyrlioti-pos-droyse-i-egklimatiki-organosi-apokomise-toylachiston-100-ekat-eyro"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261218042300-news-choriatiko-porisma-voyrlioti-pos-droyse-i-egklimatiki-organosi-apokomise-toylachiston-100-ekat-eyro",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/choriatiko-porisma-voyrlioti-pos-droyse-i-egklimatiki-organosi-apokomise-toylachiston-100-ekat-eyro",
+      "title": "«Χωριάτικο»: Πόρισμα Βουρλιώτη - Πώς δρούσε η εγκληματική οργάνωση, αποκόμισε τουλάχιστον 100 εκατ. ευρώ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/choriatiko.jpg",
+      "text": "«Χωριάτικο»: Πόρισμα Βουρλιώτη - Πώς δρούσε η εγκληματική οργάνωση, αποκόμισε τουλάχιστον 100 εκατ. ευρώ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-18T04:23:00.054Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ellada/choriatiko-porisma-voyrlioti-pos-droyse-i-egklimatiki-organosi-apokomise-toylachiston-100-ekat-eyro",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293636748156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293636748156174",
+          "at": "2026-12-18T04:23:24.057Z"
+        }
+      }
     },
     {
       "id": "20261218042057-news-symvolaia-thanatoy-se-dytiki-attiki-kai-sterea-ellada-epta-syllipseis-apo-to-elliniko-fbi-kritikos-to-ena-thyma",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122292822932156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292822932156174",
           "at": "2026-12-11T17:58:09.507Z"
-        }
-      }
-    },
-    {
-      "id": "20261211175721-news-ypoyrgoi-toy-netaniachoy-arnoyntai-tin-paradosi-paralavi-den-einai-nomimoi-oi-diadochoi-mas",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/ypoyrgoi-toy-netaniachoy-arnoyntai-tin-paradosi-paralavi-den-einai-nomimoi-oi-diadochoi-mas",
-      "title": "Υπουργοί του Νετανιάχου αρνούνται την παράδοση-παραλαβή: «Δεν είναι νόμιμοι οι διάδοχοί μας»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/gvir_smotrich.jpg",
-      "text": "Υπουργοί του Νετανιάχου αρνούνται την παράδοση-παραλαβή: «Δεν είναι νόμιμοι οι διάδοχοί μας»",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-11T17:57:21.353Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/ypoyrgoi-toy-netaniachoy-arnoyntai-tin-paradosi-paralavi-den-einai-nomimoi-oi-diadochoi-mas",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292822944156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292822944156174",
-          "at": "2026-12-11T17:58:12.895Z"
         }
       }
     }
