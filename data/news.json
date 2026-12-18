@@ -1,5 +1,17 @@
 [
   {
+    "id": "ispania-paraiteitai-apo-to-topiko-koinovoylio-o-katalanos-igetis-poytsntemon",
+    "title": "Ισπανία: Παραιτείται από το τοπικό κοινοβούλιο ο Καταλανός ηγέτης Πουτσντεμόν",
+    "url": "https://www.newshub.gr/el/kosmos/ispania-paraiteitai-apo-to-topiko-koinovoylio-o-katalanos-igetis-poytsntemon",
+    "date": "2026-12-18T15:41:00.000Z",
+    "category": "Κόσμος",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/stigmiotypo-othones-2026-12-18-144244.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/stigmiotypo-othones-2026-12-18-144244.jpg",
+    "summary": "Ο Καταλανός αυτονομιστής ηγέτης Κάρλες Πουτσντεμόν δήλωσε σήμερα ότι θα αφήσει την έδρα του στο τοπικό κοινοβούλιο, λέγοντας ότι αισθάνεται την ανάγκη να επι...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "dytiki-attiki-symmoria-arpaze-alysides-laimoy-sta-mesa-metaforas",
     "title": "Δυτική Αττική: Συμμορία άρπαζε αλυσίδες λαιμού στα μέσα μεταφοράς",
     "url": "https://www.newshub.gr/el/ellada/dytiki-attiki-symmoria-arpaze-alysides-laimoy-sta-mesa-metaforas",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/066d1f48-pexels-entero-16689792.jpg",
     "summary": "Στην εξάρθρωση εγκληματικής ομάδας που φέρεται να διέπραττε ληστείες σε περιοχές της Δυτικής Αττικής προχώρησε η ΕΛ.ΑΣ., έπειτα από έρευνα του Τμήματος Δίωξη...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "chania-ypegrafi-i-symvasi-gia-tin-anakataskeyi-kai-ton-eksygchronismo-tis-eisodoy-toy-polytechneioy-kritis",
@@ -7228,18 +7240,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/kourtaliotiko-pharangi-2.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/14-12/kourtaliotiko-pharangi-2.jpg",
     "summary": "Κι όμως σχεδίαζαν να ρίξουν επεξεργασμένα λύματα των οικισμών Κοξαρέ, Παλέ, Αγίας Πελαγίας, Μιξορρούματος, Άνω Μιξορρούματος και Λαμπινής στον ποταμό Κο...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "epithesi-apo-agnostoy-proeleysis-vlima-se-dexamenoploio-sta-stena-toy-ormoyz",
-    "title": "Επίθεση από αγνώστου προέλευσης βλήμα σε δεξαμενόπλοιο στα Στενά του Ορμούζ",
-    "url": "https://www.newshub.gr/el/geopolitiki/epithesi-apo-agnostoy-proeleysis-vlima-se-dexamenoploio-sta-stena-toy-ormoyz",
-    "date": "2026-12-14T07:00:00.000Z",
-    "category": "Γεωπολιτική",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/tanker_hormuz.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/14-12/tanker_hormuz.jpg",
-    "summary": "Επίθεση από άγνωστο βλήμα δέχθηκε δεξαμενόπλοιο στα Στενά του Ορμούζ, με αποτέλεσμα να εκδηλωθεί πυρκαγιά στο σκάφος, όπως ανακοίνωσε τις πρώτες πρωινές ώρες...",
     "author": null,
     "featured": false
   },
