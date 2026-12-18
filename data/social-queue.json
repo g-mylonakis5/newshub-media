@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261218175244-news-apo-ta-orycheia-tis-norvigias-stin-odo-toy-ilektroy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/apopseis/apo-ta-orycheia-tis-norvigias-stin-odo-toy-ilektroy",
+      "title": "Από τα ορυχεία της Νορβηγίας στην οδό του Ήλεκτρου",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/2.jpg",
+      "text": "Από τα ορυχεία της Νορβηγίας στην οδό του Ήλεκτρου",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-18T17:52:44.942Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/apopseis/apo-ta-orycheia-tis-norvigias-stin-odo-toy-ilektroy"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -15,512 +31,6 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
-    },
-    {
-      "id": "20261218170836-news-dimoskopisi-marc-gia-ton-ant1-12-2-monades-i-diafora-nd-elas-to-54-6-thelei-politiki-allagi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/dimoskopisi-marc-gia-ton-ant1-12-2-monades-i-diafora-nd-elas-to-54-6-thelei-politiki-allagi",
-      "title": "Δημοσκόπηση Marc για τον ΑΝΤ1: 12,2 μονάδες η διαφορά ΝΔ-ΕΛΑΣ, το 54,6% θέλει πολιτική αλλαγή",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/teaser-4-1200x754.jpg",
-      "text": "Δημοσκόπηση Marc για τον ΑΝΤ1: 12,2 μονάδες η διαφορά ΝΔ-ΕΛΑΣ, το 54,6% θέλει πολιτική αλλαγή",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-18T17:08:36.146Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/ellada/dimoskopisi-marc-gia-ton-ant1-12-2-monades-i-diafora-nd-elas-to-54-6-thelei-politiki-allagi",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293708802156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293708802156174",
-          "at": "2026-12-18T17:08:56.453Z"
-        }
-      }
-    },
-    {
-      "id": "20261218071227-news-dimitra-katsafadoy-anelave-tin-exoflisi-ton-prostimon-toy-mikropoliti-poy-poyloyse-patates-choris-adeia-stis-serres",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/dimitra-katsafadoy-anelave-tin-exoflisi-ton-prostimon-toy-mikropoliti-poy-poyloyse-patates-choris-adeia-stis-serres",
-      "title": "Δήμητρα Κατσαφάδου: Ανέλαβε την εξόφληση των προστίμων του μικροπωλητή που πουλούσε πατάτες χωρίς άδεια στις Σέρρες",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/katsafadou-arxiki-1146x645.jpg",
-      "text": "Δήμητρα Κατσαφάδου: Ανέλαβε την εξόφληση των προστίμων του μικροπωλητή που πουλούσε πατάτες χωρίς άδεια στις Σέρρες",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-18T07:12:27.411Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/ellada/dimitra-katsafadoy-anelave-tin-exoflisi-ton-prostimon-toy-mikropoliti-poy-poyloyse-patates-choris-adeia-stis-serres",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293648946156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293648946156174",
-          "at": "2026-12-18T07:12:51.071Z"
-        }
-      }
-    },
-    {
-      "id": "20261218071157-video-PL2ophxDY5g",
-      "kind": "video",
-      "ref": "PL2ophxDY5g",
-      "title": "Κωνσταντίνος Κούσαντας: Γιατί η Τουρκία δεν θα πάρει τα F35! Τουρκικά UAV πρέπει να εξουδετερώνονται",
-      "image": "https://i.ytimg.com/vi/PL2ophxDY5g/maxresdefault.jpg",
-      "text": "Κωνσταντίνος Κούσαντας: Γιατί η Τουρκία δεν θα πάρει τα F35! Τουρκικά UAV πρέπει να εξουδετερώνονται",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-18T07:11:57.229Z",
-      "by": "",
-      "link": "https://newshubmedia.gr/video/PL2ophxDY5g-konstantinos-kousantas-giati-i-tourkia-den-tha-parei",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293648964156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293648964156174",
-          "at": "2026-12-18T07:12:54.243Z"
-        }
-      }
-    },
-    {
-      "id": "20261218042648-news-o-ithikos-aytoyrgos-ta-kinitra-piso-apo-ta-symvolaia-thanatoy-gia-ton-christo-gialia-kai-ton-manoli-vrontaki",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/o-ithikos-aytoyrgos-ta-kinitra-piso-apo-ta-symvolaia-thanatoy-gia-ton-christo-gialia-kai-ton-manoli-vrontaki",
-      "title": "Ο ηθικός αυτουργός και τα κίνητρα πίσω από τα συμβόλαια θανάτου για τον Χρήστο Γιαλιά και τον Μανώλη Βροντάκη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/ekam-mak.jpg",
-      "text": "Ο ηθικός αυτουργός και τα κίνητρα πίσω από τα συμβόλαια θανάτου για τον Χρήστο Γιαλιά και τον Μανώλη Βροντάκη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-18T04:26:48.936Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/ellada/o-ithikos-aytoyrgos-ta-kinitra-piso-apo-ta-symvolaia-thanatoy-gia-ton-christo-gialia-kai-ton-manoli-vrontaki",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293637438156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293637438156174",
-          "at": "2026-12-18T04:27:04.716Z"
-        }
-      }
-    },
-    {
-      "id": "20261218042608-news-o-zelenski-eychetai-eirini-to-2027-katigorise-ton-tramp-oti-pairnei-to-meros-tis-rosias",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/o-zelenski-eychetai-eirini-to-2027-katigorise-ton-tramp-oti-pairnei-to-meros-tis-rosias",
-      "title": "Ο Ζελένσκι εύχεται ειρήνη το 2027-Κατηγόρησε τον Τραμπ ότι παίρνει το μέρος της Ρωσίας",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/zelenski-1200x675.jpg",
-      "text": "Ο Ζελένσκι εύχεται ειρήνη το 2027-Κατηγόρησε τον Τραμπ ότι παίρνει το μέρος της Ρωσίας",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-18T04:26:08.299Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kosmos/o-zelenski-eychetai-eirini-to-2027-katigorise-ton-tramp-oti-pairnei-to-meros-tis-rosias",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293637240156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293637240156174",
-          "at": "2026-12-18T04:26:25.500Z"
-        }
-      }
-    },
-    {
-      "id": "20261218042442-news-efyge-apo-ti-zoi-i-ithopoios-thaleia-skarlatoy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/efyge-apo-ti-zoi-i-ithopoios-thaleia-skarlatoy",
-      "title": "Έφυγε από τη ζωή η ηθοποιός Θάλεια Σκαρλάτου",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/efb9ad20-thaleia-1024x715.jpg",
-      "text": "Έφυγε από τη ζωή η ηθοποιός Θάλεια Σκαρλάτου",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-18T04:24:42.134Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/ellada/efyge-apo-ti-zoi-i-ithopoios-thaleia-skarlatoy",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293637252156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293637252156174",
-          "at": "2026-12-18T04:26:28.691Z"
-        }
-      }
-    },
-    {
-      "id": "20261218042410-news-aizenkot-tha-synantithei-me-ton-ntonalnt-tramp-stis-22-dekemvrioy-stis-ipa",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/aizenkot-tha-synantithei-me-ton-ntonalnt-tramp-stis-22-dekemvrioy-stis-ipa",
-      "title": "Άιζενκοτ: Θα συναντηθεί με τον Ντόναλντ Τραμπ στις 22 Δεκεμβρίου στις ΗΠΑ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/aiz-2.jpg",
-      "text": "Άιζενκοτ: Θα συναντηθεί με τον Ντόναλντ Τραμπ στις 22 Δεκεμβρίου στις ΗΠΑ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-18T04:24:10.263Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kosmos/aizenkot-tha-synantithei-me-ton-ntonalnt-tramp-stis-22-dekemvrioy-stis-ipa",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293637288156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293637288156174",
-          "at": "2026-12-18T04:26:31.532Z"
-        }
-      }
-    },
-    {
-      "id": "20261218042300-news-choriatiko-porisma-voyrlioti-pos-droyse-i-egklimatiki-organosi-apokomise-toylachiston-100-ekat-eyro",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/choriatiko-porisma-voyrlioti-pos-droyse-i-egklimatiki-organosi-apokomise-toylachiston-100-ekat-eyro",
-      "title": "«Χωριάτικο»: Πόρισμα Βουρλιώτη - Πώς δρούσε η εγκληματική οργάνωση, αποκόμισε τουλάχιστον 100 εκατ. ευρώ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/choriatiko.jpg",
-      "text": "«Χωριάτικο»: Πόρισμα Βουρλιώτη - Πώς δρούσε η εγκληματική οργάνωση, αποκόμισε τουλάχιστον 100 εκατ. ευρώ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-18T04:23:00.054Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/ellada/choriatiko-porisma-voyrlioti-pos-droyse-i-egklimatiki-organosi-apokomise-toylachiston-100-ekat-eyro",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293636748156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293636748156174",
-          "at": "2026-12-18T04:23:24.057Z"
-        }
-      }
-    },
-    {
-      "id": "20261218042057-news-symvolaia-thanatoy-se-dytiki-attiki-kai-sterea-ellada-epta-syllipseis-apo-to-elliniko-fbi-kritikos-to-ena-thyma",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/symvolaia-thanatoy-se-dytiki-attiki-kai-sterea-ellada-epta-syllipseis-apo-to-elliniko-fbi-kritikos-to-ena-thyma",
-      "title": "Συμβόλαια θανάτου σε δυτική Αττική και Στερεά Ελλάδα: Επτά συλλήψεις από το ελληνικό Fbi- Κρητικός το ένα θύμα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/astynomia-thymata-mak.jpg",
-      "text": "Συμβόλαια θανάτου σε δυτική Αττική και Στερεά Ελλάδα: Επτά συλλήψεις από το ελληνικό Fbi- Κρητικός το ένα θύμα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-18T04:20:57.725Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kriti/symvolaia-thanatoy-se-dytiki-attiki-kai-sterea-ellada-epta-syllipseis-apo-to-elliniko-fbi-kritikos-to-ena-thyma",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293636496156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293636496156174",
-          "at": "2026-12-18T04:21:14.784Z"
-        }
-      }
-    },
-    {
-      "id": "20261217221004-news-eos-tis-31-dekemvrioy-i-pliromi-ton-telon-kykloforias-ta-prostima-kai-i-diadikasia-psifiakis-akinisias",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/eos-tis-31-dekemvrioy-i-pliromi-ton-telon-kykloforias-ta-prostima-kai-i-diadikasia-psifiakis-akinisias",
-      "title": "Έως τις 31 Δεκεμβρίου η πληρωμή των τελών κυκλοφορίας– Τα πρόστιμα και η διαδικασία ψηφιακής ακινησίας",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/autokineta.jpg",
-      "text": "Έως τις 31 Δεκεμβρίου η πληρωμή των τελών κυκλοφορίας– Τα πρόστιμα και η διαδικασία ψηφιακής ακινησίας",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-17T22:10:04.316Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/oikonomia/eos-tis-31-dekemvrioy-i-pliromi-ton-telon-kykloforias-ta-prostima-kai-i-diadikasia-psifiakis-akinisias",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293607186156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293607186156174",
-          "at": "2026-12-17T22:10:22.081Z"
-        }
-      }
-    },
-    {
-      "id": "20261217220936-news-h-perioysia-ton-ellinon-ayxanetai-alla-ochi-kai-oi-apotamieyseis-toys",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/h-perioysia-ton-ellinon-ayxanetai-alla-ochi-kai-oi-apotamieyseis-toys",
-      "title": "H περιουσία των Ελλήνων αυξάνεται, αλλά όχι και οι αποταμιεύσεις τους",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/euro-50arika.jpg",
-      "text": "H περιουσία των Ελλήνων αυξάνεται, αλλά όχι και οι αποταμιεύσεις τους",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-17T22:09:36.911Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/oikonomia/h-perioysia-ton-ellinon-ayxanetai-alla-ochi-kai-oi-apotamieyseis-toys",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293607210156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293607210156174",
-          "at": "2026-12-17T22:10:25.366Z"
-        }
-      }
-    },
-    {
-      "id": "20261217220906-news-apochorei-o-gkoyteres-apo-ton-oie-choris-na-echei-vrethei-diadochos-pithani-i-epilogi-ypiresiakoy-genikoy-grammatea",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/apochorei-o-gkoyteres-apo-ton-oie-choris-na-echei-vrethei-diadochos-pithani-i-epilogi-ypiresiakoy-genikoy-grammatea",
-      "title": "Αποχωρεί ο Γκουτέρες από τον ΟΗΕ, χωρίς να έχει βρεθεί διάδοχος – Πιθανή η επιλογή υπηρεσιακού γενικού γραμματέα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/oee.jpg",
-      "text": "Αποχωρεί ο Γκουτέρες από τον ΟΗΕ, χωρίς να έχει βρεθεί διάδοχος – Πιθανή η επιλογή υπηρεσιακού γενικού γραμματέα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-17T22:09:06.762Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kosmos/apochorei-o-gkoyteres-apo-ton-oie-choris-na-echei-vrethei-diadochos-pithani-i-epilogi-ypiresiakoy-genikoy-grammatea",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293607228156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293607228156174",
-          "at": "2026-12-17T22:10:28.991Z"
-        }
-      }
-    },
-    {
-      "id": "20261217220750-news-ee-india-emporiki-symfonia-orosimo-gia-mia-agora-2-dis-anthropon",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/ee-india-emporiki-symfonia-orosimo-gia-mia-agora-2-dis-anthropon",
-      "title": "ΕΕ – Ινδία: Εμπορική συμφωνία-ορόσημο για μια αγορά 2 δισ. ανθρώπων",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/berbtb.jpg",
-      "text": "ΕΕ – Ινδία: Εμπορική συμφωνία-ορόσημο για μια αγορά 2 δισ. ανθρώπων",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-17T22:07:50.524Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/oikonomia/ee-india-emporiki-symfonia-orosimo-gia-mia-agora-2-dis-anthropon",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293606838156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293606838156174",
-          "at": "2026-12-17T22:08:11.939Z"
-        }
-      }
-    },
-    {
-      "id": "20261217180756-news-nikolaos-i-saripolos-o-themeliotis-toy-dimosioy-dikaioy-stin-ellada-1",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/prosopografies/nikolaos-i-saripolos-o-themeliotis-toy-dimosioy-dikaioy-stin-ellada-1",
-      "title": "Νικόλαος Ι. Σαρίπολος: O θεμελιώτης του Δημοσίου Δικαίου στην Ελλάδα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/nikolaos_i_saripolos.jpg",
-      "text": "Νικόλαος Ι. Σαρίπολος: O θεμελιώτης του Δημοσίου Δικαίου στην Ελλάδα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-17T18:07:56.727Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/prosopografies/nikolaos-i-saripolos-o-themeliotis-toy-dimosioy-dikaioy-stin-ellada-1",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293589246156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293589246156174",
-          "at": "2026-12-17T18:08:12.815Z"
-        }
-      }
-    },
-    {
-      "id": "20261217180648-video-7-wxhxJoO3w",
-      "kind": "video",
-      "ref": "7-wxhxJoO3w",
-      "title": "Σοφία Καλαμαντή: Η ήττα Σάντσεθ, ο φόβος της Ακροδεξιάς και η Ευρώπη",
-      "image": "https://i.ytimg.com/vi/7-wxhxJoO3w/maxresdefault.jpg",
-      "text": "Σοφία Καλαμαντή: Η ήττα Σάντσεθ, ο φόβος της Ακροδεξιάς και η Ευρώπη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-17T18:06:48.400Z",
-      "by": "",
-      "link": "https://newshubmedia.gr/video/7-wxhxJoO3w-sofia-kalamanti-i-itta-santseth-o-fovos-tis-akrodexias",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293589108156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293589108156174",
-          "at": "2026-12-17T18:07:10.824Z"
-        }
-      }
-    },
-    {
-      "id": "20261217180149-news-profil-ygeias-ellinon-psychiki-ygeia-pachysarkia-somatiki-adraneia-kai-anthygieini-diatrofi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ygeia/profil-ygeias-ellinon-psychiki-ygeia-pachysarkia-somatiki-adraneia-kai-anthygieini-diatrofi",
-      "title": "Προφίλ υγείας Ελλήνων: ψυχική υγεία, παχυσαρκία, σωματική αδράνεια και ανθυγιεινή διατροφή",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/polites.jpg",
-      "text": "Προφίλ υγείας Ελλήνων: ψυχική υγεία, παχυσαρκία, σωματική αδράνεια και ανθυγιεινή διατροφή",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-17T18:01:49.972Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/ygeia/profil-ygeias-ellinon-psychiki-ygeia-pachysarkia-somatiki-adraneia-kai-anthygieini-diatrofi",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293588124156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293588124156174",
-          "at": "2026-12-17T18:02:17.946Z"
-        }
-      }
-    },
-    {
-      "id": "20261217172454-news-kykloma-paranomon-syntagografiseon-ereynes-se-ellada-kai-kriti-gia-tin-emploki-kai-allon-atomon",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/kykloma-paranomon-syntagografiseon-ereynes-se-ellada-kai-kriti-gia-tin-emploki-kai-allon-atomon",
-      "title": "Κύκλωμα παράνομων συνταγογραφήσεων: Έρευνες για την εμπλοκή και άλλων ατόμων",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/fbdfnfg.jpg",
-      "text": "Κύκλωμα παράνομων συνταγογραφήσεων: Έρευνες για την εμπλοκή και άλλων ατόμων",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-17T17:24:54.770Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kriti/kykloma-paranomon-syntagografiseon-ereynes-se-ellada-kai-kriti-gia-tin-emploki-kai-allon-atomon",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293583948156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293583948156174",
-          "at": "2026-12-17T17:25:13.527Z"
-        }
-      }
-    },
-    {
-      "id": "20261217172401-news-vomves-mamoylaki-akoma-kai-to-diasimotero-skandalo-ton-ipa-me-tin-onomasia-watergate-xeperase-to-elliniko-pradatorgate",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/vomves-mamoylaki-akoma-kai-to-diasimotero-skandalo-ton-ipa-me-tin-onomasia-watergate-xeperase-to-elliniko-pradatorgate",
-      "title": "«Βόμβες» Μαμουλάκη:  «Ακόμα και το διασημότερο σκάνδαλο των ΗΠΑ με την ονομασία Watergate ξεπέρασε το Ελληνικό Pradatorgate",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/vouli-olomeleia-proypologismos-15-12-2026.jpg",
-      "text": "«Βόμβες» Μαμουλάκη:  «Ακόμα και το διασημότερο σκάνδαλο των ΗΠΑ με την ονομασία Watergate ξεπέρασε το Ελληνικό Pradatorgate",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-17T17:24:01.395Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/ellada/vomves-mamoylaki-akoma-kai-to-diasimotero-skandalo-ton-ipa-me-tin-onomasia-watergate-xeperase-to-elliniko-pradatorgate",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293583984156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293583984156174",
-          "at": "2026-12-17T17:25:16.490Z"
-        }
-      }
-    },
-    {
-      "id": "20261217084639-news-theloyme-na-allaxoyme-to-paragogiko-montelo",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/apopseis/theloyme-na-allaxoyme-to-paragogiko-montelo",
-      "title": "Θέλουμε να αλλάξουμε το παραγωγικό μοντέλο;",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/images-3.jpg",
-      "text": "Θέλουμε να αλλάξουμε το παραγωγικό μοντέλο;",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-17T08:46:39.648Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/apopseis/theloyme-na-allaxoyme-to-paragogiko-montelo",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293537928156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293537928156174",
-          "at": "2026-12-17T08:47:06.311Z"
-        }
-      }
-    },
-    {
-      "id": "20261217065748-news-israil-epizon-tis-sfagis-tis-7is-oktovrioy-kerdise-4-5-ekat-eyro-sti-lotaria",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/israil-epizon-tis-sfagis-tis-7is-oktovrioy-kerdise-4-5-ekat-eyro-sti-lotaria",
-      "title": "Ισραήλ: Επιζών της σφαγής της 7ης Οκτωβρίου κέρδισε 4,5 εκατ. ευρώ στη λοταρία",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/74cc246e-ap24281156985252.jpg",
-      "text": "Ισραήλ: Επιζών της σφαγής της 7ης Οκτωβρίου κέρδισε 4,5 εκατ. ευρώ στη λοταρία",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-17T06:57:48.678Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kosmos/israil-epizon-tis-sfagis-tis-7is-oktovrioy-kerdise-4-5-ekat-eyro-sti-lotaria",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293526924156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293526924156174",
-          "at": "2026-12-17T06:58:09.353Z"
-        }
-      }
-    },
-    {
-      "id": "20261217065606-news-irakleio-apokleismeni-epi-20-mines-apo-to-d-s-tis-depanal-ti-kataggellei-ergazomeni-amea",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/irakleio-apokleismeni-epi-20-mines-apo-to-d-s-tis-depanal-ti-kataggellei-ergazomeni-amea",
-      "title": "Ηράκλειο: «Αποκλεισμένη» επί 20 μήνες από το Δ.Σ. της ΔΕΠΑΝΑΛ-Τι καταγγέλλει εργαζόμενη ΑμεΑ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/laptop-1-1.jpg",
-      "text": "Ηράκλειο: «Αποκλεισμένη» επί 20 μήνες από το Δ.Σ. της ΔΕΠΑΝΑΛ-Τι καταγγέλλει εργαζόμενη ΑμεΑ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-17T06:56:06.111Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kriti/irakleio-apokleismeni-epi-20-mines-apo-to-d-s-tis-depanal-ti-kataggellei-ergazomeni-amea",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293526804156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293526804156174",
-          "at": "2026-12-17T06:56:25.992Z"
-        }
-      }
-    },
-    {
-      "id": "20261217065457-news-aade-enischysi-47-66-ekat-eyro-se-26-382-ktinotrofoys-gia-ton-egkleismo-ton-zoon-logo-eylogias",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/agronews/aade-enischysi-47-66-ekat-eyro-se-26-382-ktinotrofoys-gia-ton-egkleismo-ton-zoon-logo-eylogias",
-      "title": "ΑΑΔΕ: Ενίσχυση 47,66 εκατ. ευρώ σε 26.382 κτηνοτρόφους για τον εγκλεισμό των ζώων λόγω ευλογιάς",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/probata-kteoto.jpg",
-      "text": "ΑΑΔΕ: Ενίσχυση 47,66 εκατ. ευρώ σε 26.382 κτηνοτρόφους για τον εγκλεισμό των ζώων λόγω ευλογιάς",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-17T06:54:57.713Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/agronews/aade-enischysi-47-66-ekat-eyro-se-26-382-ktinotrofoys-gia-ton-egkleismo-ton-zoon-logo-eylogias",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293526756156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293526756156174",
-          "at": "2026-12-17T06:55:15.025Z"
-        }
-      }
     },
     {
       "id": "20261217051118-news-i-google-tha-katavalei-1-dis-dolaria-kai-tha-epitrepsei-sta-scholeia-na-exairethoyn-apo-ti-leitoyrgia-ai",
@@ -4583,6 +4093,512 @@
           "id": "202690759587075_122292825980156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292825980156174",
           "at": "2026-12-11T18:23:25.956Z"
+        }
+      }
+    },
+    {
+      "id": "20261211181724-news-emanoyel-makron-eythyni-mas-na-prostateysoyme-tin-oykrania-stochos-toy-poytin-i-klimakosi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/emanoyel-makron-eythyni-mas-na-prostateysoyme-tin-oykrania-stochos-toy-poytin-i-klimakosi",
+      "title": "Εμανουέλ Μακρόν: Ευθύνη μας να προστατεύσουμε την Ουκρανία, στόχος του Πούτιν η κλιμάκωση",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/zlensky-macron-xrm.jpg",
+      "text": "Εμανουέλ Μακρόν: Ευθύνη μας να προστατεύσουμε την Ουκρανία, στόχος του Πούτιν η κλιμάκωση",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-11T18:17:24.801Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/emanoyel-makron-eythyni-mas-na-prostateysoyme-tin-oykrania-stochos-toy-poytin-i-klimakosi",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292824912156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292824912156174",
+          "at": "2026-12-11T18:17:46.605Z"
+        }
+      }
+    },
+    {
+      "id": "20261211180959-news-ektos-leitoyrgias-taxis-kai-gov-gr-to-savvato-logo-neas-anavathmisis-oi-ores-tis-diakopis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/ektos-leitoyrgias-taxis-kai-gov-gr-to-savvato-logo-neas-anavathmisis-oi-ores-tis-diakopis",
+      "title": "Εκτός λειτουργίας Taxis και Gov.gr το Σάββατο λόγω νέας αναβάθμισης-Οι ώρες της διακοπής",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/jythg.jpg",
+      "text": "Εκτός λειτουργίας Taxis και Gov.gr το Σάββατο λόγω νέας αναβάθμισης-Οι ώρες της διακοπής",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-11T18:09:59.885Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/ektos-leitoyrgias-taxis-kai-gov-gr-to-savvato-logo-neas-anavathmisis-oi-ores-tis-diakopis",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292824204156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292824204156174",
+          "at": "2026-12-11T18:10:19.625Z"
+        }
+      }
+    },
+    {
+      "id": "20261211180938-news-se-sovari-katastasi-nosileyetai-o-dimarchos-agias-paraskeyis-giannis-mylonakis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/se-sovari-katastasi-nosileyetai-o-dimarchos-agias-paraskeyis-giannis-mylonakis",
+      "title": "Σε σοβαρή κατάσταση νοσηλεύεται ο δήμαρχος Αγίας Παρασκευής Γιάννης Μυλωνάκης",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/maketa-mylwnakis.jpg",
+      "text": "Σε σοβαρή κατάσταση νοσηλεύεται ο δήμαρχος Αγίας Παρασκευής Γιάννης Μυλωνάκης",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-11T18:09:38.418Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/se-sovari-katastasi-nosileyetai-o-dimarchos-agias-paraskeyis-giannis-mylonakis",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292824246156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292824246156174",
+          "at": "2026-12-11T18:10:23.077Z"
+        }
+      }
+    },
+    {
+      "id": "20261211180919-news-anavalletai-gia-ton-ianoyario-i-synodos-koryfis-toy-dekemvrioy-gia-ton-neo-eyropaiko-proypologismo",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/anavalletai-gia-ton-ianoyario-i-synodos-koryfis-toy-dekemvrioy-gia-ton-neo-eyropaiko-proypologismo",
+      "title": "Αναβάλλεται για τον Ιανουάριο η Σύνοδος Κορυφής του Δεκεμβρίου για τον νέο ευρωπαϊκό προϋπολογισμό",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/antonio-costa-1200x794.jpg",
+      "text": "Αναβάλλεται για τον Ιανουάριο η Σύνοδος Κορυφής του Δεκεμβρίου για τον νέο ευρωπαϊκό προϋπολογισμό",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-11T18:09:19.301Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/anavalletai-gia-ton-ianoyario-i-synodos-koryfis-toy-dekemvrioy-gia-ton-neo-eyropaiko-proypologismo",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292824270156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292824270156174",
+          "at": "2026-12-11T18:10:25.995Z"
+        }
+      }
+    },
+    {
+      "id": "20261211180825-news-eody-entopistikan-stin-ellada-tria-kroysmata-tis-neas-ypoparallagis-toy-koronoioy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ygeia/eody-entopistikan-stin-ellada-tria-kroysmata-tis-neas-ypoparallagis-toy-koronoioy",
+      "title": "ΕΟΔΥ: Εντοπίστηκαν στην Ελλάδα τρία κρούσματα της νέας υποπαραλλαγής του κορονοϊού",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/ios-tehniti-noimosini.jpg",
+      "text": "ΕΟΔΥ: Εντοπίστηκαν στην Ελλάδα τρία κρούσματα της νέας υποπαραλλαγής του κορονοϊού",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-11T18:08:25.001Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ygeia/eody-entopistikan-stin-ellada-tria-kroysmata-tis-neas-ypoparallagis-toy-koronoioy",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292823886156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292823886156174",
+          "at": "2026-12-11T18:08:45.027Z"
+        }
+      }
+    },
+    {
+      "id": "20261211180540-news-synantisi-tramp-me-erntogan-ti-deytera-sto-maiami-anoikto-to-endechomeno-na-metaferthoyn-sto-irak-oi-s-400",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/synantisi-tramp-me-erntogan-ti-deytera-sto-maiami-anoikto-to-endechomeno-na-metaferthoyn-sto-irak-oi-s-400",
+      "title": "Συνάντηση Τραμπ με Ερντογάν τη Δευτέρα στο Μαϊάμι-Ανοικτό το ενδεχόμενο να μεταφερθούν στο Ιράκ οι S-400",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/maketa-trump-erdogan.jpg",
+      "text": "Συνάντηση Τραμπ με Ερντογάν τη Δευτέρα στο Μαϊάμι-Ανοικτό το ενδεχόμενο να μεταφερθούν στο Ιράκ οι S-400",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-11T18:05:40.602Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/synantisi-tramp-me-erntogan-ti-deytera-sto-maiami-anoikto-to-endechomeno-na-metaferthoyn-sto-irak-oi-s-400",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292823676156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292823676156174",
+          "at": "2026-12-11T18:06:00.931Z"
+        }
+      }
+    },
+    {
+      "id": "20261211175745-news-mesara-thlipsi-gia-ton-45chrono-ierea-poy-efyge-apo-ti-zoi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/mesara-thlipsi-gia-ton-45chrono-ierea-poy-efyge-apo-ti-zoi",
+      "title": "Μεσαρά: Θλίψη για τον 45χρονο ιερέα, που έφυγε από τη ζωή",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/keria_ekklisia.jpg",
+      "text": "Μεσαρά: Θλίψη για τον 45χρονο ιερέα, που έφυγε από τη ζωή",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-11T17:57:45.554Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/mesara-thlipsi-gia-ton-45chrono-ierea-poy-efyge-apo-ti-zoi",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292822932156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292822932156174",
+          "at": "2026-12-11T17:58:09.507Z"
+        }
+      }
+    },
+    {
+      "id": "20261211175721-news-ypoyrgoi-toy-netaniachoy-arnoyntai-tin-paradosi-paralavi-den-einai-nomimoi-oi-diadochoi-mas",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/ypoyrgoi-toy-netaniachoy-arnoyntai-tin-paradosi-paralavi-den-einai-nomimoi-oi-diadochoi-mas",
+      "title": "Υπουργοί του Νετανιάχου αρνούνται την παράδοση-παραλαβή: «Δεν είναι νόμιμοι οι διάδοχοί μας»",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/gvir_smotrich.jpg",
+      "text": "Υπουργοί του Νετανιάχου αρνούνται την παράδοση-παραλαβή: «Δεν είναι νόμιμοι οι διάδοχοί μας»",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-11T17:57:21.353Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/ypoyrgoi-toy-netaniachoy-arnoyntai-tin-paradosi-paralavi-den-einai-nomimoi-oi-diadochoi-mas",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292822944156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292822944156174",
+          "at": "2026-12-11T17:58:12.895Z"
+        }
+      }
+    },
+    {
+      "id": "20261211170530-news-christoforos-papakaliatis-gia-to-maestro-theoroysa-oti-stoys-iroes-axize-ena-kalytero-finale",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/sugar/christoforos-papakaliatis-gia-to-maestro-theoroysa-oti-stoys-iroes-axize-ena-kalytero-finale",
+      "title": "Χριστόφορος Παπακαλιάτης για το “maestro: «Θεωρούσα ότι στους ήρωες άξιζε ένα καλύτερο φινάλε»",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/papakaliates-chr.jpg",
+      "text": "Χριστόφορος Παπακαλιάτης για το “maestro: «Θεωρούσα ότι στους ήρωες άξιζε ένα καλύτερο φινάλε»",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-11T17:05:30.169Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/sugar/christoforos-papakaliatis-gia-to-maestro-theoroysa-oti-stoys-iroes-axize-ena-kalytero-finale",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292816536156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292816536156174",
+          "at": "2026-12-11T17:05:48.134Z"
+        }
+      }
+    },
+    {
+      "id": "20261211170457-news-anoikti-ekdilosi-tis-perifereias-kritis-gia-tin-kainotomo-epicheirimatikotita-sto-elmepa",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/anoikti-ekdilosi-tis-perifereias-kritis-gia-tin-kainotomo-epicheirimatikotita-sto-elmepa",
+      "title": "Ανοικτή εκδήλωση της Περιφέρειας Κρήτης  για την καινοτόμο επιχειρηματικότητα στο ΕΛΜΕΠΑ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/apo-tis-idees-2026-1024x576.jpg",
+      "text": "Ανοικτή εκδήλωση της Περιφέρειας Κρήτης  για την καινοτόμο επιχειρηματικότητα στο ΕΛΜΕΠΑ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-11T17:04:57.605Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/anoikti-ekdilosi-tis-perifereias-kritis-gia-tin-kainotomo-epicheirimatikotita-sto-elmepa",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292816554156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292816554156174",
+          "at": "2026-12-11T17:05:51.185Z"
+        }
+      }
+    },
+    {
+      "id": "20261211170433-news-groilandia-mple-pagos-nea-ekthesi-toy-dr-gianni-tzortzi-ston-agio-nikolao",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/istoria-politismos/groilandia-mple-pagos-nea-ekthesi-toy-dr-gianni-tzortzi-ston-agio-nikolao",
+      "title": "Γροιλανδία «Μπλε Πάγος» Νέα έκθεση του Δρ. Γιάννη Τζώρτζη στον Άγιο Νικόλαο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/dsc_1791.jpg",
+      "text": "Γροιλανδία «Μπλε Πάγος» Νέα έκθεση του Δρ. Γιάννη Τζώρτζη στον Άγιο Νικόλαο",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-11T17:04:33.919Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/istoria-politismos/groilandia-mple-pagos-nea-ekthesi-toy-dr-gianni-tzortzi-ston-agio-nikolao",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292816578156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292816578156174",
+          "at": "2026-12-11T17:05:54.118Z"
+        }
+      }
+    },
+    {
+      "id": "20261211082501-news-mitsotakis-stoichima-i-sygkratisi-ton-timon-enopsei-christoygennon-oi-paremvaseis-gia-ti-viomichania",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/mitsotakis-stoichima-i-sygkratisi-ton-timon-enopsei-christoygennon-oi-paremvaseis-gia-ti-viomichania",
+      "title": "Μητσοτάκης: Στοίχημα η συγκράτηση των τιμών ενόψει Χριστουγέννων – Οι παρεμβάσεις για τη βιομηχανία",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/metsotakes-ypourgiko2.jpg",
+      "text": "Μητσοτάκης: Στοίχημα η συγκράτηση των τιμών ενόψει Χριστουγέννων – Οι παρεμβάσεις για τη βιομηχανία",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-11T08:25:01.712Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/mitsotakis-stoichima-i-sygkratisi-ton-timon-enopsei-christoygennon-oi-paremvaseis-gia-ti-viomichania",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292768428156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292768428156174",
+          "at": "2026-12-11T08:25:18.843Z"
+        }
+      }
+    },
+    {
+      "id": "20261211082414-news-ite-nea-simantiki-chrimatodotisi-apo-to-eyropaiko-symvoylio-ereynas",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/ite-nea-simantiki-chrimatodotisi-apo-to-eyropaiko-symvoylio-ereynas",
+      "title": "ΙΤΕ: Νέα σημαντική χρηματοδότηση από το Ευρωπαϊκό Συμβούλιο Έρευνας",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/banalopoulou.jpg",
+      "text": "ΙΤΕ: Νέα σημαντική χρηματοδότηση από το Ευρωπαϊκό Συμβούλιο Έρευνας",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-11T08:24:14.340Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/ite-nea-simantiki-chrimatodotisi-apo-to-eyropaiko-symvoylio-ereynas",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292768350156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292768350156174",
+          "at": "2026-12-11T08:24:30.380Z"
+        }
+      }
+    },
+    {
+      "id": "20261211082336-news-stis-vryxelles-o-k-pierrakakis-oi-proteraiotites-toy-2027-sto-trapezi-toy-eurogroup",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/stis-vryxelles-o-k-pierrakakis-oi-proteraiotites-toy-2027-sto-trapezi-toy-eurogroup",
+      "title": "Στις Βρυξέλλες ο Κ. Πιερρακάκης - Οι προτεραιότητες του 2027 στο τραπέζι του Eurogroup",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/pierrakakes.jpg",
+      "text": "Στις Βρυξέλλες ο Κ. Πιερρακάκης - Οι προτεραιότητες του 2027 στο τραπέζι του Eurogroup",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-11T08:23:36.324Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/stis-vryxelles-o-k-pierrakakis-oi-proteraiotites-toy-2027-sto-trapezi-toy-eurogroup",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292768278156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292768278156174",
+          "at": "2026-12-11T08:23:51.793Z"
+        }
+      }
+    },
+    {
+      "id": "20261211075930-news-poytin-kamia-prosorini-ekecheiria-stin-oykrania-epideixi-stratiotikis-ischyos-kai-minymata-pros-ti-dysi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/poytin-kamia-prosorini-ekecheiria-stin-oykrania-epideixi-stratiotikis-ischyos-kai-minymata-pros-ti-dysi",
+      "title": "Πούτιν: Καμία προσωρινή εκεχειρία στην Ουκρανία – Επίδειξη στρατιωτικής ισχύος και μηνύματα προς τη Δύση",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/ap26344374588207-768x512.jpg",
+      "text": "Πούτιν: Καμία προσωρινή εκεχειρία στην Ουκρανία – Επίδειξη στρατιωτικής ισχύος και μηνύματα προς τη Δύση",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-11T07:59:30.428Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/poytin-kamia-prosorini-ekecheiria-stin-oykrania-epideixi-stratiotikis-ischyos-kai-minymata-pros-ti-dysi",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292766388156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292766388156174",
+          "at": "2026-12-11T07:59:46.383Z"
+        }
+      }
+    },
+    {
+      "id": "20261211075857-news-aade-synergasia-me-tis-amerikanikes-arches-gia-tin-katapolemisi-toy-lathremporioy-kai-toy-oikonomikoy-egklimatos",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/aade-synergasia-me-tis-amerikanikes-arches-gia-tin-katapolemisi-toy-lathremporioy-kai-toy-oikonomikoy-egklimatos",
+      "title": "ΑΑΔΕ: Συνεργασία με τις αμερικανικές Αρχές για την καταπολέμηση του λαθρεμπορίου και του οικονομικού εγκλήματος",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/photo1_8.jpg",
+      "text": "ΑΑΔΕ: Συνεργασία με τις αμερικανικές Αρχές για την καταπολέμηση του λαθρεμπορίου και του οικονομικού εγκλήματος",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-11T07:58:57.411Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/aade-synergasia-me-tis-amerikanikes-arches-gia-tin-katapolemisi-toy-lathremporioy-kai-toy-oikonomikoy-egklimatos",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292766412156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292766412156174",
+          "at": "2026-12-11T07:59:50.883Z"
+        }
+      }
+    },
+    {
+      "id": "20261211075636-news-kyvernoepithesi-sto-aerodromio-tis-sigkapoyris-ypeklapisan-prosopika-dedomena-1-7-ekat-epivaton",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/kyvernoepithesi-sto-aerodromio-tis-sigkapoyris-ypeklapisan-prosopika-dedomena-1-7-ekat-epivaton",
+      "title": "Κυβερνοεπίθεση στο αεροδρόμιο της Σιγκαπούρης – Υπεκλάπησαν προσωπικά δεδομένα 1,7 εκατ. επιβατών",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/sinkap.jpg",
+      "text": "Κυβερνοεπίθεση στο αεροδρόμιο της Σιγκαπούρης – Υπεκλάπησαν προσωπικά δεδομένα 1,7 εκατ. επιβατών",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-11T07:56:36.495Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/kyvernoepithesi-sto-aerodromio-tis-sigkapoyris-ypeklapisan-prosopika-dedomena-1-7-ekat-epivaton",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292765932156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292765932156174",
+          "at": "2026-12-11T07:56:54.688Z"
+        }
+      }
+    },
+    {
+      "id": "20261211075621-news-neo-eidiko-ochima-metaforas-amea-paredose-i-perifereia-kritis-sto-nomarchiako-somateio-amea-irakleioy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/neo-eidiko-ochima-metaforas-amea-paredose-i-perifereia-kritis-sto-nomarchiako-somateio-amea-irakleioy",
+      "title": "Νέο ειδικό όχημα μεταφοράς ΑμεΑ παρέδωσε η Περιφέρεια Κρήτης στο Νομαρχιακό Σωματείο ΑμεΑ Ηρακλείου",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/1-1.jpg",
+      "text": "Νέο ειδικό όχημα μεταφοράς ΑμεΑ παρέδωσε η Περιφέρεια Κρήτης στο Νομαρχιακό Σωματείο ΑμεΑ Ηρακλείου",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-11T07:56:21.879Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/neo-eidiko-ochima-metaforas-amea-paredose-i-perifereia-kritis-sto-nomarchiako-somateio-amea-irakleioy",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292765944156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292765944156174",
+          "at": "2026-12-11T07:56:58.180Z"
+        }
+      }
+    },
+    {
+      "id": "20261210215635-news-epidoma-mitrotitas-anavathmizetai-i-ilektroniki-ypiresia-pote-tha-einai-xana-diathesimi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/epidoma-mitrotitas-anavathmizetai-i-ilektroniki-ypiresia-pote-tha-einai-xana-diathesimi",
+      "title": "Επίδομα Μητρότητας: Αναβαθμίζεται η ηλεκτρονική υπηρεσία – Πότε θα είναι ξανά διαθέσιμη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/ephka1.jpg",
+      "text": "Επίδομα Μητρότητας: Αναβαθμίζεται η ηλεκτρονική υπηρεσία – Πότε θα είναι ξανά διαθέσιμη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-10T21:56:35.642Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/epidoma-mitrotitas-anavathmizetai-i-ilektroniki-ypiresia-pote-tha-einai-xana-diathesimi",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292714452156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292714452156174",
+          "at": "2026-12-10T21:56:52.946Z"
+        }
+      }
+    },
+    {
+      "id": "20261210215253-news-paroysiazetai-to-vivlio-tis-ntoras-mpakogianni-mia-gynaika-live",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/paroysiazetai-to-vivlio-tis-ntoras-mpakogianni-mia-gynaika-live",
+      "title": "Παρουσιάζεται το βιβλίο της Ντόρας Μπακογιάννη «Μια Γυναίκα» (live)",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/mpakogiannh-biblio-paroysiash.jpg",
+      "text": "Παρουσιάζεται το βιβλίο της Ντόρας Μπακογιάννη «Μια Γυναίκα» (live)",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-10T21:52:53.092Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/paroysiazetai-to-vivlio-tis-ntoras-mpakogianni-mia-gynaika-live",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292714002156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292714002156174",
+          "at": "2026-12-10T21:53:09.629Z"
+        }
+      }
+    },
+    {
+      "id": "20261210171051-news-eof-entatikoi-epitopioi-elegchoi-se-iatreia-gia-paranoma-skeyasmata-botox",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ygeia/eof-entatikoi-epitopioi-elegchoi-se-iatreia-gia-paranoma-skeyasmata-botox",
+      "title": "ΕΟΦ: Εντατικοί επιτόπιοι έλεγχοι σε ιατρεία για παράνομα σκευάσματα Botox",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/koronoios-emvolia-750x375.jpg",
+      "text": "ΕΟΦ: Εντατικοί επιτόπιοι έλεγχοι σε ιατρεία για παράνομα σκευάσματα Botox",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-10T17:10:51.026Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ygeia/eof-entatikoi-epitopioi-elegchoi-se-iatreia-gia-paranoma-skeyasmata-botox",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292679010156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292679010156174",
+          "at": "2026-12-10T17:11:10.946Z"
+        }
+      }
+    },
+    {
+      "id": "20261210143227-news-irakleio-sto-nosokomeio-15chroni-meta-apo-katanalosi-alkool-synelifthi-i-giagia-tis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/irakleio-sto-nosokomeio-15chroni-meta-apo-katanalosi-alkool-synelifthi-i-giagia-tis",
+      "title": "Ηράκλειο: Στο νοσοκομείο 15χρονη μετά από κατανάλωση αλκοόλ – Συνελήφθη η γιαγιά της",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/potoo.jpg",
+      "text": "Ηράκλειο: Στο νοσοκομείο 15χρονη μετά από κατανάλωση αλκοόλ – Συνελήφθη η γιαγιά της",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-10T14:32:27.996Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/irakleio-sto-nosokomeio-15chroni-meta-apo-katanalosi-alkool-synelifthi-i-giagia-tis",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292679046156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292679046156174",
+          "at": "2026-12-10T17:11:14.549Z"
         }
       }
     }
