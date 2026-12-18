@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261218042057-news-symvolaia-thanatoy-se-dytiki-attiki-kai-sterea-ellada-epta-syllipseis-apo-to-elliniko-fbi-kritikos-to-ena-thyma",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/symvolaia-thanatoy-se-dytiki-attiki-kai-sterea-ellada-epta-syllipseis-apo-to-elliniko-fbi-kritikos-to-ena-thyma",
+      "title": "Συμβόλαια θανάτου σε δυτική Αττική και Στερεά Ελλάδα: Επτά συλλήψεις από το ελληνικό Fbi- Κρητικός το ένα θύμα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/astynomia-thymata-mak.jpg",
+      "text": "Συμβόλαια θανάτου σε δυτική Αττική και Στερεά Ελλάδα: Επτά συλλήψεις από το ελληνικό Fbi- Κρητικός το ένα θύμα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-18T04:20:57.725Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kriti/symvolaia-thanatoy-se-dytiki-attiki-kai-sterea-ellada-epta-syllipseis-apo-to-elliniko-fbi-kritikos-to-ena-thyma"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
