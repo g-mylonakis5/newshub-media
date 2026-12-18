@@ -1,5 +1,17 @@
 [
   {
+    "id": "kalodio-kritis-kyproy-to-martio-toy-2027-i-oloklirosi-ton-ereynon-vythoy-kai-tis-synallagis-me-ti-galliki-meridiam",
+    "title": "Καλώδιο Κρήτης-Κύπρου: Το Μάρτιο του 2027 η ολοκλήρωση των ερευνών βυθού και της συναλλαγής με τη γαλλική Meridiam",
+    "url": "https://www.newshub.gr/el/oikonomia/kalodio-kritis-kyproy-to-martio-toy-2027-i-oloklirosi-ton-ereynon-vythoy-kai-tis-synallagis-me-ti-galliki-meridiam",
+    "date": "2026-12-18T09:20:00.000Z",
+    "category": "Οικονομία",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/kalodio.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/kalodio.jpg",
+    "summary": "Με ορίζοντα τον Μάρτιο του 2027 για την ολοκλήρωση των ερευνών βυθού και την οριστικοποίηση της συμφωνίας με το γαλλικό επενδυτικό fund Meridiam, αλλά και με...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "o-meteorologos-toy-ethnikoy-asteroskopeioy-stayros-ntafis-exigei-sto-newshub-gr-ti-itan-to-periergo-fainomeno-poy-antikrisame-to-proi",
     "title": "Ο μετεωρολόγος του Εθνικού Αστεροσκοπείου Σταύρος Ντάφης εξηγεί στο Newshub.gr τι ήταν το περίεργο φαινόμενο που αντικρίσαμε το πρωί",
     "url": "https://www.newshub.gr/el/kriti/o-meteorologos-toy-ethnikoy-asteroskopeioy-stayros-ntafis-exigei-sto-newshub-gr-ti-itan-to-periergo-fainomeno-poy-antikrisame-to-proi",
@@ -13,7 +25,7 @@
       "url": "https://www.newshub.gr/el/eleni-vasilaki",
       "photo": "https://static.newshub.gr/files/2020/arthrografoi/basilake.jpg"
     },
-    "featured": false
+    "featured": true
   },
   {
     "id": "stin-olomeleia-i-syzitisi-toy-n-s-gia-tis-eyfyeis-metafores-kai-tin-enischysi-tis-odikis-asfaleias",
@@ -229,7 +241,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/kkkkk.jpg",
     "summary": "Στον Εισαγγελέα αναμένεται να οδηγηθεί σήμερα ο 24χρονος άνδρας στο σπίτι του οποίου στο Ηράκλειο εντοπίστηκε πολύ μεγάλη  ποσότητα ναρκωτικών ουσιών.\r\n...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "giortes-gia-oloys-meioseis-timon-se-schedon-8-000-proionta-eos-tin-protochronia",
@@ -7236,18 +7248,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/13-12/maketa-jamieson-greer.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/13-12/maketa-jamieson-greer.jpg",
     "summary": "Το Βιετνάμ προχωρά στην πλήρη κατάργηση των εισαγωγικών δασμών για όλα τα βιομηχανικά προϊόντα που προέρχονται από τις ΗΠΑ, ενώ θα μηδενίσει τους δασμούς και...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "sto-epikentro-tis-kakokairias-i-kriti-sto-nisi-katagrafikan-ta-megalytera-ypsi-vrochis-sti-chora",
-    "title": "Στο επίκεντρο της κακοκαιρίας η Κρήτη-Στο νησί καταγράφηκαν τα μεγαλύτερα ύψη βροχής στη χώρα",
-    "url": "https://www.newshub.gr/el/kriti/sto-epikentro-tis-kakokairias-i-kriti-sto-nisi-katagrafikan-ta-megalytera-ypsi-vrochis-sti-chora",
-    "date": "2026-12-13T15:36:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/13-12/rain556chchch.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/13-12/rain556chchch.jpg",
-    "summary": "Σημαντικές βροχοπτώσεις εκδηλώθηκαν σήμερα, Κυριακή 13 Δεκεμβρίου στην Κρήτη, με την Περιφερειακή Ενότητα Χανίων να συγκεντρώνει τις μεγαλύτερες ποσότητες νε...",
     "author": null,
     "featured": false
   },
