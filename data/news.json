@@ -45,7 +45,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/kkkkk.jpg",
     "summary": "Στον Εισαγγελέα αναμένεται να οδηγηθεί σήμερα ο 24χρονος άνδρας στο σπίτι του οποίου στο Ηράκλειο εντοπίστηκε πολύ μεγάλη  ποσότητα ναρκωτικών ουσιών.\r\n...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "giortes-gia-oloys-meioseis-timon-se-schedon-8-000-proionta-eos-tin-protochronia",
@@ -69,7 +69,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/amiantos-600-x-350.jpg",
     "summary": "Μια εξειδικευμένη επιχείρηση απορρύπανσης χρειάστηκε να οργανωθεί τον Απρίλιο του 2025 στην Κρήτη, όταν ο εντοπισμός υδραργύρου στην αυλή του Δημοτικού Σχολε...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "conference-league-oi-24-omades-poy-prokrithikan-kai-oi-pithanes-diastayroseis-toy-panathinaikoy",
