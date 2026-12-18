@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261218042410-news-aizenkot-tha-synantithei-me-ton-ntonalnt-tramp-stis-22-dekemvrioy-stis-ipa",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/aizenkot-tha-synantithei-me-ton-ntonalnt-tramp-stis-22-dekemvrioy-stis-ipa",
+      "title": "Άιζενκοτ: Θα συναντηθεί με τον Ντόναλντ Τραμπ στις 22 Δεκεμβρίου στις ΗΠΑ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/aiz-2.jpg",
+      "text": "Άιζενκοτ: Θα συναντηθεί με τον Ντόναλντ Τραμπ στις 22 Δεκεμβρίου στις ΗΠΑ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-18T04:24:10.263Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kosmos/aizenkot-tha-synantithei-me-ton-ntonalnt-tramp-stis-22-dekemvrioy-stis-ipa"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
