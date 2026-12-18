@@ -1,6 +1,21 @@
 {
   "posts": [
     {
+      "id": "20261218071157-video-PL2ophxDY5g",
+      "kind": "video",
+      "ref": "PL2ophxDY5g",
+      "title": "Κωνσταντίνος Κούσαντας: Γιατί η Τουρκία δεν θα πάρει τα F35! Τουρκικά UAV πρέπει να εξουδετερώνονται",
+      "image": "https://i.ytimg.com/vi/PL2ophxDY5g/maxresdefault.jpg",
+      "text": "Κωνσταντίνος Κούσαντας: Γιατί η Τουρκία δεν θα πάρει τα F35! Τουρκικά UAV πρέπει να εξουδετερώνονται",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-18T07:11:57.229Z",
+      "by": ""
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
