@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261218180242-news-o-meteorologos-toy-ethnikoy-asteroskopeioy-stayros-ntafis-exigei-sto-newshub-gr-ti-itan-to-periergo-fainomeno-poy-antikrisame-to-proi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/o-meteorologos-toy-ethnikoy-asteroskopeioy-stayros-ntafis-exigei-sto-newshub-gr-ti-itan-to-periergo-fainomeno-poy-antikrisame-to-proi",
+      "title": "Ο μετεωρολόγος του Εθνικού Αστεροσκοπείου Σταύρος Ντάφης εξηγεί στο Newshub.gr τι ήταν το περίεργο φαινόμενο που αντικρίσαμε το πρωί",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/mmmeeee.jpg",
+      "text": "Ο μετεωρολόγος του Εθνικού Αστεροσκοπείου Σταύρος Ντάφης εξηγεί στο Newshub.gr τι ήταν το περίεργο φαινόμενο που αντικρίσαμε το πρωί",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-18T18:02:42.137Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/o-meteorologos-toy-ethnikoy-asteroskopeioy-stayros-ntafis-exigei-sto-newshub-gr-ti-itan-to-periergo-fainomeno-poy-antikrisame-to-proi"
+    },
+    {
       "id": "20261218180219-news-kalodio-kritis-kyproy-to-martio-toy-2027-i-oloklirosi-ton-ereynon-vythoy-kai-tis-synallagis-me-ti-galliki-meridiam",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/oikonomia/kalodio-kritis-kyproy-to-martio-toy-2027-i-oloklirosi-ton-ereynon-vythoy-kai-tis-synallagis-me-ti-galliki-meridiam",
