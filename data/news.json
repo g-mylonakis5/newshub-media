@@ -28,6 +28,18 @@
     "featured": true
   },
   {
+    "id": "tragodia-stin-kefalonia-nekroi-2-anilikoi-meta-apo-ptosi-aytokinitoy-sti-thalassa",
+    "title": "Τραγωδία στην Κεφαλονιά: Νεκροί 2 ανήλικοι μετά από πτώση αυτοκινήτου στη θάλασσα",
+    "url": "https://www.newshub.gr/el/ellada/tragodia-stin-kefalonia-nekroi-2-anilikoi-meta-apo-ptosi-aytokinitoy-sti-thalassa",
+    "date": "2026-12-18T05:00:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/autokineto-thalassa.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/autokineto-thalassa.jpg",
+    "summary": "Σκηνές αρχαίας τραγωδίας εκτυλίχθηκαν τα ξημερώματα της Παρασκευής (18.12.2026) στην Κεφαλονιά, μετά από πτώση αυτοκινήτου με 4 επιβαίνοντες στην θάλασσα.\r\n\r...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "ipa-syntriptiki-itta-tramp-i-voyli-psifise-yper-tis-parakampsis-toy-veto-gia-tin-ypothesi-epstain",
     "title": "ΗΠΑ: Συντριπτική ήττα Τραμπ – Η Βουλή ψήφισε υπέρ της παράκαμψης του βέτο για την υπόθεση Έπσταϊν",
     "url": "https://www.newshub.gr/el/kosmos/ipa-syntriptiki-itta-tramp-i-voyli-psifise-yper-tis-parakampsis-toy-veto-gia-tin-ypothesi-epstain",
@@ -7232,18 +7244,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/13-12/blachos.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/13-12/blachos.jpg",
     "summary": "Την απόφασή του να μην είναι υποψήφιος στις ερχόμενες εκλογές ανακοίνωσε από το βήμα της Βουλής ο βουλευτής Ανατολικής Αττικής της ΝΔ, Γιώργος Βλάχος, κατά τ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "irakleio-trochaio-atychima-me-ektropi-ochimatos-ston-voak",
-    "title": "Ηράκλειο: Τροχαίο ατύχημα με εκτροπή οχήματος στον ΒΟΑΚ",
-    "url": "https://www.newshub.gr/el/kriti/irakleio-trochaio-atychima-me-ektropi-ochimatos-ston-voak",
-    "date": "2026-12-13T10:58:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/13-12/troxaia-1.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/13-12/troxaia-1.jpg",
-    "summary": "Τροχαίο σημειώθηκε πριν από λίγη ώρα  στο ΒΟΑΚ πριν από τα Λινοπεράματα.\r\n\r\nΈνα αγροτικό όχημα 4Χ4 υπό συνθήκες που δεν έχουν διευκρινιστεί, έχασε τον έ...",
     "author": null,
     "featured": false
   },
