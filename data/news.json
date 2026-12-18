@@ -9,7 +9,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/iatrika-ergaleia-xeirourgeio.jpg",
     "summary": "Οι νοσηλεύτριες του Νοσοκομείου Βόλου ξεσπούν μετά τις διαδοχικές ΕΔΕ για το χειρουργικό εργαλείο που ξεχάστηκε κατά τη διάρκεια επέμβασης στην κοιλιά ασθενο...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "diki-lyggeridi-amfisvitei-i-oikogeneia-ta-vinteo-poy-paroysiasan-os-allothi-oi-katigoroymenoi-i-diki-synechizetai-stis-14-ianoyarioy",
@@ -22,6 +22,18 @@
     "summary": "Τη γνησιότητα των αποδεικτικών ψηφιακών μέσων, που κατατέθηκαν στο δικαστήριο σήμερα (18/12) από συνηγόρους υπεράσπισης των κατηγορουμένων, αμφισβητεί η οικο...",
     "author": null,
     "featured": false
+  },
+  {
+    "id": "irakleio-ton-vrikan-nekro-sto-chorafi",
+    "title": "Ηράκλειο: Τον βρήκαν νεκρό στο χωράφι",
+    "url": "https://www.newshub.gr/el/kriti/irakleio-ton-vrikan-nekro-sto-chorafi",
+    "date": "2026-12-18T20:13:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/ekav-esy.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/ekav-esy.jpg",
+    "summary": "Έντονη ήταν η κινητοποίηση των αρχών εξαιτίας ενός άνδρας που εντοπίστηκε νεκρός.\r\n\r\nΣύμφωνα με πληροφορίες όλα ξεκίνησαν σήμερα το μεσημέρι όταν ένας άντρας...",
+    "author": null,
+    "featured": true
   },
   {
     "id": "neo-kok-ti-allazei-se-prostima-kai-diplomata-me-kameres-360-kai-tablet-oi-exetaseis-odigisis-yperpsifistike-to-nomoschedio",
@@ -7228,18 +7240,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/t.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/14-12/t.jpg",
     "summary": "Μια δίωρη συνάντηση έκφρασης και δημιουργικότητας, λίγο πριν φύγει η χρονιά, διοργανώνει η ΔΕΠΑΝΑΛ Α.Ε στην Πειραματική Σκηνή του Πολιτιστικού Συνε...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "koinoniko-syssitio-dimoy-chanion-egkainiazetai-mia-nea-domi-allileggyis-kai-empraktis-koinonikis-frontidas",
-    "title": "Κοινωνικό Συσσίτιο Δήμου Χανίων: Εγκαινιάζεται μια νέα δομή αλληλεγγύης και έμπρακτης κοινωνικής φροντίδας",
-    "url": "https://www.newshub.gr/el/kriti/koinoniko-syssitio-dimoy-chanion-egkainiazetai-mia-nea-domi-allileggyis-kai-empraktis-koinonikis-frontidas",
-    "date": "2026-12-14T10:10:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/rphphphph.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/14-12/rphphphph.jpg",
-    "summary": "Μία ακόμη σημαντική δομή κοινωνικής φροντίδας και αλληλεγγύης προστίθεται στο δίκτυο κοινωνικών υπηρεσιών του Δήμου Χανίων, με την έναρξη λειτουργί...",
     "author": null,
     "featured": false
   },
