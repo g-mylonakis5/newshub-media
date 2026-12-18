@@ -1,5 +1,17 @@
 [
   {
+    "id": "epikindyna-apovlita-i-dyskoli-exisosi-tis-aporrypansis-ta-dyo-peristatika-stin-kriti-gia-ta-opoia-organothike-exeidikeymeni-epicheirisi",
+    "title": "Επικίνδυνα απόβλητα-Η δύσκολη εξίσωση της απορρύπανσης-Τα δυο περιστατικά στην Κρήτη για τα οποία οργανώθηκε εξειδικευμένη επιχείρηση",
+    "url": "https://www.newshub.gr/el/kriti/epikindyna-apovlita-i-dyskoli-exisosi-tis-aporrypansis-ta-dyo-peristatika-stin-kriti-gia-ta-opoia-organothike-exeidikeymeni-epicheirisi",
+    "date": "2026-12-18T07:00:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/amiantos-600-x-350.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/amiantos-600-x-350.jpg",
+    "summary": "Μια εξειδικευμένη επιχείρηση απορρύπανσης χρειάστηκε να οργανωθεί τον Απρίλιο του 2025 στην Κρήτη, όταν ο εντοπισμός υδραργύρου στην αυλή του Δημοτικού Σχολε...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "conference-league-oi-24-omades-poy-prokrithikan-kai-oi-pithanes-diastayroseis-toy-panathinaikoy",
     "title": "Conference League: Οι 24 ομάδες που προκρίθηκαν και οι πιθανές διασταυρώσεις του Παναθηναϊκού",
     "url": "https://www.newshub.gr/el/athlitika/conference-league-oi-24-omades-poy-prokrithikan-kai-oi-pithanes-diastayroseis-toy-panathinaikoy",
@@ -169,7 +181,7 @@
       "url": "https://www.newshub.gr/el/christoforos-papadakis",
       "photo": "https://static.newshub.gr/files/2020/arthrografoi/437541844_1861797820927193_3188064257127102048_n.jpg"
     },
-    "featured": true
+    "featured": false
   },
   {
     "id": "tragodia-stin-kefalonia-nekroi-2-anilikoi-meta-apo-ptosi-aytokinitoy-sti-thalassa",
@@ -7232,18 +7244,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/13-12/pleromes.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/13-12/pleromes.jpg",
     "summary": "Συνολικά 137 εκατομμύρια ευρώ θα διατεθούν από τη Δημόσια Υπηρεσία Απασχόλησης για επιδόματα ανεργίας και λοιπές παροχές σε 485.000 δικαιούχους κατά την πε...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "tin-triti-anoigei-i-platforma-gia-tin-epidotisi-kaysimon-ton-alieon-oi-imerominies-ton-aitiseon",
-    "title": "Την Τρίτη ανοίγει η πλατφόρμα για την επιδότηση καυσίμων των αλιέων – Οι ημερομηνίες των αιτήσεων",
-    "url": "https://www.newshub.gr/el/oikonomia/tin-triti-anoigei-i-platforma-gia-tin-epidotisi-kaysimon-ton-alieon-oi-imerominies-ton-aitiseon",
-    "date": "2026-12-13T12:47:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/13-12/screenshot-2026-12-13-134935.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/13-12/screenshot-2026-12-13-134935.jpg",
-    "summary": "Την προσεχή Τρίτη ανοίγει η πλατφόρμα για την επιδότηση των καυσίμων στους αλιείς, ενώ συνολικά περίπου 30 εκατομμύρια ευρώ αναμένεται να κατευθυνθούν στου...",
     "author": null,
     "featured": false
   },
