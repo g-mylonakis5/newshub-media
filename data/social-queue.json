@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261218175620-news-nea-zilandia-ellinas-archimandritis-paizei-piano-kai-tragoyda-to-let-it-be-ton-beatles",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/nea-zilandia-ellinas-archimandritis-paizei-piano-kai-tragoyda-to-let-it-be-ton-beatles",
-      "title": "Νέα Ζηλανδία: Έλληνας αρχιμανδρίτης παίζει πιάνο και τραγουδά το «let It Be» των Beatles",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/papas-piano.jpg",
-      "text": "Νέα Ζηλανδία: Έλληνας αρχιμανδρίτης παίζει πιάνο και τραγουδά το «let It Be» των Beatles",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-18T17:56:20.956Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/nea-zilandia-ellinas-archimandritis-paizei-piano-kai-tragoyda-to-let-it-be-ton-beatles"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261218175620-news-nea-zilandia-ellinas-archimandritis-paizei-piano-kai-tragoyda-to-let-it-be-ton-beatles",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/nea-zilandia-ellinas-archimandritis-paizei-piano-kai-tragoyda-to-let-it-be-ton-beatles",
+      "title": "Νέα Ζηλανδία: Έλληνας αρχιμανδρίτης παίζει πιάνο και τραγουδά το «let It Be» των Beatles",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/papas-piano.jpg",
+      "text": "Νέα Ζηλανδία: Έλληνας αρχιμανδρίτης παίζει πιάνο και τραγουδά το «let It Be» των Beatles",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-18T17:56:20.956Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/nea-zilandia-ellinas-archimandritis-paizei-piano-kai-tragoyda-to-let-it-be-ton-beatles",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293712756156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293712756156174",
+          "at": "2026-12-18T17:56:45.109Z"
+        }
+      }
     },
     {
       "id": "20261218175244-news-apo-ta-orycheia-tis-norvigias-stin-odo-toy-ilektroy",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122292714002156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292714002156174",
           "at": "2026-12-10T21:53:09.629Z"
-        }
-      }
-    },
-    {
-      "id": "20261210171051-news-eof-entatikoi-epitopioi-elegchoi-se-iatreia-gia-paranoma-skeyasmata-botox",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ygeia/eof-entatikoi-epitopioi-elegchoi-se-iatreia-gia-paranoma-skeyasmata-botox",
-      "title": "ΕΟΦ: Εντατικοί επιτόπιοι έλεγχοι σε ιατρεία για παράνομα σκευάσματα Botox",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/koronoios-emvolia-750x375.jpg",
-      "text": "ΕΟΦ: Εντατικοί επιτόπιοι έλεγχοι σε ιατρεία για παράνομα σκευάσματα Botox",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-10T17:10:51.026Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/ygeia/eof-entatikoi-epitopioi-elegchoi-se-iatreia-gia-paranoma-skeyasmata-botox",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292679010156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292679010156174",
-          "at": "2026-12-10T17:11:10.946Z"
         }
       }
     }
