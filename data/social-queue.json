@@ -1,54 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261218042608-news-o-zelenski-eychetai-eirini-to-2027-katigorise-ton-tramp-oti-pairnei-to-meros-tis-rosias",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/o-zelenski-eychetai-eirini-to-2027-katigorise-ton-tramp-oti-pairnei-to-meros-tis-rosias",
-      "title": "Ο Ζελένσκι εύχεται ειρήνη το 2027-Κατηγόρησε τον Τραμπ ότι παίρνει το μέρος της Ρωσίας",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/zelenski-1200x675.jpg",
-      "text": "Ο Ζελένσκι εύχεται ειρήνη το 2027-Κατηγόρησε τον Τραμπ ότι παίρνει το μέρος της Ρωσίας",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-18T04:26:08.299Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kosmos/o-zelenski-eychetai-eirini-to-2027-katigorise-ton-tramp-oti-pairnei-to-meros-tis-rosias"
-    },
-    {
-      "id": "20261218042442-news-efyge-apo-ti-zoi-i-ithopoios-thaleia-skarlatoy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/efyge-apo-ti-zoi-i-ithopoios-thaleia-skarlatoy",
-      "title": "Έφυγε από τη ζωή η ηθοποιός Θάλεια Σκαρλάτου",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/efb9ad20-thaleia-1024x715.jpg",
-      "text": "Έφυγε από τη ζωή η ηθοποιός Θάλεια Σκαρλάτου",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-18T04:24:42.134Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/ellada/efyge-apo-ti-zoi-i-ithopoios-thaleia-skarlatoy"
-    },
-    {
-      "id": "20261218042410-news-aizenkot-tha-synantithei-me-ton-ntonalnt-tramp-stis-22-dekemvrioy-stis-ipa",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/aizenkot-tha-synantithei-me-ton-ntonalnt-tramp-stis-22-dekemvrioy-stis-ipa",
-      "title": "Άιζενκοτ: Θα συναντηθεί με τον Ντόναλντ Τραμπ στις 22 Δεκεμβρίου στις ΗΠΑ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/aiz-2.jpg",
-      "text": "Άιζενκοτ: Θα συναντηθεί με τον Ντόναλντ Τραμπ στις 22 Δεκεμβρίου στις ΗΠΑ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-18T04:24:10.263Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kosmos/aizenkot-tha-synantithei-me-ton-ntonalnt-tramp-stis-22-dekemvrioy-stis-ipa"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -63,6 +15,75 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261218042608-news-o-zelenski-eychetai-eirini-to-2027-katigorise-ton-tramp-oti-pairnei-to-meros-tis-rosias",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/o-zelenski-eychetai-eirini-to-2027-katigorise-ton-tramp-oti-pairnei-to-meros-tis-rosias",
+      "title": "Ο Ζελένσκι εύχεται ειρήνη το 2027-Κατηγόρησε τον Τραμπ ότι παίρνει το μέρος της Ρωσίας",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/zelenski-1200x675.jpg",
+      "text": "Ο Ζελένσκι εύχεται ειρήνη το 2027-Κατηγόρησε τον Τραμπ ότι παίρνει το μέρος της Ρωσίας",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-18T04:26:08.299Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kosmos/o-zelenski-eychetai-eirini-to-2027-katigorise-ton-tramp-oti-pairnei-to-meros-tis-rosias",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293637240156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293637240156174",
+          "at": "2026-12-18T04:26:25.500Z"
+        }
+      }
+    },
+    {
+      "id": "20261218042442-news-efyge-apo-ti-zoi-i-ithopoios-thaleia-skarlatoy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/efyge-apo-ti-zoi-i-ithopoios-thaleia-skarlatoy",
+      "title": "Έφυγε από τη ζωή η ηθοποιός Θάλεια Σκαρλάτου",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/efb9ad20-thaleia-1024x715.jpg",
+      "text": "Έφυγε από τη ζωή η ηθοποιός Θάλεια Σκαρλάτου",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-18T04:24:42.134Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ellada/efyge-apo-ti-zoi-i-ithopoios-thaleia-skarlatoy",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293637252156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293637252156174",
+          "at": "2026-12-18T04:26:28.691Z"
+        }
+      }
+    },
+    {
+      "id": "20261218042410-news-aizenkot-tha-synantithei-me-ton-ntonalnt-tramp-stis-22-dekemvrioy-stis-ipa",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/aizenkot-tha-synantithei-me-ton-ntonalnt-tramp-stis-22-dekemvrioy-stis-ipa",
+      "title": "Άιζενκοτ: Θα συναντηθεί με τον Ντόναλντ Τραμπ στις 22 Δεκεμβρίου στις ΗΠΑ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/aiz-2.jpg",
+      "text": "Άιζενκοτ: Θα συναντηθεί με τον Ντόναλντ Τραμπ στις 22 Δεκεμβρίου στις ΗΠΑ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-18T04:24:10.263Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kosmos/aizenkot-tha-synantithei-me-ton-ntonalnt-tramp-stis-22-dekemvrioy-stis-ipa",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293637288156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293637288156174",
+          "at": "2026-12-18T04:26:31.532Z"
+        }
+      }
     },
     {
       "id": "20261218042300-news-choriatiko-porisma-voyrlioti-pos-droyse-i-egklimatiki-organosi-apokomise-toylachiston-100-ekat-eyro",
@@ -4562,75 +4583,6 @@
           "id": "202690759587075_122292824270156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292824270156174",
           "at": "2026-12-11T18:10:25.995Z"
-        }
-      }
-    },
-    {
-      "id": "20261211180825-news-eody-entopistikan-stin-ellada-tria-kroysmata-tis-neas-ypoparallagis-toy-koronoioy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ygeia/eody-entopistikan-stin-ellada-tria-kroysmata-tis-neas-ypoparallagis-toy-koronoioy",
-      "title": "ΕΟΔΥ: Εντοπίστηκαν στην Ελλάδα τρία κρούσματα της νέας υποπαραλλαγής του κορονοϊού",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/ios-tehniti-noimosini.jpg",
-      "text": "ΕΟΔΥ: Εντοπίστηκαν στην Ελλάδα τρία κρούσματα της νέας υποπαραλλαγής του κορονοϊού",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-11T18:08:25.001Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ygeia/eody-entopistikan-stin-ellada-tria-kroysmata-tis-neas-ypoparallagis-toy-koronoioy",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292823886156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292823886156174",
-          "at": "2026-12-11T18:08:45.027Z"
-        }
-      }
-    },
-    {
-      "id": "20261211180540-news-synantisi-tramp-me-erntogan-ti-deytera-sto-maiami-anoikto-to-endechomeno-na-metaferthoyn-sto-irak-oi-s-400",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/synantisi-tramp-me-erntogan-ti-deytera-sto-maiami-anoikto-to-endechomeno-na-metaferthoyn-sto-irak-oi-s-400",
-      "title": "Συνάντηση Τραμπ με Ερντογάν τη Δευτέρα στο Μαϊάμι-Ανοικτό το ενδεχόμενο να μεταφερθούν στο Ιράκ οι S-400",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/maketa-trump-erdogan.jpg",
-      "text": "Συνάντηση Τραμπ με Ερντογάν τη Δευτέρα στο Μαϊάμι-Ανοικτό το ενδεχόμενο να μεταφερθούν στο Ιράκ οι S-400",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-11T18:05:40.602Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/synantisi-tramp-me-erntogan-ti-deytera-sto-maiami-anoikto-to-endechomeno-na-metaferthoyn-sto-irak-oi-s-400",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292823676156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292823676156174",
-          "at": "2026-12-11T18:06:00.931Z"
-        }
-      }
-    },
-    {
-      "id": "20261211175745-news-mesara-thlipsi-gia-ton-45chrono-ierea-poy-efyge-apo-ti-zoi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/mesara-thlipsi-gia-ton-45chrono-ierea-poy-efyge-apo-ti-zoi",
-      "title": "Μεσαρά: Θλίψη για τον 45χρονο ιερέα, που έφυγε από τη ζωή",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/keria_ekklisia.jpg",
-      "text": "Μεσαρά: Θλίψη για τον 45χρονο ιερέα, που έφυγε από τη ζωή",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-11T17:57:45.554Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/mesara-thlipsi-gia-ton-45chrono-ierea-poy-efyge-apo-ti-zoi",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292822932156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292822932156174",
-          "at": "2026-12-11T17:58:09.507Z"
         }
       }
     }
