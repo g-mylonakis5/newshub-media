@@ -9,6 +9,18 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/stigmiotypo-othones-2026-12-18-144244.jpg",
     "summary": "Ο Καταλανός αυτονομιστής ηγέτης Κάρλες Πουτσντεμόν δήλωσε σήμερα ότι θα αφήσει την έδρα του στο τοπικό κοινοβούλιο, λέγοντας ότι αισθάνεται την ανάγκη να επι...",
     "author": null,
+    "featured": false
+  },
+  {
+    "id": "irakleio-i-martyria-toy-idioktiti-toy-skyloy-poy-egine-aspida-kai-echase-ti-zoi-toy-apo-ilektroplixia-chasame-enan-fylaka-aggelo",
+    "title": "Ηράκλειο: Η μαρτυρία του ιδιοκτήτη του σκύλου που έγινε «ασπίδα» και έχασε τη ζωή του από ηλεκτροπληξία-«Χάσαμε έναν φύλακα άγγελο»",
+    "url": "https://www.newshub.gr/el/kriti/irakleio-i-martyria-toy-idioktiti-toy-skyloy-poy-egine-aspida-kai-echase-ti-zoi-toy-apo-ilektroplixia-chasame-enan-fylaka-aggelo",
+    "date": "2026-12-18T15:34:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/skylos-veltioimeni-768x446.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/skylos-veltioimeni-768x446.jpg",
+    "summary": "Συγκλονίζει η υπόθεση ηλεκτροπληξίας στο Ηράκλειο της Κρήτης, όπου ένας πατέρας και ο γιος του κινδύνευσαν να χάσουν τη ζωή τους, με τον σκύλο της οικογένεια...",
+    "author": null,
     "featured": true
   },
   {
@@ -7228,18 +7240,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/xer.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/14-12/xer.jpg",
     "summary": "Την Παρασκευή 11 Δεκεμβρίου, στο 10ο Γυμνάσιο Ηρακλείου, πραγματοποιήθηκε συνέλευση κατοίκων Γιόφυρου-Ξηροπόταμου, ύστερα από κάλεσμα της Επιτροπής Κατοίκων ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "schediazan-na-rixoyn-epexergasmena-lymata-ston-koyrtalioti-potamo-freno-apo-to-dimarcho-meta-tis-antidraseis-katoikon",
-    "title": "Σχεδίαζαν να ρίξουν επεξεργασμένα λύματα στον Κουρταλιώτη Ποταμό-Φρένο από το Δήμαρχο μετά τις αντιδράσεις κατοίκων",
-    "url": "https://www.newshub.gr/el/kriti/schediazan-na-rixoyn-epexergasmena-lymata-ston-koyrtalioti-potamo-freno-apo-to-dimarcho-meta-tis-antidraseis-katoikon",
-    "date": "2026-12-14T07:10:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/kourtaliotiko-pharangi-2.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/14-12/kourtaliotiko-pharangi-2.jpg",
-    "summary": "Κι όμως σχεδίαζαν να ρίξουν επεξεργασμένα λύματα των οικισμών Κοξαρέ, Παλέ, Αγίας Πελαγίας, Μιξορρούματος, Άνω Μιξορρούματος και Λαμπινής στον ποταμό Κο...",
     "author": null,
     "featured": false
   },
