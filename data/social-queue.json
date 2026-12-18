@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261218175736-news-nikos-kokolakis-tha-kanoyme-kai-fetos-o-ti-kalytero-mporoyme-gia-ta-meli-mas-dyo-simantikes-ekdiloseis-allileggyis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/nikos-kokolakis-tha-kanoyme-kai-fetos-o-ti-kalytero-mporoyme-gia-ta-meli-mas-dyo-simantikes-ekdiloseis-allileggyis",
+      "title": "Νίκος Κοκολάκης: «Θα κάνουμε και φέτος ό,τι καλύτερο μπορούμε για τα μέλη μας» - Δύο σημαντικές εκδηλώσεις αλληλεγγύης",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/xenodocheio-ergazomene.jpg",
+      "text": "Νίκος Κοκολάκης: «Θα κάνουμε και φέτος ό,τι καλύτερο μπορούμε για τα μέλη μας» - Δύο σημαντικές εκδηλώσεις αλληλεγγύης",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-18T17:57:36.720Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/nikos-kokolakis-tha-kanoyme-kai-fetos-o-ti-kalytero-mporoyme-gia-ta-meli-mas-dyo-simantikes-ekdiloseis-allileggyis"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
