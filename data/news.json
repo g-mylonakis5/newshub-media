@@ -1,5 +1,17 @@
 [
   {
+    "id": "pagni-ede-meta-tin-kataggelia-tis-miteras-toy-20chronoy-poy-echase-tria-dachtyla",
+    "title": "ΠΑΓΝΗ: ΕΔΕ μετά την καταγγελία της μητέρας του 20χρονου που έχασε τρία δάχτυλα",
+    "url": "https://www.newshub.gr/el/kriti/pagni-ede-meta-tin-kataggelia-tis-miteras-toy-20chronoy-poy-echase-tria-dachtyla",
+    "date": "2026-12-18T17:55:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/pagnehy.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/pagnehy.jpg",
+    "summary": "Τη διενέργεια Ένορκης Διοικητικής Εξέτασης (ΕΔΕ) στο ΠΑΓΝΗ διέταξε ο Διοικητής του νοσηλευτικού ιδρύματος, Γιώργος Χαλκιαδάκης, μετά την καταγγελία μητέρας, ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "diplo-chtypima-tis-aade-kataschethikan-390-kila-kannavis-apo-ton-kanada-cheiropedes-se-oikogeneiaki-symmoria",
     "title": "Διπλό «χτύπημα» της ΑΑΔΕ: Κατασχέθηκαν 390 κιλά κάνναβης από τον Καναδά-Χειροπέδες σε «οικογενειακή» συμμορία",
     "url": "https://www.newshub.gr/el/ellada/diplo-chtypima-tis-aade-kataschethikan-390-kila-kannavis-apo-ton-kanada-cheiropedes-se-oikogeneiaki-symmoria",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/maketa-narkotika-1.jpg",
     "summary": "Δύο διαφορετικές υποθέσεις λαθρεμπορίου και διακίνησης κάνναβης αποκάλυψαν οι ελεγκτές του ΔΕΟΣ της ΑΑΔΕ, κατασχέτοντας συνολικά 390 κιλά κατεργασμένης κάννα...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "kyvernoepitheseis-se-epicheiriseis-kai-dimosioys-organismoys-stin-ispania",
@@ -7228,18 +7240,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/osde.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/14-12/osde.jpg",
     "summary": "Τις δυσκολίες με τις οποίες ήλθαν αντιμέτωπα φέτος τα ΚΥΔ λόγω των αλλαγών στο θεσμικό πλαίσιο για το ΟΣΔΕ επισημαίνουν τα ΚΥΔ Κρήτης σε ανακοίνωση τους.\r\n\r\n...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "tragodia-sti-servia-stoys-14-oi-nekroi-isopedothike-to-mparits-anoichta-ola-ta-senaria-gia-t",
-    "title": "Τραγωδία στη Σερβία: Στους 14 οι νεκροί-Ισοπεδώθηκε το Μπάριτς-Ανοιχτά όλα τα σενάρια για τα αίτια",
-    "url": "https://www.newshub.gr/el/kosmos/tragodia-sti-servia-stoys-14-oi-nekroi-isopedothike-to-mparits-anoichta-ola-ta-senaria-gia-t",
-    "date": "2026-12-14T09:05:00.000Z",
-    "category": "Κόσμος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/serph.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/14-12/serph.jpg",
-    "summary": "Σε αυξημένη επιφυλακή βρίσκονται οι στρατιωτικές εγκαταστάσεις και οι μονάδες της αμυντικής βιομηχανίας στη Σερβία, μετά τις φονικές εκρήξεις στο εργοστάσιο ...",
     "author": null,
     "featured": false
   },
