@@ -1,5 +1,17 @@
 [
   {
+    "id": "volos-xespoyn-oi-nosileytries-gia-to-psalidi-poy-xechastike-stin-koilia-asthenoys-theloyn-na-vgaloyn-ladi-ton-giatro",
+    "title": "Βόλος: Ξεσπούν οι νοσηλεύτριες για το ψαλίδι που ξεχάστηκε στην κοιλιά ασθενούς - «Θέλουν να βγάλουν λάδι τον γιατρό»",
+    "url": "https://www.newshub.gr/el/ellada/volos-xespoyn-oi-nosileytries-gia-to-psalidi-poy-xechastike-stin-koilia-asthenoys-theloyn-na-vgaloyn-ladi-ton-giatro",
+    "date": "2026-12-18T20:27:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/iatrika-ergaleia-xeirourgeio.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/iatrika-ergaleia-xeirourgeio.jpg",
+    "summary": "Οι νοσηλεύτριες του Νοσοκομείου Βόλου ξεσπούν μετά τις διαδοχικές ΕΔΕ για το χειρουργικό εργαλείο που ξεχάστηκε κατά τη διάρκεια επέμβασης στην κοιλιά ασθενο...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "diki-lyggeridi-amfisvitei-i-oikogeneia-ta-vinteo-poy-paroysiasan-os-allothi-oi-katigoroymenoi-i-diki-synechizetai-stis-14-ianoyarioy",
     "title": "Δίκη Λυγγερίδη: Αμφισβητεί η οικογένεια τα βίντεο που παρουσίασαν ως άλλοθι οι κατηγορούμενοι - Η δίκη συνεχίζεται στις 14 Ιανουαρίου",
     "url": "https://www.newshub.gr/el/ellada/diki-lyggeridi-amfisvitei-i-oikogeneia-ta-vinteo-poy-paroysiasan-os-allothi-oi-katigoroymenoi-i-diki-synechizetai-stis-14-ianoyarioy",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/giorgos-lyggeridis-e1742384131735-1024x614.jpg",
     "summary": "Τη γνησιότητα των αποδεικτικών ψηφιακών μέσων, που κατατέθηκαν στο δικαστήριο σήμερα (18/12) από συνηγόρους υπεράσπισης των κατηγορουμένων, αμφισβητεί η οικο...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "neo-kok-ti-allazei-se-prostima-kai-diplomata-me-kameres-360-kai-tablet-oi-exetaseis-odigisis-yperpsifistike-to-nomoschedio",
@@ -7228,18 +7240,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/rphphphph.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/14-12/rphphphph.jpg",
     "summary": "Μία ακόμη σημαντική δομή κοινωνικής φροντίδας και αλληλεγγύης προστίθεται στο δίκτυο κοινωνικών υπηρεσιών του Δήμου Χανίων, με την έναρξη λειτουργί...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "ta-dentra-tis-agapis-fotizoyn-tin-plateia-mich-katsamani-mia-xechoristi-synantisi-simera-sto-gazi",
-    "title": "Τα «Δέντρα της Αγάπης» φωτίζουν την πλατεία Μιχ. Κατσαμάνη-Μια ξεχωριστή συνάντηση σήμερα στο Γάζι",
-    "url": "https://www.newshub.gr/el/kriti/ta-dentra-tis-agapis-fotizoyn-tin-plateia-mich-katsamani-mia-xechoristi-synantisi-simera-sto-gazi",
-    "date": "2026-12-14T10:05:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/ta-dentra-tes-agapes.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/14-12/ta-dentra-tes-agapes.jpg",
-    "summary": "Στις 18.00 σήμερα το απόγευμα μικροί και μεγάλοι θα έχουν την ευκαιρία να στολίσουν τα «Δέντρα της Αγάπης» στην πλατεία Μιχ. Κατσαμάνη ...",
     "author": null,
     "featured": false
   },
