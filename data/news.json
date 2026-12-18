@@ -1,5 +1,17 @@
 [
   {
+    "id": "kriti-anodos-stis-times-ton-aktoploikon-eisitirion-ton-noemvrio",
+    "title": "Κρήτη: Άνοδος στις τιμές των ακτοπλοϊκών εισιτηρίων τον Νοέμβριο",
+    "url": "https://www.newshub.gr/el/kriti/kriti-anodos-stis-times-ton-aktoploikon-eisitirion-ton-noemvrio",
+    "date": "2026-12-18T17:05:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/limani-hrakleioy.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/limani-hrakleioy.jpg",
+    "summary": "Ήπια άνοδο κατέγραψε το κόστος των ακτοπλοϊκών εισιτηρίων τον Νοέμβριο, με τον γενικό δείκτη τιμών να ενισχύεται κατά 1,7% σε σύγκριση με τον Νοέμβριο του 20...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "xenagoi-kritis-kalesma-symmetochis-stin-kinitopoiisi-gia-ti-diasosi-toy-minoikoy-mnimeioy-ston-lofo-papoyra",
     "title": "Ξεναγοί Κρήτης: Κάλεσμα συμμετοχής στην κινητοποίηση για τη διάσωση του μινωικού μνημείου στον λόφο Παπούρα",
     "url": "https://www.newshub.gr/el/kriti/xenagoi-kritis-kalesma-symmetochis-stin-kinitopoiisi-gia-ti-diasosi-toy-minoikoy-mnimeioy-ston-lofo-papoyra",
@@ -153,7 +165,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/skylos-veltioimeni-768x446.jpg",
     "summary": "Συγκλονίζει η υπόθεση ηλεκτροπληξίας στο Ηράκλειο της Κρήτης, όπου ένας πατέρας και ο γιος του κινδύνευσαν να χάσουν τη ζωή τους, με τον σκύλο της οικογένεια...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "dytiki-attiki-symmoria-arpaze-alysides-laimoy-sta-mesa-metaforas",
@@ -7228,18 +7240,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/demarcheio-1.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/14-12/demarcheio-1.jpg",
     "summary": "Ο Δήμος Χερσονήσου συμμετέχει στην πανελλαδική κινητοποίηση που έχει αποφασίσει η Κεντρική Ένωση Δήμων Ελλάδας (ΚΕΔΕ), με συμβολική αναστολή λειτου...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "syntaxeis-ianoyarioy-2027-noritera-oi-pliromes-me-ayxisi-2-9-ti-allazei-gia-toys-syntaxioychoys",
-    "title": "Συντάξεις Ιανουαρίου 2027: Νωρίτερα οι πληρωμές με αύξηση 2,9% – Τι αλλάζει για τους συνταξιούχους",
-    "url": "https://www.newshub.gr/el/ellada/syntaxeis-ianoyarioy-2027-noritera-oi-pliromes-me-ayxisi-2-9-ti-allazei-gia-toys-syntaxioychoys",
-    "date": "2026-12-14T08:30:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/euro-cheri.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/14-12/euro-cheri.jpg",
-    "summary": "Πριν από τα Χριστούγεννα θα καταβληθούν οι συντάξεις Ιανουαρίου 2027, νωρίτερα από τον καθιερωμένο προγραμματισμό. Οι πληρωμές θα πραγματοποιηθούν την Τρίτη,...",
     "author": null,
     "featured": false
   },
