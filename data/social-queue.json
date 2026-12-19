@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261219122540-news-tromos-se-synaylia-stin-kolomvia-drone-me-ekriktika-epese-pano-se-theates-traymatistikan-63-atoma",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/tromos-se-synaylia-stin-kolomvia-drone-me-ekriktika-epese-pano-se-theates-traymatistikan-63-atoma",
-      "title": "Τρόμος σε συναυλία στην Κολομβία: Drone με εκρηκτικά έπεσε πάνω σε θεατές, τραυματίστηκαν 63 άτομα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/kolo.jpg",
-      "text": "Τρόμος σε συναυλία στην Κολομβία: Drone με εκρηκτικά έπεσε πάνω σε θεατές, τραυματίστηκαν 63 άτομα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-19T12:25:40.210Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/tromos-se-synaylia-stin-kolomvia-drone-me-ekriktika-epese-pano-se-theates-traymatistikan-63-atoma"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261219122540-news-tromos-se-synaylia-stin-kolomvia-drone-me-ekriktika-epese-pano-se-theates-traymatistikan-63-atoma",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/tromos-se-synaylia-stin-kolomvia-drone-me-ekriktika-epese-pano-se-theates-traymatistikan-63-atoma",
+      "title": "Τρόμος σε συναυλία στην Κολομβία: Drone με εκρηκτικά έπεσε πάνω σε θεατές, τραυματίστηκαν 63 άτομα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/kolo.jpg",
+      "text": "Τρόμος σε συναυλία στην Κολομβία: Drone με εκρηκτικά έπεσε πάνω σε θεατές, τραυματίστηκαν 63 άτομα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-19T12:25:40.210Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/tromos-se-synaylia-stin-kolomvia-drone-me-ekriktika-epese-pano-se-theates-traymatistikan-63-atoma",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293802996156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293802996156174",
+          "at": "2026-12-19T12:26:00.703Z"
+        }
+      }
     },
     {
       "id": "20261219122325-news-i-rosia-krata-to-kleidi-gia-ta-f-35-tis-toyrkias-ti-zita-o-poytin-gia-na-pei-to-nai",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122292838514156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292838514156174",
           "at": "2026-12-11T21:02:50.878Z"
-        }
-      }
-    },
-    {
-      "id": "20261211182310-news-kampanaki-ellina-epistimona-gia-tin-kriti-se-periptosi-megaloy-tsoynami-den-eimaste-thorakismenoi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/kampanaki-ellina-epistimona-gia-tin-kriti-se-periptosi-megaloy-tsoynami-den-eimaste-thorakismenoi",
-      "title": "«Καμπανάκι» Έλληνα επιστήμονα για την Κρήτη, «σε περίπτωση μεγάλου τσουνάμι δεν είμαστε θωρακισμένοι»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/chania-xania-1280x853.jpg",
-      "text": "«Καμπανάκι» Έλληνα επιστήμονα για την Κρήτη, «σε περίπτωση μεγάλου τσουνάμι δεν είμαστε θωρακισμένοι»",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-11T18:23:10.490Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/kampanaki-ellina-epistimona-gia-tin-kriti-se-periptosi-megaloy-tsoynami-den-eimaste-thorakismenoi",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292825980156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292825980156174",
-          "at": "2026-12-11T18:23:25.956Z"
         }
       }
     }
