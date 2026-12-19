@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261219183316-news-katadikazei-tin-akrodexia-via-o-aizenkot-epikindyno-na-mpei-fotia-stoys-dromoys-toy-israil",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/katadikazei-tin-akrodexia-via-o-aizenkot-epikindyno-na-mpei-fotia-stoys-dromoys-toy-israil",
-      "title": "Καταδικάζει την ακροδεξιά βία ο Άιζενκοτ: «Επικίνδυνο να \"μπει φωτιά\" στους δρόμους του Ισραήλ»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/israel_protest.jpg",
-      "text": "Καταδικάζει την ακροδεξιά βία ο Άιζενκοτ: «Επικίνδυνο να \"μπει φωτιά\" στους δρόμους του Ισραήλ»",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-19T18:33:16.441Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/katadikazei-tin-akrodexia-via-o-aizenkot-epikindyno-na-mpei-fotia-stoys-dromoys-toy-israil"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261219183316-news-katadikazei-tin-akrodexia-via-o-aizenkot-epikindyno-na-mpei-fotia-stoys-dromoys-toy-israil",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/katadikazei-tin-akrodexia-via-o-aizenkot-epikindyno-na-mpei-fotia-stoys-dromoys-toy-israil",
+      "title": "Καταδικάζει την ακροδεξιά βία ο Άιζενκοτ: «Επικίνδυνο να \"μπει φωτιά\" στους δρόμους του Ισραήλ»",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/israel_protest.jpg",
+      "text": "Καταδικάζει την ακροδεξιά βία ο Άιζενκοτ: «Επικίνδυνο να \"μπει φωτιά\" στους δρόμους του Ισραήλ»",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-19T18:33:16.441Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/katadikazei-tin-akrodexia-via-o-aizenkot-epikindyno-na-mpei-fotia-stoys-dromoys-toy-israil",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293842614156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293842614156174",
+          "at": "2026-12-19T18:33:34.785Z"
+        }
+      }
     },
     {
       "id": "20261219183220-news-pno-anastelletai-i-48ori-apergia-gia-tis-21-kai-22-dekemvrioy",
@@ -4577,29 +4584,6 @@
           "id": "202690759587075_122292843278156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292843278156174",
           "at": "2026-12-11T22:02:22.330Z"
-        }
-      }
-    },
-    {
-      "id": "20261211220021-news-taxisnet-kai-gov-gr-ektos-leitoyrgias-to-savvato-ta-metra-meta-tin-kyvernoepithesi-sti-ggps",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/taxisnet-kai-gov-gr-ektos-leitoyrgias-to-savvato-ta-metra-meta-tin-kyvernoepithesi-sti-ggps",
-      "title": "Taxisnet και Gov.gr εκτός λειτουργίας το Σάββατο: Τα μέτρα μετά την κυβερνοεπίθεση στη ΓΓΠΣ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/tax.jpg",
-      "text": "Taxisnet και Gov.gr εκτός λειτουργίας το Σάββατο: Τα μέτρα μετά την κυβερνοεπίθεση στη ΓΓΠΣ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-11T22:00:21.324Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/taxisnet-kai-gov-gr-ektos-leitoyrgias-to-savvato-ta-metra-meta-tin-kyvernoepithesi-sti-ggps",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292843194156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292843194156174",
-          "at": "2026-12-11T22:00:46.230Z"
         }
       }
     }
