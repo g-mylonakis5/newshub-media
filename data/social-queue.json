@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261219122325-news-i-rosia-krata-to-kleidi-gia-ta-f-35-tis-toyrkias-ti-zita-o-poytin-gia-na-pei-to-nai",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/i-rosia-krata-to-kleidi-gia-ta-f-35-tis-toyrkias-ti-zita-o-poytin-gia-na-pei-to-nai",
-      "title": "Η Ρωσία κρατά το \"κλειδί\" για τα F-35 της Τουρκίας: Τι ζητά ο Πούτιν για να πει το \"ναι\"",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/5c0c8412e17a4b5f858a87ba6944fd52.jpg",
-      "text": "Η Ρωσία κρατά το \"κλειδί\" για τα F-35 της Τουρκίας: Τι ζητά ο Πούτιν για να πει το \"ναι\"",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-19T12:23:25.749Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/i-rosia-krata-to-kleidi-gia-ta-f-35-tis-toyrkias-ti-zita-o-poytin-gia-na-pei-to-nai"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261219122325-news-i-rosia-krata-to-kleidi-gia-ta-f-35-tis-toyrkias-ti-zita-o-poytin-gia-na-pei-to-nai",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/i-rosia-krata-to-kleidi-gia-ta-f-35-tis-toyrkias-ti-zita-o-poytin-gia-na-pei-to-nai",
+      "title": "Η Ρωσία κρατά το \"κλειδί\" για τα F-35 της Τουρκίας: Τι ζητά ο Πούτιν για να πει το \"ναι\"",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/5c0c8412e17a4b5f858a87ba6944fd52.jpg",
+      "text": "Η Ρωσία κρατά το \"κλειδί\" για τα F-35 της Τουρκίας: Τι ζητά ο Πούτιν για να πει το \"ναι\"",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-19T12:23:25.749Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/i-rosia-krata-to-kleidi-gia-ta-f-35-tis-toyrkias-ti-zita-o-poytin-gia-na-pei-to-nai",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293802438156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293802438156174",
+          "at": "2026-12-19T12:23:59.577Z"
+        }
+      }
     },
     {
       "id": "20261219080020-video-TKY2MbRvDRQ",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122292825980156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292825980156174",
           "at": "2026-12-11T18:23:25.956Z"
-        }
-      }
-    },
-    {
-      "id": "20261211181724-news-emanoyel-makron-eythyni-mas-na-prostateysoyme-tin-oykrania-stochos-toy-poytin-i-klimakosi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/emanoyel-makron-eythyni-mas-na-prostateysoyme-tin-oykrania-stochos-toy-poytin-i-klimakosi",
-      "title": "Εμανουέλ Μακρόν: Ευθύνη μας να προστατεύσουμε την Ουκρανία, στόχος του Πούτιν η κλιμάκωση",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/zlensky-macron-xrm.jpg",
-      "text": "Εμανουέλ Μακρόν: Ευθύνη μας να προστατεύσουμε την Ουκρανία, στόχος του Πούτιν η κλιμάκωση",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-11T18:17:24.801Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/emanoyel-makron-eythyni-mas-na-prostateysoyme-tin-oykrania-stochos-toy-poytin-i-klimakosi",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292824912156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292824912156174",
-          "at": "2026-12-11T18:17:46.605Z"
         }
       }
     }
