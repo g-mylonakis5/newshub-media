@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261219122540-news-tromos-se-synaylia-stin-kolomvia-drone-me-ekriktika-epese-pano-se-theates-traymatistikan-63-atoma",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/tromos-se-synaylia-stin-kolomvia-drone-me-ekriktika-epese-pano-se-theates-traymatistikan-63-atoma",
+      "title": "Τρόμος σε συναυλία στην Κολομβία: Drone με εκρηκτικά έπεσε πάνω σε θεατές, τραυματίστηκαν 63 άτομα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/kolo.jpg",
+      "text": "Τρόμος σε συναυλία στην Κολομβία: Drone με εκρηκτικά έπεσε πάνω σε θεατές, τραυματίστηκαν 63 άτομα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-19T12:25:40.210Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/tromos-se-synaylia-stin-kolomvia-drone-me-ekriktika-epese-pano-se-theates-traymatistikan-63-atoma"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
