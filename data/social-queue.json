@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261219063649-news-o-kostas-vardavas-ypopsifios-gia-to-ds-tis-eok-me-to-psifodeltio-toy-panagioti-fasoyla",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/athlitika/o-kostas-vardavas-ypopsifios-gia-to-ds-tis-eok-me-to-psifodeltio-toy-panagioti-fasoyla",
+      "title": "Ο Κώστας Βαρδαβάς υποψήφιος για το ΔΣ της ΕΟΚ , με το ψηφοδέλτιο του Παναγιώτη Φασούλα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/badeok.jpg",
+      "text": "Ο Κώστας Βαρδαβάς υποψήφιος για το ΔΣ της ΕΟΚ , με το ψηφοδέλτιο του Παναγιώτη Φασούλα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-19T06:36:49.288Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/athlitika/o-kostas-vardavas-ypopsifios-gia-to-ds-tis-eok-me-to-psifodeltio-toy-panagioti-fasoyla"
+    },
+    {
       "id": "20261219063631-news-servia-stin-tetrada-ton-ypopsifion-gia-tin-prothypoyrgia-o-proin-dioikitis-tis-kentrikis-trapezas",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/kosmos/servia-stin-tetrada-ton-ypopsifion-gia-tin-prothypoyrgia-o-proin-dioikitis-tis-kentrikis-trapezas",
