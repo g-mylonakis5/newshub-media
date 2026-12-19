@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261219173601-news-oykrania-xana-sto-stochastro-i-gefyra-toy-kerts-ekklisi-zelenski-gia-ekecheiria",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/oykrania-xana-sto-stochastro-i-gefyra-toy-kerts-ekklisi-zelenski-gia-ekecheiria",
+      "title": "Ουκρανία: Ξανά στο στόχαστρο η γέφυρα του Κερτς – Έκκληση Ζελένσκι για εκεχειρία",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/ap26351460123775-1024x683.jpg",
+      "text": "Ουκρανία: Ξανά στο στόχαστρο η γέφυρα του Κερτς – Έκκληση Ζελένσκι για εκεχειρία",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-19T17:36:01.403Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/oykrania-xana-sto-stochastro-i-gefyra-toy-kerts-ekklisi-zelenski-gia-ekecheiria"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
