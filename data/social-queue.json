@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261219181042-news-economist-i-chora-tis-chronias-gia-to-2026",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/economist-i-chora-tis-chronias-gia-to-2026",
+      "title": "Economist: Η «χώρα της χρονιάς» για το 2026",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/hungary.jpg",
+      "text": "Economist: Η «χώρα της χρονιάς» για το 2026",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-19T18:10:42.488Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/economist-i-chora-tis-chronias-gia-to-2026"
+    },
+    {
       "id": "20261219181024-news-elstat-oriaki-meiosi-toy-plithysmoy-stin-ellada-enas-stoys-tesseris-ano-ton-65-eton",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/oikonomia/elstat-oriaki-meiosi-toy-plithysmoy-stin-ellada-enas-stoys-tesseris-ano-ton-65-eton",
