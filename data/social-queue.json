@@ -1,38 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261219181042-news-economist-i-chora-tis-chronias-gia-to-2026",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/economist-i-chora-tis-chronias-gia-to-2026",
-      "title": "Economist: Η «χώρα της χρονιάς» για το 2026",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/hungary.jpg",
-      "text": "Economist: Η «χώρα της χρονιάς» για το 2026",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-19T18:10:42.488Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/economist-i-chora-tis-chronias-gia-to-2026"
-    },
-    {
-      "id": "20261219181024-news-elstat-oriaki-meiosi-toy-plithysmoy-stin-ellada-enas-stoys-tesseris-ano-ton-65-eton",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/elstat-oriaki-meiosi-toy-plithysmoy-stin-ellada-enas-stoys-tesseris-ano-ton-65-eton",
-      "title": "ΕΛΣΤΑΤ: Οριακή μείωση του πληθυσμού στην Ελλάδα-Ένας στους τέσσερις άνω των 65 ετών",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/ellada-plethysmosyh.jpg",
-      "text": "ΕΛΣΤΑΤ: Οριακή μείωση του πληθυσμού στην Ελλάδα-Ένας στους τέσσερις άνω των 65 ετών",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-19T18:10:24.906Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/elstat-oriaki-meiosi-toy-plithysmoy-stin-ellada-enas-stoys-tesseris-ano-ton-65-eton"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -47,6 +15,52 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261219181042-news-economist-i-chora-tis-chronias-gia-to-2026",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/economist-i-chora-tis-chronias-gia-to-2026",
+      "title": "Economist: Η «χώρα της χρονιάς» για το 2026",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/hungary.jpg",
+      "text": "Economist: Η «χώρα της χρονιάς» για το 2026",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-19T18:10:42.488Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/economist-i-chora-tis-chronias-gia-to-2026",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293840316156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293840316156174",
+          "at": "2026-12-19T18:11:28.307Z"
+        }
+      }
+    },
+    {
+      "id": "20261219181024-news-elstat-oriaki-meiosi-toy-plithysmoy-stin-ellada-enas-stoys-tesseris-ano-ton-65-eton",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/elstat-oriaki-meiosi-toy-plithysmoy-stin-ellada-enas-stoys-tesseris-ano-ton-65-eton",
+      "title": "ΕΛΣΤΑΤ: Οριακή μείωση του πληθυσμού στην Ελλάδα-Ένας στους τέσσερις άνω των 65 ετών",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/ellada-plethysmosyh.jpg",
+      "text": "ΕΛΣΤΑΤ: Οριακή μείωση του πληθυσμού στην Ελλάδα-Ένας στους τέσσερις άνω των 65 ετών",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-19T18:10:24.906Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/elstat-oriaki-meiosi-toy-plithysmoy-stin-ellada-enas-stoys-tesseris-ano-ton-65-eton",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293840334156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293840334156174",
+          "at": "2026-12-19T18:11:31.379Z"
+        }
+      }
     },
     {
       "id": "20261219173601-news-oykrania-xana-sto-stochastro-i-gefyra-toy-kerts-ekklisi-zelenski-gia-ekecheiria",
@@ -4569,52 +4583,6 @@
           "id": "202690759587075_122292841886156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292841886156174",
           "at": "2026-12-11T21:45:07.213Z"
-        }
-      }
-    },
-    {
-      "id": "20261211214405-news-pothen-esches-ti-allazei-me-ti-syndesi-stin-platforma-i-nea-diadikasia",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/pothen-esches-ti-allazei-me-ti-syndesi-stin-platforma-i-nea-diadikasia",
-      "title": "Πόθεν Έσχες: Τι αλλάζει με τη σύνδεση στην πλατφόρμα – Η νέα διαδικασία",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/pothen_144859.jpg",
-      "text": "Πόθεν Έσχες: Τι αλλάζει με τη σύνδεση στην πλατφόρμα – Η νέα διαδικασία",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-11T21:44:05.009Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/pothen-esches-ti-allazei-me-ti-syndesi-stin-platforma-i-nea-diadikasia",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292841790156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292841790156174",
-          "at": "2026-12-11T21:44:26.021Z"
-        }
-      }
-    },
-    {
-      "id": "20261211214243-news-kriti-pos-ta-xenodocheia-kerdizoyn-tin-empistosyni-ton-toyriston",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/kriti-pos-ta-xenodocheia-kerdizoyn-tin-empistosyni-ton-toyriston",
-      "title": "Κρήτη: Πώς τα ξενοδοχεία κερδίζουν την εμπιστοσύνη των τουριστών",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/5-12/xenodocheio-domatio-kale.jpg",
-      "text": "Κρήτη: Πώς τα ξενοδοχεία κερδίζουν την εμπιστοσύνη των τουριστών",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-11T21:42:43.056Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/kriti-pos-ta-xenodocheia-kerdizoyn-tin-empistosyni-ton-toyriston",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292841700156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292841700156174",
-          "at": "2026-12-11T21:43:02.507Z"
         }
       }
     }
