@@ -1,5 +1,17 @@
 [
   {
+    "id": "epeisodia-sta-tirana-stis-floges-o-eortastikos-diakosmos",
+    "title": "Επεισόδια στα Τίρανα - Στις φλόγες ο εορταστικός διάκοσμος",
+    "url": "https://www.newshub.gr/el/kosmos/epeisodia-sta-tirana-stis-floges-o-eortastikos-diakosmos",
+    "date": "2026-12-19T20:08:00.000Z",
+    "category": "Κόσμος",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/tirana.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/19-12/tirana.jpg",
+    "summary": "Νέα επεισόδια σημειώθηκαν το Σάββατο στα Τίρανα, κατά τη διάρκεια αντικυβερνητικής διαδήλωσης, με ομάδες διαδηλωτών να εκτοξεύουν βόμβες μολότοφ εναντίον τ...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "new-york-times-oi-ipa-deichnoyn-ti-rosia-gia-tis-fonikes-ekrixeis-sto-ergostasio-pyromachikon-sti-servia",
     "title": "New York Times: Οι ΗΠΑ «δείχνουν» τη Ρωσία για τις φονικές εκρήξεις στο εργοστάσιο πυρομαχικών στη Σερβία",
     "url": "https://www.newshub.gr/el/kosmos/new-york-times-oi-ipa-deichnoyn-ti-rosia-gia-tis-fonikes-ekrixeis-sto-ergostasio-pyromachikon-sti-servia",
@@ -7236,18 +7248,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/alki_zei-2.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/15-12/alki_zei-2.jpg",
     "summary": "Η Άλκη Ζέη ήταν πολυμεταφρασμένη και πολυβραβευμένη συγγραφέας βιβλίων παιδικής και εφηβικής λογοτεχνίας. Άφησε παρακαταθήκη στην παγκόσμια παιδική λογοτεχνί...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "se-ypsilo-dyo-minon-i-timi-tis-akatergastis-zacharis",
-    "title": "Σε υψηλό δύο μηνών η τιμή της ακατέργαστης ζάχαρης",
-    "url": "https://www.newshub.gr/el/oikonomia/se-ypsilo-dyo-minon-i-timi-tis-akatergastis-zacharis",
-    "date": "2026-12-15T05:52:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/rthtrn.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/15-12/rthtrn.jpg",
-    "summary": "Τα συμβόλαια μελλοντικής εκπλήρωσης της ακατέργαστης ζάχαρης σημείωσαν άνοδο σήμερα Δευτέρα, αφού η Ινδία χαλάρωσε τους κανονισμούς εισαγωγής, σηματοδοτώντας...",
     "author": null,
     "featured": false
   },
