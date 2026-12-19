@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261219154403-news-apokryptografisan-me-techniti-noimosyni-vavyloniako-epos-3-000-eton-kai-apokalypsan-to-katastrofiko-schedio-enos-theoy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/istoria-politismos/apokryptografisan-me-techniti-noimosyni-vavyloniako-epos-3-000-eton-kai-apokalypsan-to-katastrofiko-schedio-enos-theoy",
-      "title": "Αποκρυπτογράφησαν με Τεχνητή Νοημοσύνη βαβυλωνιακό έπος 3.000 ετών και αποκάλυψαν το καταστροφικό σχέδιο ενός θεού",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/babylona-epos1.jpg",
-      "text": "Αποκρυπτογράφησαν με Τεχνητή Νοημοσύνη βαβυλωνιακό έπος 3.000 ετών και αποκάλυψαν το καταστροφικό σχέδιο ενός θεού",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-19T15:44:03.453Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/istoria-politismos/apokryptografisan-me-techniti-noimosyni-vavyloniako-epos-3-000-eton-kai-apokalypsan-to-katastrofiko-schedio-enos-theoy"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261219154403-news-apokryptografisan-me-techniti-noimosyni-vavyloniako-epos-3-000-eton-kai-apokalypsan-to-katastrofiko-schedio-enos-theoy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/istoria-politismos/apokryptografisan-me-techniti-noimosyni-vavyloniako-epos-3-000-eton-kai-apokalypsan-to-katastrofiko-schedio-enos-theoy",
+      "title": "Αποκρυπτογράφησαν με Τεχνητή Νοημοσύνη βαβυλωνιακό έπος 3.000 ετών και αποκάλυψαν το καταστροφικό σχέδιο ενός θεού",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/babylona-epos1.jpg",
+      "text": "Αποκρυπτογράφησαν με Τεχνητή Νοημοσύνη βαβυλωνιακό έπος 3.000 ετών και αποκάλυψαν το καταστροφικό σχέδιο ενός θεού",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-19T15:44:03.453Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/istoria-politismos/apokryptografisan-me-techniti-noimosyni-vavyloniako-epos-3-000-eton-kai-apokalypsan-to-katastrofiko-schedio-enos-theoy",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293824338156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293824338156174",
+          "at": "2026-12-19T15:44:24.164Z"
+        }
+      }
     },
     {
       "id": "20261219122802-news-pothen-esches-eos-tis-14-ianoyarioy-anoichti-i-platforma-meta-tis-kyvernoepitheseis",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122292838454156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292838454156174",
           "at": "2026-12-11T21:02:44.626Z"
-        }
-      }
-    },
-    {
-      "id": "20261211210048-news-metanastes-vrethikan-oi-diakinites-ton-proigoymenon-karavanion-8",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/metanastes-vrethikan-oi-diakinites-ton-proigoymenon-karavanion-8",
-      "title": "Μετανάστες: Βρέθηκαν οι διακινητές των προηγούμενων καραβανιών",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/metanastesssssssssss.jpg",
-      "text": "Μετανάστες: Βρέθηκαν οι διακινητές των προηγούμενων καραβανιών",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-11T21:00:48.143Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/metanastes-vrethikan-oi-diakinites-ton-proigoymenon-karavanion-8",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292838478156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292838478156174",
-          "at": "2026-12-11T21:02:47.243Z"
         }
       }
     }
