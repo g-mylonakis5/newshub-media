@@ -1,6 +1,21 @@
 {
   "posts": [
     {
+      "id": "20261219080020-video-TKY2MbRvDRQ",
+      "kind": "video",
+      "ref": "TKY2MbRvDRQ",
+      "title": "Στέλιος Ιατρού: Πόλεμος με «τεχνητή κρίση», το ΝΑΤΟ & η στρατηγική του «ρωσικού εδάφους»! (Μέρος Β)",
+      "image": "https://i.ytimg.com/vi/TKY2MbRvDRQ/maxresdefault.jpg",
+      "text": "Στέλιος Ιατρού: Πόλεμος με «τεχνητή κρίση», το ΝΑΤΟ & η στρατηγική του «ρωσικού εδάφους»! (Μέρος Β)",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-19T08:00:20.549Z",
+      "by": ""
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
