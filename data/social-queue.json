@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261219173423-news-alexis-tsipras-symparataxi-gia-ti-logodosia-apenanti-sto-foro-diafthoras-pente-desmeyseis-gia-ti-diafaneia",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/alexis-tsipras-symparataxi-gia-ti-logodosia-apenanti-sto-foro-diafthoras-pente-desmeyseis-gia-ti-diafaneia",
+      "title": "Αλέξης Τσίπρας: Συμπαράταξη για τη λογοδοσία απέναντι στο «φόρο διαφθοράς», πέντε δεσμεύσεις για τη διαφάνεια",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/maketa-tsipras.jpg",
+      "text": "Αλέξης Τσίπρας: Συμπαράταξη για τη λογοδοσία απέναντι στο «φόρο διαφθοράς», πέντε δεσμεύσεις για τη διαφάνεια",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-19T17:34:23.882Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/alexis-tsipras-symparataxi-gia-ti-logodosia-apenanti-sto-foro-diafthoras-pente-desmeyseis-gia-ti-diafaneia"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
