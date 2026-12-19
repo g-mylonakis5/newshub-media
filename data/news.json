@@ -1,5 +1,17 @@
 [
   {
+    "id": "fovoi-gia-tin-agora-ergasias-i-ai-pairnei-tis-doyleies-ton-neon",
+    "title": "Φόβοι για την αγορά εργασίας - Η Ai παίρνει τις δουλειές των νέων",
+    "url": "https://www.newshub.gr/el/tech-hub/fovoi-gia-tin-agora-ergasias-i-ai-pairnei-tis-doyleies-ton-neon",
+    "date": "2026-12-19T20:23:00.000Z",
+    "category": "Tech-Hub",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/ai.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/19-12/ai.jpg",
+    "summary": "Οι θέσεις εισαγωγικού επιπέδου συρρικνώνονται, οι εταιρείες περιορίζουν τις προσλήψεις αποφοίτων και η τεχνητή νοημοσύνη αναλαμβάνει εργασίες που μέχρι πρόσφ...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "i-eyp-itan-ekeini-poy-promitheytike-kai-chrisimopoiise-to-logismiko-parakoloythisis-epimenei-o-ntilian",
     "title": "Η ΕΥΠ ήταν εκείνη που προμηθεύτηκε και χρησιμοποίησε το λογισμικό παρακολούθησης, επιμένει ο Ντίλιαν",
     "url": "https://www.newshub.gr/el/ellada/i-eyp-itan-ekeini-poy-promitheytike-kai-chrisimopoiise-to-logismiko-parakoloythisis-epimenei-o-ntilian",
@@ -7236,18 +7248,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/ekloges-kalpeeee.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/15-12/ekloges-kalpeeee.jpg",
     "summary": "Η απόφαση του Κυριάκου Μητσοτάκη, για εκλογές άμεσα θεωρείται «ειλημμένη», όμως «γρίφος» παραμένει το πότε θα ανακοινώσει την προσφυγ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "simera-anoigei-i-platforma-gia-tin-epidotisi-kaysimon-ton-alieon",
-    "title": "Σήμερα ανοίγει η πλατφόρμα για την επιδότηση καυσίμων των αλιέων",
-    "url": "https://www.newshub.gr/el/ellada/simera-anoigei-i-platforma-gia-tin-epidotisi-kaysimon-ton-alieon",
-    "date": "2026-12-15T06:09:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/alieia2.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/15-12/alieia2.jpg",
-    "summary": "Σημερα ανοίγει η πλατφόρμα για την επιδότηση των καυσίμων στους αλιείς, ενώ συνολικά περίπου 30 εκατομμύρια ευρώ αναμένεται να κατευθυνθούν στους αλιείς εντό...",
     "author": null,
     "featured": false
   },
