@@ -1,38 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261219063051-news-katheta-antithetos-o-dikigorikos-syllogos-irakleioy-stin-emploki-idioton-ston-elegcho-ktimatologikon-praxeon",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/katheta-antithetos-o-dikigorikos-syllogos-irakleioy-stin-emploki-idioton-ston-elegcho-ktimatologikon-praxeon",
-      "title": "Κάθετα αντίθετος ο Δικηγορικός Σύλλογος Ηρακλείου στην εμπλοκή ιδιωτών στον έλεγχο κτηματολογικών πράξεων",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/ktimatologio-768x540.jpg",
-      "text": "Κάθετα αντίθετος ο Δικηγορικός Σύλλογος Ηρακλείου στην εμπλοκή ιδιωτών στον έλεγχο κτηματολογικών πράξεων",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-19T06:30:51.921Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/katheta-antithetos-o-dikigorikos-syllogos-irakleioy-stin-emploki-idioton-ston-elegcho-ktimatologikon-praxeon"
-    },
-    {
-      "id": "20261219063023-news-epikindyna-apovlita-i-dyskoli-exisosi-tis-aporrypansis-ta-dyo-peristatika-stin-kriti-gia-ta-opoia-organothike-exeidikeymeni-epicheirisi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/epikindyna-apovlita-i-dyskoli-exisosi-tis-aporrypansis-ta-dyo-peristatika-stin-kriti-gia-ta-opoia-organothike-exeidikeymeni-epicheirisi",
-      "title": "Επικίνδυνα απόβλητα-Η δύσκολη εξίσωση της απορρύπανσης-Τα δυο περιστατικά στην Κρήτη για τα οποία οργανώθηκε εξειδικευμένη επιχείρηση",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/amiantos-600-x-350.jpg",
-      "text": "Επικίνδυνα απόβλητα-Η δύσκολη εξίσωση της απορρύπανσης-Τα δυο περιστατικά στην Κρήτη για τα οποία οργανώθηκε εξειδικευμένη επιχείρηση",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-19T06:30:23.340Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/epikindyna-apovlita-i-dyskoli-exisosi-tis-aporrypansis-ta-dyo-peristatika-stin-kriti-gia-ta-opoia-organothike-exeidikeymeni-epicheirisi"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -47,6 +15,52 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261219063051-news-katheta-antithetos-o-dikigorikos-syllogos-irakleioy-stin-emploki-idioton-ston-elegcho-ktimatologikon-praxeon",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/katheta-antithetos-o-dikigorikos-syllogos-irakleioy-stin-emploki-idioton-ston-elegcho-ktimatologikon-praxeon",
+      "title": "Κάθετα αντίθετος ο Δικηγορικός Σύλλογος Ηρακλείου στην εμπλοκή ιδιωτών στον έλεγχο κτηματολογικών πράξεων",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/ktimatologio-768x540.jpg",
+      "text": "Κάθετα αντίθετος ο Δικηγορικός Σύλλογος Ηρακλείου στην εμπλοκή ιδιωτών στον έλεγχο κτηματολογικών πράξεων",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-19T06:30:51.921Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/katheta-antithetos-o-dikigorikos-syllogos-irakleioy-stin-emploki-idioton-ston-elegcho-ktimatologikon-praxeon",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293775804156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293775804156174",
+          "at": "2026-12-19T06:31:17.232Z"
+        }
+      }
+    },
+    {
+      "id": "20261219063023-news-epikindyna-apovlita-i-dyskoli-exisosi-tis-aporrypansis-ta-dyo-peristatika-stin-kriti-gia-ta-opoia-organothike-exeidikeymeni-epicheirisi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/epikindyna-apovlita-i-dyskoli-exisosi-tis-aporrypansis-ta-dyo-peristatika-stin-kriti-gia-ta-opoia-organothike-exeidikeymeni-epicheirisi",
+      "title": "Επικίνδυνα απόβλητα-Η δύσκολη εξίσωση της απορρύπανσης-Τα δυο περιστατικά στην Κρήτη για τα οποία οργανώθηκε εξειδικευμένη επιχείρηση",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/amiantos-600-x-350.jpg",
+      "text": "Επικίνδυνα απόβλητα-Η δύσκολη εξίσωση της απορρύπανσης-Τα δυο περιστατικά στην Κρήτη για τα οποία οργανώθηκε εξειδικευμένη επιχείρηση",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-19T06:30:23.340Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/epikindyna-apovlita-i-dyskoli-exisosi-tis-aporrypansis-ta-dyo-peristatika-stin-kriti-gia-ta-opoia-organothike-exeidikeymeni-epicheirisi",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293775816156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293775816156174",
+          "at": "2026-12-19T06:31:19.838Z"
+        }
+      }
     },
     {
       "id": "20261219060542-news-diplo-chtypima-tis-aade-kataschethikan-390-kila-kannavis-apo-ton-kanada-cheiropedes-se-oikogeneiaki-symmoria",
@@ -4569,52 +4583,6 @@
           "id": "202690759587075_122292822932156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292822932156174",
           "at": "2026-12-11T17:58:09.507Z"
-        }
-      }
-    },
-    {
-      "id": "20261211175721-news-ypoyrgoi-toy-netaniachoy-arnoyntai-tin-paradosi-paralavi-den-einai-nomimoi-oi-diadochoi-mas",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/ypoyrgoi-toy-netaniachoy-arnoyntai-tin-paradosi-paralavi-den-einai-nomimoi-oi-diadochoi-mas",
-      "title": "Υπουργοί του Νετανιάχου αρνούνται την παράδοση-παραλαβή: «Δεν είναι νόμιμοι οι διάδοχοί μας»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/gvir_smotrich.jpg",
-      "text": "Υπουργοί του Νετανιάχου αρνούνται την παράδοση-παραλαβή: «Δεν είναι νόμιμοι οι διάδοχοί μας»",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-11T17:57:21.353Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/ypoyrgoi-toy-netaniachoy-arnoyntai-tin-paradosi-paralavi-den-einai-nomimoi-oi-diadochoi-mas",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292822944156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292822944156174",
-          "at": "2026-12-11T17:58:12.895Z"
-        }
-      }
-    },
-    {
-      "id": "20261211170530-news-christoforos-papakaliatis-gia-to-maestro-theoroysa-oti-stoys-iroes-axize-ena-kalytero-finale",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/sugar/christoforos-papakaliatis-gia-to-maestro-theoroysa-oti-stoys-iroes-axize-ena-kalytero-finale",
-      "title": "Χριστόφορος Παπακαλιάτης για το “maestro: «Θεωρούσα ότι στους ήρωες άξιζε ένα καλύτερο φινάλε»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/papakaliates-chr.jpg",
-      "text": "Χριστόφορος Παπακαλιάτης για το “maestro: «Θεωρούσα ότι στους ήρωες άξιζε ένα καλύτερο φινάλε»",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-11T17:05:30.169Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/sugar/christoforos-papakaliatis-gia-to-maestro-theoroysa-oti-stoys-iroes-axize-ena-kalytero-finale",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292816536156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292816536156174",
-          "at": "2026-12-11T17:05:48.134Z"
         }
       }
     }
