@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261219213148-news-opeka-pote-plironetai-to-elachisto-eggyimeno-eisodima-gia-ton-dekemvrio-toy-2026",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/opeka-pote-plironetai-to-elachisto-eggyimeno-eisodima-gia-ton-dekemvrio-toy-2026",
+      "title": "ΟΠΕΚΑ: Πότε πληρώνεται το ελάχιστο εγγυημένο εισόδημα για τον Δεκέμβριο του 2026",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/epidomata2.jpg",
+      "text": "ΟΠΕΚΑ: Πότε πληρώνεται το ελάχιστο εγγυημένο εισόδημα για τον Δεκέμβριο του 2026",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-19T21:31:48.219Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/oikonomia/opeka-pote-plironetai-to-elachisto-eggyimeno-eisodima-gia-ton-dekemvrio-toy-2026"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
