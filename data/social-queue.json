@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261219183220-news-pno-anastelletai-i-48ori-apergia-gia-tis-21-kai-22-dekemvrioy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/pno-anastelletai-i-48ori-apergia-gia-tis-21-kai-22-dekemvrioy",
-      "title": "ΠΝΟ: Αναστέλλεται η 48ωρη απεργία για τις 21 και 22 Δεκεμβρίου",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/limani-peiraia.jpg",
-      "text": "ΠΝΟ: Αναστέλλεται η 48ωρη απεργία για τις 21 και 22 Δεκεμβρίου",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-19T18:32:20.788Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/pno-anastelletai-i-48ori-apergia-gia-tis-21-kai-22-dekemvrioy"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261219183220-news-pno-anastelletai-i-48ori-apergia-gia-tis-21-kai-22-dekemvrioy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/pno-anastelletai-i-48ori-apergia-gia-tis-21-kai-22-dekemvrioy",
+      "title": "ΠΝΟ: Αναστέλλεται η 48ωρη απεργία για τις 21 και 22 Δεκεμβρίου",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/limani-peiraia.jpg",
+      "text": "ΠΝΟ: Αναστέλλεται η 48ωρη απεργία για τις 21 και 22 Δεκεμβρίου",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-19T18:32:20.788Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/pno-anastelletai-i-48ori-apergia-gia-tis-21-kai-22-dekemvrioy",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293842464156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293842464156174",
+          "at": "2026-12-19T18:32:41.224Z"
+        }
+      }
     },
     {
       "id": "20261219181042-news-economist-i-chora-tis-chronias-gia-to-2026",
@@ -4577,28 +4584,6 @@
           "id": "202690759587075_122292843194156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292843194156174",
           "at": "2026-12-11T22:00:46.230Z"
-        }
-      }
-    },
-    {
-      "id": "20261211214445-video-bTWSF5J0z9w",
-      "kind": "video",
-      "ref": "bTWSF5J0z9w",
-      "title": "Γιώργος Μενεσιάν: Αρμενία, από τη σφαίρα επιρροής της Ρωσίας, στην «αγκαλιά» ΗΠΑ και Τουρκίας!",
-      "image": "https://i.ytimg.com/vi/bTWSF5J0z9w/maxresdefault.jpg",
-      "text": "Γιώργος Μενεσιάν: Αρμενία, από τη σφαίρα επιρροής της Ρωσίας, στην «αγκαλιά» ΗΠΑ και Τουρκίας!",
-      "targets": [
-        "facebook"
-      ],
-      "status": "done",
-      "at": "2026-12-11T21:44:45.659Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://newshubmedia.gr/video/bTWSF5J0z9w-giorgos-menesian-armenia-apo-ti-sfaira-epirrois-tis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292841886156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292841886156174",
-          "at": "2026-12-11T21:45:07.213Z"
         }
       }
     }
