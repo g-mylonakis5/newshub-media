@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261219181024-news-elstat-oriaki-meiosi-toy-plithysmoy-stin-ellada-enas-stoys-tesseris-ano-ton-65-eton",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/elstat-oriaki-meiosi-toy-plithysmoy-stin-ellada-enas-stoys-tesseris-ano-ton-65-eton",
+      "title": "ΕΛΣΤΑΤ: Οριακή μείωση του πληθυσμού στην Ελλάδα-Ένας στους τέσσερις άνω των 65 ετών",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/ellada-plethysmosyh.jpg",
+      "text": "ΕΛΣΤΑΤ: Οριακή μείωση του πληθυσμού στην Ελλάδα-Ένας στους τέσσερις άνω των 65 ετών",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-19T18:10:24.906Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/elstat-oriaki-meiosi-toy-plithysmoy-stin-ellada-enas-stoys-tesseris-ano-ton-65-eton"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
