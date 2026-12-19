@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261219063023-news-epikindyna-apovlita-i-dyskoli-exisosi-tis-aporrypansis-ta-dyo-peristatika-stin-kriti-gia-ta-opoia-organothike-exeidikeymeni-epicheirisi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/epikindyna-apovlita-i-dyskoli-exisosi-tis-aporrypansis-ta-dyo-peristatika-stin-kriti-gia-ta-opoia-organothike-exeidikeymeni-epicheirisi",
+      "title": "Επικίνδυνα απόβλητα-Η δύσκολη εξίσωση της απορρύπανσης-Τα δυο περιστατικά στην Κρήτη για τα οποία οργανώθηκε εξειδικευμένη επιχείρηση",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/amiantos-600-x-350.jpg",
+      "text": "Επικίνδυνα απόβλητα-Η δύσκολη εξίσωση της απορρύπανσης-Τα δυο περιστατικά στην Κρήτη για τα οποία οργανώθηκε εξειδικευμένη επιχείρηση",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-19T06:30:23.340Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/epikindyna-apovlita-i-dyskoli-exisosi-tis-aporrypansis-ta-dyo-peristatika-stin-kriti-gia-ta-opoia-organothike-exeidikeymeni-epicheirisi"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
