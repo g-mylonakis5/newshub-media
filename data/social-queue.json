@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261219213258-news-to-kalytero-apovlito-einai-ayto-poy-den-dimioyrgithike-pote",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/apopseis/to-kalytero-apovlito-einai-ayto-poy-den-dimioyrgithike-pote",
-      "title": "Το καλύτερο απόβλητο είναι αυτό που δεν δημιουργήθηκε ποτέ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/chania-pole-limani.jpg",
-      "text": "Το καλύτερο απόβλητο είναι αυτό που δεν δημιουργήθηκε ποτέ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-19T21:32:58.680Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/apopseis/to-kalytero-apovlito-einai-ayto-poy-den-dimioyrgithike-pote"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261219213258-news-to-kalytero-apovlito-einai-ayto-poy-den-dimioyrgithike-pote",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/apopseis/to-kalytero-apovlito-einai-ayto-poy-den-dimioyrgithike-pote",
+      "title": "Το καλύτερο απόβλητο είναι αυτό που δεν δημιουργήθηκε ποτέ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/chania-pole-limani.jpg",
+      "text": "Το καλύτερο απόβλητο είναι αυτό που δεν δημιουργήθηκε ποτέ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-19T21:32:58.680Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/apopseis/to-kalytero-apovlito-einai-ayto-poy-den-dimioyrgithike-pote",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293860968156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293860968156174",
+          "at": "2026-12-19T21:33:20.122Z"
+        }
+      }
     },
     {
       "id": "20261219213148-news-opeka-pote-plironetai-to-elachisto-eggyimeno-eisodima-gia-ton-dekemvrio-toy-2026",
@@ -4578,28 +4585,6 @@
           "id": "202690759587075_122292883934156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292883934156174",
           "at": "2026-12-12T06:29:53.417Z"
-        }
-      }
-    },
-    {
-      "id": "20261211220240-news-mparaz-exagoron-ston-xenodocheiako-klado-ta-deals-poy-ekleisan-i-eikona-stin-kriti",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/mparaz-exagoron-ston-xenodocheiako-klado-ta-deals-poy-ekleisan-i-eikona-stin-kriti",
-      "title": "Μπαράζ εξαγορών στον ξενοδοχειακό κλάδο-Τα Deals που έκλεισαν-Η εικόνα στην Κρήτη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/out-of-the-blue-capsis.jpg",
-      "text": "Μπαράζ εξαγορών στον ξενοδοχειακό κλάδο-Τα Deals που έκλεισαν-Η εικόνα στην Κρήτη",
-      "targets": [
-        "facebook"
-      ],
-      "status": "done",
-      "at": "2026-12-11T22:02:40.688Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/mparaz-exagoron-ston-xenodocheiako-klado-ta-deals-poy-ekleisan-i-eikona-stin-kriti",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292843326156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292843326156174",
-          "at": "2026-12-11T22:03:00.799Z"
         }
       }
     }
