@@ -1,5 +1,17 @@
 [
   {
+    "id": "irakleio-se-rythmoys-giorton-i-agora-analytika-to-eortastiko-orario-ti-epilegoyn-oi-katanalotes",
+    "title": "Ηράκλειο: Σε ρυθμούς γιορτών η αγορά, αναλυτικά το εορταστικό ωράριο  - Τι επιλέγουν οι καταναλωτές",
+    "url": "https://www.newshub.gr/el/kriti/irakleio-se-rythmoys-giorton-i-agora-analytika-to-eortastiko-orario-ti-epilegoyn-oi-katanalotes",
+    "date": "2026-12-19T12:44:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/agora-katastemata-christougenna-brady.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/19-12/agora-katastemata-christougenna-brady.jpg",
+    "summary": "Με διευρυμένο ωράριο λειτουργεί η αγορά του Ηρακλείου αυτό το Σαββατοκύριακο, καθώς οι καταναλωτές μπαίνουν στην τελική ευθεία για τις χριστουγεννιάτικες αγο...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "ke-syriza-den-nomimopoioyme-tin-synechisi-tis-diadikasias-eipe-o-polakis-zita-armodiotites-metavatikoy-proedroy",
     "title": "ΚΕ ΣΥΡΙΖΑ: «Δεν νομιμοποιούμε την συνέχιση της διαδικασίας» είπε ο Πολάκης  - Ζητά αρμοδιότητες μεταβατικού προέδρου",
     "url": "https://www.newshub.gr/el/politiki/ke-syriza-den-nomimopoioyme-tin-synechisi-tis-diadikasias-eipe-o-polakis-zita-armodiotites-metavatikoy-proedroy",
@@ -93,7 +105,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/19-12/chionia.jpg",
     "summary": "Μια εντυπωσιακή εικόνα της χιονισμένης Κρήτης από ψηλά καταγράφουν οι ευρωπαϊκοί δορυφόροι Sentinel-2, σε μια τρισδιάστατη εικονική πτήση που ξεκινά από τη Σ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "nd-anakoinothikan-oi-epta-neoi-grammateis-pros-tin-teliki-eytheia-tis-deyteris-kyvernitikis-thiteias",
@@ -7240,18 +7252,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/dendiasboulh3-xrm.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/14-12/dendiasboulh3-xrm.jpg",
     "summary": "Τα σενάρια της πρόωρης προσφυγής στις κάλπες τέθηκαν στο επίκεντρο της συζήτησης που είχε ο κ. Νίκος Δένδιας με δημοσιογράφους στην αίθουσα των κοινοβουλευτι...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "symvoliko-kleisimo-ton-ypiresion-toy-dimoy-agioy-nikolaoy-ayrio-triti-symmetochi-stin-panelladiki-kinitopoiisi-tis-kede",
-    "title": "Συμβολικό κλείσιμο των υπηρεσιών του Δήμου Αγίου Νικολάου αύριο Τρίτη – Συμμετοχή στην πανελλαδική κινητοποίηση της ΚΕΔΕ",
-    "url": "https://www.newshub.gr/el/kriti/symvoliko-kleisimo-ton-ypiresion-toy-dimoy-agioy-nikolaoy-ayrio-triti-symmetochi-stin-panelladiki-kinitopoiisi-tis-kede",
-    "date": "2026-12-14T16:32:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/dhmos-agioy-nikolaoy.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/14-12/dhmos-agioy-nikolaoy.jpg",
-    "summary": "Σε εφαρμογή των αποφάσεων του Τακτικού Συνεδρίου της Κεντρικής Ένωσης Δήμων Ελλάδας (ΚΕΔΕ), ο Δήμος Αγίου Νικολάου συμμετέχει στην πανελλαδική κινητοποίηση τ...",
     "author": null,
     "featured": false
   },
