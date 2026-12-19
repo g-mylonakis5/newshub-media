@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261219060542-news-diplo-chtypima-tis-aade-kataschethikan-390-kila-kannavis-apo-ton-kanada-cheiropedes-se-oikogeneiaki-symmoria",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/diplo-chtypima-tis-aade-kataschethikan-390-kila-kannavis-apo-ton-kanada-cheiropedes-se-oikogeneiaki-symmoria",
-      "title": "Διπλό «χτύπημα» της ΑΑΔΕ: Κατασχέθηκαν 390 κιλά κάνναβης από τον Καναδά-Χειροπέδες σε «οικογενειακή» συμμορία",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/maketa-narkotika-1.jpg",
-      "text": "Διπλό «χτύπημα» της ΑΑΔΕ: Κατασχέθηκαν 390 κιλά κάνναβης από τον Καναδά-Χειροπέδες σε «οικογενειακή» συμμορία",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-19T06:05:42.575Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/diplo-chtypima-tis-aade-kataschethikan-390-kila-kannavis-apo-ton-kanada-cheiropedes-se-oikogeneiaki-symmoria"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261219060542-news-diplo-chtypima-tis-aade-kataschethikan-390-kila-kannavis-apo-ton-kanada-cheiropedes-se-oikogeneiaki-symmoria",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/diplo-chtypima-tis-aade-kataschethikan-390-kila-kannavis-apo-ton-kanada-cheiropedes-se-oikogeneiaki-symmoria",
+      "title": "Διπλό «χτύπημα» της ΑΑΔΕ: Κατασχέθηκαν 390 κιλά κάνναβης από τον Καναδά-Χειροπέδες σε «οικογενειακή» συμμορία",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/maketa-narkotika-1.jpg",
+      "text": "Διπλό «χτύπημα» της ΑΑΔΕ: Κατασχέθηκαν 390 κιλά κάνναβης από τον Καναδά-Χειροπέδες σε «οικογενειακή» συμμορία",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-19T06:05:42.575Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/diplo-chtypima-tis-aade-kataschethikan-390-kila-kannavis-apo-ton-kanada-cheiropedes-se-oikogeneiaki-symmoria",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293773722156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293773722156174",
+          "at": "2026-12-19T06:06:02.622Z"
+        }
+      }
     },
     {
       "id": "20261218181511-news-kyvernoepitheseis-se-epicheiriseis-kai-dimosioys-organismoys-stin-ispania",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122292816536156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292816536156174",
           "at": "2026-12-11T17:05:48.134Z"
-        }
-      }
-    },
-    {
-      "id": "20261211170457-news-anoikti-ekdilosi-tis-perifereias-kritis-gia-tin-kainotomo-epicheirimatikotita-sto-elmepa",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/anoikti-ekdilosi-tis-perifereias-kritis-gia-tin-kainotomo-epicheirimatikotita-sto-elmepa",
-      "title": "Ανοικτή εκδήλωση της Περιφέρειας Κρήτης  για την καινοτόμο επιχειρηματικότητα στο ΕΛΜΕΠΑ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/apo-tis-idees-2026-1024x576.jpg",
-      "text": "Ανοικτή εκδήλωση της Περιφέρειας Κρήτης  για την καινοτόμο επιχειρηματικότητα στο ΕΛΜΕΠΑ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-11T17:04:57.605Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/anoikti-ekdilosi-tis-perifereias-kritis-gia-tin-kainotomo-epicheirimatikotita-sto-elmepa",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292816554156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292816554156174",
-          "at": "2026-12-11T17:05:51.185Z"
         }
       }
     }
