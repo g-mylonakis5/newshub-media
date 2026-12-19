@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261219080020-video-TKY2MbRvDRQ",
-      "kind": "video",
-      "ref": "TKY2MbRvDRQ",
-      "title": "Στέλιος Ιατρού: Πόλεμος με «τεχνητή κρίση», το ΝΑΤΟ & η στρατηγική του «ρωσικού εδάφους»! (Μέρος Β)",
-      "image": "https://i.ytimg.com/vi/TKY2MbRvDRQ/maxresdefault.jpg",
-      "text": "Στέλιος Ιατρού: Πόλεμος με «τεχνητή κρίση», το ΝΑΤΟ & η στρατηγική του «ρωσικού εδάφους»! (Μέρος Β)",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-19T08:00:20.549Z",
-      "by": ""
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -30,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261219080020-video-TKY2MbRvDRQ",
+      "kind": "video",
+      "ref": "TKY2MbRvDRQ",
+      "title": "Στέλιος Ιατρού: Πόλεμος με «τεχνητή κρίση», το ΝΑΤΟ & η στρατηγική του «ρωσικού εδάφους»! (Μέρος Β)",
+      "image": "https://i.ytimg.com/vi/TKY2MbRvDRQ/maxresdefault.jpg",
+      "text": "Στέλιος Ιατρού: Πόλεμος με «τεχνητή κρίση», το ΝΑΤΟ & η στρατηγική του «ρωσικού εδάφους»! (Μέρος Β)",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-19T08:00:20.549Z",
+      "by": "",
+      "link": "https://newshubmedia.gr/video/TKY2MbRvDRQ-stelios-iatrou-polemos-me-techniti-krisi-to-nato-i",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293783526156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293783526156174",
+          "at": "2026-12-19T08:00:53.883Z"
+        }
+      }
     },
     {
       "id": "20261219063649-news-o-kostas-vardavas-ypopsifios-gia-to-ds-tis-eok-me-to-psifodeltio-toy-panagioti-fasoyla",
@@ -4575,29 +4583,6 @@
           "id": "202690759587075_122292824912156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292824912156174",
           "at": "2026-12-11T18:17:46.605Z"
-        }
-      }
-    },
-    {
-      "id": "20261211180959-news-ektos-leitoyrgias-taxis-kai-gov-gr-to-savvato-logo-neas-anavathmisis-oi-ores-tis-diakopis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/ektos-leitoyrgias-taxis-kai-gov-gr-to-savvato-logo-neas-anavathmisis-oi-ores-tis-diakopis",
-      "title": "Εκτός λειτουργίας Taxis και Gov.gr το Σάββατο λόγω νέας αναβάθμισης-Οι ώρες της διακοπής",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/jythg.jpg",
-      "text": "Εκτός λειτουργίας Taxis και Gov.gr το Σάββατο λόγω νέας αναβάθμισης-Οι ώρες της διακοπής",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-11T18:09:59.885Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/ektos-leitoyrgias-taxis-kai-gov-gr-to-savvato-logo-neas-anavathmisis-oi-ores-tis-diakopis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292824204156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292824204156174",
-          "at": "2026-12-11T18:10:19.625Z"
         }
       }
     }
