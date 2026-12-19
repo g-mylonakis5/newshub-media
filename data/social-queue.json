@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261219063325-news-choriatiko-700-000-synallages-kai-1-000-trapezikoi-logariasmoi-sto-mikroskopio",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/choriatiko-700-000-synallages-kai-1-000-trapezikoi-logariasmoi-sto-mikroskopio",
-      "title": "«Χωριάτικο»: 700.000 συναλλαγές και 1.000 τραπεζικοί λογαριασμοί στο μικροσκόπιο",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/chor.jpg",
-      "text": "«Χωριάτικο»: 700.000 συναλλαγές και 1.000 τραπεζικοί λογαριασμοί στο μικροσκόπιο",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-19T06:33:25.556Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/choriatiko-700-000-synallages-kai-1-000-trapezikoi-logariasmoi-sto-mikroskopio"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261219063325-news-choriatiko-700-000-synallages-kai-1-000-trapezikoi-logariasmoi-sto-mikroskopio",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/choriatiko-700-000-synallages-kai-1-000-trapezikoi-logariasmoi-sto-mikroskopio",
+      "title": "«Χωριάτικο»: 700.000 συναλλαγές και 1.000 τραπεζικοί λογαριασμοί στο μικροσκόπιο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/chor.jpg",
+      "text": "«Χωριάτικο»: 700.000 συναλλαγές και 1.000 τραπεζικοί λογαριασμοί στο μικροσκόπιο",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-19T06:33:25.556Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/choriatiko-700-000-synallages-kai-1-000-trapezikoi-logariasmoi-sto-mikroskopio",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293776092156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293776092156174",
+          "at": "2026-12-19T06:33:44.472Z"
+        }
+      }
     },
     {
       "id": "20261219063051-news-katheta-antithetos-o-dikigorikos-syllogos-irakleioy-stin-emploki-idioton-ston-elegcho-ktimatologikon-praxeon",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122292823676156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292823676156174",
           "at": "2026-12-11T18:06:00.931Z"
-        }
-      }
-    },
-    {
-      "id": "20261211175745-news-mesara-thlipsi-gia-ton-45chrono-ierea-poy-efyge-apo-ti-zoi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/mesara-thlipsi-gia-ton-45chrono-ierea-poy-efyge-apo-ti-zoi",
-      "title": "Μεσαρά: Θλίψη για τον 45χρονο ιερέα, που έφυγε από τη ζωή",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/keria_ekklisia.jpg",
-      "text": "Μεσαρά: Θλίψη για τον 45χρονο ιερέα, που έφυγε από τη ζωή",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-11T17:57:45.554Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/mesara-thlipsi-gia-ton-45chrono-ierea-poy-efyge-apo-ti-zoi",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292822932156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292822932156174",
-          "at": "2026-12-11T17:58:09.507Z"
         }
       }
     }
