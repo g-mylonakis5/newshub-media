@@ -1,38 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261219063649-news-o-kostas-vardavas-ypopsifios-gia-to-ds-tis-eok-me-to-psifodeltio-toy-panagioti-fasoyla",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/athlitika/o-kostas-vardavas-ypopsifios-gia-to-ds-tis-eok-me-to-psifodeltio-toy-panagioti-fasoyla",
-      "title": "Ο Κώστας Βαρδαβάς υποψήφιος για το ΔΣ της ΕΟΚ , με το ψηφοδέλτιο του Παναγιώτη Φασούλα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/badeok.jpg",
-      "text": "Ο Κώστας Βαρδαβάς υποψήφιος για το ΔΣ της ΕΟΚ , με το ψηφοδέλτιο του Παναγιώτη Φασούλα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-19T06:36:49.288Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/athlitika/o-kostas-vardavas-ypopsifios-gia-to-ds-tis-eok-me-to-psifodeltio-toy-panagioti-fasoyla"
-    },
-    {
-      "id": "20261219063631-news-servia-stin-tetrada-ton-ypopsifion-gia-tin-prothypoyrgia-o-proin-dioikitis-tis-kentrikis-trapezas",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/servia-stin-tetrada-ton-ypopsifion-gia-tin-prothypoyrgia-o-proin-dioikitis-tis-kentrikis-trapezas",
-      "title": "Σερβία: Στην τετράδα των υποψηφίων για την πρωθυπουργία ο πρώην διοικητής της Κεντρικής Τράπεζας",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/w18-141050.jpg",
-      "text": "Σερβία: Στην τετράδα των υποψηφίων για την πρωθυπουργία ο πρώην διοικητής της Κεντρικής Τράπεζας",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-19T06:36:31.538Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/servia-stin-tetrada-ton-ypopsifion-gia-tin-prothypoyrgia-o-proin-dioikitis-tis-kentrikis-trapezas"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -47,6 +15,52 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261219063649-news-o-kostas-vardavas-ypopsifios-gia-to-ds-tis-eok-me-to-psifodeltio-toy-panagioti-fasoyla",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/athlitika/o-kostas-vardavas-ypopsifios-gia-to-ds-tis-eok-me-to-psifodeltio-toy-panagioti-fasoyla",
+      "title": "Ο Κώστας Βαρδαβάς υποψήφιος για το ΔΣ της ΕΟΚ , με το ψηφοδέλτιο του Παναγιώτη Φασούλα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/badeok.jpg",
+      "text": "Ο Κώστας Βαρδαβάς υποψήφιος για το ΔΣ της ΕΟΚ , με το ψηφοδέλτιο του Παναγιώτη Φασούλα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-19T06:36:49.288Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/athlitika/o-kostas-vardavas-ypopsifios-gia-to-ds-tis-eok-me-to-psifodeltio-toy-panagioti-fasoyla",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293776650156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293776650156174",
+          "at": "2026-12-19T06:37:21.303Z"
+        }
+      }
+    },
+    {
+      "id": "20261219063631-news-servia-stin-tetrada-ton-ypopsifion-gia-tin-prothypoyrgia-o-proin-dioikitis-tis-kentrikis-trapezas",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/servia-stin-tetrada-ton-ypopsifion-gia-tin-prothypoyrgia-o-proin-dioikitis-tis-kentrikis-trapezas",
+      "title": "Σερβία: Στην τετράδα των υποψηφίων για την πρωθυπουργία ο πρώην διοικητής της Κεντρικής Τράπεζας",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/w18-141050.jpg",
+      "text": "Σερβία: Στην τετράδα των υποψηφίων για την πρωθυπουργία ο πρώην διοικητής της Κεντρικής Τράπεζας",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-19T06:36:31.538Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/servia-stin-tetrada-ton-ypopsifion-gia-tin-prothypoyrgia-o-proin-dioikitis-tis-kentrikis-trapezas",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293776686156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293776686156174",
+          "at": "2026-12-19T06:37:24.725Z"
+        }
+      }
     },
     {
       "id": "20261219063520-news-skertsos-eos-10-620-eyro-etisios-i-ayxisi-stis-kathares-apodoches-ergazomenon-sto-dimosio-apo-to-2019",
@@ -4569,52 +4583,6 @@
           "id": "202690759587075_122292824204156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292824204156174",
           "at": "2026-12-11T18:10:19.625Z"
-        }
-      }
-    },
-    {
-      "id": "20261211180938-news-se-sovari-katastasi-nosileyetai-o-dimarchos-agias-paraskeyis-giannis-mylonakis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/se-sovari-katastasi-nosileyetai-o-dimarchos-agias-paraskeyis-giannis-mylonakis",
-      "title": "Σε σοβαρή κατάσταση νοσηλεύεται ο δήμαρχος Αγίας Παρασκευής Γιάννης Μυλωνάκης",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/maketa-mylwnakis.jpg",
-      "text": "Σε σοβαρή κατάσταση νοσηλεύεται ο δήμαρχος Αγίας Παρασκευής Γιάννης Μυλωνάκης",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-11T18:09:38.418Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/se-sovari-katastasi-nosileyetai-o-dimarchos-agias-paraskeyis-giannis-mylonakis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292824246156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292824246156174",
-          "at": "2026-12-11T18:10:23.077Z"
-        }
-      }
-    },
-    {
-      "id": "20261211180919-news-anavalletai-gia-ton-ianoyario-i-synodos-koryfis-toy-dekemvrioy-gia-ton-neo-eyropaiko-proypologismo",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/anavalletai-gia-ton-ianoyario-i-synodos-koryfis-toy-dekemvrioy-gia-ton-neo-eyropaiko-proypologismo",
-      "title": "Αναβάλλεται για τον Ιανουάριο η Σύνοδος Κορυφής του Δεκεμβρίου για τον νέο ευρωπαϊκό προϋπολογισμό",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/antonio-costa-1200x794.jpg",
-      "text": "Αναβάλλεται για τον Ιανουάριο η Σύνοδος Κορυφής του Δεκεμβρίου για τον νέο ευρωπαϊκό προϋπολογισμό",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-11T18:09:19.301Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/anavalletai-gia-ton-ianoyario-i-synodos-koryfis-toy-dekemvrioy-gia-ton-neo-eyropaiko-proypologismo",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292824270156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292824270156174",
-          "at": "2026-12-11T18:10:25.995Z"
         }
       }
     }
