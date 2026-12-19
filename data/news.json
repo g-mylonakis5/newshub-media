@@ -1,5 +1,17 @@
 [
   {
+    "id": "eortastiki-agora-o-emporikos-kosmos-apo-tin-klimakosi-tis-katanalotikis-kinisis-enopsei-christoygennon",
+    "title": "Εορταστική αγορά: Ο εμπορικός κόσμος από την κλιμάκωση της καταναλωτικής κίνησης ενόψει Χριστουγέννων",
+    "url": "https://www.newshub.gr/el/oikonomia/eortastiki-agora-o-emporikos-kosmos-apo-tin-klimakosi-tis-katanalotikis-kinisis-enopsei-christoygennon",
+    "date": "2026-12-19T09:48:00.000Z",
+    "category": "Οικονομία",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/agora-christougenna-pexels.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/19-12/agora-christougenna-pexels.jpg",
+    "summary": "Τα 4,7 δισ. ευρώ εκτιμάται ότι θα φτάσει ο κύκλος εργασιών στο ελληνικό λιανεμπόριο την περίοδο των εορτών, με την αύξηση του τζίρου των καταστημάτων να αναμ...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "botox-sto-stochastro-i-paranomi-diakinisi-aystiroteroi-elegchoi-apo-ton-eof",
     "title": "Botox: Στο στόχαστρο η παράνομη διακίνηση – Αυστηρότεροι έλεγχοι από τον ΕΟΦ",
     "url": "https://www.newshub.gr/el/ygeia/botox-sto-stochastro-i-paranomi-diakinisi-aystiroteroi-elegchoi-apo-ton-eof",
@@ -33,7 +45,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/19-12/trochaia-aspromauro-triantaphyllo-pexels-.jpg",
     "summary": "Θλίψη και προβληματισμό προκαλούν τα τροχαία δυστυχήματα με θύματα ανηλίκους, που είναι συχνά το τελευταίο διάστημα, ενώ φαίνεται ότι σημειώνουν αύξηση σε σύ...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "karditsa-entopistike-soros-ston-vlocho-se-exelixi-megali-epicheirisi-ton-archon",
@@ -93,7 +105,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/19-12/img_6869.jpg",
     "summary": "Στη σύλληψη τριών ανδρών, ηλικίας 25, 26 και 28 ετών, προχώρησαν αστυνομικοί στο Ρέθυμνο, στο πλαίσιο επιχείρησης για την αντιμετώπιση της κατοχής και διακίν...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "poioi-mpainoyn-sto-rantar-tis-aade-to-2027-sto-epikentro-diastayroseis-mydata-kai-symvolaia",
@@ -7240,18 +7252,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/kinematographos.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/14-12/kinematographos.jpg",
     "summary": "Με τις ταινίες «Εκδικητές: Η Άνοδος του Doctor Doom», «Η Σταχομαζώχτρα», «Υπεράνω Πάσης Υποψίας» (Investig...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "korleone-prostimo-500-eyro-se-osoys-fotografizontai-stoys-tafoys-archigon-tis-mafias",
-    "title": "Κορλεόνε: Πρόστιμο 500 ευρώ σε όσους φωτογραφίζονται στους τάφους αρχηγών της Μαφίας",
-    "url": "https://www.newshub.gr/el/kosmos/korleone-prostimo-500-eyro-se-osoys-fotografizontai-stoys-tafoys-archigon-tis-mafias",
-    "date": "2026-12-14T14:24:00.000Z",
-    "category": "Κόσμος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/2e6d91e7-gettyimages-877567290.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/14-12/2e6d91e7-gettyimages-877567290.jpg",
-    "summary": "Για πολλούς τουρίστες στη Σικελία, ένα ταξίδι στην πόλη Κορλεόνε δεν θεωρείται ολοκληρωμένο χωρίς μια αναμνηστική selfie μπροστά στον τάφο ενός πραγματικού α...",
     "author": null,
     "featured": false
   },
