@@ -1,6 +1,21 @@
 {
   "posts": [
     {
+      "id": "20261220072611-video-9m58Im2CbVU",
+      "kind": "video",
+      "ref": "9m58Im2CbVU",
+      "title": "Γιώργος Αϋφαντής: Σκάνδαλα & συνταγματική εκτροπή ο βίος της κυβέρνησης που πλέον αμύνεται με ψέματα",
+      "image": "https://i.ytimg.com/vi/9m58Im2CbVU/maxresdefault.jpg",
+      "text": "Γιώργος Αϋφαντής: Σκάνδαλα & συνταγματική εκτροπή ο βίος της κυβέρνησης που πλέον αμύνεται με ψέματα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-20T07:26:11.842Z",
+      "by": ""
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
