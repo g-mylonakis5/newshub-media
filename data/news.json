@@ -1,5 +1,29 @@
 [
   {
+    "id": "programma-episitistikis-voitheias-2-741-katastimata-sto-mitroo-parochon",
+    "title": "Πρόγραμμα Επισιτιστικής Βοήθειας: 2.741 καταστήματα στο Μητρώο Παρόχων",
+    "url": "https://www.newshub.gr/el/oikonomia/programma-episitistikis-voitheias-2-741-katastimata-sto-mitroo-parochon",
+    "date": "2026-12-20T08:20:00.000Z",
+    "category": "Οικονομία",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/thththth.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/20-12/thththth.jpg",
+    "summary": "Με ένα νέο μοντέλο επισιτιστικής βοήθειας, που φιλοδοξεί να φέρει την κρατική στήριξη πιο κοντά στην καθημερινότητα των καταναλωτών, επιχειρεί το υπουργείο Κ...",
+    "author": null,
+    "featured": false
+  },
+  {
+    "id": "synelifthisan-treis-toyrkoi-se-epicheirisi-toy-limenikoy-oi-dyo-katazitoyntan-gia-apopeira-dolofonias-kai-emploki-se-symvolaia-thanatoy",
+    "title": "Συνελήφθησαν τρεις Τούρκοι σε επιχείρηση του Λιμενικού: Οι δύο καταζητούνταν για απόπειρα δολοφονίας και εμπλοκή σε συμβόλαια θανάτου",
+    "url": "https://www.newshub.gr/el/ellada/synelifthisan-treis-toyrkoi-se-epicheirisi-toy-limenikoy-oi-dyo-katazitoyntan-gia-apopeira-dolofonias-kai-emploki-se-symvolaia-thanatoy",
+    "date": "2026-12-20T08:10:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/ooo.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/20-12/ooo.jpg",
+    "summary": "Στη σύλληψη τριών Τούρκων υπηκόων, ηλικίας 25, 24 και 21 ετών, προχώρησαν στελέχη του Λιμενικού Σώματος, στο πλαίσιο μεγάλης αστυνομικής επιχείρησης στην Αττ...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "israil-biaies-sygkroyseis-stis-diadiloseis-kata-tis-neas-kyvernisis",
     "title": "Ισραήλ: Bίαιες συγκρούσεις στις διαδηλώσεις κατά της νέας κυβέρνησης",
     "url": "https://www.newshub.gr/el/kosmos/israil-biaies-sygkroyseis-stis-diadiloseis-kata-tis-neas-kyvernisis",
@@ -7232,30 +7256,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/karystianoy-plakias-mak.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/15-12/karystianoy-plakias-mak.jpg",
     "summary": "Σοβαρό επεισόδιο μεταξύ συγγενών των θυμάτων της τραγωδίας των Τεμπών σημειώθηκε σήμερα μέσα στη δικαστική αίθουσα, με βαριές εκφράσεις και έντονες αντεγκλήσ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "goyoren-mpafet-poioi-klironomoyn-tin-terastia-perioysia-toy",
-    "title": "Γουόρεν Μπάφετ: Ποιοι κληρονομούν την τεράστια περιουσία του",
-    "url": "https://www.newshub.gr/el/kosmos/goyoren-mpafet-poioi-klironomoyn-tin-terastia-perioysia-toy",
-    "date": "2026-12-15T10:40:00.000Z",
-    "category": "Κόσμος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/35db2f5d2392444ebc79826837d309bb.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/15-12/35db2f5d2392444ebc79826837d309bb.jpg",
-    "summary": "Μόλις το 1% της τεράστιας περιουσίας του Γουόρεν Μπάφετ αναμένεται να καταλήξει στους στενούς συγγενείς και τους συνεργάτες του, σύμφωνα με το Associated Pre...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "entoni-antidrasi-apo-pasok-stin-paradochi-kyranaki-pos-pithanon-na-apodeichthei-oti-i-eyp-echei-agorasei-ena-logismiko",
-    "title": "Έντονη αντίδραση από ΠΑΣΟΚ στην παραδοχή Κυρανάκη πως «πιθανόν να αποδειχθεί ότι η ΕΥΠ έχει αγοράσει ένα λογισμικό»",
-    "url": "https://www.newshub.gr/el/ellada/entoni-antidrasi-apo-pasok-stin-paradochi-kyranaki-pos-pithanon-na-apodeichthei-oti-i-eyp-echei-agorasei-ena-logismiko",
-    "date": "2026-12-15T10:30:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/rrrph.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/15-12/rrrph.jpg",
-    "summary": "«Τα στελέχη της Νέας Δημοκρατίας αρχίζουν να μας προετοιμάζουν για αναπόφευκτες αποκαλύψεις», τονίζει το ΠΑΣΟΚ με αφορμή τα όσα δήλωσε σε συνέντε...",
     "author": null,
     "featured": false
   },
