@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261220221446-news-eyropaika-vraveia-kinimatografoy-treis-koryfaioi-ellines-dimioyrgoi-ypografoyn-tin-39i-teleti-stin-athina",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/istoria-politismos/eyropaika-vraveia-kinimatografoy-treis-koryfaioi-ellines-dimioyrgoi-ypografoyn-tin-39i-teleti-stin-athina",
+      "title": "Ευρωπαϊκά Βραβεία Κινηματογράφου: Τρεις κορυφαίοι Έλληνες δημιουργοί υπογράφουν την 39η Τελετή στην Αθήνα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/screenshot-2026-12-19-143546.jpg",
+      "text": "Ευρωπαϊκά Βραβεία Κινηματογράφου: Τρεις κορυφαίοι Έλληνες δημιουργοί υπογράφουν την 39η Τελετή στην Αθήνα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-20T22:14:46.959Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/istoria-politismos/eyropaika-vraveia-kinimatografoy-treis-koryfaioi-ellines-dimioyrgoi-ypografoyn-tin-39i-teleti-stin-athina"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
