@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261220195143-news-aade-51-700-forologikoi-elegchoi-to-2027-diastayroseis-mydata-kai-akinita-sto-mikroskopio",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/aade-51-700-forologikoi-elegchoi-to-2027-diastayroseis-mydata-kai-akinita-sto-mikroskopio",
-      "title": "ΑΑΔΕ: 51.700 φορολογικοί έλεγχοι το 2027 – Διασταυρώσεις, Mydata και ακίνητα στο μικροσκόπιο",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/aade.jpg",
-      "text": "ΑΑΔΕ: 51.700 φορολογικοί έλεγχοι το 2027 – Διασταυρώσεις, Mydata και ακίνητα στο μικροσκόπιο",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-20T19:51:43.938Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/aade-51-700-forologikoi-elegchoi-to-2027-diastayroseis-mydata-kai-akinita-sto-mikroskopio"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261220195143-news-aade-51-700-forologikoi-elegchoi-to-2027-diastayroseis-mydata-kai-akinita-sto-mikroskopio",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/aade-51-700-forologikoi-elegchoi-to-2027-diastayroseis-mydata-kai-akinita-sto-mikroskopio",
+      "title": "ΑΑΔΕ: 51.700 φορολογικοί έλεγχοι το 2027 – Διασταυρώσεις, Mydata και ακίνητα στο μικροσκόπιο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/aade.jpg",
+      "text": "ΑΑΔΕ: 51.700 φορολογικοί έλεγχοι το 2027 – Διασταυρώσεις, Mydata και ακίνητα στο μικροσκόπιο",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-20T19:51:43.938Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/aade-51-700-forologikoi-elegchoi-to-2027-diastayroseis-mydata-kai-akinita-sto-mikroskopio",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293986878156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293986878156174",
+          "at": "2026-12-20T19:52:06.778Z"
+        }
+      }
     },
     {
       "id": "20261220181730-news-ispania-sto-stochastro-kyvernoepithesis-i-kratiki-etaireia-sidirodromon",
@@ -4575,29 +4582,6 @@
           "id": "202690759587075_122292945524156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292945524156174",
           "at": "2026-12-12T17:53:21.407Z"
-        }
-      }
-    },
-    {
-      "id": "20261212175218-news-domna-michailidoy-epipleon-7-000-paidia-apoktoyn-voucher-gia-vrefonipiakoys-kai-paidikoys-stathmoys",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/domna-michailidoy-epipleon-7-000-paidia-apoktoyn-voucher-gia-vrefonipiakoys-kai-paidikoys-stathmoys",
-      "title": "Δόμνα Μιχαηλίδου: Επιπλέον 7.000 παιδιά αποκτούν Voucher για βρεφονηπιακούς και παιδικούς σταθμούς",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/mixailidou.jpg",
-      "text": "Δόμνα Μιχαηλίδου: Επιπλέον 7.000 παιδιά αποκτούν Voucher για βρεφονηπιακούς και παιδικούς σταθμούς",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-12T17:52:18.942Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/domna-michailidoy-epipleon-7-000-paidia-apoktoyn-voucher-gia-vrefonipiakoys-kai-paidikoys-stathmoys",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292945464156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292945464156174",
-          "at": "2026-12-12T17:52:36.099Z"
         }
       }
     }
