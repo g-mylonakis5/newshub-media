@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261220181627-news-kykloma-apatis-ston-eopyy-apokalyptikoi-dialogoi-gia-tis-eikonikes-syntagografiseis-bennett-sto-kadro-i-kriti",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/kykloma-apatis-ston-eopyy-apokalyptikoi-dialogoi-gia-tis-eikonikes-syntagografiseis-bennett-sto-kadro-i-kriti",
-      "title": "Κύκλωμα απάτης στον ΕΟΠΥΥ: Αποκαλυπτικοί διάλογοι για τις εικονικές συνταγογραφήσεις «bennett» –  Στο «κάδρο» η Κρήτη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/pharmaka-kai-lephta.jpg",
-      "text": "Κύκλωμα απάτης στον ΕΟΠΥΥ: Αποκαλυπτικοί διάλογοι για τις εικονικές συνταγογραφήσεις «bennett» –  Στο «κάδρο» η Κρήτη",
-      "targets": [
-        "facebook"
-      ],
-      "status": "pending",
-      "at": "2026-12-20T18:16:27.497Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/kykloma-apatis-ston-eopyy-apokalyptikoi-dialogoi-gia-tis-eikonikes-syntagografiseis-bennett-sto-kadro-i-kriti"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -30,6 +15,28 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261220181627-news-kykloma-apatis-ston-eopyy-apokalyptikoi-dialogoi-gia-tis-eikonikes-syntagografiseis-bennett-sto-kadro-i-kriti",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/kykloma-apatis-ston-eopyy-apokalyptikoi-dialogoi-gia-tis-eikonikes-syntagografiseis-bennett-sto-kadro-i-kriti",
+      "title": "Κύκλωμα απάτης στον ΕΟΠΥΥ: Αποκαλυπτικοί διάλογοι για τις εικονικές συνταγογραφήσεις «bennett» –  Στο «κάδρο» η Κρήτη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/pharmaka-kai-lephta.jpg",
+      "text": "Κύκλωμα απάτης στον ΕΟΠΥΥ: Αποκαλυπτικοί διάλογοι για τις εικονικές συνταγογραφήσεις «bennett» –  Στο «κάδρο» η Κρήτη",
+      "targets": [
+        "facebook"
+      ],
+      "status": "done",
+      "at": "2026-12-20T18:16:27.497Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/kykloma-apatis-ston-eopyy-apokalyptikoi-dialogoi-gia-tis-eikonikes-syntagografiseis-bennett-sto-kadro-i-kriti",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293978058156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293978058156174",
+          "at": "2026-12-20T18:17:08.800Z"
+        }
+      }
     },
     {
       "id": "20261220181552-news-diastimiki-medoysa-ston-oyrano-tis-anatolikis-mesogeioy-i-episimi-ekdochi-gia-to-entyposiako-fainomeno",
@@ -4575,29 +4582,6 @@
           "id": "202690759587075_122292945380156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292945380156174",
           "at": "2026-12-12T17:51:41.459Z"
-        }
-      }
-    },
-    {
-      "id": "20261212174812-news-fraport-greece-ptosi-11-6-stin-epivatiki-kinisi-ton-noemvrio-sta-perifereiaka-aerodromia",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/fraport-greece-ptosi-11-6-stin-epivatiki-kinisi-ton-noemvrio-sta-perifereiaka-aerodromia",
-      "title": "Fraport Greece: Πτώση 11,6% στην επιβατική κίνηση τον Νοέμβριο, στα περιφερειακά αεροδρόμια",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/aerodromio-anamone.jpg",
-      "text": "Fraport Greece: Πτώση 11,6% στην επιβατική κίνηση τον Νοέμβριο, στα περιφερειακά αεροδρόμια",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-12T17:48:12.326Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/fraport-greece-ptosi-11-6-stin-epivatiki-kinisi-ton-noemvrio-sta-perifereiaka-aerodromia",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292945044156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292945044156174",
-          "at": "2026-12-12T17:48:33.693Z"
         }
       }
     }
