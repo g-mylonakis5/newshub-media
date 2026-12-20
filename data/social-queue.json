@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261220072825-news-kairos-diadochika-kymata-kakokairias-apo-ti-mesogeio-tis-epomenes-imeres-oi-provlepseis-gia-ta-christoygenna-1",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/kairos-diadochika-kymata-kakokairias-apo-ti-mesogeio-tis-epomenes-imeres-oi-provlepseis-gia-ta-christoygenna-1",
+      "title": "Καιρός: Διαδοχικά κύματα κακοκαιρίας από τη Μεσόγειο τις επόμενες ημέρες – Οι προβλέψεις για τα Χριστούγεννα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/broche-pexels.jpg",
+      "text": "Καιρός: Διαδοχικά κύματα κακοκαιρίας από τη Μεσόγειο τις επόμενες ημέρες – Οι προβλέψεις για τα Χριστούγεννα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-20T07:28:25.559Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ellada/kairos-diadochika-kymata-kakokairias-apo-ti-mesogeio-tis-epomenes-imeres-oi-provlepseis-gia-ta-christoygenna-1"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
