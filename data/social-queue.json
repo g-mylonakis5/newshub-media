@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261220095518-news-irakleio-se-rythmoys-giorton-i-agora-analytika-to-eortastiko-orario-ti-epilegoyn-oi-katanalotes",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/irakleio-se-rythmoys-giorton-i-agora-analytika-to-eortastiko-orario-ti-epilegoyn-oi-katanalotes",
+      "title": "Ηράκλειο: Σε ρυθμούς γιορτών η αγορά, αναλυτικά το εορταστικό ωράριο  - Τι επιλέγουν οι καταναλωτές",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/agora-katastemata-christougenna-brady.jpg",
+      "text": "Ηράκλειο: Σε ρυθμούς γιορτών η αγορά, αναλυτικά το εορταστικό ωράριο  - Τι επιλέγουν οι καταναλωτές",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-20T09:55:18.115Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/irakleio-se-rythmoys-giorton-i-agora-analytika-to-eortastiko-orario-ti-epilegoyn-oi-katanalotes"
+    },
+    {
       "id": "20261220095452-news-ola-etoima-gia-to-christoygenniatiko-pazari-ton-aggelon-sti-lotzia-ti-perimenei-toys-episkeptes",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/exodos/ola-etoima-gia-to-christoygenniatiko-pazari-ton-aggelon-sti-lotzia-ti-perimenei-toys-episkeptes",
