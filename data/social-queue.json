@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261220181730-news-ispania-sto-stochastro-kyvernoepithesis-i-kratiki-etaireia-sidirodromon",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/ispania-sto-stochastro-kyvernoepithesis-i-kratiki-etaireia-sidirodromon",
-      "title": "Ισπανία: Στο στόχαστρο κυβερνοεπίθεσης η κρατική εταιρεία σιδηροδρόμων",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/ispania.jpg",
-      "text": "Ισπανία: Στο στόχαστρο κυβερνοεπίθεσης η κρατική εταιρεία σιδηροδρόμων",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-20T18:17:30.215Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/ispania-sto-stochastro-kyvernoepithesis-i-kratiki-etaireia-sidirodromon"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261220181730-news-ispania-sto-stochastro-kyvernoepithesis-i-kratiki-etaireia-sidirodromon",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/ispania-sto-stochastro-kyvernoepithesis-i-kratiki-etaireia-sidirodromon",
+      "title": "Ισπανία: Στο στόχαστρο κυβερνοεπίθεσης η κρατική εταιρεία σιδηροδρόμων",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/ispania.jpg",
+      "text": "Ισπανία: Στο στόχαστρο κυβερνοεπίθεσης η κρατική εταιρεία σιδηροδρόμων",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-20T18:17:30.215Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/ispania-sto-stochastro-kyvernoepithesis-i-kratiki-etaireia-sidirodromon",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293978256156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293978256156174",
+          "at": "2026-12-20T18:17:55.256Z"
+        }
+      }
     },
     {
       "id": "20261220181627-news-kykloma-apatis-ston-eopyy-apokalyptikoi-dialogoi-gia-tis-eikonikes-syntagografiseis-bennett-sto-kadro-i-kriti",
@@ -4575,29 +4582,6 @@
           "id": "202690759587075_122292945464156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292945464156174",
           "at": "2026-12-12T17:52:36.099Z"
-        }
-      }
-    },
-    {
-      "id": "20261212175125-news-eurogroup-prasino-fos-ston-elliniko-proypologismo-toy-2027",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/eurogroup-prasino-fos-ston-elliniko-proypologismo-toy-2027",
-      "title": "Eurogroup: «Πράσινο φως» στον ελληνικό προϋπολογισμό του 2027",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/10-12/eurogroup-6.jpg",
-      "text": "Eurogroup: «Πράσινο φως» στον ελληνικό προϋπολογισμό του 2027",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-12T17:51:25.059Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/eurogroup-prasino-fos-ston-elliniko-proypologismo-toy-2027",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292945380156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292945380156174",
-          "at": "2026-12-12T17:51:41.459Z"
         }
       }
     }
