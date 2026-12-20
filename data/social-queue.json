@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261220222041-news-eortastiko-orario-anoichta-simera-ta-katastimata-ores-leitoyrgias",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/eortastiko-orario-anoichta-simera-ta-katastimata-ores-leitoyrgias",
+      "title": "Ανοιχτά σήμερα τα καταστήματα στο Ηράκλειο για τις γιορτινές αγορές-Δείτε το ωράριο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/sdgsdd.jpg",
+      "text": "Ανοιχτά σήμερα τα καταστήματα στο Ηράκλειο για τις γιορτινές αγορές-Δείτε το ωράριο",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-20T22:20:41.041Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/eortastiko-orario-anoichta-simera-ta-katastimata-ores-leitoyrgias"
+    },
+    {
       "id": "20261220221911-news-gallia-i-agora-thorakizetai-gia-endechomenes-taraches-apo-diadiloseis",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/oikonomia/gallia-i-agora-thorakizetai-gia-endechomenes-taraches-apo-diadiloseis",
