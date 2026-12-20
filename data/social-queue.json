@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261220080433-news-efyge-se-ilikia-90-eton-o-psarantonis-thlipsi-prokalei-i-eidisi-toy-thanatoy-toy-spoydaioy-kallitechni",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/efyge-se-ilikia-90-eton-o-psarantonis-thlipsi-prokalei-i-eidisi-toy-thanatoy-toy-spoydaioy-kallitechni",
+      "title": "Έφυγε σε ηλικία 90 ετών ο Ψαραντώνης-Θλίψη προκαλεί η είδηση του θανάτου του σπουδαίου καλλιτέχνη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/_dsc2151.jpg",
+      "text": "Έφυγε σε ηλικία 90 ετών ο Ψαραντώνης-Θλίψη προκαλεί η είδηση του θανάτου του σπουδαίου καλλιτέχνη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-20T08:04:33.976Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/efyge-se-ilikia-90-eton-o-psarantonis-thlipsi-prokalei-i-eidisi-toy-thanatoy-toy-spoydaioy-kallitechni"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
