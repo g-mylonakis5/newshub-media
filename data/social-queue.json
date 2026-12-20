@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261220095835-news-pethane-o-stelios-nestor-istoriko-stelechos-tis-aristeras",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/pethane-o-stelios-nestor-istoriko-stelechos-tis-aristeras",
+      "title": "Πέθανε ο Στέλιος Νέστωρ, ιστορικό στέλεχος της Αριστεράς",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/nestvr.jpg",
+      "text": "Πέθανε ο Στέλιος Νέστωρ, ιστορικό στέλεχος της Αριστεράς",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-20T09:58:35.547Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/pethane-o-stelios-nestor-istoriko-stelechos-tis-aristeras"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
