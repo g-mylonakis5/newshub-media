@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261220095421-news-symvolaia-thanatoy-ti-deytera-apologoyntai-ston-eisaggelea-oi-syllifthentes",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/symvolaia-thanatoy-ti-deytera-apologoyntai-ston-eisaggelea-oi-syllifthentes",
-      "title": "Συμβόλαια θανάτου: Τη Δευτέρα απολογούνται στον εισαγγελέα οι συλληφθέντες",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/dikasteria-ape.jpg",
-      "text": "Συμβόλαια θανάτου: Τη Δευτέρα απολογούνται στον εισαγγελέα οι συλληφθέντες",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-20T09:54:21.416Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/symvolaia-thanatoy-ti-deytera-apologoyntai-ston-eisaggelea-oi-syllifthentes"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261220095421-news-symvolaia-thanatoy-ti-deytera-apologoyntai-ston-eisaggelea-oi-syllifthentes",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/symvolaia-thanatoy-ti-deytera-apologoyntai-ston-eisaggelea-oi-syllifthentes",
+      "title": "Συμβόλαια θανάτου: Τη Δευτέρα απολογούνται στον εισαγγελέα οι συλληφθέντες",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/dikasteria-ape.jpg",
+      "text": "Συμβόλαια θανάτου: Τη Δευτέρα απολογούνται στον εισαγγελέα οι συλληφθέντες",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-20T09:54:21.416Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/symvolaia-thanatoy-ti-deytera-apologoyntai-ston-eisaggelea-oi-syllifthentes",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293924562156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293924562156174",
+          "at": "2026-12-20T09:54:43.035Z"
+        }
+      }
     },
     {
       "id": "20261220095320-news-ti-einai-to-neo-test-proimis-anichneysis-karkinoy-poy-dimioyrgise-toso-endiaferon-kai-dimosiotita-o-kathigitis-paylakis-exigei",
@@ -4577,29 +4584,6 @@
           "id": "202690759587075_122292912686156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292912686156174",
           "at": "2026-12-12T11:34:52.984Z"
-        }
-      }
-    },
-    {
-      "id": "20261212113356-news-varometriko-chamilo-apo-tin-italia-fernei-vroches-kai-kataigides",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/varometriko-chamilo-apo-tin-italia-fernei-vroches-kai-kataigides",
-      "title": "Βαρομετρικό χαμηλό από την Ιταλία φέρνει βροχές και καταιγίδες",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/xioni5-1024x683.jpg",
-      "text": "Βαρομετρικό χαμηλό από την Ιταλία φέρνει βροχές και καταιγίδες",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-12T11:33:56.633Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/varometriko-chamilo-apo-tin-italia-fernei-vroches-kai-kataigides",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292912554156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292912554156174",
-          "at": "2026-12-12T11:34:12.760Z"
         }
       }
     }
