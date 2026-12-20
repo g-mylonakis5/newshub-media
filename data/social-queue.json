@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261220221646-news-agrotiko-kinima-n-irakleioy-evale-mprosta-tis-michanes-gia-tis-protes-ekloges-toy-oles-oi-exelixeis-gia-agrotes-kai-ktinotrofoys",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/agrotiko-kinima-n-irakleioy-evale-mprosta-tis-michanes-gia-tis-protes-ekloges-toy-oles-oi-exelixeis-gia-agrotes-kai-ktinotrofoys",
-      "title": "Αγροτικό Κίνημα Ν. Ηρακλείου: Έβαλε μπροστά τις «μηχανές» για τις πρώτες εκλογές του – Όλες οι εξελίξεις για αγρότες και κτηνοτρόφους",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/agrotes-boak-trakter.jpg",
-      "text": "Αγροτικό Κίνημα Ν. Ηρακλείου: Έβαλε μπροστά τις «μηχανές» για τις πρώτες εκλογές του – Όλες οι εξελίξεις για αγρότες και κτηνοτρόφους",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-20T22:16:46.926Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/agrotiko-kinima-n-irakleioy-evale-mprosta-tis-michanes-gia-tis-protes-ekloges-toy-oles-oi-exelixeis-gia-agrotes-kai-ktinotrofoys"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261220221646-news-agrotiko-kinima-n-irakleioy-evale-mprosta-tis-michanes-gia-tis-protes-ekloges-toy-oles-oi-exelixeis-gia-agrotes-kai-ktinotrofoys",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/agrotiko-kinima-n-irakleioy-evale-mprosta-tis-michanes-gia-tis-protes-ekloges-toy-oles-oi-exelixeis-gia-agrotes-kai-ktinotrofoys",
+      "title": "Αγροτικό Κίνημα Ν. Ηρακλείου: Έβαλε μπροστά τις «μηχανές» για τις πρώτες εκλογές του – Όλες οι εξελίξεις για αγρότες και κτηνοτρόφους",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/agrotes-boak-trakter.jpg",
+      "text": "Αγροτικό Κίνημα Ν. Ηρακλείου: Έβαλε μπροστά τις «μηχανές» για τις πρώτες εκλογές του – Όλες οι εξελίξεις για αγρότες και κτηνοτρόφους",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-20T22:16:46.926Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/agrotiko-kinima-n-irakleioy-evale-mprosta-tis-michanes-gia-tis-protes-ekloges-toy-oles-oi-exelixeis-gia-agrotes-kai-ktinotrofoys",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293996604156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293996604156174",
+          "at": "2026-12-20T22:17:13.374Z"
+        }
+      }
     },
     {
       "id": "20261220221557-news-fintan-proeidopoiei-oti-i-politiki-tis-e-e-mporei-na-ferei-geostratigiki-rixi-me-tin-toyrkia",
@@ -4575,29 +4582,6 @@
           "id": "202690759587075_122292947690156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292947690156174",
           "at": "2026-12-12T18:21:32.575Z"
-        }
-      }
-    },
-    {
-      "id": "20261212180944-news-dyo-petrelaiofora-chtypithikan-afoy-prosekroysan-se-narkes-sta-stena-toy-ormoyz",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/dyo-petrelaiofora-chtypithikan-afoy-prosekroysan-se-narkes-sta-stena-toy-ormoyz",
-      "title": "Δύο πετρελαιοφόρα χτυπήθηκαν αφού προσέκρουσαν σε νάρκες στα Στενά του Ορμούζ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/screenshot-2026-12-11-182753.jpg",
-      "text": "Δύο πετρελαιοφόρα χτυπήθηκαν αφού προσέκρουσαν σε νάρκες στα Στενά του Ορμούζ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-12T18:09:44.942Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/dyo-petrelaiofora-chtypithikan-afoy-prosekroysan-se-narkes-sta-stena-toy-ormoyz",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292946778156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292946778156174",
-          "at": "2026-12-12T18:10:00.329Z"
         }
       }
     }
