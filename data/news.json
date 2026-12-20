@@ -1,5 +1,21 @@
 [
   {
+    "id": "gia-ta-matia-enos-paidioy-poy-psachnei-gi-gkremizo-oyranoys",
+    "title": "«... Για τα μάτια ενός παιδιού που ψάχνει γη, γκρεμίζω ουρανούς...»",
+    "url": "https://www.newshub.gr/el/apopseis/gia-ta-matia-enos-paidioy-poy-psachnei-gi-gkremizo-oyranoys",
+    "date": "2026-12-20T05:20:00.000Z",
+    "category": "Απόψεις",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/arkalochori-apopse.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/20-12/arkalochori-apopse.jpg",
+    "summary": "Ατσαλένιο, Αρκαλοχώρι, Νέα Αλικαρνασσός, Νέα Χώρα, Κουμπές, Χαλέπα είναι μόνο λίγες από τις γειτονιές και τα χωριά στην Κρήτη που στήθηκαν, κατοικήθηκαν από ...",
+    "author": {
+      "name": "Αντώνης Κωσταδήμας",
+      "url": "https://www.newshub.gr/el/antonis-kostadimas",
+      "photo": "https://static.newshub.gr/files/2020/arthrografoi/peaea-dse-synedrio-14.jpg"
+    },
+    "featured": false
+  },
+  {
     "id": "giorgos-limantzakis-i-kriti-kai-oi-megales-dynameis-apo-tis-epanastaseis-stin-enosi-podcast",
     "title": "Γιώργος Λιμαντζάκης: Η Κρήτη και οι Μεγάλες Δυνάμεις, από τις Επαναστάσεις στην Ένωση! (podcast)",
     "url": "https://www.newshub.gr/el/kriti/giorgos-limantzakis-i-kriti-kai-oi-megales-dynameis-apo-tis-epanastaseis-stin-enosi-podcast",
@@ -7240,18 +7256,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/mourtzoukou.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/15-12/mourtzoukou.jpg",
     "summary": "Με καταθέσεις γιατρών από το Καραμανδάνειο Νοσοκομείο Πατρών και νοσοκομεία της Αθήνας συνεχίζεται στο Μικτό Ορκωτό Δικαστήριο Πατρών η δίκη της Ειρήνης Μουρ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "elaiolado-o-rolos-tis-technitis-noimosynis-apo-tin-paragogi-mechri-tin-apothikeysi-kai-tin-apolaysi",
-    "title": "Ελαιόλαδο: Ο ρόλος της τεχνητής νοημοσύνης από την παραγωγή μέχρι την αποθήκευση και την απόλαυση",
-    "url": "https://www.newshub.gr/el/agronews/elaiolado-o-rolos-tis-technitis-noimosynis-apo-tin-paragogi-mechri-tin-apothikeysi-kai-tin-apolaysi",
-    "date": "2026-12-15T07:58:00.000Z",
-    "category": "Agronews",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/elaiolado.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/15-12/elaiolado.jpg",
-    "summary": "Αν και η παραγωγή ελαιόλαδου συνδέεται εδώ και αιώνες με την εμπειρία, την παρατήρηση της φύσης και τη γνώση που μεταφέρεται από γενιά σε γενιά, η τεχνητή νο...",
     "author": null,
     "featured": false
   },
