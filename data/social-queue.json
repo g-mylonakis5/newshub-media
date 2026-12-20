@@ -1,37 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261220072642-news-o-okeanos-tis-kalifornia-vrazei-oi-epiptoseis-toy-el-ninio-sta-thalassia-oikosystimata",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/perivallon/o-okeanos-tis-kalifornia-vrazei-oi-epiptoseis-toy-el-ninio-sta-thalassia-oikosystimata",
-      "title": "Ο ωκεανός της Καλιφόρνια «βράζει»-Οι επιπτώσεις του Ελ Νίνιο στα θαλάσσια οικοσυστήματα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/71fd54bb-ap26287847769040.jpg",
-      "text": "Ο ωκεανός της Καλιφόρνια «βράζει»-Οι επιπτώσεις του Ελ Νίνιο στα θαλάσσια οικοσυστήματα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-20T07:26:42.158Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/perivallon/o-okeanos-tis-kalifornia-vrazei-oi-epiptoseis-toy-el-ninio-sta-thalassia-oikosystimata"
-    },
-    {
-      "id": "20261220072611-video-9m58Im2CbVU",
-      "kind": "video",
-      "ref": "9m58Im2CbVU",
-      "title": "Γιώργος Αϋφαντής: Σκάνδαλα & συνταγματική εκτροπή ο βίος της κυβέρνησης που πλέον αμύνεται με ψέματα",
-      "image": "https://i.ytimg.com/vi/9m58Im2CbVU/maxresdefault.jpg",
-      "text": "Γιώργος Αϋφαντής: Σκάνδαλα & συνταγματική εκτροπή ο βίος της κυβέρνησης που πλέον αμύνεται με ψέματα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-20T07:26:11.842Z",
-      "by": ""
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -46,6 +15,52 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261220072642-news-o-okeanos-tis-kalifornia-vrazei-oi-epiptoseis-toy-el-ninio-sta-thalassia-oikosystimata",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/perivallon/o-okeanos-tis-kalifornia-vrazei-oi-epiptoseis-toy-el-ninio-sta-thalassia-oikosystimata",
+      "title": "Ο ωκεανός της Καλιφόρνια «βράζει»-Οι επιπτώσεις του Ελ Νίνιο στα θαλάσσια οικοσυστήματα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/71fd54bb-ap26287847769040.jpg",
+      "text": "Ο ωκεανός της Καλιφόρνια «βράζει»-Οι επιπτώσεις του Ελ Νίνιο στα θαλάσσια οικοσυστήματα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-20T07:26:42.158Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/perivallon/o-okeanos-tis-kalifornia-vrazei-oi-epiptoseis-toy-el-ninio-sta-thalassia-oikosystimata",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293907324156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293907324156174",
+          "at": "2026-12-20T07:27:02.860Z"
+        }
+      }
+    },
+    {
+      "id": "20261220072611-video-9m58Im2CbVU",
+      "kind": "video",
+      "ref": "9m58Im2CbVU",
+      "title": "Γιώργος Αϋφαντής: Σκάνδαλα & συνταγματική εκτροπή ο βίος της κυβέρνησης που πλέον αμύνεται με ψέματα",
+      "image": "https://i.ytimg.com/vi/9m58Im2CbVU/maxresdefault.jpg",
+      "text": "Γιώργος Αϋφαντής: Σκάνδαλα & συνταγματική εκτροπή ο βίος της κυβέρνησης που πλέον αμύνεται με ψέματα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-20T07:26:11.842Z",
+      "by": "",
+      "link": "https://newshubmedia.gr/video/9m58Im2CbVU-giorgos-ayfantis-skandala-syntagmatiki-ektropi-o-vios",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293907354156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293907354156174",
+          "at": "2026-12-20T07:27:06.267Z"
+        }
+      }
     },
     {
       "id": "20261219213258-news-to-kalytero-apovlito-einai-ayto-poy-den-dimioyrgithike-pote",
@@ -4570,52 +4585,6 @@
           "id": "202690759587075_122292887300156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292887300156174",
           "at": "2026-12-12T07:14:19.270Z"
-        }
-      }
-    },
-    {
-      "id": "20261212062924-news-to-eggrafo-poy-zita-apo-45-dimoys-stoicheia-gia-ta-exypna-ydrometra",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/to-eggrafo-poy-zita-apo-45-dimoys-stoicheia-gia-ta-exypna-ydrometra",
-      "title": "Το έγγραφο που ζητά από 45 δήμους στοιχεία για τα «έξυπνα» υδρόμετρα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/ydrometra_ii-1200x700.jpg",
-      "text": "Το έγγραφο που ζητά από 45 δήμους στοιχεία για τα «έξυπνα» υδρόμετρα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-12T06:29:24.963Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/to-eggrafo-poy-zita-apo-45-dimoys-stoicheia-gia-ta-exypna-ydrometra",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292883922156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292883922156174",
-          "at": "2026-12-12T06:29:50.724Z"
-        }
-      }
-    },
-    {
-      "id": "20261212062847-news-spitakia-anakyklosis-apo-to-2022-agnooysan-stin-kyvernisi-tis-antirriseis-tis-e-e",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/spitakia-anakyklosis-apo-to-2022-agnooysan-stin-kyvernisi-tis-antirriseis-tis-e-e",
-      "title": "Σπιτάκια ανακύκλωσης: Από το 2022 αγνοούσαν στην κυβέρνηση τις αντιρρήσεις της Ε.Ε.",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/11d64da96c67e8b9b4fed1007e6a52b1_doc.20240814.29124958.b3-1-1.jpg",
-      "text": "Σπιτάκια ανακύκλωσης: Από το 2022 αγνοούσαν στην κυβέρνηση τις αντιρρήσεις της Ε.Ε.",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-12T06:28:47.346Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/spitakia-anakyklosis-apo-to-2022-agnooysan-stin-kyvernisi-tis-antirriseis-tis-e-e",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292883934156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292883934156174",
-          "at": "2026-12-12T06:29:53.417Z"
         }
       }
     }
