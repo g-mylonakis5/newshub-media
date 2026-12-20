@@ -1,5 +1,17 @@
 [
   {
+    "id": "tin-triti-sta-anogeia-to-teleytaio-antio-sto-spoydaio-psarantoni",
+    "title": "Την Τρίτη στα Ανώγεια το τελευταίο αντίο στο σπουδαίο Ψαραντώνη",
+    "url": "https://www.newshub.gr/el/kriti/tin-triti-sta-anogeia-to-teleytaio-antio-sto-spoydaio-psarantoni",
+    "date": "2026-12-20T10:40:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/pspspspsaaaa.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/20-12/pspspspsaaaa.jpg",
+    "summary": "Στα Ανώγεια θα αποχαιρετίσουν συγγενείς και φίλοι την Τρίτη 22 Δεκεμβρίου τον σπουδαίο Ψαραντώνη.\r\n\r\nΗ εξόδιος ακολουθία, όπως έκανε γνωστό η οικογένεια του ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "giannis-loverdos-sygklonismenoi-oi-synadelfoi-toy-sti-nd-apo-ton-aifnidio-thanato-toy",
     "title": "Γιάννης Λοβέρδος: Συγκλονισμένος ο πολιτικός κόσμος από τον αιφνίδιο θάνατο του",
     "url": "https://www.newshub.gr/el/ellada/giannis-loverdos-sygklonismenoi-oi-synadelfoi-toy-sti-nd-apo-ton-aifnidio-thanato-toy",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/20-12/3d444b5f0aa5415eb35d42550b0a73fc.jpg",
     "summary": "Σοκ έχει προκαλέσει η είδηση του αιφνίδιου θανάτου του υφυπουργού Εξωτερικών, Γιάννη Λοβέρδου, το πρωί της Κυριακής (20.12.26).\r\n\r\nΟ Γιάννης Λοβέρδος αισθάνθ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "aek-olympiakos-choris-foyrnie-kai-tzooyns-oi-peiraiotes-sti-sunel-arena",
@@ -7244,18 +7256,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/maketa-rubio-trump.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/15-12/maketa-rubio-trump.jpg",
     "summary": "Ο Μάρκο Ρούμπιο, ο οποίος κατέχει ταυτόχρονα τις θέσεις του υπουργού Εξωτερικών και του συμβούλου Εθνικής Ασφαλείας των ΗΠΑ, απολάμβανε το χειροκρότημα του κ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "rythmoi-choris-synora-ta-4-stoicheia-tis-fysis-moysikotheatriki-parastasi-sto-rethymno",
-    "title": "Ρυθμοί Χωρίς Σύνορα: Τα 4 Στοιχεία της Φύσης»-Μουσικοθεατρική παράσταση στο Ρέθυμνο",
-    "url": "https://www.newshub.gr/el/exodos/rythmoi-choris-synora-ta-4-stoicheia-tis-fysis-moysikotheatriki-parastasi-sto-rethymno",
-    "date": "2026-12-15T12:35:00.000Z",
-    "category": "Έξοδος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/eee.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/15-12/eee.jpg",
-    "summary": "Στο πλαίσιο των 16ήμερων Δράσεων της Περιφέρειας Κρήτης για την Πρόληψη και την Καταπολέμηση της Βίας κατά των Γυναικών και των Κοριτσιών, η Περιφέ...",
     "author": null,
     "featured": false
   },
