@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261220181450-news-kanadas-poliki-arkoyda-katadioxe-omada-anthropon-kai-toys-pige-mechri-tin-porta-vinteo",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/kanadas-poliki-arkoyda-katadioxe-omada-anthropon-kai-toys-pige-mechri-tin-porta-vinteo",
-      "title": "Καναδάς: Πολική αρκούδα καταδίωξε ομάδα ανθρώπων και τους πήγε μέχρι την πόρτα (βίντεο)",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/dcf34ce5-arkoyda.jpg",
-      "text": "Καναδάς: Πολική αρκούδα καταδίωξε ομάδα ανθρώπων και τους πήγε μέχρι την πόρτα (βίντεο)",
-      "targets": [
-        "facebook"
-      ],
-      "status": "pending",
-      "at": "2026-12-20T18:14:50.818Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/kanadas-poliki-arkoyda-katadioxe-omada-anthropon-kai-toys-pige-mechri-tin-porta-vinteo"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -30,6 +15,28 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261220181450-news-kanadas-poliki-arkoyda-katadioxe-omada-anthropon-kai-toys-pige-mechri-tin-porta-vinteo",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/kanadas-poliki-arkoyda-katadioxe-omada-anthropon-kai-toys-pige-mechri-tin-porta-vinteo",
+      "title": "Καναδάς: Πολική αρκούδα καταδίωξε ομάδα ανθρώπων και τους πήγε μέχρι την πόρτα (βίντεο)",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/dcf34ce5-arkoyda.jpg",
+      "text": "Καναδάς: Πολική αρκούδα καταδίωξε ομάδα ανθρώπων και τους πήγε μέχρι την πόρτα (βίντεο)",
+      "targets": [
+        "facebook"
+      ],
+      "status": "done",
+      "at": "2026-12-20T18:14:50.818Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/kanadas-poliki-arkoyda-katadioxe-omada-anthropon-kai-toys-pige-mechri-tin-porta-vinteo",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293977818156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293977818156174",
+          "at": "2026-12-20T18:15:16.288Z"
+        }
+      }
     },
     {
       "id": "20261220181416-news-doyroy-kata-polaki-na-min-xanakoystei-oti-prosgeiothika-praxikopimatika-stin-proedria-tis-ko",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122292944768156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292944768156174",
           "at": "2026-12-12T17:46:12.854Z"
-        }
-      }
-    },
-    {
-      "id": "20261212174527-news-nikos-karvelas-gia-anna-vissi-teleiose-apo-emena-ayto-den-mpalonetai",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/sugar/nikos-karvelas-gia-anna-vissi-teleiose-apo-emena-ayto-den-mpalonetai",
-      "title": "Νίκος Καρβέλας για Άννα Βίσση: «Τέλειωσε, από εμένα αυτό δεν μπαλώνεται»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/karbelas.jpg",
-      "text": "Νίκος Καρβέλας για Άννα Βίσση: «Τέλειωσε, από εμένα αυτό δεν μπαλώνεται»",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-12T17:45:27.176Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/sugar/nikos-karvelas-gia-anna-vissi-teleiose-apo-emena-ayto-den-mpalonetai",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292944804156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292944804156174",
-          "at": "2026-12-12T17:46:16.151Z"
         }
       }
     }
