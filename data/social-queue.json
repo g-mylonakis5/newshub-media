@@ -1,6 +1,38 @@
 {
   "posts": [
     {
+      "id": "20261220221557-news-fintan-proeidopoiei-oti-i-politiki-tis-e-e-mporei-na-ferei-geostratigiki-rixi-me-tin-toyrkia",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/fintan-proeidopoiei-oti-i-politiki-tis-e-e-mporei-na-ferei-geostratigiki-rixi-me-tin-toyrkia",
+      "title": "Φιντάν: Προειδοποιεί ότι η πολιτική της Ε.Ε. μπορεί να φέρει γεωστρατηγική ρήξη με την Τουρκία",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/phintan.jpg",
+      "text": "Φιντάν: Προειδοποιεί ότι η πολιτική της Ε.Ε. μπορεί να φέρει γεωστρατηγική ρήξη με την Τουρκία",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-20T22:15:57.509Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/fintan-proeidopoiei-oti-i-politiki-tis-e-e-mporei-na-ferei-geostratigiki-rixi-me-tin-toyrkia"
+    },
+    {
+      "id": "20261220221446-news-eyropaika-vraveia-kinimatografoy-treis-koryfaioi-ellines-dimioyrgoi-ypografoyn-tin-39i-teleti-stin-athina",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/istoria-politismos/eyropaika-vraveia-kinimatografoy-treis-koryfaioi-ellines-dimioyrgoi-ypografoyn-tin-39i-teleti-stin-athina",
+      "title": "Ευρωπαϊκά Βραβεία Κινηματογράφου: Τρεις κορυφαίοι Έλληνες δημιουργοί υπογράφουν την 39η Τελετή στην Αθήνα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/screenshot-2026-12-19-143546.jpg",
+      "text": "Ευρωπαϊκά Βραβεία Κινηματογράφου: Τρεις κορυφαίοι Έλληνες δημιουργοί υπογράφουν την 39η Τελετή στην Αθήνα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-20T22:14:46.959Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/istoria-politismos/eyropaika-vraveia-kinimatografoy-treis-koryfaioi-ellines-dimioyrgoi-ypografoyn-tin-39i-teleti-stin-athina"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -15,29 +47,6 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
-    },
-    {
-      "id": "20261220221446-news-eyropaika-vraveia-kinimatografoy-treis-koryfaioi-ellines-dimioyrgoi-ypografoyn-tin-39i-teleti-stin-athina",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/istoria-politismos/eyropaika-vraveia-kinimatografoy-treis-koryfaioi-ellines-dimioyrgoi-ypografoyn-tin-39i-teleti-stin-athina",
-      "title": "Ευρωπαϊκά Βραβεία Κινηματογράφου: Τρεις κορυφαίοι Έλληνες δημιουργοί υπογράφουν την 39η Τελετή στην Αθήνα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/screenshot-2026-12-19-143546.jpg",
-      "text": "Ευρωπαϊκά Βραβεία Κινηματογράφου: Τρεις κορυφαίοι Έλληνες δημιουργοί υπογράφουν την 39η Τελετή στην Αθήνα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-20T22:14:46.959Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/istoria-politismos/eyropaika-vraveia-kinimatografoy-treis-koryfaioi-ellines-dimioyrgoi-ypografoyn-tin-39i-teleti-stin-athina",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293996232156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293996232156174",
-          "at": "2026-12-20T22:15:21.725Z"
-        }
-      }
     },
     {
       "id": "20261220195143-news-aade-51-700-forologikoi-elegchoi-to-2027-diastayroseis-mydata-kai-akinita-sto-mikroskopio",
@@ -4582,6 +4591,29 @@
           "id": "202690759587075_122292945866156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292945866156174",
           "at": "2026-12-12T17:58:15.066Z"
+        }
+      }
+    },
+    {
+      "id": "20261212175302-news-mykonos-entopistike-kommati-poy-feretai-na-anikei-se-stratiotiko-drone",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/mykonos-entopistike-kommati-poy-feretai-na-anikei-se-stratiotiko-drone",
+      "title": "Μύκονος: Εντοπίστηκε κομμάτι που φέρεται να ανήκει σε στρατιωτικό Drone",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/drone_mykonos_mk.jpg",
+      "text": "Μύκονος: Εντοπίστηκε κομμάτι που φέρεται να ανήκει σε στρατιωτικό Drone",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-12T17:53:02.792Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/mykonos-entopistike-kommati-poy-feretai-na-anikei-se-stratiotiko-drone",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292945524156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292945524156174",
+          "at": "2026-12-12T17:53:21.407Z"
         }
       }
     }
