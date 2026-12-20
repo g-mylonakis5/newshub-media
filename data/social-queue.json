@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261220073009-news-tram-parakamptontas-to-kogkreso-enekrine-polisi-oplon-schedon-7-dis-dolarion-sto-israil",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/tram-parakamptontas-to-kogkreso-enekrine-polisi-oplon-schedon-7-dis-dolarion-sto-israil",
+      "title": "Τραμ: Παρακάμπτοντας το Κογκρέσο ενέκρινε πώληση όπλων σχεδόν 7 δισ. δολαρίων στο Ισραήλ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/tramp-ap.jpg",
+      "text": "Τραμ: Παρακάμπτοντας το Κογκρέσο ενέκρινε πώληση όπλων σχεδόν 7 δισ. δολαρίων στο Ισραήλ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-20T07:30:09.829Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/geopolitiki/tram-parakamptontas-to-kogkreso-enekrine-polisi-oplon-schedon-7-dis-dolarion-sto-israil"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
