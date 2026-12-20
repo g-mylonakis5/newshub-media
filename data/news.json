@@ -1,5 +1,17 @@
 [
   {
+    "id": "o-dorikos-ichos-tis-lyras-toy-psarantoni-se-10-epika-tragoydia",
+    "title": "Ο δωρικός ήχος της λύρας του Ψαραντώνη σε 10 επικά τραγούδια",
+    "url": "https://www.newshub.gr/el/kriti/o-dorikos-ichos-tis-lyras-toy-psarantoni-se-10-epika-tragoydia",
+    "date": "2026-12-20T19:39:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/psarantonhs-ksyloyrhs.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/20-12/psarantonhs-ksyloyrhs.jpg",
+    "summary": "Από την «Τίγρη» και τον «Δία» μέχρι τον «Ερωτόκριτο», ο Ψαραντώνης &ndash; κατά κόσμον Αντώνης Ξυλούρης &ndash; που έφυγε...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "ofi-kalamata-1-0-o-foyntas-esteile-toys-kritikoys-stin-5i-thesi",
     "title": "ΟΦΗ – Καλαμάτα 1-0: Ο Φούντας έστειλε τους Κρητικούς στην 5η θέση",
     "url": "https://www.newshub.gr/el/athlitika/ofi-kalamata-1-0-o-foyntas-esteile-toys-kritikoys-stin-5i-thesi",
@@ -105,7 +117,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/20-12/egklima-astynomia-kordela.jpg",
     "summary": "Σοκ προκαλούν οι λεπτομέρειες της άγριας δολοφονίας του 54χρονου άνδρα στις Δαφνές καθώς φαίνεται πως ξυλοκοπήθηκε μέχρι θανάτου (ΔΕΙΤΕ ΕΔΩ).\r\n\r\nΣύμφωνα με ν...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "iran-nea-anastoli-leitoyrgias-ton-dimosion-ypiresion-tin-triti-gia-na-exoikonomithei-energeia",
@@ -7244,18 +7256,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/metanastes3.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/15-12/metanastes3.jpg",
     "summary": "Τη στήριξή του στη συναυλία αλληλεγγύης για τους πρόσφυγες και τους μετανάστες, που θα πραγματοποιηθεί την Κυριακή 20 Δεκεμβρίου στην Ιεράπετρα, εκφράζει με ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "kriti-demena-ta-ploia-se-irakleio-kai-chania-se-ischy-apagoreytiko-apoploy",
-    "title": "Κρήτη: Δεμένα τα πλοία σε Ηράκλειο και Χανιά-Σε ισχύ απαγορευτικό απόπλου",
-    "url": "https://www.newshub.gr/el/kriti/kriti-demena-ta-ploia-se-irakleio-kai-chania-se-ischy-apagoreytiko-apoploy",
-    "date": "2026-12-15T18:44:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/apagoj.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/15-12/apagoj.jpg",
-    "summary": "Δεμένα στα λιμάνια θα μείνουν σήμερα, Τρίτη 15 Δεκεμβρίου, τα πλοία στα λιμάνια του Ηρακλείου και των Χανίων εξαιτίας των ισχυρών ανέμων. \r\n\r\nΛόγω των δ...",
     "author": null,
     "featured": false
   },
