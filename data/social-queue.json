@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261220072825-news-kairos-diadochika-kymata-kakokairias-apo-ti-mesogeio-tis-epomenes-imeres-oi-provlepseis-gia-ta-christoygenna-1",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/kairos-diadochika-kymata-kakokairias-apo-ti-mesogeio-tis-epomenes-imeres-oi-provlepseis-gia-ta-christoygenna-1",
-      "title": "Καιρός: Διαδοχικά κύματα κακοκαιρίας από τη Μεσόγειο τις επόμενες ημέρες – Οι προβλέψεις για τα Χριστούγεννα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/broche-pexels.jpg",
-      "text": "Καιρός: Διαδοχικά κύματα κακοκαιρίας από τη Μεσόγειο τις επόμενες ημέρες – Οι προβλέψεις για τα Χριστούγεννα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-20T07:28:25.559Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/ellada/kairos-diadochika-kymata-kakokairias-apo-ti-mesogeio-tis-epomenes-imeres-oi-provlepseis-gia-ta-christoygenna-1"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261220072825-news-kairos-diadochika-kymata-kakokairias-apo-ti-mesogeio-tis-epomenes-imeres-oi-provlepseis-gia-ta-christoygenna-1",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/kairos-diadochika-kymata-kakokairias-apo-ti-mesogeio-tis-epomenes-imeres-oi-provlepseis-gia-ta-christoygenna-1",
+      "title": "Καιρός: Διαδοχικά κύματα κακοκαιρίας από τη Μεσόγειο τις επόμενες ημέρες – Οι προβλέψεις για τα Χριστούγεννα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/broche-pexels.jpg",
+      "text": "Καιρός: Διαδοχικά κύματα κακοκαιρίας από τη Μεσόγειο τις επόμενες ημέρες – Οι προβλέψεις για τα Χριστούγεννα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-20T07:28:25.559Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ellada/kairos-diadochika-kymata-kakokairias-apo-ti-mesogeio-tis-epomenes-imeres-oi-provlepseis-gia-ta-christoygenna-1",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293907660156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293907660156174",
+          "at": "2026-12-20T07:28:44.708Z"
+        }
+      }
     },
     {
       "id": "20261220072734-news-maiami-g20-a-la-tramp-kai-f-35-ti-simainei-gia-to-aigaio",
@@ -4578,29 +4585,6 @@
           "id": "202690759587075_122292887792156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292887792156174",
           "at": "2026-12-12T07:18:26.088Z"
-        }
-      }
-    },
-    {
-      "id": "20261212071500-news-anaptyxiaki-irakleioy-o-ypothalassios-kosmos-apokta-nea-psifiaki-diastasi-sti-kriti",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/anaptyxiaki-irakleioy-o-ypothalassios-kosmos-apokta-nea-psifiaki-diastasi-sti-kriti",
-      "title": "Αναπτυξιακή Ηρακλείου: Ο υποθαλάσσιος κόσμος αποκτά νέα ψηφιακή διάσταση στη Κρήτη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/cfffff.jpg",
-      "text": "Αναπτυξιακή Ηρακλείου: Ο υποθαλάσσιος κόσμος αποκτά νέα ψηφιακή διάσταση στη Κρήτη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-12T07:15:00.149Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/anaptyxiaki-irakleioy-o-ypothalassios-kosmos-apokta-nea-psifiaki-diastasi-sti-kriti",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292887384156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292887384156174",
-          "at": "2026-12-12T07:15:22.918Z"
         }
       }
     }
