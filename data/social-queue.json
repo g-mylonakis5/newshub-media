@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261220181304-news-kostoylas-ektoxeyse-tin-axia-toy-sta-50-ekat-eyro-kai-ekane-neo-rekor-gia-ellina-paikti",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/athlitika/kostoylas-ektoxeyse-tin-axia-toy-sta-50-ekat-eyro-kai-ekane-neo-rekor-gia-ellina-paikti",
+      "title": "Κωστούλας: Εκτόξευσε την αξία του στα 50 εκατ. ευρώ και έκανε νέο ρεκόρ για Έλληνα παίκτη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/kostoulas_brighton.jpg",
+      "text": "Κωστούλας: Εκτόξευσε την αξία του στα 50 εκατ. ευρώ και έκανε νέο ρεκόρ για Έλληνα παίκτη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-20T18:13:04.731Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/athlitika/kostoylas-ektoxeyse-tin-axia-toy-sta-50-ekat-eyro-kai-ekane-neo-rekor-gia-ellina-paikti"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
