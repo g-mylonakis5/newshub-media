@@ -1,37 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261220073044-news-elmepa-simantiki-exelixi-nomothetiki-katochyrosi-ton-epaggelmatikon-dikaiomaton-ton-ptychioychon-moysikis-technologias-kai-akoystikis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/elmepa-simantiki-exelixi-nomothetiki-katochyrosi-ton-epaggelmatikon-dikaiomaton-ton-ptychioychon-moysikis-technologias-kai-akoystikis",
-      "title": "ΕΛΜΕΠΑ: Σημαντική εξέλιξη  - Νομοθετική κατοχύρωση των επαγγελματικών δικαιωμάτων των πτυχιούχων Μουσικής Τεχνολογίας και Ακουστικής",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/elmepa-alfavita.jpg",
-      "text": "ΕΛΜΕΠΑ: Σημαντική εξέλιξη  - Νομοθετική κατοχύρωση των επαγγελματικών δικαιωμάτων των πτυχιούχων Μουσικής Τεχνολογίας και Ακουστικής",
-      "targets": [
-        "facebook"
-      ],
-      "status": "pending",
-      "at": "2026-12-20T07:30:44.592Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kriti/elmepa-simantiki-exelixi-nomothetiki-katochyrosi-ton-epaggelmatikon-dikaiomaton-ton-ptychioychon-moysikis-technologias-kai-akoystikis"
-    },
-    {
-      "id": "20261220073009-news-tram-parakamptontas-to-kogkreso-enekrine-polisi-oplon-schedon-7-dis-dolarion-sto-israil",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/tram-parakamptontas-to-kogkreso-enekrine-polisi-oplon-schedon-7-dis-dolarion-sto-israil",
-      "title": "Τραμ: Παρακάμπτοντας το Κογκρέσο ενέκρινε πώληση όπλων σχεδόν 7 δισ. δολαρίων στο Ισραήλ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/tramp-ap.jpg",
-      "text": "Τραμ: Παρακάμπτοντας το Κογκρέσο ενέκρινε πώληση όπλων σχεδόν 7 δισ. δολαρίων στο Ισραήλ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-20T07:30:09.829Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/geopolitiki/tram-parakamptontas-to-kogkreso-enekrine-polisi-oplon-schedon-7-dis-dolarion-sto-israil"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -46,6 +15,51 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261220073044-news-elmepa-simantiki-exelixi-nomothetiki-katochyrosi-ton-epaggelmatikon-dikaiomaton-ton-ptychioychon-moysikis-technologias-kai-akoystikis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/elmepa-simantiki-exelixi-nomothetiki-katochyrosi-ton-epaggelmatikon-dikaiomaton-ton-ptychioychon-moysikis-technologias-kai-akoystikis",
+      "title": "ΕΛΜΕΠΑ: Σημαντική εξέλιξη  - Νομοθετική κατοχύρωση των επαγγελματικών δικαιωμάτων των πτυχιούχων Μουσικής Τεχνολογίας και Ακουστικής",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/elmepa-alfavita.jpg",
+      "text": "ΕΛΜΕΠΑ: Σημαντική εξέλιξη  - Νομοθετική κατοχύρωση των επαγγελματικών δικαιωμάτων των πτυχιούχων Μουσικής Τεχνολογίας και Ακουστικής",
+      "targets": [
+        "facebook"
+      ],
+      "status": "done",
+      "at": "2026-12-20T07:30:44.592Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kriti/elmepa-simantiki-exelixi-nomothetiki-katochyrosi-ton-epaggelmatikon-dikaiomaton-ton-ptychioychon-moysikis-technologias-kai-akoystikis",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293908038156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293908038156174",
+          "at": "2026-12-20T07:31:07.416Z"
+        }
+      }
+    },
+    {
+      "id": "20261220073009-news-tram-parakamptontas-to-kogkreso-enekrine-polisi-oplon-schedon-7-dis-dolarion-sto-israil",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/tram-parakamptontas-to-kogkreso-enekrine-polisi-oplon-schedon-7-dis-dolarion-sto-israil",
+      "title": "Τραμ: Παρακάμπτοντας το Κογκρέσο ενέκρινε πώληση όπλων σχεδόν 7 δισ. δολαρίων στο Ισραήλ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/tramp-ap.jpg",
+      "text": "Τραμ: Παρακάμπτοντας το Κογκρέσο ενέκρινε πώληση όπλων σχεδόν 7 δισ. δολαρίων στο Ισραήλ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-20T07:30:09.829Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/geopolitiki/tram-parakamptontas-to-kogkreso-enekrine-polisi-oplon-schedon-7-dis-dolarion-sto-israil",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293908050156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293908050156174",
+          "at": "2026-12-20T07:31:10.034Z"
+        }
+      }
     },
     {
       "id": "20261220072914-news-epistrofi-enoikioy-dinetai-paratasi-os-31-dekemvrioy-gia-pano-apo-30-000-dikaioychoys-ti-tha-ginei-me-tis-pliromes",
@@ -4570,52 +4584,6 @@
           "id": "202690759587075_122292888014156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292888014156174",
           "at": "2026-12-12T07:20:30.164Z"
-        }
-      }
-    },
-    {
-      "id": "20261212071942-news-tramp-gia-aizenkot-einai-pragmatika-oraios-typos-tha-synantithoyme-poly-syntoma",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/tramp-gia-aizenkot-einai-pragmatika-oraios-typos-tha-synantithoyme-poly-syntoma",
-      "title": "Τραμπ για Άιζενκοτ: Είναι πραγματικά ωραίος τύπος, θα συναντηθούμε πολύ σύντομα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/eisenkot-trump-mak.jpg",
-      "text": "Τραμπ για Άιζενκοτ: Είναι πραγματικά ωραίος τύπος, θα συναντηθούμε πολύ σύντομα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-12T07:19:42.151Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/tramp-gia-aizenkot-einai-pragmatika-oraios-typos-tha-synantithoyme-poly-syntoma",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292888032156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292888032156174",
-          "at": "2026-12-12T07:20:33.112Z"
-        }
-      }
-    },
-    {
-      "id": "20261212071902-news-katepeigoysa-ereyna-gia-diarroi-mamoyth-sta-pliroforiaka-systimata-6-choron-ektetheimena-diavatiria-chari-megkan-makron-gkeits-tzoli",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/katepeigoysa-ereyna-gia-diarroi-mamoyth-sta-pliroforiaka-systimata-6-choron-ektetheimena-diavatiria-chari-megkan-makron-gkeits-tzoli",
-      "title": "Κατεπείγουσα έρευνα για διαρροή μαμούθ στα πληροφοριακά συστήματα 6 χωρών: Εκτεθειμένα διαβατήρια Χάρι, Μέγκαν, Μακρόν, Γκέιτς, Τζολί",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/dddaob.jpg",
-      "text": "Κατεπείγουσα έρευνα για διαρροή μαμούθ στα πληροφοριακά συστήματα 6 χωρών: Εκτεθειμένα διαβατήρια Χάρι, Μέγκαν, Μακρόν, Γκέιτς, Τζολί",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-12T07:19:02.153Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/katepeigoysa-ereyna-gia-diarroi-mamoyth-sta-pliroforiaka-systimata-6-choron-ektetheimena-diavatiria-chari-megkan-makron-gkeits-tzoli",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292887894156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292887894156174",
-          "at": "2026-12-12T07:19:21.936Z"
         }
       }
     }
