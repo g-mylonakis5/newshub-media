@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261220181321-news-pyra-metaxy-rosias-kai-oykranias-nekroi-traymaties-kai-ektetamenes-zimies",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/pyra-metaxy-rosias-kai-oykranias-nekroi-traymaties-kai-ektetamenes-zimies",
+      "title": "Πυρά μεταξύ Ρωσίας και Ουκρανίας – Νεκροί, τραυματίες και εκτεταμένες ζημιές",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/ap26349755054689-768x512.jpg",
+      "text": "Πυρά μεταξύ Ρωσίας και Ουκρανίας – Νεκροί, τραυματίες και εκτεταμένες ζημιές",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-20T18:13:21.765Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/pyra-metaxy-rosias-kai-oykranias-nekroi-traymaties-kai-ektetamenes-zimies"
+    },
+    {
       "id": "20261220181304-news-kostoylas-ektoxeyse-tin-axia-toy-sta-50-ekat-eyro-kai-ekane-neo-rekor-gia-ellina-paikti",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/athlitika/kostoylas-ektoxeyse-tin-axia-toy-sta-50-ekat-eyro-kai-ekane-neo-rekor-gia-ellina-paikti",
