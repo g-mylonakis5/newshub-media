@@ -1,5 +1,17 @@
 [
   {
+    "id": "kontra-ntaoyningk-strit-mpakigcham-gia-ti-voyli-ton-lordon-o-mpernam-vazei-freno-stis-epitheseis-kata-toy-karoloy",
+    "title": "Κόντρα Ντάουνινγκ Στριτ - Μπάκιγχαμ για τη Βουλή των Λόρδων: Ο Μπέρναμ βάζει φρένο στις επιθέσεις κατά του Καρόλου",
+    "url": "https://www.newshub.gr/el/kosmos/kontra-ntaoyningk-strit-mpakigcham-gia-ti-voyli-ton-lordon-o-mpernam-vazei-freno-stis-epitheseis-kata-toy-karoloy",
+    "date": "2026-12-20T16:28:00.000Z",
+    "category": "Κόσμος",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/houseoflords.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/20-12/houseoflords.jpg",
+    "summary": "Πολιτικές αναταράξεις και ένταση στις σχέσεις της βρετανικής κυβέρνησης με το Μπάκιγχαμ προκαλεί το σχέδιο του Άντι Μπέρναμ για την κατάργηση της Βουλής των ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "synelifthi-sto-eleytherios-venizelos-31chronos-ekkremoyse-se-varos-toy-katadiki-18-eton-gia-apopeira-viasmoy-anilikoy",
     "title": "Συνελήφθη στο «Ελευθέριος Βενιζέλος» 31χρονος– Εκκρεμούσε σε βάρος του καταδίκη 18 ετών για απόπειρα βιασμού ανηλίκου",
     "url": "https://www.newshub.gr/el/ellada/synelifthi-sto-eleytherios-venizelos-31chronos-ekkremoyse-se-varos-toy-katadiki-18-eton-gia-apopeira-viasmoy-anilikoy",
@@ -117,7 +129,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/20-12/peripoliko-astynomia-kordela.jpg",
     "summary": "Ραγδαίες είναι οι εξελίξεις από τις έρευνες για τον θάνατο του 54χρονου άνδρα στις Δαφνές Ηρακλείου (ΔΕΙΤΕ ΕΔΩ).\r\n\r\nΣύμφωνα με πληροφορίες του newshub.gr, ρό...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "irakleio-eichan-stisei-epicheirisi-me-froytakia-kanontas-chryses-doyleies-11-syllipseis-vinteo",
@@ -7244,18 +7256,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/doc-20261215-32753326-261215proypologismos21-1024x683.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/15-12/doc-20261215-32753326-261215proypologismos21-1024x683.jpg",
     "summary": "«Είναι προφανές κύριοι και κυρίες της κυβέρνησης, ότι βρίσκεστε σε πολύ δυσμενή θέση, από την οποία πολύ δύσκολα θα καταφέρετε να βγείτε. Θα λογοδοτήσε...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "tramp-se-erntogan-ta-f-35-kai-ta-f-16-sas-einai-etoima-tha-ta-paralavete-syntoma",
-    "title": "Τραμπ σε Ερντογάν: Τα F-35 και τα F-16 σας είναι έτοιμα, θα τα παραλάβετε σύντομα",
-    "url": "https://www.newshub.gr/el/geopolitiki/tramp-se-erntogan-ta-f-35-kai-ta-f-16-sas-einai-etoima-tha-ta-paralavete-syntoma",
-    "date": "2026-12-15T16:22:00.000Z",
-    "category": "Γεωπολιτική",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/arthou-trump-erdogan.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/15-12/arthou-trump-erdogan.jpg",
-    "summary": "Για δεύτερη φορά σε 24 ώρες ο Ντόναλντ Τραμπ αναφέρθηκε στο ζήτημα των μαχητικών F-35 για την Τουρκία λέγοντας ότι είναι έτοιμα, ότι η Άγκυρα πληροί τις προϋ...",
     "author": null,
     "featured": false
   },
