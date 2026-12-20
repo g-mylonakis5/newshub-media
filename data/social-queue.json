@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261220075702-news-admie-se-synagermo-gia-kyvernoepitheseis-anavathmizei-systimata-asfaleias-kai-enischyei-ti-thorakisi-energeiakon-ypodomon",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/tech-hub/admie-se-synagermo-gia-kyvernoepitheseis-anavathmizei-systimata-asfaleias-kai-enischyei-ti-thorakisi-energeiakon-ypodomon",
+      "title": "ΑΔΜΗΕ: Σε συναγερμό για κυβερνοεπιθέσεις  - Αναβαθμίζει συστήματα ασφαλείας και ενισχύει τη θωράκιση ενεργειακών υποδομών",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/admee--ok.jpg",
+      "text": "ΑΔΜΗΕ: Σε συναγερμό για κυβερνοεπιθέσεις  - Αναβαθμίζει συστήματα ασφαλείας και ενισχύει τη θωράκιση ενεργειακών υποδομών",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-20T07:57:02.274Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/tech-hub/admie-se-synagermo-gia-kyvernoepitheseis-anavathmizei-systimata-asfaleias-kai-enischyei-ti-thorakisi-energeiakon-ypodomon"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
