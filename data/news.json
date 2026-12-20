@@ -1,5 +1,21 @@
 [
   {
+    "id": "agrotiko-kinima-n-irakleioy-evale-mprosta-tis-michanes-gia-tis-protes-ekloges-toy-oles-oi-exelixeis-gia-agrotes-kai-ktinotrofoys",
+    "title": "Αγροτικό Κίνημα Ν. Ηρακλείου: Έβαλε μπροστά τις «μηχανές» για τις πρώτες εκλογές του – Όλες οι εξελίξεις για αγρότες και κτηνοτρόφους",
+    "url": "https://www.newshub.gr/el/kriti/agrotiko-kinima-n-irakleioy-evale-mprosta-tis-michanes-gia-tis-protes-ekloges-toy-oles-oi-exelixeis-gia-agrotes-kai-ktinotrofoys",
+    "date": "2026-12-20T05:00:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/agrotes-boak-trakter.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/20-12/agrotes-boak-trakter.jpg",
+    "summary": "Φουλ για τις πρώτες εκλογές βαδίζουν οι συνδικαλιστές των αγροτών του νομού Ηρακλείου, αφού ήδη συγκρότησαν την προσωρινή διοίκηση που θα αναλάβει να οδηγήσε...",
+    "author": {
+      "name": "Χριστόφορος Παπαδάκης",
+      "url": "https://www.newshub.gr/el/christoforos-papadakis",
+      "photo": "https://static.newshub.gr/files/2020/arthrografoi/437541844_1861797820927193_3188064257127102048_n.jpg"
+    },
+    "featured": true
+  },
+  {
     "id": "eyropaika-vraveia-kinimatografoy-treis-koryfaioi-ellines-dimioyrgoi-ypografoyn-tin-39i-teleti-stin-athina",
     "title": "Ευρωπαϊκά Βραβεία Κινηματογράφου: Τρεις κορυφαίοι Έλληνες δημιουργοί υπογράφουν την 39η Τελετή στην Αθήνα",
     "url": "https://www.newshub.gr/el/istoria-politismos/eyropaika-vraveia-kinimatografoy-treis-koryfaioi-ellines-dimioyrgoi-ypografoyn-tin-39i-teleti-stin-athina",
@@ -201,7 +217,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/20-12/dikasteria-erakleio.jpg",
     "summary": "Ποινική δίωξη σε βαθμό κακουργήματος ασκήθηκε σε βάρος του 24χρονου νεαρού που συνελήφθη την Πέμπτη 17/12, στο Ηράκλειο, με 2,3 κιλά κοκαΐνης και πάνω α...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "entyposiako-finale-gia-tin-ethniki-polo-gynaikon-epivlithike-me-14-7-tis-aystralias",
@@ -7236,18 +7252,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/asthenophoro-ape-mpe.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/15-12/asthenophoro-ape-mpe.jpg",
     "summary": "Τραγικό τέλος είχε το περιστατικό που σημειώθηκε το μεσημέρι της Δευτέρας  στο Γάζι, όταν ένας ηλικιωμένος άνδρας έπεσε από την ταράτσα της κατοικίας το...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "chania-apologoyntai-kai-oi-teleytaioi-apo-toys-syllifthentes-gia-to-kykloma-emporias-oplon",
-    "title": "Χανιά: Απολογούνται και οι τελευταίοι από τους συλληφθέντες για το κύκλωμα εμπορίας όπλων",
-    "url": "https://www.newshub.gr/el/kriti/chania-apologoyntai-kai-oi-teleytaioi-apo-toys-syllifthentes-gia-to-kykloma-emporias-oplon",
-    "date": "2026-12-15T07:22:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/epheteio-chania.gif",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/15-12/epheteio-chania.gif",
-    "summary": "Το κατώφλι του ανακριτή πέρασαν χθες έξι άτομα για την υπόθεση της εγκληματικής οργάνωσης, που φέρεται να δραστηριοποιούνταν στην παράνομη διακίνηση και εμπο...",
     "author": null,
     "featured": false
   },
