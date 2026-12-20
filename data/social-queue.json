@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261220181552-news-diastimiki-medoysa-ston-oyrano-tis-anatolikis-mesogeioy-i-episimi-ekdochi-gia-to-entyposiako-fainomeno",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/diastimiki-medoysa-ston-oyrano-tis-anatolikis-mesogeioy-i-episimi-ekdochi-gia-to-entyposiako-fainomeno",
-      "title": "«Διαστημική μέδουσα» στον ουρανό της ανατολικής Μεσογείου: Η επίσημη εκδοχή για το εντυπωσιακό φαινόμενο",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/gtphrphphph.jpg",
-      "text": "«Διαστημική μέδουσα» στον ουρανό της ανατολικής Μεσογείου: Η επίσημη εκδοχή για το εντυπωσιακό φαινόμενο",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-20T18:15:52.997Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/diastimiki-medoysa-ston-oyrano-tis-anatolikis-mesogeioy-i-episimi-ekdochi-gia-to-entyposiako-fainomeno"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261220181552-news-diastimiki-medoysa-ston-oyrano-tis-anatolikis-mesogeioy-i-episimi-ekdochi-gia-to-entyposiako-fainomeno",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/diastimiki-medoysa-ston-oyrano-tis-anatolikis-mesogeioy-i-episimi-ekdochi-gia-to-entyposiako-fainomeno",
+      "title": "«Διαστημική μέδουσα» στον ουρανό της ανατολικής Μεσογείου: Η επίσημη εκδοχή για το εντυπωσιακό φαινόμενο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/gtphrphphph.jpg",
+      "text": "«Διαστημική μέδουσα» στον ουρανό της ανατολικής Μεσογείου: Η επίσημη εκδοχή για το εντυπωσιακό φαινόμενο",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-20T18:15:52.997Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/diastimiki-medoysa-ston-oyrano-tis-anatolikis-mesogeioy-i-episimi-ekdochi-gia-to-entyposiako-fainomeno",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293977950156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293977950156174",
+          "at": "2026-12-20T18:16:16.402Z"
+        }
+      }
     },
     {
       "id": "20261220181450-news-kanadas-poliki-arkoyda-katadioxe-omada-anthropon-kai-toys-pige-mechri-tin-porta-vinteo",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122292945044156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292945044156174",
           "at": "2026-12-12T17:48:33.693Z"
-        }
-      }
-    },
-    {
-      "id": "20261212174544-news-tramp-o-poytin-symfonise-se-ekecheiria-me-tin-oykrania-gia-tis-giortes",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/tramp-o-poytin-symfonise-se-ekecheiria-me-tin-oykrania-gia-tis-giortes",
-      "title": "Τραμπ: Ο Πούτιν συμφώνησε σε εκεχειρία με την Ουκρανία για τις γιορτές",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/okyegn.jpg",
-      "text": "Τραμπ: Ο Πούτιν συμφώνησε σε εκεχειρία με την Ουκρανία για τις γιορτές",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-12T17:45:44.876Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/tramp-o-poytin-symfonise-se-ekecheiria-me-tin-oykrania-gia-tis-giortes",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292944768156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292944768156174",
-          "at": "2026-12-12T17:46:12.854Z"
         }
       }
     }
