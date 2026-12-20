@@ -1,38 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261220181321-news-pyra-metaxy-rosias-kai-oykranias-nekroi-traymaties-kai-ektetamenes-zimies",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/pyra-metaxy-rosias-kai-oykranias-nekroi-traymaties-kai-ektetamenes-zimies",
-      "title": "Πυρά μεταξύ Ρωσίας και Ουκρανίας – Νεκροί, τραυματίες και εκτεταμένες ζημιές",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/ap26349755054689-768x512.jpg",
-      "text": "Πυρά μεταξύ Ρωσίας και Ουκρανίας – Νεκροί, τραυματίες και εκτεταμένες ζημιές",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-20T18:13:21.765Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/pyra-metaxy-rosias-kai-oykranias-nekroi-traymaties-kai-ektetamenes-zimies"
-    },
-    {
-      "id": "20261220181304-news-kostoylas-ektoxeyse-tin-axia-toy-sta-50-ekat-eyro-kai-ekane-neo-rekor-gia-ellina-paikti",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/athlitika/kostoylas-ektoxeyse-tin-axia-toy-sta-50-ekat-eyro-kai-ekane-neo-rekor-gia-ellina-paikti",
-      "title": "Κωστούλας: Εκτόξευσε την αξία του στα 50 εκατ. ευρώ και έκανε νέο ρεκόρ για Έλληνα παίκτη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/kostoulas_brighton.jpg",
-      "text": "Κωστούλας: Εκτόξευσε την αξία του στα 50 εκατ. ευρώ και έκανε νέο ρεκόρ για Έλληνα παίκτη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-20T18:13:04.731Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/athlitika/kostoylas-ektoxeyse-tin-axia-toy-sta-50-ekat-eyro-kai-ekane-neo-rekor-gia-ellina-paikti"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -47,6 +15,52 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261220181321-news-pyra-metaxy-rosias-kai-oykranias-nekroi-traymaties-kai-ektetamenes-zimies",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/pyra-metaxy-rosias-kai-oykranias-nekroi-traymaties-kai-ektetamenes-zimies",
+      "title": "Πυρά μεταξύ Ρωσίας και Ουκρανίας – Νεκροί, τραυματίες και εκτεταμένες ζημιές",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/ap26349755054689-768x512.jpg",
+      "text": "Πυρά μεταξύ Ρωσίας και Ουκρανίας – Νεκροί, τραυματίες και εκτεταμένες ζημιές",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-20T18:13:21.765Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/pyra-metaxy-rosias-kai-oykranias-nekroi-traymaties-kai-ektetamenes-zimies",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293977554156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293977554156174",
+          "at": "2026-12-20T18:13:47.728Z"
+        }
+      }
+    },
+    {
+      "id": "20261220181304-news-kostoylas-ektoxeyse-tin-axia-toy-sta-50-ekat-eyro-kai-ekane-neo-rekor-gia-ellina-paikti",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/athlitika/kostoylas-ektoxeyse-tin-axia-toy-sta-50-ekat-eyro-kai-ekane-neo-rekor-gia-ellina-paikti",
+      "title": "Κωστούλας: Εκτόξευσε την αξία του στα 50 εκατ. ευρώ και έκανε νέο ρεκόρ για Έλληνα παίκτη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/kostoulas_brighton.jpg",
+      "text": "Κωστούλας: Εκτόξευσε την αξία του στα 50 εκατ. ευρώ και έκανε νέο ρεκόρ για Έλληνα παίκτη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-20T18:13:04.731Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/athlitika/kostoylas-ektoxeyse-tin-axia-toy-sta-50-ekat-eyro-kai-ekane-neo-rekor-gia-ellina-paikti",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293977566156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293977566156174",
+          "at": "2026-12-20T18:13:50.016Z"
+        }
+      }
     },
     {
       "id": "20261220095859-news-christoygenniatiki-kardiopatheia-giati-ayxanontai-ta-emfragmata-stis-giortes",
@@ -4570,52 +4584,6 @@
           "id": "202690759587075_122292944618156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292944618156174",
           "at": "2026-12-12T17:44:40.412Z"
-        }
-      }
-    },
-    {
-      "id": "20261212173707-news-mploko-24-minon-apo-to-iran-sta-stena-toy-ormoyz-gia-ploia-poy-proseggizoyn-israilina-limania",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/mploko-24-minon-apo-to-iran-sta-stena-toy-ormoyz-gia-ploia-poy-proseggizoyn-israilina-limania",
-      "title": "«Μπλόκο» 24 μηνών από το Ιράν στα Στενά του Ορμούζ για πλοία που προσεγγίζουν ισραηλινά λιμάνια",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/stena-ormouz-ploia.jpg",
-      "text": "«Μπλόκο» 24 μηνών από το Ιράν στα Στενά του Ορμούζ για πλοία που προσεγγίζουν ισραηλινά λιμάνια",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-12T17:37:07.995Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/mploko-24-minon-apo-to-iran-sta-stena-toy-ormoyz-gia-ploia-poy-proseggizoyn-israilina-limania",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292943568156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292943568156174",
-          "at": "2026-12-12T17:37:37.096Z"
-        }
-      }
-    },
-    {
-      "id": "20261212173608-news-parateinontai-ta-proliptika-metra-gia-tin-eylogia-ton-aigoprovaton-stin-kriti-12",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/parateinontai-ta-proliptika-metra-gia-tin-eylogia-ton-aigoprovaton-stin-kriti-12",
-      "title": "Παρατείνονται τα προληπτικά μέτρα για την ευλογιά των αιγοπροβάτων στην Κρήτη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/probatatatattt.jpg",
-      "text": "Παρατείνονται τα προληπτικά μέτρα για την ευλογιά των αιγοπροβάτων στην Κρήτη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-12T17:36:08.396Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/parateinontai-ta-proliptika-metra-gia-tin-eylogia-ton-aigoprovaton-stin-kriti-12",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292943334156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292943334156174",
-          "at": "2026-12-12T17:36:32.630Z"
         }
       }
     }
