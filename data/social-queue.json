@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261220075543-news-trochaia-dystychimata-ayxithikan-oi-anilikoi-thymata-to-2026-aystiropoieitai-o-kok",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/trochaia-dystychimata-ayxithikan-oi-anilikoi-thymata-to-2026-aystiropoieitai-o-kok",
+      "title": "Τροχαία δυστυχήματα: Αυξήθηκαν οι ανήλικοι θύματα  το 2026 – Αυστηροποιείται ο ΚΟΚ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/trochaia-aspromauro-triantaphyllo-pexels-.jpg",
+      "text": "Τροχαία δυστυχήματα: Αυξήθηκαν οι ανήλικοι θύματα  το 2026 – Αυστηροποιείται ο ΚΟΚ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-20T07:55:43.872Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/trochaia-dystychimata-ayxithikan-oi-anilikoi-thymata-to-2026-aystiropoieitai-o-kok"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
