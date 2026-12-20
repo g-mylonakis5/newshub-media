@@ -1,5 +1,17 @@
 [
   {
+    "id": "pomida-fylakisi-prostimo-kai-sfragisi-se-osoys-misthonoyn-theseis-ypnoy-se-katoikies",
+    "title": "ΠΟΜΙΔΑ: Φυλάκιση, πρόστιμο και σφράγιση σε όσους μισθώνουν θέσεις ύπνου σε κατοικίες",
+    "url": "https://www.newshub.gr/el/ellada/pomida-fylakisi-prostimo-kai-sfragisi-se-osoys-misthonoyn-theseis-ypnoy-se-katoikies",
+    "date": "2026-12-20T13:00:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/krenb.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/20-12/krenb.jpg",
+    "summary": "Ολοκληρώθηκε η ψήφιση στη Βουλή και αναμένεται η άμεση δημοσίευση και ισχύς του νέου νόμου αρμοδιότητας του Υπουργείου Προστασίας του Πολίτη, μέσω του οποίου...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "chaos-sto-israil-pano-apo-40-traymaties-astynomikoi-se-viaies-diadiloseis-kata-toy-aizenkot",
     "title": "Χάος στο Ισραήλ: Πάνω από 40 τραυματίες αστυνομικοί σε βίαιες διαδηλώσεις κατά του Αϊζενκοτ",
     "url": "https://www.newshub.gr/el/geopolitiki/chaos-sto-israil-pano-apo-40-traymaties-astynomikoi-se-viaies-diadiloseis-kata-toy-aizenkot",
@@ -10,6 +22,18 @@
     "summary": "Σκηνές χάους εκτυλίχθηκαν στους δρόμους του Τελ Αβίβ το βράδυ του Σαββάτου (19/12), καθώς χιλιάδες υποστηρικτές του πρώην πρωθυπουργού Μπενιαμίν Νετανιάχου π...",
     "author": null,
     "featured": false
+  },
+  {
+    "id": "foniko-stis-dafnes-41chronos-skotose-ton-50chrono-sygkatoiko-toy",
+    "title": "Δαφνές: Νεκρός άνδρας μέσα στο σπίτι του-Εξετάζεται και το ενδεχόμενο εγκληματικής ενέργειας",
+    "url": "https://www.newshub.gr/el/kriti/foniko-stis-dafnes-41chronos-skotose-ton-50chrono-sygkatoiko-toy",
+    "date": "2026-12-20T12:41:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/phphphphphphphphphphphphphphph.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/20-12/phphphphphphphphphphphphphphph.jpg",
+    "summary": "Νεκρός μέσα στο σπίτι όπου διέμενε στις Δαφνές εντοπίστηκε σήμερα το μεσημέρι ένας άνδρας περίπου 50 ετών.\r\n\r\nΟ άνδρας έφερε τραύμα που είχε προκαλέσει αιμορ...",
+    "author": null,
+    "featured": true
   },
   {
     "id": "naytilia-pagkosmioi-protathlites-naypigiseon-oi-ellines-efoplistes",
@@ -213,7 +237,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/20-12/pspspspsaaaa.jpg",
     "summary": "Στα Ανώγεια θα αποχαιρετίσουν συγγενείς και φίλοι την Τρίτη 22 Δεκεμβρίου τον σπουδαίο Ψαραντώνη.\r\n\r\nΗ εξόδιος ακολουθία, όπως έκανε γνωστό η οικογένεια του ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "giannis-loverdos-sygklonismenoi-oi-synadelfoi-toy-sti-nd-apo-ton-aifnidio-thanato-toy",
@@ -7232,30 +7256,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/rphonx.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/15-12/rphonx.jpg",
     "summary": "Την εορταστική δράση αλληλεγγύης με τίτλο «Χάρισε ένα βιβλίο, δυνάμωσε το φως» διοργανώνει η Αντιδημαρχία Εθελοντισμού του Δήμου Ηρακλε...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "giorti-ethelontismoy-kai-enimerosis-se-themata-ygeias-sto-6o-polydynamo-nipiagogeio-irakleioy",
-    "title": "Γιορτή Εθελοντισμού και ενημέρωσης σε θέματα υγείας στο 6ο Πολυδύναμο Νηπιαγωγείο Ηρακλείου",
-    "url": "https://www.newshub.gr/el/ygeia/giorti-ethelontismoy-kai-enimerosis-se-themata-ygeias-sto-6o-polydynamo-nipiagogeio-irakleioy",
-    "date": "2026-12-15T14:00:00.000Z",
-    "category": "Υγεία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/nnngods.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/15-12/nnngods.jpg",
-    "summary": "Τη Δευτέρα 14 Δεκεμβρίου 2026 το απόγευμα, το 6ο Πολυδύναμο Νηπιαγωγείο Ηρακλείου, με πρωτοβουλία της Διευθύντριας κα Κρεμμύδα Ιφιγένειας και των εκπαιδευτικ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "sygchrono-rantar-epitirisis-sto-diethni-aerolimena-irakleioy-ypografike-i-symvasi-apo-tin-ypa-ti-perilamvanei",
-    "title": "Σύγχρονο ραντάρ επιτήρησης στο Διεθνή Αερολιμένα Ηρακλείου: Υπογράφηκε η σύμβαση από την ΥΠΑ-Τι περιλαμβάνει",
-    "url": "https://www.newshub.gr/el/kriti/sygchrono-rantar-epitirisis-sto-diethni-aerolimena-irakleioy-ypografike-i-symvasi-apo-tin-ypa-ti-perilamvanei",
-    "date": "2026-12-15T13:57:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/62451722eaa64839849e36b98b5eeaca.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/15-12/62451722eaa64839849e36b98b5eeaca.jpg",
-    "summary": "Καθώς η εναέρια κυκλοφορία συνεχίζει να αυξάνεται, ο εκσυγχρονισμός των υποδομών επιτήρησης της Ελλάδας καθίσταται απαραίτητος για τη διατήρηση των μέγιστων ...",
     "author": null,
     "featured": false
   },
