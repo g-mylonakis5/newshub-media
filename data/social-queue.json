@@ -1,6 +1,38 @@
 {
   "posts": [
     {
+      "id": "20261220095859-news-christoygenniatiki-kardiopatheia-giati-ayxanontai-ta-emfragmata-stis-giortes",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ygeia/christoygenniatiki-kardiopatheia-giati-ayxanontai-ta-emfragmata-stis-giortes",
+      "title": "«Χριστουγεννιάτικη καρδιοπάθεια»: Γιατί αυξάνονται τα εμφράγματα στις γιορτές",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/christougenniatiko-trapezi2.jpg",
+      "text": "«Χριστουγεννιάτικη καρδιοπάθεια»: Γιατί αυξάνονται τα εμφράγματα στις γιορτές",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-20T09:58:59.798Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ygeia/christoygenniatiki-kardiopatheia-giati-ayxanontai-ta-emfragmata-stis-giortes"
+    },
+    {
+      "id": "20261220095835-news-pethane-o-stelios-nestor-istoriko-stelechos-tis-aristeras",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/pethane-o-stelios-nestor-istoriko-stelechos-tis-aristeras",
+      "title": "Πέθανε ο Στέλιος Νέστωρ, ιστορικό στέλεχος της Αριστεράς",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/nestvr.jpg",
+      "text": "Πέθανε ο Στέλιος Νέστωρ, ιστορικό στέλεχος της Αριστεράς",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-20T09:58:35.547Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/pethane-o-stelios-nestor-istoriko-stelechos-tis-aristeras"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -15,29 +47,6 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
-    },
-    {
-      "id": "20261220095835-news-pethane-o-stelios-nestor-istoriko-stelechos-tis-aristeras",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/pethane-o-stelios-nestor-istoriko-stelechos-tis-aristeras",
-      "title": "Πέθανε ο Στέλιος Νέστωρ, ιστορικό στέλεχος της Αριστεράς",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/nestvr.jpg",
-      "text": "Πέθανε ο Στέλιος Νέστωρ, ιστορικό στέλεχος της Αριστεράς",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-20T09:58:35.547Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/pethane-o-stelios-nestor-istoriko-stelechos-tis-aristeras",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293925300156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293925300156174",
-          "at": "2026-12-20T09:58:55.253Z"
-        }
-      }
     },
     {
       "id": "20261220095607-news-aystralia-kyvernoepitheseis-stis-alysides-kmart-kai-aldi",
@@ -4584,6 +4593,29 @@
           "id": "202690759587075_122292943058156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292943058156174",
           "at": "2026-12-12T17:32:06.814Z"
+        }
+      }
+    },
+    {
+      "id": "20261212172859-news-archaiologiko-moyseio-irakleioy-dialexi-me-thema-candia-insula-creta-h-kriti-stin-eyropaiki-chartografia-anaparastaseis-kai-taytotites",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/archaiologiko-moyseio-irakleioy-dialexi-me-thema-candia-insula-creta-h-kriti-stin-eyropaiki-chartografia-anaparastaseis-kai-taytotites",
+      "title": "Αρχαιολογικό Μουσείο Ηρακλείου: Διάλεξη με θέμα «candia Insula Creta. H Κρήτη στην ευρωπαϊκή χαρτογραφία: αναπαράστασεις και ταυτότητες»",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/seutter_insula-creta-nunc-candia_epichrchalkographia_s.jpg",
+      "text": "Αρχαιολογικό Μουσείο Ηρακλείου: Διάλεξη με θέμα «candia Insula Creta. H Κρήτη στην ευρωπαϊκή χαρτογραφία: αναπαράστασεις και ταυτότητες»",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-12T17:28:59.663Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/archaiologiko-moyseio-irakleioy-dialexi-me-thema-candia-insula-creta-h-kriti-stin-eyropaiki-chartografia-anaparastaseis-kai-taytotites",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122292942860156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122292942860156174",
+          "at": "2026-12-12T17:29:17.132Z"
         }
       }
     }
