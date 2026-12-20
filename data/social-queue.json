@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261220075543-news-trochaia-dystychimata-ayxithikan-oi-anilikoi-thymata-to-2026-aystiropoieitai-o-kok",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/trochaia-dystychimata-ayxithikan-oi-anilikoi-thymata-to-2026-aystiropoieitai-o-kok",
-      "title": "Τροχαία δυστυχήματα: Αυξήθηκαν οι ανήλικοι θύματα  το 2026 – Αυστηροποιείται ο ΚΟΚ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/trochaia-aspromauro-triantaphyllo-pexels-.jpg",
-      "text": "Τροχαία δυστυχήματα: Αυξήθηκαν οι ανήλικοι θύματα  το 2026 – Αυστηροποιείται ο ΚΟΚ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-20T07:55:43.872Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/trochaia-dystychimata-ayxithikan-oi-anilikoi-thymata-to-2026-aystiropoieitai-o-kok"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261220075543-news-trochaia-dystychimata-ayxithikan-oi-anilikoi-thymata-to-2026-aystiropoieitai-o-kok",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/trochaia-dystychimata-ayxithikan-oi-anilikoi-thymata-to-2026-aystiropoieitai-o-kok",
+      "title": "Τροχαία δυστυχήματα: Αυξήθηκαν οι ανήλικοι θύματα  το 2026 – Αυστηροποιείται ο ΚΟΚ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/trochaia-aspromauro-triantaphyllo-pexels-.jpg",
+      "text": "Τροχαία δυστυχήματα: Αυξήθηκαν οι ανήλικοι θύματα  το 2026 – Αυστηροποιείται ο ΚΟΚ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-20T07:55:43.872Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/trochaia-dystychimata-ayxithikan-oi-anilikoi-thymata-to-2026-aystiropoieitai-o-kok",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293910906156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293910906156174",
+          "at": "2026-12-20T07:56:15.732Z"
+        }
+      }
     },
     {
       "id": "20261220073044-news-elmepa-simantiki-exelixi-nomothetiki-katochyrosi-ton-epaggelmatikon-dikaiomaton-ton-ptychioychon-moysikis-technologias-kai-akoystikis",
@@ -4577,29 +4584,6 @@
           "id": "202690759587075_122292889766156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292889766156174",
           "at": "2026-12-12T07:47:34.919Z"
-        }
-      }
-    },
-    {
-      "id": "20261212072004-news-ntario-amontei-prosopo-tis-chronias-gia-to-time-i-idrysi-tis-anthropic-se-ena-parko",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/ntario-amontei-prosopo-tis-chronias-gia-to-time-i-idrysi-tis-anthropic-se-ena-parko",
-      "title": "Ντάριο Αμοντέι: «Πρόσωπο της Χρονιάς» για το Time-Η ίδρυση της Anthropic σε ένα πάρκο",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/0d6d4f46-ap26323530229437.jpg",
-      "text": "Ντάριο Αμοντέι: «Πρόσωπο της Χρονιάς» για το Time-Η ίδρυση της Anthropic σε ένα πάρκο",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-12T07:20:04.818Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/ntario-amontei-prosopo-tis-chronias-gia-to-time-i-idrysi-tis-anthropic-se-ena-parko",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292888014156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292888014156174",
-          "at": "2026-12-12T07:20:30.164Z"
         }
       }
     }
