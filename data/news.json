@@ -1,5 +1,17 @@
 [
   {
+    "id": "pano-apo-70-i-proodos-ton-ergasion-sto-neo-aerodromio-kastellioy-pote-tha-leitoyrgisei-ta-technika-charaktiristika-toy",
+    "title": "Πάνω από 70% η πρόοδος των εργασιών στο νέο αεροδρόμιο Καστελλίου-Πότε θα λειτουργήσει-Τα τεχνικά χαρακτηριστικά του",
+    "url": "https://www.newshub.gr/el/kriti/pano-apo-70-i-proodos-ton-ergasion-sto-neo-aerodromio-kastellioy-pote-tha-leitoyrgisei-ta-technika-charaktiristika-toy",
+    "date": "2026-12-20T07:00:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/kastelli-kriti-gek-terna-1.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/20-12/kastelli-kriti-gek-terna-1.jpg",
+    "summary": "Το νέο αεροδρόμιο Ηρακλείου στο Καστέλλι έχει ολοκληρωθεί κατά 70% και αναμένεται να λειτουργήσει έως το τέλος του 2028 ως το πιο σύγχρονο στη χώρα. Προχωρού...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "apodokimasan-ton-tzei-nti-vans-se-synedrio-syntiritikon-stin-arizona",
     "title": "Αποδοκίμασαν τον Τζέι Ντι Βανς σε συνέδριο συντηρητικών στην Αριζόνα",
     "url": "https://www.newshub.gr/el/kosmos/apodokimasan-ton-tzei-nti-vans-se-synedrio-syntiritikon-stin-arizona",
@@ -173,7 +185,7 @@
       "url": "https://www.newshub.gr/el/christoforos-papadakis",
       "photo": "https://static.newshub.gr/files/2020/arthrografoi/437541844_1861797820927193_3188064257127102048_n.jpg"
     },
-    "featured": true
+    "featured": false
   },
   {
     "id": "eyropaika-vraveia-kinimatografoy-treis-koryfaioi-ellines-dimioyrgoi-ypografoyn-tin-39i-teleti-stin-athina",
@@ -7244,18 +7256,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/mathites-eurovouleutes-europedirect-2.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/15-12/mathites-eurovouleutes-europedirect-2.jpg",
     "summary": "Την ευκαιρία να γνωρίσουν από κοντά τους ευρωπαϊκούς θεσμούς, να κατανοήσουν τις διαδικασίες λήψης αποφάσεων στην Ευρωπαϊκή Ένωση και να αναλάβουν για μία ημ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "christoygenniatiko-pazari-ton-aggelon-sti-lotzia-me-aroma-giorton-prosforas-kai-agapis",
-    "title": "«Χριστουγεννιάτικο Παζάρι των Αγγέλων» στη Λότζια με άρωμα γιορτών, προσφοράς και αγάπης",
-    "url": "https://www.newshub.gr/el/ta-en-oiko/christoygenniatiko-pazari-ton-aggelon-sti-lotzia-me-aroma-giorton-prosforas-kai-agapis",
-    "date": "2026-12-15T09:29:00.000Z",
-    "category": "Τα εν οίκω",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/christougenniatika-dora--pexels.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/15-12/christougenniatika-dora--pexels.jpg",
-    "summary": "Ο «Σύνδεσμος Μελών Γυναικείων Σωματείων Ηρακλείου και Ν. Ηρακλείου» προσκαλεί κάθε συμπολίτη σε ένα ξεχωριστό γιορτινό αντάμωμα, όπου η χαρά της ...",
     "author": null,
     "featured": false
   },
