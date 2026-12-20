@@ -59,17 +59,7 @@
   "featured": "TKY2MbRvDRQ",
   "featuredUntil": "2026-12-23",
   "secondary": [],
-  "latest": [
-    "video/HE3f5rxhgng-o-thodoros-tsikas-perigrafei-to-revsto-politiko.html",
-    "ksgDPti9C8k",
-    "arthro/nikolas-farantoyris-megali-katantia-tis-choras-kai-diolisthisi-to-skandalo-ton-p.html",
-    "episode/20269491-prosopokentriki-i-diplomatia-tramp-ta-logia-agapis.html",
-    "arthro/kostas-pikramenos-me-eyropaika-chrimata-agorastike-to-predator-olo-to-paraskinio.html",
-    "episode/20271277-i-ellada-kai-i-nea-thesi-tis-stin-eggys-anatoli.html",
-    "episode/20269521-giati-den-tha-paei-makria-i-nea-kyvernisi-sto-israil.html",
-    "video/grxAuTRmRec-petros-papakonstantinou-to-megalo-dilimma-tis-evropis.html",
-    "episode/20263178-elleima-pantou-stin-ee-anaptyxiako-emporiko-me-kina.html"
-  ],
+  "latest": [],
   "mustRead": [
     "https://www.newshub.gr/el/oikonomia/ymnoi-tis-washington-post-gia-tin-elliniki-oikonomia-ti-mporei-na-didachthei-o-kosmos-apo-tin-poreia-tis",
     "https://www.newshub.gr/el/kriti/sta-leyka-oreines-perioches-tis-kritis-omorfes-eikones-apo-ano-asites-se-ypsometro-1-100-metron",
@@ -136,17 +126,6 @@
     "cat:kriti": {
       "4clF6NWNtso": "2026-11-12T22:46:09.499Z",
       "3CZp2A-sKeM": "2026-11-12T22:46:09.499Z"
-    },
-    "latest": {
-      "video/HE3f5rxhgng-o-thodoros-tsikas-perigrafei-to-revsto-politiko.html": "2026-12-16T11:41:28.588Z",
-      "ksgDPti9C8k": "2026-12-16T11:41:28.588Z",
-      "arthro/nikolas-farantoyris-megali-katantia-tis-choras-kai-diolisthisi-to-skandalo-ton-p.html": "2026-12-16T11:41:28.588Z",
-      "episode/20269491-prosopokentriki-i-diplomatia-tramp-ta-logia-agapis.html": "2026-12-16T11:41:28.588Z",
-      "arthro/kostas-pikramenos-me-eyropaika-chrimata-agorastike-to-predator-olo-to-paraskinio.html": "2026-12-16T11:41:28.588Z",
-      "episode/20271277-i-ellada-kai-i-nea-thesi-tis-stin-eggys-anatoli.html": "2026-12-16T11:41:28.588Z",
-      "episode/20269521-giati-den-tha-paei-makria-i-nea-kyvernisi-sto-israil.html": "2026-12-16T11:41:28.588Z",
-      "video/grxAuTRmRec-petros-papakonstantinou-to-megalo-dilimma-tis-evropis.html": "2026-12-16T11:41:28.588Z",
-      "episode/20263178-elleima-pantou-stin-ee-anaptyxiako-emporiko-me-kina.html": "2026-12-16T11:41:28.588Z"
     }
   },
   "opinions": [
@@ -196,9 +175,6 @@
       "https://www.newshub.gr/el/ta-en-oiko/voles-sto-kentro-tis-tetartis-126": "2026-12-07T12:40:32.476Z",
       "https://www.newshub.gr/el/kriti/i-enosi-irakleioy-zita-apo-to-ypaat-tin-energopoiisi-toy-metroy-tis-idiotikis-apothematopoiisis-elaioladoy": "2026-12-09T10:38:34.155Z",
       "https://www.newshub.gr/el/ta-en-oiko/voles-sto-kentro-tis-deyteras-158": "2026-12-12T17:25:21.747Z"
-    },
-    "latest": {
-      "video/NR4Iixq06Dk-p-tasios-prosopokentriki-i-diplomatia-tramp-logia.html": "2026-12-16T11:40:48.863Z"
     }
   },
   "tagsDika": [
