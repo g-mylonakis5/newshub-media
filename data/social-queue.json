@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261220181416-news-doyroy-kata-polaki-na-min-xanakoystei-oti-prosgeiothika-praxikopimatika-stin-proedria-tis-ko",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/doyroy-kata-polaki-na-min-xanakoystei-oti-prosgeiothika-praxikopimatika-stin-proedria-tis-ko",
+      "title": "Δούρου κατά Πολάκη: «Να μην ξανακουστεί ότι προσγειώθηκα πραξικοπηματικά στην προεδρία της ΚΟ»",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/dourou-syriza.jpg",
+      "text": "Δούρου κατά Πολάκη: «Να μην ξανακουστεί ότι προσγειώθηκα πραξικοπηματικά στην προεδρία της ΚΟ»",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-20T18:14:16.068Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/doyroy-kata-polaki-na-min-xanakoystei-oti-prosgeiothika-praxikopimatika-stin-proedria-tis-ko"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
