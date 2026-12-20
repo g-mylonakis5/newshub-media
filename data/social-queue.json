@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261220095320-news-ti-einai-to-neo-test-proimis-anichneysis-karkinoy-poy-dimioyrgise-toso-endiaferon-kai-dimosiotita-o-kathigitis-paylakis-exigei",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ygeia/ti-einai-to-neo-test-proimis-anichneysis-karkinoy-poy-dimioyrgise-toso-endiaferon-kai-dimosiotita-o-kathigitis-paylakis-exigei",
+      "title": "Τι είναι το νέο τεστ πρώιμης ανίχνευσης καρκίνου που δημιούργησε τόσο ενδιαφέρον και δημοσιότητα; Ο καθηγητής Παυλάκης εξηγεί",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/dna-ape.jpg",
+      "text": "Τι είναι το νέο τεστ πρώιμης ανίχνευσης καρκίνου που δημιούργησε τόσο ενδιαφέρον και δημοσιότητα; Ο καθηγητής Παυλάκης εξηγεί",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-20T09:53:20.387Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ygeia/ti-einai-to-neo-test-proimis-anichneysis-karkinoy-poy-dimioyrgise-toso-endiaferon-kai-dimosiotita-o-kathigitis-paylakis-exigei"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
