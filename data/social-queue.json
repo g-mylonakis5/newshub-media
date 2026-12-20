@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261220221646-news-agrotiko-kinima-n-irakleioy-evale-mprosta-tis-michanes-gia-tis-protes-ekloges-toy-oles-oi-exelixeis-gia-agrotes-kai-ktinotrofoys",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/agrotiko-kinima-n-irakleioy-evale-mprosta-tis-michanes-gia-tis-protes-ekloges-toy-oles-oi-exelixeis-gia-agrotes-kai-ktinotrofoys",
+      "title": "Αγροτικό Κίνημα Ν. Ηρακλείου: Έβαλε μπροστά τις «μηχανές» για τις πρώτες εκλογές του – Όλες οι εξελίξεις για αγρότες και κτηνοτρόφους",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/agrotes-boak-trakter.jpg",
+      "text": "Αγροτικό Κίνημα Ν. Ηρακλείου: Έβαλε μπροστά τις «μηχανές» για τις πρώτες εκλογές του – Όλες οι εξελίξεις για αγρότες και κτηνοτρόφους",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-20T22:16:46.926Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/agrotiko-kinima-n-irakleioy-evale-mprosta-tis-michanes-gia-tis-protes-ekloges-toy-oles-oi-exelixeis-gia-agrotes-kai-ktinotrofoys"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
