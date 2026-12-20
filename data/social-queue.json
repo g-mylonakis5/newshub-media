@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261220072734-news-maiami-g20-a-la-tramp-kai-f-35-ti-simainei-gia-to-aigaio",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/apopseis/maiami-g20-a-la-tramp-kai-f-35-ti-simainei-gia-to-aigaio",
-      "title": "Μαϊάμι, G20 «α λα Τραμπ» και F-35: Τι σημαίνει για το Αιγαίο",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/80235245_605.jpg",
-      "text": "Μαϊάμι, G20 «α λα Τραμπ» και F-35: Τι σημαίνει για το Αιγαίο",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-20T07:27:34.255Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/apopseis/maiami-g20-a-la-tramp-kai-f-35-ti-simainei-gia-to-aigaio"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261220072734-news-maiami-g20-a-la-tramp-kai-f-35-ti-simainei-gia-to-aigaio",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/apopseis/maiami-g20-a-la-tramp-kai-f-35-ti-simainei-gia-to-aigaio",
+      "title": "Μαϊάμι, G20 «α λα Τραμπ» και F-35: Τι σημαίνει για το Αιγαίο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/80235245_605.jpg",
+      "text": "Μαϊάμι, G20 «α λα Τραμπ» και F-35: Τι σημαίνει για το Αιγαίο",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-20T07:27:34.255Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/apopseis/maiami-g20-a-la-tramp-kai-f-35-ti-simainei-gia-to-aigaio",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293907474156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293907474156174",
+          "at": "2026-12-20T07:27:51.674Z"
+        }
+      }
     },
     {
       "id": "20261220072642-news-o-okeanos-tis-kalifornia-vrazei-oi-epiptoseis-toy-el-ninio-sta-thalassia-oikosystimata",
@@ -4578,29 +4585,6 @@
           "id": "202690759587075_122292887384156174",
           "url": "https://www.facebook.com/202690759587075/posts/122292887384156174",
           "at": "2026-12-12T07:15:22.918Z"
-        }
-      }
-    },
-    {
-      "id": "20261212071358-news-syntaxeis-ianoyarioy-ayxiseis-2-9-kai-pliromes-prin-apo-ta-christoygenna",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/syntaxeis-ianoyarioy-ayxiseis-2-9-kai-pliromes-prin-apo-ta-christoygenna",
-      "title": "Συντάξεις Ιανουαρίου: Αυξήσεις 2,9% και πληρωμές πριν από τα Χριστούγεννα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/11-12/syn.jpg",
-      "text": "Συντάξεις Ιανουαρίου: Αυξήσεις 2,9% και πληρωμές πριν από τα Χριστούγεννα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-12T07:13:58.081Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/syntaxeis-ianoyarioy-ayxiseis-2-9-kai-pliromes-prin-apo-ta-christoygenna",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122292887300156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122292887300156174",
-          "at": "2026-12-12T07:14:19.270Z"
         }
       }
     }
