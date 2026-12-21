@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261221215913-video-RWCDEmbrxYM",
-      "kind": "video",
-      "ref": "RWCDEmbrxYM",
-      "title": "Γιώργος Βουλγαράκης: Αυτοδυναμία μόνο με αλλαγή εκλογικού νόμου! Σκάνδαλα και η εξίσωση των εκλογών!",
-      "image": "https://i.ytimg.com/vi/RWCDEmbrxYM/maxresdefault.jpg",
-      "text": "Γιώργος Βουλγαράκης: Αυτοδυναμία μόνο με αλλαγή εκλογικού νόμου! Σκάνδαλα και η εξίσωση των εκλογών!",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-21T21:59:13.697Z",
-      "by": "ioannisram@hotmail.com"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -30,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261221215913-video-RWCDEmbrxYM",
+      "kind": "video",
+      "ref": "RWCDEmbrxYM",
+      "title": "Γιώργος Βουλγαράκης: Αυτοδυναμία μόνο με αλλαγή εκλογικού νόμου! Σκάνδαλα και η εξίσωση των εκλογών!",
+      "image": "https://i.ytimg.com/vi/RWCDEmbrxYM/maxresdefault.jpg",
+      "text": "Γιώργος Βουλγαράκης: Αυτοδυναμία μόνο με αλλαγή εκλογικού νόμου! Σκάνδαλα και η εξίσωση των εκλογών!",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-21T21:59:13.697Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://newshubmedia.gr/video/RWCDEmbrxYM-giorgos-voulgarakis-avtodynamia-mono-me-allagi",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294125082156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294125082156174",
+          "at": "2026-12-21T21:59:40.350Z"
+        }
+      }
     },
     {
       "id": "20261221215834-news-oi-protes-kiniseis-fasoyla-gia-tin-ethniki-elladas-epikefalis-o-panagiotis-giannakis",
@@ -4573,29 +4581,6 @@
           "id": "202690759587075_122293210874156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293210874156174",
           "at": "2026-12-14T20:23:17.326Z"
-        }
-      }
-    },
-    {
-      "id": "20261214202035-news-apo-ton-fovo-stin-elpida-to-stayrodromi-tis-politikis-allagis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/apopseis/apo-ton-fovo-stin-elpida-to-stayrodromi-tis-politikis-allagis",
-      "title": "Από τον φόβο στην ελπίδα: Το σταυροδρόμι της πολιτικής αλλαγής",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/boule-genike.jpg",
-      "text": "Από τον φόβο στην ελπίδα: Το σταυροδρόμι της πολιτικής αλλαγής",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-14T20:20:35.045Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/apopseis/apo-ton-fovo-stin-elpida-to-stayrodromi-tis-politikis-allagis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293210532156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293210532156174",
-          "at": "2026-12-14T20:21:02.265Z"
         }
       }
     }
