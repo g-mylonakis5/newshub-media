@@ -9,6 +9,18 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/21-12/loberdos.jpg",
     "summary": "Την Τετάρτη, στις 12:00, θα ψαλεί η εξόδιος ακολουθία για τον Γιάννη Λοβέρδο, στον Ι.Ν. Ευαγγελιστρίας στο Περιστέρι.\r\n\r\nΘα ακολουθήσει η ταφή του στο Α&rsqu...",
     "author": null,
+    "featured": false
+  },
+  {
+    "id": "irakleio-sti-fylaki-o-nearos-poy-egine-tsakotos-me-2-3-kila-kokainis-kai-pano-apo-3-kila-chasis",
+    "title": "Ηράκλειο: Στη φυλακή ο νεαρός που έγινε «τσακωτός» με 2,3 κιλά κοκαΐνης και πάνω από 3 κιλά χασίς",
+    "url": "https://www.newshub.gr/el/kriti/irakleio-sti-fylaki-o-nearos-poy-egine-tsakotos-me-2-3-kila-kokainis-kai-pano-apo-3-kila-chasis",
+    "date": "2026-12-21T16:17:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/fylakh2.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/21-12/fylakh2.jpg",
+    "summary": "Προσωρινά κρατούμενος κρίθηκε σήμερα 21/12 ο 24χρονος άνδρας που συνελήφθη την περασμένη Πέμπτη 17/12, στο Ηράκλειο, με 2,3 κιλά κοκαΐνης και πάνω από 3 κιλά...",
+    "author": null,
     "featured": true
   },
   {
@@ -7236,18 +7248,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/5860182-2-768x512onphe.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/16-12/5860182-2-768x512onphe.jpg",
     "summary": "Σοβαρό ατύχημα σημειώθηκε το μεσημέρι της Τετάρτης στο χωριό Σίβας στο Ηράκλειο, όταν ένας 55χρονος άνδρας τραυματίστηκε σοβαρά σε ατύχημα με γερανοφόρο.\r\n\r\n...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "anavlithike-xana-to-efeteio-gia-ti-dolofonia-toy-laerti-sti-messara",
-    "title": "Αναβλήθηκε -ξανά- το Εφετείο για τη δολοφονία του \"Λαέρτη\" στη Μεσσαρά",
-    "url": "https://www.newshub.gr/el/kriti/anavlithike-xana-to-efeteio-gia-ti-dolofonia-toy-laerti-sti-messara",
-    "date": "2026-12-16T15:17:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/t-e-ene.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/16-12/t-e-ene.jpg",
-    "summary": "Μνήμες από την υπόθεση δολοφονίας του 39χρονου Νίκου Μπιτσακάκη, στη Μεσσαρά, τον Αύγουστο του 2021, \"ξύπνησαν\" σήμερα Τετάρτη 16/12 στα δικαστήρια...",
     "author": null,
     "featured": false
   },
