@@ -1,6 +1,21 @@
 {
   "posts": [
     {
+      "id": "20261221051518-video-fWWlathgpH8",
+      "kind": "video",
+      "ref": "fWWlathgpH8",
+      "title": "Οδ. Αβραμάκης: Ο 75χρονος μαραθωνοδρόμος δίνει μήνυμα ζωής: Στην εντατική πέθανα αλλά ξαναγεννήθηκα!",
+      "image": "https://i.ytimg.com/vi/fWWlathgpH8/maxresdefault.jpg",
+      "text": "Οδ. Αβραμάκης: Ο 75χρονος μαραθωνοδρόμος δίνει μήνυμα ζωής: Στην εντατική πέθανα αλλά ξαναγεννήθηκα!",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-21T05:15:18.765Z",
+      "by": "ioannisram@hotmail.com"
+    },
+    {
       "id": "20261221051504-news-antonis-samaras-proanaggelia-neoy-kommatos-me-vinteo-oi-dyo-kykloi-kai-oi-symvolismoi",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/ellada/antonis-samaras-proanaggelia-neoy-kommatos-me-vinteo-oi-dyo-kykloi-kai-oi-symvolismoi",
