@@ -9,6 +9,18 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/21-12/embolio1.jpg",
     "summary": "Η Covid-19 και η γρίπη παρουσιάζουν σημαντική έξαρση, με αυξημένες νοσηλείες και πίεση στα νοσοκομεία ενόψει των εορτών. Οι ειδικοί συστήνουν εμβολιασμό και ...",
     "author": null,
+    "featured": false
+  },
+  {
+    "id": "tin-triti-i-apologia-toy-43chronoy-poy-skotose-ton-54chrono-aggelo-stis-dafnes",
+    "title": "Την Τρίτη η απολογία του 43χρονου που σκότωσε τον 54χρονο Άγγελο στις Δαφνές",
+    "url": "https://www.newshub.gr/el/kriti/tin-triti-i-apologia-toy-43chronoy-poy-skotose-ton-54chrono-aggelo-stis-dafnes",
+    "date": "2026-12-21T13:47:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/astynomia-enklema-kordela.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/21-12/astynomia-enklema-kordela.jpg",
+    "summary": "Αύριο Τρίτη 22/12 αναμένεται να απολογηθεί ο 43χρονος άνδρας ο οποίος πριν από λίγα 24ωρα δολοφόνησε τον 54χρονο άνδρα που τον φιλοξενούσε, στο σπίτι του, στ...",
+    "author": null,
     "featured": true
   },
   {
@@ -7236,18 +7248,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/netaniachou-boule.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/16-12/netaniachou-boule.jpg",
     "summary": "Ένα βίντεο δημιουργημένο με ΑΙ ανήρτησε στον επίσημο λογαριασμό του στο TikTok ο πρώην πρωθυπουργός του Ισραήλ, Μπενιαμίν Νετανιάχου στέλνοντας μήνυμα πολιτι...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "saranta-imeres-choris-tin-aikaterini-kokodroyli-tin-kyriaki-to-mnimosyno",
-    "title": "Σαράντα ημέρες χωρίς την Αικατερίνη Κοκοδρούλη - Την Κυριακή το μνημόσυνο",
-    "url": "https://www.newshub.gr/el/kriti/saranta-imeres-choris-tin-aikaterini-kokodroyli-tin-kyriaki-to-mnimosyno",
-    "date": "2026-12-16T12:12:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/d35ec05b-7a74-4ceb-87fb-e611d55d5c93.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/16-12/d35ec05b-7a74-4ceb-87fb-e611d55d5c93.jpg",
-    "summary": "Σαράντα ημέρες συμπληρώνονται από την απώλεια γης Αικατερίνης Κοκοδρούλη της μητέρας του προέδρου του Δημοτικού Συμβουλίου Χερσονήσου, Βαγγέλη Κοκοδρούλη, πο...",
     "author": null,
     "featured": false
   },
