@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261221051611-news-israil-minyma-aizenkot-kata-tis-politikis-vias-den-tha-yparxei-intifanta-toy-netaniachoy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/israil-minyma-aizenkot-kata-tis-politikis-vias-den-tha-yparxei-intifanta-toy-netaniachoy",
+      "title": "Ισραήλ: Μήνυμα Άιζενκοτ κατά της πολιτικής βίας: Δεν θα υπάρξει Ιντιφάντα του Νετανιάχου",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/59c8fd4384494ba0b457573fcf7c3b7c.jpg",
+      "text": "Ισραήλ: Μήνυμα Άιζενκοτ κατά της πολιτικής βίας: Δεν θα υπάρξει Ιντιφάντα του Νετανιάχου",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-21T05:16:11.264Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/israil-minyma-aizenkot-kata-tis-politikis-vias-den-tha-yparxei-intifanta-toy-netaniachoy"
+    },
+    {
       "id": "20261221051518-video-fWWlathgpH8",
       "kind": "video",
       "ref": "fWWlathgpH8",
