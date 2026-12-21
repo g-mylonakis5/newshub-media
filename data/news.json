@@ -9,7 +9,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/21-12/pharm.jpg",
     "summary": "Σε 24ωρη απεργία προχωρούν σήμερα, Δευτέρα, οι φαρμακοποιοί.\r\n\r\nΣτην απεργία συμμετέχει και ο Φαρμακευτικός Σύλλογος Ηρακλείου.\r\n\r\nΣε σχετική ανακοίνωση του ...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "sto-trapezi-i-allagi-toy-eklogikoy-nomoy-ta-senaria-toy-maximoy",
@@ -209,7 +209,7 @@
       "url": "https://www.newshub.gr/el/eleni-vasilaki",
       "photo": "https://static.newshub.gr/files/2020/arthrografoi/basilake.jpg"
     },
-    "featured": true
+    "featured": false
   },
   {
     "id": "irakleio-apologeitai-simera-o-nearos-me-ta-2-3-kila-kokainis-kai-to-chasis-dioketai-gia-kakoyrgima",
