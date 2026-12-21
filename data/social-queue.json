@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261221091454-news-mikra-dora-megala-chamogela-i-iatriki-frontida-kritis-konta-sta-paidia-toy-venizeleioy-nosokomeioy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ygeia/mikra-dora-megala-chamogela-i-iatriki-frontida-kritis-konta-sta-paidia-toy-venizeleioy-nosokomeioy",
-      "title": "Μικρά δώρα, μεγάλα χαμόγελα: Η Ιατρική Φροντίδα Κρήτης κοντά στα παιδιά του Βενιζελείου Νοσοκομείου",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/stesgerer.jpg",
-      "text": "Μικρά δώρα, μεγάλα χαμόγελα: Η Ιατρική Φροντίδα Κρήτης κοντά στα παιδιά του Βενιζελείου Νοσοκομείου",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-21T09:14:54.341Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ygeia/mikra-dora-megala-chamogela-i-iatriki-frontida-kritis-konta-sta-paidia-toy-venizeleioy-nosokomeioy"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261221091454-news-mikra-dora-megala-chamogela-i-iatriki-frontida-kritis-konta-sta-paidia-toy-venizeleioy-nosokomeioy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ygeia/mikra-dora-megala-chamogela-i-iatriki-frontida-kritis-konta-sta-paidia-toy-venizeleioy-nosokomeioy",
+      "title": "Μικρά δώρα, μεγάλα χαμόγελα: Η Ιατρική Φροντίδα Κρήτης κοντά στα παιδιά του Βενιζελείου Νοσοκομείου",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/stesgerer.jpg",
+      "text": "Μικρά δώρα, μεγάλα χαμόγελα: Η Ιατρική Φροντίδα Κρήτης κοντά στα παιδιά του Βενιζελείου Νοσοκομείου",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-21T09:14:54.341Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ygeia/mikra-dora-megala-chamogela-i-iatriki-frontida-kritis-konta-sta-paidia-toy-venizeleioy-nosokomeioy",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294052956156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294052956156174",
+          "at": "2026-12-21T09:15:13.262Z"
+        }
+      }
     },
     {
       "id": "20261221051819-news-tin-triti-sta-anogeia-to-teleytaio-antio-sto-spoydaio-psarantoni",
@@ -4573,29 +4580,6 @@
           "id": "202690759587075_122293069574156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293069574156174",
           "at": "2026-12-13T17:52:42.702Z"
-        }
-      }
-    },
-    {
-      "id": "20261213175137-news-servia-nekroi-kai-pano-apo-700-traymaties-apo-tin-ekrixi-sto-ergostasio-amyntikis-viomichanias",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/servia-nekroi-kai-pano-apo-700-traymaties-apo-tin-ekrixi-sto-ergostasio-amyntikis-viomichanias",
-      "title": "Σερβία: Νεκροί και πάνω από 700 τραυματίες από την έκρηξη στο εργοστάσιο αμυντικής βιομηχανίας",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/2026-12-12t071730z_1284408815_rc276pa7yq7m_rtrmadp_3_serbia-blast-scaled-1.jpg",
-      "text": "Σερβία: Νεκροί και πάνω από 700 τραυματίες από την έκρηξη στο εργοστάσιο αμυντικής βιομηχανίας",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-13T17:51:37.432Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/servia-nekroi-kai-pano-apo-700-traymaties-apo-tin-ekrixi-sto-ergostasio-amyntikis-viomichanias",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293069586156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293069586156174",
-          "at": "2026-12-13T17:52:45.683Z"
         }
       }
     }
