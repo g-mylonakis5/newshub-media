@@ -56,7 +56,7 @@
     "",
     "Ό,τι αφήσεις κενό ή σβήσεις, το αποφασίζει μόνο του το build."
   ],
-  "featured": "TKY2MbRvDRQ",
+  "featured": "RWCDEmbrxYM",
   "featuredUntil": "2026-12-23",
   "secondary": [],
   "latest": [],
@@ -144,6 +144,10 @@
   },
   "featuredPrev": [
     {
+      "ref": "TKY2MbRvDRQ",
+      "hero": ""
+    },
+    {
       "ref": "hPaGrabpP0Y",
       "hero": ""
     },
@@ -157,10 +161,6 @@
     },
     {
       "ref": "arthro/nikolas-farantoyris-megali-katantia-tis-choras-kai-diolisthisi-to-skandalo-ton-p.html",
-      "hero": ""
-    },
-    {
-      "ref": "arthro/kostas-pikramenos-me-eyropaika-chrimata-agorastike-to-predator-olo-to-paraskinio.html",
       "hero": ""
     }
   ],
