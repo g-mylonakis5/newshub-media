@@ -1,5 +1,17 @@
 [
   {
+    "id": "tin-tetarti-sto-peristeri-i-exodios-akoloythia-gia-ton-gianni-loverdo",
+    "title": "Την Τετάρτη στο Περιστέρι η εξόδιος ακολουθία για τον Γιάννη Λοβέρδο",
+    "url": "https://www.newshub.gr/el/ellada/tin-tetarti-sto-peristeri-i-exodios-akoloythia-gia-ton-gianni-loverdo",
+    "date": "2026-12-21T16:27:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/loberdos.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/21-12/loberdos.jpg",
+    "summary": "Την Τετάρτη, στις 12:00, θα ψαλεί η εξόδιος ακολουθία για τον Γιάννη Λοβέρδο, στον Ι.Ν. Ευαγγελιστρίας στο Περιστέρι.\r\n\r\nΘα ακολουθήσει η ταφή του στο Α&rsqu...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "kypros-pano-apo-395-ekat-gia-tin-anavathmisi-tis-aeroporikis-kai-tis-naytikis-vasis",
     "title": "Κύπρος: Πάνω από €395 εκατ. για την αναβάθμιση της αεροπορικής και της ναυτικής βάσης",
     "url": "https://www.newshub.gr/el/geopolitiki/kypros-pano-apo-395-ekat-gia-tin-anavathmisi-tis-aeroporikis-kai-tis-naytikis-vasis",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/21-12/pafos2.jpg",
     "summary": "Επενδύσεις που ξεπερνούν συνολικά τα &euro;395 εκατομμύρια για την αναβάθμιση των δύο σημαντικότερων στρατιωτικών βάσεων της Κύπρου ανακοίνωσε ο Κύπριος Πρόε...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "me-megali-epitychia-i-christoygenniatiki-moysiki-ekdilosi-sti-dimotiki-vivliothiki-dimoy-chersonisoy-menelaos-parlamas",
@@ -7236,18 +7248,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/t-e-ene.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/16-12/t-e-ene.jpg",
     "summary": "Μνήμες από την υπόθεση δολοφονίας του 39χρονου Νίκου Μπιτσακάκη, στη Μεσσαρά, τον Αύγουστο του 2021, \"ξύπνησαν\" σήμερα Τετάρτη 16/12 στα δικαστήρια...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "vrazilia-dyo-imeres-adeia-tin-evdomada-apo-simera-stoys-ergazomenoys",
-    "title": "Βραζιλία: Δύο ημέρες άδεια την εβδομάδα από σήμερα στους εργαζόμενους",
-    "url": "https://www.newshub.gr/el/kosmos/vrazilia-dyo-imeres-adeia-tin-evdomada-apo-simera-stoys-ergazomenoys",
-    "date": "2026-12-16T15:10:00.000Z",
-    "category": "Κόσμος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/lula-g20.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/16-12/lula-g20.jpg",
-    "summary": "Η βραζιλιάνικη κυβέρνηση ξεκίνησε σήμερα την εφαρμογή της μείωσης του ωραρίου εργασίας για να εγγυηθεί στους εργαζομένους δύο ημέρες άδειας την εβδομάδα, μια...",
     "author": null,
     "featured": false
   },
