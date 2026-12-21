@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261221194749-news-apo-ton-ianoyario-2027-ta-psifiaka-deltia-apostolis-ti-ischyei-gia-toys-agrotes",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/apo-ton-ianoyario-2027-ta-psifiaka-deltia-apostolis-ti-ischyei-gia-toys-agrotes",
+      "title": "Aπό τον Ιανουάριο 2027 τα ψηφιακά δελτία αποστολής-Τι ισχύει για τους αγρότες",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/tg.jpg",
+      "text": "Aπό τον Ιανουάριο 2027 τα ψηφιακά δελτία αποστολής-Τι ισχύει για τους αγρότες",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-21T19:47:49.653Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/apo-ton-ianoyario-2027-ta-psifiaka-deltia-apostolis-ti-ischyei-gia-toys-agrotes"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
