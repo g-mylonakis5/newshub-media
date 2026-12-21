@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261221101044-news-ochi-apo-androylaki-se-senaria-allagis-toy-eklogikoy-nomoy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/ochi-apo-androylaki-se-senaria-allagis-toy-eklogikoy-nomoy",
-      "title": "“Όχι” από Ανδρουλάκη σε σενάρια αλλαγής του εκλογικού νόμου",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/anrd.jpg",
-      "text": "“Όχι” από Ανδρουλάκη σε σενάρια αλλαγής του εκλογικού νόμου",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-21T10:10:44.378Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/ochi-apo-androylaki-se-senaria-allagis-toy-eklogikoy-nomoy"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261221101044-news-ochi-apo-androylaki-se-senaria-allagis-toy-eklogikoy-nomoy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/ochi-apo-androylaki-se-senaria-allagis-toy-eklogikoy-nomoy",
+      "title": "“Όχι” από Ανδρουλάκη σε σενάρια αλλαγής του εκλογικού νόμου",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/anrd.jpg",
+      "text": "“Όχι” από Ανδρουλάκη σε σενάρια αλλαγής του εκλογικού νόμου",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-21T10:10:44.378Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/ochi-apo-androylaki-se-senaria-allagis-toy-eklogikoy-nomoy",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294058032156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294058032156174",
+          "at": "2026-12-21T10:11:03.569Z"
+        }
+      }
     },
     {
       "id": "20261221100820-news-naytilia-pagkosmioi-protathlites-naypigiseon-oi-ellines-efoplistes",
@@ -4573,29 +4580,6 @@
           "id": "202690759587075_122293132784156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293132784156174",
           "at": "2026-12-14T07:45:18.692Z"
-        }
-      }
-    },
-    {
-      "id": "20261214074413-news-oi-okto-krisimes-anatropes-se-israil-kai-m-anatoli-poy-vlepei-to-atlantic-council-meta-tin-ptosi-netaniachoy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/oi-okto-krisimes-anatropes-se-israil-kai-m-anatoli-poy-vlepei-to-atlantic-council-meta-tin-ptosi-netaniachoy",
-      "title": "Οι οκτώ κρίσιμες ανατροπές σε Ισραήλ και Μ. Ανατολή που βλέπει το Atlantic Council μετά την πτώση Νετανιάχου",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/eisenkot_maketa.jpg",
-      "text": "Οι οκτώ κρίσιμες ανατροπές σε Ισραήλ και Μ. Ανατολή που βλέπει το Atlantic Council μετά την πτώση Νετανιάχου",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-14T07:44:13.486Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/oi-okto-krisimes-anatropes-se-israil-kai-m-anatoli-poy-vlepei-to-atlantic-council-meta-tin-ptosi-netaniachoy",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293132820156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293132820156174",
-          "at": "2026-12-14T07:45:21.658Z"
         }
       }
     }
