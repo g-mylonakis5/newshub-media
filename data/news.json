@@ -1,5 +1,17 @@
 [
   {
+    "id": "metanasteytiko-synecheis-afixeis-allodapon-sta-notia-paralia-tis-kritis-syllipseis-gia-diakinisi",
+    "title": "Μεταναστευτικό: Συνεχείς αφίξεις αλλοδαπών στα νότια παράλια της Κρήτης - Συλλήψεις για διακίνηση",
+    "url": "https://www.newshub.gr/el/kriti/metanasteytiko-synecheis-afixeis-allodapon-sta-notia-paralia-tis-kritis-syllipseis-gia-diakinisi",
+    "date": "2026-12-21T18:41:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/metanastes-limeniko.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/21-12/metanastes-limeniko.jpg",
+    "summary": "Με αμείωτο ρυθμό συνεχίζονται οι μεταναστευτικές ροές σε Κρήτη και Γαύδο. Από το Σάββατο μέχρι το βράδυ της Δευτέρας έχουν φτάσει τουλάχιστον 17 λέμβοι με ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "trochaio-sta-chania-fotografies-apo-to-dialymeno-ochima-me-toys-pente-anilikoys-itan-thetikoi-sto-alkotest",
     "title": "Χανιά: Τροχαίο με πέντε ανήλικους τα ξημερώματα – Ήταν θετικοί σε αλκοτέστ (φωτο)",
     "url": "https://www.newshub.gr/el/kriti/trochaio-sta-chania-fotografies-apo-to-dialymeno-ochima-me-toys-pente-anilikoys-itan-thetikoi-sto-alkotest",
@@ -105,7 +117,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/21-12/ekab-pyrosbestikh.jpg",
     "summary": "Έντονη ήταν η κινητοποίηση των αρχών εξαιτίας μιας σορού που εντοπίστηκε σε περιοχή της Κρήτης.\r\n\r\nΣύμφωνα με πληροφορίες του newshub.gr όλα συνέβησαν αργά τ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "p-marinakis-gia-diki-ypoklopon-ola-sto-fos-kamia-sygkalypsi-kamia-mystiki-ypiresia-den-dimosiopoiei-ta-mesa-poy-echei-gia-na-kanei-ti-doyleia-tis",
@@ -7236,18 +7248,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/ed78a82e-4833592.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/16-12/ed78a82e-4833592.jpg",
     "summary": "Με ποινή κάθειρξης 16 φορές ισόβια (μία φορά για κάθε θάνατο συνολικά 15 και μία για την πρόκληση ναυαγίου), δηλαδή 131 έτη, καταδικάστηκε ένας 32χρονος Μαρο...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "soyidia-katadikastike-ekpaideytikos-poy-evale-kollitiki-tainia-sto-stoma-paidion-nipiagogeioy",
-    "title": "Σουηδία: Καταδικάστηκε εκπαιδευτικός που έβαλε κολλητική ταινία στο στόμα παιδιών νηπιαγωγείου",
-    "url": "https://www.newshub.gr/el/kosmos/soyidia-katadikastike-ekpaideytikos-poy-evale-kollitiki-tainia-sto-stoma-paidion-nipiagogeioy",
-    "date": "2026-12-16T17:04:00.000Z",
-    "category": "Κόσμος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/paidi_zografia_xrm.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/16-12/paidi_zografia_xrm.jpg",
-    "summary": "Μια νηπιαγωγός καταδικάστηκε σήμερα να πληρώσει πρόστιμο ύψους περίπου 8.000 ευρώ στη Σουηδία, διότι έκλεινε με κολλητική ταινία το στόμα μαθητών σε νηπιαγωγ...",
     "author": null,
     "featured": false
   },
