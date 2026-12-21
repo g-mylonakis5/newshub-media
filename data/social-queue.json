@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261221051327-news-tsipras-i-machi-gia-tin-protia-stin-antipoliteysi-kai-to-65-poy-kathorizei-tin-proeklogiki-stratigiki-toy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/tsipras-i-machi-gia-tin-protia-stin-antipoliteysi-kai-to-65-poy-kathorizei-tin-proeklogiki-stratigiki-toy",
-      "title": "Τσίπρας: Η μάχη για την πρωτιά στην αντιπολίτευση και το 65% που καθορίζει την προεκλογική στρατηγική του",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/tdi.jpg",
-      "text": "Τσίπρας: Η μάχη για την πρωτιά στην αντιπολίτευση και το 65% που καθορίζει την προεκλογική στρατηγική του",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-21T05:13:27.348Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/tsipras-i-machi-gia-tin-protia-stin-antipoliteysi-kai-to-65-poy-kathorizei-tin-proeklogiki-stratigiki-toy"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261221051327-news-tsipras-i-machi-gia-tin-protia-stin-antipoliteysi-kai-to-65-poy-kathorizei-tin-proeklogiki-stratigiki-toy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/tsipras-i-machi-gia-tin-protia-stin-antipoliteysi-kai-to-65-poy-kathorizei-tin-proeklogiki-stratigiki-toy",
+      "title": "Τσίπρας: Η μάχη για την πρωτιά στην αντιπολίτευση και το 65% που καθορίζει την προεκλογική στρατηγική του",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/tdi.jpg",
+      "text": "Τσίπρας: Η μάχη για την πρωτιά στην αντιπολίτευση και το 65% που καθορίζει την προεκλογική στρατηγική του",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-21T05:13:27.348Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/tsipras-i-machi-gia-tin-protia-stin-antipoliteysi-kai-to-65-poy-kathorizei-tin-proeklogiki-stratigiki-toy",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294031110156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294031110156174",
+          "at": "2026-12-21T05:13:49.066Z"
+        }
+      }
     },
     {
       "id": "20261221051234-news-mitsotakis-i-nea-chronia-fernei-ayxiseis-se-misthoys-kai-syntaxeis-meioseis-foron-kai-eisforon",
@@ -4575,29 +4582,6 @@
           "id": "202690759587075_122293069772156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293069772156174",
           "at": "2026-12-13T17:53:06.533Z"
-        }
-      }
-    },
-    {
-      "id": "20261213135826-video-NR4Iixq06Dk",
-      "kind": "video",
-      "ref": "NR4Iixq06Dk",
-      "title": "Π. Τασιός: Προσωποκεντρική η διπλωματία Τραμπ! Λόγια αγάπης Τραμπ στον Ερντογάν δεν φέρνουν τα F-35!",
-      "image": "https://i.ytimg.com/vi/NR4Iixq06Dk/maxresdefault.jpg",
-      "text": "Π. Τασιός: Προσωποκεντρική η διπλωματία Τραμπ! Λόγια αγάπης Τραμπ στον Ερντογάν δεν φέρνουν τα F-35!",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-13T13:58:26.108Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://newshubmedia.gr/video/NR4Iixq06Dk-p-tasios-prosopokentriki-i-diplomatia-tramp-logia",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293069808156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293069808156174",
-          "at": "2026-12-13T17:53:10.848Z"
         }
       }
     }
