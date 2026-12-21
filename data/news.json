@@ -1,5 +1,17 @@
 [
   {
+    "id": "psifisma-dimotikoy-symvoylioy-malevizioy-gia-to-thanato-toy-psarantoni-1",
+    "title": "Ψήφισμα Δημοτικού Συμβουλίου Μαλεβιζίου για το θάνατο του Ψαραντώνη",
+    "url": "https://www.newshub.gr/el/kriti/psifisma-dimotikoy-symvoylioy-malevizioy-gia-to-thanato-toy-psarantoni-1",
+    "date": "2026-12-21T12:57:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/demos-malebiziou.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/21-12/demos-malebiziou.jpg",
+    "summary": "Το Δημοτικό Συμβούλιο του Δήμου Μαλεβιζίου συνήλθε σε  έκτακτη συνεδρίαση σήμερα Δευτέρα 21 Δεκεμβρίου 2026, μετά από πρωτοβουλία του Δημάρχου Μενέλαου ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "christoygenna-kai-tin-protochronia-poies-imeres-einai-ypochreotikes-argies-kai-ti-provlepetai-gia-osoys-ergastoyn",
     "title": "Χριστούγεννα και Πρωτοχρονιά: Ποιες ημέρες είναι υποχρεωτικές αργίες και τι προβλέπεται για όσους εργαστούν",
     "url": "https://www.newshub.gr/el/ellada/christoygenna-kai-tin-protochronia-poies-imeres-einai-ypochreotikes-argies-kai-ti-provlepetai-gia-osoys-ergastoyn",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/21-12/ergazomenoi-pexels-grapheio-ergasia.jpg",
     "summary": "Η ΓΣΕΕ και το Κέντρο Πληροφόρησης Εργαζομένων και Ανέργων της Συνομοσπονδίας (ΚΕ.Π.Ε.Α./ΓΣΕΕ) ενημερώνουν τους εργαζόμενους του ιδιωτικού τομέα για τον τρόπο...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "livadia-dimoy-mylopotamoy-energeiaki-anavathmisi-dimotikoy-scholeioy-me-940-000-eyro-apo-tin-perifereia-kritis",
@@ -7240,18 +7252,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/karpa.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/16-12/karpa.jpg",
     "summary": "«Πρώτες Βοήθειες στο Βουνό &ndash; Από το Περιστατικό στη Διάσωση» ήταν το θέμα εκπαιδευτικού σεμιναρίου που πραγματοποιήθηκε χθες Τρίτη 15 Δεκεμ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "dimos-chersonisoy-enischyetai-me-nea-epistimonika-ergaleia-parakoloythisis-ton-ydatikon-toy-poron",
-    "title": "Δήμος Χερσονήσου: Ενισχύεται με νέα επιστημονικά εργαλεία παρακολούθησης των υδατικών του πόρων",
-    "url": "https://www.newshub.gr/el/kriti/dimos-chersonisoy-enischyetai-me-nea-epistimonika-ergaleia-parakoloythisis-ton-ydatikon-toy-poron",
-    "date": "2026-12-16T10:58:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/ydatikoi_3.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/16-12/ydatikoi_3.jpg",
-    "summary": "Τις δράσεις του για βιώσιμη διαχείριση των υδατικών του πόρων ενισχύει ο Δήμος Χερσονήσου. Ειδικότερα ο Δήμος Χερσονήσου, μέσα από τη συνεργασία του με το Πο...",
     "author": null,
     "featured": false
   },
