@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261221101516-news-elvetia-chaker-ypeklepsan-prosopika-dedomena-chiliadon-dimosion-ypallilon",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/elvetia-chaker-ypeklepsan-prosopika-dedomena-chiliadon-dimosion-ypallilon",
+      "title": "Ελβετία: Χάκερ υπέκλεψαν προσωπικά δεδομένα χιλιάδων δημοσίων υπαλλήλων",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/xaker.jpg",
+      "text": "Ελβετία: Χάκερ υπέκλεψαν προσωπικά δεδομένα χιλιάδων δημοσίων υπαλλήλων",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-21T10:15:16.044Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/elvetia-chaker-ypeklepsan-prosopika-dedomena-chiliadon-dimosion-ypallilon"
+    },
+    {
       "id": "20261221101458-news-sta-ichni-enos-mesaionikoy-thryloy-600-eton-sikosan-to-marmarino-patoma-tis-agias-sofias-kai-apo-kato-apokalyfthike-mia-alli-konstantinoypoli",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/istoria-politismos/sta-ichni-enos-mesaionikoy-thryloy-600-eton-sikosan-to-marmarino-patoma-tis-agias-sofias-kai-apo-kato-apokalyfthike-mia-alli-konstantinoypoli",
