@@ -54,6 +54,68 @@
 
   var SYN_SOSTO = /^\/(episode|video)\//;
 
+  // Η εικόνα μιας αποθηκευμένης κάρτας, φτιαγμένη ώστε να ανοίγει από
+  // ΟΠΟΙΑΔΗΠΟΤΕ σελίδα.
+  //
+  // ΓΙΑΤΙ (21 Δεκ 2026): το «h» (ο σύνδεσμος) περνούσε από το
+  // synApolyto, η εικόνα όχι. Σήμερα το data-art είναι πάντα απόλυτη
+  // διεύθυνση Buzzsprout, οπότε τα καινούργια είναι εντάξει. Όμως ό,τι
+  // αποθηκεύτηκε ΠΑΛΙΟΤΕΡΑ, όταν η διεύθυνση ήταν σχετική, έμεινε
+  // σχετικό μέσα στον browser — και έσπαγε όταν η κάρτα δεινόταν από
+  // σελίδα άλλου βάθους. Αυτό έδειχνε η οθόνη του αφεντικού.
+  //
+  // Το localStorage δεν το καθαρίζει κανείς· η διόρθωση πρέπει να
+  // γίνεται τη στιγμή που δείχνουμε την κάρτα.
+  function synEikona(a) {
+    if (!a) return '';
+    try {
+      return new URL(a, location.origin + '/').href;
+    } catch (e) {
+      return a;
+    }
+  }
+
+  // Η εικόνα της κάρτας, με δίχτυ. Αν δεν φορτώσει — σβησμένο άρθρο,
+  // αλλαγμένη διεύθυνση, κομμένο δίκτυο — δείχνουμε το ήρεμο κενό
+  // πλαίσιο αντί για το σπασμένο εικονίδιο του browser.
+  function synMedia(a) {
+    var media = document.createElement('span');
+    media.className = 'syn-media';
+
+    var dief = synEikona(a);
+    if (!dief) {
+      var adeio = document.createElement('span');
+      adeio.className = 'syn-art syn-art--empty';
+      media.appendChild(adeio);
+      return media;
+    }
+
+    var img = document.createElement('img');
+    img.className = 'syn-art';
+    img.alt = '';
+    img.width = 300;
+    img.height = 300;
+
+    // Το δίχτυ ΠΡΙΝ από το src, όχι μετά: αν η διεύθυνση αποτύχει
+    // αμέσως — λάθος μορφή ή απάντηση από τη μνήμη — το «error» φεύγει
+    // πριν προλάβουμε να το πιάσουμε, και η σπασμένη εικόνα μένει.
+    img.onerror = function () {
+      var kena = document.createElement('span');
+      kena.className = 'syn-art syn-art--empty';
+      if (img.parentNode) img.parentNode.replaceChild(kena, img);
+    };
+
+    // ΟΧΙ «lazy» εδώ. Οι κάρτες είναι λίγες και συνήθως κάτω από το
+    // ορατό μέρος· με την αναβολή η εικόνα δεν ζητιέται ποτέ, άρα δεν
+    // αποτυγχάνει ποτέ επίσημα, άρα το δίχτυ δεν πιάνει — και ο
+    // επισκέπτης βλέπει το σπασμένο εικονίδιο για πάντα.
+    img.src = dief;
+
+    media.appendChild(img);
+
+    return media;
+  }
+
   function synDiavase() {
     try {
       var l = JSON.parse(localStorage.getItem(SYN_KEY) || '[]');
@@ -764,25 +826,7 @@
     a.className = 'syn-card';
     a.href = x.h;
 
-    var media = document.createElement('span');
-    media.className = 'syn-media';
-
-    if (x.a) {
-      var img = document.createElement('img');
-      img.className = 'syn-art';
-      img.src = x.a;
-      img.alt = '';
-      img.loading = 'lazy';
-      img.width = 300;
-      img.height = 300;
-      media.appendChild(img);
-    } else {
-      var kena = document.createElement('span');
-      kena.className = 'syn-art syn-art--empty';
-      media.appendChild(kena);
-    }
-
-    a.appendChild(media);
+    a.appendChild(synMedia(x.a));
 
     var text = document.createElement('span');
     text.className = 'syn-text';
@@ -1003,23 +1047,7 @@
     a.className = 'syn-card';
     a.href = x.h;
 
-    var media = document.createElement('span');
-    media.className = 'syn-media';
-
-    if (x.a) {
-      var img = document.createElement('img');
-      img.className = 'syn-art';
-      img.src = x.a;
-      img.alt = '';
-      img.loading = 'lazy';
-      img.width = 300;
-      img.height = 300;
-      media.appendChild(img);
-    } else {
-      var kena = document.createElement('span');
-      kena.className = 'syn-art syn-art--empty';
-      media.appendChild(kena);
-    }
+    var media = synMedia(x.a);
 
     // The progress bar. It sits INSIDE the poster, at the bottom edge —
     // the same mark people know from every other player.
