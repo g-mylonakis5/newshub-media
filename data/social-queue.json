@@ -1,38 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261221220349-news-reuters-me-to-energeiako-kostos-stin-eyropi-na-ektinassetai-i-siviria-tis-elladas-asfyktia-apo-tis-anatimiseis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/reuters-me-to-energeiako-kostos-stin-eyropi-na-ektinassetai-i-siviria-tis-elladas-asfyktia-apo-tis-anatimiseis",
-      "title": "Reuters: Με το ενεργειακό κόστος στην Ευρώπη να \"εκτινάσσεται\" η \"Σιβηρία της Ελλάδας\" ασφυκτιά από τις ανατιμήσεις",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/066a700be8504bdc9180a519025921e8.jpg",
-      "text": "Reuters: Με το ενεργειακό κόστος στην Ευρώπη να \"εκτινάσσεται\" η \"Σιβηρία της Ελλάδας\" ασφυκτιά από τις ανατιμήσεις",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-21T22:03:49.864Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/reuters-me-to-energeiako-kostos-stin-eyropi-na-ektinassetai-i-siviria-tis-elladas-asfyktia-apo-tis-anatimiseis"
-    },
-    {
-      "id": "20261221220318-news-ipa-ilikiomenos-aytopyrovolithike-kai-me-tin-idia-sfaira-skotose-kai-ti-syzygo-toy-poy-koimotan-dipla-toy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/ipa-ilikiomenos-aytopyrovolithike-kai-me-tin-idia-sfaira-skotose-kai-ti-syzygo-toy-poy-koimotan-dipla-toy",
-      "title": "ΗΠΑ: Ηλικιωμένος αυτοπυροβολήθηκε και με την ίδια σφαίρα σκότωσε και τη σύζυγό του που κοιμόταν δίπλα του",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/usa-ilikiomenos-sfaira.jpg",
-      "text": "ΗΠΑ: Ηλικιωμένος αυτοπυροβολήθηκε και με την ίδια σφαίρα σκότωσε και τη σύζυγό του που κοιμόταν δίπλα του",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-21T22:03:18.814Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/ipa-ilikiomenos-aytopyrovolithike-kai-me-tin-idia-sfaira-skotose-kai-ti-syzygo-toy-poy-koimotan-dipla-toy"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -47,6 +15,52 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261221220349-news-reuters-me-to-energeiako-kostos-stin-eyropi-na-ektinassetai-i-siviria-tis-elladas-asfyktia-apo-tis-anatimiseis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/reuters-me-to-energeiako-kostos-stin-eyropi-na-ektinassetai-i-siviria-tis-elladas-asfyktia-apo-tis-anatimiseis",
+      "title": "Reuters: Με το ενεργειακό κόστος στην Ευρώπη να \"εκτινάσσεται\" η \"Σιβηρία της Ελλάδας\" ασφυκτιά από τις ανατιμήσεις",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/066a700be8504bdc9180a519025921e8.jpg",
+      "text": "Reuters: Με το ενεργειακό κόστος στην Ευρώπη να \"εκτινάσσεται\" η \"Σιβηρία της Ελλάδας\" ασφυκτιά από τις ανατιμήσεις",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-21T22:03:49.864Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/reuters-me-to-energeiako-kostos-stin-eyropi-na-ektinassetai-i-siviria-tis-elladas-asfyktia-apo-tis-anatimiseis",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294125406156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294125406156174",
+          "at": "2026-12-21T22:04:11.402Z"
+        }
+      }
+    },
+    {
+      "id": "20261221220318-news-ipa-ilikiomenos-aytopyrovolithike-kai-me-tin-idia-sfaira-skotose-kai-ti-syzygo-toy-poy-koimotan-dipla-toy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/ipa-ilikiomenos-aytopyrovolithike-kai-me-tin-idia-sfaira-skotose-kai-ti-syzygo-toy-poy-koimotan-dipla-toy",
+      "title": "ΗΠΑ: Ηλικιωμένος αυτοπυροβολήθηκε και με την ίδια σφαίρα σκότωσε και τη σύζυγό του που κοιμόταν δίπλα του",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/usa-ilikiomenos-sfaira.jpg",
+      "text": "ΗΠΑ: Ηλικιωμένος αυτοπυροβολήθηκε και με την ίδια σφαίρα σκότωσε και τη σύζυγό του που κοιμόταν δίπλα του",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-21T22:03:18.814Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/ipa-ilikiomenos-aytopyrovolithike-kai-me-tin-idia-sfaira-skotose-kai-ti-syzygo-toy-poy-koimotan-dipla-toy",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294125418156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294125418156174",
+          "at": "2026-12-21T22:04:14.600Z"
+        }
+      }
     },
     {
       "id": "20261221220201-news-meta-ta-christoygenna-i-exoflisi-tis-vasikis-enischysis-me-poso-360-ekat-eyro",
@@ -4567,52 +4581,6 @@
           "id": "202690759587075_122293211204156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293211204156174",
           "at": "2026-12-14T20:24:08.376Z"
-        }
-      }
-    },
-    {
-      "id": "20261214202236-news-seismos-5-8-richter-stin-kina-dekades-nekroi-kai-egklovismenoi-sta-syntrimmia",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/seismos-5-8-richter-stin-kina-dekades-nekroi-kai-egklovismenoi-sta-syntrimmia",
-      "title": "Σεισμός 5,8 Ρίχτερ στην Κίνα: Δεκάδες νεκροί και εγκλωβισμένοι στα συντρίμμια",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/kina_seismos.jpg",
-      "text": "Σεισμός 5,8 Ρίχτερ στην Κίνα: Δεκάδες νεκροί και εγκλωβισμένοι στα συντρίμμια",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-14T20:22:36.441Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/seismos-5-8-richter-stin-kina-dekades-nekroi-kai-egklovismenoi-sta-syntrimmia",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293210796156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293210796156174",
-          "at": "2026-12-14T20:23:11.483Z"
-        }
-      }
-    },
-    {
-      "id": "20261214202217-news-etoimos-gia-ekloges-o-mitsotakis-ta-senaria-gia-kalpes-ton-genari-o-grifos-ton-apodeiktikon-stoicheion-ntilian",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/etoimos-gia-ekloges-o-mitsotakis-ta-senaria-gia-kalpes-ton-genari-o-grifos-ton-apodeiktikon-stoicheion-ntilian",
-      "title": "Έτοιμος για εκλογές ο Μητσοτάκης: Τα σενάρια για κάλπες τον Γενάρη-o «γρίφος» των αποδεικτικών στοιχείων Ντίλιαν",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/ed.jpg",
-      "text": "Έτοιμος για εκλογές ο Μητσοτάκης: Τα σενάρια για κάλπες τον Γενάρη-o «γρίφος» των αποδεικτικών στοιχείων Ντίλιαν",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-14T20:22:17.024Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/etoimos-gia-ekloges-o-mitsotakis-ta-senaria-gia-kalpes-ton-genari-o-grifos-ton-apodeiktikon-stoicheion-ntilian",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293210808156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293210808156174",
-          "at": "2026-12-14T20:23:14.471Z"
         }
       }
     }
