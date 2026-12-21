@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261221100539-news-pano-apo-70-i-proodos-ton-ergasion-sto-neo-aerodromio-kastellioy-pote-tha-leitoyrgisei-ta-technika-charaktiristika-toy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/pano-apo-70-i-proodos-ton-ergasion-sto-neo-aerodromio-kastellioy-pote-tha-leitoyrgisei-ta-technika-charaktiristika-toy",
-      "title": "Πάνω από 70% η πρόοδος των εργασιών στο νέο αεροδρόμιο Καστελλίου-Πότε θα λειτουργήσει-Τα τεχνικά χαρακτηριστικά του",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/kastelli-kriti-gek-terna-1.jpg",
-      "text": "Πάνω από 70% η πρόοδος των εργασιών στο νέο αεροδρόμιο Καστελλίου-Πότε θα λειτουργήσει-Τα τεχνικά χαρακτηριστικά του",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-21T10:05:39.766Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/pano-apo-70-i-proodos-ton-ergasion-sto-neo-aerodromio-kastellioy-pote-tha-leitoyrgisei-ta-technika-charaktiristika-toy"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261221100539-news-pano-apo-70-i-proodos-ton-ergasion-sto-neo-aerodromio-kastellioy-pote-tha-leitoyrgisei-ta-technika-charaktiristika-toy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/pano-apo-70-i-proodos-ton-ergasion-sto-neo-aerodromio-kastellioy-pote-tha-leitoyrgisei-ta-technika-charaktiristika-toy",
+      "title": "Πάνω από 70% η πρόοδος των εργασιών στο νέο αεροδρόμιο Καστελλίου-Πότε θα λειτουργήσει-Τα τεχνικά χαρακτηριστικά του",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/kastelli-kriti-gek-terna-1.jpg",
+      "text": "Πάνω από 70% η πρόοδος των εργασιών στο νέο αεροδρόμιο Καστελλίου-Πότε θα λειτουργήσει-Τα τεχνικά χαρακτηριστικά του",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-21T10:05:39.766Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/pano-apo-70-i-proodos-ton-ergasion-sto-neo-aerodromio-kastellioy-pote-tha-leitoyrgisei-ta-technika-charaktiristika-toy",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294057390156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294057390156174",
+          "at": "2026-12-21T10:06:06.916Z"
+        }
+      }
     },
     {
       "id": "20261221091454-news-mikra-dora-megala-chamogela-i-iatriki-frontida-kritis-konta-sta-paidia-toy-venizeleioy-nosokomeioy",
@@ -4573,29 +4580,6 @@
           "id": "202690759587075_122293123832156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293123832156174",
           "at": "2026-12-14T05:17:41.095Z"
-        }
-      }
-    },
-    {
-      "id": "20261213175221-news-rythmisi-120-doseon-poia-chrei-entassontai-oi-pagides-ti-ischyei-gia-osoys-mpikan-stis-72-doseis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/rythmisi-120-doseon-poia-chrei-entassontai-oi-pagides-ti-ischyei-gia-osoys-mpikan-stis-72-doseis",
-      "title": "Ρύθμιση 120 δόσεων: Ποια χρέη εντάσσονται, οι παγίδες-Τι ισχύει για όσους μπήκαν στις 72 δόσεις",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/phphphoo.jpg",
-      "text": "Ρύθμιση 120 δόσεων: Ποια χρέη εντάσσονται, οι παγίδες-Τι ισχύει για όσους μπήκαν στις 72 δόσεις",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-13T17:52:21.548Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/rythmisi-120-doseon-poia-chrei-entassontai-oi-pagides-ti-ischyei-gia-osoys-mpikan-stis-72-doseis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293069574156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293069574156174",
-          "at": "2026-12-13T17:52:42.702Z"
         }
       }
     }
