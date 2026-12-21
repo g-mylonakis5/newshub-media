@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261221100820-news-naytilia-pagkosmioi-protathlites-naypigiseon-oi-ellines-efoplistes",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/naytilia-pagkosmioi-protathlites-naypigiseon-oi-ellines-efoplistes",
-      "title": "Ναυτιλία: Παγκόσμιοι πρωταθλητές ναυπηγήσεων οι Έλληνες εφοπλιστές",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/5f95a7ed3b914d82a71665c396fa3fcc.jpg",
-      "text": "Ναυτιλία: Παγκόσμιοι πρωταθλητές ναυπηγήσεων οι Έλληνες εφοπλιστές",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-21T10:08:20.211Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/naytilia-pagkosmioi-protathlites-naypigiseon-oi-ellines-efoplistes"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261221100820-news-naytilia-pagkosmioi-protathlites-naypigiseon-oi-ellines-efoplistes",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/naytilia-pagkosmioi-protathlites-naypigiseon-oi-ellines-efoplistes",
+      "title": "Ναυτιλία: Παγκόσμιοι πρωταθλητές ναυπηγήσεων οι Έλληνες εφοπλιστές",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/5f95a7ed3b914d82a71665c396fa3fcc.jpg",
+      "text": "Ναυτιλία: Παγκόσμιοι πρωταθλητές ναυπηγήσεων οι Έλληνες εφοπλιστές",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-21T10:08:20.211Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/naytilia-pagkosmioi-protathlites-naypigiseon-oi-ellines-efoplistes",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294057768156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294057768156174",
+          "at": "2026-12-21T10:08:50.544Z"
+        }
+      }
     },
     {
       "id": "20261221100719-news-efka-pano-apo-1-38-ekatommyria-ofeiletes-antimetopoi-me-ton-kindyno-katascheseon",
@@ -4573,29 +4580,6 @@
           "id": "202690759587075_122293132820156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293132820156174",
           "at": "2026-12-14T07:45:21.658Z"
-        }
-      }
-    },
-    {
-      "id": "20261214051645-news-skertsos-gia-ton-proypologismo-pleonasma-stin-ellada-elleimmata-se-23-chores-tis-ee",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/skertsos-gia-ton-proypologismo-pleonasma-stin-ellada-elleimmata-se-23-chores-tis-ee",
-      "title": "Σκέρτσος για τον προϋπολογισμό: Πλεόνασμα στην Ελλάδα, ελλείμματα σε 23 χώρες της ΕΕ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/akis_skertsos.jpg",
-      "text": "Σκέρτσος για τον προϋπολογισμό: Πλεόνασμα στην Ελλάδα, ελλείμματα σε 23 χώρες της ΕΕ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-14T05:16:45.198Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/skertsos-gia-ton-proypologismo-pleonasma-stin-ellada-elleimmata-se-23-chores-tis-ee",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293123772156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293123772156174",
-          "at": "2026-12-14T05:17:22.726Z"
         }
       }
     }
