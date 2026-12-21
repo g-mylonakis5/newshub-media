@@ -1,5 +1,29 @@
 [
   {
+    "id": "sto-trapezi-i-allagi-toy-eklogikoy-nomoy-ta-senaria-toy-maximoy",
+    "title": "Στο τραπέζι η αλλαγή του εκλογικού νόμου: Τα σενάρια του Μαξίμου",
+    "url": "https://www.newshub.gr/el/ellada/sto-trapezi-i-allagi-toy-eklogikoy-nomoy-ta-senaria-toy-maximoy",
+    "date": "2026-12-21T07:20:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/mitsotakis-maksimoy-mak.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/21-12/mitsotakis-maksimoy-mak.jpg",
+    "summary": "Υπό κανονικές συνθήκες, η προ-χριστουγεννιάτικη περίοδος θα σήμαινε ότι οι πολιτικοί ρυθμοί πέφτουν, ακόμα και αν βρισκόμαστε λίγο πριν τις εκλογές.\r\n\r\nΗ συν...",
+    "author": null,
+    "featured": false
+  },
+  {
+    "id": "meta-ta-christoygenna-i-exoflisi-tis-vasikis-enischysis-me-poso-360-ekat-eyro",
+    "title": "Μετά τα Χριστούγεννα η εξόφληση της βασικής ενίσχυσης με ποσό 360 εκατ. ευρώ",
+    "url": "https://www.newshub.gr/el/agronews/meta-ta-christoygenna-i-exoflisi-tis-vasikis-enischysis-me-poso-360-ekat-eyro",
+    "date": "2026-12-21T07:10:00.000Z",
+    "category": "Agronews",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/ddd.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/21-12/ddd.jpg",
+    "summary": "Χωρίς χρήματα στην τσέπη από τη βασική ενίσχυση θα περάσει τα Χριστούγεννα μεγάλος αριθμός αγροτών και κτηνοτρόφων γεγονός που μεγαλώνει την οργή και την αγα...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "diki-predator-krisimi-synedriasi-toy-dikastirioy-apofasizei-gia-tis-enstaseis-kai-tin-paragrafi",
     "title": "Δίκη Predator: Κρίσιμη συνεδρίαση του δικαστηρίου-Αποφασίζει για τις ενστάσεις και την παραγραφή",
     "url": "https://www.newshub.gr/el/ellada/diki-predator-krisimi-synedriasi-toy-dikastirioy-apofasizei-gia-tis-enstaseis-kai-tin-paragrafi",
@@ -7249,18 +7273,6 @@
       "url": "https://www.newshub.gr/el/minas-tsikritsis",
       "photo": "https://static.newshub.gr/files/2020/arthrografoi/tsikritsis-minas.jpg"
     },
-    "featured": false
-  },
-  {
-    "id": "techniti-noimosyni-diplasiastike-i-chrisi-tis-stis-ellinikes-epicheiriseis-i-thesi-tis-elladas-stin-ee",
-    "title": "Τεχνητή νοημοσύνη: Διπλασιάστηκε η χρήση της στις ελληνικές επιχειρήσεις – Η θέση της Ελλάδας στην ΕΕ",
-    "url": "https://www.newshub.gr/el/oikonomia/techniti-noimosyni-diplasiastike-i-chrisi-tis-stis-ellinikes-epicheiriseis-i-thesi-tis-elladas-stin-ee",
-    "date": "2026-12-16T05:51:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/ergazomenos-ypologistes-pontiki.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/16-12/ergazomenos-ypologistes-pontiki.jpg",
-    "summary": "Σχεδόν διπλασιάστηκε μέσα σε έναν χρόνο το ποσοστό των ελληνικών επιχειρήσεων που χρησιμοποιούν τεχνολογίες τεχνητής νοημοσύνης (AI), χωρίς ωστόσο η χώρα να ...",
-    "author": null,
     "featured": false
   },
   {
