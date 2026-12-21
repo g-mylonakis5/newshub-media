@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261221100539-news-pano-apo-70-i-proodos-ton-ergasion-sto-neo-aerodromio-kastellioy-pote-tha-leitoyrgisei-ta-technika-charaktiristika-toy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/pano-apo-70-i-proodos-ton-ergasion-sto-neo-aerodromio-kastellioy-pote-tha-leitoyrgisei-ta-technika-charaktiristika-toy",
+      "title": "Πάνω από 70% η πρόοδος των εργασιών στο νέο αεροδρόμιο Καστελλίου-Πότε θα λειτουργήσει-Τα τεχνικά χαρακτηριστικά του",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/kastelli-kriti-gek-terna-1.jpg",
+      "text": "Πάνω από 70% η πρόοδος των εργασιών στο νέο αεροδρόμιο Καστελλίου-Πότε θα λειτουργήσει-Τα τεχνικά χαρακτηριστικά του",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-21T10:05:39.766Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/pano-apo-70-i-proodos-ton-ergasion-sto-neo-aerodromio-kastellioy-pote-tha-leitoyrgisei-ta-technika-charaktiristika-toy"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
