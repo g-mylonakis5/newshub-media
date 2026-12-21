@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261221100820-news-naytilia-pagkosmioi-protathlites-naypigiseon-oi-ellines-efoplistes",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/naytilia-pagkosmioi-protathlites-naypigiseon-oi-ellines-efoplistes",
+      "title": "Ναυτιλία: Παγκόσμιοι πρωταθλητές ναυπηγήσεων οι Έλληνες εφοπλιστές",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/5f95a7ed3b914d82a71665c396fa3fcc.jpg",
+      "text": "Ναυτιλία: Παγκόσμιοι πρωταθλητές ναυπηγήσεων οι Έλληνες εφοπλιστές",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-21T10:08:20.211Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/naytilia-pagkosmioi-protathlites-naypigiseon-oi-ellines-efoplistes"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
