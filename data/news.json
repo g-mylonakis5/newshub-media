@@ -1,5 +1,17 @@
 [
   {
+    "id": "gripi-kai-koronoios-se-exarsi-pos-tha-profylachthoyme-stis-giortes",
+    "title": "Γρίπη και κορωνοϊός σε έξαρση – Πώς θα προφυλαχθούμε στις γιορτές",
+    "url": "https://www.newshub.gr/el/ygeia/gripi-kai-koronoios-se-exarsi-pos-tha-profylachthoyme-stis-giortes",
+    "date": "2026-12-21T13:55:00.000Z",
+    "category": "Υγεία",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/embolio1.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/21-12/embolio1.jpg",
+    "summary": "Η Covid-19 και η γρίπη παρουσιάζουν σημαντική έξαρση, με αυξημένες νοσηλείες και πίεση στα νοσοκομεία ενόψει των εορτών. Οι ειδικοί συστήνουν εμβολιασμό και ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "argos-10chrono-paidi-epese-apo-deytero-orofo-polykatoikias-se-sovari-katastasi-sto-nosokomeio",
     "title": "Άργος: 10χρονο παιδί έπεσε από δεύτερο όροφο πολυκατοικίας - Σε σοβαρή κατάσταση στο νοσοκομείο",
     "url": "https://www.newshub.gr/el/ellada/argos-10chrono-paidi-epese-apo-deytero-orofo-polykatoikias-se-sovari-katastasi-sto-nosokomeio",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/21-12/asthenophoro-ape-mpe.jpg",
     "summary": "Στο Νοσοκομείο Άργους μεταφέρθηκε με σοβαρότατα τραύματα ένα 10χρονο παιδί, το οποίο έπεσε από τον δεύτερο όροφο πολυκατοικίας στην οδό Κορίνθου, με τους για...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "christoygenniatika-kalanta-stin-perifereia-apo-paidikes-fonoyles",
@@ -7236,18 +7248,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/d35ec05b-7a74-4ceb-87fb-e611d55d5c93.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/16-12/d35ec05b-7a74-4ceb-87fb-e611d55d5c93.jpg",
     "summary": "Σαράντα ημέρες συμπληρώνονται από την απώλεια γης Αικατερίνης Κοκοδρούλη της μητέρας του προέδρου του Δημοτικού Συμβουλίου Χερσονήσου, Βαγγέλη Κοκοδρούλη, πο...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "pagni-dyo-ergazomenes-traymatistikan-meta-apo-trochaio-entos-nosokomeioy-paremvasi-apo-to-somateio-ergazomenon",
-    "title": "ΠΑΓΝΗ: Δύο εργαζόμενες τραυματίστηκαν μετά από τροχαίο εντός Νοσοκομείου – Παρέμβαση από το Σωματείο Εργαζομένων",
-    "url": "https://www.newshub.gr/el/kriti/pagni-dyo-ergazomenes-traymatistikan-meta-apo-trochaio-entos-nosokomeioy-paremvasi-apo-to-somateio-ergazomenon",
-    "date": "2026-12-16T12:00:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/pagne.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/16-12/pagne.jpg",
-    "summary": "Δύο εργαζόμενες στο Πανεπιστημιακό Νοσοκομείο Ηρακλείου έπεσαν θύματα τροχαίου ατυχήματος, κατά την αποχώρησή τους από το νοσηλευτικό ίδρυμα. Οι δύο γυναίκες...",
     "author": null,
     "featured": false
   },
