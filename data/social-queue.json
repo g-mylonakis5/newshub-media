@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261221215737-news-adianoiti-apofasi-toy-fdi-prasino-fos-gia-peiramata-me-eneseis-leykantikoy-chlorioy-se-karkinopatheis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ygeia/adianoiti-apofasi-toy-fdi-prasino-fos-gia-peiramata-me-eneseis-leykantikoy-chlorioy-se-karkinopatheis",
-      "title": "Αδιανόητη απόφαση του Fdi: Πράσινο φως για πειράματα με ενέσεις λευκαντικού χλωρίου σε καρκινοπαθείς",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/kark.jpg",
-      "text": "Αδιανόητη απόφαση του Fdi: Πράσινο φως για πειράματα με ενέσεις λευκαντικού χλωρίου σε καρκινοπαθείς",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-21T21:57:37.272Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ygeia/adianoiti-apofasi-toy-fdi-prasino-fos-gia-peiramata-me-eneseis-leykantikoy-chlorioy-se-karkinopatheis"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261221215737-news-adianoiti-apofasi-toy-fdi-prasino-fos-gia-peiramata-me-eneseis-leykantikoy-chlorioy-se-karkinopatheis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ygeia/adianoiti-apofasi-toy-fdi-prasino-fos-gia-peiramata-me-eneseis-leykantikoy-chlorioy-se-karkinopatheis",
+      "title": "Αδιανόητη απόφαση του Fdi: Πράσινο φως για πειράματα με ενέσεις λευκαντικού χλωρίου σε καρκινοπαθείς",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/kark.jpg",
+      "text": "Αδιανόητη απόφαση του Fdi: Πράσινο φως για πειράματα με ενέσεις λευκαντικού χλωρίου σε καρκινοπαθείς",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-21T21:57:37.272Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ygeia/adianoiti-apofasi-toy-fdi-prasino-fos-gia-peiramata-me-eneseis-leykantikoy-chlorioy-se-karkinopatheis",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294124830156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294124830156174",
+          "at": "2026-12-21T21:58:00.245Z"
+        }
+      }
     },
     {
       "id": "20261221215631-news-skandalo-nvidia-mploko-tis-geroysias-ton-ipa-stis-exagoges-tsip-stin-kina-nea-kontra-me-ton-tramp",
@@ -4574,29 +4581,6 @@
           "id": "202690759587075_122293180412156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293180412156174",
           "at": "2026-12-14T15:41:50.339Z"
-        }
-      }
-    },
-    {
-      "id": "20261214141853-video-HpN6HhlDlC8",
-      "kind": "video",
-      "ref": "HpN6HhlDlC8",
-      "title": "Κώστας Πικραμένος: Με ευρωπαϊκά χρήματα αγοράστηκε το Predator; Όλο το παρασκήνιο των υποκλοπών!",
-      "image": "https://i.ytimg.com/vi/HpN6HhlDlC8/maxresdefault.jpg",
-      "text": "Κώστας Πικραμένος: Με ευρωπαϊκά χρήματα αγοράστηκε το Predator; Όλο το παρασκήνιο των υποκλοπών!",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-14T14:18:53.284Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://newshubmedia.gr/video/HpN6HhlDlC8-kostas-pikramenos-me-evropaika-chrimata-agorastike-to",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293173488156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293173488156174",
-          "at": "2026-12-14T14:19:14.357Z"
         }
       }
     }
