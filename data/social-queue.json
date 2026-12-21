@@ -1,70 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261221215631-news-skandalo-nvidia-mploko-tis-geroysias-ton-ipa-stis-exagoges-tsip-stin-kina-nea-kontra-me-ton-tramp",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/skandalo-nvidia-mploko-tis-geroysias-ton-ipa-stis-exagoges-tsip-stin-kina-nea-kontra-me-ton-tramp",
-      "title": "Σκάνδαλο Nvidia: «Μπλόκο» της Γερουσίας των ΗΠΑ στις εξαγωγές τσιπ στην Κίνα – Νέα κόντρα με τον Τραμπ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/hpa.jpg",
-      "text": "Σκάνδαλο Nvidia: «Μπλόκο» της Γερουσίας των ΗΠΑ στις εξαγωγές τσιπ στην Κίνα – Νέα κόντρα με τον Τραμπ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-21T21:56:31.865Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/skandalo-nvidia-mploko-tis-geroysias-ton-ipa-stis-exagoges-tsip-stin-kina-nea-kontra-me-ton-tramp"
-    },
-    {
-      "id": "20261221215537-news-ipa-egkrithike-to-diakommatiko-nomoschedio-gia-tin-anatoliki-mesogeio-terastia-i-simasia-gia-ellada-kai-kypro",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/ipa-egkrithike-to-diakommatiko-nomoschedio-gia-tin-anatoliki-mesogeio-terastia-i-simasia-gia-ellada-kai-kypro",
-      "title": "ΗΠΑ: Εγκρίθηκε το διακομματικό νομοσχέδιο για την Ανατολική Μεσόγειο – «Τεράστια» η σημασία για Ελλάδα και Κύπρο",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/gerousia-usa-1.jpg",
-      "text": "ΗΠΑ: Εγκρίθηκε το διακομματικό νομοσχέδιο για την Ανατολική Μεσόγειο – «Τεράστια» η σημασία για Ελλάδα και Κύπρο",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-21T21:55:37.614Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/ipa-egkrithike-to-diakommatiko-nomoschedio-gia-tin-anatoliki-mesogeio-terastia-i-simasia-gia-ellada-kai-kypro"
-    },
-    {
-      "id": "20261221215520-news-christoygenna-plirotites-ano-toy-85-stis-ptiseis-poies-poleis-tis-kritis-vriskontai-psila-stis-protimiseis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/christoygenna-plirotites-ano-toy-85-stis-ptiseis-poies-poleis-tis-kritis-vriskontai-psila-stis-protimiseis",
-      "title": "Χριστούγεννα: Πληρότητες άνω του 85% στις πτήσεις – Ποιες πόλεις της Κρήτης βρίσκονται ψηλά στις προτιμήσεις",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/aeroplano1.jpg",
-      "text": "Χριστούγεννα: Πληρότητες άνω του 85% στις πτήσεις – Ποιες πόλεις της Κρήτης βρίσκονται ψηλά στις προτιμήσεις",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-21T21:55:20.784Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/christoygenna-plirotites-ano-toy-85-stis-ptiseis-poies-poleis-tis-kritis-vriskontai-psila-stis-protimiseis"
-    },
-    {
-      "id": "20261221215504-news-giannis-loverdos-apo-ta-prosfygika-toy-vyrona-sti-dimosiografia-tin-politiki-kai-to-xafniko-telos",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/giannis-loverdos-apo-ta-prosfygika-toy-vyrona-sti-dimosiografia-tin-politiki-kai-to-xafniko-telos",
-      "title": "Γιάννης Λοβέρδος: Από τα προσφυγικά του Βύρωνα, στη δημοσιογραφία, την πολιτική και το ξαφνικό τέλος",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/loverdosssssss.jpg",
-      "text": "Γιάννης Λοβέρδος: Από τα προσφυγικά του Βύρωνα, στη δημοσιογραφία, την πολιτική και το ξαφνικό τέλος",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-21T21:55:04.331Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/giannis-loverdos-apo-ta-prosfygika-toy-vyrona-sti-dimosiografia-tin-politiki-kai-to-xafniko-telos"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -79,6 +15,98 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261221215631-news-skandalo-nvidia-mploko-tis-geroysias-ton-ipa-stis-exagoges-tsip-stin-kina-nea-kontra-me-ton-tramp",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/skandalo-nvidia-mploko-tis-geroysias-ton-ipa-stis-exagoges-tsip-stin-kina-nea-kontra-me-ton-tramp",
+      "title": "Σκάνδαλο Nvidia: «Μπλόκο» της Γερουσίας των ΗΠΑ στις εξαγωγές τσιπ στην Κίνα – Νέα κόντρα με τον Τραμπ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/hpa.jpg",
+      "text": "Σκάνδαλο Nvidia: «Μπλόκο» της Γερουσίας των ΗΠΑ στις εξαγωγές τσιπ στην Κίνα – Νέα κόντρα με τον Τραμπ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-21T21:56:31.865Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/skandalo-nvidia-mploko-tis-geroysias-ton-ipa-stis-exagoges-tsip-stin-kina-nea-kontra-me-ton-tramp",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294124350156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294124350156174",
+          "at": "2026-12-21T21:56:51.274Z"
+        }
+      }
+    },
+    {
+      "id": "20261221215537-news-ipa-egkrithike-to-diakommatiko-nomoschedio-gia-tin-anatoliki-mesogeio-terastia-i-simasia-gia-ellada-kai-kypro",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/ipa-egkrithike-to-diakommatiko-nomoschedio-gia-tin-anatoliki-mesogeio-terastia-i-simasia-gia-ellada-kai-kypro",
+      "title": "ΗΠΑ: Εγκρίθηκε το διακομματικό νομοσχέδιο για την Ανατολική Μεσόγειο – «Τεράστια» η σημασία για Ελλάδα και Κύπρο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/gerousia-usa-1.jpg",
+      "text": "ΗΠΑ: Εγκρίθηκε το διακομματικό νομοσχέδιο για την Ανατολική Μεσόγειο – «Τεράστια» η σημασία για Ελλάδα και Κύπρο",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-21T21:55:37.614Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/ipa-egkrithike-to-diakommatiko-nomoschedio-gia-tin-anatoliki-mesogeio-terastia-i-simasia-gia-ellada-kai-kypro",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294124362156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294124362156174",
+          "at": "2026-12-21T21:56:54.594Z"
+        }
+      }
+    },
+    {
+      "id": "20261221215520-news-christoygenna-plirotites-ano-toy-85-stis-ptiseis-poies-poleis-tis-kritis-vriskontai-psila-stis-protimiseis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/christoygenna-plirotites-ano-toy-85-stis-ptiseis-poies-poleis-tis-kritis-vriskontai-psila-stis-protimiseis",
+      "title": "Χριστούγεννα: Πληρότητες άνω του 85% στις πτήσεις – Ποιες πόλεις της Κρήτης βρίσκονται ψηλά στις προτιμήσεις",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/aeroplano1.jpg",
+      "text": "Χριστούγεννα: Πληρότητες άνω του 85% στις πτήσεις – Ποιες πόλεις της Κρήτης βρίσκονται ψηλά στις προτιμήσεις",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-21T21:55:20.784Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/christoygenna-plirotites-ano-toy-85-stis-ptiseis-poies-poleis-tis-kritis-vriskontai-psila-stis-protimiseis",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294124386156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294124386156174",
+          "at": "2026-12-21T21:56:57.815Z"
+        }
+      }
+    },
+    {
+      "id": "20261221215504-news-giannis-loverdos-apo-ta-prosfygika-toy-vyrona-sti-dimosiografia-tin-politiki-kai-to-xafniko-telos",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/giannis-loverdos-apo-ta-prosfygika-toy-vyrona-sti-dimosiografia-tin-politiki-kai-to-xafniko-telos",
+      "title": "Γιάννης Λοβέρδος: Από τα προσφυγικά του Βύρωνα, στη δημοσιογραφία, την πολιτική και το ξαφνικό τέλος",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/loverdosssssss.jpg",
+      "text": "Γιάννης Λοβέρδος: Από τα προσφυγικά του Βύρωνα, στη δημοσιογραφία, την πολιτική και το ξαφνικό τέλος",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-21T21:55:04.331Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/giannis-loverdos-apo-ta-prosfygika-toy-vyrona-sti-dimosiografia-tin-politiki-kai-to-xafniko-telos",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294124506156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294124506156174",
+          "at": "2026-12-21T21:57:01.061Z"
+        }
+      }
     },
     {
       "id": "20261221203917-news-gripi-kai-koronoios-pano-apo-800-nosileies-tin-evdomada-ti-prepei-na-prosexoyme-sta-oikogeneiaka-trapezia-kai-sta-scholeia",
@@ -4553,98 +4581,6 @@
           "id": "202690759587075_122293173488156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293173488156174",
           "at": "2026-12-14T14:19:14.357Z"
-        }
-      }
-    },
-    {
-      "id": "20261214141827-news-proklitiko-arthro-vretanoy-politikoy-ston-telegraph-o-elgin-den-eklepse-ta-glypta-toy-parthenona",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/proklitiko-arthro-vretanoy-politikoy-ston-telegraph-o-elgin-den-eklepse-ta-glypta-toy-parthenona",
-      "title": "Προκλητικό άρθρο Βρετανού πολιτικού στον Telegraph: «Ο Έλγιν δεν έκλεψε τα Γλυπτά του Παρθενώνα»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/13-12/glypta-ef-mak.jpg",
-      "text": "Προκλητικό άρθρο Βρετανού πολιτικού στον Telegraph: «Ο Έλγιν δεν έκλεψε τα Γλυπτά του Παρθενώνα»",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-14T14:18:27.868Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/proklitiko-arthro-vretanoy-politikoy-ston-telegraph-o-elgin-den-eklepse-ta-glypta-toy-parthenona",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293173506156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293173506156174",
-          "at": "2026-12-14T14:19:17.325Z"
-        }
-      }
-    },
-    {
-      "id": "20261214123631-news-treis-dikografies-echei-schimatisei-i-dioxi-ilektronikoy-egklimatos-gia-tis-kyvernoepitheseis-se-farmakeia",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/treis-dikografies-echei-schimatisei-i-dioxi-ilektronikoy-egklimatos-gia-tis-kyvernoepitheseis-se-farmakeia",
-      "title": "Τρεις δικογραφίες έχει σχηματίσει η Δίωξη Ηλεκτρονικού Εγκλήματος για τις κυβερνοεπιθέσεις σε φαρμακεία",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/xaker1.jpg",
-      "text": "Τρεις δικογραφίες έχει σχηματίσει η Δίωξη Ηλεκτρονικού Εγκλήματος για τις κυβερνοεπιθέσεις σε φαρμακεία",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-14T12:36:31.590Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/treis-dikografies-echei-schimatisei-i-dioxi-ilektronikoy-egklimatos-gia-tis-kyvernoepitheseis-se-farmakeia",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293162796156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293162796156174",
-          "at": "2026-12-14T12:36:51.260Z"
-        }
-      }
-    },
-    {
-      "id": "20261214123354-news-si-tzinpingk-eftase-sto-maiami-gia-ti-synodo-koryfis-tis-g20",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/si-tzinpingk-eftase-sto-maiami-gia-ti-synodo-koryfis-tis-g20",
-      "title": "Σι Τζινπίνγκ: Έφτασε στο Μαϊάμι για τη σύνοδο κορυφής της G20",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/13-12/xi-jinping-reuters-1200x675.jpg",
-      "text": "Σι Τζινπίνγκ: Έφτασε στο Μαϊάμι για τη σύνοδο κορυφής της G20",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-14T12:33:54.070Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/si-tzinpingk-eftase-sto-maiami-gia-ti-synodo-koryfis-tis-g20",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293162508156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293162508156174",
-          "at": "2026-12-14T12:34:13.418Z"
-        }
-      }
-    },
-    {
-      "id": "20261214074849-news-kostas-vardavas-to-diko-toy-minyma-gia-to-mpasket-meta-tin-episkepsi-toy-p-fasoyla-sto-irakleio-foto",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/kostas-vardavas-to-diko-toy-minyma-gia-to-mpasket-meta-tin-episkepsi-toy-p-fasoyla-sto-irakleio-foto",
-      "title": "Κώστας Βαρδαβάς: Το δικό του μήνυμα για το μπασκετ, μετα την επίσκεψη του Π. Φασούλα στο Ηράκλειο (Φωτο)",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/13-12/937649034_1712358934017778_2430642010189751845_n.jpg",
-      "text": "Κώστας Βαρδαβάς: Το δικό του μήνυμα για το μπασκετ, μετα την επίσκεψη του Π. Φασούλα στο Ηράκλειο (Φωτο)",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-14T07:48:49.229Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/kostas-vardavas-to-diko-toy-minyma-gia-to-mpasket-meta-tin-episkepsi-toy-p-fasoyla-sto-irakleio-foto",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293133360156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293133360156174",
-          "at": "2026-12-14T07:49:05.962Z"
         }
       }
     }
