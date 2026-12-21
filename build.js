@@ -1172,7 +1172,20 @@ function siteHeader(depth = 0){
 
   return `<header class = "site-header" id="top">
   <div class="wrap mast">
-    <span class="mast-today">${bar.today}</span>
+${/* Η ημερομηνία ΔΕΝ γράφεται πια καρφωτά. Τη γράφει ο browser —
+     δες τη ρουτίνα «simera» στο player.js.
+
+     ΓΙΑΤΙ (21 Δεκ 2026): ήταν μέσα και στις 9.897 σελίδες. Άρα κάθε
+     μεσάνυχτα άλλαζαν ΟΛΕΣ μαζί — ξαναγράφονταν και ξανανέβαιναν όλες,
+     10.000 αρχεία, για μία λέξη που δεν είναι περιεχόμενο. Το είδα
+     συγκρίνοντας σελίδα βίντεο πριν/μετά: η μόνη διαφορά ήταν
+     «Τετάρτη, 16 Δεκεμβρίου» → «Σάββατο, 19 Δεκεμβρίου».
+
+     Το κείμενο μένει μέσα ως αφετηρία, για όποιον δεν τρέχει
+     JavaScript και για να μην πηδάει η γραμμή όταν φορτώσει. Γι' αυτό
+     ΔΕΝ είναι άδειο — αλλά δεν είναι και η σημερινή: είναι μόνιμο
+     κείμενο, που δεν αλλάζει από χτίσιμο σε χτίσιμο. */ ''}
+    <span class="mast-today" data-simera>Newshub Media</span>
     <a class="wordmark" href="${up}index.html" aria-label="Newshub Media">
       <img src="${up}shows/logo-full-dark.png" alt="Newshub Media" width="1920" height="640" fetchpriority="high">
     </a>

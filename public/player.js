@@ -1132,4 +1132,47 @@
 
     requestAnimationFrame(step);
   })();
+
+  // ---- Η σημερινή ημερομηνία στη μαρκίζα ----
+  //
+  // Γράφεται ΕΔΩ και όχι μέσα στη σελίδα. Μέχρι τις 21 Δεκ 2026 ήταν
+  // καρφωμένη σε 9.897 σελίδες, οπότε κάθε μεσάνυχτα άλλαζαν όλες μαζί
+  // και ξανανέβαιναν 10.000 αρχεία για μία λέξη που δεν είναι
+  // περιεχόμενο.
+  //
+  // Ώρα Αθήνας πάντα: ο επισκέπτης μπορεί να είναι σε άλλη ζώνη, αλλά
+  // η ημερομηνία της εφημερίδας είναι της Αθήνας.
+  (function simera() {
+    var theseis = document.querySelectorAll('[data-simera]');
+    if (!theseis.length) return;
+
+    var MERES = ['Κυριακή', 'Δευτέρα', 'Τρίτη', 'Τετάρτη', 'Πέμπτη',
+      'Παρασκευή', 'Σάββατο'];
+    var MINES = ['Ιανουαρίου', 'Φεβρουαρίου', 'Μαρτίου', 'Απριλίου',
+      'Μαΐου', 'Ιουνίου', 'Ιουλίου', 'Αυγούστου', 'Σεπτεμβρίου',
+      'Οκτωβρίου', 'Νοεμβρίου', 'Δεκεμβρίου'];
+
+    var keimeno;
+    try {
+      var meri = {};
+      new Intl.DateTimeFormat('en-GB', {
+        timeZone: 'Europe/Athens',
+        weekday: 'short', day: 'numeric', month: 'numeric', year: 'numeric',
+      }).formatToParts(new Date()).forEach(function (p) { meri[p.type] = p.value; });
+
+      var mera = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat']
+        .indexOf(meri.weekday);
+
+      keimeno = MERES[mera] + ', ' + Number(meri.day) + ' '
+        + MINES[Number(meri.month) - 1] + ' ' + meri.year;
+    } catch (e) {
+      // Παλιός browser χωρίς ζώνες ώρας: καλύτερα η τοπική ημερομηνία
+      // παρά τίποτα.
+      var d = new Date();
+      keimeno = MERES[d.getDay()] + ', ' + d.getDate() + ' '
+        + MINES[d.getMonth()] + ' ' + d.getFullYear();
+    }
+
+    for (var i = 0; i < theseis.length; i++) theseis[i].textContent = keimeno;
+  })();
 })();

@@ -236,6 +236,30 @@ function diavaseArxeio() {
   }
 }
 
+// Κρατάει την ΠΡΩΤΗ εγγραφή κάθε κωδικού και πετάει τις υπόλοιπες.
+//
+// ΓΙΑΤΙ (21 Δεκ 2026): το ίδιο βίντεο μπαίνει σε πολλές λίστες του
+// YouTube, και το data/videos.json έχει μία εγγραφή ΑΝΑ ΛΙΣΤΑ — 3.972
+// εγγραφές για 3.213 βίντεο, 759 διπλές. Ένα βίντεο βρέθηκε σε
+// τέσσερις λίστες.
+//
+// Το φίλτρο «!stalmena[...]» δεν το έπιανε: κοιτάζει μόνο τι έχει
+// σταλεί ΠΑΛΙΟΤΕΡΑ. Μέσα στο ίδιο δελτίο και οι τρεις εγγραφές ήταν
+// καινούργιες, οπότε πέρασαν όλες. Το αφεντικό είδε το ίδιο podcast
+// τρεις φορές, με διαφορετική λίστα από κάτω.
+//
+// Το site δεν είχε ποτέ αυτό το πρόβλημα — φτιάχνει μία σελίδα ανά
+// κωδικό. Μόνο το δελτίο μετρούσε εγγραφές αντί για βίντεο.
+function monadika(lista, kleidi) {
+  const eida = new Set();
+  return lista.filter((x) => {
+    const k = kleidi(x);
+    if (eida.has(k)) return false;
+    eida.add(k);
+    return true;
+  });
+}
+
 function dialexe(stalmena) {
   const episodes = JSON.parse(fs.readFileSync(path.join(__dirname, 'data/episodes.json'), 'utf8'));
   const videos = JSON.parse(fs.readFileSync(path.join(__dirname, 'data/videos.json'), 'utf8'));
@@ -246,9 +270,16 @@ function dialexe(stalmena) {
     return Number.isFinite(t) && t >= apo && t <= Date.now() + 60 * 60 * 1000;
   };
 
-  const ep = episodes
-    .filter((e) => fresko(e.date) && !stalmena[`ep:${e.id}`])
-    .sort((a, b) => new Date(b.date) - new Date(a.date))
+  // Σειρά: φιλτράρω → ταξινομώ → κρατάω ένα ανά κωδικό → κόβω.
+  // Το ξεδιπλωμα ΠΡΙΝ το κόψιμο, αλλιώς οι διπλές θα έπιαναν θέσεις
+  // που ανήκουν σε άλλα επεισόδια. Και ΜΕΤΑ την ταξινόμηση, ώστε να
+  // επιβιώνει η πιο πρόσφατη εγγραφή.
+  const ep = monadika(
+    episodes
+      .filter((e) => fresko(e.date) && !stalmena[`ep:${e.id}`])
+      .sort((a, b) => new Date(b.date) - new Date(a.date)),
+    (e) => `ep:${e.id}`,
+  )
     .slice(0, POSA_EPEISODIA)
     .map((e) => ({
       kleidi: `ep:${e.id}`,
@@ -260,9 +291,12 @@ function dialexe(stalmena) {
       url: apoluti(episodeUrl(e)),
     }));
 
-  const vid = videos
-    .filter((v) => fresko(v.date) && !stalmena[`vid:${v.id}`])
-    .sort((a, b) => new Date(b.date) - new Date(a.date))
+  const vid = monadika(
+    videos
+      .filter((v) => fresko(v.date) && !stalmena[`vid:${v.id}`])
+      .sort((a, b) => new Date(b.date) - new Date(a.date)),
+    (v) => `vid:${v.id}`,
+  )
     .slice(0, POSA_VINTEO)
     .map((v) => ({
       kleidi: `vid:${v.id}`,
