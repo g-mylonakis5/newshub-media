@@ -1,5 +1,17 @@
 [
   {
+    "id": "i-kriti-apochaireta-ton-psarantoni-to-mesimeri-tis-tritis-i-kideia-toy-sta-anogeia",
+    "title": "Η Κρήτη αποχαιρετά τον Ψαραντώνη - Το μεσημέρι της Τρίτης η κηδεία του στα Ανώγεια",
+    "url": "https://www.newshub.gr/el/kriti/i-kriti-apochaireta-ton-psarantoni-to-mesimeri-tis-tritis-i-kideia-toy-sta-anogeia",
+    "date": "2026-12-21T20:20:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/psaranphxgnbmopsi.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/21-12/psaranphxgnbmopsi.jpg",
+    "summary": "Στα Ανώγεια, τον τόπο καταγωγής του, το πένθος για τον θάνατο του σπουδαίου Αντώνη Ξυλούρη, Ψαραντώνη, είναι βαρύ. Έξω από το πατρικό του σπίτι άναψαν ένα ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "i-leitoyrgia-monadas-epexergasias-elaiopyrina-sto-lasithi-apascholise-syskepsi-apokentromenis-dioikisis-kai-perifereias",
     "title": "Η λειτουργία μονάδας επεξεργασίας ελαιοπυρήνα στο Λασίθι, απασχόλησε σύσκεψη Αποκεντρωμένης Διοίκησης και Περιφέρειας",
     "url": "https://www.newshub.gr/el/kriti/i-leitoyrgia-monadas-epexergasias-elaiopyrina-sto-lasithi-apascholise-syskepsi-apokentromenis-dioikisis-kai-perifereias",
@@ -117,7 +129,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/21-12/metanastes-limeniko.jpg",
     "summary": "Με αμείωτο ρυθμό συνεχίζονται οι μεταναστευτικές ροές σε Κρήτη και Γαύδο. Από το Σάββατο μέχρι το βράδυ της Δευτέρας έχουν φτάσει τουλάχιστον 17 λέμβοι με ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "trochaio-sta-chania-fotografies-apo-to-dialymeno-ochima-me-toys-pente-anilikoys-itan-thetikoi-sto-alkotest",
@@ -7236,18 +7248,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/trump-infantino-768x712.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/16-12/trump-infantino-768x712.jpg",
     "summary": "Η FIFA προχωρά σε αναθεώρηση του «Βραβείου Ειρήνης» της, ένα χρόνο αφότου η πρώτη απονομή του στον πρόεδρο των ΗΠΑ, Ντόναλντ Τραμπ, προκαλώντας έ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "saronoyn-ta-ellinika-tyria-i-lista-toy-taste-atlas-me-ta-100-kalytera-deyteri-i-graviera-naxoy-tetarti-i-graviera-kritis",
-    "title": "Σαρώνουν τα ελληνικά τυριά - Η λίστα του Taste Atlas με τα 100 καλύτερα, δεύτερη η γραβιέρα Νάξου, τέταρτη η γραβιέρα Κρήτης",
-    "url": "https://www.newshub.gr/el/kriti/saronoyn-ta-ellinika-tyria-i-lista-toy-taste-atlas-me-ta-100-kalytera-deyteri-i-graviera-naxoy-tetarti-i-graviera-kritis",
-    "date": "2026-12-16T18:25:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/grabiera-kretes.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/16-12/grabiera-kretes.jpg",
-    "summary": "Τη λίστα με τα 100 καλύτερα τυριά στον κόσμο δημοσίευσε ο γαστρονομικός οδηγός Taste Atlas, με πέντε ελληνικά να βρίσκονται στις πρώτες 12 θέσεις.\r\n\r\nΙσχυρή ...",
     "author": null,
     "featured": false
   },
