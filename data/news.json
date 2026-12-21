@@ -1,5 +1,21 @@
 [
   {
+    "id": "ktimatologio-kriti-den-einai-schima-logoy-to-perasma-idiotikon-perioysion-sto-dimosio-alla-nomos-ta-lathi-oi-agoges-kai-oi-ypiresies-poy-den-leitoyrgoyn",
+    "title": "Κτηματολόγιο-Κρήτη: Δεν είναι σχήμα λόγου το πέρασμα ιδιωτικών περιουσιών στο Δημόσιο αλλά νόμος-Τα λάθη, οι αγωγές και οι υπηρεσίες που υπολειτουργούν",
+    "url": "https://www.newshub.gr/el/kriti/ktimatologio-kriti-den-einai-schima-logoy-to-perasma-idiotikon-perioysion-sto-dimosio-alla-nomos-ta-lathi-oi-agoges-kai-oi-ypiresies-poy-den-leitoyrgoyn",
+    "date": "2026-12-21T05:05:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/ktematologio.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/ktematologio.jpg",
+    "summary": "Το Κτηματολόγιο ήλθε να βάλει τάξη, μετά από τρεις δεκαετίες καθυστερήσεων, στις ιδιοκτησίες ιδιωτών και Δημοσίου όμως ο βιαστικός χαρακτήρας των διαδικασιών...",
+    "author": {
+      "name": "Ελένη Βασιλάκη",
+      "url": "https://www.newshub.gr/el/eleni-vasilaki",
+      "photo": "https://static.newshub.gr/files/2020/arthrografoi/basilake.jpg"
+    },
+    "featured": true
+  },
+  {
     "id": "irakleio-apologeitai-simera-o-nearos-me-ta-2-3-kila-kokainis-kai-to-chasis-dioketai-gia-kakoyrgima",
     "title": "Ηράκλειο: Απολογείται σήμερα ο νεαρός με τα 2,3 κιλά κοκαΐνης και το χασίς - Διώκεται για κακούργημα",
     "url": "https://www.newshub.gr/el/kriti/irakleio-apologeitai-simera-o-nearos-me-ta-2-3-kila-kokainis-kai-to-chasis-dioketai-gia-kakoyrgima",
@@ -177,7 +193,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/20-12/benizeleio.jpg",
     "summary": "Αντιδράσεις για το ενδεχόμενο προσωρινής μετακίνησης εργαζομένων από τις δομές της Πρωτοβάθμιας Φροντίδας Υγείας θέτουν εκπροσωποι των εργαζομένων στην Υγεία...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "o-dorikos-ichos-tis-lyras-toy-psarantoni-se-10-epika-tragoydia",
@@ -7244,18 +7260,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/germany-police-15122026-1200x675.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/15-12/germany-police-15122026-1200x675.jpg",
     "summary": "Ένας 56χρονος οδηγός στη Γερμανία βρήκε τραγικό θάνατο όταν ένα μεταλλικό αντικείμενο, βάρους περίπου 6 κιλών, έσπασε το παρμπρίζ του οχήματός του σε αυτοκιν...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "pote-katavalletai-to-doro-christoygennon-kai-posa-chrimata-tha-lavete",
-    "title": "Πότε καταβάλλεται το Δώρο Χριστουγέννων και πόσα χρήματα θα λάβετε",
-    "url": "https://www.newshub.gr/el/oikonomia/pote-katavalletai-to-doro-christoygennon-kai-posa-chrimata-tha-lavete",
-    "date": "2026-12-15T21:00:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/dfdfdf.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/15-12/dfdfdf.jpg",
-    "summary": "Έως τη Δευτέρα 21 Δεκεμβρίου θα πρέπει να καταβληθεί στους τραπεζικούς λογαριασμούς των εργαζομένων του ιδιωτικού τομέα το Δώρο Χριστουγέννων 2026, σύμφωνα μ...",
     "author": null,
     "featured": false
   },
