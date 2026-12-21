@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261221051819-news-tin-triti-sta-anogeia-to-teleytaio-antio-sto-spoydaio-psarantoni",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/tin-triti-sta-anogeia-to-teleytaio-antio-sto-spoydaio-psarantoni",
-      "title": "Την Τρίτη στα Ανώγεια το τελευταίο αντίο στο σπουδαίο Ψαραντώνη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/pspspspsaaaa.jpg",
-      "text": "Την Τρίτη στα Ανώγεια το τελευταίο αντίο στο σπουδαίο Ψαραντώνη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-21T05:18:19.599Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/tin-triti-sta-anogeia-to-teleytaio-antio-sto-spoydaio-psarantoni"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261221051819-news-tin-triti-sta-anogeia-to-teleytaio-antio-sto-spoydaio-psarantoni",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/tin-triti-sta-anogeia-to-teleytaio-antio-sto-spoydaio-psarantoni",
+      "title": "Την Τρίτη στα Ανώγεια το τελευταίο αντίο στο σπουδαίο Ψαραντώνη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/pspspspsaaaa.jpg",
+      "text": "Την Τρίτη στα Ανώγεια το τελευταίο αντίο στο σπουδαίο Ψαραντώνη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-21T05:18:19.599Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/tin-triti-sta-anogeia-to-teleytaio-antio-sto-spoydaio-psarantoni",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294032400156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294032400156174",
+          "at": "2026-12-21T05:18:38.110Z"
+        }
+      }
     },
     {
       "id": "20261221051611-news-israil-minyma-aizenkot-kata-tis-politikis-vias-den-tha-yparxei-intifanta-toy-netaniachoy",
@@ -4573,29 +4580,6 @@
           "id": "202690759587075_122293069586156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293069586156174",
           "at": "2026-12-13T17:52:45.683Z"
-        }
-      }
-    },
-    {
-      "id": "20261213140337-news-irakleio-gnostos-laoytieris-epicheirise-na-taxidepsei-aeroporikos-echontas-oplo-sti-thiki-toy-laoytoy-toy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/irakleio-gnostos-laoytieris-epicheirise-na-taxidepsei-aeroporikos-echontas-oplo-sti-thiki-toy-laoytoy-toy",
-      "title": "Ηράκλειο: Γνωστός λαουτιέρης επιχείρησε να ταξιδέψει αεροπορικώς έχοντας όπλο στη θήκη του λαούτου του",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/thiki-1000h1000f.jpg",
-      "text": "Ηράκλειο: Γνωστός λαουτιέρης επιχείρησε να ταξιδέψει αεροπορικώς έχοντας όπλο στη θήκη του λαούτου του",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-13T14:03:37.024Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/irakleio-gnostos-laoytieris-epicheirise-na-taxidepsei-aeroporikos-echontas-oplo-sti-thiki-toy-laoytoy-toy",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293069610156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293069610156174",
-          "at": "2026-12-13T17:52:48.961Z"
         }
       }
     }
