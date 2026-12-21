@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261221100719-news-efka-pano-apo-1-38-ekatommyria-ofeiletes-antimetopoi-me-ton-kindyno-katascheseon",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/efka-pano-apo-1-38-ekatommyria-ofeiletes-antimetopoi-me-ton-kindyno-katascheseon",
+      "title": "ΕΦΚΑ: Πάνω από 1,38 εκατομμύρια οφειλέτες αντιμέτωποι με τον κίνδυνο κατασχέσεων",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/dphrsps.jpg",
+      "text": "ΕΦΚΑ: Πάνω από 1,38 εκατομμύρια οφειλέτες αντιμέτωποι με τον κίνδυνο κατασχέσεων",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-21T10:07:19.861Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/efka-pano-apo-1-38-ekatommyria-ofeiletes-antimetopoi-me-ton-kindyno-katascheseon"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
