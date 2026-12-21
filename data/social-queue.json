@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261221215520-news-christoygenna-plirotites-ano-toy-85-stis-ptiseis-poies-poleis-tis-kritis-vriskontai-psila-stis-protimiseis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/christoygenna-plirotites-ano-toy-85-stis-ptiseis-poies-poleis-tis-kritis-vriskontai-psila-stis-protimiseis",
+      "title": "Χριστούγεννα: Πληρότητες άνω του 85% στις πτήσεις – Ποιες πόλεις της Κρήτης βρίσκονται ψηλά στις προτιμήσεις",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/aeroplano1.jpg",
+      "text": "Χριστούγεννα: Πληρότητες άνω του 85% στις πτήσεις – Ποιες πόλεις της Κρήτης βρίσκονται ψηλά στις προτιμήσεις",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-21T21:55:20.784Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/christoygenna-plirotites-ano-toy-85-stis-ptiseis-poies-poleis-tis-kritis-vriskontai-psila-stis-protimiseis"
+    },
+    {
       "id": "20261221215504-news-giannis-loverdos-apo-ta-prosfygika-toy-vyrona-sti-dimosiografia-tin-politiki-kai-to-xafniko-telos",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/ellada/giannis-loverdos-apo-ta-prosfygika-toy-vyrona-sti-dimosiografia-tin-politiki-kai-to-xafniko-telos",
