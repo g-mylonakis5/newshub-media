@@ -1,5 +1,17 @@
 [
   {
+    "id": "pire-exitirio-apo-to-pagni-o-proin-kritis-k-eirinaios",
+    "title": "Πήρε εξιτήριο από το ΠΑΓΝΗ ο πρώην Κρήτης κ. Ειρηναίος",
+    "url": "https://www.newshub.gr/el/kriti/pire-exitirio-apo-to-pagni-o-proin-kritis-k-eirinaios",
+    "date": "2026-12-21T15:26:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/eirhnaios.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/21-12/eirhnaios.jpg",
+    "summary": "Εξιτήριο πήρε από το ΠΑΓΝΗ ο πρώην Κρήτης κ. Ειρηναίος μετά από περίπου δύο εβδομάδες νοσηλείας.\r\n\r\nΌπως ήδη έχει γράψει το newshub.gr ο εφησυχάζων πρώην Κρή...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "netaniachoy-eicha-dosei-entoli-gia-megalis-klimakas-epithesi-sto-iran-tin-akyrose-o-aizenkot",
     "title": "Νετανιάχου: Είχα δώσει εντολή για μεγάλης κλίμακας επίθεση στο Ιράν, την ακύρωσε ο Άιζενκοτ",
     "url": "https://www.newshub.gr/el/geopolitiki/netaniachoy-eicha-dosei-entoli-gia-megalis-klimakas-epithesi-sto-iran-tin-akyrose-o-aizenkot",
@@ -129,7 +141,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/21-12/astynomia-enklema-kordela.jpg",
     "summary": "Αύριο Τρίτη 22/12 αναμένεται να απολογηθεί ο 43χρονος άνδρας ο οποίος πριν από λίγα 24ωρα δολοφόνησε τον 54χρονο άνδρα που τον φιλοξενούσε, στο σπίτι του, στ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "argos-10chrono-paidi-epese-apo-deytero-orofo-polykatoikias-se-sovari-katastasi-sto-nosokomeio",
@@ -7236,18 +7248,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/papoura-kala.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/16-12/papoura-kala.jpg",
     "summary": "Η Διοικούσα Επιτροπή του Τεχνικού Επιμελητηρίου Ελλάδας / Τμήματος Ανατολικής Κρήτης (ΤΕΕ/ΤΑΚ), ανταποκρινόμενη στο κάλεσμα της «Επιτροπής Πολιτών για ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "larisa-15chroni-evgale-machairi-kata-ti-diarkeia-kavga-se-gymnasio-dyo-syllipseis",
-    "title": "Λάρισα: 15χρονη έβγαλε μαχαίρι κατά τη διάρκεια καβγά σε γυμνάσιο, δύο συλλήψεις",
-    "url": "https://www.newshub.gr/el/ellada/larisa-15chroni-evgale-machairi-kata-ti-diarkeia-kavga-se-gymnasio-dyo-syllipseis",
-    "date": "2026-12-16T14:26:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/scholeio-3.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/16-12/scholeio-3.jpg",
-    "summary": "Στην παρέμβαση της αστυνομίας και στη σύλληψη μιας 15χρονης μαθήτριας οδήγησε επεισόδιο που σημειώθηκε τη Δευτέρα σε γυμνάσιο επαρχιακού δήμου του νομού Λάρι...",
     "author": null,
     "featured": false
   },
