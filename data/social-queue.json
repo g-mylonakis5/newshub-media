@@ -1,38 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261221101516-news-elvetia-chaker-ypeklepsan-prosopika-dedomena-chiliadon-dimosion-ypallilon",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/elvetia-chaker-ypeklepsan-prosopika-dedomena-chiliadon-dimosion-ypallilon",
-      "title": "Ελβετία: Χάκερ υπέκλεψαν προσωπικά δεδομένα χιλιάδων δημοσίων υπαλλήλων",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/xaker.jpg",
-      "text": "Ελβετία: Χάκερ υπέκλεψαν προσωπικά δεδομένα χιλιάδων δημοσίων υπαλλήλων",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-21T10:15:16.044Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/elvetia-chaker-ypeklepsan-prosopika-dedomena-chiliadon-dimosion-ypallilon"
-    },
-    {
-      "id": "20261221101458-news-sta-ichni-enos-mesaionikoy-thryloy-600-eton-sikosan-to-marmarino-patoma-tis-agias-sofias-kai-apo-kato-apokalyfthike-mia-alli-konstantinoypoli",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/istoria-politismos/sta-ichni-enos-mesaionikoy-thryloy-600-eton-sikosan-to-marmarino-patoma-tis-agias-sofias-kai-apo-kato-apokalyfthike-mia-alli-konstantinoypoli",
-      "title": "Στα ίχνη ενός μεσαιωνικού θρύλου 600 ετών: Σήκωσαν το μαρμάρινο πάτωμα της Αγίας Σοφίας και από κάτω αποκαλύφθηκε μια άλλη Κωνσταντινούπολη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/hagia-sophia-istanbul-tunnels-mak.jpg",
-      "text": "Στα ίχνη ενός μεσαιωνικού θρύλου 600 ετών: Σήκωσαν το μαρμάρινο πάτωμα της Αγίας Σοφίας και από κάτω αποκαλύφθηκε μια άλλη Κωνσταντινούπολη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-21T10:14:58.994Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/istoria-politismos/sta-ichni-enos-mesaionikoy-thryloy-600-eton-sikosan-to-marmarino-patoma-tis-agias-sofias-kai-apo-kato-apokalyfthike-mia-alli-konstantinoypoli"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -47,6 +15,52 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261221101516-news-elvetia-chaker-ypeklepsan-prosopika-dedomena-chiliadon-dimosion-ypallilon",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/elvetia-chaker-ypeklepsan-prosopika-dedomena-chiliadon-dimosion-ypallilon",
+      "title": "Ελβετία: Χάκερ υπέκλεψαν προσωπικά δεδομένα χιλιάδων δημοσίων υπαλλήλων",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/xaker.jpg",
+      "text": "Ελβετία: Χάκερ υπέκλεψαν προσωπικά δεδομένα χιλιάδων δημοσίων υπαλλήλων",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-21T10:15:16.044Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/elvetia-chaker-ypeklepsan-prosopika-dedomena-chiliadon-dimosion-ypallilon",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294059382156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294059382156174",
+          "at": "2026-12-21T10:15:48.591Z"
+        }
+      }
+    },
+    {
+      "id": "20261221101458-news-sta-ichni-enos-mesaionikoy-thryloy-600-eton-sikosan-to-marmarino-patoma-tis-agias-sofias-kai-apo-kato-apokalyfthike-mia-alli-konstantinoypoli",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/istoria-politismos/sta-ichni-enos-mesaionikoy-thryloy-600-eton-sikosan-to-marmarino-patoma-tis-agias-sofias-kai-apo-kato-apokalyfthike-mia-alli-konstantinoypoli",
+      "title": "Στα ίχνη ενός μεσαιωνικού θρύλου 600 ετών: Σήκωσαν το μαρμάρινο πάτωμα της Αγίας Σοφίας και από κάτω αποκαλύφθηκε μια άλλη Κωνσταντινούπολη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/hagia-sophia-istanbul-tunnels-mak.jpg",
+      "text": "Στα ίχνη ενός μεσαιωνικού θρύλου 600 ετών: Σήκωσαν το μαρμάρινο πάτωμα της Αγίας Σοφίας και από κάτω αποκαλύφθηκε μια άλλη Κωνσταντινούπολη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-21T10:14:58.994Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/istoria-politismos/sta-ichni-enos-mesaionikoy-thryloy-600-eton-sikosan-to-marmarino-patoma-tis-agias-sofias-kai-apo-kato-apokalyfthike-mia-alli-konstantinoypoli",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294059412156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294059412156174",
+          "at": "2026-12-21T10:15:51.202Z"
+        }
+      }
     },
     {
       "id": "20261221101115-news-tsoychtero-fetos-to-christoygenniatiko-trapezi-kai-ta-dora-posa-tha-xodepsoyme",
@@ -4567,51 +4581,6 @@
           "id": "202690759587075_122293132952156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293132952156174",
           "at": "2026-12-14T07:46:13.588Z"
-        }
-      }
-    },
-    {
-      "id": "20261214074530-news-paylos-geroylanos-mia-kyvernisi-poy-den-ascholeitai-me-ton-politi-den-echei-logo-yparxis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/paylos-geroylanos-mia-kyvernisi-poy-den-ascholeitai-me-ton-politi-den-echei-logo-yparxis",
-      "title": "Παύλος Γερουλάνος: Μία κυβέρνηση που δεν ασχολείται με τον πολίτη δεν έχει λόγο ύπαρξης",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/geroylanos.jpg",
-      "text": "Παύλος Γερουλάνος: Μία κυβέρνηση που δεν ασχολείται με τον πολίτη δεν έχει λόγο ύπαρξης",
-      "targets": [
-        "facebook"
-      ],
-      "status": "done",
-      "at": "2026-12-14T07:45:30.196Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/paylos-geroylanos-mia-kyvernisi-poy-den-ascholeitai-me-ton-politi-den-echei-logo-yparxis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293132964156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293132964156174",
-          "at": "2026-12-14T07:46:16.458Z"
-        }
-      }
-    },
-    {
-      "id": "20261214074454-news-tessera-ellinika-anti-drone-systimata-mpainoyn-se-grammi-paragogi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/tessera-ellinika-anti-drone-systimata-mpainoyn-se-grammi-paragogi",
-      "title": "Τέσσερα ελληνικά αντι-drone συστήματα μπαίνουν σε γραμμή παραγωγή",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/10ba08669de94e67ad2f43bc511dcef5.jpg",
-      "text": "Τέσσερα ελληνικά αντι-drone συστήματα μπαίνουν σε γραμμή παραγωγή",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-14T07:44:54.330Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/tessera-ellinika-anti-drone-systimata-mpainoyn-se-grammi-paragogi",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293132766156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293132766156174",
-          "at": "2026-12-14T07:45:15.244Z"
         }
       }
     }
