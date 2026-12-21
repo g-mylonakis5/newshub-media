@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261221051819-news-tin-triti-sta-anogeia-to-teleytaio-antio-sto-spoydaio-psarantoni",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/tin-triti-sta-anogeia-to-teleytaio-antio-sto-spoydaio-psarantoni",
+      "title": "Την Τρίτη στα Ανώγεια το τελευταίο αντίο στο σπουδαίο Ψαραντώνη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/pspspspsaaaa.jpg",
+      "text": "Την Τρίτη στα Ανώγεια το τελευταίο αντίο στο σπουδαίο Ψαραντώνη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-21T05:18:19.599Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/tin-triti-sta-anogeia-to-teleytaio-antio-sto-spoydaio-psarantoni"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
