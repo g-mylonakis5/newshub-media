@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261221101458-news-sta-ichni-enos-mesaionikoy-thryloy-600-eton-sikosan-to-marmarino-patoma-tis-agias-sofias-kai-apo-kato-apokalyfthike-mia-alli-konstantinoypoli",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/istoria-politismos/sta-ichni-enos-mesaionikoy-thryloy-600-eton-sikosan-to-marmarino-patoma-tis-agias-sofias-kai-apo-kato-apokalyfthike-mia-alli-konstantinoypoli",
+      "title": "Στα ίχνη ενός μεσαιωνικού θρύλου 600 ετών: Σήκωσαν το μαρμάρινο πάτωμα της Αγίας Σοφίας και από κάτω αποκαλύφθηκε μια άλλη Κωνσταντινούπολη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/hagia-sophia-istanbul-tunnels-mak.jpg",
+      "text": "Στα ίχνη ενός μεσαιωνικού θρύλου 600 ετών: Σήκωσαν το μαρμάρινο πάτωμα της Αγίας Σοφίας και από κάτω αποκαλύφθηκε μια άλλη Κωνσταντινούπολη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-21T10:14:58.994Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/istoria-politismos/sta-ichni-enos-mesaionikoy-thryloy-600-eton-sikosan-to-marmarino-patoma-tis-agias-sofias-kai-apo-kato-apokalyfthike-mia-alli-konstantinoypoli"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
