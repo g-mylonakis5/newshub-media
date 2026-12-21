@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261221051234-news-mitsotakis-i-nea-chronia-fernei-ayxiseis-se-misthoys-kai-syntaxeis-meioseis-foron-kai-eisforon",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/mitsotakis-i-nea-chronia-fernei-ayxiseis-se-misthoys-kai-syntaxeis-meioseis-foron-kai-eisforon",
+      "title": "Μητσοτάκης: Η νέα χρονιά φέρνει αυξήσεις σε μισθούς και συντάξεις, μειώσεις φόρων και εισφορών",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/mitsotakis-grafeio-mak.jpg",
+      "text": "Μητσοτάκης: Η νέα χρονιά φέρνει αυξήσεις σε μισθούς και συντάξεις, μειώσεις φόρων και εισφορών",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-21T05:12:34.865Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/mitsotakis-i-nea-chronia-fernei-ayxiseis-se-misthoys-kai-syntaxeis-meioseis-foron-kai-eisforon"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
