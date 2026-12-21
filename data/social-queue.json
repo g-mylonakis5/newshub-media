@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261221203917-news-gripi-kai-koronoios-pano-apo-800-nosileies-tin-evdomada-ti-prepei-na-prosexoyme-sta-oikogeneiaka-trapezia-kai-sta-scholeia",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ygeia/gripi-kai-koronoios-pano-apo-800-nosileies-tin-evdomada-ti-prepei-na-prosexoyme-sta-oikogeneiaka-trapezia-kai-sta-scholeia",
-      "title": "Γρίπη και κορωνοϊός: Πάνω από 800 νοσηλείες την εβδομάδα – Τι πρέπει να προσέξουμε στα οικογενειακά τραπέζια και στα σχολεία",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/pexels-dax-3742025-5565437-1024x576.jpg",
-      "text": "Γρίπη και κορωνοϊός: Πάνω από 800 νοσηλείες την εβδομάδα – Τι πρέπει να προσέξουμε στα οικογενειακά τραπέζια και στα σχολεία",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-21T20:39:17.668Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ygeia/gripi-kai-koronoios-pano-apo-800-nosileies-tin-evdomada-ti-prepei-na-prosexoyme-sta-oikogeneiaka-trapezia-kai-sta-scholeia"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261221203917-news-gripi-kai-koronoios-pano-apo-800-nosileies-tin-evdomada-ti-prepei-na-prosexoyme-sta-oikogeneiaka-trapezia-kai-sta-scholeia",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ygeia/gripi-kai-koronoios-pano-apo-800-nosileies-tin-evdomada-ti-prepei-na-prosexoyme-sta-oikogeneiaka-trapezia-kai-sta-scholeia",
+      "title": "Γρίπη και κορωνοϊός: Πάνω από 800 νοσηλείες την εβδομάδα – Τι πρέπει να προσέξουμε στα οικογενειακά τραπέζια και στα σχολεία",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/pexels-dax-3742025-5565437-1024x576.jpg",
+      "text": "Γρίπη και κορωνοϊός: Πάνω από 800 νοσηλείες την εβδομάδα – Τι πρέπει να προσέξουμε στα οικογενειακά τραπέζια και στα σχολεία",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-21T20:39:17.668Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ygeia/gripi-kai-koronoios-pano-apo-800-nosileies-tin-evdomada-ti-prepei-na-prosexoyme-sta-oikogeneiaka-trapezia-kai-sta-scholeia",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294118224156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294118224156174",
+          "at": "2026-12-21T20:39:45.251Z"
+        }
+      }
     },
     {
       "id": "20261221194819-news-apokalypsi-bloomberg-sti-lista-stochon-ton-roson-to-ergostasio-ekriktikon-sti-servia",
@@ -4574,29 +4581,6 @@
           "id": "202690759587075_122293133360156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293133360156174",
           "at": "2026-12-14T07:49:05.962Z"
-        }
-      }
-    },
-    {
-      "id": "20261214074730-news-o-giorgos-katsaoynis-analamvanei-tin-epopteia-toy-grafeioy-toy-prothypoyrgoy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/o-giorgos-katsaoynis-analamvanei-tin-epopteia-toy-grafeioy-toy-prothypoyrgoy",
-      "title": "Ο Γιώργος Κατσαούνης αναλαμβάνει την εποπτεία του γραφείου του Πρωθυπουργού",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/giorgos_katsaounos_arthrou.jpg",
-      "text": "Ο Γιώργος Κατσαούνης αναλαμβάνει την εποπτεία του γραφείου του Πρωθυπουργού",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-14T07:47:30.897Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/o-giorgos-katsaoynis-analamvanei-tin-epopteia-toy-grafeioy-toy-prothypoyrgoy",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293133276156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293133276156174",
-          "at": "2026-12-14T07:47:46.578Z"
         }
       }
     }
