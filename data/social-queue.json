@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261221100719-news-efka-pano-apo-1-38-ekatommyria-ofeiletes-antimetopoi-me-ton-kindyno-katascheseon",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/efka-pano-apo-1-38-ekatommyria-ofeiletes-antimetopoi-me-ton-kindyno-katascheseon",
-      "title": "ΕΦΚΑ: Πάνω από 1,38 εκατομμύρια οφειλέτες αντιμέτωποι με τον κίνδυνο κατασχέσεων",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/dphrsps.jpg",
-      "text": "ΕΦΚΑ: Πάνω από 1,38 εκατομμύρια οφειλέτες αντιμέτωποι με τον κίνδυνο κατασχέσεων",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-21T10:07:19.861Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/efka-pano-apo-1-38-ekatommyria-ofeiletes-antimetopoi-me-ton-kindyno-katascheseon"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261221100719-news-efka-pano-apo-1-38-ekatommyria-ofeiletes-antimetopoi-me-ton-kindyno-katascheseon",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/efka-pano-apo-1-38-ekatommyria-ofeiletes-antimetopoi-me-ton-kindyno-katascheseon",
+      "title": "ΕΦΚΑ: Πάνω από 1,38 εκατομμύρια οφειλέτες αντιμέτωποι με τον κίνδυνο κατασχέσεων",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/dphrsps.jpg",
+      "text": "ΕΦΚΑ: Πάνω από 1,38 εκατομμύρια οφειλέτες αντιμέτωποι με τον κίνδυνο κατασχέσεων",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-21T10:07:19.861Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/efka-pano-apo-1-38-ekatommyria-ofeiletes-antimetopoi-me-ton-kindyno-katascheseon",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294057624156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294057624156174",
+          "at": "2026-12-21T10:07:44.535Z"
+        }
+      }
     },
     {
       "id": "20261221100539-news-pano-apo-70-i-proodos-ton-ergasion-sto-neo-aerodromio-kastellioy-pote-tha-leitoyrgisei-ta-technika-charaktiristika-toy",
@@ -4573,29 +4580,6 @@
           "id": "202690759587075_122293123772156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293123772156174",
           "at": "2026-12-14T05:17:22.726Z"
-        }
-      }
-    },
-    {
-      "id": "20261214051623-news-sta-skaria-megali-toyristiki-ependysi-109-ekat-stin-periochi-toy-lenta-me-xenodocheio-kai-toyristikes-katoikies",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/sta-skaria-megali-toyristiki-ependysi-109-ekat-stin-periochi-toy-lenta-me-xenodocheio-kai-toyristikes-katoikies",
-      "title": "Στα σκαριά μεγάλη τουριστική επένδυση 109 εκατ. στην περιοχή του Λέντα με ξενοδοχείο και τουριστικές κατοικίες",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/atese-lenta-irakleiou-ksenodoxeiaki-mon.jpg",
-      "text": "Στα σκαριά μεγάλη τουριστική επένδυση 109 εκατ. στην περιοχή του Λέντα με ξενοδοχείο και τουριστικές κατοικίες",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-14T05:16:23.100Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/sta-skaria-megali-toyristiki-ependysi-109-ekat-stin-periochi-toy-lenta-me-xenodocheio-kai-toyristikes-katoikies",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293123832156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293123832156174",
-          "at": "2026-12-14T05:17:41.095Z"
         }
       }
     }
