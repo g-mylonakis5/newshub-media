@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261221220318-news-ipa-ilikiomenos-aytopyrovolithike-kai-me-tin-idia-sfaira-skotose-kai-ti-syzygo-toy-poy-koimotan-dipla-toy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/ipa-ilikiomenos-aytopyrovolithike-kai-me-tin-idia-sfaira-skotose-kai-ti-syzygo-toy-poy-koimotan-dipla-toy",
+      "title": "ΗΠΑ: Ηλικιωμένος αυτοπυροβολήθηκε και με την ίδια σφαίρα σκότωσε και τη σύζυγό του που κοιμόταν δίπλα του",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/usa-ilikiomenos-sfaira.jpg",
+      "text": "ΗΠΑ: Ηλικιωμένος αυτοπυροβολήθηκε και με την ίδια σφαίρα σκότωσε και τη σύζυγό του που κοιμόταν δίπλα του",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-21T22:03:18.814Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/ipa-ilikiomenos-aytopyrovolithike-kai-me-tin-idia-sfaira-skotose-kai-ti-syzygo-toy-poy-koimotan-dipla-toy"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
