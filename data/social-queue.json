@@ -1,38 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261222132527-news-ayxanontai-ta-emfragmata-stis-ilikies-30-40-eton-giati-einai-ypsilo-to-fortio-ton-kardiaggeiakon-nosimaton-stin-ellada",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ygeia/ayxanontai-ta-emfragmata-stis-ilikies-30-40-eton-giati-einai-ypsilo-to-fortio-ton-kardiaggeiakon-nosimaton-stin-ellada",
-      "title": "Αυξάνονται τα εμφράγματα στις ηλικίες 30-40 ετών – Γιατί είναι υψηλό το φορτίο των καρδιαγγειακών νοσημάτων στην Ελλάδα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/kardia-pexels.jpg",
-      "text": "Αυξάνονται τα εμφράγματα στις ηλικίες 30-40 ετών – Γιατί είναι υψηλό το φορτίο των καρδιαγγειακών νοσημάτων στην Ελλάδα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-22T13:25:27.026Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ygeia/ayxanontai-ta-emfragmata-stis-ilikies-30-40-eton-giati-einai-ypsilo-to-fortio-ton-kardiaggeiakon-nosimaton-stin-ellada"
-    },
-    {
-      "id": "20261222132459-news-eklogikos-nomos-giati-piezoyn-ton-mitsotaki-gia-orio-eisodoy-5-kai-epistrofi-ston-nomo-paylopoyloy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/eklogikos-nomos-giati-piezoyn-ton-mitsotaki-gia-orio-eisodoy-5-kai-epistrofi-ston-nomo-paylopoyloy",
-      "title": "Εκλογικός νόμος: Γιατί πιέζουν τον Μητσοτάκη για όριο εισόδου 5% και επιστροφή στον νόμο Παυλόπουλου",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/mitsotakis-ypourgiko.jpg",
-      "text": "Εκλογικός νόμος: Γιατί πιέζουν τον Μητσοτάκη για όριο εισόδου 5% και επιστροφή στον νόμο Παυλόπουλου",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-22T13:24:59.510Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/eklogikos-nomos-giati-piezoyn-ton-mitsotaki-gia-orio-eisodoy-5-kai-epistrofi-ston-nomo-paylopoyloy"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -47,6 +15,52 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261222132527-news-ayxanontai-ta-emfragmata-stis-ilikies-30-40-eton-giati-einai-ypsilo-to-fortio-ton-kardiaggeiakon-nosimaton-stin-ellada",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ygeia/ayxanontai-ta-emfragmata-stis-ilikies-30-40-eton-giati-einai-ypsilo-to-fortio-ton-kardiaggeiakon-nosimaton-stin-ellada",
+      "title": "Αυξάνονται τα εμφράγματα στις ηλικίες 30-40 ετών – Γιατί είναι υψηλό το φορτίο των καρδιαγγειακών νοσημάτων στην Ελλάδα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/kardia-pexels.jpg",
+      "text": "Αυξάνονται τα εμφράγματα στις ηλικίες 30-40 ετών – Γιατί είναι υψηλό το φορτίο των καρδιαγγειακών νοσημάτων στην Ελλάδα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-22T13:25:27.026Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ygeia/ayxanontai-ta-emfragmata-stis-ilikies-30-40-eton-giati-einai-ypsilo-to-fortio-ton-kardiaggeiakon-nosimaton-stin-ellada",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294200574156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294200574156174",
+          "at": "2026-12-22T13:25:50.771Z"
+        }
+      }
+    },
+    {
+      "id": "20261222132459-news-eklogikos-nomos-giati-piezoyn-ton-mitsotaki-gia-orio-eisodoy-5-kai-epistrofi-ston-nomo-paylopoyloy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/eklogikos-nomos-giati-piezoyn-ton-mitsotaki-gia-orio-eisodoy-5-kai-epistrofi-ston-nomo-paylopoyloy",
+      "title": "Εκλογικός νόμος: Γιατί πιέζουν τον Μητσοτάκη για όριο εισόδου 5% και επιστροφή στον νόμο Παυλόπουλου",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/mitsotakis-ypourgiko.jpg",
+      "text": "Εκλογικός νόμος: Γιατί πιέζουν τον Μητσοτάκη για όριο εισόδου 5% και επιστροφή στον νόμο Παυλόπουλου",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-22T13:24:59.510Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/eklogikos-nomos-giati-piezoyn-ton-mitsotaki-gia-orio-eisodoy-5-kai-epistrofi-ston-nomo-paylopoyloy",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294200586156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294200586156174",
+          "at": "2026-12-22T13:25:54.403Z"
+        }
+      }
     },
     {
       "id": "20261222124440-news-apati-se-varos-toy-eopyy-apologeitai-o-idioktitis-tis-farmakeytikis-eleytheroi-oi-protoi-14-katigoroymenoi-anamesa-toys-o-kritikos-psychiatros",
@@ -4567,52 +4581,6 @@
           "id": "202690759587075_122293261226156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293261226156174",
           "at": "2026-12-15T05:31:07.983Z"
-        }
-      }
-    },
-    {
-      "id": "20261215053003-news-meta-to-skandalo-me-ta-spitakia-erchontai-ta-ydrometra-sto-mikroskopio-erga-500-ekat-eyro-anoigoyn-xana-oi-fakeloi-ton-symvaseon",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/meta-to-skandalo-me-ta-spitakia-erchontai-ta-ydrometra-sto-mikroskopio-erga-500-ekat-eyro-anoigoyn-xana-oi-fakeloi-ton-symvaseon",
-      "title": "Μετά το σκάνδαλο με τα \"σπιτάκια\" έρχονται τα υδρόμετρα-Στο μικροσκόπιο έργα 500 εκατ. ευρώ-Ανοίγουν ξανά οι φάκελοι των συμβάσεων",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/njyhssyhnjnjs-m.jpg",
-      "text": "Μετά το σκάνδαλο με τα \"σπιτάκια\" έρχονται τα υδρόμετρα-Στο μικροσκόπιο έργα 500 εκατ. ευρώ-Ανοίγουν ξανά οι φάκελοι των συμβάσεων",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-15T05:30:03.652Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/meta-to-skandalo-me-ta-spitakia-erchontai-ta-ydrometra-sto-mikroskopio-erga-500-ekat-eyro-anoigoyn-xana-oi-fakeloi-ton-symvaseon",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293261124156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293261124156174",
-          "at": "2026-12-15T05:30:22.169Z"
-        }
-      }
-    },
-    {
-      "id": "20261215052917-news-tragodia-sti-servia-stoys-14-oi-nekroi-isopedothike-to-mparits-anoichta-ola-ta-senaria-gia-t",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/tragodia-sti-servia-stoys-14-oi-nekroi-isopedothike-to-mparits-anoichta-ola-ta-senaria-gia-t",
-      "title": "Τραγωδία στη Σερβία: Στους 14 οι νεκροί-Ισοπεδώθηκε το Μπάριτς-Ανοιχτά όλα τα σενάρια για τα αίτια",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/serph.jpg",
-      "text": "Τραγωδία στη Σερβία: Στους 14 οι νεκροί-Ισοπεδώθηκε το Μπάριτς-Ανοιχτά όλα τα σενάρια για τα αίτια",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-15T05:29:17.282Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/tragodia-sti-servia-stoys-14-oi-nekroi-isopedothike-to-mparits-anoichta-ola-ta-senaria-gia-t",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293260956156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293260956156174",
-          "at": "2026-12-15T05:29:35.860Z"
         }
       }
     }
