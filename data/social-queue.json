@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261222134526-news-berliner-morgenpost-i-ellada-didaskei-pleon-dimosionomika-se-alles-chores-apo-mayro-provato-tis-eyrozonis-paradeigma-gia-tin-eyropi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/berliner-morgenpost-i-ellada-didaskei-pleon-dimosionomika-se-alles-chores-apo-mayro-provato-tis-eyrozonis-paradeigma-gia-tin-eyropi",
-      "title": "Berliner Morgenpost: «Η Ελλάδα διδάσκει πλέον δημοσιονομικά σε άλλες χώρες» - Από «μαύρο πρόβατο» της Ευρωζώνης παράδειγμα για την Ευρώπη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/elliniki-oikonomia.jpg",
-      "text": "Berliner Morgenpost: «Η Ελλάδα διδάσκει πλέον δημοσιονομικά σε άλλες χώρες» - Από «μαύρο πρόβατο» της Ευρωζώνης παράδειγμα για την Ευρώπη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-22T13:45:26.673Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/berliner-morgenpost-i-ellada-didaskei-pleon-dimosionomika-se-alles-chores-apo-mayro-provato-tis-eyrozonis-paradeigma-gia-tin-eyropi"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261222134526-news-berliner-morgenpost-i-ellada-didaskei-pleon-dimosionomika-se-alles-chores-apo-mayro-provato-tis-eyrozonis-paradeigma-gia-tin-eyropi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/berliner-morgenpost-i-ellada-didaskei-pleon-dimosionomika-se-alles-chores-apo-mayro-provato-tis-eyrozonis-paradeigma-gia-tin-eyropi",
+      "title": "Berliner Morgenpost: «Η Ελλάδα διδάσκει πλέον δημοσιονομικά σε άλλες χώρες» - Από «μαύρο πρόβατο» της Ευρωζώνης παράδειγμα για την Ευρώπη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/elliniki-oikonomia.jpg",
+      "text": "Berliner Morgenpost: «Η Ελλάδα διδάσκει πλέον δημοσιονομικά σε άλλες χώρες» - Από «μαύρο πρόβατο» της Ευρωζώνης παράδειγμα για την Ευρώπη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-22T13:45:26.673Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/berliner-morgenpost-i-ellada-didaskei-pleon-dimosionomika-se-alles-chores-apo-mayro-provato-tis-eyrozonis-paradeigma-gia-tin-eyropi",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294202524156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294202524156174",
+          "at": "2026-12-22T13:45:48.425Z"
+        }
+      }
     },
     {
       "id": "20261222133854-news-pire-exitirio-apo-to-pagni-o-proin-kritis-k-eirinaios",
@@ -4574,29 +4581,6 @@
           "id": "202690759587075_122293311332156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293311332156174",
           "at": "2026-12-15T14:41:27.376Z"
-        }
-      }
-    },
-    {
-      "id": "20261215143831-news-paylos-marinakis-gia-ekloges-den-echei-allaxei-o-schediasmos-toy-prothypoyrgoy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/politiki/paylos-marinakis-gia-ekloges-den-echei-allaxei-o-schediasmos-toy-prothypoyrgoy",
-      "title": "Παύλος Μαρινάκης για εκλογές: Δεν έχει αλλάξει ο σχεδιασμός του πρωθυπουργού",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/marinakis-pavlos-1.jpg",
-      "text": "Παύλος Μαρινάκης για εκλογές: Δεν έχει αλλάξει ο σχεδιασμός του πρωθυπουργού",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-15T14:38:31.732Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/politiki/paylos-marinakis-gia-ekloges-den-echei-allaxei-o-schediasmos-toy-prothypoyrgoy",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293311158156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293311158156174",
-          "at": "2026-12-15T14:38:49.573Z"
         }
       }
     }
