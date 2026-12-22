@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261222214205-news-synantisi-tramp-aizenkot-tin-triti-sto-trapezi-to-thema-ton-f-35-ti-allo-perilamvanei-i-atzenta",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/synantisi-tramp-aizenkot-tin-triti-sto-trapezi-to-thema-ton-f-35-ti-allo-perilamvanei-i-atzenta",
-      "title": "Συνάντηση Τραμπ -  Άιζενκοτ την Τρίτη - Στο τραπέζι το θέμα των F-35 - Τι άλλο περιλαμβάνει η ατζέντα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/yenit.jpg",
-      "text": "Συνάντηση Τραμπ -  Άιζενκοτ την Τρίτη - Στο τραπέζι το θέμα των F-35 - Τι άλλο περιλαμβάνει η ατζέντα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-22T21:42:05.796Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/synantisi-tramp-aizenkot-tin-triti-sto-trapezi-to-thema-ton-f-35-ti-allo-perilamvanei-i-atzenta"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261222214205-news-synantisi-tramp-aizenkot-tin-triti-sto-trapezi-to-thema-ton-f-35-ti-allo-perilamvanei-i-atzenta",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/synantisi-tramp-aizenkot-tin-triti-sto-trapezi-to-thema-ton-f-35-ti-allo-perilamvanei-i-atzenta",
+      "title": "Συνάντηση Τραμπ -  Άιζενκοτ την Τρίτη - Στο τραπέζι το θέμα των F-35 - Τι άλλο περιλαμβάνει η ατζέντα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/yenit.jpg",
+      "text": "Συνάντηση Τραμπ -  Άιζενκοτ την Τρίτη - Στο τραπέζι το θέμα των F-35 - Τι άλλο περιλαμβάνει η ατζέντα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-22T21:42:05.796Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/synantisi-tramp-aizenkot-tin-triti-sto-trapezi-to-thema-ton-f-35-ti-allo-perilamvanei-i-atzenta",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294250920156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294250920156174",
+          "at": "2026-12-22T21:42:56.122Z"
+        }
+      }
     },
     {
       "id": "20261222213105-news-erntogan-i-toyrkia-tha-prochorisei-se-antipoina-gia-to-made-in-europe",
@@ -4574,29 +4581,6 @@
           "id": "202690759587075_122293315130156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293315130156174",
           "at": "2026-12-15T14:59:49.911Z"
-        }
-      }
-    },
-    {
-      "id": "20261215145837-news-agrotes-se-kathestos-omirias-pliromes-ston-aera-apokleismoi-kai-oratos-kindynos-apoleias-koinotikon-poron",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/agrotes-se-kathestos-omirias-pliromes-ston-aera-apokleismoi-kai-oratos-kindynos-apoleias-koinotikon-poron",
-      "title": "Αγρότες σε καθεστώς ομηρίας: Πληρωμές στον αέρα, αποκλεισμοί και ορατός κίνδυνος απώλειας κοινοτικών πόρων",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/myagrotes-neoi-agrotes-1.jpg",
-      "text": "Αγρότες σε καθεστώς ομηρίας: Πληρωμές στον αέρα, αποκλεισμοί και ορατός κίνδυνος απώλειας κοινοτικών πόρων",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-15T14:58:37.801Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/agrotes-se-kathestos-omirias-pliromes-ston-aera-apokleismoi-kai-oratos-kindynos-apoleias-koinotikon-poron",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293314914156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293314914156174",
-          "at": "2026-12-15T14:58:57.683Z"
         }
       }
     }
