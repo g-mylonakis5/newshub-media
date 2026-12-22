@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261222124440-news-apati-se-varos-toy-eopyy-apologeitai-o-idioktitis-tis-farmakeytikis-eleytheroi-oi-protoi-14-katigoroymenoi-anamesa-toys-o-kritikos-psychiatros",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/apati-se-varos-toy-eopyy-apologeitai-o-idioktitis-tis-farmakeytikis-eleytheroi-oi-protoi-14-katigoroymenoi-anamesa-toys-o-kritikos-psychiatros",
-      "title": "Απάτη σε βάρος του ΕΟΠΥΥ: Απολογείται ο ιδιοκτήτης της Φαρμακευτικής-Ελεύθεροι οι πρώτοι 14 κατηγορούμενοι, ανάμεσα τους ο Κρητικός Ψυχιάτρος",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/b1b02c96e4f0424ab67e518fc7d2ffb9.jpg",
-      "text": "Απάτη σε βάρος του ΕΟΠΥΥ: Απολογείται ο ιδιοκτήτης της Φαρμακευτικής-Ελεύθεροι οι πρώτοι 14 κατηγορούμενοι, ανάμεσα τους ο Κρητικός Ψυχιάτρος",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-22T12:44:40.290Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/apati-se-varos-toy-eopyy-apologeitai-o-idioktitis-tis-farmakeytikis-eleytheroi-oi-protoi-14-katigoroymenoi-anamesa-toys-o-kritikos-psychiatros"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261222124440-news-apati-se-varos-toy-eopyy-apologeitai-o-idioktitis-tis-farmakeytikis-eleytheroi-oi-protoi-14-katigoroymenoi-anamesa-toys-o-kritikos-psychiatros",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/apati-se-varos-toy-eopyy-apologeitai-o-idioktitis-tis-farmakeytikis-eleytheroi-oi-protoi-14-katigoroymenoi-anamesa-toys-o-kritikos-psychiatros",
+      "title": "Απάτη σε βάρος του ΕΟΠΥΥ: Απολογείται ο ιδιοκτήτης της Φαρμακευτικής-Ελεύθεροι οι πρώτοι 14 κατηγορούμενοι, ανάμεσα τους ο Κρητικός Ψυχιάτρος",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/b1b02c96e4f0424ab67e518fc7d2ffb9.jpg",
+      "text": "Απάτη σε βάρος του ΕΟΠΥΥ: Απολογείται ο ιδιοκτήτης της Φαρμακευτικής-Ελεύθεροι οι πρώτοι 14 κατηγορούμενοι, ανάμεσα τους ο Κρητικός Ψυχιάτρος",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-22T12:44:40.290Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/apati-se-varos-toy-eopyy-apologeitai-o-idioktitis-tis-farmakeytikis-eleytheroi-oi-protoi-14-katigoroymenoi-anamesa-toys-o-kritikos-psychiatros",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294197010156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294197010156174",
+          "at": "2026-12-22T12:45:01.266Z"
+        }
+      }
     },
     {
       "id": "20261222061915-news-paradothike-ena-simantikis-axias-cheirografo-toy-1884-stin-iera-moni-arkadioy",
@@ -4574,29 +4581,6 @@
           "id": "202690759587075_122293260956156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293260956156174",
           "at": "2026-12-15T05:29:35.860Z"
-        }
-      }
-    },
-    {
-      "id": "20261215052857-news-sto-pasok-epimenoyn-stin-paraitisi-toy-kyriakoy-mitsotaki-anoichto-to-endechomeno-protasis-dyspistias",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/sto-pasok-epimenoyn-stin-paraitisi-toy-kyriakoy-mitsotaki-anoichto-to-endechomeno-protasis-dyspistias",
-      "title": "Στο ΠΑΣΟΚ επιμένουν στην παραίτηση του Κυριάκου Μητσοτάκη: Ανοιχτό το ενδεχόμενο πρότασης δυσπιστίας",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/yge.jpg",
-      "text": "Στο ΠΑΣΟΚ επιμένουν στην παραίτηση του Κυριάκου Μητσοτάκη: Ανοιχτό το ενδεχόμενο πρότασης δυσπιστίας",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-15T05:28:57.585Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/sto-pasok-epimenoyn-stin-paraitisi-toy-kyriakoy-mitsotaki-anoichto-to-endechomeno-protasis-dyspistias",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293260992156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293260992156174",
-          "at": "2026-12-15T05:29:38.441Z"
         }
       }
     }
