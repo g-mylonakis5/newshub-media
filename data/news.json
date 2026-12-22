@@ -1,5 +1,17 @@
 [
   {
+    "id": "enas-stoys-dyo-ergazetai-perissoteres-ores-apo-oses-orizei-i-symvasi-toy-ti-deichnei-ereyna-toy-ine-gsee",
+    "title": "Ένας στους δύο εργάζεται περισσότερες ώρες από όσες ορίζει η σύμβασή του – Τι δείχνει έρευνα του ΙΝΕ ΓΣΕΕ",
+    "url": "https://www.newshub.gr/el/oikonomia/enas-stoys-dyo-ergazetai-perissoteres-ores-apo-oses-orizei-i-symvasi-toy-ti-deichnei-ereyna-toy-ine-gsee",
+    "date": "2026-12-22T06:07:00.000Z",
+    "category": "Οικονομία",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/ergaz.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/21-12/ergaz.jpg",
+    "summary": "Στην εντατικοποίηση, την απλήρωτη εργασία και τη συστηματική παραβατικότητα οικοδομείται η ανάπτυξη της χώρας και όχι στην τεχνολογική αναβάθμιση, την οργανω...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "sovaro-trochaio-stis-moires-choris-tis-aisthiseis-toy-apegklovistike-25chronos",
     "title": "Σοβαρό τροχαίο στις Μοίρες-Χωρίς τις αισθήσεις του απεγκλωβίστηκε 25χρονος",
     "url": "https://www.newshub.gr/el/kriti/sovaro-trochaio-stis-moires-choris-tis-aisthiseis-toy-apegklovistike-25chronos",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/22-12/ekav-ape_2.jpg",
     "summary": "Σοβαρό τροχαίο σημειώθηκε λίγο μετά τα μεσάνυχτα της Τρίτης στις Μοίρες, με έναν 25χρονο άνδρα να απεγκλωβίζεται χωρίς τις αισθήσεις του από το αυτοκίνητο στ...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "archi-elegchoy-tis-agoras-meiosi-kata-90-tis-paravatikotitas-sti-black-friday-stoys-elegchoys-kai-i-techniti-noimosyni-to-2027",
@@ -97,7 +109,7 @@
       "url": "https://www.newshub.gr/el/eleni-vasilaki",
       "photo": "https://static.newshub.gr/files/2020/arthrografoi/basilake.jpg"
     },
-    "featured": true
+    "featured": false
   },
   {
     "id": "mprant-pit-apokathista-ti-schesi-me-ta-paidia-toy-vinteo",
@@ -7240,18 +7252,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/polites.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/16-12/polites.jpg",
     "summary": "Την διάδοση των χρόνιων νοσημάτων στην πατρίδα μας, τις προόδους που έχουν κάνει οι Έλληνες στην πρόληψη, την έξαρση των προβλημάτων ψυχικής υγείας και τα εμ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "vretania-katheirxi-20-eton-se-nearo-islamisti-poy-schediaze-polynekres-epitheseis",
-    "title": "Βρετανία: Κάθειρξη 20 ετών σε νεαρό ισλαμιστή που σχεδίαζε πολύνεκρες επιθέσεις",
-    "url": "https://www.newshub.gr/el/kosmos/vretania-katheirxi-20-eton-se-nearo-islamisti-poy-schediaze-polynekres-epitheseis",
-    "date": "2026-12-16T21:23:00.000Z",
-    "category": "Κόσμος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/nmkne.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/16-12/nmkne.jpg",
-    "summary": "Ένας 22χρονος που σχεδίαζε να διαπράξει πολύνεκρες επιθέσεις στη Βρετανία και δήλωνε ότι ήθελε να αποκεφαλίσει μέλη της βασιλικής οικογένειας, καταδικάστηκε ...",
     "author": null,
     "featured": false
   },
