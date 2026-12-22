@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261222185747-news-p-marinakis-gia-diki-ypoklopon-ola-sto-fos-kamia-sygkalypsi-kamia-mystiki-ypiresia-den-dimosiopoiei-ta-mesa-poy-echei-gia-na-kanei-ti-doyleia-tis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/p-marinakis-gia-diki-ypoklopon-ola-sto-fos-kamia-sygkalypsi-kamia-mystiki-ypiresia-den-dimosiopoiei-ta-mesa-poy-echei-gia-na-kanei-ti-doyleia-tis",
+      "title": "Π. Μαρινάκης για δίκη υποκλοπών: «Όλα στο φως, καμία συγκάλυψη, καμία μυστική υπηρεσία δεν δημοσιοποιεί τα μέσα που έχει για να κάνει τη δουλειά της»",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/maketa-marinakis-mega.jpg",
+      "text": "Π. Μαρινάκης για δίκη υποκλοπών: «Όλα στο φως, καμία συγκάλυψη, καμία μυστική υπηρεσία δεν δημοσιοποιεί τα μέσα που έχει για να κάνει τη δουλειά της»",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-22T18:57:47.700Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ellada/p-marinakis-gia-diki-ypoklopon-ola-sto-fos-kamia-sygkalypsi-kamia-mystiki-ypiresia-den-dimosiopoiei-ta-mesa-poy-echei-gia-na-kanei-ti-doyleia-tis"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
