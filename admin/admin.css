@@ -152,6 +152,10 @@ body{
 
 .hint{ margin: 0.2rem 0 0; color: var(--muted); font-size: 0.85rem; }
 
+/* Η ίδια βοηθητική γραμμή, όταν λέει ότι κάτι δεν βρέθηκε. Το ίδιο
+   κόκκινο με τα .state[data-kind="bad"] — όχι καινούργιο χρώμα. */
+.hint--bad{ color: #FF9AA5; }
+
 /* A switch inside an article block — e.g. "play it here". */
 .blockopt{
   display: flex;

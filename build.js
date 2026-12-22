@@ -2563,7 +2563,167 @@ function exeiVinteo(body){
     && (p.kind === 'youtube' || p.kind === 'video'));
 }
 
+// Άρθρο με τη δομή των podcast. Ζητήθηκε 16 Δεκ 2026: ένα άρθρο που
+// μιλάει για συγκεκριμένο επεισόδιο δεν διαβάζεται σαν άρθρο — ο
+// αναγνώστης θέλει να το ακούσει, και ο καλεσμένος είναι το θέμα.
+//
+// Τι αλλάζει σε σχέση με το κανονικό άρθρο:
+//  - πάνω μπαίνει ο player του επεισοδίου, όχι απλή φωτογραφία
+//  - δεξιά το κουτί του καλεσμένου, όπως στη σελίδα επεισοδίου
+//  - ο συγγραφέας μένει ΚΑΝΟΝΙΚΑ στη γραμμή του: το άρθρο το έγραψε
+//    άνθρωπος, δεν είναι αυτόματη σελίδα επεισοδίου
+//
+// Το <main> παίρνει class="episode" ΟΧΙ "art": το .art βάζει δικό του
+// πλάτος, και μαζί με το .episode-grid από μέσα θα διπλασιαζόταν το
+// περιθώριο. Το .episode είναι display:block ακριβώς γι' αυτό.
+function podArticlePage(a, ep, hasCat = false){
+  const title = esc(a.title);
+  const show = episodeShow(ep);
+  const epTitle = decode(ep.headline || ep.title || '');
+
+  // Η φωτογραφία του δημοσιογράφου πάει πρώτη: αυτός διάλεξε ποια
+  // δείχνει το άρθρο. Το artwork του επεισοδίου είναι το εφεδρικό.
+  const art = a.image || ep.image || podcastArt();
+
+  const byline = [
+    a.author ? `<a class="art-by" href="../${writerUrl(a.author)}">${esc(a.author)}</a>` : '',
+    formatDate(a.date),
+  ].filter(Boolean).join(' · ');
+
+  const words = a.body.reduce((n, p) => n + String(p.text || '').split(/\s+/).length, 0);
+  const minutes = Math.max(1, Math.round(words / 200));
+
+  const crumbs = [
+    { label: 'Αρχική', href: 'index.html' },
+    a.category ? { label: a.category, href: hasCat ? categoryUrl(a.category) : '' } : null,
+    { label: a.title },
+  ];
+
+  const inner = `${siteHeader(1)}
+${pageHero(art)}
+
+${breadcrumb(crumbs, 1)}
+
+  <main class="episode" data-pagefind-body>
+${pagefindTags(
+    {
+      image: art,
+      type: 'Άρθρο',
+      date: formatDate(a.date),
+      duration: formatDuration(ep.seconds),
+    },
+    [['Είδος', 'Άρθρο'], ['Κατηγορία', a.category], ['Εκπομπή', show ? showLabel(show) : '']],
+  )}
+    <div class="episode-grid">
+      <div class="episode-main">
+        <div class="stage-art">
+          ${art ? `<img src="${esc(art)}" alt="${esc(a.imageAlt || '')}" loading="lazy">` : ''}
+        </div>
+
+${playerView({
+    id: ep.id,
+    src: ep.audio,
+    title: epTitle,
+    show: showLabel(show) || 'Podcast',
+    art: ep.image || '',
+    // Ο σύνδεσμος πάει στη σελίδα του ΕΠΕΙΣΟΔΙΟΥ, όχι του άρθρου: αυτό
+    // παίζει, και εκεί βρίσκει ο ακροατής απομαγνητοφώνηση και σχετικά.
+    href: `../${episodeUrl(ep)}`,
+  })}
+
+        <div class="strip">
+          <button type="button" class="act" data-player="speed">1×</button>
+          <button type="button" class="act act-save">+ Στη λίστα μου</button>
+          <button type="button" class="act act-share">Κοινοποίηση</button>
+          <span class="strip-note">Η θέση σου κρατιέται σε κάθε συσκευή</span>
+        </div>
+
+        ${a.category ? `<p class="card-label">${esc(a.category)}</p>` : ''}
+        <h1 class="episode-title">${title}</h1>
+        <p class="episode-meta">${byline} · ${minutes}′ ανάγνωση</p>
+
+        <div class="art-body">
+${articleBodyHtml(a.body)}
+        </div>
+
+${/* Σκέτο, χωρίς τον τίτλο του επεισοδίου μέσα: το .episode-links
+     τυπώνει ΚΕΦΑΛΑΙΑ με αραιά γράμματα, και ένας τίτλος 70 χαρακτήρων
+     γινόταν τρεις γραμμές κουτί. Ο τίτλος φαίνεται ούτως ή άλλως
+     πάνω, μέσα στον player. */ ''}
+        <p class="episode-links">
+          <a href="../${episodeUrl(ep)}">Η σελίδα του επεισοδίου ↗</a>
+        </p>
+
+${tagChips(articleTags(a), 1)}
+
+${adSlot('article-end', 'leaderboard')}
+      </div>
+
+      <aside class="episode-side">
+${guestBox(ep, 1)}
+${showBannerBox(show, 1)}
+
+        <div class="side-box">
+          <p class="side-head">Άκου ή δες όπου θέλεις</p>
+          <nav class="platforms-links platforms-stack">
+        ${platformsRow()}
+          </nav>
+        </div>
+      </aside>
+    </div>
+  </main>`;
+
+  return page({
+    title: `${title} — ${SITE_NAME}`,
+    body: inner,
+    depth: 1,
+    description: ownSummary(a) || a.title,
+    image: art,
+    url: ownArticleUrl(a),
+    type: 'article',
+    // NewsArticle, όχι PodcastEpisode: το επεισόδιο έχει ήδη δική του
+    // σελίδα με δικό του PodcastEpisode. Δύο σελίδες που δηλώνουν το
+    // ίδιο επεισόδιο μπερδεύουν το Google — εδώ δηλώνουμε άρθρο ΓΙΑ
+    // το επεισόδιο, και το δείχνουμε με το audio από κάτω.
+    jsonld: [
+      {
+        '@type': 'NewsArticle',
+        mainEntityOfPage: { '@type': 'WebPage', '@id': absUrl(ownArticleUrl(a)) },
+        headline: ldText(a.title),
+        description: ldText(ownSummary(a) || a.title, 300),
+        image: art ? [absAsset(art)] : [],
+        datePublished: ldDate(a.date),
+        articleSection: a.category || '',
+        inLanguage: 'el',
+        author: a.author ? {
+          '@type': 'Person',
+          name: a.author,
+          url: absUrl(writerUrl(a.author)),
+        } : null,
+        publisher: LD_PUB,
+        audio: ep.audio ? {
+          '@type': 'AudioObject',
+          contentUrl: ep.audio,
+          encodingFormat: 'audio/mpeg',
+          duration: ldDuration(ep.seconds),
+          name: ldText(epTitle),
+        } : null,
+      },
+      ldCrumbs(crumbs),
+    ],
+  });
+}
+
 function ownArticlePage(a, hasCat = false){
+  // Το άρθρο δείχνει επεισόδιο; Τότε αλλάζει ΟΛΗ η σελίδα — δες
+  // podArticlePage(). Αν ο κωδικός δεν βρίσκει επεισόδιο, η σελίδα
+  // βγαίνει κανονικό άρθρο: καλύτερα από σπασμένο player.
+  if (a.episode) {
+    const ep = episodeById(a.episode);
+    if (ep && ep.audio) return podArticlePage(a, ep, hasCat);
+    console.warn(`ΠΡΟΣΟΧΗ: το άρθρο «${a.id}» δείχνει επεισόδιο που δεν υπάρχει — ${a.episode}`);
+  }
+
   const title = esc(a.title);
 
   const byline = [

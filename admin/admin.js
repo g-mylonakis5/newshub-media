@@ -4839,6 +4839,59 @@ function artTagToggle(name){
   artDirty(true);
 }
 
+// Ετικέτα γραμμένη με το χέρι, για άρθρο. Δύο πράγματα μαζί:
+// μπαίνει στο άρθρο ΚΑΙ στον κατάλογο των δικών μας. Το δεύτερο δεν
+// είναι πολυτέλεια — μια ετικέτα θέλει 3 αντικείμενα για να αποκτήσει
+// σελίδα, άρα μια καινούργια σε ένα μόνο άρθρο δεν θα φαινόταν πουθενά.
+function artTagNea(raw){
+  if (!art.open) return;
+
+  var name = String(raw || '').replace(/\s+/g, ' ').trim();
+  if (!name) return;
+  if (name.length > 40) { say('Πολύ μεγάλη ετικέτα — ως 40 γράμματα.', 'bad'); return; }
+
+  // Ίδια ετικέτα με άλλα κεφαλαία ή τόνους δεν είναι καινούργια:
+  // κρατάμε τη γραφή του καταλόγου.
+  var ola = tagList();
+  for (var i = 0; i < ola.length; i++) {
+    if (flat(ola[i]) === flat(name)) { name = ola[i]; break; }
+  }
+
+  var list = Array.isArray(art.open.tags) ? art.open.tags : [];
+  if (list.indexOf(name) > -1) { kathariseArtTagNea(); return; }
+  if (list.length >= TAGS_MAX) {
+    say('Έως ' + TAGS_MAX + ' ετικέτες — βγάλε μία πρώτα.', 'bad');
+    return;
+  }
+
+  art.open.tags = list.concat([name]);
+  kathariseArtTagNea();
+  drawArtTags();
+  artDirty(true);
+
+  if (einaiDiki(name) || tg.all.indexOf(name) > -1) return;
+
+  // Ο κατάλογος ζει στο curation, το άρθρο αλλού. Το κουμπί «Αποθήκευση»
+  // του άρθρου σώζει ΜΟΝΟ το άρθρο — άρα η καινούργια ετικέτα πρέπει να
+  // σωθεί εδώ, αμέσως, αλλιώς χάνεται στο πρώτο refresh.
+  if (!Array.isArray(state.curation.tagsDika)) state.curation.tagsDika = [];
+  state.curation.tagsDika.push(name);
+
+  api('curation', 'PUT', state.curation).then(function () {
+    artSay('Η ετικέτα «' + name + '» μπήκε και στον κατάλογο.', 'ok');
+  }).catch(function (err) {
+    // Πίσω, για να μη δείχνει ο κατάλογος κάτι που δεν σώθηκε.
+    var at = state.curation.tagsDika.indexOf(name);
+    if (at > -1) state.curation.tagsDika.splice(at, 1);
+    artSay('Η ετικέτα δεν μπήκε στον κατάλογο: ' + err.message, 'bad');
+  });
+}
+
+function kathariseArtTagNea(){
+  var in_ = $('[data-art-tag-nea]');
+  if (in_) { in_.value = ''; in_.focus(); }
+}
+
 function thimisouIpografi(onoma){
   var n = (onoma || '').trim();
   if (!me.email || !n || wr.ipografes[me.email]) return Promise.resolve();
@@ -5231,6 +5284,7 @@ function fillArticle(){
   $('[data-art="status"]').value = art.open.status || 'draft';
   $('[data-art="image"]').value = art.open.image || '';
   $('[data-art="imageCaption"]').value = art.open.imageCaption || '';
+  $('[data-art="episode"]').value = art.open.episode || '';
 
   // Checked if this article is already the homepage lead.
   $('[data-art-top]').checked =
@@ -5238,6 +5292,7 @@ function fillArticle(){
 
   drawSlug();
   drawThumb();
+  drawEpNote();
   drawBlocks();
   drawTop();
   drawIpografes();
@@ -5438,6 +5493,13 @@ function previewHtml(a){
     + '<style>body{padding:2rem 0}</style>'
     + '</head><body>'
     + '<main class="art"><article class="art-wrap">'
+    // Η προεπισκόπηση δείχνει ΜΟΝΟ το κείμενο — δεν στήνει τη δομή
+    // podcast. Χωρίς αυτή τη γραμμή ο δημοσιογράφος θα έβλεπε κανονικό
+    // άρθρο και θα νόμιζε ότι η δομή δεν έπιασε.
+    + (a.episode
+      ? '<p class="art-sub">🎧 Δομή podcast: στη δημοσιευμένη σελίδα μπαίνει player'
+        + ' πάνω και ο καλεσμένος δεξιά. Εδώ φαίνεται μόνο το κείμενο.</p>'
+      : '')
     + '<header class="art-head">'
     + (a.category ? '<p class="card-label">' + esc2(a.category) + '</p>' : '')
     + '<h1 class="art-title">' + esc2(a.title || 'Χωρίς τίτλο') + '</h1>'
@@ -5470,6 +5532,42 @@ function closePreview(){
   $('[data-preview]').hidden = true;
   // Emptied, so nothing is left playing inside it.
   $('[data-preview-frame]').srcdoc = '';
+}
+
+// Ποιο επεισόδιο διαλέχτηκε, με λόγια. Χωρίς αυτό ο δημοσιογράφος
+// βλέπει μόνο «Buzzsprout-19907711» και δεν ξέρει αν είναι το σωστό.
+function drawEpNote(){
+  var note = $('[data-art-ep-note]');
+  if (!note) return;
+
+  var id = String((art.open && art.open.episode) || '').trim();
+  if (!id) { note.textContent = ''; note.className = 'hint'; return; }
+
+  var it = epItemById(id);
+  if (!it) {
+    note.className = 'hint hint--bad';
+    note.textContent = 'Δεν βρέθηκε επεισόδιο με αυτόν τον κωδικό. '
+      + 'Η σελίδα θα βγει κανονικό άρθρο.';
+    return;
+  }
+
+  note.className = 'hint';
+  note.textContent = 'Διαλεγμένο: «' + it.title + '»'
+    + (it.who ? ' — ' + it.who : '') + ' · ' + when(it.date);
+}
+
+// Και με τον σκέτο αριθμό: ο κωδικός κυκλοφορεί και στις δύο μορφές.
+function epItemById(id){
+  var want = String(id).trim().toLowerCase();
+  var skous = want.replace(/\D/g, '');
+
+  for (var i = 0; i < state.items.length; i++) {
+    var it = state.items[i];
+    if (it.kind !== 'podcast') continue;
+    var mas = String(it.id).toLowerCase();
+    if (mas === want || (skous && mas.replace(/\D/g, '') === skous)) return it;
+  }
+  return null;
 }
 
 function drawThumb(){
@@ -5650,6 +5748,7 @@ function collect(){
   a.status = $('[data-art="status"]').value;
   a.image = $('[data-art="image"]').value.trim();
   a.imageCaption = $('[data-art="imageCaption"]').value.trim();
+  a.episode = $('[data-art="episode"]').value.trim();
 
   // The id locks on the FIRST save and never changes again. Otherwise a
   // fix to the title would change the URL of an article already in
@@ -6151,6 +6250,17 @@ function wireArticles(){
     artTagToggle(b.dataset.artTag);
   });
 
+  $('[data-art-tag-add]').addEventListener('click', function () {
+    artTagNea($('[data-art-tag-nea]').value);
+  });
+
+  $('[data-art-tag-nea]').addEventListener('keydown', function (e) {
+    if (e.key !== 'Enter') return;
+    // Αλλιώς το Enter στέλνει τη φόρμα ολόκληρη.
+    e.preventDefault();
+    artTagNea(this.value);
+  });
+
   $('[data-art-top]').addEventListener('change', function () {
     drawTop();
     artDirty(true);
@@ -6267,6 +6377,27 @@ function wireArticles(){
   });
 
   $('[data-art-pickimg]').addEventListener('click', function () { pickImage({ main: true }); });
+
+  // Ο ίδιος διαλογέας επεισοδίων με τα μπλοκ του κειμένου — δες
+  // findItem(). Εδώ όμως η απάντηση πάει στο πεδίο της δομής.
+  $('[data-art-findep]').addEventListener('click', function () {
+    findItem({
+      kind: 'podcast',
+      take: function (id) {
+        $('[data-art="episode"]').value = id;
+        art.open.episode = id;
+        drawEpNote();
+        artDirty(true);
+      },
+    });
+  });
+
+  // Και με το χέρι: ο κωδικός κυκλοφορεί και γραπτά.
+  $('[data-art="episode"]').addEventListener('input', function () {
+    art.open.episode = this.value.trim();
+    drawEpNote();
+    artDirty(true);
+  });
 }
 
 var pp = {

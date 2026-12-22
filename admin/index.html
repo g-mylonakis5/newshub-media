@@ -382,6 +382,16 @@
             Αν δεν διαλέξεις καμία, τις βρίσκει μόνο του από τον τίτλο και
             την πρώτη παράγραφο.</p>
           <div class="chips chips--tags" data-art-tags></div>
+
+          <div class="pickline">
+            <input type="text" data-art-tag-nea maxlength="40"
+                   placeholder="Νέα ετικέτα — γράψε και πάτα Enter"
+                   aria-label="Νέα ετικέτα">
+            <button type="button" class="btn btn--ghost" data-art-tag-add>+ Πρόσθεσε</button>
+          </div>
+          <p class="hint">Η καινούργια μπαίνει και στον κατάλογο, ώστε να
+            μπορεί να δοθεί και σε άλλα άρθρα — και για να αποκτήσει δική
+            της σελίδα από το πρώτο κιόλας άρθρο.</p>
         </div>
 
         <label class="check" data-art-top-wrap>
@@ -401,6 +411,19 @@
           </div>
           <input type="text" data-art="imageCaption" placeholder="Λεζάντα (προαιρετική)">
           <div class="thumb" data-art-thumb hidden><img src="" alt=""></div>
+        </div>
+
+        <div class="field">
+          <label>Δομή podcast</label>
+          <p class="hint">Μόνο αν το άρθρο μιλάει για συγκεκριμένο επεισόδιο.
+            Τότε η σελίδα αλλάζει: player πάνω, ο καλεσμένος δεξιά — όπως στα
+            podcast. Ο συγγραφέας μένει κανονικά στη γραμμή του.
+            Άφησέ το άδειο για κανονικό άρθρο.</p>
+          <div class="pickline">
+            <input type="text" data-art="episode" placeholder="Buzzsprout-19907711">
+            <button type="button" class="btn btn--ghost" data-art-findep>Διάλεξε</button>
+          </div>
+          <p class="hint" data-art-ep-note></p>
         </div>
 
         <h2 class="sub">Το κείμενο</h2>
