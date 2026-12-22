@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261222213105-news-erntogan-i-toyrkia-tha-prochorisei-se-antipoina-gia-to-made-in-europe",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/erntogan-i-toyrkia-tha-prochorisei-se-antipoina-gia-to-made-in-europe",
-      "title": "Ερντογάν: Η Τουρκία θα προχωρήσει σε αντίποινα για το «made In Europe»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/screenshot-2026-12-21-204456.jpg",
-      "text": "Ερντογάν: Η Τουρκία θα προχωρήσει σε αντίποινα για το «made In Europe»",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-22T21:31:05.581Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/erntogan-i-toyrkia-tha-prochorisei-se-antipoina-gia-to-made-in-europe"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261222213105-news-erntogan-i-toyrkia-tha-prochorisei-se-antipoina-gia-to-made-in-europe",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/erntogan-i-toyrkia-tha-prochorisei-se-antipoina-gia-to-made-in-europe",
+      "title": "Ερντογάν: Η Τουρκία θα προχωρήσει σε αντίποινα για το «made In Europe»",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/screenshot-2026-12-21-204456.jpg",
+      "text": "Ερντογάν: Η Τουρκία θα προχωρήσει σε αντίποινα για το «made In Europe»",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-22T21:31:05.581Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/erntogan-i-toyrkia-tha-prochorisei-se-antipoina-gia-to-made-in-europe",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294249978156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294249978156174",
+          "at": "2026-12-22T21:31:32.148Z"
+        }
+      }
     },
     {
       "id": "20261222212238-news-trochaio-sta-chania-fotografies-apo-to-dialymeno-ochima-me-toys-pente-anilikoys-itan-thetikoi-sto-alkotest",
@@ -4574,29 +4581,6 @@
           "id": "202690759587075_122293314914156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293314914156174",
           "at": "2026-12-15T14:58:57.683Z"
-        }
-      }
-    },
-    {
-      "id": "20261215144409-news-anoigei-o-dromos-gia-tin-ilektriki-diasyndesi-dodekanison-kai-voreioy-aigaioy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/anoigei-o-dromos-gia-tin-ilektriki-diasyndesi-dodekanison-kai-voreioy-aigaioy",
-      "title": "Ανοίγει ο δρόμος για την ηλεκτρική διασύνδεση Δωδεκανήσων και βορείου Αιγαίου",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/_akp3044.jpg",
-      "text": "Ανοίγει ο δρόμος για την ηλεκτρική διασύνδεση Δωδεκανήσων και βορείου Αιγαίου",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-15T14:44:09.382Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/anoigei-o-dromos-gia-tin-ilektriki-diasyndesi-dodekanison-kai-voreioy-aigaioy",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293312322156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293312322156174",
-          "at": "2026-12-15T14:44:27.554Z"
         }
       }
     }
