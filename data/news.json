@@ -1,5 +1,41 @@
 [
   {
+    "id": "thessaloniki-28chroni-katiggeile-ton-proin-syntrofo-tis-gia-apeiles-kai-parakoloythisi",
+    "title": "Θεσσαλονίκη: 28χρονη κατήγγειλε τον πρώην σύντροφό της για απειλές και παρακολούθηση",
+    "url": "https://www.newshub.gr/el/ellada/thessaloniki-28chroni-katiggeile-ton-proin-syntrofo-tis-gia-apeiles-kai-parakoloythisi",
+    "date": "2026-12-22T09:12:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/astynomiabetg.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/22-12/astynomiabetg.jpg",
+    "summary": "Μια 28χρονη στη Θεσσαλονίκη κατήγγειλε τον 45χρονο πρώην σύντροφό της ότι την απειλούσε για τη ζωή και τη σωματική της ακεραιότητα, την παρακολουθούσε και πή...",
+    "author": null,
+    "featured": false
+  },
+  {
+    "id": "thlipsi-sti-mesara-gia-to-thanato-se-trochaio-toy-26chronoy-athliti-erion-moysakoy",
+    "title": "Θλίψη στη Μεσαρά για το θάνατο σε τροχαίο του 26χρονου αθλητή Εριόν Μουσάκου",
+    "url": "https://www.newshub.gr/el/kriti/thlipsi-sti-mesara-gia-to-thanato-se-trochaio-toy-26chronoy-athliti-erion-moysakoy",
+    "date": "2026-12-22T09:05:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/erion.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/22-12/erion.jpg",
+    "summary": "Θλίψη στη Μεσαρά προκάλεσε ο θάνατος του νεαρού Εριόν Μουσάκου σε τροχαίο που σημειώθηκε στο δρόμο Μοιρών-Τυμπακίου.\r\n\r\nΟ 26χρονος ήταν ποδοσφαιριστής και αγ...",
+    "author": null,
+    "featured": true
+  },
+  {
+    "id": "i-kriti-apochaireta-ton-spoydaio-psarantoni-me-choroys-kai-tragoydia-to-teleytaio-antio",
+    "title": "Η Κρήτη αποχαιρετά τον σπουδαίο Ψαραντώνη-Με χορούς και τραγούδια το τελευταίο «αντίο»",
+    "url": "https://www.newshub.gr/el/kriti/i-kriti-apochaireta-ton-spoydaio-psarantoni-me-choroys-kai-tragoydia-to-teleytaio-antio",
+    "date": "2026-12-22T09:00:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/b6d5a961-90ae-4b99-9387-7c010a2b99eb.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/22-12/b6d5a961-90ae-4b99-9387-7c010a2b99eb.jpg",
+    "summary": "Η Κρήτη και ολόκληρη χώρα αποχαιρετά σήμερα με βαθιά συγκίνηση έναν από τους σημαντικότερους εκπροσώπους της μουσικής παράδοσης του νησιού, τον σπουδαίο Ψαρα...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "telesigrafo-ton-ipa-stin-eyropi-choris-symfonia-me-ton-poytin-den-tha-prostateysoyme-tin-oykrania",
     "title": "Τελεσίγραφο των ΗΠΑ στην Ευρώπη: Χωρίς συμφωνία με τον Πούτιν, δεν θα προστατεύσουμε την Ουκρανία",
     "url": "https://www.newshub.gr/el/geopolitiki/telesigrafo-ton-ipa-stin-eyropi-choris-symfonia-me-ton-poytin-den-tha-prostateysoyme-tin-oykrania",
@@ -9,7 +45,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/22-12/d08d8fa5-ap26313600090835.jpg",
     "summary": "Τελεσίγραφο δίνει στην Ευρώπη ο απεσταλμένος του Ντόναλντ Τραμπ και γαμπρός του Τζάρεντ Κούσνερ: Να συμφωνήσει με τη Ρωσία για μια νέα αρχιτεκτονική ασφαλεία...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "peiraias-eisevalan-se-kosmimatopoleio-kai-arpaxan-chrimata-kai-kosmimata",
@@ -7208,42 +7244,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/fregata-mak.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/17-12/fregata-mak.jpg",
     "summary": "Με την τελετή ύψωσης της Ελληνικής Σημαίας στην τρίτη κατά σειρά φρεγάτα τύπου FDI, «Φορμίων», η οποία σηματοδοτεί την επίσημη ένταξή της στο Πολ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "eos-tis-31-dekemvrioy-i-pliromi-ton-telon-kykloforias-ta-prostima-kai-i-diadikasia-psifiakis-akinisias",
-    "title": "Έως τις 31 Δεκεμβρίου η πληρωμή των τελών κυκλοφορίας– Τα πρόστιμα και η διαδικασία ψηφιακής ακινησίας",
-    "url": "https://www.newshub.gr/el/oikonomia/eos-tis-31-dekemvrioy-i-pliromi-ton-telon-kykloforias-ta-prostima-kai-i-diadikasia-psifiakis-akinisias",
-    "date": "2026-12-17T07:39:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/autokineta.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/17-12/autokineta.jpg",
-    "summary": "Στην τελική ευθεία για την εξόφληση των τελών κυκλοφορίας του 2027 βρίσκονται οι ιδιοκτήτες οχημάτων, καθώς η καταληκτική ημερομηνία πληρωμής έχει οριστεί γι...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "arkalochori-telos-stin-talaiporia-seismopliktoy-politi-vazei-i-trapeza-me-tin-apodesmeysi-chrimaton-tis-v-stegastikis-dosis",
-    "title": "Αρκαλοχώρι: Τέλος στην ταλαιπωρία σεισμόπληκτου πολίτη βάζει η τράπεζα, με την αποδέσμευση χρημάτων της β΄ στεγαστικής δόσης",
-    "url": "https://www.newshub.gr/el/kriti/arkalochori-telos-stin-talaiporia-seismopliktoy-politi-vazei-i-trapeza-me-tin-apodesmeysi-chrimaton-tis-v-stegastikis-dosis",
-    "date": "2026-12-17T07:30:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/seismos-choumeri-2.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/17-12/seismos-choumeri-2.jpg",
-    "summary": "Θετική έκβαση είχε η περιπέτεια ενός σεισμόπληκτου πολίτη του Αρκαλοχωρίου, καθώς το τραπεζικό ίδρυμα προχώρησε στην πλήρη αποδέσμευση του ποσού της β΄ δόσης...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "dorean-diakopi-toy-kapnismatos-me-tin-stopi-tin-ai-voitho-tis-ellinikis-antikarkinikis-etaireias",
-    "title": "Δωρεάν διακοπή του καπνίσματος με την Stopi, την ΑΙ βοηθό της Ελληνικής Αντικαρκινικής Εταιρείας",
-    "url": "https://www.newshub.gr/el/ygeia/dorean-diakopi-toy-kapnismatos-me-tin-stopi-tin-ai-voitho-tis-ellinikis-antikarkinikis-etaireias",
-    "date": "2026-12-17T07:22:00.000Z",
-    "category": "Υγεία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/kapnisma-stop.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/17-12/kapnisma-stop.jpg",
-    "summary": "Το StopKapnisma.gr είναι ο ψηφιακός σύμμαχος της Ελληνικής Αντικαρκινικής Εταιρείας για τη διακοπή του καπνίσματος ή/και του ατμίσματος.\r\n\r\nΠρόκειται για την...",
     "author": null,
     "featured": false
   },
