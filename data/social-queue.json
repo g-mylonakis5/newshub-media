@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261222061514-news-alexis-tsipras-kleidonoyn-ta-psifodeltia-se-megales-eklogikes-perifereies-o-mitsotakis-anazita-diexodo-ston-eklogiko-nomo",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/alexis-tsipras-kleidonoyn-ta-psifodeltia-se-megales-eklogikes-perifereies-o-mitsotakis-anazita-diexodo-ston-eklogiko-nomo",
-      "title": "Αλέξης Τσίπρας: Κλειδώνουν τα ψηφοδέλτια σε μεγάλες εκλογικές περιφέρειες-«Ο Μητσοτάκης αναζητά διέξοδο στον εκλογικό νόμο»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/ts.jpg",
-      "text": "Αλέξης Τσίπρας: Κλειδώνουν τα ψηφοδέλτια σε μεγάλες εκλογικές περιφέρειες-«Ο Μητσοτάκης αναζητά διέξοδο στον εκλογικό νόμο»",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-22T06:15:14.482Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/ellada/alexis-tsipras-kleidonoyn-ta-psifodeltia-se-megales-eklogikes-perifereies-o-mitsotakis-anazita-diexodo-ston-eklogiko-nomo"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261222061514-news-alexis-tsipras-kleidonoyn-ta-psifodeltia-se-megales-eklogikes-perifereies-o-mitsotakis-anazita-diexodo-ston-eklogiko-nomo",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/alexis-tsipras-kleidonoyn-ta-psifodeltia-se-megales-eklogikes-perifereies-o-mitsotakis-anazita-diexodo-ston-eklogiko-nomo",
+      "title": "Αλέξης Τσίπρας: Κλειδώνουν τα ψηφοδέλτια σε μεγάλες εκλογικές περιφέρειες-«Ο Μητσοτάκης αναζητά διέξοδο στον εκλογικό νόμο»",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/ts.jpg",
+      "text": "Αλέξης Τσίπρας: Κλειδώνουν τα ψηφοδέλτια σε μεγάλες εκλογικές περιφέρειες-«Ο Μητσοτάκης αναζητά διέξοδο στον εκλογικό νόμο»",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-22T06:15:14.482Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ellada/alexis-tsipras-kleidonoyn-ta-psifodeltia-se-megales-eklogikes-perifereies-o-mitsotakis-anazita-diexodo-ston-eklogiko-nomo",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294163872156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294163872156174",
+          "at": "2026-12-22T06:15:36.226Z"
+        }
+      }
     },
     {
       "id": "20261222061427-news-voles-sto-kentro-tis-deyteras-160",
@@ -4574,29 +4581,6 @@
           "id": "202690759587075_122293260650156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293260650156174",
           "at": "2026-12-15T05:28:12.820Z"
-        }
-      }
-    },
-    {
-      "id": "20261215052738-news-paroysiastike-to-vivlio-toy-toy-kritikoy-syggrafea-mageira-kai-arthrografoy-michali-m-minoydaki",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/paroysiastike-to-vivlio-toy-toy-kritikoy-syggrafea-mageira-kai-arthrografoy-michali-m-minoydaki",
-      "title": "Παρουσιάστηκε το βιβλίο του του κρητικού συγγραφέα, μάγειρα και αρθρογράφου Μιχάλη Μ. Μινουδάκη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/panel.jpg",
-      "text": "Παρουσιάστηκε το βιβλίο του του κρητικού συγγραφέα, μάγειρα και αρθρογράφου Μιχάλη Μ. Μινουδάκη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-15T05:27:38.949Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/paroysiastike-to-vivlio-toy-toy-kritikoy-syggrafea-mageira-kai-arthrografoy-michali-m-minoydaki",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293260668156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293260668156174",
-          "at": "2026-12-15T05:28:15.568Z"
         }
       }
     }
