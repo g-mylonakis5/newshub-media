@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261222212202-news-aigyptos-archaiologoi-eferan-sto-fos-sarkofagoys-poy-syndeontai-me-enan-apo-toys-gioys-toy-ramsi-v-foto",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/istoria-politismos/aigyptos-archaiologoi-eferan-sto-fos-sarkofagoys-poy-syndeontai-me-enan-apo-toys-gioys-toy-ramsi-v-foto",
+      "title": "Αίγυπτος: Αρχαιολόγοι έφεραν στο φως σαρκοφάγους που συνδέονται με έναν από τους γιους του Ραμσή Β'  (φωτό)",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/egyptian-archaeologists_arthrou.jpg",
+      "text": "Αίγυπτος: Αρχαιολόγοι έφεραν στο φως σαρκοφάγους που συνδέονται με έναν από τους γιους του Ραμσή Β'  (φωτό)",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-22T21:22:02.364Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/istoria-politismos/aigyptos-archaiologoi-eferan-sto-fos-sarkofagoys-poy-syndeontai-me-enan-apo-toys-gioys-toy-ramsi-v-foto"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
