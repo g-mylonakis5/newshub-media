@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261222133811-news-netaniachoy-eicha-dosei-entoli-gia-megalis-klimakas-epithesi-sto-iran-tin-akyrose-o-aizenkot",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/netaniachoy-eicha-dosei-entoli-gia-megalis-klimakas-epithesi-sto-iran-tin-akyrose-o-aizenkot",
-      "title": "Νετανιάχου: Είχα δώσει εντολή για μεγάλης κλίμακας επίθεση στο Ιράν, την ακύρωσε ο Άιζενκοτ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/netanyahu_arthrou.jpg",
-      "text": "Νετανιάχου: Είχα δώσει εντολή για μεγάλης κλίμακας επίθεση στο Ιράν, την ακύρωσε ο Άιζενκοτ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-22T13:38:11.907Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/netaniachoy-eicha-dosei-entoli-gia-megalis-klimakas-epithesi-sto-iran-tin-akyrose-o-aizenkot"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261222133811-news-netaniachoy-eicha-dosei-entoli-gia-megalis-klimakas-epithesi-sto-iran-tin-akyrose-o-aizenkot",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/netaniachoy-eicha-dosei-entoli-gia-megalis-klimakas-epithesi-sto-iran-tin-akyrose-o-aizenkot",
+      "title": "Νετανιάχου: Είχα δώσει εντολή για μεγάλης κλίμακας επίθεση στο Ιράν, την ακύρωσε ο Άιζενκοτ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/netanyahu_arthrou.jpg",
+      "text": "Νετανιάχου: Είχα δώσει εντολή για μεγάλης κλίμακας επίθεση στο Ιράν, την ακύρωσε ο Άιζενκοτ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-22T13:38:11.907Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/netaniachoy-eicha-dosei-entoli-gia-megalis-klimakas-epithesi-sto-iran-tin-akyrose-o-aizenkot",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294201522156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294201522156174",
+          "at": "2026-12-22T13:38:36.287Z"
+        }
+      }
     },
     {
       "id": "20261222132527-news-ayxanontai-ta-emfragmata-stis-ilikies-30-40-eton-giati-einai-ypsilo-to-fortio-ton-kardiaggeiakon-nosimaton-stin-ellada",
@@ -4574,29 +4581,6 @@
           "id": "202690759587075_122293310144156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293310144156174",
           "at": "2026-12-15T14:29:06.140Z"
-        }
-      }
-    },
-    {
-      "id": "20261215053049-news-ypothesi-ypoklopon-ypo-akra-mystikotita-o-giannis-lavranos-stin-eyelpidon",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/ypothesi-ypoklopon-ypo-akra-mystikotita-o-giannis-lavranos-stin-eyelpidon",
-      "title": "Υπόθεση υποκλοπών: Υπό άκρα μυστικότητα ο Γιάννης Λαβράνος στην Ευελπίδων",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/lab.jpg",
-      "text": "Υπόθεση υποκλοπών: Υπό άκρα μυστικότητα ο Γιάννης Λαβράνος στην Ευελπίδων",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-15T05:30:49.182Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/ypothesi-ypoklopon-ypo-akra-mystikotita-o-giannis-lavranos-stin-eyelpidon",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293261226156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293261226156174",
-          "at": "2026-12-15T05:31:07.983Z"
         }
       }
     }
