@@ -1,5 +1,17 @@
 [
   {
+    "id": "gripi-koronoios-i-chora-antimetopizei-to-megalytero-epidimiko-kyma-ton-teleytaion-8-eton",
+    "title": "Γρίπη - Κορονοϊός: Η χώρα αντιμετωπίζει το μεγαλύτερο επιδημικό κύμα των τελευταίων 8 ετών",
+    "url": "https://www.newshub.gr/el/ygeia/gripi-koronoios-i-chora-antimetopizei-to-megalytero-epidimiko-kyma-ton-teleytaion-8-eton",
+    "date": "2026-12-22T17:47:00.000Z",
+    "category": "Υγεία",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/gripe2.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/22-12/gripe2.jpg",
+    "summary": "Το μεγαλύτερο επιδημικό κύμα γρίπης των τελευταίων οκτώ ετών βρίσκεται σε πλήρη εξέλιξη στη χώρα, με τα κρούσματα και τις νοσηλείες να ακολουθούν σταθερά ανο...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "pagkritio-stadio-o-agios-vasilis-moirase-dora-kai-chamogela-se-athlites-kai-athlitries",
     "title": "Παγκρήτιο Στάδιο: Ο Άγιος Βασίλης μοίρασε δώρα και χαμόγελα σε αθλητές και αθλήτριες",
     "url": "https://www.newshub.gr/el/athlitika/pagkritio-stadio-o-agios-vasilis-moirase-dora-kai-chamogela-se-athlites-kai-athlitries",
@@ -189,7 +201,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/22-12/ergretetreuxmy.jpg",
     "summary": "Σε κλίμα βαθιάς συγκίνησης, συγγενείς και φίλοι αποχαιρέτησαν τον σπουδαίο λυράρη, τιμώντας τη μνήμη του μέσα από τη μουσική παράδοση που ο ίδιος υπηρέτησε κ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "charis-alexioy-itan-san-na-eicha-pethanei-eida-tin-kideia-moy-otan-anakoinose-oti-stamata-to-tragoydi",
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/koronoios-nosokomeio-asthenes--shutterstock.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/17-12/koronoios-nosokomeio-asthenes--shutterstock.jpg",
     "summary": "Σημαντική αύξηση παρουσιάζουν οι νοσηλείες τόσο για COVID-19 όσο και για γρίπη, σύμφωνα με την τελευταία επιδημιολογική έκθεση του ΕΟΔΥ, με τις νέες εισαγωγέ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "irakleio-se-trochia-ylopoiisis-o-grypas-meta-ti-sygchoneysi-depanal-kai-anaptyxis-athlitismoy-en-meso-antidraseon",
-    "title": "Ηράκλειο: Σε τροχιά υλοποίησης ο «Γρύπας» μετά τη συγχώνευση ΔΕΠΑΝΑΛ και Ανάπτυξης Αθλητισμού εν μέσω αντιδράσεων",
-    "url": "https://www.newshub.gr/el/kriti/irakleio-se-trochia-ylopoiisis-o-grypas-meta-ti-sygchoneysi-depanal-kai-anaptyxis-athlitismoy-en-meso-antidraseon",
-    "date": "2026-12-17T17:13:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/lotzia-ds.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/lotzia-ds.jpg",
-    "summary": "Στην τελική ευθεία μπαίνει ο «Γρύπας», η νέα Αναπτυξιακή Εταιρεία του Δήμου Ηρακλείου. Πρόκειται για μια εξελιξη που ακολουθησε την έγκριση η οπο...",
     "author": null,
     "featured": false
   },
