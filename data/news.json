@@ -1,5 +1,41 @@
 [
   {
+    "id": "orkomosia-neas-monimis-ypalliloy-sto-dimo-minoa-pediadas",
+    "title": "Ορκωμοσία νέας μόνιμης υπαλλήλου στο Δήμο Μινώα Πεδιάδας",
+    "url": "https://www.newshub.gr/el/ta-en-oiko/orkomosia-neas-monimis-ypalliloy-sto-dimo-minoa-pediadas",
+    "date": "2026-12-22T15:41:00.000Z",
+    "category": "Τα εν οίκω",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/astroulake.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/22-12/astroulake.jpg",
+    "summary": "Η ορκωμοσία της νέας μόνιμης υπαλλήλου του Δήμου Μινώα Πεδιάδας, Μαρίας Αστρουλάκη, πραγματοποιήθηκε την Τρίτη 22 Δεκεμβρίου 2026, στο Δημοτικό Κατάστημα Αρκ...",
+    "author": null,
+    "featured": false
+  },
+  {
+    "id": "se-klima-sygkinisis-sta-anogeia-i-kideia-toy-psarantoni-me-rizitika-to-teleytaio-antio-stin-tigri-toy-psiloreiti",
+    "title": "Σε κλίμα συγκίνησης στα Ανώγεια η κηδεία του Ψαραντώνη -Με ριζίτικα το τελευταίο αντίο στην «τίγρη» του Ψηλορείτη",
+    "url": "https://www.newshub.gr/el/kriti/se-klima-sygkinisis-sta-anogeia-i-kideia-toy-psarantoni-me-rizitika-to-teleytaio-antio-stin-tigri-toy-psiloreiti",
+    "date": "2026-12-22T15:38:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/ergretetreuxmy.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/22-12/ergretetreuxmy.jpg",
+    "summary": "Σε κλίμα βαθιάς συγκίνησης, συγγενείς και φίλοι αποχαιρέτησαν τον σπουδαίο λυράρη, τιμώντας τη μνήμη του μέσα από τη μουσική παράδοση που ο ίδιος υπηρέτησε κ...",
+    "author": null,
+    "featured": true
+  },
+  {
+    "id": "charis-alexioy-itan-san-na-eicha-pethanei-eida-tin-kideia-moy-otan-anakoinose-oti-stamata-to-tragoydi",
+    "title": "Χάρις Αλεξίου: «Ήταν σαν να είχα πεθάνει – Είδα την κηδεία μου», όταν ανακοίνωσε ότι σταματά το τραγούδι",
+    "url": "https://www.newshub.gr/el/sugar/charis-alexioy-itan-san-na-eicha-pethanei-eida-tin-kideia-moy-otan-anakoinose-oti-stamata-to-tragoydi",
+    "date": "2026-12-22T15:34:00.000Z",
+    "category": "Sugar",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/charis-alexiou.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/22-12/charis-alexiou.jpg",
+    "summary": "Μία συνέντευξη εφ&rsquo; όλης της ύλης στην εκπομπή &ldquo;Τετ-α-τερ&rdquo; και τον Τάσο Τρύφωνος παραχώρησε η Χάρις Αλεξίου, με αφορμή την κυκλοφορία της ...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "elga-paratasi-eos-tis-31-dekemvrioy-gia-tin-exoflisi-tis-eisforas-toy-2025",
     "title": "ΕΛΓΑ: Παράταση έως τις 31 Δεκεμβρίου για την εξόφληση της εισφοράς του 2025",
     "url": "https://www.newshub.gr/el/agronews/elga-paratasi-eos-tis-31-dekemvrioy-gia-tin-exoflisi-tis-eisforas-toy-2025",
@@ -453,7 +489,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/22-12/kideia-mak.jpg",
     "summary": "Σε κλίμα οδύνης η Κρήτη και τα Ανώγεια αποχαιρετούν σήμερα τον μεγάλο Ψαραντώνη, ο οποίος έφυγε από τη ζωή την Κυριακή σε ηλικία 89 ετών.\r\n\r\nΟ Ψαραντώνης, ο ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "iran-yposchetai-ekdikisi-gia-ton-thanato-trion-iranon-se-pligma-sto-irak",
@@ -7200,46 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/ierolochitwn.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/17-12/ierolochitwn.jpg",
     "summary": "Συνεχίζεται από το Δήμο Ηρακλείου η υλοποίηση του προγράμματος των ασφαλτοστρώσεων και αποκατάστασης φθορών οδοστρωμάτων, με στόχο τη βελτίωση της οδικής ασφ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "mesa-stoys-epomenoys-mines-i-stadiaki-pliromi-ton-kallitechnon-vazoyme-taxi-para-tis-dyskolies-eipe-o-varverakis-gia-ti-depanal",
-    "title": "Μέσα στους επόμενους μήνες η σταδιακή πληρωμή των καλλιτεχνών - «Βάζουμε τάξη παρά τις δυσκολίες», είπε ο Βαρβεράκης για τη ΔΕΠΑΝΑΛ",
-    "url": "https://www.newshub.gr/el/kriti/mesa-stoys-epomenoys-mines-i-stadiaki-pliromi-ton-kallitechnon-vazoyme-taxi-para-tis-dyskolies-eipe-o-varverakis-gia-ti-depanal",
-    "date": "2026-12-17T14:35:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/aplerotoi.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/aplerotoi.jpg",
-    "summary": "«Υπομονή και κατανόηση». Αυτό ζήτησε ο πρόεδρος της ΔΕΠΑΝΑΛ ο κ. Κώστας Βαρβεράκης από τους καλλιτέχνες του Παραρτηματος Κρήτης του Πανελλήνιου Μ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "diadromos-tramp-ti-einai-kai-pos-allazei-toys-geopolitikoys-syschetismoys-stin-eyrasia-1",
-    "title": "«Διάδρομος Τραμπ»: Τι είναι και πώς αλλάζει τους γεωπολιτικούς συσχετισμούς στην Ευρασία!",
-    "url": "https://www.newshub.gr/el/geopolitiki/diadromos-tramp-ti-einai-kai-pos-allazei-toys-geopolitikoys-syschetismoys-stin-eyrasia-1",
-    "date": "2026-12-17T14:24:00.000Z",
-    "category": "Γεωπολιτική",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/tubdnwb5.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/17-12/tubdnwb5.jpg",
-    "summary": "Μια από τις πλέον ενδιαφέρουσες εξελίξεις στο περιθώριο της Συνόδου των G20 στο Μαϊάμι είναι ασφαλώς η υπογραφή της διακήρυξης για τον «Διάδρομο Τραμπ&...",
-    "author": {
-      "name": "Γιάννης Χαραλαμπίδης",
-      "url": "https://www.newshub.gr/el/giannis-charalampidis",
-      "photo": "https://static.newshub.gr/files/2020/arthrografoi/dedphnphgn.jpg"
-    },
-    "featured": false
-  },
-  {
-    "id": "poyket-fortigo-30-tonon-epese-pano-se-estiatorio-okto-traymaties",
-    "title": "Πουκέτ: Φορτηγό 30 τόνων έπεσε πάνω σε εστιατόριο-Οκτώ τραυματίες",
-    "url": "https://www.newshub.gr/el/kosmos/poyket-fortigo-30-tonon-epese-pano-se-estiatorio-okto-traymaties",
-    "date": "2026-12-17T14:12:00.000Z",
-    "category": "Κόσμος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/maketa-puket.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/17-12/maketa-puket.jpg",
-    "summary": "Φορτηγό τριάντα τόνων έπεσε πάνω σε εστιατόριο με αποτέλεσμα να τραυματιστούν τουλάχιστον οκτώ τουρίστες στο Πουκέτ της Ταϊλάνδης.\r\n\r\nΤο φορτηγό έσπασε τα φα...",
     "author": null,
     "featured": false
   },
