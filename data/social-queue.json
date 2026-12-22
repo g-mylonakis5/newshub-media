@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261222185659-news-tin-tetarti-sto-peristeri-i-exodios-akoloythia-gia-ton-gianni-loverdo",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/tin-tetarti-sto-peristeri-i-exodios-akoloythia-gia-ton-gianni-loverdo",
-      "title": "Την Τετάρτη στο Περιστέρι η εξόδιος ακολουθία για τον Γιάννη Λοβέρδο",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/loberdos.jpg",
-      "text": "Την Τετάρτη στο Περιστέρι η εξόδιος ακολουθία για τον Γιάννη Λοβέρδο",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-22T18:56:59.318Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/ellada/tin-tetarti-sto-peristeri-i-exodios-akoloythia-gia-ton-gianni-loverdo"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261222185659-news-tin-tetarti-sto-peristeri-i-exodios-akoloythia-gia-ton-gianni-loverdo",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/tin-tetarti-sto-peristeri-i-exodios-akoloythia-gia-ton-gianni-loverdo",
+      "title": "Την Τετάρτη στο Περιστέρι η εξόδιος ακολουθία για τον Γιάννη Λοβέρδο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/loberdos.jpg",
+      "text": "Την Τετάρτη στο Περιστέρι η εξόδιος ακολουθία για τον Γιάννη Λοβέρδο",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-22T18:56:59.318Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ellada/tin-tetarti-sto-peristeri-i-exodios-akoloythia-gia-ton-gianni-loverdo",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294235392156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294235392156174",
+          "at": "2026-12-22T18:57:23.496Z"
+        }
+      }
     },
     {
       "id": "20261222185540-news-ypoyrgeio-paideias-pilotiko-programma-200-000-eyro-gia-tin-prolipsi-kai-diacheirisi-kriseon-sta-scholeia-oi-tesseris-vasikoi-axones",
@@ -4574,29 +4581,6 @@
           "id": "202690759587075_122293312442156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293312442156174",
           "at": "2026-12-15T14:44:37.336Z"
-        }
-      }
-    },
-    {
-      "id": "20261215144212-news-seismos-5-8-richter-stin-kina-stoys-62-oi-nekroi-machi-me-ton-chrono-kai-to-psychos",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/seismos-5-8-richter-stin-kina-stoys-62-oi-nekroi-machi-me-ton-chrono-kai-to-psychos",
-      "title": "Σεισμός 5,8 Ρίχτερ στην Κίνα: Στους 62 οι νεκροί-Μάχη με τον χρόνο και το ψύχος",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/china-seismos3.jpg",
-      "text": "Σεισμός 5,8 Ρίχτερ στην Κίνα: Στους 62 οι νεκροί-Μάχη με τον χρόνο και το ψύχος",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-15T14:42:12.579Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/seismos-5-8-richter-stin-kina-stoys-62-oi-nekroi-machi-me-ton-chrono-kai-to-psychos",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293312514156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293312514156174",
-          "at": "2026-12-15T14:44:39.733Z"
         }
       }
     }
