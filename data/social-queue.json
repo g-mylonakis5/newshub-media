@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261222061915-news-paradothike-ena-simantikis-axias-cheirografo-toy-1884-stin-iera-moni-arkadioy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/paradothike-ena-simantikis-axias-cheirografo-toy-1884-stin-iera-moni-arkadioy",
+      "title": "Παραδόθηκε ένα σημαντικής αξίας χειρόγραφο του 1884 στην Ιερά Μονή Αρκαδίου",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/dt-5-1.jpg",
+      "text": "Παραδόθηκε ένα σημαντικής αξίας χειρόγραφο του 1884 στην Ιερά Μονή Αρκαδίου",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-22T06:19:15.434Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kriti/paradothike-ena-simantikis-axias-cheirografo-toy-1884-stin-iera-moni-arkadioy"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
