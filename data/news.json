@@ -1,5 +1,29 @@
 [
   {
+    "id": "o-panellinios-moysikos-syllogos-apochaireta-ton-psarantoni",
+    "title": "Ο Πανελλήνιος Μουσικός Σύλλογος αποχαιρετά τον Ψαραντώνη",
+    "url": "https://www.newshub.gr/el/kriti/o-panellinios-moysikos-syllogos-apochaireta-ton-psarantoni",
+    "date": "2026-12-22T10:00:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/psarantonisssssss.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/22-12/psarantonisssssss.jpg",
+    "summary": "Με βαθιά συγκίνηση, ο Πανελλήνιος Μουσικός Σύλλογος αποχαιρετά τον σπουδαίο Ψαραντώνη, που έφυγε από τη ζωή σε ηλικία 90 ετών.\r\n\r\nΣε ανακοίνωσή του...",
+    "author": null,
+    "featured": false
+  },
+  {
+    "id": "neo-ektakto-deltio-epideinosis-toy-kairoy-pos-tha-exelichthei-i-kakokairia-tis-epomenes-ores",
+    "title": "Νέο έκτακτο δελτίο επιδείνωσης του καιρού: Πώς θα εξελιχθεί η κακοκαιρία τις επόμενες ώρες",
+    "url": "https://www.newshub.gr/el/ellada/neo-ektakto-deltio-epideinosis-toy-kairoy-pos-tha-exelichthei-i-kakokairia-tis-epomenes-ores",
+    "date": "2026-12-22T09:55:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/broche2h7.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/22-12/broche2h7.jpg",
+    "summary": "Το Έκτακτο Δελτίο Επιδείνωση καιρού που εκδόθηκε την Δευτέρα 21/12 με α.α 18/2026, επικαιροποιείται σύμφωνα με τα τελευταία προγνωστικά στοιχεία.\r\n\r\nΕπισημαί...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "argos-machi-gia-ti-zoi-toy-synechizei-na-dinei-o-11chronos-poy-epese-apo-mpalkoni",
     "title": "Άργος: Μάχη για τη ζωή του συνεχίζει να δίνει ο 11χρονος που έπεσε από μπαλκόνι",
     "url": "https://www.newshub.gr/el/ellada/argos-machi-gia-ti-zoi-toy-synechizei-na-dinei-o-11chronos-poy-epese-apo-mpalkoni",
@@ -7220,30 +7244,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/tramp-kontino.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/17-12/tramp-kontino.jpg",
     "summary": "Βέτο σε νομοσχέδιο που προέβλεπε τη δημοσιοποίηση περισσότερων εγγράφων για την υπόθεση του Τζέφρι Έπσταϊν άσκησε ο Ντόναλντ Τραμπ, λίγα μόλις λεπτά πριν από...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "plateia-18-agglon-apantiseis-zita-o-michalis-karamalakis-prin-apo-tin-simerini-psifoforia",
-    "title": "Πλατεία 18 Άγγλων: Απαντήσεις ζητά ο Μιχάλης Καραμαλάκης πριν από την σημερινή ψηφοφορία",
-    "url": "https://www.newshub.gr/el/kriti/plateia-18-agglon-apantiseis-zita-o-michalis-karamalakis-prin-apo-tin-simerini-psifoforia",
-    "date": "2026-12-17T08:38:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/karamalakes.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/17-12/karamalakes.jpg",
-    "summary": "Απαντήσεις για τα αποτελέσματα της δημόσιας διαβούλευσης, τις κυκλοφοριακές μετρήσεις, την εξυπηρέτηση της ιχθυαγοράς και το κόστος των παρεμβάσεων στην Πλατ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "christoygenniatika-pazaria-toy-syllogoy-to-mellon-se-tympaki-kai-moires-18-kai-19-dekemvrioy",
-    "title": "Χριστουγεννιάτικα παζάρια του Συλλόγου «ΤΟ ΜΕΛΛΟΝ» σε Τυμπάκι και Μοίρες 18 και 19 Δεκεμβρίου",
-    "url": "https://www.newshub.gr/el/kriti/christoygenniatika-pazaria-toy-syllogoy-to-mellon-se-tympaki-kai-moires-18-kai-19-dekemvrioy",
-    "date": "2026-12-17T08:30:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/xristoygenniatiko-pazari.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/17-12/xristoygenniatiko-pazari.jpg",
-    "summary": "Η αντίστροφη μέτρηση ολοκληρώθηκε και η ώρα για τα καθιερωμένα πλέον Χριστουγεννιάτικα παζάρια του Συλλόγου ΑμεΑ Γονέων και Φίλων Νότιας Κρήτης «ΤΟ ΜΕΛ...",
     "author": null,
     "featured": false
   },
