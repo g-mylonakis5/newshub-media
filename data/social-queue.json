@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261222185540-news-ypoyrgeio-paideias-pilotiko-programma-200-000-eyro-gia-tin-prolipsi-kai-diacheirisi-kriseon-sta-scholeia-oi-tesseris-vasikoi-axones",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/ypoyrgeio-paideias-pilotiko-programma-200-000-eyro-gia-tin-prolipsi-kai-diacheirisi-kriseon-sta-scholeia-oi-tesseris-vasikoi-axones",
-      "title": "Υπουργείο Παιδείας: Πιλοτικό πρόγραμμα 200.000 ευρώ για την πρόληψη και διαχείριση κρίσεων στα σχολεία - Οι τέσσερις βασικοί άξονες",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/sxoleio-0-1024x495.jpg",
-      "text": "Υπουργείο Παιδείας: Πιλοτικό πρόγραμμα 200.000 ευρώ για την πρόληψη και διαχείριση κρίσεων στα σχολεία - Οι τέσσερις βασικοί άξονες",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-22T18:55:40.131Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/ellada/ypoyrgeio-paideias-pilotiko-programma-200-000-eyro-gia-tin-prolipsi-kai-diacheirisi-kriseon-sta-scholeia-oi-tesseris-vasikoi-axones"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261222185540-news-ypoyrgeio-paideias-pilotiko-programma-200-000-eyro-gia-tin-prolipsi-kai-diacheirisi-kriseon-sta-scholeia-oi-tesseris-vasikoi-axones",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/ypoyrgeio-paideias-pilotiko-programma-200-000-eyro-gia-tin-prolipsi-kai-diacheirisi-kriseon-sta-scholeia-oi-tesseris-vasikoi-axones",
+      "title": "Υπουργείο Παιδείας: Πιλοτικό πρόγραμμα 200.000 ευρώ για την πρόληψη και διαχείριση κρίσεων στα σχολεία - Οι τέσσερις βασικοί άξονες",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/sxoleio-0-1024x495.jpg",
+      "text": "Υπουργείο Παιδείας: Πιλοτικό πρόγραμμα 200.000 ευρώ για την πρόληψη και διαχείριση κρίσεων στα σχολεία - Οι τέσσερις βασικοί άξονες",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-22T18:55:40.131Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ellada/ypoyrgeio-paideias-pilotiko-programma-200-000-eyro-gia-tin-prolipsi-kai-diacheirisi-kriseon-sta-scholeia-oi-tesseris-vasikoi-axones",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294235218156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294235218156174",
+          "at": "2026-12-22T18:56:06.894Z"
+        }
+      }
     },
     {
       "id": "20261222134526-news-berliner-morgenpost-i-ellada-didaskei-pleon-dimosionomika-se-alles-chores-apo-mayro-provato-tis-eyrozonis-paradeigma-gia-tin-eyropi",
@@ -4574,29 +4581,6 @@
           "id": "202690759587075_122293312514156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293312514156174",
           "at": "2026-12-15T14:44:39.733Z"
-        }
-      }
-    },
-    {
-      "id": "20261215144107-news-foniki-parasyrsi-stin-paiania-sygklonizei-i-syzygos-toy-29chronoy-prospatho-na-mazepso-ta-kommatia-moy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/foniki-parasyrsi-stin-paiania-sygklonizei-i-syzygos-toy-29chronoy-prospatho-na-mazepso-ta-kommatia-moy",
-      "title": "Φονική παράσυρση στην Παιανία: Συγκλονίζει η σύζυγος του 29χρονου-«Προσπαθώ να μαζέψω τα κομμάτια μου»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/paiania-nekros-1200x675.jpg",
-      "text": "Φονική παράσυρση στην Παιανία: Συγκλονίζει η σύζυγος του 29χρονου-«Προσπαθώ να μαζέψω τα κομμάτια μου»",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-15T14:41:07.931Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/foniki-parasyrsi-stin-paiania-sygklonizei-i-syzygos-toy-29chronoy-prospatho-na-mazepso-ta-kommatia-moy",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293311332156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293311332156174",
-          "at": "2026-12-15T14:41:27.376Z"
         }
       }
     }
