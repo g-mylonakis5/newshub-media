@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261222061427-news-voles-sto-kentro-tis-deyteras-160",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ta-en-oiko/voles-sto-kentro-tis-deyteras-160",
-      "title": "Βολές στο κέντρο... της Δευτέρας",
-      "image": "https://static.newshub.gr/765x435/img_8831.jpg",
-      "text": "Βολές στο κέντρο... της Δευτέρας",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-22T06:14:27.032Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/ta-en-oiko/voles-sto-kentro-tis-deyteras-160"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261222061427-news-voles-sto-kentro-tis-deyteras-160",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ta-en-oiko/voles-sto-kentro-tis-deyteras-160",
+      "title": "Βολές στο κέντρο... της Δευτέρας",
+      "image": "https://static.newshub.gr/765x435/img_8831.jpg",
+      "text": "Βολές στο κέντρο... της Δευτέρας",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-22T06:14:27.032Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ta-en-oiko/voles-sto-kentro-tis-deyteras-160",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294163806156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294163806156174",
+          "at": "2026-12-22T06:14:56.197Z"
+        }
+      }
     },
     {
       "id": "20261222060719-news-to-israil-vazei-nea-empodia-ston-dromo-toy-erntogan-pros-ta-f-35",
@@ -4574,29 +4581,6 @@
           "id": "202690759587075_122293260668156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293260668156174",
           "at": "2026-12-15T05:28:15.568Z"
-        }
-      }
-    },
-    {
-      "id": "20261215052637-news-aponemithikan-ta-vraveia-kainotomoy-epicheirimatikotitas-kritis-2026-foto-kai-vinteo",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/aponemithikan-ta-vraveia-kainotomoy-epicheirimatikotitas-kritis-2026-foto-kai-vinteo",
-      "title": "Απονεμήθηκαν τα Βραβεία Καινοτόμου Επιχειρηματικότητας Κρήτης 2026 (Φωτο και Βίντεο)",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/001-26.jpg",
-      "text": "Απονεμήθηκαν τα Βραβεία Καινοτόμου Επιχειρηματικότητας Κρήτης 2026 (Φωτο και Βίντεο)",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-15T05:26:37.317Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/aponemithikan-ta-vraveia-kainotomoy-epicheirimatikotitas-kritis-2026-foto-kai-vinteo",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293260416156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293260416156174",
-          "at": "2026-12-15T05:26:52.442Z"
         }
       }
     }
