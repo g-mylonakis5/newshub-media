@@ -1,5 +1,21 @@
 [
   {
+    "id": "ktimatologio-kriti-ti-den-egine-sosta-kai-talaiporoyntai-simera-chiliades-polites",
+    "title": "Κτηματολόγιο-Κρήτη: Τι δεν έγινε σωστά και ταλαιπωρούνται σήμερα χιλιάδες πολίτες-Έγιναν σκόπιμα λάθη;",
+    "url": "https://www.newshub.gr/el/kriti/ktimatologio-kriti-ti-den-egine-sosta-kai-talaiporoyntai-simera-chiliades-polites",
+    "date": "2026-12-22T05:00:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/ktematologio-krete.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/20-12/ktematologio-krete.jpg",
+    "summary": "Τα τελευταία χρόνια έχει εξελιχθεί σε μεγάλο πονοκέφαλο το κτηματολόγιο για τους ιδιοκτήτες ακινήτων σε πόλεις και χωριά αλλά και για τους επαγγελματίες που ...",
+    "author": {
+      "name": "Ελένη Βασιλάκη",
+      "url": "https://www.newshub.gr/el/eleni-vasilaki",
+      "photo": "https://static.newshub.gr/files/2020/arthrografoi/basilake.jpg"
+    },
+    "featured": true
+  },
+  {
     "id": "mprant-pit-apokathista-ti-schesi-me-ta-paidia-toy-vinteo",
     "title": "Μπραντ Πιτ – Αποκαθιστά τη σχέση με τα παιδιά του (βίντεο)",
     "url": "https://www.newshub.gr/el/sugar/mprant-pit-apokathista-ti-schesi-me-ta-paidia-toy-vinteo",
@@ -141,7 +157,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/21-12/psaranphxgnbmopsi.jpg",
     "summary": "Στα Ανώγεια, τον τόπο καταγωγής του, το πένθος για τον θάνατο του σπουδαίου Αντώνη Ξυλούρη, Ψαραντώνη, είναι βαρύ. Έξω από το πατρικό του σπίτι άναψαν ένα ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "i-leitoyrgia-monadas-epexergasias-elaiopyrina-sto-lasithi-apascholise-syskepsi-apokentromenis-dioikisis-kai-perifereias",
@@ -7236,18 +7252,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/screenshot-2026-12-16-213204.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/16-12/screenshot-2026-12-16-213204.jpg",
     "summary": "Ο Παναθηναϊκός πήρε τη νίκη στον πρώτο τελικό του League Cup «Νίκος Σαμαράς», επικρατώντας με 3-1 του Ολυμπιακού στο Μετς.\r\n\r\nΟι γηπεδούχοι βρέθη...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "christoforos-papakaliatis-klelia-andriolatoy-to-pathiasmeno-fili-mprosta-stis-kameres",
-    "title": "Χριστόφορος Παπακαλιάτης – Κλέλια Ανδριολάτου: Το παθιασμένο φιλί μπροστά στις κάμερες",
-    "url": "https://www.newshub.gr/el/sugar/christoforos-papakaliatis-klelia-andriolatoy-to-pathiasmeno-fili-mprosta-stis-kameres",
-    "date": "2026-12-16T20:12:00.000Z",
-    "category": "Sugar",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/papakaliates.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/16-12/papakaliates.jpg",
-    "summary": "Η δημοφιλής σειρά &ldquo;Maestro&rdquo; επιστρέφει στο Netflix και το βράδυ της Δευτέρας 14 Δεκεμβρίου πραγματοποιήθηκε η επίσημη προβολή του πρώτου επεισοδί...",
     "author": null,
     "featured": false
   },
