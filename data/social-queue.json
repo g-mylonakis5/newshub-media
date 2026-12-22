@@ -1,38 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261222212238-news-trochaio-sta-chania-fotografies-apo-to-dialymeno-ochima-me-toys-pente-anilikoys-itan-thetikoi-sto-alkotest",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/trochaio-sta-chania-fotografies-apo-to-dialymeno-ochima-me-toys-pente-anilikoys-itan-thetikoi-sto-alkotest",
-      "title": "Χανιά: Τροχαίο με πέντε ανήλικους τα ξημερώματα – Ήταν θετικοί σε αλκοτέστ (φωτο)",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/astynomia-brady.jpg",
-      "text": "Χανιά: Τροχαίο με πέντε ανήλικους τα ξημερώματα – Ήταν θετικοί σε αλκοτέστ (φωτο)",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-22T21:22:38.929Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/trochaio-sta-chania-fotografies-apo-to-dialymeno-ochima-me-toys-pente-anilikoys-itan-thetikoi-sto-alkotest"
-    },
-    {
-      "id": "20261222212202-news-aigyptos-archaiologoi-eferan-sto-fos-sarkofagoys-poy-syndeontai-me-enan-apo-toys-gioys-toy-ramsi-v-foto",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/istoria-politismos/aigyptos-archaiologoi-eferan-sto-fos-sarkofagoys-poy-syndeontai-me-enan-apo-toys-gioys-toy-ramsi-v-foto",
-      "title": "Αίγυπτος: Αρχαιολόγοι έφεραν στο φως σαρκοφάγους που συνδέονται με έναν από τους γιους του Ραμσή Β'  (φωτό)",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/egyptian-archaeologists_arthrou.jpg",
-      "text": "Αίγυπτος: Αρχαιολόγοι έφεραν στο φως σαρκοφάγους που συνδέονται με έναν από τους γιους του Ραμσή Β'  (φωτό)",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-22T21:22:02.364Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/istoria-politismos/aigyptos-archaiologoi-eferan-sto-fos-sarkofagoys-poy-syndeontai-me-enan-apo-toys-gioys-toy-ramsi-v-foto"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -47,6 +15,52 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261222212238-news-trochaio-sta-chania-fotografies-apo-to-dialymeno-ochima-me-toys-pente-anilikoys-itan-thetikoi-sto-alkotest",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/trochaio-sta-chania-fotografies-apo-to-dialymeno-ochima-me-toys-pente-anilikoys-itan-thetikoi-sto-alkotest",
+      "title": "Χανιά: Τροχαίο με πέντε ανήλικους τα ξημερώματα – Ήταν θετικοί σε αλκοτέστ (φωτο)",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/astynomia-brady.jpg",
+      "text": "Χανιά: Τροχαίο με πέντε ανήλικους τα ξημερώματα – Ήταν θετικοί σε αλκοτέστ (φωτο)",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-22T21:22:38.929Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/trochaio-sta-chania-fotografies-apo-to-dialymeno-ochima-me-toys-pente-anilikoys-itan-thetikoi-sto-alkotest",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294249150156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294249150156174",
+          "at": "2026-12-22T21:23:01.308Z"
+        }
+      }
+    },
+    {
+      "id": "20261222212202-news-aigyptos-archaiologoi-eferan-sto-fos-sarkofagoys-poy-syndeontai-me-enan-apo-toys-gioys-toy-ramsi-v-foto",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/istoria-politismos/aigyptos-archaiologoi-eferan-sto-fos-sarkofagoys-poy-syndeontai-me-enan-apo-toys-gioys-toy-ramsi-v-foto",
+      "title": "Αίγυπτος: Αρχαιολόγοι έφεραν στο φως σαρκοφάγους που συνδέονται με έναν από τους γιους του Ραμσή Β'  (φωτό)",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/egyptian-archaeologists_arthrou.jpg",
+      "text": "Αίγυπτος: Αρχαιολόγοι έφεραν στο φως σαρκοφάγους που συνδέονται με έναν από τους γιους του Ραμσή Β'  (φωτό)",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-22T21:22:02.364Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/istoria-politismos/aigyptos-archaiologoi-eferan-sto-fos-sarkofagoys-poy-syndeontai-me-enan-apo-toys-gioys-toy-ramsi-v-foto",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294249162156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294249162156174",
+          "at": "2026-12-22T21:23:04.193Z"
+        }
+      }
     },
     {
       "id": "20261222185747-news-p-marinakis-gia-diki-ypoklopon-ola-sto-fos-kamia-sygkalypsi-kamia-mystiki-ypiresia-den-dimosiopoiei-ta-mesa-poy-echei-gia-na-kanei-ti-doyleia-tis",
@@ -4567,52 +4581,6 @@
           "id": "202690759587075_122293312322156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293312322156174",
           "at": "2026-12-15T14:44:27.554Z"
-        }
-      }
-    },
-    {
-      "id": "20261215144336-news-ereyna-toy-ite-apokalyptei-pos-epikindynoi-pathogonoi-mykites-exoydeteronoyn-tin-amyna-toy-organismoy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ygeia/ereyna-toy-ite-apokalyptei-pos-epikindynoi-pathogonoi-mykites-exoydeteronoyn-tin-amyna-toy-organismoy",
-      "title": "Έρευνα του ΙΤΕ αποκαλύπτει πώς επικίνδυνοι παθογόνοι μύκητες εξουδετερώνουν την άμυνα του οργανισμού",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/ite.jpg",
-      "text": "Έρευνα του ΙΤΕ αποκαλύπτει πώς επικίνδυνοι παθογόνοι μύκητες εξουδετερώνουν την άμυνα του οργανισμού",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-15T14:43:36.278Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ygeia/ereyna-toy-ite-apokalyptei-pos-epikindynoi-pathogonoi-mykites-exoydeteronoyn-tin-amyna-toy-organismoy",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293312394156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293312394156174",
-          "at": "2026-12-15T14:44:30.457Z"
-        }
-      }
-    },
-    {
-      "id": "20261215144308-news-maiami-synantisi-erntogan-me-ton-proedro-tis-indonisias",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/maiami-synantisi-erntogan-me-ton-proedro-tis-indonisias",
-      "title": "Μαϊάμι: Συνάντηση Ερντογάν με τον πρόεδρο της Ινδονησίας",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/g-3-1200x800.jpg",
-      "text": "Μαϊάμι: Συνάντηση Ερντογάν με τον πρόεδρο της Ινδονησίας",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-15T14:43:08.429Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/maiami-synantisi-erntogan-me-ton-proedro-tis-indonisias",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293312430156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293312430156174",
-          "at": "2026-12-15T14:44:33.762Z"
         }
       }
     }
