@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261223082208-news-thanatiforos-koronoios-xana-stin-kina-mystirio-gia-ton-poy-o-tropos-metadosis-toy-mers",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/thanatiforos-koronoios-xana-stin-kina-mystirio-gia-ton-poy-o-tropos-metadosis-toy-mers",
+      "title": "Θανατηφόρος κορωνοϊός ξανά στην Κίνα: Μυστήριο για τον ΠΟΥ ο τρόπος μετάδοσης του Mers",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/ios-tehniti-noimosini.jpg",
+      "text": "Θανατηφόρος κορωνοϊός ξανά στην Κίνα: Μυστήριο για τον ΠΟΥ ο τρόπος μετάδοσης του Mers",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-23T08:22:08.775Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/thanatiforos-koronoios-xana-stin-kina-mystirio-gia-ton-poy-o-tropos-metadosis-toy-mers"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
