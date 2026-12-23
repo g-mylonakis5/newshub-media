@@ -1,5 +1,29 @@
 [
   {
+    "id": "eyches-kai-dora-prolipsis-apo-tin-perifereia-kritis-tin-paramoni-christoygennon",
+    "title": "Ευχές και “δώρα πρόληψης” από την Περιφέρεια Κρήτης την παραμονή Χριστουγέννων",
+    "url": "https://www.newshub.gr/el/kriti/eyches-kai-dora-prolipsis-apo-tin-perifereia-kritis-tin-paramoni-christoygennon",
+    "date": "2026-12-23T09:44:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/periphereia-kretes-exoterike.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/23-12/periphereia-kretes-exoterike.jpg",
+    "summary": "Με χαμόγελα, εκπλήξεις και δώρα, η Περιφέρεια Κρήτης προχωράει και φέτος στην εκδήλωση με τίτλο «Ευχές Πρόληψης».\r\n\r\nΗ καθιερωμένη χριστουγεννιάτ...",
+    "author": null,
+    "featured": false
+  },
+  {
+    "id": "ierapetra-sovaro-trochaio-atychima-diasolinomeni-i-60chroni-meta-apo-parasyrsi-apo-michani-synelifthi-o-34chronos-odigos",
+    "title": "Ιεράπετρα - Σοβαρό τροχαίο ατύχημα: Διασωληνωμένη η 60χρονη μετά από παράσυρση από μηχανή – Συνελήφθη ο 34χρονος οδηγός",
+    "url": "https://www.newshub.gr/el/kriti/ierapetra-sovaro-trochaio-atychima-diasolinomeni-i-60chroni-meta-apo-parasyrsi-apo-michani-synelifthi-o-34chronos-odigos",
+    "date": "2026-12-23T09:36:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/asthenophoro-ape-mpe.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/23-12/asthenophoro-ape-mpe.jpg",
+    "summary": "Μάχη για τη ζωή της δίνει μια 60χρονη γυναίκα, η οποία τραυματίστηκε σοβαρά σε τροχαίο ατύχημα στην Ιεράπετρα, το μεσημέρι της Τρίτης 23 Δεκεμβρίου (ΔΕΙΤΕ ΕΔ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "syntaxeis-ianoyarioy-oloklironetai-ayrio-to-kyma-pliromon",
     "title": "Συντάξεις Ιανουαρίου: Ολοκληρώνεται αύριο το \"κύμα\" πληρωμών",
     "url": "https://www.newshub.gr/el/oikonomia/syntaxeis-ianoyarioy-oloklironetai-ayrio-to-kyma-pliromon",
@@ -9,7 +33,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/23-12/syntaxeis-poly-kalell.jpg",
     "summary": "Ξεκίνησαν το απόγευμα της 22ας Δεκεμβρίου οι πληρωμές των κύριων και επικουρικών συντάξεων για τον Ιανουάριο, με τη μικρή αύξηση 2,9% στα ποσά.\r\n\r\nΟι πληρωμέ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "kriti-synnefia-afrikaniki-skoni-kai-thermokrasia-eos-19-vathmoys-ti-kairo-tha-kanei-simera",
@@ -7220,30 +7244,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/chers.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/chers.jpg",
     "summary": "Στην προετοιμασία ενός ολοκληρωμένου επενδυτικού σχεδίου ενεργειακής αναβάθμισης, συνολικού προϋπολογισμού 8,04 εκατομμυρίων ευρώ, προχωρά ο Δήμος ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "opekepe-katadiki-tis-katerinas-papakosta-proteinei-i-eisaggeleas",
-    "title": "ΟΠΕΚΕΠΕ: Καταδίκη της Κατερίνας Παπακώστα προτείνει η Εισαγγελέας",
-    "url": "https://www.newshub.gr/el/ellada/opekepe-katadiki-tis-katerinas-papakosta-proteinei-i-eisaggeleas",
-    "date": "2026-12-18T08:35:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/nnnng.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/nnnng.jpg",
-    "summary": "Την ενοχή και των τεσσάρων κατηγορουμένων στην υπόθεση παράνομων επιχορηγήσεων μέσω ΟΠΕΚΕΠΕ, με κατηγορούμενους τη βουλευτή της Νέας Δημοκρατίας, Κατερίνα Πα...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "strimogmeno-to-pasok-meta-tin-protasi-doyka-gia-psifo-metanaston-stis-aytodioikitikes-ekloges-poioi-ton-stirizoyn",
-    "title": "Στριμωγμένο το ΠΑΣΟΚ μετά την πρόταση Δούκα για ψήφο μεταναστών στις αυτοδιοικητικές εκλογές-Ποιοι τον στηρίζουν",
-    "url": "https://www.newshub.gr/el/ellada/strimogmeno-to-pasok-meta-tin-protasi-doyka-gia-psifo-metanaston-stis-aytodioikitikes-ekloges-poioi-ton-stirizoyn",
-    "date": "2026-12-18T08:30:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/doukas_maketa.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/doukas_maketa.jpg",
-    "summary": "Ντόμινο αντιδράσεων σε όλο το πολιτικό φάσμα προκάλεσε το ψήφισμα του δήμου Αθηναίων, το οποίο ζήτησε «οι ΝΟΜΙΜΟΙ μετανάστες που ζουν, εργάζονται, πληρ...",
     "author": null,
     "featured": false
   },
