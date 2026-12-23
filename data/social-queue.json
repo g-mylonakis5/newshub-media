@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261223083124-news-eyaggelos-venizelos-ypoklopes-den-mporei-na-min-gnorize-o-prothypoyrgos-tha-itan-pio-gennaio-kai-pio-eyfyes-na-apodechtei-tin-eythyni",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/eyaggelos-venizelos-ypoklopes-den-mporei-na-min-gnorize-o-prothypoyrgos-tha-itan-pio-gennaio-kai-pio-eyfyes-na-apodechtei-tin-eythyni",
+      "title": "Ευάγγελος Βενιζέλος-Υποκλοπές: Δεν μπορεί να μην γνώριζε ο πρωθυπουργός-Θα ήταν πιο γενναίο και πιο ευφυές να αποδεχτεί την ευθύνη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/bezn.jpg",
+      "text": "Ευάγγελος Βενιζέλος-Υποκλοπές: Δεν μπορεί να μην γνώριζε ο πρωθυπουργός-Θα ήταν πιο γενναίο και πιο ευφυές να αποδεχτεί την ευθύνη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-23T08:31:24.741Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/eyaggelos-venizelos-ypoklopes-den-mporei-na-min-gnorize-o-prothypoyrgos-tha-itan-pio-gennaio-kai-pio-eyfyes-na-apodechtei-tin-eythyni"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
