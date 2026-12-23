@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261223143658-news-epta-apagoreyseis-poy-thetei-i-anthropic-stin-techniti-noimosyni",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/tech-hub/epta-apagoreyseis-poy-thetei-i-anthropic-stin-techniti-noimosyni",
-      "title": "Επτά απαγορεύσεις που θέτει η Anthropic στην τεχνητή νοημοσύνη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/ai2.jpg",
-      "text": "Επτά απαγορεύσεις που θέτει η Anthropic στην τεχνητή νοημοσύνη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-23T14:36:58.469Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/tech-hub/epta-apagoreyseis-poy-thetei-i-anthropic-stin-techniti-noimosyni"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261223143658-news-epta-apagoreyseis-poy-thetei-i-anthropic-stin-techniti-noimosyni",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/tech-hub/epta-apagoreyseis-poy-thetei-i-anthropic-stin-techniti-noimosyni",
+      "title": "Επτά απαγορεύσεις που θέτει η Anthropic στην τεχνητή νοημοσύνη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/ai2.jpg",
+      "text": "Επτά απαγορεύσεις που θέτει η Anthropic στην τεχνητή νοημοσύνη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-23T14:36:58.469Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/tech-hub/epta-apagoreyseis-poy-thetei-i-anthropic-stin-techniti-noimosyni",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294342534156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294342534156174",
+          "at": "2026-12-23T14:37:20.929Z"
+        }
+      }
     },
     {
       "id": "20261223143419-news-tin-pempti-apo-ton-iero-nao-toy-agioy-titoy-sto-irakleio-to-teleytaio-antio-sto-manoli-paravolidaki",
@@ -4573,29 +4580,6 @@
           "id": "202690759587075_122293326494156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293326494156174",
           "at": "2026-12-15T16:29:16.402Z"
-        }
-      }
-    },
-    {
-      "id": "20261215154346-news-kina-chalaronei-toys-periorismoys-ston-exoteriko-daneismo",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/kina-chalaronei-toys-periorismoys-ston-exoteriko-daneismo",
-      "title": "Κίνα: Χαλαρώνει τους περιορισμούς στον εξωτερικό δανεισμό",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/fjyygf.jpg",
-      "text": "Κίνα: Χαλαρώνει τους περιορισμούς στον εξωτερικό δανεισμό",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-15T15:43:46.567Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/kina-chalaronei-toys-periorismoys-ston-exoteriko-daneismo",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293321790156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293321790156174",
-          "at": "2026-12-15T15:44:04.013Z"
         }
       }
     }
