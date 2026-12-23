@@ -56,8 +56,8 @@
     "",
     "Ό,τι αφήσεις κενό ή σβήσεις, το αποφασίζει μόνο του το build."
   ],
-  "featured": "RWCDEmbrxYM",
-  "featuredUntil": "2026-12-23",
+  "featured": "4IwmSvp002I",
+  "featuredUntil": "2026-12-30",
   "secondary": [],
   "latest": [],
   "mustRead": [
@@ -144,6 +144,10 @@
   },
   "featuredPrev": [
     {
+      "ref": "RWCDEmbrxYM",
+      "hero": ""
+    },
+    {
       "ref": "TKY2MbRvDRQ",
       "hero": ""
     },
@@ -157,10 +161,6 @@
     },
     {
       "ref": "arthro/stelios-iatroy-epithesi-stin-esthonia-schedia-senaria-gia-ena-polemo-rosias-eyro.html",
-      "hero": ""
-    },
-    {
-      "ref": "arthro/nikolas-farantoyris-megali-katantia-tis-choras-kai-diolisthisi-to-skandalo-ton-p.html",
       "hero": ""
     }
   ],
