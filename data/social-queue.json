@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261223055215-news-allo-ena-simantiko-alyto-mathimatiko-provlima-elyse-i-techniti-noimosyni",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/tech-hub/allo-ena-simantiko-alyto-mathimatiko-provlima-elyse-i-techniti-noimosyni",
+      "title": "Άλλο ένα σημαντικό άλυτο μαθηματικό πρόβλημα, έλυσε η Τεχνητή Νοημοσύνη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/ai-mathematika.jpg",
+      "text": "Άλλο ένα σημαντικό άλυτο μαθηματικό πρόβλημα, έλυσε η Τεχνητή Νοημοσύνη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-23T05:52:15.469Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/tech-hub/allo-ena-simantiko-alyto-mathimatiko-provlima-elyse-i-techniti-noimosyni"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
