@@ -1,5 +1,21 @@
 [
   {
+    "id": "i-kyfosi-tis-mesis-ekpaideysis",
+    "title": "Η κύφωση της μέσης εκπαίδευσης",
+    "url": "https://www.newshub.gr/el/apopseis/i-kyfosi-tis-mesis-ekpaideysis",
+    "date": "2026-12-23T05:20:00.000Z",
+    "category": "Απόψεις",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/scholeia-kaerekles.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/23-12/scholeia-kaerekles.jpg",
+    "summary": "Αλήθεια, πού ξεχάστηκε εκείνη η περίφημη ιστορία για την αξιολόγηση των εκπαιδευτικών; Μάλλον κάπου στον δρόμο για τις εκλογές. Και όσοι ανησυχούν διότι δεν ...",
+    "author": {
+      "name": "Τάκης Θεοδωρόπουλος",
+      "url": "https://www.newshub.gr/el/takis-theodoropoylos",
+      "photo": "https://static.newshub.gr/files/2020/arthrografoi/theodoropoulos.jpg"
+    },
+    "featured": false
+  },
+  {
     "id": "irakleio-ayximeni-kinisi-sta-artopoieia-gia-ta-giortina-edesmata-akrivotera-kata-peripoy-10-ta-proionta-sygkratimenoi-oi-katanalotes",
     "title": "Ηράκλειο: Αυξημένη κίνηση στα αρτοποιεία για τα γιορτινά εδέσματα - Ακριβότερα κατά περίπου 10% τα προϊόντα, συγκρατημένοι οι καταναλωτές",
     "url": "https://www.newshub.gr/el/kriti/irakleio-ayximeni-kinisi-sta-artopoieia-gia-ta-giortina-edesmata-akrivotera-kata-peripoy-10-ta-proionta-sygkratimenoi-oi-katanalotes",
@@ -7229,18 +7245,6 @@
       "url": "https://www.newshub.gr/el/christoforos-papadakis",
       "photo": "https://static.newshub.gr/files/2020/arthrografoi/437541844_1861797820927193_3188064257127102048_n.jpg"
     },
-    "featured": false
-  },
-  {
-    "id": "tragodia-stin-kefalonia-nekroi-2-anilikoi-meta-apo-ptosi-aytokinitoy-sti-thalassa",
-    "title": "Τραγωδία στην Κεφαλονιά: Νεκροί 2 ανήλικοι μετά από πτώση αυτοκινήτου στη θάλασσα",
-    "url": "https://www.newshub.gr/el/ellada/tragodia-stin-kefalonia-nekroi-2-anilikoi-meta-apo-ptosi-aytokinitoy-sti-thalassa",
-    "date": "2026-12-18T05:00:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/autokineto-thalassa.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/autokineto-thalassa.jpg",
-    "summary": "Σκηνές αρχαίας τραγωδίας εκτυλίχθηκαν τα ξημερώματα της Παρασκευής (18.12.2026) στην Κεφαλονιά, μετά από πτώση αυτοκινήτου με 4 επιβαίνοντες στην θάλασσα.\r\n\r...",
-    "author": null,
     "featured": false
   },
   {
