@@ -16,6 +16,7 @@ const fs = require('fs');
 const path = require('path');
 
 const { oleOiLexeis, gymno, katharo } = require('./4-psalidi.js');
+const epilogi = require('./b1-epilogi.js');
 
 // ---------------------------------------------------------------------
 // Τα όρια
@@ -333,6 +334,12 @@ function main() {
   });
 
   console.log(`Γράφτηκε: ${exodos}`);
+
+  // Και η σελίδα για τον άνθρωπο. Η λίστα στην οθόνη είναι για εμάς
+  // όσο φτιάχνουμε· ο υπάλληλος δεν ανοίγει κονσόλα.
+  const fakelos = path.dirname(eisodos);
+  const selida = epilogi.grapse(fakelos, { ypopsifia, metrisi }, path.basename(fakelos));
+  console.log(`Σελίδα επιλογής: ${selida}`);
 }
 
 if (require.main === module) main();
