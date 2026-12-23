@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261223060659-news-diki-predator-ta-apodeiktika-ntilian-i-siopi-kontoleonta-kai-i-metopiki-kyvernisis-antipoliteysis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/diki-predator-ta-apodeiktika-ntilian-i-siopi-kontoleonta-kai-i-metopiki-kyvernisis-antipoliteysis",
-      "title": "Δίκη Predator: Τα αποδεικτικά Ντίλιαν, η σιωπή Κοντολέοντα και η μετωπική κυβέρνησης-αντιπολίτευσης",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/5514691-768x513.jpg",
-      "text": "Δίκη Predator: Τα αποδεικτικά Ντίλιαν, η σιωπή Κοντολέοντα και η μετωπική κυβέρνησης-αντιπολίτευσης",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-23T06:06:59.588Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/ellada/diki-predator-ta-apodeiktika-ntilian-i-siopi-kontoleonta-kai-i-metopiki-kyvernisis-antipoliteysis"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261223060659-news-diki-predator-ta-apodeiktika-ntilian-i-siopi-kontoleonta-kai-i-metopiki-kyvernisis-antipoliteysis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/diki-predator-ta-apodeiktika-ntilian-i-siopi-kontoleonta-kai-i-metopiki-kyvernisis-antipoliteysis",
+      "title": "Δίκη Predator: Τα αποδεικτικά Ντίλιαν, η σιωπή Κοντολέοντα και η μετωπική κυβέρνησης-αντιπολίτευσης",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/5514691-768x513.jpg",
+      "text": "Δίκη Predator: Τα αποδεικτικά Ντίλιαν, η σιωπή Κοντολέοντα και η μετωπική κυβέρνησης-αντιπολίτευσης",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-23T06:06:59.588Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ellada/diki-predator-ta-apodeiktika-ntilian-i-siopi-kontoleonta-kai-i-metopiki-kyvernisis-antipoliteysis",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294292506156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294292506156174",
+          "at": "2026-12-23T06:07:19.341Z"
+        }
+      }
     },
     {
       "id": "20261223055251-news-mprant-pit-apokathista-ti-schesi-me-ta-paidia-toy-vinteo",
@@ -4573,29 +4580,6 @@
           "id": "202690759587075_122293317590156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293317590156174",
           "at": "2026-12-15T15:17:57.509Z"
-        }
-      }
-    },
-    {
-      "id": "20261215151627-news-epekteinetai-i-epidotisi-kaysimon-mechri-tis-7-ianoyarioy-2027-eos-40-lepta-to-litro-sto-petrelaio-thermansis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/epekteinetai-i-epidotisi-kaysimon-mechri-tis-7-ianoyarioy-2027-eos-40-lepta-to-litro-sto-petrelaio-thermansis",
-      "title": "Επεκτείνεται η επιδότηση καυσίμων μέχρι τις 7 Ιανουαρίου 2027 - Έως 40 λεπτά το λίτρο στο πετρέλαιο θέρμανσης",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/epidoma-thermansis-kalorifer-xeria1.jpg",
-      "text": "Επεκτείνεται η επιδότηση καυσίμων μέχρι τις 7 Ιανουαρίου 2027 - Έως 40 λεπτά το λίτρο στο πετρέλαιο θέρμανσης",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-15T15:16:27.039Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/epekteinetai-i-epidotisi-kaysimon-mechri-tis-7-ianoyarioy-2027-eos-40-lepta-to-litro-sto-petrelaio-thermansis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293317338156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293317338156174",
-          "at": "2026-12-15T15:16:46.397Z"
         }
       }
     }
