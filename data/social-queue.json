@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261223082557-news-telesigrafo-ton-ipa-stin-eyropi-choris-symfonia-me-ton-poytin-den-tha-prostateysoyme-tin-oykrania",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/telesigrafo-ton-ipa-stin-eyropi-choris-symfonia-me-ton-poytin-den-tha-prostateysoyme-tin-oykrania",
+      "title": "Τελεσίγραφο των ΗΠΑ στην Ευρώπη: Χωρίς συμφωνία με τον Πούτιν, δεν θα προστατεύσουμε την Ουκρανία",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/d08d8fa5-ap26313600090835.jpg",
+      "text": "Τελεσίγραφο των ΗΠΑ στην Ευρώπη: Χωρίς συμφωνία με τον Πούτιν, δεν θα προστατεύσουμε την Ουκρανία",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-23T08:25:57.458Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/telesigrafo-ton-ipa-stin-eyropi-choris-symfonia-me-ton-poytin-den-tha-prostateysoyme-tin-oykrania"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
