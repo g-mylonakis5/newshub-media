@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261223055215-news-allo-ena-simantiko-alyto-mathimatiko-provlima-elyse-i-techniti-noimosyni",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/tech-hub/allo-ena-simantiko-alyto-mathimatiko-provlima-elyse-i-techniti-noimosyni",
-      "title": "Άλλο ένα σημαντικό άλυτο μαθηματικό πρόβλημα, έλυσε η Τεχνητή Νοημοσύνη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/ai-mathematika.jpg",
-      "text": "Άλλο ένα σημαντικό άλυτο μαθηματικό πρόβλημα, έλυσε η Τεχνητή Νοημοσύνη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-23T05:52:15.469Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/tech-hub/allo-ena-simantiko-alyto-mathimatiko-provlima-elyse-i-techniti-noimosyni"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261223055215-news-allo-ena-simantiko-alyto-mathimatiko-provlima-elyse-i-techniti-noimosyni",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/tech-hub/allo-ena-simantiko-alyto-mathimatiko-provlima-elyse-i-techniti-noimosyni",
+      "title": "Άλλο ένα σημαντικό άλυτο μαθηματικό πρόβλημα, έλυσε η Τεχνητή Νοημοσύνη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/ai-mathematika.jpg",
+      "text": "Άλλο ένα σημαντικό άλυτο μαθηματικό πρόβλημα, έλυσε η Τεχνητή Νοημοσύνη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-23T05:52:15.469Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/tech-hub/allo-ena-simantiko-alyto-mathimatiko-provlima-elyse-i-techniti-noimosyni",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294289374156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294289374156174",
+          "at": "2026-12-23T05:52:38.035Z"
+        }
+      }
     },
     {
       "id": "20261223054836-news-katakoryfi-ayxisi-sta-kroysmata-gripis-kai-koronoioy-dekaplasio-to-iiko-fortio-sta-lymata-se-schesi-me-persi",
@@ -4574,29 +4581,6 @@
           "id": "202690759587075_122293316318156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293316318156174",
           "at": "2026-12-15T15:10:44.722Z"
-        }
-      }
-    },
-    {
-      "id": "20261215150647-news-tameio-anakampsis-prasino-fos-tis-komision-gia-11-32-dis-eyro-stin-ellada-sto-100-i-aporrofisi-kondylion",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/tameio-anakampsis-prasino-fos-tis-komision-gia-11-32-dis-eyro-stin-ellada-sto-100-i-aporrofisi-kondylion",
-      "title": "Ταμείο Ανάκαμψης: «Πράσινο φως» της Κομισιόν για 11,32 δισ. ευρώ στην Ελλάδα - Στο 100% η απορρόφηση κονδυλίων",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/comission_arthro.jpg",
-      "text": "Ταμείο Ανάκαμψης: «Πράσινο φως» της Κομισιόν για 11,32 δισ. ευρώ στην Ελλάδα - Στο 100% η απορρόφηση κονδυλίων",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-15T15:06:47.901Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/tameio-anakampsis-prasino-fos-tis-komision-gia-11-32-dis-eyro-stin-ellada-sto-100-i-aporrofisi-kondylion",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293315940156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293315940156174",
-          "at": "2026-12-15T15:07:06.463Z"
         }
       }
     }
