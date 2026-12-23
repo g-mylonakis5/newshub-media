@@ -1,5 +1,17 @@
 [
   {
+    "id": "dimotiki-agora-chanion-30-000-eyro-se-kathe-epicheirisi-gia-tin-epanegkatastasi-tis-aforologiti-kai-akatascheti-i-enischysi-1",
+    "title": "Δημοτική Αγορά Χανίων: 30.000 ευρώ σε κάθε επιχείρηση για την επανεγκατάστασή της-Αφορολόγητη και ακατάσχετη η ενίσχυση",
+    "url": "https://www.newshub.gr/el/kriti/dimotiki-agora-chanion-30-000-eyro-se-kathe-epicheirisi-gia-tin-epanegkatastasi-tis-aforologiti-kai-akatascheti-i-enischysi-1",
+    "date": "2026-12-23T16:35:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/dhmotikh-agora-xanion2.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/23-12/dhmotikh-agora-xanion2.jpg",
+    "summary": "Παρατείνεται για έναν ακόμη χρόνο, έως τις 31 Δεκεμβρίου 2027, το πλαφόν 3% στις αυξήσεις των εμπορικών και επαγγελματικών μισθωμάτων, με ρύθμιση του Υπουργε...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "christoygenniatiki-dianomi-trofimon-kai-eidon-protis-anagkis-apo-to-koinoniko-pantopoleio-toy-dimoy-platania",
     "title": "Χριστουγεννιάτικη διανομή τροφίμων και ειδών πρώτης ανάγκης από το Κοινωνικό Παντοπωλείο του Δήμου Πλατανιά",
     "url": "https://www.newshub.gr/el/kriti/christoygenniatiki-dianomi-trofimon-kai-eidon-protis-anagkis-apo-to-koinoniko-pantopoleio-toy-dimoy-platania",
@@ -153,7 +165,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/23-12/screenshot-2026-12-23-140510bgsfr.jpg",
     "summary": "Την κράτηση και την προσαγωγή του Γρηγόρη Δημητριάδη ενώπιον του εισαγγελέα διέταξε το δικαστήριο στη δίκη για την υπόθεση των υποκλοπών, μετά την επανειλημμ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "protochroniatiki-synaylia-me-ti-symfoniki-orchistra-kyproy-sto-politistiko-synedriako-kentro-irakleioy-1",
@@ -7228,18 +7240,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/astynomiaxtthy.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/astynomiaxtthy.jpg",
     "summary": "Μέσα σε ένα λούτρινο αρκουδάκι, στο πίσω μέρος καθίσματος αυτοκινήτου, έκρυβε 290 γραμμάρια κατεργασμένης κάνναβης, σε μορφή «σοκολάτας», 50χρονο...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "mpoyfidis-exoflise-2-38-ekat-eyro-ston-eopyy-gia-ti-feromeni-zimia",
-    "title": "Μπουφίδης: Εξόφλησε 2,38 εκατ. ευρώ στον ΕΟΠΥΥ για τη φερόμενη ζημία",
-    "url": "https://www.newshub.gr/el/ellada/mpoyfidis-exoflise-2-38-ekat-eyro-ston-eopyy-gia-ti-feromeni-zimia",
-    "date": "2026-12-18T14:18:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/bennett.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/bennett.jpg",
-    "summary": "Στην ολοσχερή εξόφληση του ποσού που φέρεται να αντιστοιχεί στη ζημία σε βάρος του ΕΟΠΥΥ προχώρησε ο Νίκος Μπουφίδης, καταβάλλοντας συνολικά 2.384.312,59 ευρ...",
     "author": null,
     "featured": false
   },
