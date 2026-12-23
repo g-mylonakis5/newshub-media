@@ -59,7 +59,17 @@
   "featured": "RWCDEmbrxYM",
   "featuredUntil": "2026-12-30",
   "secondary": [],
-  "latest": [],
+  "latest": [
+    "video/Ua1vt-5sbog-tzina-apostolaki-stratiotiko-sengken-i-afetiria.html",
+    "episode/20308550-o-giorgos-voulgarakis-sto-newshub-avtodynamia-mono-me.html",
+    "video/zuVqff4pl5E-venizeleio-kampanaki-gia-tin-ypostelechosi-zitoun.html",
+    "episode/20308397-o-75chronos-marathonodromos-apo-tin-kriti-stelnei.html",
+    "episode/20303071-i-kriti-kai-oi-megales-dynameis-apo-tis-epanastaseis.html",
+    "episode/20302115-apo-ton-mesopolemo-stin-evropaiki-enosi-o-giannis.html",
+    "episode/20301315-skandala-kai-syntagmatiki-ektropi-o-vios-tis.html",
+    "episode/20295922-polemos-me-techniti-krisi-to-nato-i-stratigiki-tou.html",
+    "episode/20301311-kyvernisi-se-fthora-krisimo-an-oi-ypoklopes-telika.html"
+  ],
   "mustRead": [
     "https://www.newshub.gr/el/oikonomia/ymnoi-tis-washington-post-gia-tin-elliniki-oikonomia-ti-mporei-na-didachthei-o-kosmos-apo-tin-poreia-tis",
     "https://www.newshub.gr/el/kriti/sta-leyka-oreines-perioches-tis-kritis-omorfes-eikones-apo-ano-asites-se-ypsometro-1-100-metron",
@@ -103,6 +113,12 @@
     ],
     "Buzzsprout-20235067": [
       "Υγεία"
+    ],
+    "4IwmSvp002I": [
+      "Πολιτική"
+    ],
+    "Buzzsprout-20314157": [
+      "Γεωπολιτική"
     ]
   },
   "featuredTopics": [],
@@ -128,14 +144,7 @@
       "3CZp2A-sKeM": "2026-11-12T22:46:09.499Z"
     }
   },
-  "opinions": [
-    "https://www.newshub.gr/el/apopseis/oykrania-2027-i-eirini-poy-kathysterei-i-eyropi-poy-aytapatatai-kai-o-polemos-poy-den-mporei-na-kerdithei",
-    "https://www.newshub.gr/el/apopseis/pos-didasketai-to-polytechneio",
-    "https://www.newshub.gr/el/apopseis/i-moysiki-einai-oikoymeniki-den-gnorizei-teichi-kai-synora",
-    "https://www.newshub.gr/el/apopseis/pos-i-ellada-mporei-na-akyrosei-ti-galazia-patrida",
-    "https://www.newshub.gr/el/apopseis/i-apeleytherosi-kai-o-apoichos-tis-katochis",
-    "https://www.newshub.gr/el/apopseis/i-krisi-einai-vathyteri-apo-ton-tramp-oi-esoterikes-diaireseis-kai-oi-pagkosmioi-kindynoi"
-  ],
+  "opinions": [],
   "categoryPicks": {
     "kriti": [
       "4clF6NWNtso",
@@ -165,9 +174,6 @@
     }
   ],
   "hidden": {
-    "opinions": {
-      "https://www.newshub.gr/el/apopseis/israil-ilthe-i-ora-tis-politikis-anatropis-toy-netaniachoy": "2026-12-12T08:44:21.495Z"
-    },
     "mustRead": {
       "https://www.newshub.gr/el/oikonomia/i-oikonomia-anaptyssetai-alla-ta-noikokyria-chanoyn-eisodima": "2026-12-07T12:39:40.410Z",
       "https://www.newshub.gr/el/kriti/irakleio-prasino-fos-gia-1-2-ekat-eyro-sto-eaki-nea-pisina-25-metron-kai-anavathmisi-tis-yfistamenis": "2026-12-07T12:39:59.890Z",
