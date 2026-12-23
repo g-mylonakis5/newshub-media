@@ -1,5 +1,17 @@
 [
   {
+    "id": "petrokefali-simera-i-kideia-toy-26chronoy-erion-poy-skotothike-sto-thanatiforo-trochaio",
+    "title": "Πετροκεφάλι: Σήμερα η κηδεία του 26χρονου Εριόν που σκοτώθηκε στο θανατηφόρο τροχαίο",
+    "url": "https://www.newshub.gr/el/kriti/petrokefali-simera-i-kideia-toy-26chronoy-erion-poy-skotothike-sto-thanatiforo-trochaio",
+    "date": "2026-12-23T07:00:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/erion-mousakou-trochaio.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/23-12/erion-mousakou-trochaio.jpg",
+    "summary": "Βαρύ είναι το κλίμα στο Πετροκεφάλι της Μεσαράς, όπου σήμερα, Τετάρτη 23 Δεκεμβρίου, συγγενείς και φίλοι θα αποχαιρετήσουν τον 26χρονο Εριόν Ελευθέριο Μουσάκ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "irakleio-paremvasi-karamalaki-gia-tis-nees-paidikes-chares-zita-apantiseis-gia-kostos-kai-syntirisi",
     "title": "Ηράκλειο: Παρέμβαση Καραμαλάκη για τις νέες παιδικές χαρές – Ζητά απαντήσεις για κόστος και συντήρηση",
     "url": "https://www.newshub.gr/el/kriti/irakleio-paremvasi-karamalaki-gia-tis-nees-paidikes-chares-zita-apantiseis-gia-kostos-kai-syntirisi",
@@ -149,7 +161,7 @@
       "url": "https://www.newshub.gr/el/andreas-kritsotakis",
       "photo": "https://static.newshub.gr/files/2020/arthrografoi/kritsotakis.jpg"
     },
-    "featured": true
+    "featured": false
   },
   {
     "id": "i-fotografia-tis-chronias-apo-ti-unicef-o-10chronos-poy-koyvala-sto-prosopo-toy-tis-pliges-toy-polemoy-stin-oykrania",
@@ -7228,18 +7240,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/kairo.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/kairo.jpg",
     "summary": "Με σχετικά ήπιες καιρικές συνθήκες, αλλά με αρκετό κρύο τις πρωινές ώρες στα ηπειρωτικά, θα κυλήσει η Παρασκευή 18 Δεκεμβρίου στη χώρα μας.\r\n\r\nΗ εικόνα του κ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "ena-periergo-fainomeno-ston-oyrano-magnitise-to-vlemma-se-arketes-perioches-tis-kritis-ta-ximeroma-foto",
-    "title": "Ένα περίεργο φαινόμενο στον ουρανό μαγνήτισε το βλέμμα σε αρκετές περιοχές της Κρήτης τα ξημέρωμα (Φωτο)",
-    "url": "https://www.newshub.gr/el/kriti/ena-periergo-fainomeno-ston-oyrano-magnitise-to-vlemma-se-arketes-perioches-tis-kritis-ta-ximeroma-foto",
-    "date": "2026-12-18T06:15:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/2.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/2.jpg",
-    "summary": "Ένα ιδιαίτερο μετεωρολογικό φαινόμενο μαγνήτισε το βλέμμα πολλών ανθρώπων σε διαφορετικές περιοχές της Κρήτης σήμερα το ξημέρωμα.\r\n\r\nΜε αναρτήσεις από τον Άγ...",
     "author": null,
     "featured": false
   },
