@@ -1,6 +1,54 @@
 {
   "posts": [
     {
+      "id": "20261223082819-news-kratiste-metrita-gia-72-ores-i-proeidopoiisi-tis-ekt-gia-tis-kyvernoepitheseis-stis-trapezes",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/kratiste-metrita-gia-72-ores-i-proeidopoiisi-tis-ekt-gia-tis-kyvernoepitheseis-stis-trapezes",
+      "title": "«Κρατήστε μετρητά για 72 ώρες»: Η προειδοποίηση της ΕΚΤ για τις κυβερνοεπιθέσεις στις τράπεζες",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/cash_euros.jpg",
+      "text": "«Κρατήστε μετρητά για 72 ώρες»: Η προειδοποίηση της ΕΚΤ για τις κυβερνοεπιθέσεις στις τράπεζες",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-23T08:28:19.308Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/kratiste-metrita-gia-72-ores-i-proeidopoiisi-tis-ekt-gia-tis-kyvernoepitheseis-stis-trapezes"
+    },
+    {
+      "id": "20261223082728-news-thlipsi-sti-mesara-gia-to-thanato-se-trochaio-toy-26chronoy-athliti-erion-moysakoy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/thlipsi-sti-mesara-gia-to-thanato-se-trochaio-toy-26chronoy-athliti-erion-moysakoy",
+      "title": "Θλίψη στη Μεσαρά για το θάνατο σε τροχαίο του 26χρονου αθλητή Εριόν Μουσάκου",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/erion.jpg",
+      "text": "Θλίψη στη Μεσαρά για το θάνατο σε τροχαίο του 26χρονου αθλητή Εριόν Μουσάκου",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-23T08:27:28.324Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/thlipsi-sti-mesara-gia-to-thanato-se-trochaio-toy-26chronoy-athliti-erion-moysakoy"
+    },
+    {
+      "id": "20261223082659-news-h-crediabank-elave-tis-epoptikes-egkriseis-gia-tin-exagora-tis-hsbc-malta",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/h-crediabank-elave-tis-epoptikes-egkriseis-gia-tin-exagora-tis-hsbc-malta",
+      "title": "H Crediabank έλαβε τις εποπτικές εγκρίσεις για την εξαγορά της Hsbc Malta",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/crediabank.jpg",
+      "text": "H Crediabank έλαβε τις εποπτικές εγκρίσεις για την εξαγορά της Hsbc Malta",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-23T08:26:59.028Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/h-crediabank-elave-tis-epoptikes-egkriseis-gia-tin-exagora-tis-hsbc-malta"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -15,52 +63,6 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
-    },
-    {
-      "id": "20261223082728-news-thlipsi-sti-mesara-gia-to-thanato-se-trochaio-toy-26chronoy-athliti-erion-moysakoy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/thlipsi-sti-mesara-gia-to-thanato-se-trochaio-toy-26chronoy-athliti-erion-moysakoy",
-      "title": "Θλίψη στη Μεσαρά για το θάνατο σε τροχαίο του 26χρονου αθλητή Εριόν Μουσάκου",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/erion.jpg",
-      "text": "Θλίψη στη Μεσαρά για το θάνατο σε τροχαίο του 26χρονου αθλητή Εριόν Μουσάκου",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-23T08:27:28.324Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/thlipsi-sti-mesara-gia-to-thanato-se-trochaio-toy-26chronoy-athliti-erion-moysakoy",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294305550156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294305550156174",
-          "at": "2026-12-23T08:28:02.014Z"
-        }
-      }
-    },
-    {
-      "id": "20261223082659-news-h-crediabank-elave-tis-epoptikes-egkriseis-gia-tin-exagora-tis-hsbc-malta",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/h-crediabank-elave-tis-epoptikes-egkriseis-gia-tin-exagora-tis-hsbc-malta",
-      "title": "H Crediabank έλαβε τις εποπτικές εγκρίσεις για την εξαγορά της Hsbc Malta",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/crediabank.jpg",
-      "text": "H Crediabank έλαβε τις εποπτικές εγκρίσεις για την εξαγορά της Hsbc Malta",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-23T08:26:59.028Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/h-crediabank-elave-tis-epoptikes-egkriseis-gia-tin-exagora-tis-hsbc-malta",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294305562156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294305562156174",
-          "at": "2026-12-23T08:28:04.547Z"
-        }
-      }
     },
     {
       "id": "20261223082557-news-telesigrafo-ton-ipa-stin-eyropi-choris-symfonia-me-ton-poytin-den-tha-prostateysoyme-tin-oykrania",
@@ -4580,6 +4582,52 @@
           "id": "202690759587075_122293320752156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293320752156174",
           "at": "2026-12-15T15:34:39.821Z"
+        }
+      }
+    },
+    {
+      "id": "20261215153315-news-chania-synelifthi-axiomatikos-toy-polemikoy-naytikoy-gia-revenge-porn",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/chania-synelifthi-axiomatikos-toy-polemikoy-naytikoy-gia-revenge-porn",
+      "title": "Χανιά: Συνελήφθη αξιωματικός του Πολεμικού Ναυτικού για Revenge Porn",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/kompiouter.jpg",
+      "text": "Χανιά: Συνελήφθη αξιωματικός του Πολεμικού Ναυτικού για Revenge Porn",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-15T15:33:15.551Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/chania-synelifthi-axiomatikos-toy-polemikoy-naytikoy-gia-revenge-porn",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293320554156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293320554156174",
+          "at": "2026-12-15T15:33:33.596Z"
+        }
+      }
+    },
+    {
+      "id": "20261215153048-news-ecofin-ayxisi-foron-sta-tsigara-forologisi-gia-proti-fora-sta-ilektronika-tsigara",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/ecofin-ayxisi-foron-sta-tsigara-forologisi-gia-proti-fora-sta-ilektronika-tsigara",
+      "title": "Ecofin: Αύξηση φόρων στα τσιγάρα – Φορολόγηση για πρώτη φορά στα ηλεκτρονικά τσιγάρα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/kapnika.jpg",
+      "text": "Ecofin: Αύξηση φόρων στα τσιγάρα – Φορολόγηση για πρώτη φορά στα ηλεκτρονικά τσιγάρα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-15T15:30:48.236Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/ecofin-ayxisi-foron-sta-tsigara-forologisi-gia-proti-fora-sta-ilektronika-tsigara",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293320386156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293320386156174",
+          "at": "2026-12-15T15:31:17.769Z"
         }
       }
     }
