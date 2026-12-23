@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261223054836-news-katakoryfi-ayxisi-sta-kroysmata-gripis-kai-koronoioy-dekaplasio-to-iiko-fortio-sta-lymata-se-schesi-me-persi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ygeia/katakoryfi-ayxisi-sta-kroysmata-gripis-kai-koronoioy-dekaplasio-to-iiko-fortio-sta-lymata-se-schesi-me-persi",
+      "title": "Κατακόρυφη αύξηση στα κρούσματα γρίπης και κορωνοϊού- Δεκαπλάσιο το ιικό φορτίο στα λύματα σε σχέση με πέρσι",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/gripe.jpg",
+      "text": "Κατακόρυφη αύξηση στα κρούσματα γρίπης και κορωνοϊού- Δεκαπλάσιο το ιικό φορτίο στα λύματα σε σχέση με πέρσι",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-23T05:48:36.363Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ygeia/katakoryfi-ayxisi-sta-kroysmata-gripis-kai-koronoioy-dekaplasio-to-iiko-fortio-sta-lymata-se-schesi-me-persi"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
