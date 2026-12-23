@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261223143419-news-tin-pempti-apo-ton-iero-nao-toy-agioy-titoy-sto-irakleio-to-teleytaio-antio-sto-manoli-paravolidaki",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/tin-pempti-apo-ton-iero-nao-toy-agioy-titoy-sto-irakleio-to-teleytaio-antio-sto-manoli-paravolidaki",
+      "title": "Την Πέμπτη από τον Ιερό ναό του Αγίου Τίτου στο Ηράκλειο το τελευταίο αντίο στο Μανώλη Παραβολιδάκη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/parabolidakes.jpg",
+      "text": "Την Πέμπτη από τον Ιερό ναό του Αγίου Τίτου στο Ηράκλειο το τελευταίο αντίο στο Μανώλη Παραβολιδάκη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-23T14:34:19.773Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kriti/tin-pempti-apo-ton-iero-nao-toy-agioy-titoy-sto-irakleio-to-teleytaio-antio-sto-manoli-paravolidaki"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
