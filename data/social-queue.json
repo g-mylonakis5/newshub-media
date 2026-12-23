@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261223082728-news-thlipsi-sti-mesara-gia-to-thanato-se-trochaio-toy-26chronoy-athliti-erion-moysakoy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/thlipsi-sti-mesara-gia-to-thanato-se-trochaio-toy-26chronoy-athliti-erion-moysakoy",
+      "title": "Θλίψη στη Μεσαρά για το θάνατο σε τροχαίο του 26χρονου αθλητή Εριόν Μουσάκου",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/erion.jpg",
+      "text": "Θλίψη στη Μεσαρά για το θάνατο σε τροχαίο του 26χρονου αθλητή Εριόν Μουσάκου",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-23T08:27:28.324Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/thlipsi-sti-mesara-gia-to-thanato-se-trochaio-toy-26chronoy-athliti-erion-moysakoy"
+    },
+    {
       "id": "20261223082659-news-h-crediabank-elave-tis-epoptikes-egkriseis-gia-tin-exagora-tis-hsbc-malta",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/oikonomia/h-crediabank-elave-tis-epoptikes-egkriseis-gia-tin-exagora-tis-hsbc-malta",
