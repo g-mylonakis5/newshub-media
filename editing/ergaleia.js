@@ -109,6 +109,12 @@ function trexe(cmd, args, { siopi = false } = {}) {
     stdio: siopi ? ['ignore', 'pipe', 'pipe'] : 'inherit',
     encoding: 'utf8',
     maxBuffer: 64 * 1024 * 1024,
+    // Το Python στα Windows διαλέγει κωδικοποίηση από την κονσόλα. Όταν
+    // η έξοδος πάει σε αρχείο ή σε άλλη εντολή, διαλέγει cp1252 — και
+    // το πρώτο ελληνικό print πετάει UnicodeEncodeError, πριν καν
+    // αρχίσει η δουλειά. Δύο λεπτά απομαγνητοφώνησης χάθηκαν έτσι
+    // στις 22 Δεκ 2026. Μία γραμμή το λύνει για όλα τα εργαλεία.
+    env: { ...process.env, PYTHONIOENCODING: 'utf-8' },
   });
 
   if (r.error) throw new Error(`${path.basename(cmd)}: ${r.error.message}`);
