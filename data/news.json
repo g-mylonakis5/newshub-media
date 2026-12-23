@@ -1,5 +1,29 @@
 [
   {
+    "id": "giorgos-sfakianakis-metanasteytiko-oi-arithmoi-ayxanontai-oi-anagkes-megalonoyn-oi-apofaseis-kathysteroyn",
+    "title": "Γιώργος Σφακιανάκης: Μεταναστευτικό - Οι αριθμοί αυξάνονται, οι ανάγκες μεγαλώνουν, οι αποφάσεις καθυστερούν",
+    "url": "https://www.newshub.gr/el/kriti/giorgos-sfakianakis-metanasteytiko-oi-arithmoi-ayxanontai-oi-anagkes-megalonoyn-oi-apofaseis-kathysteroyn",
+    "date": "2026-12-23T20:58:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/sfakianakis.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/23-12/sfakianakis.jpg",
+    "summary": "Έντονο προβληματισμό για τη διαχείριση των αυξημένων μεταναστευτικών ροών στην Κρήτη και τις αντοχές του προσωπικού εκφράζει με νέα του ανάρτηση ο Πρόεδρος τ...",
+    "author": null,
+    "featured": false
+  },
+  {
+    "id": "aigio-den-prokeitai-gia-aplo-atychima-ti-ischyrizetai-o-pappoys-toy-vrefoys-gia-ton-thanato-toy-oi-anafores-se-mayri-mageia-kai-voyntoy",
+    "title": "Αίγιο: «Δεν πρόκειται για απλό ατύχημα» -Τι ισχυρίζεται ο παππούς του βρέφους για τον θάνατό του, οι αναφορές σε μαύρη μαγεία και βουντού",
+    "url": "https://www.newshub.gr/el/ellada/aigio-den-prokeitai-gia-aplo-atychima-ti-ischyrizetai-o-pappoys-toy-vrefoys-gia-ton-thanato-toy-oi-anafores-se-mayri-mageia-kai-voyntoy",
+    "date": "2026-12-23T20:58:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/morooooooooooo.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/23-12/morooooooooooo.jpg",
+    "summary": "Σοβαρές υπόνοιες για εγκληματική ενέργεια στην υπόθεση του νεκρού βρέφους στο Αίγιο εκφράζει ο πατέρας του συντρόφου της 38χρονης.\r\n\r\nΠαράλληλα, κάνει αναφορ...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "ispania-i-kagietana-alvareth-de-toledo-exelegi-proedros-tis-voylis-poia-einai",
     "title": "Ισπανία: Η Καγιετάνα Άλβαρεθ δε Τολέδο εξελέγη πρόεδρος της Βουλής - Ποια είναι",
     "url": "https://www.newshub.gr/el/geopolitiki/ispania-i-kagietana-alvareth-de-toledo-exelegi-proedros-tis-voylis-poia-einai",
@@ -7216,30 +7240,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/astynomia-domh-athanaton.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/astynomia-domh-athanaton.jpg",
     "summary": "Έντονη είναι η κινητικότητα που παρατηρείται στη Δομή των Αθανάτων με την παρουσία των αστυνομικών δυνάμεων να ενισχύεται.\r\n\r\n\r\n\r\nΑιτία δεν είναι άλλη από το...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "pagni-ede-meta-tin-kataggelia-tis-miteras-toy-20chronoy-poy-echase-tria-dachtyla",
-    "title": "ΠΑΓΝΗ: ΕΔΕ μετά την καταγγελία της μητέρας του 20χρονου που έχασε τρία δάχτυλα",
-    "url": "https://www.newshub.gr/el/kriti/pagni-ede-meta-tin-kataggelia-tis-miteras-toy-20chronoy-poy-echase-tria-dachtyla",
-    "date": "2026-12-18T17:55:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/pagnehy.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/pagnehy.jpg",
-    "summary": "Τη διενέργεια Ένορκης Διοικητικής Εξέτασης (ΕΔΕ) στο ΠΑΓΝΗ διέταξε ο Διοικητής του νοσηλευτικού ιδρύματος, Γιώργος Χαλκιαδάκης, μετά την καταγγελία μητέρας, ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "diplo-chtypima-tis-aade-kataschethikan-390-kila-kannavis-apo-ton-kanada-cheiropedes-se-oikogeneiaki-symmoria",
-    "title": "Διπλό «χτύπημα» της ΑΑΔΕ: Κατασχέθηκαν 390 κιλά κάνναβης από τον Καναδά-Χειροπέδες σε «οικογενειακή» συμμορία",
-    "url": "https://www.newshub.gr/el/ellada/diplo-chtypima-tis-aade-kataschethikan-390-kila-kannavis-apo-ton-kanada-cheiropedes-se-oikogeneiaki-symmoria",
-    "date": "2026-12-18T17:47:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/maketa-narkotika-1.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/maketa-narkotika-1.jpg",
-    "summary": "Δύο διαφορετικές υποθέσεις λαθρεμπορίου και διακίνησης κάνναβης αποκάλυψαν οι ελεγκτές του ΔΕΟΣ της ΑΑΔΕ, κατασχέτοντας συνολικά 390 κιλά κατεργασμένης κάννα...",
     "author": null,
     "featured": false
   },
