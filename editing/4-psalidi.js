@@ -527,4 +527,7 @@ if (require.main === module) main();
 
 module.exports = {
   vresKopes, kratimena, kopseMeFfmpeg, fakelosEntasis, orio, main,
+  // Τις θέλει και η αλυσίδα Β (αποσπάσματα για reels). Ένα αντίγραφο
+  // θα χώριζε δρόμους με το πρωτότυπο χωρίς να το πάρει κανείς είδηση.
+  oleOiLexeis, gymno, katharo,
 };
