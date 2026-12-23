@@ -1,5 +1,21 @@
 [
   {
+    "id": "kostas-vardavas-sto-newshub-gr-i-eklogi-toy-panagioti-fasoyla-simatodotei-ena-neo-xekinima-kai-gia-to-kritiko-mpasket",
+    "title": "Κώστας Βαρδαβάς στο Newshub.gr: Η εκλογή του Παναγιώτη Φασούλα σηματοδοτεί ένα νέο ξεκίνημα και για το κρητικό μπάσκετ",
+    "url": "https://www.newshub.gr/el/kriti/kostas-vardavas-sto-newshub-gr-i-eklogi-toy-panagioti-fasoyla-simatodotei-ena-neo-xekinima-kai-gia-to-kritiko-mpasket",
+    "date": "2026-12-23T05:00:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/937649034_1712358934017778_2430642010189751845_n.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/23-12/937649034_1712358934017778_2430642010189751845_n.jpg",
+    "summary": "H εκλογική νίκη του Παναγιώτη Φασούλα που σηματοδοτεί την επόμενη - ελπιδοφόρα - μέρα για το ελληνικό μπάσκετ, είχε και «άρωμα» Κρήτης. Ο Κώστας ...",
+    "author": {
+      "name": "Ανδρέας Κριτσωτάκης",
+      "url": "https://www.newshub.gr/el/andreas-kritsotakis",
+      "photo": "https://static.newshub.gr/files/2020/arthrografoi/kritsotakis.jpg"
+    },
+    "featured": true
+  },
+  {
     "id": "i-fotografia-tis-chronias-apo-ti-unicef-o-10chronos-poy-koyvala-sto-prosopo-toy-tis-pliges-toy-polemoy-stin-oykrania",
     "title": "Η «Φωτογραφία της Χρονιάς» από τη Unicef: Ο 10χρονος που κουβαλά στο πρόσωπό του τις πληγές του πολέμου στην Ουκρανία",
     "url": "https://www.newshub.gr/el/kosmos/i-fotografia-tis-chronias-apo-ti-unicef-o-10chronos-poy-koyvala-sto-prosopo-toy-tis-pliges-toy-polemoy-stin-oykrania",
@@ -177,7 +193,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/22-12/hraklion.jpg",
     "summary": "Πόλο έλξης αποτελεί η Κρήτη για Έλληνες και ξένους αγοραστές ακίνητων, καθώς συνδυάζει τον χαρακτήρα δημοφιλούς καλοκαιρινού προορισμού με μια ζωντανή αγορά ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "o-ypes-tis-saxonias-anchalt-amfisvitei-ta-eyrimata-ton-ypiresion-pliroforion-poy-charaktirisan-tin-afd-os-extremistiko-komma",
@@ -7224,18 +7240,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/trump-tar-2.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/17-12/trump-tar-2.jpg",
     "summary": "Η Βουλή των Αντιπροσώπων, η οποία ελέγχεται από τους Ρεπουμπλικανούς, ψήφισε με συντριπτική πλειοψηφία  υπέρ της παράκαμψης του βέτο που άσκησε ο πρόεδρ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "indonisia-chalaronei-toys-kanonismoys-poy-aforoyn-tin-thanatiki-poini",
-    "title": "Ινδονησία: Χαλαρώνει τους κανονισμούς που αφορούν την θανατική ποινή",
-    "url": "https://www.newshub.gr/el/kosmos/indonisia-chalaronei-toys-kanonismoys-poy-aforoyn-tin-thanatiki-poini",
-    "date": "2026-12-17T21:34:00.000Z",
-    "category": "Κόσμος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/indonisis.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/17-12/indonisis.jpg",
-    "summary": "Το κοινοβούλιο της Ινδονησίας ψήφισε σήμερα νομοσχέδιο, το οποίο θα δώσει την ευκαιρία σε εκατοντάδες θανατοποινίτες κρατούμενους να γλιτώσουν την εκτέλεση, ...",
     "author": null,
     "featured": false
   },
