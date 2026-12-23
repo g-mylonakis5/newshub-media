@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261223231055-news-charis-alexioy-itan-san-na-eicha-pethanei-eida-tin-kideia-moy-otan-anakoinose-oti-stamata-to-tragoydi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/sugar/charis-alexioy-itan-san-na-eicha-pethanei-eida-tin-kideia-moy-otan-anakoinose-oti-stamata-to-tragoydi",
-      "title": "Χάρις Αλεξίου: «Ήταν σαν να είχα πεθάνει – Είδα την κηδεία μου», όταν ανακοίνωσε ότι σταματά το τραγούδι",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/charis-alexiou.jpg",
-      "text": "Χάρις Αλεξίου: «Ήταν σαν να είχα πεθάνει – Είδα την κηδεία μου», όταν ανακοίνωσε ότι σταματά το τραγούδι",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-23T23:10:55.533Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/sugar/charis-alexioy-itan-san-na-eicha-pethanei-eida-tin-kideia-moy-otan-anakoinose-oti-stamata-to-tragoydi"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261223231055-news-charis-alexioy-itan-san-na-eicha-pethanei-eida-tin-kideia-moy-otan-anakoinose-oti-stamata-to-tragoydi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/sugar/charis-alexioy-itan-san-na-eicha-pethanei-eida-tin-kideia-moy-otan-anakoinose-oti-stamata-to-tragoydi",
+      "title": "Χάρις Αλεξίου: «Ήταν σαν να είχα πεθάνει – Είδα την κηδεία μου», όταν ανακοίνωσε ότι σταματά το τραγούδι",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/charis-alexiou.jpg",
+      "text": "Χάρις Αλεξίου: «Ήταν σαν να είχα πεθάνει – Είδα την κηδεία μου», όταν ανακοίνωσε ότι σταματά το τραγούδι",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-23T23:10:55.533Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/sugar/charis-alexioy-itan-san-na-eicha-pethanei-eida-tin-kideia-moy-otan-anakoinose-oti-stamata-to-tragoydi",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294387966156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294387966156174",
+          "at": "2026-12-23T23:11:25.498Z"
+        }
+      }
     },
     {
       "id": "20261223161404-news-kostas-vardavas-sto-newshub-gr-i-eklogi-toy-panagioti-fasoyla-simatodotei-ena-neo-xekinima-kai-gia-to-kritiko-mpasket",
@@ -4573,29 +4580,6 @@
           "id": "202690759587075_122293326800156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293326800156174",
           "at": "2026-12-15T16:32:09.463Z"
-        }
-      }
-    },
-    {
-      "id": "20261215163055-news-se-ypsilo-dyo-minon-i-timi-tis-akatergastis-zacharis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/se-ypsilo-dyo-minon-i-timi-tis-akatergastis-zacharis",
-      "title": "Σε υψηλό δύο μηνών η τιμή της ακατέργαστης ζάχαρης",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/rthtrn.jpg",
-      "text": "Σε υψηλό δύο μηνών η τιμή της ακατέργαστης ζάχαρης",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-15T16:30:55.162Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/se-ypsilo-dyo-minon-i-timi-tis-akatergastis-zacharis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293326668156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293326668156174",
-          "at": "2026-12-15T16:31:11.739Z"
         }
       }
     }
