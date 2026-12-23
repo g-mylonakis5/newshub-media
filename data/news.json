@@ -1,5 +1,17 @@
 [
   {
+    "id": "christos-kontis-den-pige-tipota-kala-prepei-na-sikosoyme-kefali",
+    "title": "Χρήστος Κόντης: «Δεν πήγε τίποτα καλά, πρέπει να σηκώσουμε κεφάλι»",
+    "url": "https://www.newshub.gr/el/athlitika/christos-kontis-den-pige-tipota-kala-prepei-na-sikosoyme-kefali",
+    "date": "2026-12-23T19:19:00.000Z",
+    "category": "Αθλητικά",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/kontis_ofi.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/23-12/kontis_ofi.jpg",
+    "summary": "Ο κάτοχος του τροπαίου, ΟΦΗ, έμεινε εκτός Κυπέλλου χάνοντας εντός έδρας με σκορ 3-0 από τον Αστέρα Τρίπολης. Ο τεχνικός της ομάδας της Κρήτης, Χρήστος Κόντης...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "klint-istgoynt-ta-prosopa-toy-anthropoy-choris-onoma-i-spoydaia-kariera-i-polytarachi-zoi-kai-ta-8-paidia-apo-exi-diaforetikes-gynaikes",
     "title": "Κλιντ Ίστγουντ: Τα πρόσωπα του «Ανθρώπου χωρίς όνομα» - Η σπουδαία καριέρα, η πολυτάραχη ζωή και τα 8 παιδιά από έξι διαφορετικές γυναίκες",
     "url": "https://www.newshub.gr/el/sugar/klint-istgoynt-ta-prosopa-toy-anthropoy-choris-onoma-i-spoydaia-kariera-i-polytarachi-zoi-kai-ta-8-paidia-apo-exi-diaforetikes-gynaikes",
@@ -177,7 +189,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/23-12/pyrkagia-photia-pyrosbestike-n.jpg",
     "summary": "Συγκλονίζει η τραγική ιστορία του 68 άνδρα, ο οποίος απανθρακώθηκε μέσα στο σπίτι του στον Ταυρωνίτη Χανίων το πρωί της Τετάρτης (ΔΕΙΤΕ ΕΔΩ).\r\n\r\nΣύμφωνα με τ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "tramp-gia-klint-istgoynt-fantastikos-agapoyse-tis-ipa-kai-ithele-na-tis-dei-xana-megales",
@@ -7228,18 +7240,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/kyriakos-mitsotakis-larko.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/kyriakos-mitsotakis-larko.jpg",
     "summary": "Θέση για την πρόταση που έφερε στο προσκήνιο ο δήμαρχος Αθηναίων Χάρης Δούκας με το ψήφισμα που υιοθετήθηκε από το δημοτικό συμβούλιο της Αθήνας για δικαίωμα...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "synantisi-toy-dimarchoy-agioy-nikolaoy-me-toys-katastimatarches-tis-plateias-draseis-gia-tin-tonosi-tis-eortastikis-kinisis",
-    "title": "Συνάντηση του Δημάρχου Αγίου Νικολάου με τους καταστηματάρχες της πλατείας και τον πρόεδρο του Εμπορικού Συλλόγου",
-    "url": "https://www.newshub.gr/el/kriti/synantisi-toy-dimarchoy-agioy-nikolaoy-me-toys-katastimatarches-tis-plateias-draseis-gia-tin-tonosi-tis-eortastikis-kinisis",
-    "date": "2026-12-18T16:30:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/1-8.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/1-8.jpg",
-    "summary": "Συνάντηση με τους καταστηματάρχες της ευρύτερης περιοχής της κεντρικής πλατείας (πλατείας Ελευθερίου Βενιζέλου) είχε σήμερα, Παρασκευή 18 Δεκεμβρίου, ο Δήμαρ...",
     "author": null,
     "featured": false
   },
