@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261223082208-news-thanatiforos-koronoios-xana-stin-kina-mystirio-gia-ton-poy-o-tropos-metadosis-toy-mers",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/thanatiforos-koronoios-xana-stin-kina-mystirio-gia-ton-poy-o-tropos-metadosis-toy-mers",
-      "title": "Θανατηφόρος κορωνοϊός ξανά στην Κίνα: Μυστήριο για τον ΠΟΥ ο τρόπος μετάδοσης του Mers",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/ios-tehniti-noimosini.jpg",
-      "text": "Θανατηφόρος κορωνοϊός ξανά στην Κίνα: Μυστήριο για τον ΠΟΥ ο τρόπος μετάδοσης του Mers",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-23T08:22:08.775Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/thanatiforos-koronoios-xana-stin-kina-mystirio-gia-ton-poy-o-tropos-metadosis-toy-mers"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261223082208-news-thanatiforos-koronoios-xana-stin-kina-mystirio-gia-ton-poy-o-tropos-metadosis-toy-mers",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/thanatiforos-koronoios-xana-stin-kina-mystirio-gia-ton-poy-o-tropos-metadosis-toy-mers",
+      "title": "Θανατηφόρος κορωνοϊός ξανά στην Κίνα: Μυστήριο για τον ΠΟΥ ο τρόπος μετάδοσης του Mers",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/ios-tehniti-noimosini.jpg",
+      "text": "Θανατηφόρος κορωνοϊός ξανά στην Κίνα: Μυστήριο για τον ΠΟΥ ο τρόπος μετάδοσης του Mers",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-23T08:22:08.775Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/thanatiforos-koronoios-xana-stin-kina-mystirio-gia-ton-poy-o-tropos-metadosis-toy-mers",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294304836156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294304836156174",
+          "at": "2026-12-23T08:22:30.285Z"
+        }
+      }
     },
     {
       "id": "20261223063827-video-Ua1vt-5sbog",
@@ -4573,29 +4580,6 @@
           "id": "202690759587075_122293319666156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293319666156174",
           "at": "2026-12-15T15:28:37.630Z"
-        }
-      }
-    },
-    {
-      "id": "20261215152212-news-irakleio-efodos-tis-el-as-stis-fylakes-tis-n-alikarnassoy-kai-syllipsi-2-toyrkon-kratoymenon",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/irakleio-efodos-tis-el-as-stis-fylakes-tis-n-alikarnassoy-kai-syllipsi-2-toyrkon-kratoymenon",
-      "title": "Ηράκλειο: “Έφοδος” της ΕΛ.ΑΣ. στις φυλακές της Ν. Αλικαρνασσού και σύλληψη 2 Τούρκων κρατουμένων",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/dikasterio-erakleiou.jpg",
-      "text": "Ηράκλειο: “Έφοδος” της ΕΛ.ΑΣ. στις φυλακές της Ν. Αλικαρνασσού και σύλληψη 2 Τούρκων κρατουμένων",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-15T15:22:12.425Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/irakleio-efodos-tis-el-as-stis-fylakes-tis-n-alikarnassoy-kai-syllipsi-2-toyrkon-kratoymenon",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293318484156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293318484156174",
-          "at": "2026-12-15T15:22:30.185Z"
         }
       }
     }
