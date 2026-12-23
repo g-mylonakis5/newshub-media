@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261223063753-news-rekor-oloklirosis-ependytikon-schedion-me-14-000-nees-theseis-ergasias-ylopoioyme-me-epimoni-to-schedio-mas-anaferei-o-t-theodorikakos",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/rekor-oloklirosis-ependytikon-schedion-me-14-000-nees-theseis-ergasias-ylopoioyme-me-epimoni-to-schedio-mas-anaferei-o-t-theodorikakos",
-      "title": "Ρεκόρ ολοκλήρωσης επενδυτικών σχεδίων με 14.000 νέες θέσεις εργασίας - «Υλοποιούμε με επιμονή το σχέδιο μας», αναφέρει ο Τ. Θεοδωρικάκος",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/theodorik.jpg",
-      "text": "Ρεκόρ ολοκλήρωσης επενδυτικών σχεδίων με 14.000 νέες θέσεις εργασίας - «Υλοποιούμε με επιμονή το σχέδιο μας», αναφέρει ο Τ. Θεοδωρικάκος",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-23T06:37:53.654Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/rekor-oloklirosis-ependytikon-schedion-me-14-000-nees-theseis-ergasias-ylopoioyme-me-epimoni-to-schedio-mas-anaferei-o-t-theodorikakos"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261223063753-news-rekor-oloklirosis-ependytikon-schedion-me-14-000-nees-theseis-ergasias-ylopoioyme-me-epimoni-to-schedio-mas-anaferei-o-t-theodorikakos",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/rekor-oloklirosis-ependytikon-schedion-me-14-000-nees-theseis-ergasias-ylopoioyme-me-epimoni-to-schedio-mas-anaferei-o-t-theodorikakos",
+      "title": "Ρεκόρ ολοκλήρωσης επενδυτικών σχεδίων με 14.000 νέες θέσεις εργασίας - «Υλοποιούμε με επιμονή το σχέδιο μας», αναφέρει ο Τ. Θεοδωρικάκος",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/theodorik.jpg",
+      "text": "Ρεκόρ ολοκλήρωσης επενδυτικών σχεδίων με 14.000 νέες θέσεις εργασίας - «Υλοποιούμε με επιμονή το σχέδιο μας», αναφέρει ο Τ. Θεοδωρικάκος",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-23T06:37:53.654Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/rekor-oloklirosis-ependytikon-schedion-me-14-000-nees-theseis-ergasias-ylopoioyme-me-epimoni-to-schedio-mas-anaferei-o-t-theodorikakos",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294296010156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294296010156174",
+          "at": "2026-12-23T06:38:18.421Z"
+        }
+      }
     },
     {
       "id": "20261223060659-news-diki-predator-ta-apodeiktika-ntilian-i-siopi-kontoleonta-kai-i-metopiki-kyvernisis-antipoliteysis",
@@ -4573,29 +4580,6 @@
           "id": "202690759587075_122293318184156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293318184156174",
           "at": "2026-12-15T15:20:26.555Z"
-        }
-      }
-    },
-    {
-      "id": "20261215151728-news-tessera-erga-ydreysis-kai-apocheteysis-proypologismoy-12-86-ekat-eyro-diekdikei-i-deya-malevizioy-meso-toy-espa",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/tessera-erga-ydreysis-kai-apocheteysis-proypologismoy-12-86-ekat-eyro-diekdikei-i-deya-malevizioy-meso-toy-espa",
-      "title": "Τέσσερα έργα ύδρευσης και αποχέτευσης προϋπολογισμού 12,86 εκατ. ευρώ διεκδικεί η ΔΕΥΑ Μαλεβιζίου μέσω του ΕΣΠΑ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/ypoboles-deuam-1.jpg",
-      "text": "Τέσσερα έργα ύδρευσης και αποχέτευσης προϋπολογισμού 12,86 εκατ. ευρώ διεκδικεί η ΔΕΥΑ Μαλεβιζίου μέσω του ΕΣΠΑ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-15T15:17:28.486Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/tessera-erga-ydreysis-kai-apocheteysis-proypologismoy-12-86-ekat-eyro-diekdikei-i-deya-malevizioy-meso-toy-espa",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293317590156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293317590156174",
-          "at": "2026-12-15T15:17:57.509Z"
         }
       }
     }
