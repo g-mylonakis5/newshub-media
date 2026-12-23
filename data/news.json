@@ -13,7 +13,7 @@
       "url": "https://www.newshub.gr/el/vaggelis-zacharis",
       "photo": "https://static.newshub.gr/files/2025-fotografies-gia-roh/maios/13-5/zachares.jpg"
     },
-    "featured": false
+    "featured": true
   },
   {
     "id": "attiki-dilone-mistho-eos-20-000-ton-chrono-o-elegchos-vrike-ekatommyria-alla-glitose-4-6-ekat-se-foroys-kai-prostima",
@@ -61,7 +61,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/23-12/erion-mousakou-trochaio.jpg",
     "summary": "Βαρύ είναι το κλίμα στο Πετροκεφάλι της Μεσαράς, όπου σήμερα, Τετάρτη 23 Δεκεμβρίου, συγγενείς και φίλοι θα αποχαιρετήσουν τον 26χρονο Εριόν Ελευθέριο Μουσάκ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "irakleio-paremvasi-karamalaki-gia-tis-nees-paidikes-chares-zita-apantiseis-gia-kostos-kai-syntirisi",
