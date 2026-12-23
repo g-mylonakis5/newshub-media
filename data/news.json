@@ -1,5 +1,17 @@
 [
   {
+    "id": "i-perifereia-kritis-sti-synantisi-etairon-toy-eyropaikoy-ergoy-regenera4med-stin-kroatia",
+    "title": "Η Περιφέρεια Κρήτης στη συνάντηση εταίρων του ευρωπαϊκού έργου Regenera4med στην Κροατία",
+    "url": "https://www.newshub.gr/el/kriti/i-perifereia-kritis-sti-synantisi-etairon-toy-eyropaikoy-ergoy-regenera4med-stin-kroatia",
+    "date": "2026-12-23T10:55:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/001.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/23-12/001.jpg",
+    "summary": "Ενεργό ρόλο στη συνάντηση εταίρων του ευρωπαϊκού έργου Regenera4MED, που πραγματοποιήθηκε στις 15&ndash;17 Δεκεμβρίου στο Σπλιτ της Κροατίας, είχε η Περιφέ...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "ypoklopes-kratisi-dimitriadi-gia-arnisi-martyrias-zitise-i-eisaggeleas-epifylassetai-to-dikastirio",
     "title": "Υποκλοπές: Κράτηση Δημητριάδη για άρνηση μαρτυρίας ζήτησε η εισαγγελέας – Επιφυλάσσεται το δικαστήριο",
     "url": "https://www.newshub.gr/el/ellada/ypoklopes-kratisi-dimitriadi-gia-arnisi-martyrias-zitise-i-eisaggeleas-epifylassetai-to-dikastirio",
@@ -33,7 +45,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/23-12/mitsotakis123.jpg",
     "summary": "Σύσκεψη για το μεταναστευτικό πραγματοποιήθηκε το πρωί της Τετάρτης στο Μέγαρο Μαξίμου, υπό τον πρωθυπουργό Κυριάκο Μητσοτάκη, με αντικείμενο την αξιολόγηση ...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "ekrixi-aitiseon-syntaxiodotisis-to-2026",
@@ -105,7 +117,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/23-12/asthenophoro-ape-mpe.jpg",
     "summary": "Μάχη για τη ζωή της δίνει μια 60χρονη γυναίκα, η οποία τραυματίστηκε σοβαρά σε τροχαίο ατύχημα στην Ιεράπετρα, το μεσημέρι της Τρίτης 23 Δεκεμβρίου (ΔΕΙΤΕ ΕΔ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "syntaxeis-ianoyarioy-oloklironetai-ayrio-to-kyma-pliromon",
@@ -7229,22 +7241,6 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/kalodio.jpg",
     "summary": "Με ορίζοντα τον Μάρτιο του 2027 για την ολοκλήρωση των ερευνών βυθού και την οριστικοποίηση της συμφωνίας με το γαλλικό επενδυτικό fund Meridiam, αλλά και με...",
     "author": null,
-    "featured": false
-  },
-  {
-    "id": "o-meteorologos-toy-ethnikoy-asteroskopeioy-stayros-ntafis-exigei-sto-newshub-gr-ti-itan-to-periergo-fainomeno-poy-antikrisame-to-proi",
-    "title": "Ο μετεωρολόγος του Εθνικού Αστεροσκοπείου Σταύρος Ντάφης εξηγεί στο Newshub.gr τι ήταν το περίεργο φαινόμενο που αντικρίσαμε το πρωί",
-    "url": "https://www.newshub.gr/el/kriti/o-meteorologos-toy-ethnikoy-asteroskopeioy-stayros-ntafis-exigei-sto-newshub-gr-ti-itan-to-periergo-fainomeno-poy-antikrisame-to-proi",
-    "date": "2026-12-18T09:15:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/mmmeeee.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/mmmeeee.jpg",
-    "summary": "Κι όμως το περίεργο φαινόμενο που εμφανίστηκε στον ουρανό της Κρήτης, κι όπως φαίνεται και σε άλλες περιοχές νοτιοανατολικά της χώρας, έχει να κάνει με εκτόξ...",
-    "author": {
-      "name": "Ελένη Βασιλάκη",
-      "url": "https://www.newshub.gr/el/eleni-vasilaki",
-      "photo": "https://static.newshub.gr/files/2020/arthrografoi/basilake.jpg"
-    },
     "featured": false
   },
   {
