@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261223060659-news-diki-predator-ta-apodeiktika-ntilian-i-siopi-kontoleonta-kai-i-metopiki-kyvernisis-antipoliteysis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/diki-predator-ta-apodeiktika-ntilian-i-siopi-kontoleonta-kai-i-metopiki-kyvernisis-antipoliteysis",
+      "title": "Δίκη Predator: Τα αποδεικτικά Ντίλιαν, η σιωπή Κοντολέοντα και η μετωπική κυβέρνησης-αντιπολίτευσης",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/5514691-768x513.jpg",
+      "text": "Δίκη Predator: Τα αποδεικτικά Ντίλιαν, η σιωπή Κοντολέοντα και η μετωπική κυβέρνησης-αντιπολίτευσης",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-23T06:06:59.588Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ellada/diki-predator-ta-apodeiktika-ntilian-i-siopi-kontoleonta-kai-i-metopiki-kyvernisis-antipoliteysis"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
