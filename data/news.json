@@ -1,5 +1,17 @@
 [
   {
+    "id": "israilina-pligmata-stin-koilada-mpekaa-toy-livanoy",
+    "title": "Ισραηλινά πλήγματα στην κοιλάδα Μπεκάα του Λιβάνου",
+    "url": "https://www.newshub.gr/el/geopolitiki/israilina-pligmata-stin-koilada-mpekaa-toy-livanoy",
+    "date": "2026-12-23T12:13:00.000Z",
+    "category": "Γεωπολιτική",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/da1dee85-202612230l9kleki.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/23-12/da1dee85-202612230l9kleki.jpg",
+    "summary": "Ισραηλινό αεροπορικό πλήγμα στην ανατολική κοιλάδα Μπεκάα του Λιβάνου αναφέρουν λιβανέζικα μέσα ενημέρωσης, σύμφωνα με δημοσίευμα των Times of Israel.\r\n\r\nΜέχ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "i-7chroni-pagkosmia-protathlitria-skakioy-sofia-kaliskami-sto-maximoy",
     "title": "Η 7χρονη παγκόσμια πρωταθλήτρια σκακιού Σοφία Καλισκάμη στο Μαξίμου",
     "url": "https://www.newshub.gr/el/ta-en-oiko/i-7chroni-pagkosmia-protathlitria-skakioy-sofia-kaliskami-sto-maximoy",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/23-12/screenshot-2026-12-23-131751.jpg",
     "summary": "Την 7χρονη Σοφία Καλισκάμη, η οποία κατέκτησε δύο μετάλλια στο Παγκόσμιο Πρωτάθλημα Σκακιού που διεξήχθη στην Αίγυπτο, υποδέχθηκε την Τρίτη ο πρωθυπουργός Κυ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "oloklironetai-stadiaka-i-axiopoiisi-oikopedon-toy-paratheristikoy-oikodomikoy-synetairismoy-emporon-n-irakleioy-sti-milato",
@@ -7228,18 +7240,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/screenshot-2026-12-18-115521.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/screenshot-2026-12-18-115521.jpg",
     "summary": "Αυξήσεις της τάξης του 60% στις καθαρές αποδοχές των πανεπιστημιακών καθηγητών, με στόχο την αποκατάσταση της αγοραστικής δύναμης του 2007, εισηγείται η τρίτ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "antistrofi-metrisi-gia-to-christoygenniatiko-pazari-ton-aggelon-sti-lotzia",
-    "title": "Αντίστροφη μέτρηση για το «Χριστουγεννιάτικο Παζάρι των Αγγέλων» στη Λότζια",
-    "url": "https://www.newshub.gr/el/kriti/antistrofi-metrisi-gia-to-christoygenniatiko-pazari-ton-aggelon-sti-lotzia",
-    "date": "2026-12-18T10:10:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/ngbbbbbbbbbbbbbbbbbbbbbb.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/ngbbbbbbbbbbbbbbbbbbbbbb.jpg",
-    "summary": "Το καθιερωμένο χριστουγεννιάτικο ραντεβού του «Συνδέσμου Μελών Γυναικείων Σωματείων Ηρακλείου και Ν. Ηρακλείου» δίνεται και πάλι στο Αί...",
     "author": null,
     "featured": false
   },
