@@ -1,6 +1,21 @@
 {
   "posts": [
     {
+      "id": "20261223090926-video-4IwmSvp002I",
+      "kind": "video",
+      "ref": "4IwmSvp002I",
+      "title": "Μίμης Ανδρουλάκης: Αναζητώντας νέους ηγέτες σε μία Ευρώπη, σαν ποδήλατο! Αν «σταματήσει», θα πέσει!",
+      "image": "https://i.ytimg.com/vi/4IwmSvp002I/maxresdefault.jpg",
+      "text": "Μίμης Ανδρουλάκης: Αναζητώντας νέους ηγέτες σε μία Ευρώπη, σαν ποδήλατο! Αν «σταματήσει», θα πέσει!",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-23T09:09:26.237Z",
+      "by": "ioannisram@hotmail.com"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
