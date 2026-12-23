@@ -1,5 +1,17 @@
 [
   {
+    "id": "thessaloniki-ekane-idiaitera-mathimata-kai-xafrize-ta-spitia-ton-mathiton-tis",
+    "title": "Θεσσαλονίκη: Έκανε ιδιαίτερα μαθήματα και «ξάφριζε» τα σπίτια των μαθητών της",
+    "url": "https://www.newshub.gr/el/ellada/thessaloniki-ekane-idiaitera-mathimata-kai-xafrize-ta-spitia-ton-mathiton-tis",
+    "date": "2026-12-23T15:08:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/peripoliko3.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/23-12/peripoliko3.jpg",
+    "summary": "Για ιδιαίτερα μαθήματα αγγλικών πήγαινε σε σπίτια 53χρονη στη Θεσσαλονίκη, η οποία εκμεταλλευόταν την παρουσία της στις κατοικίες, αφαιρώντας κοσμήματα, χρυσ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "protochroniatiki-synaylia-me-ti-symfoniki-orchistra-kyproy-sto-politistiko-synedriako-kentro-irakleioy-1",
     "title": "Πρωτοχρονιάτικη Συναυλία με τη Συμφωνική Ορχήστρα Κύπρου στο Πολιτιστικό Συνεδριακό Κέντρο Ηρακλείου",
     "url": "https://www.newshub.gr/el/istoria-politismos/protochroniatiki-synaylia-me-ti-symfoniki-orchistra-kyproy-sto-politistiko-synedriako-kentro-irakleioy-1",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/23-12/symphonike-orchestra-kyprou.jpg",
     "summary": "Το ΠΣΚΗ υποδέχεται για πρώτη φορά στη σκηνή του τη Συμφωνική Ορχήστρα Κύπρου, σε μια εορταστική συναυλία για το καλωσόρισμα της νέας χρονιάς. Κυριακή 3 και Δ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "eyches-kai-kalanta-ston-perifereiarchi-kritis-gia-ta-christoygenna-3",
@@ -7228,18 +7240,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/limani-peiraia.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/limani-peiraia.jpg",
     "summary": "Η βελτιωμένη πρόταση των ακτοπλοϊκών επιχειρήσεων για τις μισθολογικές αυξήσεις των ναυτικών και οι δεσμεύσεις του υπουργείου Εργασίας οδήγησαν στην αναστο...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "christoygenniatikes-draseis-sto-parko-georgiadi-stis-19-kai-20-dekemvrioy",
-    "title": "Χριστουγεννιάτικες δράσεις στο Πάρκο Γεωργιάδη στις 19 και 20 Δεκεμβρίου",
-    "url": "https://www.newshub.gr/el/exodos/christoygenniatikes-draseis-sto-parko-georgiadi-stis-19-kai-20-dekemvrioy",
-    "date": "2026-12-18T12:55:00.000Z",
-    "category": "Έξοδος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/parko-giortino.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/parko-giortino.jpg",
-    "summary": "Χριστουγεννιάτικες δράσεις στο Πάρκο Γεωργιάδη ξεκινούν αυτό το Σαββατοκύριακο, γύρω από το αναψυκτήριο \"ΤΟ ΠΑΡΚΟ ΜΑΣ\"!\r\n\r\nΤο Σάββατο 19 Δεκεμβρίου...",
     "author": null,
     "featured": false
   },
