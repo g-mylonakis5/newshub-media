@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261223055251-news-mprant-pit-apokathista-ti-schesi-me-ta-paidia-toy-vinteo",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/sugar/mprant-pit-apokathista-ti-schesi-me-ta-paidia-toy-vinteo",
-      "title": "Μπραντ Πιτ – Αποκαθιστά τη σχέση με τα παιδιά του (βίντεο)",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/screenshot-2026-12-21-193211.jpg",
-      "text": "Μπραντ Πιτ – Αποκαθιστά τη σχέση με τα παιδιά του (βίντεο)",
-      "targets": [
-        "facebook"
-      ],
-      "status": "pending",
-      "at": "2026-12-23T05:52:51.925Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/sugar/mprant-pit-apokathista-ti-schesi-me-ta-paidia-toy-vinteo"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -30,6 +15,28 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261223055251-news-mprant-pit-apokathista-ti-schesi-me-ta-paidia-toy-vinteo",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/sugar/mprant-pit-apokathista-ti-schesi-me-ta-paidia-toy-vinteo",
+      "title": "Μπραντ Πιτ – Αποκαθιστά τη σχέση με τα παιδιά του (βίντεο)",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/screenshot-2026-12-21-193211.jpg",
+      "text": "Μπραντ Πιτ – Αποκαθιστά τη σχέση με τα παιδιά του (βίντεο)",
+      "targets": [
+        "facebook"
+      ],
+      "status": "done",
+      "at": "2026-12-23T05:52:51.925Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/sugar/mprant-pit-apokathista-ti-schesi-me-ta-paidia-toy-vinteo",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294289428156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294289428156174",
+          "at": "2026-12-23T05:53:14.462Z"
+        }
+      }
     },
     {
       "id": "20261223055215-news-allo-ena-simantiko-alyto-mathimatiko-provlima-elyse-i-techniti-noimosyni",
@@ -4573,29 +4580,6 @@
           "id": "202690759587075_122293317338156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293317338156174",
           "at": "2026-12-15T15:16:46.397Z"
-        }
-      }
-    },
-    {
-      "id": "20261215151027-news-epanaleitoyrgei-epeita-apo-schedon-20-chronia-i-scholi-archipyrosveston-ti-perilamvanei-to-programma-spoydon",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/epanaleitoyrgei-epeita-apo-schedon-20-chronia-i-scholi-archipyrosveston-ti-perilamvanei-to-programma-spoydon",
-      "title": "Eπαναλειτουργεί έπειτα από σχεδόν 20 χρόνια η Σχολή Αρχιπυροσβεστών – Τι περιλαμβάνει το πρόγραμμα σπουδών",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/pyrosbestikh-akadhmia.jpg",
-      "text": "Eπαναλειτουργεί έπειτα από σχεδόν 20 χρόνια η Σχολή Αρχιπυροσβεστών – Τι περιλαμβάνει το πρόγραμμα σπουδών",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-15T15:10:27.709Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/epanaleitoyrgei-epeita-apo-schedon-20-chronia-i-scholi-archipyrosveston-ti-perilamvanei-to-programma-spoydon",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293316318156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293316318156174",
-          "at": "2026-12-15T15:10:44.722Z"
         }
       }
     }
