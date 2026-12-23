@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261223161404-news-kostas-vardavas-sto-newshub-gr-i-eklogi-toy-panagioti-fasoyla-simatodotei-ena-neo-xekinima-kai-gia-to-kritiko-mpasket",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/kostas-vardavas-sto-newshub-gr-i-eklogi-toy-panagioti-fasoyla-simatodotei-ena-neo-xekinima-kai-gia-to-kritiko-mpasket",
+      "title": "Κώστας Βαρδαβάς στο Newshub.gr: Η εκλογή του Παναγιώτη Φασούλα σηματοδοτεί ένα νέο ξεκίνημα και για το κρητικό μπάσκετ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/937649034_1712358934017778_2430642010189751845_n.jpg",
+      "text": "Κώστας Βαρδαβάς στο Newshub.gr: Η εκλογή του Παναγιώτη Φασούλα σηματοδοτεί ένα νέο ξεκίνημα και για το κρητικό μπάσκετ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-23T16:14:04.623Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/kostas-vardavas-sto-newshub-gr-i-eklogi-toy-panagioti-fasoyla-simatodotei-ena-neo-xekinima-kai-gia-to-kritiko-mpasket"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
