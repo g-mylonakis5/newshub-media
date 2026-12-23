@@ -1,5 +1,21 @@
 [
   {
+    "id": "tsoychtero-kai-fetos-to-christoygenniatiko-trapezi",
+    "title": "Τσουχτερό και φέτος το Χριστουγεννιάτικο τραπέζι",
+    "url": "https://www.newshub.gr/el/apopseis/tsoychtero-kai-fetos-to-christoygenniatiko-trapezi",
+    "date": "2026-12-23T07:44:00.000Z",
+    "category": "Απόψεις",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/xristougenniatiko-trapezi-xoris-spatales-cookout.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/23-12/xristougenniatiko-trapezi-xoris-spatales-cookout.jpg",
+    "summary": "Καθώς μετράμε αντίστροφα για τα Χριστούγεννα, η εικόνα στα ελληνικά νοικοκυριά απέχει πολύ από το εορταστικό κλίμα των διαφημίσεων. Για ακόμη μία χρονιά, η α...",
+    "author": {
+      "name": "Βαγγέλης Ζάχαρης",
+      "url": "https://www.newshub.gr/el/vaggelis-zacharis",
+      "photo": "https://static.newshub.gr/files/2025-fotografies-gia-roh/maios/13-5/zachares.jpg"
+    },
+    "featured": false
+  },
+  {
     "id": "attiki-dilone-mistho-eos-20-000-ton-chrono-o-elegchos-vrike-ekatommyria-alla-glitose-4-6-ekat-se-foroys-kai-prostima",
     "title": "Αττική: Δήλωνε μισθό έως €20.000 τον χρόνο, ο έλεγχος βρήκε εκατομμύρια αλλά γλίτωσε €4,6 εκατ. σε φόρους και πρόστιμα",
     "url": "https://www.newshub.gr/el/oikonomia/attiki-dilone-mistho-eos-20-000-ton-chrono-o-elegchos-vrike-ekatommyria-alla-glitose-4-6-ekat-se-foroys-kai-prostima",
@@ -7228,18 +7244,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/amiantos-600-x-350.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/amiantos-600-x-350.jpg",
     "summary": "Μια εξειδικευμένη επιχείρηση απορρύπανσης χρειάστηκε να οργανωθεί τον Απρίλιο του 2025 στην Κρήτη, όταν ο εντοπισμός υδραργύρου στην αυλή του Δημοτικού Σχολε...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "conference-league-oi-24-omades-poy-prokrithikan-kai-oi-pithanes-diastayroseis-toy-panathinaikoy",
-    "title": "Conference League: Οι 24 ομάδες που προκρίθηκαν και οι πιθανές διασταυρώσεις του Παναθηναϊκού",
-    "url": "https://www.newshub.gr/el/athlitika/conference-league-oi-24-omades-poy-prokrithikan-kai-oi-pithanes-diastayroseis-toy-panathinaikoy",
-    "date": "2026-12-18T06:50:00.000Z",
-    "category": "Αθλητικά",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/kostoulas_b.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/kostoulas_b.jpg",
-    "summary": "Με 55 γκολ σε 18 αναμετρήσεις ολοκληρώθηκε η League Phase του Conference League, με τις Μονακό, Φράιμπουργκ, Αταλάντα, Λουγκάνο, Σεντ Τρούιντεν, Μπράιτον, Τρ...",
     "author": null,
     "featured": false
   },
