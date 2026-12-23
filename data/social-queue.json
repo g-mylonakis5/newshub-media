@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261223063753-news-rekor-oloklirosis-ependytikon-schedion-me-14-000-nees-theseis-ergasias-ylopoioyme-me-epimoni-to-schedio-mas-anaferei-o-t-theodorikakos",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/rekor-oloklirosis-ependytikon-schedion-me-14-000-nees-theseis-ergasias-ylopoioyme-me-epimoni-to-schedio-mas-anaferei-o-t-theodorikakos",
+      "title": "Ρεκόρ ολοκλήρωσης επενδυτικών σχεδίων με 14.000 νέες θέσεις εργασίας - «Υλοποιούμε με επιμονή το σχέδιο μας», αναφέρει ο Τ. Θεοδωρικάκος",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/theodorik.jpg",
+      "text": "Ρεκόρ ολοκλήρωσης επενδυτικών σχεδίων με 14.000 νέες θέσεις εργασίας - «Υλοποιούμε με επιμονή το σχέδιο μας», αναφέρει ο Τ. Θεοδωρικάκος",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-23T06:37:53.654Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/rekor-oloklirosis-ependytikon-schedion-me-14-000-nees-theseis-ergasias-ylopoioyme-me-epimoni-to-schedio-mas-anaferei-o-t-theodorikakos"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
