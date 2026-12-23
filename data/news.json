@@ -1,5 +1,41 @@
 [
   {
+    "id": "o-stelios-vorgias-gia-manoli-paravolidaki-i-prosfora-toy-stin-kriti-tha-parameinei-zontani",
+    "title": "Ο Στέλιος Βοργιάς για Μανόλη Παραβολιδάκη: «Η προσφορά του στην Κρήτη θα παραμείνει ζωντανή»",
+    "url": "https://www.newshub.gr/el/ta-en-oiko/o-stelios-vorgias-gia-manoli-paravolidaki-i-prosfora-toy-stin-kriti-tha-parameinei-zontani",
+    "date": "2026-12-23T08:10:00.000Z",
+    "category": "Τα εν οίκω",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/parabolidakes.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/23-12/parabolidakes.jpg",
+    "summary": "Ο Μανόλης Παραβολιδάκης, ο οποίος υπηρέτησε επί σειρά ετών στην Ελληνική Αστυνομία και συνέχισε να προσφέρει στον τόπο μέσα από τον τομέα της Πολιτικής Προστ...",
+    "author": null,
+    "featured": false
+  },
+  {
+    "id": "epistrofi-enoikioy-diorthoseis-stis-diloseis-eos-tis-30-dekemvrioy-pote-tha-ginoyn-oi-pliromes",
+    "title": "Επιστροφή ενοικίου: Διορθώσεις στις δηλώσεις έως τις 30 Δεκεμβρίου – Πότε θα γίνουν οι πληρωμές",
+    "url": "https://www.newshub.gr/el/oikonomia/epistrofi-enoikioy-diorthoseis-stis-diloseis-eos-tis-30-dekemvrioy-pote-tha-ginoyn-oi-pliromes",
+    "date": "2026-12-23T07:59:00.000Z",
+    "category": "Οικονομία",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/akinita_syggrou_shutterstock-768x480-1-768x480.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/23-12/akinita_syggrou_shutterstock-768x480-1-768x480.jpg",
+    "summary": "Προθεσμία έως τις 30 Δεκεμβρίου 2026 έχουν οι δικαιούχοι της επιστροφής ενοικίου για να διορθώσουν τυχόν λάθη στις φορολογικές τους δηλώσεις και να λάβουν το...",
+    "author": null,
+    "featured": false
+  },
+  {
+    "id": "chania-nekros-andras-meta-apo-fotia-se-egkataleleimmeno-ktirio-ston-tayroniti",
+    "title": "Χανιά: Νεκρός άνδρας μετά από φωτιά σε εγκαταλελειμμένο κτίριο στον Ταυρωνίτη",
+    "url": "https://www.newshub.gr/el/kriti/chania-nekros-andras-meta-apo-fotia-se-egkataleleimmeno-ktirio-ston-tayroniti",
+    "date": "2026-12-23T07:48:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/pyrosbestike-photia.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/23-12/pyrosbestike-photia.jpg",
+    "summary": "Τραγική κατάληξη είχε η πυρκαγιά που εκδηλώθηκε το πρωί της Δευτέρας σε εγκαταλελειμμένο κτίριο στην περιοχή του Ταυρωνίτη, στα Χανιά, καθώς μετά την ολοκλήρ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "tsoychtero-kai-fetos-to-christoygenniatiko-trapezi",
     "title": "Τσουχτερό και φέτος το Χριστουγεννιάτικο τραπέζι",
     "url": "https://www.newshub.gr/el/apopseis/tsoychtero-kai-fetos-to-christoygenniatiko-trapezi",
@@ -13,7 +49,7 @@
       "url": "https://www.newshub.gr/el/vaggelis-zacharis",
       "photo": "https://static.newshub.gr/files/2025-fotografies-gia-roh/maios/13-5/zachares.jpg"
     },
-    "featured": true
+    "featured": false
   },
   {
     "id": "attiki-dilone-mistho-eos-20-000-ton-chrono-o-elegchos-vrike-ekatommyria-alla-glitose-4-6-ekat-se-foroys-kai-prostima",
@@ -7208,42 +7244,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/ktimatologio-768x540.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/ktimatologio-768x540.jpg",
     "summary": "Με ιδιώτες φέρεται το Υπουργείο Ψηφιακής Διακυβέρνησης να επιχειρεί να λύσει τα τεράστια προβλήματα που έχουν ανακύψει με τη λειτουργία του Κτηματολογίου παρ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "irakleio-pano-apo-2-3-kila-kokainis-kai-3-kila-chasis-vrethikan-sto-spiti-24chronoy",
-    "title": "Ηράκλειο: Πάνω από 2,3 κιλά κοκαΐνης και 3 κιλά χασίς βρέθηκαν στο σπίτι 24χρονου",
-    "url": "https://www.newshub.gr/el/kriti/irakleio-pano-apo-2-3-kila-kokainis-kai-3-kila-chasis-vrethikan-sto-spiti-24chronoy",
-    "date": "2026-12-18T07:20:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/kkkkk.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/kkkkk.jpg",
-    "summary": "Στον Εισαγγελέα αναμένεται να οδηγηθεί σήμερα ο 24χρονος άνδρας στο σπίτι του οποίου στο Ηράκλειο εντοπίστηκε πολύ μεγάλη  ποσότητα ναρκωτικών ουσιών.\r\n...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "giortes-gia-oloys-meioseis-timon-se-schedon-8-000-proionta-eos-tin-protochronia",
-    "title": "«Γιορτές για Όλους»: Μειώσεις τιμών σε σχεδόν 8.000 προϊόντα έως την Πρωτοχρονιά",
-    "url": "https://www.newshub.gr/el/ellada/giortes-gia-oloys-meioseis-timon-se-schedon-8-000-proionta-eos-tin-protochronia",
-    "date": "2026-12-18T07:10:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/souper-market-22.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/souper-market-22.jpg",
-    "summary": "Με μειωμένες τιμές σε 7.988 κωδικούς προϊόντων, που καλύπτουν περισσότερες από 30 κατηγορίες, κάνει πρεμιέρα σήμερα Παρασκευή 18 Δεκεμβρίου η δράση &laq...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "epikindyna-apovlita-i-dyskoli-exisosi-tis-aporrypansis-ta-dyo-peristatika-stin-kriti-gia-ta-opoia-organothike-exeidikeymeni-epicheirisi",
-    "title": "Επικίνδυνα απόβλητα-Η δύσκολη εξίσωση της απορρύπανσης-Τα δυο περιστατικά στην Κρήτη για τα οποία οργανώθηκε εξειδικευμένη επιχείρηση",
-    "url": "https://www.newshub.gr/el/kriti/epikindyna-apovlita-i-dyskoli-exisosi-tis-aporrypansis-ta-dyo-peristatika-stin-kriti-gia-ta-opoia-organothike-exeidikeymeni-epicheirisi",
-    "date": "2026-12-18T07:00:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/amiantos-600-x-350.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/amiantos-600-x-350.jpg",
-    "summary": "Μια εξειδικευμένη επιχείρηση απορρύπανσης χρειάστηκε να οργανωθεί τον Απρίλιο του 2025 στην Κρήτη, όταν ο εντοπισμός υδραργύρου στην αυλή του Δημοτικού Σχολε...",
     "author": null,
     "featured": false
   },
