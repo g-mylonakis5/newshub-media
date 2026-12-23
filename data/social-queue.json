@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261223082659-news-h-crediabank-elave-tis-epoptikes-egkriseis-gia-tin-exagora-tis-hsbc-malta",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/h-crediabank-elave-tis-epoptikes-egkriseis-gia-tin-exagora-tis-hsbc-malta",
+      "title": "H Crediabank έλαβε τις εποπτικές εγκρίσεις για την εξαγορά της Hsbc Malta",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/crediabank.jpg",
+      "text": "H Crediabank έλαβε τις εποπτικές εγκρίσεις για την εξαγορά της Hsbc Malta",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-23T08:26:59.028Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/h-crediabank-elave-tis-epoptikes-egkriseis-gia-tin-exagora-tis-hsbc-malta"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
