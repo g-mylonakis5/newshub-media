@@ -1,6 +1,38 @@
 {
   "posts": [
     {
+      "id": "20261224221224-news-kyvernoepithesi-sti-dias-me-chrisi-ergaleion-ai-dierreysan-prosopika-dedomena",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/kyvernoepithesi-sti-dias-me-chrisi-ergaleion-ai-dierreysan-prosopika-dedomena",
+      "title": "Κυβερνοεπίθεση στη ΔΙΑΣ με χρήση εργαλείων ΑΙ: Διέρρευσαν προσωπικά δεδομένα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/1511636-1200x600.jpg",
+      "text": "Κυβερνοεπίθεση στη ΔΙΑΣ με χρήση εργαλείων ΑΙ: Διέρρευσαν προσωπικά δεδομένα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-24T22:12:24.920Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/kyvernoepithesi-sti-dias-me-chrisi-ergaleion-ai-dierreysan-prosopika-dedomena"
+    },
+    {
+      "id": "20261224221143-news-irakleio-giortino-klima-stin-agora-paramoni-christoygennon-plimmyrisan-oi-emporikoi-dromoi-kai-kafeteries-fotografies-1",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/irakleio-giortino-klima-stin-agora-paramoni-christoygennon-plimmyrisan-oi-emporikoi-dromoi-kai-kafeteries-fotografies-1",
+      "title": "Ηράκλειο: Γιορτινό κλίμα στην αγορά, παραμονή Χριστουγέννων – Πλημμύρισαν οι εμπορικοί δρόμοι και καφετέριες (φωτογραφίες)",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/968649506_1198446852777705_1637590236136670948_n.jpg",
+      "text": "Ηράκλειο: Γιορτινό κλίμα στην αγορά, παραμονή Χριστουγέννων – Πλημμύρισαν οι εμπορικοί δρόμοι και καφετέριες (φωτογραφίες)",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-24T22:11:43.088Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/irakleio-giortino-klima-stin-agora-paramoni-christoygennon-plimmyrisan-oi-emporikoi-dromoi-kai-kafeteries-fotografies-1"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -15,29 +47,6 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
-    },
-    {
-      "id": "20261224221143-news-irakleio-giortino-klima-stin-agora-paramoni-christoygennon-plimmyrisan-oi-emporikoi-dromoi-kai-kafeteries-fotografies-1",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/irakleio-giortino-klima-stin-agora-paramoni-christoygennon-plimmyrisan-oi-emporikoi-dromoi-kai-kafeteries-fotografies-1",
-      "title": "Ηράκλειο: Γιορτινό κλίμα στην αγορά, παραμονή Χριστουγέννων – Πλημμύρισαν οι εμπορικοί δρόμοι και καφετέριες (φωτογραφίες)",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/968649506_1198446852777705_1637590236136670948_n.jpg",
-      "text": "Ηράκλειο: Γιορτινό κλίμα στην αγορά, παραμονή Χριστουγέννων – Πλημμύρισαν οι εμπορικοί δρόμοι και καφετέριες (φωτογραφίες)",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-24T22:11:43.088Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/irakleio-giortino-klima-stin-agora-paramoni-christoygennon-plimmyrisan-oi-emporikoi-dromoi-kai-kafeteries-fotografies-1",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294516630156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294516630156174",
-          "at": "2026-12-24T22:12:14.613Z"
-        }
-      }
     },
     {
       "id": "20261224221054-news-mpernam-kai-aizenkot-symfonoyn-na-veltiosoyn-ti-dimeri-schesi-vretanias-kai-israil",
@@ -4581,6 +4590,29 @@
           "id": "202690759587075_122293330922156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293330922156174",
           "at": "2026-12-15T17:03:49.328Z"
+        }
+      }
+    },
+    {
+      "id": "20261215170249-news-sto-epikentro-i-agora-ergasias-stin-kriti-imerida-me-ti-symmetochi-epistimonikon-kai-topikon-foreon-foto",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/sto-epikentro-i-agora-ergasias-stin-kriti-imerida-me-ti-symmetochi-epistimonikon-kai-topikon-foreon-foto",
+      "title": "Στο επίκεντρο η αγορά εργασίας στην Κρήτη - Ημερίδα με τη συμμετοχή επιστημονικών και τοπικών φορέων (Φωτο)",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/b55d2e5a-f376-4945-a7c2-9da8481b34c7.jpg",
+      "text": "Στο επίκεντρο η αγορά εργασίας στην Κρήτη - Ημερίδα με τη συμμετοχή επιστημονικών και τοπικών φορέων (Φωτο)",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-15T17:02:49.721Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/sto-epikentro-i-agora-ergasias-stin-kriti-imerida-me-ti-symmetochi-epistimonikon-kai-topikon-foreon-foto",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293330934156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293330934156174",
+          "at": "2026-12-15T17:03:51.864Z"
         }
       }
     }
