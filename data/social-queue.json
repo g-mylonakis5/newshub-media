@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261224051457-news-euroleague-o-olympiakos-ekleise-ton-proto-gyro-monos-stin-koryfi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/athlitika/euroleague-o-olympiakos-ekleise-ton-proto-gyro-monos-stin-koryfi",
+      "title": "Euroleague: Ο Ολυμπιακός έκλεισε τον πρώτο γύρο μόνος στην κορυφή",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/mpasket-mpala-pexels.jpg",
+      "text": "Euroleague: Ο Ολυμπιακός έκλεισε τον πρώτο γύρο μόνος στην κορυφή",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-24T05:14:57.253Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/athlitika/euroleague-o-olympiakos-ekleise-ton-proto-gyro-monos-stin-koryfi"
+    },
+    {
       "id": "20261224051440-news-nekros-o-klint-istgoynt-se-ilikia-96-eton-apo-ta-goyestern-ston-dromo-gia-tin-koryfi-toy-choligoynt-kai-ta-oskar",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/sugar/nekros-o-klint-istgoynt-se-ilikia-96-eton-apo-ta-goyestern-ston-dromo-gia-tin-koryfi-toy-choligoynt-kai-ta-oskar",
