@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261224114007-news-ependytikos-pyretos-stin-kriti-ti-deichnoyn-ta-stoicheia-oi-times-pinakes",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/ependytikos-pyretos-stin-kriti-ti-deichnoyn-ta-stoicheia-oi-times-pinakes",
-      "title": "Ακίνητα: Επενδυτικός πυρετός στην Κρήτη – Τι δείχνουν τα στοιχεία, οι τιμές [πίνακες]",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/hraklion.jpg",
-      "text": "Ακίνητα: Επενδυτικός πυρετός στην Κρήτη – Τι δείχνουν τα στοιχεία, οι τιμές [πίνακες]",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-24T11:40:07.770Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/ependytikos-pyretos-stin-kriti-ti-deichnoyn-ta-stoicheia-oi-times-pinakes"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261224114007-news-ependytikos-pyretos-stin-kriti-ti-deichnoyn-ta-stoicheia-oi-times-pinakes",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/ependytikos-pyretos-stin-kriti-ti-deichnoyn-ta-stoicheia-oi-times-pinakes",
+      "title": "Ακίνητα: Επενδυτικός πυρετός στην Κρήτη – Τι δείχνουν τα στοιχεία, οι τιμές [πίνακες]",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/hraklion.jpg",
+      "text": "Ακίνητα: Επενδυτικός πυρετός στην Κρήτη – Τι δείχνουν τα στοιχεία, οι τιμές [πίνακες]",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-24T11:40:07.770Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/ependytikos-pyretos-stin-kriti-ti-deichnoyn-ta-stoicheia-oi-times-pinakes",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294455616156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294455616156174",
+          "at": "2026-12-24T11:40:30.924Z"
+        }
+      }
     },
     {
       "id": "20261224051457-news-euroleague-o-olympiakos-ekleise-ton-proto-gyro-monos-stin-koryfi",
@@ -4574,29 +4581,6 @@
           "id": "202690759587075_122293328954156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293328954156174",
           "at": "2026-12-15T16:44:19.086Z"
-        }
-      }
-    },
-    {
-      "id": "20261215164329-video-ksgDPti9C8k",
-      "kind": "video",
-      "ref": "ksgDPti9C8k",
-      "title": "Στέλιος Ιατρού: Επίθεση στην Εσθονία! Σχέδια & σενάρια για ένα πόλεμο Ρωσίας - Ευρώπης! (Μέρος Α)",
-      "image": "https://i.ytimg.com/vi/ksgDPti9C8k/maxresdefault.jpg",
-      "text": "Στέλιος Ιατρού: Επίθεση στην Εσθονία! Σχέδια & σενάρια για ένα πόλεμο Ρωσίας - Ευρώπης! (Μέρος Α)",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-15T16:43:29.704Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://newshubmedia.gr/video/ksgDPti9C8k-stelios-iatrou-epithesi-stin-esthonia-schedia-senaria",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293328966156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293328966156174",
-          "at": "2026-12-15T16:44:23.270Z"
         }
       }
     }
