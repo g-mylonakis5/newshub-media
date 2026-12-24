@@ -1,5 +1,17 @@
 [
   {
+    "id": "epicheiriseis-apo-ti-fortosi-eos-tin-paralavi-kathe-vasiko-stadio-tis-metaforas-emporeymaton-perna-sto-mydata",
+    "title": "Επιχειρήσεις: Από τη φόρτωση έως την παραλαβή, κάθε βασικό στάδιο της μεταφοράς εμπορευμάτων περνά στο Mydata",
+    "url": "https://www.newshub.gr/el/oikonomia/epicheiriseis-apo-ti-fortosi-eos-tin-paralavi-kathe-vasiko-stadio-tis-metaforas-emporeymaton-perna-sto-mydata",
+    "date": "2026-12-24T06:24:00.000Z",
+    "category": "Οικονομία",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/kineto-cheria-istock.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/24-12/kineto-cheria-istock.jpg",
+    "summary": "Την 1η Ιανουαρίου 2027 έχει οριστεί η πρεμιέρα της νέας φάσης για το ψηφιακό δελτίο αποστολής, με τις επιχειρήσεις να καλούνται να καταγράφουν ηλεκτρονικά τη...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "gripi-kai-koronoios-taytochroni-dipli-exarsi-se-synagermo-ta-nosokomeia-olis-tis-choras",
     "title": "Γρίπη και κορωνοϊος – Ταυτόχρονη διπλή έξαρση: Σε συναγερμό τα νοσοκομεία όλης της χώρας",
     "url": "https://www.newshub.gr/el/ygeia/gripi-kai-koronoios-taytochroni-dipli-exarsi-se-synagermo-ta-nosokomeia-olis-tis-choras",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/24-12/koronoios-nosokomeio-asthenes--shutterstock.jpg",
     "summary": "Με τη διασπορά γρίπης και κορωνοϊού να είναι σε πλήρη εξέλιξη θα στηθούν τα τραπέζια και οι οικογενειακές συναθροίσεις, αυτή την εορταστική περίοδο.\r\n\r\nΗ ταυ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "toyrkia-ayxanetai-kata-30-o-katotatos-misthos-to-2027",
@@ -22,6 +34,18 @@
     "summary": "Αύξηση κατά 30% στον κατώτατο μισθό για το 2027 αποφάσισε η Τουρκία, σε μια περίοδο κατά την οποία οι προσπάθειες αποκλιμάκωσης του πληθωρισμού έχουν συναντή...",
     "author": null,
     "featured": false
+  },
+  {
+    "id": "kriti-nea-tragodia-stin-asfalto-nekros-25chronos-se-trochaio-stoys-armenoys-rethymnoy",
+    "title": "Κρήτη: Νέα τραγωδία στην άσφαλτο – Νεκρός 25χρονος σε τροχαίο στους Αρμένους Ρεθύμνου",
+    "url": "https://www.newshub.gr/el/kriti/kriti-nea-tragodia-stin-asfalto-nekros-25chronos-se-trochaio-stoys-armenoys-rethymnoy",
+    "date": "2026-12-24T06:00:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/asthenophoro-ape-mpe.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/24-12/asthenophoro-ape-mpe.jpg",
+    "summary": "Ένας ακόμη νέος άνθρωπος έχασε τη ζωή του στην άσφαλτο της Κρήτης, βυθίζοντας στο πένθος την οικογένεια και τους οικείους του, λίγες ώρες πριν από τα Χριστού...",
+    "author": null,
+    "featured": true
   },
   {
     "id": "giati-oi-ekatommyrioychoi-tis-asias-agorazoyn-spitia-stis-elvetikes-alpeis",
@@ -7216,30 +7240,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/4730888-1024x695.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/4730888-1024x695.jpg",
     "summary": "Τον διορισμό της Δέσποινας Καλλέα, μητέρας της Κυριακής Γρίβα &ndash; που δολοφονήθηκε την 1η Απριλίου 2024 έξω από το αστυνομικό τμήμα Αγίων Αναργύρων &ndas...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "kyvernoepithesi-sto-velgio-klapikan-dedomena-600-000-forologoymenon-sto-stochastro-i-omospondiaki-ypiresia-oikonomikon-spf-finances",
-    "title": "Κυβερνοεπίθεση στο Βέλγιο: Κλάπηκαν δεδομένα 600.000 φορολογούμενων- Στο στόχαστρο η ομοσπονδιακή υπηρεσία οικονομικών Spf Finances",
-    "url": "https://www.newshub.gr/el/kosmos/kyvernoepithesi-sto-velgio-klapikan-dedomena-600-000-forologoymenon-sto-stochastro-i-omospondiaki-ypiresia-oikonomikon-spf-finances",
-    "date": "2026-12-18T20:49:00.000Z",
-    "category": "Κόσμος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/xaker.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/xaker.jpg",
-    "summary": "Η φορολογική διοίκηση του Βελγίου ανακοίνωσε απόψε ότι μπήκε στο στόχαστρο κυβερνοεπίθεσης, κατά την οποία κλάπηκαν προσωπικά δεδομένα Βέλγων φορολογουμένων....",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "katadikazei-tin-akrodexia-via-o-aizenkot-epikindyno-na-mpei-fotia-stoys-dromoys-toy-israil",
-    "title": "Καταδικάζει την ακροδεξιά βία ο Άιζενκοτ: «Επικίνδυνο να \"μπει φωτιά\" στους δρόμους του Ισραήλ»",
-    "url": "https://www.newshub.gr/el/geopolitiki/katadikazei-tin-akrodexia-via-o-aizenkot-epikindyno-na-mpei-fotia-stoys-dromoys-toy-israil",
-    "date": "2026-12-18T20:38:00.000Z",
-    "category": "Γεωπολιτική",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/israel_protest.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/18-12/israel_protest.jpg",
-    "summary": "Ο πρωθυπουργός του Ισραήλ, Γκάντι Άιζενκοτ, κατηγόρησε την ακροδεξιά αντιπολίτευση της χώρας ότι υποκινεί ρατσιστική βία για πολιτικό όφελος.\r\n\r\nΗ δήλωση έρχ...",
     "author": null,
     "featured": false
   },
