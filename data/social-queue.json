@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261224114355-news-vrazilia-exarthrothike-diktyo-poy-schediaze-epitheseis-enopsei-tis-orkomosias-loyla",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/vrazilia-exarthrothike-diktyo-poy-schediaze-epitheseis-enopsei-tis-orkomosias-loyla",
+      "title": "Βραζιλία: Εξαρθρώθηκε δίκτυο που σχεδίαζε επιθέσεις ενόψει της ορκωμοσίας Λούλα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/lula-new.jpg",
+      "text": "Βραζιλία: Εξαρθρώθηκε δίκτυο που σχεδίαζε επιθέσεις ενόψει της ορκωμοσίας Λούλα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-24T11:43:55.174Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/vrazilia-exarthrothike-diktyo-poy-schediaze-epitheseis-enopsei-tis-orkomosias-loyla"
+    },
+    {
       "id": "20261224114337-news-xekinisan-oi-diavoyleyseis-gia-ton-schimatismo-kyvernisis-sti-servia-o-ntegian-soskits-ypopsifios-prothypoyrgos",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/kosmos/xekinisan-oi-diavoyleyseis-gia-ton-schimatismo-kyvernisis-sti-servia-o-ntegian-soskits-ypopsifios-prothypoyrgos",
