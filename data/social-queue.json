@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261224121538-news-klint-istgoynt-ta-prosopa-toy-anthropoy-choris-onoma-i-spoydaia-kariera-i-polytarachi-zoi-kai-ta-8-paidia-apo-exi-diaforetikes-gynaikes",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/sugar/klint-istgoynt-ta-prosopa-toy-anthropoy-choris-onoma-i-spoydaia-kariera-i-polytarachi-zoi-kai-ta-8-paidia-apo-exi-diaforetikes-gynaikes",
-      "title": "Κλιντ Ίστγουντ: Τα πρόσωπα του «Ανθρώπου χωρίς όνομα» - Η σπουδαία καριέρα, η πολυτάραχη ζωή και τα 8 παιδιά από έξι διαφορετικές γυναίκες",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/clint-eastwood-mak2.jpg",
-      "text": "Κλιντ Ίστγουντ: Τα πρόσωπα του «Ανθρώπου χωρίς όνομα» - Η σπουδαία καριέρα, η πολυτάραχη ζωή και τα 8 παιδιά από έξι διαφορετικές γυναίκες",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-24T12:15:38.789Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/sugar/klint-istgoynt-ta-prosopa-toy-anthropoy-choris-onoma-i-spoydaia-kariera-i-polytarachi-zoi-kai-ta-8-paidia-apo-exi-diaforetikes-gynaikes"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261224121538-news-klint-istgoynt-ta-prosopa-toy-anthropoy-choris-onoma-i-spoydaia-kariera-i-polytarachi-zoi-kai-ta-8-paidia-apo-exi-diaforetikes-gynaikes",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/sugar/klint-istgoynt-ta-prosopa-toy-anthropoy-choris-onoma-i-spoydaia-kariera-i-polytarachi-zoi-kai-ta-8-paidia-apo-exi-diaforetikes-gynaikes",
+      "title": "Κλιντ Ίστγουντ: Τα πρόσωπα του «Ανθρώπου χωρίς όνομα» - Η σπουδαία καριέρα, η πολυτάραχη ζωή και τα 8 παιδιά από έξι διαφορετικές γυναίκες",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/clint-eastwood-mak2.jpg",
+      "text": "Κλιντ Ίστγουντ: Τα πρόσωπα του «Ανθρώπου χωρίς όνομα» - Η σπουδαία καριέρα, η πολυτάραχη ζωή και τα 8 παιδιά από έξι διαφορετικές γυναίκες",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-24T12:15:38.789Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/sugar/klint-istgoynt-ta-prosopa-toy-anthropoy-choris-onoma-i-spoydaia-kariera-i-polytarachi-zoi-kai-ta-8-paidia-apo-exi-diaforetikes-gynaikes",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294459906156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294459906156174",
+          "at": "2026-12-24T12:16:02.140Z"
+        }
+      }
     },
     {
       "id": "20261224114355-news-vrazilia-exarthrothike-diktyo-poy-schediaze-epitheseis-enopsei-tis-orkomosias-loyla",
@@ -4574,29 +4581,6 @@
           "id": "202690759587075_122293329740156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293329740156174",
           "at": "2026-12-15T16:50:24.488Z"
-        }
-      }
-    },
-    {
-      "id": "20261215164828-news-pos-droyse-to-kykloma-me-plokamia-kai-stin-kriti-poy-fesose-ton-eopyy-me-2-ekat-eyro",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/pos-droyse-to-kykloma-me-plokamia-kai-stin-kriti-poy-fesose-ton-eopyy-me-2-ekat-eyro",
-      "title": "Πώς δρούσε το κύκλωμα, με πλοκάμια και στην Κρήτη, που «φέσωσε» τον ΕΟΠΥΥ με 2 εκατ. ευρώ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/bennnet.jpg",
-      "text": "Πώς δρούσε το κύκλωμα, με πλοκάμια και στην Κρήτη, που «φέσωσε» τον ΕΟΠΥΥ με 2 εκατ. ευρώ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-15T16:48:28.420Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/pos-droyse-to-kykloma-me-plokamia-kai-stin-kriti-poy-fesose-ton-eopyy-me-2-ekat-eyro",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293329572156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293329572156174",
-          "at": "2026-12-15T16:48:44.399Z"
         }
       }
     }
