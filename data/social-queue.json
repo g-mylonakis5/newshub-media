@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261224221054-news-mpernam-kai-aizenkot-symfonoyn-na-veltiosoyn-ti-dimeri-schesi-vretanias-kai-israil",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/mpernam-kai-aizenkot-symfonoyn-na-veltiosoyn-ti-dimeri-schesi-vretanias-kai-israil",
-      "title": "Μπέρναμ και Άιζενκοτ συμφωνούν να βελτιώσουν τη διμερή σχέση Βρετανίας και Ισραήλ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/mpernam.jpg",
-      "text": "Μπέρναμ και Άιζενκοτ συμφωνούν να βελτιώσουν τη διμερή σχέση Βρετανίας και Ισραήλ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-24T22:10:54.153Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/mpernam-kai-aizenkot-symfonoyn-na-veltiosoyn-ti-dimeri-schesi-vretanias-kai-israil"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261224221054-news-mpernam-kai-aizenkot-symfonoyn-na-veltiosoyn-ti-dimeri-schesi-vretanias-kai-israil",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/mpernam-kai-aizenkot-symfonoyn-na-veltiosoyn-ti-dimeri-schesi-vretanias-kai-israil",
+      "title": "Μπέρναμ και Άιζενκοτ συμφωνούν να βελτιώσουν τη διμερή σχέση Βρετανίας και Ισραήλ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/mpernam.jpg",
+      "text": "Μπέρναμ και Άιζενκοτ συμφωνούν να βελτιώσουν τη διμερή σχέση Βρετανίας και Ισραήλ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-24T22:10:54.153Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/mpernam-kai-aizenkot-symfonoyn-na-veltiosoyn-ti-dimeri-schesi-vretanias-kai-israil",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294516546156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294516546156174",
+          "at": "2026-12-24T22:11:20.429Z"
+        }
+      }
     },
     {
       "id": "20261224220759-news-kriti-christoygenniatikes-eyches-apo-ton-perifereiarchi",
@@ -4574,29 +4581,6 @@
           "id": "202690759587075_122293330934156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293330934156174",
           "at": "2026-12-15T17:03:51.864Z"
-        }
-      }
-    },
-    {
-      "id": "20261215165745-news-diki-tempon-sfodri-sygkroysi-karystianoy-plakia-poylimene-edo-einai-dikastirio-i-mpoyzoyxidiko",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/diki-tempon-sfodri-sygkroysi-karystianoy-plakia-poylimene-edo-einai-dikastirio-i-mpoyzoyxidiko",
-      "title": "Δίκη Τεμπών: Σφοδρή σύγκρουση Καρυστιανού-Πλακιά, «Πουλημένε»-«Εδώ είναι δικαστήριο ή μπουζουξίδικο;»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/karystianoy-plakias-mak.jpg",
-      "text": "Δίκη Τεμπών: Σφοδρή σύγκρουση Καρυστιανού-Πλακιά, «Πουλημένε»-«Εδώ είναι δικαστήριο ή μπουζουξίδικο;»",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-15T16:57:45.154Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/diki-tempon-sfodri-sygkroysi-karystianoy-plakia-poylimene-edo-einai-dikastirio-i-mpoyzoyxidiko",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293330328156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293330328156174",
-          "at": "2026-12-15T16:58:01.617Z"
         }
       }
     }
