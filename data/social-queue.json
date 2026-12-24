@@ -1,6 +1,38 @@
 {
   "posts": [
     {
+      "id": "20261224051440-news-nekros-o-klint-istgoynt-se-ilikia-96-eton-apo-ta-goyestern-ston-dromo-gia-tin-koryfi-toy-choligoynt-kai-ta-oskar",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/sugar/nekros-o-klint-istgoynt-se-ilikia-96-eton-apo-ta-goyestern-ston-dromo-gia-tin-koryfi-toy-choligoynt-kai-ta-oskar",
+      "title": "Νεκρός ο Κλιντ Ίστγουντ σε ηλικία 96 ετών:  Από τα γουέστερν στον δρόμο για την κορυφή του Χόλιγουντ και τα Όσκαρ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/klint-istgount-nekros.jpg",
+      "text": "Νεκρός ο Κλιντ Ίστγουντ σε ηλικία 96 ετών:  Από τα γουέστερν στον δρόμο για την κορυφή του Χόλιγουντ και τα Όσκαρ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-24T05:14:40.454Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/sugar/nekros-o-klint-istgoynt-se-ilikia-96-eton-apo-ta-goyestern-ston-dromo-gia-tin-koryfi-toy-choligoynt-kai-ta-oskar"
+    },
+    {
+      "id": "20261224051350-news-misthoi-psifiaki-katagrafi-ton-syllogikon-symvaseon-ti-allazei-gia-ergazomenoys-kai-ergodotes",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/misthoi-psifiaki-katagrafi-ton-syllogikon-symvaseon-ti-allazei-gia-ergazomenoys-kai-ergodotes",
+      "title": "Μισθοί: Ψηφιακή καταγραφή των συλλογικών συμβάσεων – Τι αλλάζει για εργαζομένους και εργοδότες",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/xrhmata-portofoli1.jpg",
+      "text": "Μισθοί: Ψηφιακή καταγραφή των συλλογικών συμβάσεων – Τι αλλάζει για εργαζομένους και εργοδότες",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-24T05:13:50.453Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/misthoi-psifiaki-katagrafi-ton-syllogikon-symvaseon-ti-allazei-gia-ergazomenoys-kai-ergodotes"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -15,29 +47,6 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
-    },
-    {
-      "id": "20261224051350-news-misthoi-psifiaki-katagrafi-ton-syllogikon-symvaseon-ti-allazei-gia-ergazomenoys-kai-ergodotes",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/misthoi-psifiaki-katagrafi-ton-syllogikon-symvaseon-ti-allazei-gia-ergazomenoys-kai-ergodotes",
-      "title": "Μισθοί: Ψηφιακή καταγραφή των συλλογικών συμβάσεων – Τι αλλάζει για εργαζομένους και εργοδότες",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/xrhmata-portofoli1.jpg",
-      "text": "Μισθοί: Ψηφιακή καταγραφή των συλλογικών συμβάσεων – Τι αλλάζει για εργαζομένους και εργοδότες",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-24T05:13:50.453Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/misthoi-psifiaki-katagrafi-ton-syllogikon-symvaseon-ti-allazei-gia-ergazomenoys-kai-ergodotes",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294419490156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294419490156174",
-          "at": "2026-12-24T05:14:31.711Z"
-        }
-      }
     },
     {
       "id": "20261224051153-news-tzenifer-lopez-mpen-aflek-ta-kryfa-rantevoy-meta-to-diazygio-vinteo",
@@ -4581,6 +4590,28 @@
           "id": "202690759587075_122293327388156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293327388156174",
           "at": "2026-12-15T16:35:25.224Z"
+        }
+      }
+    },
+    {
+      "id": "20261215163347-news-airbnb-anodos-10-8-sta-esoda-sto-11mino-ptosi-tis-zitisis-ton-noemvrio",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/airbnb-anodos-10-8-sta-esoda-sto-11mino-ptosi-tis-zitisis-ton-noemvrio",
+      "title": "Airbnb: Άνοδος 10,8% στα έσοδα  στο 11μηνο – Πτώση της ζήτησης τον Νοέμβριο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/airbnb-pexels.jpg",
+      "text": "Airbnb: Άνοδος 10,8% στα έσοδα  στο 11μηνο – Πτώση της ζήτησης τον Νοέμβριο",
+      "targets": [
+        "facebook"
+      ],
+      "status": "done",
+      "at": "2026-12-15T16:33:47.944Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/airbnb-anodos-10-8-sta-esoda-sto-11mino-ptosi-tis-zitisis-ton-noemvrio",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293327448156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293327448156174",
+          "at": "2026-12-15T16:35:29.281Z"
         }
       }
     }
