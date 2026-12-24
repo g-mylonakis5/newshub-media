@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261224114007-news-ependytikos-pyretos-stin-kriti-ti-deichnoyn-ta-stoicheia-oi-times-pinakes",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/ependytikos-pyretos-stin-kriti-ti-deichnoyn-ta-stoicheia-oi-times-pinakes",
+      "title": "Ακίνητα: Επενδυτικός πυρετός στην Κρήτη – Τι δείχνουν τα στοιχεία, οι τιμές [πίνακες]",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/hraklion.jpg",
+      "text": "Ακίνητα: Επενδυτικός πυρετός στην Κρήτη – Τι δείχνουν τα στοιχεία, οι τιμές [πίνακες]",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-24T11:40:07.770Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/ependytikos-pyretos-stin-kriti-ti-deichnoyn-ta-stoicheia-oi-times-pinakes"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
