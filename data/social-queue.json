@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261224220759-news-kriti-christoygenniatikes-eyches-apo-ton-perifereiarchi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ta-en-oiko/kriti-christoygenniatikes-eyches-apo-ton-perifereiarchi",
-      "title": "Κρήτη: Χριστουγεννιάτικες ευχές από τον Περιφερειάρχη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/arnaoutakes-kale.jpg",
-      "text": "Κρήτη: Χριστουγεννιάτικες ευχές από τον Περιφερειάρχη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-24T22:07:59.786Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ta-en-oiko/kriti-christoygenniatikes-eyches-apo-ton-perifereiarchi"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261224220759-news-kriti-christoygenniatikes-eyches-apo-ton-perifereiarchi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ta-en-oiko/kriti-christoygenniatikes-eyches-apo-ton-perifereiarchi",
+      "title": "Κρήτη: Χριστουγεννιάτικες ευχές από τον Περιφερειάρχη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/arnaoutakes-kale.jpg",
+      "text": "Κρήτη: Χριστουγεννιάτικες ευχές από τον Περιφερειάρχη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-24T22:07:59.786Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ta-en-oiko/kriti-christoygenniatikes-eyches-apo-ton-perifereiarchi",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294516342156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294516342156174",
+          "at": "2026-12-24T22:08:23.525Z"
+        }
+      }
     },
     {
       "id": "20261224220633-news-papastayroy-oloklirothikan-oi-seismikes-ereynes-sto-mplok-a2-skytali-sti-notia-peloponniso",
@@ -4574,29 +4581,6 @@
           "id": "202690759587075_122293330328156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293330328156174",
           "at": "2026-12-15T16:58:01.617Z"
-        }
-      }
-    },
-    {
-      "id": "20261215165500-news-goyoren-mpafet-poioi-klironomoyn-tin-terastia-perioysia-toy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/goyoren-mpafet-poioi-klironomoyn-tin-terastia-perioysia-toy",
-      "title": "Γουόρεν Μπάφετ: Ποιοι κληρονομούν την τεράστια περιουσία του",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/35db2f5d2392444ebc79826837d309bb.jpg",
-      "text": "Γουόρεν Μπάφετ: Ποιοι κληρονομούν την τεράστια περιουσία του",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-15T16:55:00.605Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/goyoren-mpafet-poioi-klironomoyn-tin-terastia-perioysia-toy",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293330082156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293330082156174",
-          "at": "2026-12-15T16:55:18.697Z"
         }
       }
     }
