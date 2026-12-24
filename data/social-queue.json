@@ -1,38 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261224220633-news-papastayroy-oloklirothikan-oi-seismikes-ereynes-sto-mplok-a2-skytali-sti-notia-peloponniso",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/papastayroy-oloklirothikan-oi-seismikes-ereynes-sto-mplok-a2-skytali-sti-notia-peloponniso",
-      "title": "Παπασταύρου: Ολοκληρώθηκαν οι σεισμικές έρευνες στο «μπλοκ Α2» - Σκυτάλη στη νότια Πελοπόννησο",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/ydrogonanthrakes_xr.jpg",
-      "text": "Παπασταύρου: Ολοκληρώθηκαν οι σεισμικές έρευνες στο «μπλοκ Α2» - Σκυτάλη στη νότια Πελοπόννησο",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-24T22:06:33.002Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/papastayroy-oloklirothikan-oi-seismikes-ereynes-sto-mplok-a2-skytali-sti-notia-peloponniso"
-    },
-    {
-      "id": "20261224220518-news-klint-istgoynt-ta-sygkinitika-antio-toy-choligoynt",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/sugar/klint-istgoynt-ta-sygkinitika-antio-toy-choligoynt",
-      "title": "Κλιντ Ίστγουντ: Τα συγκινητικά «αντίο» του Χόλιγουντ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/klint.jpg",
-      "text": "Κλιντ Ίστγουντ: Τα συγκινητικά «αντίο» του Χόλιγουντ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-24T22:05:18.887Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/sugar/klint-istgoynt-ta-sygkinitika-antio-toy-choligoynt"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -47,6 +15,52 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261224220633-news-papastayroy-oloklirothikan-oi-seismikes-ereynes-sto-mplok-a2-skytali-sti-notia-peloponniso",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/papastayroy-oloklirothikan-oi-seismikes-ereynes-sto-mplok-a2-skytali-sti-notia-peloponniso",
+      "title": "Παπασταύρου: Ολοκληρώθηκαν οι σεισμικές έρευνες στο «μπλοκ Α2» - Σκυτάλη στη νότια Πελοπόννησο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/ydrogonanthrakes_xr.jpg",
+      "text": "Παπασταύρου: Ολοκληρώθηκαν οι σεισμικές έρευνες στο «μπλοκ Α2» - Σκυτάλη στη νότια Πελοπόννησο",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-24T22:06:33.002Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/papastayroy-oloklirothikan-oi-seismikes-ereynes-sto-mplok-a2-skytali-sti-notia-peloponniso",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294516120156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294516120156174",
+          "at": "2026-12-24T22:06:58.394Z"
+        }
+      }
+    },
+    {
+      "id": "20261224220518-news-klint-istgoynt-ta-sygkinitika-antio-toy-choligoynt",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/sugar/klint-istgoynt-ta-sygkinitika-antio-toy-choligoynt",
+      "title": "Κλιντ Ίστγουντ: Τα συγκινητικά «αντίο» του Χόλιγουντ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/klint.jpg",
+      "text": "Κλιντ Ίστγουντ: Τα συγκινητικά «αντίο» του Χόλιγουντ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-24T22:05:18.887Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/sugar/klint-istgoynt-ta-sygkinitika-antio-toy-choligoynt",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294516132156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294516132156174",
+          "at": "2026-12-24T22:07:02.211Z"
+        }
+      }
     },
     {
       "id": "20261224121538-news-klint-istgoynt-ta-prosopa-toy-anthropoy-choris-onoma-i-spoydaia-kariera-i-polytarachi-zoi-kai-ta-8-paidia-apo-exi-diaforetikes-gynaikes",
@@ -4567,52 +4581,6 @@
           "id": "202690759587075_122293330082156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293330082156174",
           "at": "2026-12-15T16:55:18.697Z"
-        }
-      }
-    },
-    {
-      "id": "20261215165217-news-entoni-antidrasi-apo-pasok-stin-paradochi-kyranaki-pos-pithanon-na-apodeichthei-oti-i-eyp-echei-agorasei-ena-logismiko",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/entoni-antidrasi-apo-pasok-stin-paradochi-kyranaki-pos-pithanon-na-apodeichthei-oti-i-eyp-echei-agorasei-ena-logismiko",
-      "title": "Έντονη αντίδραση από ΠΑΣΟΚ στην παραδοχή Κυρανάκη πως «πιθανόν να αποδειχθεί ότι η ΕΥΠ έχει αγοράσει ένα λογισμικό»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/rrrph.jpg",
-      "text": "Έντονη αντίδραση από ΠΑΣΟΚ στην παραδοχή Κυρανάκη πως «πιθανόν να αποδειχθεί ότι η ΕΥΠ έχει αγοράσει ένα λογισμικό»",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-15T16:52:17.920Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/entoni-antidrasi-apo-pasok-stin-paradochi-kyranaki-pos-pithanon-na-apodeichthei-oti-i-eyp-echei-agorasei-ena-logismiko",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293329908156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293329908156174",
-          "at": "2026-12-15T16:52:36.448Z"
-        }
-      }
-    },
-    {
-      "id": "20261215165007-news-pos-oi-voylgaroi-agorazoyn-fthino-elliniko-reyma-kai-to-poloyn-me-kerdos",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/pos-oi-voylgaroi-agorazoyn-fthino-elliniko-reyma-kai-to-poloyn-me-kerdos",
-      "title": "Πώς οι Βούλγαροι αγοράζουν φθηνό ελληνικό ρεύμα και το πωλούν με κέρδος",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/d5cf63ac3ca84123acdb13e25f8bfa03.jpg",
-      "text": "Πώς οι Βούλγαροι αγοράζουν φθηνό ελληνικό ρεύμα και το πωλούν με κέρδος",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-15T16:50:07.637Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/pos-oi-voylgaroi-agorazoyn-fthino-elliniko-reyma-kai-to-poloyn-me-kerdos",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293329740156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293329740156174",
-          "at": "2026-12-15T16:50:24.488Z"
         }
       }
     }
