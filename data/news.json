@@ -9,6 +9,18 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/24-12/4864b2541dcf47a6963ce022dd2bd614.jpg",
     "summary": "Η Βηθλεέμ ξεκίνησε σήμερα, Πέμπτη 24 Δεκεμβρίου, τους εορτασμούς των Χριστουγέννων, με την ελπίδα καλύτερων ημερών, αφού περνά ένας ακόμη χρόνος πολέμων στη ...",
     "author": null,
+    "featured": false
+  },
+  {
+    "id": "christoygenna-me-adeia-tsepis-gia-agrotes-kai-ktinotrofoys-proti-fora-giortes-choris-exoflisi-enischyseon",
+    "title": "Χριστούγεννα με άδεια τσέπη για αγρότες και κτηνοτρόφους-Πρώτη φορά γιορτές χωρίς εξόφληση ενισχύσεων",
+    "url": "https://www.newshub.gr/el/kriti/christoygenna-me-adeia-tsepis-gia-agrotes-kai-ktinotrofoys-proti-fora-giortes-choris-exoflisi-enischyseon",
+    "date": "2026-12-24T17:00:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/image_51ccbd83.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/24-12/image_51ccbd83.jpg",
+    "summary": "Πρώτη φορά εδώ και πολλές δεκαετίες οι αγρότες και οι κτηνοτρόφοι περνούν τα Χριστούγεννα χωρίς εξόφληση των ενισχύσεων τους κάποιοι μάλιστα χωρίς να έχουν λ...",
+    "author": null,
     "featured": true
   },
   {
@@ -7216,18 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/peripoliko6.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/19-12/peripoliko6.jpg",
     "summary": "Στη σύλληψη ενός 39χρονου ποδοσφαιρικού παράγοντα στο αεροδρόμιο Μακεδονία μετά από καταγγελία της συζύγου του, προχώρησαν οι αστυνομικές αρχές, οι οποίες βρ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "adedy-lasithioy-stirixi-stin-synaylia-anthropias-kai-allileggyis-stin-ierapetra-tin-kyriaki",
-    "title": "ΑΔΕΔΥ Λασιθίου: Στήριξη στην συναυλία ανθρωπιάς και αλληλεγγύης στην Ιεράπετρα την Κυριακή",
-    "url": "https://www.newshub.gr/el/kriti/adedy-lasithioy-stirixi-stin-synaylia-anthropias-kai-allileggyis-stin-ierapetra-tin-kyriaki",
-    "date": "2026-12-19T14:37:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/metanastes-paraliaki-26-1140x570.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/20-12/metanastes-paraliaki-26-1140x570.jpg",
-    "summary": "Η Εκτελεστική Γραμματεία του Νομαρχιακού Τμήματος ΑΔΕΔΥ Λασιθίου στηρίζει τη Συναυλία Ανθρωπιάς και Αλληλεγγύης που διοργανώνουν εργατικά σωματεία και συλλογ...",
     "author": null,
     "featured": false
   },
