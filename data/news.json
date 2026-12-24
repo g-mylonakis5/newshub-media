@@ -1,5 +1,29 @@
 [
   {
+    "id": "reuters-stin-indonisia-metaferontai-tis-epomenes-ores-oi-s-400-tis-toyrkias",
+    "title": "Reuters: Στην Ινδονησία μεταφέρονται τις επόμενες ώρες οι S-400 της Τουρκίας",
+    "url": "https://www.newshub.gr/el/geopolitiki/reuters-stin-indonisia-metaferontai-tis-epomenes-ores-oi-s-400-tis-toyrkias",
+    "date": "2026-12-24T20:30:00.000Z",
+    "category": "Γεωπολιτική",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/s-400_mk.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/24-12/s-400_mk.jpg",
+    "summary": "Στην απομάκρυνση των ρωσικών αντιαεροπορικών συστημάτων S-400 από το έδαφός της ετοιμάζεται να προχωρήσει η Τουρκία, επιχειρώντας να κλείσει ένα από τα σημαν...",
+    "author": null,
+    "featured": false
+  },
+  {
+    "id": "ntoympai-nekros-rosos-ekatommyrioychos-ependytis-kryptonomismaton-straggalismeni-i-syzygos-toy",
+    "title": "Ντουμπάι: Νεκρός Ρώσος εκατομμυριούχος επενδυτής κρυπτονομισμάτων-Στραγγαλισμένη η σύζυγός του",
+    "url": "https://www.newshub.gr/el/kosmos/ntoympai-nekros-rosos-ekatommyrioychos-ependytis-kryptonomismaton-straggalismeni-i-syzygos-toy",
+    "date": "2026-12-24T20:25:00.000Z",
+    "category": "Κόσμος",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/ntou.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/24-12/ntou.jpg",
+    "summary": "Μια υπόθεση με πολλά αναπάντητα ερωτήματα και σκοτεινές πτυχές αποκαλύπτεται στο Ντουμπάι, με πρωταγωνιστές έναν Ρώσο επιχειρηματία που δραστηριοποιούνταν στ...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "toyrkia-partheniki-ptisi-gia-to-machitiko-pemptis-genias-kaan-egchorias-paragogis",
     "title": "Τουρκία: Παρθενική πτήση για το μαχητικό πέμπτης γενιάς ΚΑΑΝ εγχώριας παραγωγής",
     "url": "https://www.newshub.gr/el/geopolitiki/toyrkia-partheniki-ptisi-gia-to-machitiko-pemptis-genias-kaan-egchorias-paragogis",
@@ -7204,30 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/sklavenitis-xrm.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/19-12/sklavenitis-xrm.jpg",
     "summary": "Περιστατικό κυβερνοεπίθεσης σε πληροφοριακό σύστημα διαχείρισης ανθρώπινου δυναμικού που χρησιμοποιεί ο Σκλαβενίτης φέρεται να σημειώθηκε στην αλυσίδα σούπερ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "irakleio-gia-kakoyrgima-dioketai-o-nearos-me-ta-2-3-kila-kokainis-kai-to-chasis-pote-apologeitai",
-    "title": "Ηράκλειο: Για κακούργημα διώκεται ο νεαρός με τα 2,3 κιλά κοκαΐνης και το χασίς - Πότε απολογείται",
-    "url": "https://www.newshub.gr/el/kriti/irakleio-gia-kakoyrgima-dioketai-o-nearos-me-ta-2-3-kila-kokainis-kai-to-chasis-pote-apologeitai",
-    "date": "2026-12-19T18:44:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/dikasteria-erakleio.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/20-12/dikasteria-erakleio.jpg",
-    "summary": "Ποινική δίωξη σε βαθμό κακουργήματος ασκήθηκε σε βάρος του 24χρονου νεαρού που συνελήφθη την Πέμπτη 17/12, στο Ηράκλειο, με 2,3 κιλά κοκαΐνης και πάνω α...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "entyposiako-finale-gia-tin-ethniki-polo-gynaikon-epivlithike-me-14-7-tis-aystralias",
-    "title": "Εντυπωσιακό φινάλε για την Εθνική πόλο γυναικών, επιβλήθηκε με 14-7 της Αυστραλίας",
-    "url": "https://www.newshub.gr/el/athlitika/entyposiako-finale-gia-tin-ethniki-polo-gynaikon-epivlithike-me-14-7-tis-aystralias",
-    "date": "2026-12-19T18:35:00.000Z",
-    "category": "Αθλητικά",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/plevritou-a.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/19-12/plevritou-a.jpg",
-    "summary": "Με τον καλύτερο τρόπο αποχαιρέτησε η Εθνική πόλο γυναικών την προκριματική φάση της Division 1 του World Cup στην Πορτογαλία, καθώς η ομάδα του Χάρη Παυλίδ...",
     "author": null,
     "featured": false
   },
