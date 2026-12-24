@@ -1,5 +1,17 @@
 [
   {
+    "id": "gallia-nekro-vrefos-poy-erixe-apo-ton-3o-orofo-o-proin-syntrofos-tis-miteras-toy",
+    "title": "Γαλλία: Νεκρό βρέφος που έριξε από τον 3ο όροφο ο πρώην σύντροφος της μητέρας του",
+    "url": "https://www.newshub.gr/el/kosmos/gallia-nekro-vrefos-poy-erixe-apo-ton-3o-orofo-o-proin-syntrofos-tis-miteras-toy",
+    "date": "2026-12-24T11:24:00.000Z",
+    "category": "Κόσμος",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/brephos-moro-neogno.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/24-12/brephos-moro-neogno.jpg",
+    "summary": "Υπέκυψε στα τραύματά του σήμερα (24.12.2026) το βρέφος 3 μηνών που έριξε στο κενό ο πρώην σύντροφός της μητέρας του, στη Γαλλία. Το αδελφάκι του που επίσης β...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "sfodri-kakokairia-eplixe-ti-mandra-dromoi-gematoi-laspes-kathiziseis-kai-egklovismena-aytokinita",
     "title": "Σφοδρή κακοκαιρία έπληξε τη Μάνδρα: Δρόμοι γεμάτοι λάσπες, καθιζήσεις και εγκλωβισμένα αυτοκίνητα",
     "url": "https://www.newshub.gr/el/ellada/sfodri-kakokairia-eplixe-ti-mandra-dromoi-gematoi-laspes-kathiziseis-kai-egklovismena-aytokinita",
@@ -10,6 +22,18 @@
     "summary": "Λάσπες, φερτά υλικά, καθιζήσεις στο οδόστρωμα και εγκλωβισμένα οχήματα άφησε πίσω της η σφοδρή κακοκαιρία που έπληξε τη Μάνδρα και ευρύτερα τη Δυτική Αττική,...",
     "author": null,
     "featured": false
+  },
+  {
+    "id": "rethymno-animera-ton-christoygennon-to-teleytaio-antio-ston-nearo-thoma-poy-echase-ti-zoi-toy-se-trochaio",
+    "title": "Ρέθυμνο: Ανήμερα των  Χριστούγεννων το τελευταίο αντίο στον νεαρό Θωμά που έχασε τη ζωή του σε τροχαίο",
+    "url": "https://www.newshub.gr/el/kriti/rethymno-animera-ton-christoygennon-to-teleytaio-antio-ston-nearo-thoma-poy-echase-ti-zoi-toy-se-trochaio",
+    "date": "2026-12-24T11:12:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/triantaphyllo-pexels.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/24-12/triantaphyllo-pexels.jpg",
+    "summary": "Την ημέρα των Χριστουγέννων θα αποχαιρετήσουν συγγενείς και φίλοι τον Θωμά Μυλωνάκη, ο οποίος έχασε τη ζωή του στο θανατηφόρο τροχαίο που σημειώθηκε τα ξημερ...",
+    "author": null,
+    "featured": true
   },
   {
     "id": "siteia-giortini-ekdilosi-me-paradosiaka-glyka-kai-ethima-gia-tin-ypodochi-tis-neas-chronias",
@@ -129,7 +153,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/24-12/zaria-1.jpg",
     "summary": "Έξι άτομα, τέσσερις άνδρες και δύο γυναίκες, συνελήφθησαν το βράδυ της Τετάρτης 23 Δεκεμβρίου στο Ρέθυμνο, για υπόθεση παράνομων τυχερών παιγνίων.\r\n\r\nΣύμφωνα...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "antidimarchos-ypiresias-gia-tin-imera-ton-christoygennon-tin-paraskeyi-25-dekemvrioy",
@@ -7204,30 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/isemerinos-plemmyres.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/19-12/isemerinos-plemmyres.jpg",
     "summary": "Τουλάχιστον 11 άνθρωποι έχασαν τη ζωή τους χθες, Παρασκευή, στον δυτικό Ισημερινό ενώ αγνοείται η τύχη άλλων 12 έπειτα από πλημμύρες και κατολισθήσεις που πρ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "kriti-nea-kinitopoiisi-gia-tin-papoyra-tin-kyriaki-sygkentrosi-kai-poreia-pros-to-mnimeio",
-    "title": "Κρήτη: Νέα κινητοποίηση για την Παπούρα την Κυριακή – Συγκέντρωση και πορεία προς το μνημείο",
-    "url": "https://www.newshub.gr/el/kriti/kriti-nea-kinitopoiisi-gia-tin-papoyra-tin-kyriaki-sygkentrosi-kai-poreia-pros-to-mnimeio",
-    "date": "2026-12-19T07:24:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/papoura.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/19-12/papoura.jpg",
-    "summary": "Νέα κινητοποίηση με αίτημα την προστασία του λόφου της Παπούρας προγραμματίζεται για την Κυριακή 20 Δεκεμβρίου, στο Καστέλλι Πεδιάδας, με πρωτοβουλία του Μορ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "epistrofi-enoikioy-dinetai-paratasi-os-31-dekemvrioy-gia-pano-apo-30-000-dikaioychoys-ti-tha-ginei-me-tis-pliromes",
-    "title": "Επιστροφή ενοικίου: Δίνεται παράταση ως 31 Δεκεμβρίου για πάνω από 30.000 δικαιούχους – Τι θα γίνει με τις πληρωμές",
-    "url": "https://www.newshub.gr/el/oikonomia/epistrofi-enoikioy-dinetai-paratasi-os-31-dekemvrioy-gia-pano-apo-30-000-dikaioychoys-ti-tha-ginei-me-tis-pliromes",
-    "date": "2026-12-19T07:12:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/enoikiazetai.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/19-12/enoikiazetai.jpg",
-    "summary": "Δεύτερη ευκαιρία έχουν περισσότεροι από 30.000 φορολογούμενοι που δικαιούνται την επιστροφή ενοικίου, αλλά δεν έχουν λάβει μέχρι σήμερα τα χρήματα, καθώς δόθ...",
     "author": null,
     "featured": false
   },
