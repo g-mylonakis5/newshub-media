@@ -1,5 +1,17 @@
 [
   {
+    "id": "christoygenna-sti-vithleem-me-tin-elpida-termatismoy-ton-sygkroyseon-sti-mesi-anatoli",
+    "title": "Χριστούγεννα στη Βηθλεέμ με την ελπίδα τερματισμού των συγκρούσεων στη Μέση Ανατολή",
+    "url": "https://www.newshub.gr/el/kosmos/christoygenna-sti-vithleem-me-tin-elpida-termatismoy-ton-sygkroyseon-sti-mesi-anatoli",
+    "date": "2026-12-24T17:00:00.000Z",
+    "category": "Κόσμος",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/4864b2541dcf47a6963ce022dd2bd614.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/24-12/4864b2541dcf47a6963ce022dd2bd614.jpg",
+    "summary": "Η Βηθλεέμ ξεκίνησε σήμερα, Πέμπτη 24 Δεκεμβρίου, τους εορτασμούς των Χριστουγέννων, με την ελπίδα καλύτερων ημερών, αφού περνά ένας ακόμη χρόνος πολέμων στη ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "kina-den-yparchei-epidimiologiki-schesi-anamesa-sta-3-kroysmata-mers",
     "title": "Κίνα: Δεν υπάρχει επιδημιολογική σχέση ανάμεσα στα 3 κρούσματα Mers",
     "url": "https://www.newshub.gr/el/ygeia/kina-den-yparchei-epidimiologiki-schesi-anamesa-sta-3-kroysmata-mers",
@@ -129,7 +141,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/24-12/plemm.jpg",
     "summary": "Η Πολιτική Προστασία Περιφέρειας Κρήτης ενημερώνει ότι όλες οι Υπηρεσίες του Μηχανισμού Πολιτικής Προστασίας έχουν τεθεί σε κατάσταση επιφυλακής,...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "ekklisi-gia-termatismo-ton-polemon-sto-christoygenniatiko-minyma-toy-oikoymenikoy-patriarchi",
@@ -7216,18 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/metanastes-paraliaki-26-1140x570.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/20-12/metanastes-paraliaki-26-1140x570.jpg",
     "summary": "Η Εκτελεστική Γραμματεία του Νομαρχιακού Τμήματος ΑΔΕΔΥ Λασιθίου στηρίζει τη Συναυλία Ανθρωπιάς και Αλληλεγγύης που διοργανώνουν εργατικά σωματεία και συλλογ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "christoygenniatiki-kardiopatheia-giati-ayxanontai-ta-emfragmata-stis-giortes",
-    "title": "«Χριστουγεννιάτικη καρδιοπάθεια»: Γιατί αυξάνονται τα εμφράγματα στις γιορτές",
-    "url": "https://www.newshub.gr/el/ygeia/christoygenniatiki-kardiopatheia-giati-ayxanontai-ta-emfragmata-stis-giortes",
-    "date": "2026-12-19T14:28:00.000Z",
-    "category": "Υγεία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/christougenniatiko-trapezi2.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/19-12/christougenniatiko-trapezi2.jpg",
-    "summary": "Οι γιορτές των Χριστουγέννων είναι συνυφασμένες με τη χαρά, τις οικογενειακές συγκεντρώσεις και τα πλούσια γιορτινά τραπέζια. Ωστόσο, αυτή η περίοδος του χρό...",
     "author": null,
     "featured": false
   },
