@@ -1,5 +1,17 @@
 [
   {
+    "id": "christoygenna-choris-chionia-stin-ellada-ta-entyposiaka-stoicheia-toy-copernicus",
+    "title": "Χριστούγεννα χωρίς χιόνια στην Ελλάδα: Τα εντυπωσιακά στοιχεία του Copernicus",
+    "url": "https://www.newshub.gr/el/ellada/christoygenna-choris-chionia-stin-ellada-ta-entyposiaka-stoicheia-toy-copernicus",
+    "date": "2026-12-24T15:20:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/chioni.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/24-12/chioni.jpg",
+    "summary": "Τα λευκά Χριστούγεννα φαίνεται πως αποτελούν πλέον μια ολοένα και πιο σπάνια εικόνα στην Ελλάδα, καθώς τα χιόνια μειώνονται σημαντικά τις τελευταίες δεκαετίε...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "ekklisi-gia-termatismo-ton-polemon-sto-christoygenniatiko-minyma-toy-oikoymenikoy-patriarchi",
     "title": "Έκκληση για τερματισμό των πολέμων στο χριστουγεννιάτικο μήνυμα του Οικουμενικού Πατριάρχη",
     "url": "https://www.newshub.gr/el/kosmos/ekklisi-gia-termatismo-ton-polemon-sto-christoygenniatiko-minyma-toy-oikoymenikoy-patriarchi",
@@ -117,7 +129,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/24-12/thomas.jpg",
     "summary": "Βαρύ το πένθος στα Σελλιά Αγίου Βασιλείου στο Ρέθυμνο για το θάνατο του 26χρονου Θωμά Μυλωνάκη σε τροχαίο δυστύχημα στην επαρχιακή οδό Αγ. Γαλήνης ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "to-chioymoristiko-scholio-mitsotaki-gia-ton-gamo-toy-gioy-toy-me-ti-sakkari-meta-ton-choro-ton-vrakoforon-i-nyfi-echei-archisei-mathimata",
@@ -7216,18 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/tphgbeee.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/19-12/tphgbeee.jpg",
     "summary": "Σοκ έχει προκαλέσειί η υπόθεση κακοποίησης μιας νεαρής σκυλίτσας στο Αρκαλοχώρι, η οποία εντοπίστηκε στις 16 Δεκεμβρίου με σοβαρά τραύματα στη ράχη, κοντά στ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "neo-tartan-sto-pagkritio-stadio-kaiathlitikos-tholos-sta-deilina-prochoroyn-oi-diadikasies-chrimatodotisis-me-2-1-ekat-eyro",
-    "title": "Νέο ταρτάν στο Παγκρήτιο Στάδιο και αθλητικός θόλος στα Δειλινά μετά από χρηματοδότηση 2,1 εκατ. ευρώ",
-    "url": "https://www.newshub.gr/el/athlitika/neo-tartan-sto-pagkritio-stadio-kaiathlitikos-tholos-sta-deilina-prochoroyn-oi-diadikasies-chrimatodotisis-me-2-1-ekat-eyro",
-    "date": "2026-12-19T12:55:00.000Z",
-    "category": "Αθλητικά",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/pankretio-stadio.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/19-12/pankretio-stadio.jpg",
-    "summary": "Σε τροχιά υλοποίησης εισέρχονται δύο σημαντικές παρεμβάσεις της Δημοτικής Αρχής για την αναβάθμιση των αθλητικών υποδομών του Ηρακλείου, μετά την ομόφωνη έγκ...",
     "author": null,
     "featured": false
   },
