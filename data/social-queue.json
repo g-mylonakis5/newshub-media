@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261224220759-news-kriti-christoygenniatikes-eyches-apo-ton-perifereiarchi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ta-en-oiko/kriti-christoygenniatikes-eyches-apo-ton-perifereiarchi",
+      "title": "Κρήτη: Χριστουγεννιάτικες ευχές από τον Περιφερειάρχη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/arnaoutakes-kale.jpg",
+      "text": "Κρήτη: Χριστουγεννιάτικες ευχές από τον Περιφερειάρχη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-24T22:07:59.786Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ta-en-oiko/kriti-christoygenniatikes-eyches-apo-ton-perifereiarchi"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
