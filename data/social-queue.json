@@ -1,38 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261224050849-news-panagiotis-fasoylas-den-echoyme-kairo-gia-chasimo-me-tis-kontres-ton-megalon-omadon-sto-d-s-tis-eok",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/athlitika/panagiotis-fasoylas-den-echoyme-kairo-gia-chasimo-me-tis-kontres-ton-megalon-omadon-sto-d-s-tis-eok",
-      "title": "Παναγιώτης Φασούλας: Δεν έχουμε καιρό για χάσιμο με τις κόντρες των μεγάλων ομάδων στο Δ.Σ. της ΕΟΚ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/nnng.jpg",
-      "text": "Παναγιώτης Φασούλας: Δεν έχουμε καιρό για χάσιμο με τις κόντρες των μεγάλων ομάδων στο Δ.Σ. της ΕΟΚ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-24T05:08:49.254Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/athlitika/panagiotis-fasoylas-den-echoyme-kairo-gia-chasimo-me-tis-kontres-ton-megalon-omadon-sto-d-s-tis-eok"
-    },
-    {
-      "id": "20261224050826-news-n-dendias-apo-evro-megali-proodos-sta-ochyromatika-erga",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/n-dendias-apo-evro-megali-proodos-sta-ochyromatika-erga",
-      "title": "Ν. Δένδιας από Έβρο: Μεγάλη πρόοδος στα οχυρωματικά έργα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/343f3732e7184ebd9e7171ce64d65022.jpg",
-      "text": "Ν. Δένδιας από Έβρο: Μεγάλη πρόοδος στα οχυρωματικά έργα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-24T05:08:26.977Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/n-dendias-apo-evro-megali-proodos-sta-ochyromatika-erga"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -47,6 +15,52 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261224050849-news-panagiotis-fasoylas-den-echoyme-kairo-gia-chasimo-me-tis-kontres-ton-megalon-omadon-sto-d-s-tis-eok",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/athlitika/panagiotis-fasoylas-den-echoyme-kairo-gia-chasimo-me-tis-kontres-ton-megalon-omadon-sto-d-s-tis-eok",
+      "title": "Παναγιώτης Φασούλας: Δεν έχουμε καιρό για χάσιμο με τις κόντρες των μεγάλων ομάδων στο Δ.Σ. της ΕΟΚ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/nnng.jpg",
+      "text": "Παναγιώτης Φασούλας: Δεν έχουμε καιρό για χάσιμο με τις κόντρες των μεγάλων ομάδων στο Δ.Σ. της ΕΟΚ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-24T05:08:49.254Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/athlitika/panagiotis-fasoylas-den-echoyme-kairo-gia-chasimo-me-tis-kontres-ton-megalon-omadon-sto-d-s-tis-eok",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294418986156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294418986156174",
+          "at": "2026-12-24T05:09:14.652Z"
+        }
+      }
+    },
+    {
+      "id": "20261224050826-news-n-dendias-apo-evro-megali-proodos-sta-ochyromatika-erga",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/n-dendias-apo-evro-megali-proodos-sta-ochyromatika-erga",
+      "title": "Ν. Δένδιας από Έβρο: Μεγάλη πρόοδος στα οχυρωματικά έργα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/343f3732e7184ebd9e7171ce64d65022.jpg",
+      "text": "Ν. Δένδιας από Έβρο: Μεγάλη πρόοδος στα οχυρωματικά έργα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-24T05:08:26.977Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/n-dendias-apo-evro-megali-proodos-sta-ochyromatika-erga",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294418998156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294418998156174",
+          "at": "2026-12-24T05:09:18.033Z"
+        }
+      }
     },
     {
       "id": "20261223231055-news-charis-alexioy-itan-san-na-eicha-pethanei-eida-tin-kideia-moy-otan-anakoinose-oti-stamata-to-tragoydi",
@@ -4566,52 +4580,6 @@
           "id": "202690759587075_122293327538156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293327538156174",
           "at": "2026-12-15T16:35:36.193Z"
-        }
-      }
-    },
-    {
-      "id": "20261215163250-news-ekloges-ta-senaria-akomi-kai-gia-ianoyario-i-fevroyario-na-stithoyn-oi-kalpes",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/politiki/ekloges-ta-senaria-akomi-kai-gia-ianoyario-i-fevroyario-na-stithoyn-oi-kalpes",
-      "title": "Εκλογές: Τα σενάρια ακόμη και για Ιανουάριο η Φεβρουάριο να στηθούν οι κάλπες",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/ekloges-kalpeeee.jpg",
-      "text": "Εκλογές: Τα σενάρια ακόμη και για Ιανουάριο η Φεβρουάριο να στηθούν οι κάλπες",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-15T16:32:50.528Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/politiki/ekloges-ta-senaria-akomi-kai-gia-ianoyario-i-fevroyario-na-stithoyn-oi-kalpes",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293327568156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293327568156174",
-          "at": "2026-12-15T16:35:40.361Z"
-        }
-      }
-    },
-    {
-      "id": "20261215163135-video-TpkgsUXAUyk",
-      "kind": "video",
-      "ref": "TpkgsUXAUyk",
-      "title": "Νικόλας Φαραντούρης: «Μεγάλη κατάντια» της χώρας και διολίσθηση, το σκάνδαλο των παρακολουθήσεων!",
-      "image": "https://i.ytimg.com/vi/TpkgsUXAUyk/maxresdefault.jpg",
-      "text": "Νικόλας Φαραντούρης: «Μεγάλη κατάντια» της χώρας και διολίσθηση, το σκάνδαλο των παρακολουθήσεων!",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-15T16:31:35.462Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://newshubmedia.gr/video/TpkgsUXAUyk-nikolas-farantouris-megali-katantia-tis-choras-kai",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293326800156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293326800156174",
-          "at": "2026-12-15T16:32:09.463Z"
         }
       }
     }
