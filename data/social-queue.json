@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261224221054-news-mpernam-kai-aizenkot-symfonoyn-na-veltiosoyn-ti-dimeri-schesi-vretanias-kai-israil",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/mpernam-kai-aizenkot-symfonoyn-na-veltiosoyn-ti-dimeri-schesi-vretanias-kai-israil",
+      "title": "Μπέρναμ και Άιζενκοτ συμφωνούν να βελτιώσουν τη διμερή σχέση Βρετανίας και Ισραήλ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/mpernam.jpg",
+      "text": "Μπέρναμ και Άιζενκοτ συμφωνούν να βελτιώσουν τη διμερή σχέση Βρετανίας και Ισραήλ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-24T22:10:54.153Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/mpernam-kai-aizenkot-symfonoyn-na-veltiosoyn-ti-dimeri-schesi-vretanias-kai-israil"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
