@@ -1,5 +1,17 @@
 [
   {
+    "id": "sto-skotadi-vythistikan-meta-apo-xafniki-diakopi-reymatos-perioches-dytika-stin-poli-toy-irakleioy",
+    "title": "Στο σκοτάδι βυθίστηκαν μετά από ξαφνική διακοπή ρεύματος περιοχές δυτικά στην πόλη του Ηρακλείου",
+    "url": "https://www.newshub.gr/el/kriti/sto-skotadi-vythistikan-meta-apo-xafniki-diakopi-reymatos-perioches-dytika-stin-poli-toy-irakleioy",
+    "date": "2026-12-24T18:00:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/img_5203-scaled.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/24-12/img_5203-scaled.jpg",
+    "summary": "Στο σκοτάδι βυθίστηκαν οι περιοχές του Μασταμπά και της Θερίσου στο Ηράκλειο παραμονή Χριστουγέννων.\r\n\r\nΗ ηλεκτροδότηση διακόπηκε απότομα και απροειδοποίητα ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "toyrkika-mme-oi-ypoklopes-richnoyn-tin-elliniki-kyvernisi-epomenos-archigos-tis-nd-o-n-dendias",
     "title": "Τουρκικά ΜΜΕ: Οι υποκλοπές ρίχνουν την ελληνική κυβέρνηση-Επόμενος αρχηγός της ΝΔ ο Ν. Δένδιας",
     "url": "https://www.newshub.gr/el/kosmos/toyrkika-mme-oi-ypoklopes-richnoyn-tin-elliniki-kyvernisi-epomenos-archigos-tis-nd-o-n-dendias",
@@ -69,7 +81,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/24-12/image_51ccbd83.jpg",
     "summary": "Πρώτη φορά εδώ και πολλές δεκαετίες οι αγρότες και οι κτηνοτρόφοι περνούν τα Χριστούγεννα χωρίς εξόφληση των ενισχύσεων τους κάποιοι μάλιστα χωρίς να έχουν λ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "kina-den-yparchei-epidimiologiki-schesi-anamesa-sta-3-kroysmata-mers",
@@ -7216,18 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/chrysochoeides.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/19-12/chrysochoeides.jpg",
     "summary": "Την ανάγκη διαρκούς ενίσχυσης του αισθήματος ασφάλειας των πολιτών, την αντιμετώπιση του οργανωμένου εγκλήματος, αλλά και την επαγρύπνηση απέναντι στις κυβερ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "kanadas-poliki-arkoyda-katadioxe-omada-anthropon-kai-toys-pige-mechri-tin-porta-vinteo",
-    "title": "Καναδάς: Πολική αρκούδα καταδίωξε ομάδα ανθρώπων και τους πήγε μέχρι την πόρτα (βίντεο)",
-    "url": "https://www.newshub.gr/el/kosmos/kanadas-poliki-arkoyda-katadioxe-omada-anthropon-kai-toys-pige-mechri-tin-porta-vinteo",
-    "date": "2026-12-19T15:24:00.000Z",
-    "category": "Κόσμος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/dcf34ce5-arkoyda.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/19-12/dcf34ce5-arkoyda.jpg",
-    "summary": "Μπροστά σε μια ιδιαίτερα επικίνδυνη συνάντηση με πολική αρκούδα βρέθηκε μια ομάδα ανθρώπων στο Ρέζολουτ, έναν απομονωμένο οικισμό στο νησί Κορνουάλις, στον β...",
     "author": null,
     "featured": false
   },
