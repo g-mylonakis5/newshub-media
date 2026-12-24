@@ -1,5 +1,17 @@
 [
   {
+    "id": "i-omada-toy-newshub-gr-sas-eychetai-kala-christoygenna-kai-chronia-polla",
+    "title": "Η ομάδα του Newshub.gr σας εύχεται Καλά Χριστούγεννα και Χρόνια Πολλά!",
+    "url": "https://www.newshub.gr/el/ta-en-oiko/i-omada-toy-newshub-gr-sas-eychetai-kala-christoygenna-kai-chronia-polla",
+    "date": "2026-12-24T22:01:00.000Z",
+    "category": "Τα εν οίκω",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/320023936_692871672391868_8145951854185428070_n.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/25-12/320023936_692871672391868_8145951854185428070_n.jpg",
+    "summary": "Καθώς μια ακόμη χρονιά πλησιάζει στο τέλος της, κάνουμε τον απολογισμό μιας περιόδου που είχε πολλές προκλήσεις, ανατροπές και δυσκολίες. Οι διεθνείς εξελίξε...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "o-tom-cholant-epistrefei-os-spider-man-stin-tainia-avengers-secret-wars",
     "title": "Ο Τομ Χόλαντ επιστρέφει ως Spider-man στην ταινία «avengers: Secret Wars»",
     "url": "https://www.newshub.gr/el/sugar/o-tom-cholant-epistrefei-os-spider-man-stin-tainia-avengers-secret-wars",
@@ -7216,18 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/ntilian_arthrou.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/19-12/ntilian_arthrou.jpg",
     "summary": "Νέες αιχμές κατά της Εθνικής Υπηρεσίας Πληροφοριών (ΕΥΠ) και του πρώην διοικητή της, Παναγιώτη Κοντολέοντος, διατύπωσε ο Ισραηλινός επιχειρηματίας Ταλ Ντίλια...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "epeisodia-sta-tirana-stis-floges-o-eortastikos-diakosmos",
-    "title": "Επεισόδια στα Τίρανα - Στις φλόγες ο εορταστικός διάκοσμος",
-    "url": "https://www.newshub.gr/el/kosmos/epeisodia-sta-tirana-stis-floges-o-eortastikos-diakosmos",
-    "date": "2026-12-19T20:08:00.000Z",
-    "category": "Κόσμος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/tirana.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/19-12/tirana.jpg",
-    "summary": "Νέα επεισόδια σημειώθηκαν το Σάββατο στα Τίρανα, κατά τη διάρκεια αντικυβερνητικής διαδήλωσης, με ομάδες διαδηλωτών να εκτοξεύουν βόμβες μολότοφ εναντίον τ...",
     "author": null,
     "featured": false
   },
