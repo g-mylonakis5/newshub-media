@@ -1,5 +1,17 @@
 [
   {
+    "id": "kriti-ektakto-deltio-tis-emy-gia-ischyres-vroches-kai-kataigides-poies-perioches-tha-epireastoyn",
+    "title": "Κρήτη: Έκτακτο δελτίο της ΕΜΥ για ισχυρές βροχές και καταιγίδες – Ποιες περιοχές θα επηρεαστούν",
+    "url": "https://www.newshub.gr/el/kriti/kriti-ektakto-deltio-tis-emy-gia-ischyres-vroches-kai-kataigides-poies-perioches-tha-epireastoyn",
+    "date": "2026-12-24T12:33:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/broche-omprela-kale.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/24-12/broche-omprela-kale.jpg",
+    "summary": "Σε επιφυλακή τίθεται και η Κρήτη λόγω της επιδείνωσης του καιρού, καθώς η Εθνική Μετεωρολογική Υπηρεσία εξέδωσε έκτακτο δελτίο προειδοποιώντας για ισχυρές βρ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "kyriakos-mitsotakis-kalanta-sto-megaro-maximoy-o-pinat-ntymenos-sta-kokkina-kai-to-doro-me-tin-prasini-fanela",
     "title": "Κυριάκος Μητσοτάκης - Κάλαντα στο Μέγαρο Μαξίμου: Ο Πίνατ ντυμένος στα κόκκινα και το δώρο με την πράσινη φανέλα",
     "url": "https://www.newshub.gr/el/politiki/kyriakos-mitsotakis-kalanta-sto-megaro-maximoy-o-pinat-ntymenos-sta-kokkina-kai-to-doro-me-tin-prasini-fanela",
@@ -21,7 +33,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/24-12/968649506_1198446852777705_1637590236136670948_n.jpg",
     "summary": "«Ζωντανή» είναι η εικόνα στο εμπορικό κέντρο του Ηρακλείου σήμερα, παραμονή Χριστουγέννων, καθώς αρκετοί πολίτες επέλεξαν να κάνουν τις τελευταίε...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "me-giortini-diathesi-kai-minyma-allileggyis-o-2os-filonideios-santa-run-sto-lim-chersonisoy",
@@ -7216,18 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/elmepa-alfavita.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/19-12/elmepa-alfavita.jpg",
     "summary": "Επιλύεται μια πολυετής θεσμική εκκρεμότητα, ενισχύοντας την επαγγελματική αναγνώριση και τις προοπτικές απασχόλησης των αποφοίτων του Τμήματος.\r\n\r\nΜια σημαντ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "tram-parakamptontas-to-kogkreso-enekrine-polisi-oplon-schedon-7-dis-dolarion-sto-israil",
-    "title": "Τραμ: Παρακάμπτοντας το Κογκρέσο ενέκρινε πώληση όπλων σχεδόν 7 δισ. δολαρίων στο Ισραήλ",
-    "url": "https://www.newshub.gr/el/geopolitiki/tram-parakamptontas-to-kogkreso-enekrine-polisi-oplon-schedon-7-dis-dolarion-sto-israil",
-    "date": "2026-12-19T08:12:00.000Z",
-    "category": "Γεωπολιτική",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/tramp-ap.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/19-12/tramp-ap.jpg",
-    "summary": "Η κυβέρνηση του προέδρου των ΗΠΑ Ντόναλντ Τραμπ ενέκρινε την πώληση επιθετικών όπλων στο Ισραήλ, ύψους σχεδόν επτά δισεκατομμυρίων δολαρίων, παρακάμπτοντας τ...",
     "author": null,
     "featured": false
   },
