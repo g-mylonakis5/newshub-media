@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261224121538-news-klint-istgoynt-ta-prosopa-toy-anthropoy-choris-onoma-i-spoydaia-kariera-i-polytarachi-zoi-kai-ta-8-paidia-apo-exi-diaforetikes-gynaikes",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/sugar/klint-istgoynt-ta-prosopa-toy-anthropoy-choris-onoma-i-spoydaia-kariera-i-polytarachi-zoi-kai-ta-8-paidia-apo-exi-diaforetikes-gynaikes",
+      "title": "Κλιντ Ίστγουντ: Τα πρόσωπα του «Ανθρώπου χωρίς όνομα» - Η σπουδαία καριέρα, η πολυτάραχη ζωή και τα 8 παιδιά από έξι διαφορετικές γυναίκες",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/clint-eastwood-mak2.jpg",
+      "text": "Κλιντ Ίστγουντ: Τα πρόσωπα του «Ανθρώπου χωρίς όνομα» - Η σπουδαία καριέρα, η πολυτάραχη ζωή και τα 8 παιδιά από έξι διαφορετικές γυναίκες",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-24T12:15:38.789Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/sugar/klint-istgoynt-ta-prosopa-toy-anthropoy-choris-onoma-i-spoydaia-kariera-i-polytarachi-zoi-kai-ta-8-paidia-apo-exi-diaforetikes-gynaikes"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
