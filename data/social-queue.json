@@ -1,38 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261224051153-news-tzenifer-lopez-mpen-aflek-ta-kryfa-rantevoy-meta-to-diazygio-vinteo",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/sugar/tzenifer-lopez-mpen-aflek-ta-kryfa-rantevoy-meta-to-diazygio-vinteo",
-      "title": "Τζένιφερ Λόπεζ - Μπεν Άφλεκ: Tα κρυφά ραντεβού μετά το διαζύγιο (βίντεο)",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/jennifer-lopez-ben-affleck.jpg",
-      "text": "Τζένιφερ Λόπεζ - Μπεν Άφλεκ: Tα κρυφά ραντεβού μετά το διαζύγιο (βίντεο)",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-24T05:11:53.121Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/sugar/tzenifer-lopez-mpen-aflek-ta-kryfa-rantevoy-meta-to-diazygio-vinteo"
-    },
-    {
-      "id": "20261224051004-news-to-minyma-toy-archiepiskopoy-kritis-k-eygenioy-gia-ta-christoygenna",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/to-minyma-toy-archiepiskopoy-kritis-k-eygenioy-gia-ta-christoygenna",
-      "title": "Το μήνυμα του Αρχιεπισκόπου Κρήτης κ. Ευγενίου για τα Χριστούγεννα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/euge.jpg",
-      "text": "Το μήνυμα του Αρχιεπισκόπου Κρήτης κ. Ευγενίου για τα Χριστούγεννα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-24T05:10:04.255Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/to-minyma-toy-archiepiskopoy-kritis-k-eygenioy-gia-ta-christoygenna"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -47,6 +15,52 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261224051153-news-tzenifer-lopez-mpen-aflek-ta-kryfa-rantevoy-meta-to-diazygio-vinteo",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/sugar/tzenifer-lopez-mpen-aflek-ta-kryfa-rantevoy-meta-to-diazygio-vinteo",
+      "title": "Τζένιφερ Λόπεζ - Μπεν Άφλεκ: Tα κρυφά ραντεβού μετά το διαζύγιο (βίντεο)",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/jennifer-lopez-ben-affleck.jpg",
+      "text": "Τζένιφερ Λόπεζ - Μπεν Άφλεκ: Tα κρυφά ραντεβού μετά το διαζύγιο (βίντεο)",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-24T05:11:53.121Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/sugar/tzenifer-lopez-mpen-aflek-ta-kryfa-rantevoy-meta-to-diazygio-vinteo",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294419292156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294419292156174",
+          "at": "2026-12-24T05:12:13.329Z"
+        }
+      }
+    },
+    {
+      "id": "20261224051004-news-to-minyma-toy-archiepiskopoy-kritis-k-eygenioy-gia-ta-christoygenna",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/to-minyma-toy-archiepiskopoy-kritis-k-eygenioy-gia-ta-christoygenna",
+      "title": "Το μήνυμα του Αρχιεπισκόπου Κρήτης κ. Ευγενίου για τα Χριστούγεννα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/euge.jpg",
+      "text": "Το μήνυμα του Αρχιεπισκόπου Κρήτης κ. Ευγενίου για τα Χριστούγεννα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-24T05:10:04.255Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/to-minyma-toy-archiepiskopoy-kritis-k-eygenioy-gia-ta-christoygenna",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294419304156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294419304156174",
+          "at": "2026-12-24T05:12:16.159Z"
+        }
+      }
     },
     {
       "id": "20261224050849-news-panagiotis-fasoylas-den-echoyme-kairo-gia-chasimo-me-tis-kontres-ton-megalon-omadon-sto-d-s-tis-eok",
@@ -4566,52 +4580,6 @@
           "id": "202690759587075_122293327448156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293327448156174",
           "at": "2026-12-15T16:35:29.281Z"
-        }
-      }
-    },
-    {
-      "id": "20261215163325-news-anna-vissi-neo-vinteo-apo-to-taxidi-poy-ekane-sto-malimpoy-liga-24ora-meta-ti-synenteyxi-karvela-vinteo",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/sugar/anna-vissi-neo-vinteo-apo-to-taxidi-poy-ekane-sto-malimpoy-liga-24ora-meta-ti-synenteyxi-karvela-vinteo",
-      "title": "Άννα Βίσση: Νέο βίντεο από το ταξίδι που έκανε στο Μαλιμπού λίγα 24ωρα μετά τη συνέντευξη Καρβέλα (βίντεο)",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/anna-bisse-fannatics.jpg",
-      "text": "Άννα Βίσση: Νέο βίντεο από το ταξίδι που έκανε στο Μαλιμπού λίγα 24ωρα μετά τη συνέντευξη Καρβέλα (βίντεο)",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-15T16:33:25.311Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/sugar/anna-vissi-neo-vinteo-apo-to-taxidi-poy-ekane-sto-malimpoy-liga-24ora-meta-ti-synenteyxi-karvela-vinteo",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293327466156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293327466156174",
-          "at": "2026-12-15T16:35:33.320Z"
-        }
-      }
-    },
-    {
-      "id": "20261215163312-news-senaria-gia-ilektroniki-polisi-mi-syntagografoymenon-farmakon-meso-pistopoiimenon-online-farmakeion",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ygeia/senaria-gia-ilektroniki-polisi-mi-syntagografoymenon-farmakon-meso-pistopoiimenon-online-farmakeion",
-      "title": "Σενάρια για ηλεκτρονική πώληση Μη Συνταγογραφούμενων Φαρμάκων μέσω πιστοποιημένων Online φαρμακείων",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/pharmaka-chapia-pexels.jpg",
-      "text": "Σενάρια για ηλεκτρονική πώληση Μη Συνταγογραφούμενων Φαρμάκων μέσω πιστοποιημένων Online φαρμακείων",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-15T16:33:12.178Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ygeia/senaria-gia-ilektroniki-polisi-mi-syntagografoymenon-farmakon-meso-pistopoiimenon-online-farmakeion",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293327538156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293327538156174",
-          "at": "2026-12-15T16:35:36.193Z"
         }
       }
     }
