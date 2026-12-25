@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261225093730-news-mploko-tis-aade-se-konteiner-me-ekatontades-paidika-paichnidia-apo-tin-kina-choris-simansi-ce",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/mploko-tis-aade-se-konteiner-me-ekatontades-paidika-paichnidia-apo-tin-kina-choris-simansi-ce",
-      "title": "Μπλόκο της ΑΑΔΕ σε κοντέινερ με εκατοντάδες παιδικά παιχνίδια από την Κίνα χωρίς σήμανση Ce",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/maketa-astinomiko-3.jpg",
-      "text": "Μπλόκο της ΑΑΔΕ σε κοντέινερ με εκατοντάδες παιδικά παιχνίδια από την Κίνα χωρίς σήμανση Ce",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-25T09:37:30.050Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/mploko-tis-aade-se-konteiner-me-ekatontades-paidika-paichnidia-apo-tin-kina-choris-simansi-ce"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261225093730-news-mploko-tis-aade-se-konteiner-me-ekatontades-paidika-paichnidia-apo-tin-kina-choris-simansi-ce",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/mploko-tis-aade-se-konteiner-me-ekatontades-paidika-paichnidia-apo-tin-kina-choris-simansi-ce",
+      "title": "Μπλόκο της ΑΑΔΕ σε κοντέινερ με εκατοντάδες παιδικά παιχνίδια από την Κίνα χωρίς σήμανση Ce",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/maketa-astinomiko-3.jpg",
+      "text": "Μπλόκο της ΑΑΔΕ σε κοντέινερ με εκατοντάδες παιδικά παιχνίδια από την Κίνα χωρίς σήμανση Ce",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-25T09:37:30.050Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/mploko-tis-aade-se-konteiner-me-ekatontades-paidika-paichnidia-apo-tin-kina-choris-simansi-ce",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294572076156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294572076156174",
+          "at": "2026-12-25T09:37:52.258Z"
+        }
+      }
     },
     {
       "id": "20261225093623-news-o-dimitriadis-i-oxeia-politiki-sygkroysi-kai-oi-stratigikes-poy-deichnoyn-kalpes",
@@ -4574,29 +4581,6 @@
           "id": "202690759587075_122293359632156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293359632156174",
           "at": "2026-12-15T22:45:13.978Z"
-        }
-      }
-    },
-    {
-      "id": "20261215223506-news-ligo-prin-ta-christoygenna-i-exoflisi-tis-vasikis-enischysis-pithani-imerominia-i-23i-dekemvrioy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/agronews/ligo-prin-ta-christoygenna-i-exoflisi-tis-vasikis-enischysis-pithani-imerominia-i-23i-dekemvrioy",
-      "title": "Νέα παράσταση στο ΟΣΔΕ 2026 και στις μεταβιβάσεις δικαιωμάτων-Λίγο πριν τα Χριστούγεννα η εξόφληση της βασικής ενίσχυσης",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/14-12/eeee.jpg",
-      "text": "Νέα παράσταση στο ΟΣΔΕ 2026 και στις μεταβιβάσεις δικαιωμάτων-Λίγο πριν τα Χριστούγεννα η εξόφληση της βασικής ενίσχυσης",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-15T22:35:06.700Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/agronews/ligo-prin-ta-christoygenna-i-exoflisi-tis-vasikis-enischysis-pithani-imerominia-i-23i-dekemvrioy",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293359164156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293359164156174",
-          "at": "2026-12-15T22:35:24.340Z"
         }
       }
     }
