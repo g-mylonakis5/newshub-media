@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261225210312-news-metanasteytiko-diplasios-o-arithmos-afixeon-stin-kriti-se-schesi-me-perysi-exetazetai-i-anastoli-asyloy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/metanasteytiko-diplasios-o-arithmos-afixeon-stin-kriti-se-schesi-me-perysi-exetazetai-i-anastoli-asyloy",
+      "title": "Μεταναστευτικό: Διπλάσιος ο αριθμός αφίξεων στην Κρήτη σε σχέση με πέρυσι - Εξετάζεται η αναστολή ασύλου",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/metanastes-aktetete.jpg",
+      "text": "Μεταναστευτικό: Διπλάσιος ο αριθμός αφίξεων στην Κρήτη σε σχέση με πέρυσι - Εξετάζεται η αναστολή ασύλου",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-25T21:03:12.719Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/metanasteytiko-diplasios-o-arithmos-afixeon-stin-kriti-se-schesi-me-perysi-exetazetai-i-anastoli-asyloy"
+    },
+    {
       "id": "20261225210255-news-exarsi-gripis-kai-koronoioy-sto-kokkino-ta-nosokomeia-anisychia-gia-tis-sylloimoxeis-i-provlepsi-gia-tin-kriti",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/kriti/exarsi-gripis-kai-koronoioy-sto-kokkino-ta-nosokomeia-anisychia-gia-tis-sylloimoxeis-i-provlepsi-gia-tin-kriti",
