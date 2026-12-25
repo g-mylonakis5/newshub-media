@@ -1,5 +1,17 @@
 [
   {
+    "id": "ierapetra-nea-epicheirisi-diasosis-metanaston-nekros-entopistike-enas-andras",
+    "title": "Ιεράπετρα: Νέα επιχείρηση διάσωσης μεταναστών – Νεκρός  εντοπίστηκε ένας άνδρας",
+    "url": "https://www.newshub.gr/el/kriti/ierapetra-nea-epicheirisi-diasosis-metanaston-nekros-entopistike-enas-andras",
+    "date": "2026-12-25T13:16:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/metanastes-ierapetra-apo-psela.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/25-12/metanastes-ierapetra-apo-psela.jpg",
+    "summary": "Νέα επιχείρηση εντοπισμού και διάσωσης μεταναστών πραγματοποιήθηκε σήμερα, ανήμερα των Χριστουγέννων, στη θαλάσσια περιοχή νότια της Ιεράπετρας (ΔΕΙΤΕ ΕΔΩ). ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "meta-apagoreyetai-i-polisi-ton-exypnon-gyalion-tis-stin-ollandia",
     "title": "Meta: Απαγορεύεται η πώληση των έξυπνων γυαλιών της στην Ολλανδία",
     "url": "https://www.newshub.gr/el/kosmos/meta-apagoreyetai-i-polisi-ton-exypnon-gyalion-tis-stin-ollandia",
@@ -93,7 +105,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/25-12/metanastes-aktetete.jpg",
     "summary": "Οι αυξημένες μεταναστευτικές ροές στην Κρήτη δοκιμάζουν καθημερινά τις Αρχές του νησιου και τις Υποδομές του. \r\n\r\nΜόνο τις τελευταίες ημέρες στην Κρήτη ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "exarsi-gripis-kai-koronoioy-sto-kokkino-ta-nosokomeia-anisychia-gia-tis-sylloimoxeis-i-provlepsi-gia-tin-kriti",
@@ -7208,18 +7220,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/970568449_1516929940309582_4705781918146130948_n.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/20-12/970568449_1516929940309582_4705781918146130948_n.jpg",
     "summary": "Πλήθος κόσμου ανταποκρίθηκε σήμερα στο κάλεσμα για κινητοποίηση με αίτημα την προστασία του λόφου της Παπούρας.\r\n\r\nΣτις 10 το πρωί έγινε προσυγκέντρωση στο Κ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "ochi-apo-androylaki-se-senaria-allagis-toy-eklogikoy-nomoy",
-    "title": "“Όχι” από Ανδρουλάκη σε σενάρια αλλαγής του εκλογικού νόμου",
-    "url": "https://www.newshub.gr/el/ellada/ochi-apo-androylaki-se-senaria-allagis-toy-eklogikoy-nomoy",
-    "date": "2026-12-20T11:45:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/anrd.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/20-12/anrd.jpg",
-    "summary": "Αιχμηρή κριτική ασκεί ο Νίκος Ανδρουλάκης στην κυβερνητική πρόταση για αλλαγή του εκλογικού νόμου, αποκλείοντας παράλληλα κάθε ενδεχόμενο συναίνεσης του ΠΑΣΟ...",
     "author": null,
     "featured": false
   },
