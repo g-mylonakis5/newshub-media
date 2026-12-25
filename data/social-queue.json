@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261225172130-news-i-kriti-polos-elxis-gia-xenoys-agorastes-akiniton-ti-katagrafetai-stis-megales-poleis-toy-nisioy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/i-kriti-polos-elxis-gia-xenoys-agorastes-akiniton-ti-katagrafetai-stis-megales-poleis-toy-nisioy",
+      "title": "Η Κρήτη πόλος έλξης για ξένους αγοραστές ακινήτων – Τι καταγράφεται στις μεγάλες πόλεις του νησιού",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/akineta-polle.jpg",
+      "text": "Η Κρήτη πόλος έλξης για ξένους αγοραστές ακινήτων – Τι καταγράφεται στις μεγάλες πόλεις του νησιού",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-25T17:21:30.898Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/i-kriti-polos-elxis-gia-xenoys-agorastes-akiniton-ti-katagrafetai-stis-megales-poleis-toy-nisioy"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
