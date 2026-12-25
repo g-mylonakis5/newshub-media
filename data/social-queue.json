@@ -1,38 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261225173725-news-kindynos-gia-tin-agora-aytokiniton-simadia-epivradynsis-kai-mia-orati-apeili",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/kindynos-gia-tin-agora-aytokiniton-simadia-epivradynsis-kai-mia-orati-apeili",
-      "title": "Κίνδυνος για την αγορά αυτοκινήτων – Σημάδια επιβράδυνσης και μια ορατή απειλή",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/eeeeeeeeed.jpg",
-      "text": "Κίνδυνος για την αγορά αυτοκινήτων – Σημάδια επιβράδυνσης και μια ορατή απειλή",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-25T17:37:25.980Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/kindynos-gia-tin-agora-aytokiniton-simadia-epivradynsis-kai-mia-orati-apeili"
-    },
-    {
-      "id": "20261225173621-news-koyveit-se-anachaitisi-echthrikon-mi-epandromenon-aeroskafon-prochorisan-oi-enoples-dynameis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/koyveit-se-anachaitisi-echthrikon-mi-epandromenon-aeroskafon-prochorisan-oi-enoples-dynameis",
-      "title": "Κουβέιτ: Σε αναχαίτιση “εχθρικών” μη επανδρωμένων αεροσκαφών προχώρησαν οι ένοπλες δυνάμεις",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/phngn.jpg",
-      "text": "Κουβέιτ: Σε αναχαίτιση “εχθρικών” μη επανδρωμένων αεροσκαφών προχώρησαν οι ένοπλες δυνάμεις",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-25T17:36:21.396Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/koyveit-se-anachaitisi-echthrikon-mi-epandromenon-aeroskafon-prochorisan-oi-enoples-dynameis"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -47,6 +15,52 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261225173725-news-kindynos-gia-tin-agora-aytokiniton-simadia-epivradynsis-kai-mia-orati-apeili",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/kindynos-gia-tin-agora-aytokiniton-simadia-epivradynsis-kai-mia-orati-apeili",
+      "title": "Κίνδυνος για την αγορά αυτοκινήτων – Σημάδια επιβράδυνσης και μια ορατή απειλή",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/eeeeeeeeed.jpg",
+      "text": "Κίνδυνος για την αγορά αυτοκινήτων – Σημάδια επιβράδυνσης και μια ορατή απειλή",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-25T17:37:25.980Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/kindynos-gia-tin-agora-aytokiniton-simadia-epivradynsis-kai-mia-orati-apeili",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294623616156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294623616156174",
+          "at": "2026-12-25T17:37:50.218Z"
+        }
+      }
+    },
+    {
+      "id": "20261225173621-news-koyveit-se-anachaitisi-echthrikon-mi-epandromenon-aeroskafon-prochorisan-oi-enoples-dynameis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/koyveit-se-anachaitisi-echthrikon-mi-epandromenon-aeroskafon-prochorisan-oi-enoples-dynameis",
+      "title": "Κουβέιτ: Σε αναχαίτιση “εχθρικών” μη επανδρωμένων αεροσκαφών προχώρησαν οι ένοπλες δυνάμεις",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/phngn.jpg",
+      "text": "Κουβέιτ: Σε αναχαίτιση “εχθρικών” μη επανδρωμένων αεροσκαφών προχώρησαν οι ένοπλες δυνάμεις",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-25T17:36:21.396Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/koyveit-se-anachaitisi-echthrikon-mi-epandromenon-aeroskafon-prochorisan-oi-enoples-dynameis",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294623628156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294623628156174",
+          "at": "2026-12-25T17:37:53.535Z"
+        }
+      }
     },
     {
       "id": "20261225173200-news-mporei-na-yparxei-lysi-sto-entono-kykloforiako-provlima-sto-irakleio-ti-apanta-sto-newshub-gr-i-sygkoinoniologos-maria-siti",
@@ -4569,52 +4583,6 @@
           "id": "202690759587075_122293400558156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293400558156174",
           "at": "2026-12-16T07:04:38.114Z"
-        }
-      }
-    },
-    {
-      "id": "20261216065416-news-mas-xypnoyse-gia-na-doyme-ton-agio-vasili-sto-saloni-thymatai-i-kori-toy-mproys-goyilis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/sugar/mas-xypnoyse-gia-na-doyme-ton-agio-vasili-sto-saloni-thymatai-i-kori-toy-mproys-goyilis",
-      "title": "«Μας ξυπνούσε για να δούμε τον Άγιο Βασίλη στο σαλόνι», θυμάται η κόρη του Μπρους Γουίλις",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/rumer-willis-associated-1200x675.jpg",
-      "text": "«Μας ξυπνούσε για να δούμε τον Άγιο Βασίλη στο σαλόνι», θυμάται η κόρη του Μπρους Γουίλις",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-16T06:54:16.392Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/sugar/mas-xypnoyse-gia-na-doyme-ton-agio-vasili-sto-saloni-thymatai-i-kori-toy-mproys-goyilis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293399406156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293399406156174",
-          "at": "2026-12-16T06:54:33.024Z"
-        }
-      }
-    },
-    {
-      "id": "20261216065314-news-irakleio-ekdilosi-mnimis-gia-ti-despoina-skalochoriti",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/irakleio-ekdilosi-mnimis-gia-ti-despoina-skalochoriti",
-      "title": "Ηράκλειο: Εκδήλωση μνήμης για τη Δέσποινα Σκαλοχωρίτη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/skalochoriti-despoina.jpg",
-      "text": "Ηράκλειο: Εκδήλωση μνήμης για τη Δέσποινα Σκαλοχωρίτη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-16T06:53:14.824Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kriti/irakleio-ekdilosi-mnimis-gia-ti-despoina-skalochoriti",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293399334156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293399334156174",
-          "at": "2026-12-16T06:53:30.094Z"
         }
       }
     }
