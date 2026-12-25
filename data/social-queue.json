@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261225181556-news-venezoyela-schedon-35-000-nekroi-apo-ton-diplo-seismo-symfona-me-nea-meleti",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/venezoyela-schedon-35-000-nekroi-apo-ton-diplo-seismo-symfona-me-nea-meleti",
+      "title": "Βενεζουέλα: Σχεδόν 35.000 νεκροί από τον διπλό σεισμό σύμφωνα με νέα μελέτη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/benezouela-1-2.jpg",
+      "text": "Βενεζουέλα: Σχεδόν 35.000 νεκροί από τον διπλό σεισμό σύμφωνα με νέα μελέτη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-25T18:15:56.457Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/venezoyela-schedon-35-000-nekroi-apo-ton-diplo-seismo-symfona-me-nea-meleti"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
