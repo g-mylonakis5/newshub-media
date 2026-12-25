@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261225171844-news-nea-apotheosi-gkoyardiola-se-klop-perasa-ekatommyria-ores-gia-na-vro-pos-tha-se-kerdiso",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/athlitika/nea-apotheosi-gkoyardiola-se-klop-perasa-ekatommyria-ores-gia-na-vro-pos-tha-se-kerdiso",
+      "title": "Νέα αποθέωση Γκουαρδιόλα σε Κλοπ: «Πέρασα εκατομμύρια ώρες για να βρω πως θα σε κερδίσω»",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/guardiola_klop.jpg",
+      "text": "Νέα αποθέωση Γκουαρδιόλα σε Κλοπ: «Πέρασα εκατομμύρια ώρες για να βρω πως θα σε κερδίσω»",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-25T17:18:44.718Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/athlitika/nea-apotheosi-gkoyardiola-se-klop-perasa-ekatommyria-ores-gia-na-vro-pos-tha-se-kerdiso"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
