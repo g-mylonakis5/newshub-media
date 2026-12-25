@@ -1,38 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261225174441-news-vary-penthos-sta-sellia-gia-to-thanato-se-trochaio-toy-26chronoy-thoma-simera-to-teleytaio-antio",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/vary-penthos-sta-sellia-gia-to-thanato-se-trochaio-toy-26chronoy-thoma-simera-to-teleytaio-antio",
-      "title": "Βαρύ πένθος στα Σελλιά για το θάνατο σε τροχαίο του 26χρονου Θωμά: Σημερα το τελευταίο αντίο",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/thomas.jpg",
-      "text": "Βαρύ πένθος στα Σελλιά για το θάνατο σε τροχαίο του 26χρονου Θωμά: Σημερα το τελευταίο αντίο",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-25T17:44:41.998Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/vary-penthos-sta-sellia-gia-to-thanato-se-trochaio-toy-26chronoy-thoma-simera-to-teleytaio-antio"
-    },
-    {
-      "id": "20261225174409-news-to-diachroniko-noima-ton-christoygennon-ston-sygchrono-kosmo",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/to-diachroniko-noima-ton-christoygennon-ston-sygchrono-kosmo",
-      "title": "Το διαχρονικό νόημα των Χριστουγέννων στον σύγχρονο κόσμο",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/nphtnn.jpg",
-      "text": "Το διαχρονικό νόημα των Χριστουγέννων στον σύγχρονο κόσμο",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-25T17:44:09.880Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/to-diachroniko-noima-ton-christoygennon-ston-sygchrono-kosmo"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -47,6 +15,52 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261225174441-news-vary-penthos-sta-sellia-gia-to-thanato-se-trochaio-toy-26chronoy-thoma-simera-to-teleytaio-antio",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/vary-penthos-sta-sellia-gia-to-thanato-se-trochaio-toy-26chronoy-thoma-simera-to-teleytaio-antio",
+      "title": "Βαρύ πένθος στα Σελλιά για το θάνατο σε τροχαίο του 26χρονου Θωμά: Σημερα το τελευταίο αντίο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/thomas.jpg",
+      "text": "Βαρύ πένθος στα Σελλιά για το θάνατο σε τροχαίο του 26χρονου Θωμά: Σημερα το τελευταίο αντίο",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-25T17:44:41.998Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/vary-penthos-sta-sellia-gia-to-thanato-se-trochaio-toy-26chronoy-thoma-simera-to-teleytaio-antio",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294624246156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294624246156174",
+          "at": "2026-12-25T17:45:04.034Z"
+        }
+      }
+    },
+    {
+      "id": "20261225174409-news-to-diachroniko-noima-ton-christoygennon-ston-sygchrono-kosmo",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/to-diachroniko-noima-ton-christoygennon-ston-sygchrono-kosmo",
+      "title": "Το διαχρονικό νόημα των Χριστουγέννων στον σύγχρονο κόσμο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/nphtnn.jpg",
+      "text": "Το διαχρονικό νόημα των Χριστουγέννων στον σύγχρονο κόσμο",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-25T17:44:09.880Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/to-diachroniko-noima-ton-christoygennon-ston-sygchrono-kosmo",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294624264156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294624264156174",
+          "at": "2026-12-25T17:45:08.193Z"
+        }
+      }
     },
     {
       "id": "20261225173725-news-kindynos-gia-tin-agora-aytokiniton-simadia-epivradynsis-kai-mia-orati-apeili",
@@ -4569,52 +4583,6 @@
           "id": "202690759587075_122293426958156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293426958156174",
           "at": "2026-12-16T12:17:06.535Z"
-        }
-      }
-    },
-    {
-      "id": "20261216121540-news-o-mitsotakis-deichnei-ekloges-ton-martio-minymata-sto-esoteriko-tis-nd-pyra-stin-antipoliteysi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/o-mitsotakis-deichnei-ekloges-ton-martio-minymata-sto-esoteriko-tis-nd-pyra-stin-antipoliteysi",
-      "title": "Ο Μητσοτάκης δείχνει εκλογές τον Μάρτιο: Μηνύματα στο εσωτερικό της ΝΔ-Πυρά στην αντιπολίτευση",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/mmmm.jpg",
-      "text": "Ο Μητσοτάκης δείχνει εκλογές τον Μάρτιο: Μηνύματα στο εσωτερικό της ΝΔ-Πυρά στην αντιπολίτευση",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-16T12:15:40.401Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/o-mitsotakis-deichnei-ekloges-ton-martio-minymata-sto-esoteriko-tis-nd-pyra-stin-antipoliteysi",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293426796156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293426796156174",
-          "at": "2026-12-16T12:15:57.621Z"
-        }
-      }
-    },
-    {
-      "id": "20261216070409-news-michalis-sfakianakis-o-limenikos-piso-apo-ti-fotografia-poy-egine-viral-me-to-mikro-paidi-metanaston-sta-cheria",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/michalis-sfakianakis-o-limenikos-piso-apo-ti-fotografia-poy-egine-viral-me-to-mikro-paidi-metanaston-sta-cheria",
-      "title": "Μιχάλης Σφακιανάκης: Ο Λιμενικός πίσω από τη φωτογραφία που έγινε Viral, με το μικρό παιδί μεταναστών στα χέρια",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/iiii.jpg",
-      "text": "Μιχάλης Σφακιανάκης: Ο Λιμενικός πίσω από τη φωτογραφία που έγινε Viral, με το μικρό παιδί μεταναστών στα χέρια",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-16T07:04:09.401Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kriti/michalis-sfakianakis-o-limenikos-piso-apo-ti-fotografia-poy-egine-viral-me-to-mikro-paidi-metanaston-sta-cheria",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293400558156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293400558156174",
-          "at": "2026-12-16T07:04:38.114Z"
         }
       }
     }
