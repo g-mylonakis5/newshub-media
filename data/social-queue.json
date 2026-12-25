@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261225094150-news-i-omada-toy-newshub-gr-sas-eychetai-kala-christoygenna-kai-chronia-polla",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ta-en-oiko/i-omada-toy-newshub-gr-sas-eychetai-kala-christoygenna-kai-chronia-polla",
+      "title": "Η ομάδα του Newshub.gr σας εύχεται Καλά Χριστούγεννα και Χρόνια Πολλά!",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/320023936_692871672391868_8145951854185428070_n.jpg",
+      "text": "Η ομάδα του Newshub.gr σας εύχεται Καλά Χριστούγεννα και Χρόνια Πολλά!",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-25T09:41:50.065Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ta-en-oiko/i-omada-toy-newshub-gr-sas-eychetai-kala-christoygenna-kai-chronia-polla"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
