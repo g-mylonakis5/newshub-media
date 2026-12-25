@@ -1,6 +1,38 @@
 {
   "posts": [
     {
+      "id": "20261225171659-news-nasa-entyposiako-christoygenniatiko-dentro-apo-sminos-asterion-ston-asterismo-toy-monokeroy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/nasa-entyposiako-christoygenniatiko-dentro-apo-sminos-asterion-ston-asterismo-toy-monokeroy",
+      "title": "Nasa: Εντυπωσιακό Χριστουγεννιάτικο Δέντρο από σμήνος αστεριών στον αστερισμό του Μονόκερου",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/nasa.jpg",
+      "text": "Nasa: Εντυπωσιακό Χριστουγεννιάτικο Δέντρο από σμήνος αστεριών στον αστερισμό του Μονόκερου",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-25T17:16:59.165Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/nasa-entyposiako-christoygenniatiko-dentro-apo-sminos-asterion-ston-asterismo-toy-monokeroy"
+    },
+    {
+      "id": "20261225171624-news-helleniq-energy-apektise-to-70-tis-exxonmobil-stin-yperaktia-parachorisi-notiodytika-kritis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/helleniq-energy-apektise-to-70-tis-exxonmobil-stin-yperaktia-parachorisi-notiodytika-kritis",
+      "title": "Helleniq Energy: Απέκτησε το 70% της Exxonmobil στην υπεράκτια παραχώρηση \"Νοτιοδυτικά Κρήτης\"",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/phphph.jpg",
+      "text": "Helleniq Energy: Απέκτησε το 70% της Exxonmobil στην υπεράκτια παραχώρηση \"Νοτιοδυτικά Κρήτης\"",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-25T17:16:24.716Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/helleniq-energy-apektise-to-70-tis-exxonmobil-stin-yperaktia-parachorisi-notiodytika-kritis"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -15,29 +47,6 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
-    },
-    {
-      "id": "20261225171624-news-helleniq-energy-apektise-to-70-tis-exxonmobil-stin-yperaktia-parachorisi-notiodytika-kritis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/helleniq-energy-apektise-to-70-tis-exxonmobil-stin-yperaktia-parachorisi-notiodytika-kritis",
-      "title": "Helleniq Energy: Απέκτησε το 70% της Exxonmobil στην υπεράκτια παραχώρηση \"Νοτιοδυτικά Κρήτης\"",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/phphph.jpg",
-      "text": "Helleniq Energy: Απέκτησε το 70% της Exxonmobil στην υπεράκτια παραχώρηση \"Νοτιοδυτικά Κρήτης\"",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-25T17:16:24.716Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/helleniq-energy-apektise-to-70-tis-exxonmobil-stin-yperaktia-parachorisi-notiodytika-kritis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294621630156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294621630156174",
-          "at": "2026-12-25T17:16:46.653Z"
-        }
-      }
     },
     {
       "id": "20261225171535-news-agrios-kavgas-sto-mar-a-lagko-me-ton-dieythynti-tis-cia-na-apeilei-axiomatoycho-tis-kyvernisis-tha-se-katastrepso",
@@ -4581,6 +4590,29 @@
           "id": "202690759587075_122293360574156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293360574156174",
           "at": "2026-12-15T22:51:06.648Z"
+        }
+      }
+    },
+    {
+      "id": "20261215225002-news-kyriakos-pierrakakis-apo-ti-voyli-i-ellada-ezise-tin-tragodia-den-axizei-na-zisei-kai-ti-farsa",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/kyriakos-pierrakakis-apo-ti-voyli-i-ellada-ezise-tin-tragodia-den-axizei-na-zisei-kai-ti-farsa",
+      "title": "Κυριάκος Πιερρακάκης από τη Βουλή: Η Ελλάδα έζησε την τραγωδία, δεν αξίζει να ζήσει και τη φάρσα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/pierrakakis2-xrm.jpg",
+      "text": "Κυριάκος Πιερρακάκης από τη Βουλή: Η Ελλάδα έζησε την τραγωδία, δεν αξίζει να ζήσει και τη φάρσα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-15T22:50:02.987Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ellada/kyriakos-pierrakakis-apo-ti-voyli-i-ellada-ezise-tin-tragodia-den-axizei-na-zisei-kai-ti-farsa",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293360358156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293360358156174",
+          "at": "2026-12-15T22:50:17.821Z"
         }
       }
     }
