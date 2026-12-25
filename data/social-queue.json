@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261225080200-news-aade-pano-apo-149-ekat-eyro-postothikan-se-1-23-ekat-dikaioychoys-epidomatos-thermansis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/aade-pano-apo-149-ekat-eyro-postothikan-se-1-23-ekat-dikaioychoys-epidomatos-thermansis",
-      "title": "ΑΑΔΕ: Πάνω από 149 εκατ. ευρώ ποστώθηκαν σε 1,23 εκατ. δικαιούχους επιδόματος θέρμανσης",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/thermansi-shutterstock.jpg",
-      "text": "ΑΑΔΕ: Πάνω από 149 εκατ. ευρώ ποστώθηκαν σε 1,23 εκατ. δικαιούχους επιδόματος θέρμανσης",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-25T08:02:00.567Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/aade-pano-apo-149-ekat-eyro-postothikan-se-1-23-ekat-dikaioychoys-epidomatos-thermansis"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261225080200-news-aade-pano-apo-149-ekat-eyro-postothikan-se-1-23-ekat-dikaioychoys-epidomatos-thermansis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/aade-pano-apo-149-ekat-eyro-postothikan-se-1-23-ekat-dikaioychoys-epidomatos-thermansis",
+      "title": "ΑΑΔΕ: Πάνω από 149 εκατ. ευρώ ποστώθηκαν σε 1,23 εκατ. δικαιούχους επιδόματος θέρμανσης",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/thermansi-shutterstock.jpg",
+      "text": "ΑΑΔΕ: Πάνω από 149 εκατ. ευρώ ποστώθηκαν σε 1,23 εκατ. δικαιούχους επιδόματος θέρμανσης",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-25T08:02:00.567Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/aade-pano-apo-149-ekat-eyro-postothikan-se-1-23-ekat-dikaioychoys-epidomatos-thermansis",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294564510156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294564510156174",
+          "at": "2026-12-25T08:02:23.552Z"
+        }
+      }
     },
     {
       "id": "20261224221224-news-kyvernoepithesi-sti-dias-me-chrisi-ergaleion-ai-dierreysan-prosopika-dedomena",
@@ -4574,29 +4581,6 @@
           "id": "202690759587075_122293338086156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293338086156174",
           "at": "2026-12-15T18:09:18.771Z"
-        }
-      }
-    },
-    {
-      "id": "20261215180746-video-ORqedX7-anc",
-      "kind": "video",
-      "ref": "ORqedX7-anc",
-      "title": "Στέλιος Βοργιάς για την αγορα εργασίας στην Κρήτη: Οι αριθμοί δε λένε πάντα την αλήθεια",
-      "image": "https://i.ytimg.com/vi/ORqedX7-anc/sddefault.jpg",
-      "text": "Στέλιος Βοργιάς για την αγορα εργασίας στην Κρήτη: Οι αριθμοί δε λένε πάντα την αλήθεια",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-15T18:07:46.143Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://newshubmedia.gr/video/ORqedX7-anc-stelios-vorgias-gia-tin-agora-ergasias-stin-kriti-oi",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293337960156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293337960156174",
-          "at": "2026-12-15T18:08:05.783Z"
         }
       }
     }
