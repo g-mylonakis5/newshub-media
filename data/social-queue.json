@@ -1,6 +1,20 @@
 {
   "posts": [
     {
+      "id": "20261225210347-video-uhHkpVS3feQ",
+      "kind": "video",
+      "ref": "uhHkpVS3feQ",
+      "title": "Διαμαντής Κοφτερίδης: Γιορτινά τραπέζια με γρίπη και κορωνοϊό. Τι πρέπει να προσέξουμε!",
+      "image": "https://i.ytimg.com/vi/uhHkpVS3feQ/maxresdefault.jpg",
+      "text": "Διαμαντής Κοφτερίδης: Γιορτινά τραπέζια με γρίπη και κορωνοϊό. Τι πρέπει να προσέξουμε!",
+      "targets": [
+        "facebook"
+      ],
+      "status": "pending",
+      "at": "2026-12-25T21:03:47.556Z",
+      "by": "ioannisram@hotmail.com"
+    },
+    {
       "id": "20261225210312-news-metanasteytiko-diplasios-o-arithmos-afixeon-stin-kriti-se-schesi-me-perysi-exetazetai-i-anastoli-asyloy",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/kriti/metanasteytiko-diplasios-o-arithmos-afixeon-stin-kriti-se-schesi-me-perysi-exetazetai-i-anastoli-asyloy",
