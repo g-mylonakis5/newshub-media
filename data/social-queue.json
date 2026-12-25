@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261225182049-news-to-sygkinitiko-eycharisto-tis-oikogeneias-toy-psarantoni",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/to-sygkinitiko-eycharisto-tis-oikogeneias-toy-psarantoni",
-      "title": "Το συγκινητικό «ευχαριστώ» της οικογένειας του Ψαραντώνη...",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/b6d5a961-90ae-4b99-9387-7c010a2b99eb.jpg",
-      "text": "Το συγκινητικό «ευχαριστώ» της οικογένειας του Ψαραντώνη...",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-25T18:20:49.942Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/to-sygkinitiko-eycharisto-tis-oikogeneias-toy-psarantoni"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261225182049-news-to-sygkinitiko-eycharisto-tis-oikogeneias-toy-psarantoni",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/to-sygkinitiko-eycharisto-tis-oikogeneias-toy-psarantoni",
+      "title": "Το συγκινητικό «ευχαριστώ» της οικογένειας του Ψαραντώνη...",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/b6d5a961-90ae-4b99-9387-7c010a2b99eb.jpg",
+      "text": "Το συγκινητικό «ευχαριστώ» της οικογένειας του Ψαραντώνη...",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-25T18:20:49.942Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/to-sygkinitiko-eycharisto-tis-oikogeneias-toy-psarantoni",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294628086156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294628086156174",
+          "at": "2026-12-25T18:21:28.243Z"
+        }
+      }
     },
     {
       "id": "20261225181801-news-kerdizei-edafos-kai-stin-ellada-i-agora-metapolisis-eidon-polyteleias",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122293479794156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293479794156174",
           "at": "2026-12-16T21:44:50.335Z"
-        }
-      }
-    },
-    {
-      "id": "20261216174512-news-ston-eisaggelea-simera-o-idioktitis-tis-bennett-kai-akomi-29-atoma-gia-tin-apati-se-varos-toy-eopyy-anamesa-toys-kai-oi-kritikoi-emplekomenoi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/ston-eisaggelea-simera-o-idioktitis-tis-bennett-kai-akomi-29-atoma-gia-tin-apati-se-varos-toy-eopyy-anamesa-toys-kai-oi-kritikoi-emplekomenoi",
-      "title": "Στον εισαγγελέα σήμερα ο ιδιοκτήτης της Bennett και ακόμη 29 άτομα για την απάτη σε βάρος του ΕΟΠΥΥ-Ανάμεσα τους και οι Κρητικοί εμπλεκόμενοι",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/bennn.jpg",
-      "text": "Στον εισαγγελέα σήμερα ο ιδιοκτήτης της Bennett και ακόμη 29 άτομα για την απάτη σε βάρος του ΕΟΠΥΥ-Ανάμεσα τους και οι Κρητικοί εμπλεκόμενοι",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-16T17:45:12.261Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/ston-eisaggelea-simera-o-idioktitis-tis-bennett-kai-akomi-29-atoma-gia-tin-apati-se-varos-toy-eopyy-anamesa-toys-kai-oi-kritikoi-emplekomenoi",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293479818156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293479818156174",
-          "at": "2026-12-16T21:44:53.117Z"
         }
       }
     }
