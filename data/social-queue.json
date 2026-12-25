@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261225181801-news-kerdizei-edafos-kai-stin-ellada-i-agora-metapolisis-eidon-polyteleias",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/kerdizei-edafos-kai-stin-ellada-i-agora-metapolisis-eidon-polyteleias",
-      "title": "Κερδίζει έδαφος και στην Ελλάδα η αγορά μεταπώλησης ειδών πολυτελείας",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/hermes_birkkin_luxury_shutterstock-768x480.jpg",
-      "text": "Κερδίζει έδαφος και στην Ελλάδα η αγορά μεταπώλησης ειδών πολυτελείας",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-25T18:18:01.826Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/kerdizei-edafos-kai-stin-ellada-i-agora-metapolisis-eidon-polyteleias"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261225181801-news-kerdizei-edafos-kai-stin-ellada-i-agora-metapolisis-eidon-polyteleias",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/kerdizei-edafos-kai-stin-ellada-i-agora-metapolisis-eidon-polyteleias",
+      "title": "Κερδίζει έδαφος και στην Ελλάδα η αγορά μεταπώλησης ειδών πολυτελείας",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/hermes_birkkin_luxury_shutterstock-768x480.jpg",
+      "text": "Κερδίζει έδαφος και στην Ελλάδα η αγορά μεταπώλησης ειδών πολυτελείας",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-25T18:18:01.826Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/kerdizei-edafos-kai-stin-ellada-i-agora-metapolisis-eidon-polyteleias",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294627756156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294627756156174",
+          "at": "2026-12-25T18:18:24.334Z"
+        }
+      }
     },
     {
       "id": "20261225181703-news-iran-arneitai-tin-eythyni-gia-tis-kyvernoepitheseis-sta-gallika-soypermarket",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122293479818156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293479818156174",
           "at": "2026-12-16T21:44:53.117Z"
-        }
-      }
-    },
-    {
-      "id": "20261216173431-news-g20-symfonia-gia-ton-diadromo-tramp-me-toyrkia-kai-alles-chores",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/g20-symfonia-gia-ton-diadromo-tramp-me-toyrkia-kai-alles-chores",
-      "title": "G20: Συμφωνία για τον \"Διάδρομο Τραμπ\" με Τουρκία και άλλες χώρες",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/6031d51e4e6348f285f170ebd70b6546.jpg",
-      "text": "G20: Συμφωνία για τον \"Διάδρομο Τραμπ\" με Τουρκία και άλλες χώρες",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-16T17:34:31.929Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/g20-symfonia-gia-ton-diadromo-tramp-me-toyrkia-kai-alles-chores",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293456892156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293456892156174",
-          "at": "2026-12-16T17:34:50.996Z"
         }
       }
     }
