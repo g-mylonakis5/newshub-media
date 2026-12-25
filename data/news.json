@@ -1,5 +1,17 @@
 [
   {
+    "id": "ti-prosferei-i-nea-psifiaki-pyli-autism-gov-gr-stis-oikogeneies-paidion-sto-fasma-toy-aytismoy-1",
+    "title": "Τι προσφέρει η νέα ψηφιακή πύλη Autism.gov.gr στις οικογένειες παιδιών στο φάσμα του αυτισμού",
+    "url": "https://www.newshub.gr/el/ygeia/ti-prosferei-i-nea-psifiaki-pyli-autism-gov-gr-stis-oikogeneies-paidion-sto-fasma-toy-aytismoy-1",
+    "date": "2026-12-25T14:20:00.000Z",
+    "category": "Υγεία",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/paidi-nepiagogeio-nepio.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/25-12/paidi-nepiagogeio-nepio.jpg",
+    "summary": "Το παιδί μου διαγνώστηκε με αυτισμό. Ποια είναι τα επόμενα βήματα; Σε ποιους ειδικούς πρέπει να απευθυνθώ; Ποιες θεραπείες καλύπτει ο ΕΟΠΥΥ; Πώς θα εξασφαλίσ...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "psarantonis-to-sygkinitiko-minyma-animera-ton-christoygennon-kai-to-eycharisto-tis-oikogeneias-toy",
     "title": "Ψαραντώνης: Το συγκινητικό μήνυμα ανήμερα των Χριστουγέννων και το «ευχαριστώ» της οικογένειάς του",
     "url": "https://www.newshub.gr/el/kriti/psarantonis-to-sygkinitiko-minyma-animera-ton-christoygennon-kai-to-eycharisto-tis-oikogeneias-toy",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/25-12/psarantones.jpg",
     "summary": "Με ένα συγκινητικό μήνυμα ανήμερα των Χριστουγέννων (25.12.2026), η οικογένεια του Ψαραντώνη εκφράζει την ευγνωμοσύνη της στους γιατρούς και τους νοσηλευτές ...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "archigos-taktikis-aeroporias-episkepsi-stin-133-sminarchia-machis-sto-kasteli",
@@ -57,7 +69,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/25-12/metanastes-ierapetra-apo-psela.jpg",
     "summary": "Νέα επιχείρηση εντοπισμού και διάσωσης μεταναστών πραγματοποιήθηκε σήμερα, ανήμερα των Χριστουγέννων, στη θαλάσσια περιοχή νότια της Ιεράπετρας (ΔΕΙΤΕ ΕΔΩ). ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "meta-apagoreyetai-i-polisi-ton-exypnon-gyalion-tis-stin-ollandia",
@@ -7208,18 +7220,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/serbia1.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/20-12/serbia1.jpg",
     "summary": "Σε κατάλογο πιθανών στόχων των ρωσικών υπηρεσιών πληροφοριών περιλαμβανόταν το εργοστάσιο εκρηκτικών στη Σερβία, όπου σειρά ισχυρών εκρήξεων το προηγούμενο Σ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "larisa-eleytheros-o-46chronos-odigos-meta-to-trochaio-me-toys-dyo-nekroys-pezoys",
-    "title": "Λάρισα: Ελεύθερος ο 46χρονος οδηγός μετά το τροχαίο με τους δύο νεκρούς πεζούς",
-    "url": "https://www.newshub.gr/el/ellada/larisa-eleytheros-o-46chronos-odigos-meta-to-trochaio-me-toys-dyo-nekroys-pezoys",
-    "date": "2026-12-20T12:20:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/maketa-larisa-blur.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/20-12/maketa-larisa-blur.jpg",
-    "summary": "Ελεύθερος με εντολή εισαγγελέα αφέθηκε ο 46χρονος οδηγός του αυτοκινήτου που ενεπλάκη στο τροχαίο δυστύχημα με θύματα δύο πεζούς, ηλικίας 28 και 46...",
     "author": null,
     "featured": false
   },
