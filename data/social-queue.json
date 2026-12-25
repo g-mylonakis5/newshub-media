@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261225173107-news-o-antoni-chopkins-mageireyei-gia-ta-christoygenna-choreyontas-stin-koyzina-toy-vinteo",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/sugar/o-antoni-chopkins-mageireyei-gia-ta-christoygenna-choreyontas-stin-koyzina-toy-vinteo",
+      "title": "Ο Άντονι Χόπκινς μαγειρεύει για τα Χριστούγεννα χορεύοντας στην κουζίνα του (Βίντεο)",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/xop.jpg",
+      "text": "Ο Άντονι Χόπκινς μαγειρεύει για τα Χριστούγεννα χορεύοντας στην κουζίνα του (Βίντεο)",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-25T17:31:07.414Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/sugar/o-antoni-chopkins-mageireyei-gia-ta-christoygenna-choreyontas-stin-koyzina-toy-vinteo"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
