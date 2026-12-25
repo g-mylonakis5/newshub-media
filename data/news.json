@@ -1,5 +1,17 @@
 [
   {
+    "id": "dyo-astronaytes-oloklirosan-diastimiki-exodo-diarkeias-ano-ton-exi-oron-exo-apo-ton-diethni-diastimiko-stathmo-iss",
+    "title": "Δύο αστροναύτες ολοκλήρωσαν διαστημική έξοδο διάρκειας άνω των έξι ωρών έξω από τον Διεθνή Διαστημικό Σταθμό (iss)",
+    "url": "https://www.newshub.gr/el/tech-hub/dyo-astronaytes-oloklirosan-diastimiki-exodo-diarkeias-ano-ton-exi-oron-exo-apo-ton-diethni-diastimiko-stathmo-iss",
+    "date": "2026-12-25T20:22:00.000Z",
+    "category": "Tech-Hub",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/nasa-pexels.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/25-12/nasa-pexels.jpg",
+    "summary": "Δύο αστροναύτες, ο ένας από τις ΗΠΑ και ο άλλος από τον Καναδά, ολοκλήρωσαν την Πέμπτη (24/12) μια διαστημική έξοδο διάρκειας άνω των έξι ωρών έξω από τον Δι...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "nayplio-entoni-chalazoptosi-eplixe-perioches-provlimata-sto-odiko-diktyo-kai-pligmata-stis-kalliergeies",
     "title": "Ναύπλιο: Έντονη χαλαζόπτωση έπληξε περιοχές, προβλήματα στο οδικό δίκτυο και πλήγματα στις καλλιέργειες",
     "url": "https://www.newshub.gr/el/ellada/nayplio-entoni-chalazoptosi-eplixe-perioches-provlimata-sto-odiko-diktyo-kai-pligmata-stis-kalliergeies",
@@ -81,7 +93,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/25-12/cheiropedes.jpg",
     "summary": "Διώκονται ποινικά για κακούργημα επειδή είχαν θέσει παράνομα σε λειτουργία, μέσα σε κατάστημα, υπολογιστές με &ldquo;φρουτάκια&rdquo;, όπου έπαιζαν -μεταξύ ά...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "fokida-nekros-73chronos-se-thanatiforo-trochaio-echase-ton-elegcho-kai-anapodogyrise-to-aytokinito-toy",
@@ -7212,18 +7224,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/tehran-snow.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/20-12/tehran-snow.jpg",
     "summary": "Το Ιράν θα αναστείλει την Τρίτη τη λειτουργία των δημόσιων υπηρεσιών του, προκειμένου να εξοικονομήσει ενέργεια.\r\n\r\nΤις τελευταίες εβδομάδες είχε ήδη κηρύξει...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "kilkis-ilikiomeni-epese-thyma-tilefonikis-apatis-prospoiithikan-ton-logisti-kai-tin-kori-tis-kai-apespasan-35-000-eyro-kai-kosmimata",
-    "title": "Κιλκίς: Ηλικιωμένη έπεσε θύμα τηλεφωνικής απάτης – Προσποιήθηκαν τον λογιστή και την κόρη της και απέσπασαν 35.000 ευρώ και κοσμήματα",
-    "url": "https://www.newshub.gr/el/ellada/kilkis-ilikiomeni-epese-thyma-tilefonikis-apatis-prospoiithikan-ton-logisti-kai-tin-kori-tis-kai-apespasan-35-000-eyro-kai-kosmimata",
-    "date": "2026-12-20T17:16:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/hlikiomenh.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/20-12/hlikiomenh.jpg",
-    "summary": "Mεγάλο χρηματικό ποσό, κοσμήματα και χρυσές λίρες απέσπασαν από ηλικιωμένη γυναίκα στο Κιλκίς, η οποία έπεσε θύμα τηλεφωνικής απάτης.\r\n\r\nΓια την υπόθεση σχημ...",
     "author": null,
     "featured": false
   },
