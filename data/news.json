@@ -9,6 +9,18 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/25-12/nasa-pexels.jpg",
     "summary": "Δύο αστροναύτες, ο ένας από τις ΗΠΑ και ο άλλος από τον Καναδά, ολοκλήρωσαν την Πέμπτη (24/12) μια διαστημική έξοδο διάρκειας άνω των έξι ωρών έξω από τον Δι...",
     "author": null,
+    "featured": false
+  },
+  {
+    "id": "irakleio-tin-kyriaki-to-teleytaio-antio-stin-16chroni-elena-alegkaki",
+    "title": "Ηράκλειο: Την Κυριακή το τελευταίο αντίο στην 16χρονη Έλενα Αλεγκάκη",
+    "url": "https://www.newshub.gr/el/kriti/irakleio-tin-kyriaki-to-teleytaio-antio-stin-16chroni-elena-alegkaki",
+    "date": "2026-12-25T20:13:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/triantaphyllo-gynaika-pexels.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/25-12/triantaphyllo-gynaika-pexels.jpg",
+    "summary": "Την Κυριακή 27 Δεκεμβρίου θα πουν το τελευταίο αντίο στην 16χρονη Έλενα Αλεγκάκη συγγενείς, φίλοι, συμμαθητές και συναθλήτριές της, μετά τον αιφνίδιο θάνατό ...",
+    "author": null,
     "featured": true
   },
   {
@@ -7212,18 +7224,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/egklima-astynomia-kordela.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/20-12/egklima-astynomia-kordela.jpg",
     "summary": "Σοκ προκαλούν οι λεπτομέρειες της άγριας δολοφονίας του 54χρονου άνδρα στις Δαφνές καθώς φαίνεται πως ξυλοκοπήθηκε μέχρι θανάτου (ΔΕΙΤΕ ΕΔΩ).\r\n\r\nΣύμφωνα με ν...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "iran-nea-anastoli-leitoyrgias-ton-dimosion-ypiresion-tin-triti-gia-na-exoikonomithei-energeia",
-    "title": "Ιράν: Νέα αναστολή λειτουργίας των δημόσιων υπηρεσιών την Τρίτη για να εξοικονομηθεί ενέργεια",
-    "url": "https://www.newshub.gr/el/geopolitiki/iran-nea-anastoli-leitoyrgias-ton-dimosion-ypiresion-tin-triti-gia-na-exoikonomithei-energeia",
-    "date": "2026-12-20T17:32:00.000Z",
-    "category": "Γεωπολιτική",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/tehran-snow.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/20-12/tehran-snow.jpg",
-    "summary": "Το Ιράν θα αναστείλει την Τρίτη τη λειτουργία των δημόσιων υπηρεσιών του, προκειμένου να εξοικονομήσει ενέργεια.\r\n\r\nΤις τελευταίες εβδομάδες είχε ήδη κηρύξει...",
     "author": null,
     "featured": false
   },
