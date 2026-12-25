@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261225210255-news-exarsi-gripis-kai-koronoioy-sto-kokkino-ta-nosokomeia-anisychia-gia-tis-sylloimoxeis-i-provlepsi-gia-tin-kriti",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/exarsi-gripis-kai-koronoioy-sto-kokkino-ta-nosokomeia-anisychia-gia-tis-sylloimoxeis-i-provlepsi-gia-tin-kriti",
+      "title": "Έξαρση γρίπης και κορωνοϊού: Στο «κόκκινο» τα νοσοκομεία – Ανησυχία για τις συλλοιμώξεις - Η πρόβλεψη για την Κρήτη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/esi.jpg",
+      "text": "Έξαρση γρίπης και κορωνοϊού: Στο «κόκκινο» τα νοσοκομεία – Ανησυχία για τις συλλοιμώξεις - Η πρόβλεψη για την Κρήτη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-25T21:02:55.508Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/exarsi-gripis-kai-koronoioy-sto-kokkino-ta-nosokomeia-anisychia-gia-tis-sylloimoxeis-i-provlepsi-gia-tin-kriti"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
