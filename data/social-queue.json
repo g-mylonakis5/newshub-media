@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261225170005-news-irakleio-rixi-splinas-prokalese-ton-thanato-tis-16chronis-i-spania-epiploki-meta-ti-loimodi-monopyrinosi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/irakleio-rixi-splinas-prokalese-ton-thanato-tis-16chronis-i-spania-epiploki-meta-ti-loimodi-monopyrinosi",
+      "title": "Ηράκλειο: Ρήξη σπλήνας προκάλεσε τον θάνατο της 16χρονης – Η σπάνια επιπλοκή μετά τη λοιμώδη μονοπυρήνωση",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/nosokomeio-diadromos-genike-kale.jpg",
+      "text": "Ηράκλειο: Ρήξη σπλήνας προκάλεσε τον θάνατο της 16χρονης – Η σπάνια επιπλοκή μετά τη λοιμώδη μονοπυρήνωση",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-25T17:00:05.314Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kriti/irakleio-rixi-splinas-prokalese-ton-thanato-tis-16chronis-i-spania-epiploki-meta-ti-loimodi-monopyrinosi"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
