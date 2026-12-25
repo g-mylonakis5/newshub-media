@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261225102642-news-voak-kleidose-i-chrimatodotisi-gia-to-tmima-kissamos-chania-meso-pde-i-oloklirosi-sto-tmima-neapoli-agios-nikolaos",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/voak-kleidose-i-chrimatodotisi-gia-to-tmima-kissamos-chania-meso-pde-i-oloklirosi-sto-tmima-neapoli-agios-nikolaos",
-      "title": "ΒΟΑΚ: Κλείδωσε η χρηματοδότηση για το τμήμα Κίσσαμος-Χανιά-Μέσω ΠΔΕ η ολοκλήρωση στο τμήμα Νεάπολη-Άγιος Νικόλαος",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/parakampse-chanion-.jpg",
-      "text": "ΒΟΑΚ: Κλείδωσε η χρηματοδότηση για το τμήμα Κίσσαμος-Χανιά-Μέσω ΠΔΕ η ολοκλήρωση στο τμήμα Νεάπολη-Άγιος Νικόλαος",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-25T10:26:42.856Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/voak-kleidose-i-chrimatodotisi-gia-to-tmima-kissamos-chania-meso-pde-i-oloklirosi-sto-tmima-neapoli-agios-nikolaos"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261225102642-news-voak-kleidose-i-chrimatodotisi-gia-to-tmima-kissamos-chania-meso-pde-i-oloklirosi-sto-tmima-neapoli-agios-nikolaos",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/voak-kleidose-i-chrimatodotisi-gia-to-tmima-kissamos-chania-meso-pde-i-oloklirosi-sto-tmima-neapoli-agios-nikolaos",
+      "title": "ΒΟΑΚ: Κλείδωσε η χρηματοδότηση για το τμήμα Κίσσαμος-Χανιά-Μέσω ΠΔΕ η ολοκλήρωση στο τμήμα Νεάπολη-Άγιος Νικόλαος",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/parakampse-chanion-.jpg",
+      "text": "ΒΟΑΚ: Κλείδωσε η χρηματοδότηση για το τμήμα Κίσσαμος-Χανιά-Μέσω ΠΔΕ η ολοκλήρωση στο τμήμα Νεάπολη-Άγιος Νικόλαος",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-25T10:26:42.856Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/voak-kleidose-i-chrimatodotisi-gia-to-tmima-kissamos-chania-meso-pde-i-oloklirosi-sto-tmima-neapoli-agios-nikolaos",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294580242156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294580242156174",
+          "at": "2026-12-25T10:27:01.013Z"
+        }
+      }
     },
     {
       "id": "20261225094150-news-i-omada-toy-newshub-gr-sas-eychetai-kala-christoygenna-kai-chronia-polla",
@@ -4574,29 +4581,6 @@
           "id": "202690759587075_122293359872156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293359872156174",
           "at": "2026-12-15T22:46:43.793Z"
-        }
-      }
-    },
-    {
-      "id": "20261215224549-news-allazoyn-ta-dedomena-sto-eyropaiko-podosfairo-oi-epta-arches-tis-uefa",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/athlitika/allazoyn-ta-dedomena-sto-eyropaiko-podosfairo-oi-epta-arches-tis-uefa",
-      "title": "Αλλάζουν τα δεδομένα στο ευρωπαϊκό ποδόσφαιρο-Οι επτά αρχές της Uefa",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/pari_barcelona_mk.jpg",
-      "text": "Αλλάζουν τα δεδομένα στο ευρωπαϊκό ποδόσφαιρο-Οι επτά αρχές της Uefa",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-15T22:45:49.055Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/athlitika/allazoyn-ta-dedomena-sto-eyropaiko-podosfairo-oi-epta-arches-tis-uefa",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293359716156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293359716156174",
-          "at": "2026-12-15T22:46:04.429Z"
         }
       }
     }
