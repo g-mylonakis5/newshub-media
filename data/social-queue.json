@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261225210438-news-ispania-o-vasilias-felipe-proeidopoiei-gia-ton-kindyno-na-epikratisei-klima-antiparathesis-sti-chora",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/ispania-o-vasilias-felipe-proeidopoiei-gia-ton-kindyno-na-epikratisei-klima-antiparathesis-sti-chora",
+      "title": "Ισπανία: Ο βασιλιάς Φελίπε προειδοποιεί για τον κίνδυνο να επικρατήσει «κλίμα αντιπαράθεσης» στη χώρα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/21565132477037-1200x800.jpg",
+      "text": "Ισπανία: Ο βασιλιάς Φελίπε προειδοποιεί για τον κίνδυνο να επικρατήσει «κλίμα αντιπαράθεσης» στη χώρα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-25T21:04:38.286Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/ispania-o-vasilias-felipe-proeidopoiei-gia-ton-kindyno-na-epikratisei-klima-antiparathesis-sti-chora"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
