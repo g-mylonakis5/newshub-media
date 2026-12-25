@@ -1,5 +1,17 @@
 [
   {
+    "id": "kriti-erchontai-vroches-kai-chionia-sta-oreina-sto-epikentro-tis-kakokairias-to-nisi-tin-kyriaki",
+    "title": "Κρήτη: Έρχονται βροχές και χιόνια στα ορεινά – Στο επίκεντρο της κακοκαιρίας το νησί την Κυριακή",
+    "url": "https://www.newshub.gr/el/kriti/kriti-erchontai-vroches-kai-chionia-sta-oreina-sto-epikentro-tis-kakokairias-to-nisi-tin-kyriaki",
+    "date": "2026-12-25T15:46:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/broches.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/25-12/broches.jpg",
+    "summary": "Με άστατο καιρό θα κυλήσουν οι επόμενες ημέρες στην Κρήτη, με βροχοπτώσεις, ενισχυμένους ανέμους και χιονοπτώσεις στα μεγαλύτερα υψόμετρα. Μάλιστα, ενώ το Σά...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "vasilis-mpismpikis-metamorfothike-se-agio-vasili-meso-ai-me-ti-vandi-kai-trolare-ta-trochaia-toy",
     "title": "Βασίλης Μπισμπίκης: «Μεταμορφώθηκε» σε Άγιο Βασίλη μέσω Ai με τη Βανδή και τρόλαρε τα τροχαία του",
     "url": "https://www.newshub.gr/el/sugar/vasilis-mpismpikis-metamorfothike-se-agio-vasili-meso-ai-me-ti-vandi-kai-trolare-ta-trochaia-toy",
@@ -93,7 +105,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/25-12/psarantones.jpg",
     "summary": "Με ένα συγκινητικό μήνυμα ανήμερα των Χριστουγέννων (25.12.2026), η οικογένεια του Ψαραντώνη εκφράζει την ευγνωμοσύνη της στους γιατρούς και τους νοσηλευτές ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "archigos-taktikis-aeroporias-episkepsi-stin-133-sminarchia-machis-sto-kasteli",
@@ -7212,18 +7224,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/venzini-1-600x344-1.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/20-12/venzini-1-600x344-1.jpg",
     "summary": "Συγκεκριμένες ημέρες της εβδομάδας φαίνεται πως είναι πιο συμφέρουσες για τον ανεφοδιασμό με καύσιμα, καθώς η ζήτηση επηρεάζει τη διαμόρφωση των τιμών στα πρ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "toyrkia-perissoteroi-apo-200-metaseismoi-meta-ta-5-7-richter-stin-eparchia-van-skines-panikoy",
-    "title": "Τουρκία: Περισσότεροι από 200 μετασεισμοί μετά τα 5,7 Ρίχτερ στην επαρχία Βαν – Σκηνές πανικού",
-    "url": "https://www.newshub.gr/el/kosmos/toyrkia-perissoteroi-apo-200-metaseismoi-meta-ta-5-7-richter-stin-eparchia-van-skines-panikoy",
-    "date": "2026-12-20T13:32:00.000Z",
-    "category": "Κόσμος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/stigmiotypo-othonis-2026-12-20-150025.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/20-12/stigmiotypo-othonis-2026-12-20-150025.jpg",
-    "summary": "«Οι μετασεισμοί μπορεί επίσης να είναι επικίνδυνοι», προειδοποιούν σεισμολόγοι, σύμφωνα με το πρακτορείο Anadolu, μετά τη δόνηση μεγέθους 5,7 βαθ...",
     "author": null,
     "featured": false
   },
