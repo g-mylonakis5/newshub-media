@@ -1,5 +1,17 @@
 [
   {
+    "id": "irakleio-thlipsi-gia-ton-thanato-tis-16chronis-athlitrias-volei-to-sygkinitiko-antio-tis-omadas-tis",
+    "title": "Ηράκλειο: Θλίψη για τον θάνατο της 16χρονης αθλήτριας βόλεϊ – Το συγκινητικό αντίο της ομάδας της",
+    "url": "https://www.newshub.gr/el/kriti/irakleio-thlipsi-gia-ton-thanato-tis-16chronis-athlitrias-volei-to-sygkinitiko-antio-tis-omadas-tis",
+    "date": "2026-12-25T17:40:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/nosokomeiooo.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/25-12/nosokomeiooo.jpg",
+    "summary": "Βαρύ πένθος έχει προκαλέσει στο Ηράκλειο η είδηση του θανάτου της 16χρονης Έλενας Αλεγκάκη, η οποία έφυγε από τη ζωή τα ξημερώματα των Χριστουγέννων, βυθίζον...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "nyt-o-polemos-tis-rosias-me-tin-oykrania-dokimazei-tis-scheseis-tis-moschas-me-toys-symmachoys-tis",
     "title": "Nyt: Ο πόλεμος της Ρωσίας με την Ουκρανία δοκιμάζει τις σχέσεις της Μόσχας με τους συμμάχους της",
     "url": "https://www.newshub.gr/el/geopolitiki/nyt-o-polemos-tis-rosias-me-tin-oykrania-dokimazei-tis-scheseis-tis-moschas-me-toys-symmachoys-tis",
@@ -81,7 +93,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/25-12/broches.jpg",
     "summary": "Με άστατο καιρό θα κυλήσουν οι επόμενες ημέρες στην Κρήτη, με βροχοπτώσεις, ενισχυμένους ανέμους και χιονοπτώσεις στα μεγαλύτερα υψόμετρα. Μάλιστα, ενώ το Σά...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "vasilis-mpismpikis-metamorfothike-se-agio-vasili-meso-ai-me-ti-vandi-kai-trolare-ta-trochaia-toy",
@@ -7212,18 +7224,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/symbolaia-thanatoy.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/20-12/symbolaia-thanatoy.jpg",
     "summary": "Αποκαλυπτικοί της δράσης που είχαν αναπτύξει σε πολλαπλά εγκληματικά επίπεδα είναι οι διάλογοι που βλέπουν το φως το δημοσιότητας ανάμεσα στα μέλη της συμμορ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "giannis-loverdos-apo-ta-prosfygika-toy-vyrona-sti-dimosiografia-tin-politiki-kai-to-xafniko-telos",
-    "title": "Γιάννης Λοβέρδος: Από τα προσφυγικά του Βύρωνα, στη δημοσιογραφία, την πολιτική και το ξαφνικό τέλος",
-    "url": "https://www.newshub.gr/el/ellada/giannis-loverdos-apo-ta-prosfygika-toy-vyrona-sti-dimosiografia-tin-politiki-kai-to-xafniko-telos",
-    "date": "2026-12-20T14:52:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/loverdosssssss.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/20-12/loverdosssssss.jpg",
-    "summary": "Σε ηλικία 67 ετών πέθανε ο υφυπουργός Εξωτερικών Γιάννης Λοβέρδος, προκαλώντας θλίψη στον πολιτικό αλλά και στον δημοσιογραφικό κόσμο, τον οποίο υπηρέτησε γι...",
     "author": null,
     "featured": false
   },
