@@ -1,5 +1,17 @@
 [
   {
+    "id": "metanasteytiko-diplasios-o-arithmos-afixeon-stin-kriti-se-schesi-me-perysi-exetazetai-i-anastoli-asyloy",
+    "title": "Μεταναστευτικό: Διπλάσιος ο αριθμός αφίξεων στην Κρήτη σε σχέση με πέρυσι - Εξετάζεται η αναστολή ασύλου",
+    "url": "https://www.newshub.gr/el/kriti/metanasteytiko-diplasios-o-arithmos-afixeon-stin-kriti-se-schesi-me-perysi-exetazetai-i-anastoli-asyloy",
+    "date": "2026-12-25T12:00:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/metanastes-aktetete.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/25-12/metanastes-aktetete.jpg",
+    "summary": "Οι αυξημένες μεταναστευτικές ροές στην Κρήτη δοκιμάζουν καθημερινά τις Αρχές του νησιου και τις Υποδομές του. \r\n\r\nΜόνο τις τελευταίες ημέρες στην Κρήτη ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "exarsi-gripis-kai-koronoioy-sto-kokkino-ta-nosokomeia-anisychia-gia-tis-sylloimoxeis-i-provlepsi-gia-tin-kriti",
     "title": "Έξαρση γρίπης και κορωνοϊού: Στο «κόκκινο» τα νοσοκομεία – Ανησυχία για τις συλλοιμώξεις - Η πρόβλεψη για την Κρήτη",
     "url": "https://www.newshub.gr/el/kriti/exarsi-gripis-kai-koronoioy-sto-kokkino-ta-nosokomeia-anisychia-gia-tis-sylloimoxeis-i-provlepsi-gia-tin-kriti",
@@ -189,7 +201,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/25-12/b6d5a961-90ae-4b99-9387-7c010a2b99eb.jpg",
     "summary": "Με ένα μήνυμα βαθιάς ευγνωμοσύνης προς τους γιατρούς και το νοσηλευτικό προσωπικό που στάθηκαν στο πλευρό του σπουδαίου λυράρη στη μακρά διαδρομή της δοκιμασ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "iran-arneitai-tin-eythyni-gia-tis-kyvernoepitheseis-sta-gallika-soypermarket",
@@ -7208,18 +7220,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/tg.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/20-12/tg.jpg",
     "summary": "Από την 1η Ιανουαρίου η καθημερινότητα όσων παράγουν, μεταφέρουν, παραλαμβάνουν και τιμολογούν εμπορεύματα αλλάζει.\r\n\r\nΤην Πρωτοχρονιά τίθεται σε εφαρμογή η ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "tin-triti-sta-anogeia-to-teleytaio-antio-sto-spoydaio-psarantoni",
-    "title": "Την Τρίτη στα Ανώγεια το τελευταίο αντίο στο σπουδαίο Ψαραντώνη",
-    "url": "https://www.newshub.gr/el/kriti/tin-triti-sta-anogeia-to-teleytaio-antio-sto-spoydaio-psarantoni",
-    "date": "2026-12-20T10:40:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/pspspspsaaaa.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/20-12/pspspspsaaaa.jpg",
-    "summary": "Στα Ανώγεια θα αποχαιρετίσουν συγγενείς και φίλοι την Τρίτη 22 Δεκεμβρίου τον σπουδαίο Ψαραντώνη.\r\n\r\nΗ εξόδιος ακολουθία, όπως έκανε γνωστό η οικογένεια του ...",
     "author": null,
     "featured": false
   },
