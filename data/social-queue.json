@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261225092721-news-gallia-anakrisi-se-19chrono-gia-paraviasi-157-000-logariasmon-dimosiografon",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/gallia-anakrisi-se-19chrono-gia-paraviasi-157-000-logariasmon-dimosiografon",
+      "title": "Γαλλία: Ανάκριση σε 19χρονο για παραβίαση 157.000 λογαριασμών δημοσιογράφων",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/phphphphphdedeeee.jpg",
+      "text": "Γαλλία: Ανάκριση σε 19χρονο για παραβίαση 157.000 λογαριασμών δημοσιογράφων",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-25T09:27:21.783Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/gallia-anakrisi-se-19chrono-gia-paraviasi-157-000-logariasmon-dimosiografon"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
