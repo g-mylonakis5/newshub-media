@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261225080200-news-aade-pano-apo-149-ekat-eyro-postothikan-se-1-23-ekat-dikaioychoys-epidomatos-thermansis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/aade-pano-apo-149-ekat-eyro-postothikan-se-1-23-ekat-dikaioychoys-epidomatos-thermansis",
+      "title": "ΑΑΔΕ: Πάνω από 149 εκατ. ευρώ ποστώθηκαν σε 1,23 εκατ. δικαιούχους επιδόματος θέρμανσης",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/thermansi-shutterstock.jpg",
+      "text": "ΑΑΔΕ: Πάνω από 149 εκατ. ευρώ ποστώθηκαν σε 1,23 εκατ. δικαιούχους επιδόματος θέρμανσης",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-25T08:02:00.567Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/aade-pano-apo-149-ekat-eyro-postothikan-se-1-23-ekat-dikaioychoys-epidomatos-thermansis"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
