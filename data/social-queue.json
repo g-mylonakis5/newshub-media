@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261225171440-news-ayxisi-6-stis-times-ton-oikodomikon-ylikon-ton-noemvrio",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/ayxisi-6-stis-times-ton-oikodomikon-ylikon-ton-noemvrio",
+      "title": "Αύξηση 6% στις τιμές των οικοδομικών υλικών τον Νοέμβριο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/fae96a6e5d25416b846508955e509fa5.jpg",
+      "text": "Αύξηση 6% στις τιμές των οικοδομικών υλικών τον Νοέμβριο",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-25T17:14:40.466Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/ayxisi-6-stis-times-ton-oikodomikon-ylikon-ton-noemvrio"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -15,52 +31,6 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
-    },
-    {
-      "id": "20261225170005-news-irakleio-rixi-splinas-prokalese-ton-thanato-tis-16chronis-i-spania-epiploki-meta-ti-loimodi-monopyrinosi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/irakleio-rixi-splinas-prokalese-ton-thanato-tis-16chronis-i-spania-epiploki-meta-ti-loimodi-monopyrinosi",
-      "title": "Ηράκλειο: Ρήξη σπλήνας προκάλεσε τον θάνατο της 16χρονης – Η σπάνια επιπλοκή μετά τη λοιμώδη μονοπυρήνωση",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/nosokomeio-diadromos-genike-kale.jpg",
-      "text": "Ηράκλειο: Ρήξη σπλήνας προκάλεσε τον θάνατο της 16χρονης – Η σπάνια επιπλοκή μετά τη λοιμώδη μονοπυρήνωση",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-25T17:00:05.314Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kriti/irakleio-rixi-splinas-prokalese-ton-thanato-tis-16chronis-i-spania-epiploki-meta-ti-loimodi-monopyrinosi",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294619938156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294619938156174",
-          "at": "2026-12-25T17:00:30.555Z"
-        }
-      }
-    },
-    {
-      "id": "20261225130331-video-C_mMDluAoyE",
-      "kind": "video",
-      "ref": "C_mMDluAoyE",
-      "title": "Γιώργος Σταματάκης: Χριστούγεννα στα Καπετανιανά! Τα παιδιά, οι χοίροι και οι... καλικάντζαροι!",
-      "image": "https://i.ytimg.com/vi/C_mMDluAoyE/maxresdefault.jpg",
-      "text": "Γιώργος Σταματάκης: Χριστούγεννα στα Καπετανιανά! Τα παιδιά, οι χοίροι και οι... καλικάντζαροι!",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-25T13:03:31.069Z",
-      "by": "",
-      "link": "https://newshubmedia.gr/video/C_mMDluAoyE-giorgos-stamatakis-christougenna-sta-kapetaniana-ta",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294594384156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294594384156174",
-          "at": "2026-12-25T13:03:50.695Z"
-        }
-      }
     },
     {
       "id": "20261225102807-news-paratasi-stin-pliromi-forologikon-ofeilon-gia-toys-plimmyropatheis",
@@ -4581,6 +4551,52 @@
           "id": "202690759587075_122293360376156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293360376156174",
           "at": "2026-12-15T22:50:20.141Z"
+        }
+      }
+    },
+    {
+      "id": "20261215224903-news-dimitris-koytsoympas-pros-kyvernisi-tha-logodotisete-thelete-den-thelete-kai-tha-logodotisete-gia-ola",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/dimitris-koytsoympas-pros-kyvernisi-tha-logodotisete-thelete-den-thelete-kai-tha-logodotisete-gia-ola",
+      "title": "Δημήτρης Κουτσούμπας προς κυβέρνηση: Θα λογοδοτήσετε θέλετε δεν θέλετε και θα λογοδοτήσετε για όλα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/doc-20261215-32753326-261215proypologismos21-1024x683.jpg",
+      "text": "Δημήτρης Κουτσούμπας προς κυβέρνηση: Θα λογοδοτήσετε θέλετε δεν θέλετε και θα λογοδοτήσετε για όλα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-15T22:49:03.803Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ellada/dimitris-koytsoympas-pros-kyvernisi-tha-logodotisete-thelete-den-thelete-kai-tha-logodotisete-gia-ola",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293360412156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293360412156174",
+          "at": "2026-12-15T22:50:23.140Z"
+        }
+      }
+    },
+    {
+      "id": "20261215224819-news-tramp-se-erntogan-ta-f-35-kai-ta-f-16-sas-einai-etoima-tha-ta-paralavete-syntoma",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/tramp-se-erntogan-ta-f-35-kai-ta-f-16-sas-einai-etoima-tha-ta-paralavete-syntoma",
+      "title": "Τραμπ σε Ερντογάν: Τα F-35 και τα F-16 σας είναι έτοιμα, θα τα παραλάβετε σύντομα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/arthou-trump-erdogan.jpg",
+      "text": "Τραμπ σε Ερντογάν: Τα F-35 και τα F-16 σας είναι έτοιμα, θα τα παραλάβετε σύντομα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-15T22:48:19.507Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/geopolitiki/tramp-se-erntogan-ta-f-35-kai-ta-f-16-sas-einai-etoima-tha-ta-paralavete-syntoma",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293360046156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293360046156174",
+          "at": "2026-12-15T22:48:36.572Z"
         }
       }
     }
