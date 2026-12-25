@@ -1,52 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261225210347-video-uhHkpVS3feQ",
-      "kind": "video",
-      "ref": "uhHkpVS3feQ",
-      "title": "Διαμαντής Κοφτερίδης: Γιορτινά τραπέζια με γρίπη και κορωνοϊό. Τι πρέπει να προσέξουμε!",
-      "image": "https://i.ytimg.com/vi/uhHkpVS3feQ/maxresdefault.jpg",
-      "text": "Διαμαντής Κοφτερίδης: Γιορτινά τραπέζια με γρίπη και κορωνοϊό. Τι πρέπει να προσέξουμε!",
-      "targets": [
-        "facebook"
-      ],
-      "status": "pending",
-      "at": "2026-12-25T21:03:47.556Z",
-      "by": "ioannisram@hotmail.com"
-    },
-    {
-      "id": "20261225210312-news-metanasteytiko-diplasios-o-arithmos-afixeon-stin-kriti-se-schesi-me-perysi-exetazetai-i-anastoli-asyloy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/metanasteytiko-diplasios-o-arithmos-afixeon-stin-kriti-se-schesi-me-perysi-exetazetai-i-anastoli-asyloy",
-      "title": "Μεταναστευτικό: Διπλάσιος ο αριθμός αφίξεων στην Κρήτη σε σχέση με πέρυσι - Εξετάζεται η αναστολή ασύλου",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/metanastes-aktetete.jpg",
-      "text": "Μεταναστευτικό: Διπλάσιος ο αριθμός αφίξεων στην Κρήτη σε σχέση με πέρυσι - Εξετάζεται η αναστολή ασύλου",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-25T21:03:12.719Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/metanasteytiko-diplasios-o-arithmos-afixeon-stin-kriti-se-schesi-me-perysi-exetazetai-i-anastoli-asyloy"
-    },
-    {
-      "id": "20261225210255-news-exarsi-gripis-kai-koronoioy-sto-kokkino-ta-nosokomeia-anisychia-gia-tis-sylloimoxeis-i-provlepsi-gia-tin-kriti",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/exarsi-gripis-kai-koronoioy-sto-kokkino-ta-nosokomeia-anisychia-gia-tis-sylloimoxeis-i-provlepsi-gia-tin-kriti",
-      "title": "Έξαρση γρίπης και κορωνοϊού: Στο «κόκκινο» τα νοσοκομεία – Ανησυχία για τις συλλοιμώξεις - Η πρόβλεψη για την Κρήτη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/esi.jpg",
-      "text": "Έξαρση γρίπης και κορωνοϊού: Στο «κόκκινο» τα νοσοκομεία – Ανησυχία για τις συλλοιμώξεις - Η πρόβλεψη για την Κρήτη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-25T21:02:55.508Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/exarsi-gripis-kai-koronoioy-sto-kokkino-ta-nosokomeia-anisychia-gia-tis-sylloimoxeis-i-provlepsi-gia-tin-kriti"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -61,6 +15,74 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261225210347-video-uhHkpVS3feQ",
+      "kind": "video",
+      "ref": "uhHkpVS3feQ",
+      "title": "Διαμαντής Κοφτερίδης: Γιορτινά τραπέζια με γρίπη και κορωνοϊό. Τι πρέπει να προσέξουμε!",
+      "image": "https://i.ytimg.com/vi/uhHkpVS3feQ/maxresdefault.jpg",
+      "text": "Διαμαντής Κοφτερίδης: Γιορτινά τραπέζια με γρίπη και κορωνοϊό. Τι πρέπει να προσέξουμε!",
+      "targets": [
+        "facebook"
+      ],
+      "status": "done",
+      "at": "2026-12-25T21:03:47.556Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://newshubmedia.gr/video/uhHkpVS3feQ-diamantis-kofteridis-giortina-trapezia-me-gripi-kai",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294642618156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294642618156174",
+          "at": "2026-12-25T21:04:09.374Z"
+        }
+      }
+    },
+    {
+      "id": "20261225210312-news-metanasteytiko-diplasios-o-arithmos-afixeon-stin-kriti-se-schesi-me-perysi-exetazetai-i-anastoli-asyloy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/metanasteytiko-diplasios-o-arithmos-afixeon-stin-kriti-se-schesi-me-perysi-exetazetai-i-anastoli-asyloy",
+      "title": "Μεταναστευτικό: Διπλάσιος ο αριθμός αφίξεων στην Κρήτη σε σχέση με πέρυσι - Εξετάζεται η αναστολή ασύλου",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/metanastes-aktetete.jpg",
+      "text": "Μεταναστευτικό: Διπλάσιος ο αριθμός αφίξεων στην Κρήτη σε σχέση με πέρυσι - Εξετάζεται η αναστολή ασύλου",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-25T21:03:12.719Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/metanasteytiko-diplasios-o-arithmos-afixeon-stin-kriti-se-schesi-me-perysi-exetazetai-i-anastoli-asyloy",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294642630156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294642630156174",
+          "at": "2026-12-25T21:04:12.444Z"
+        }
+      }
+    },
+    {
+      "id": "20261225210255-news-exarsi-gripis-kai-koronoioy-sto-kokkino-ta-nosokomeia-anisychia-gia-tis-sylloimoxeis-i-provlepsi-gia-tin-kriti",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/exarsi-gripis-kai-koronoioy-sto-kokkino-ta-nosokomeia-anisychia-gia-tis-sylloimoxeis-i-provlepsi-gia-tin-kriti",
+      "title": "Έξαρση γρίπης και κορωνοϊού: Στο «κόκκινο» τα νοσοκομεία – Ανησυχία για τις συλλοιμώξεις - Η πρόβλεψη για την Κρήτη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/esi.jpg",
+      "text": "Έξαρση γρίπης και κορωνοϊού: Στο «κόκκινο» τα νοσοκομεία – Ανησυχία για τις συλλοιμώξεις - Η πρόβλεψη για την Κρήτη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-25T21:02:55.508Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/exarsi-gripis-kai-koronoioy-sto-kokkino-ta-nosokomeia-anisychia-gia-tis-sylloimoxeis-i-provlepsi-gia-tin-kriti",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294642654156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294642654156174",
+          "at": "2026-12-25T21:04:15.915Z"
+        }
+      }
     },
     {
       "id": "20261225193552-news-handelsblatt-to-forologiko-thayma-tis-elladas-kai-ti-mporei-na-mathei-i-germania-apo-ayto",
@@ -4560,75 +4582,6 @@
           "id": "202690759587075_122293515908156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293515908156174",
           "at": "2026-12-17T05:05:56.985Z"
-        }
-      }
-    },
-    {
-      "id": "20261216215304-news-toyrkika-f-35-ta-etoimoparadota-to-synoliko-programma-kai-ta-empodia-oles-oi-leptomereies-podcast",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/toyrkika-f-35-ta-etoimoparadota-to-synoliko-programma-kai-ta-empodia-oles-oi-leptomereies-podcast",
-      "title": "Τουρκικά F-35: Τα ετοιμοπαράδοτα, το συνολικό πρόγραμμα και τα εμπόδια - Όλες οι λεπτομέρειες! (podcast)",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/4-12/f35-2-1200x674.jpg",
-      "text": "Τουρκικά F-35: Τα ετοιμοπαράδοτα, το συνολικό πρόγραμμα και τα εμπόδια - Όλες οι λεπτομέρειες! (podcast)",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-16T21:53:04.516Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/toyrkika-f-35-ta-etoimoparadota-to-synoliko-programma-kai-ta-empodia-oles-oi-leptomereies-podcast",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293480880156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293480880156174",
-          "at": "2026-12-16T21:53:36.857Z"
-        }
-      }
-    },
-    {
-      "id": "20261216215210-news-epitimos-proedros-toy-dioikitikoy-symvoylioy-toy-moyseioy-kazantzaki-o-omotimos-kathigitis-michalis-taroydakis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/epitimos-proedros-toy-dioikitikoy-symvoylioy-toy-moyseioy-kazantzaki-o-omotimos-kathigitis-michalis-taroydakis",
-      "title": "Επίτιμος Πρόεδρος του Διοικητικού Συμβουλίου του Μουσείου Καζαντζάκη ο Ομότιμος Καθηγητής Μιχάλης Ταρουδάκης",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/7.jpg",
-      "text": "Επίτιμος Πρόεδρος του Διοικητικού Συμβουλίου του Μουσείου Καζαντζάκη ο Ομότιμος Καθηγητής Μιχάλης Ταρουδάκης",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-16T21:52:10.127Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/epitimos-proedros-toy-dioikitikoy-symvoylioy-toy-moyseioy-kazantzaki-o-omotimos-kathigitis-michalis-taroydakis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293480712156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293480712156174",
-          "at": "2026-12-16T21:52:30.092Z"
-        }
-      }
-    },
-    {
-      "id": "20261216214414-news-stin-ellada-epistrefei-gallida-29-archaiotites-eichan-apoktithei-apo-ton-patera-tis-to-1941",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/istoria-politismos/stin-ellada-epistrefei-gallida-29-archaiotites-eichan-apoktithei-apo-ton-patera-tis-to-1941",
-      "title": "Στην Ελλάδα επιστρέφει Γαλλίδα 29 αρχαιότητες: Είχαν αποκτηθεί από τον πατέρα της το 1941",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/psevdostomos-amforeas-1-1200x675.jpg",
-      "text": "Στην Ελλάδα επιστρέφει Γαλλίδα 29 αρχαιότητες: Είχαν αποκτηθεί από τον πατέρα της το 1941",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-16T21:44:14.231Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/istoria-politismos/stin-ellada-epistrefei-gallida-29-archaiotites-eichan-apoktithei-apo-ton-patera-tis-to-1941",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293479518156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293479518156174",
-          "at": "2026-12-16T21:44:39.094Z"
         }
       }
     }
