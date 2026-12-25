@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261225181801-news-kerdizei-edafos-kai-stin-ellada-i-agora-metapolisis-eidon-polyteleias",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/kerdizei-edafos-kai-stin-ellada-i-agora-metapolisis-eidon-polyteleias",
+      "title": "Κερδίζει έδαφος και στην Ελλάδα η αγορά μεταπώλησης ειδών πολυτελείας",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/hermes_birkkin_luxury_shutterstock-768x480.jpg",
+      "text": "Κερδίζει έδαφος και στην Ελλάδα η αγορά μεταπώλησης ειδών πολυτελείας",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-25T18:18:01.826Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/kerdizei-edafos-kai-stin-ellada-i-agora-metapolisis-eidon-polyteleias"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
