@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261225181428-news-fysiko-aerio-sto-chamilotero-epipedo-apo-ton-aygoysto-oi-times-stin-eyropi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/fysiko-aerio-sto-chamilotero-epipedo-apo-ton-aygoysto-oi-times-stin-eyropi",
-      "title": "Φυσικό αέριο: Στο χαμηλότερο επίπεδο από τον Αύγουστο οι τιμές στην Ευρώπη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/nytnytm.jpg",
-      "text": "Φυσικό αέριο: Στο χαμηλότερο επίπεδο από τον Αύγουστο οι τιμές στην Ευρώπη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-25T18:14:28.741Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/fysiko-aerio-sto-chamilotero-epipedo-apo-ton-aygoysto-oi-times-stin-eyropi"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261225181428-news-fysiko-aerio-sto-chamilotero-epipedo-apo-ton-aygoysto-oi-times-stin-eyropi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/fysiko-aerio-sto-chamilotero-epipedo-apo-ton-aygoysto-oi-times-stin-eyropi",
+      "title": "Φυσικό αέριο: Στο χαμηλότερο επίπεδο από τον Αύγουστο οι τιμές στην Ευρώπη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/nytnytm.jpg",
+      "text": "Φυσικό αέριο: Στο χαμηλότερο επίπεδο από τον Αύγουστο οι τιμές στην Ευρώπη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-25T18:14:28.741Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/fysiko-aerio-sto-chamilotero-epipedo-apo-ton-aygoysto-oi-times-stin-eyropi",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294627282156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294627282156174",
+          "at": "2026-12-25T18:14:49.282Z"
+        }
+      }
     },
     {
       "id": "20261225174441-news-vary-penthos-sta-sellia-gia-to-thanato-se-trochaio-toy-26chronoy-thoma-simera-to-teleytaio-antio",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122293427450156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293427450156174",
           "at": "2026-12-16T12:19:36.875Z"
-        }
-      }
-    },
-    {
-      "id": "20261216121644-video-HE3f5rxhgng",
-      "kind": "video",
-      "ref": "HE3f5rxhgng",
-      "title": "Ο Θόδωρος Τσίκας περιγράφει το ρευστό πολιτικό σκηνικό: Υποκλοπές, Σαμαράς και…τρίτες κάλπες!",
-      "image": "https://i.ytimg.com/vi/HE3f5rxhgng/maxresdefault.jpg",
-      "text": "Ο Θόδωρος Τσίκας περιγράφει το ρευστό πολιτικό σκηνικό: Υποκλοπές, Σαμαράς και…τρίτες κάλπες!",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-16T12:16:44.634Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://newshubmedia.gr/video/HE3f5rxhgng-o-thodoros-tsikas-perigrafei-to-revsto-politiko",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293426958156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293426958156174",
-          "at": "2026-12-16T12:17:06.535Z"
         }
       }
     }
