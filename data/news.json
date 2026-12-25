@@ -1,5 +1,17 @@
 [
   {
+    "id": "mporei-na-yparxei-lysi-sto-entono-kykloforiako-provlima-sto-irakleio-ti-apanta-sto-newshub-gr-i-sygkoinoniologos-maria-siti",
+    "title": "Μπορεί να υπαρξει λύση στο έντονο κυκλοφοριακό πρόβλημα στο Ηράκλειο - Τι απαντά στο Newshub.gr η συγκοινωνιολόγος Μαρία Σίτη",
+    "url": "https://www.newshub.gr/el/kriti/mporei-na-yparxei-lysi-sto-entono-kykloforiako-provlima-sto-irakleio-ti-apanta-sto-newshub-gr-i-sygkoinoniologos-maria-siti",
+    "date": "2026-12-25T05:06:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/kyklophoriako-autokineta.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/25-12/kyklophoriako-autokineta.jpg",
+    "summary": "Το κυκλοφοριακό πρόβλημα στο Ηράκλειο εξελίσσεται πλέον σε ένα από τα σημαντικότερα ζητήματα που καλείται να αντιμετωπίσει η πόλη, επηρεάζοντας άμεσα την εύρ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "i-kriti-polos-elxis-gia-xenoys-agorastes-akiniton-ti-katagrafetai-stis-megales-poleis-toy-nisioy",
     "title": "Η Κρήτη πόλος έλξης για ξένους αγοραστές ακινήτων – Τι καταγράφεται στις μεγάλες πόλεις του νησιού",
     "url": "https://www.newshub.gr/el/kriti/i-kriti-polos-elxis-gia-xenoys-agorastes-akiniton-ti-katagrafetai-stis-megales-poleis-toy-nisioy",
@@ -213,7 +225,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/24-12/parakampse-chanion-.jpg",
     "summary": "Πριν από περίπου ένα έτος ενεργοποιήθηκε όπως προέβλεπε η σύμβαση παραχώρησης Χανιά-Ηράκλειο η προαίρεση και για το τμήμα Κίσσαμος-Χανιά και εχθές κλείδωσε κ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "to-iran-paroysiazei-drones-me-technologia-stealth-kai-dynatotites-pligmaton-akriveias",
@@ -7216,18 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/xroma-arxaia-italia.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/19-12/xroma-arxaia-italia.jpg",
     "summary": "Σημαντικά αρχαιολογικά ευρήματα, ανάμεσα στα οποία ένα μικροσκοπικό χάλκινο άρμα, κοσμήματα από κεχριμπάρι, σιδερένια όπλα και κεραμικά αγγεία που μαρτυρούν ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "fovoi-gia-tin-agora-ergasias-i-ai-pairnei-tis-doyleies-ton-neon",
-    "title": "Φόβοι για την αγορά εργασίας - Η Ai παίρνει τις δουλειές των νέων",
-    "url": "https://www.newshub.gr/el/tech-hub/fovoi-gia-tin-agora-ergasias-i-ai-pairnei-tis-doyleies-ton-neon",
-    "date": "2026-12-19T20:23:00.000Z",
-    "category": "Tech-Hub",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/ai.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/19-12/ai.jpg",
-    "summary": "Οι θέσεις εισαγωγικού επιπέδου συρρικνώνονται, οι εταιρείες περιορίζουν τις προσλήψεις αποφοίτων και η τεχνητή νοημοσύνη αναλαμβάνει εργασίες που μέχρι πρόσφ...",
     "author": null,
     "featured": false
   },
