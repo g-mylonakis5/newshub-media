@@ -1,6 +1,37 @@
 {
   "posts": [
     {
+      "id": "20261225080847-video-Ok5Ln2cp4KU",
+      "kind": "video",
+      "ref": "Ok5Ln2cp4KU",
+      "title": "Χάρης Τσιλιώτης: Το καθήκον εχεμύθειας δεν είναι απόλυτο - Έπρεπε να συλληφθεί και ο Κοντολέων!",
+      "image": "https://i.ytimg.com/vi/Ok5Ln2cp4KU/maxresdefault.jpg",
+      "text": "Χάρης Τσιλιώτης: Το καθήκον εχεμύθειας δεν είναι απόλυτο - Έπρεπε να συλληφθεί και ο Κοντολέων!",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-25T08:08:47.252Z",
+      "by": "ioannisram@hotmail.com"
+    },
+    {
+      "id": "20261225080820-news-steno-toy-ormoyz-christoygenna-ypo-polemiki-apeili-to-iran-kanei-logo-gia-11-pligenta-ploia-mesa-se-dyo-imeres",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/steno-toy-ormoyz-christoygenna-ypo-polemiki-apeili-to-iran-kanei-logo-gia-11-pligenta-ploia-mesa-se-dyo-imeres",
+      "title": "Στενό του Ορμούζ: Χριστούγεννα υπό πολεμική απειλή  - Το Ιράν κάνει λόγο για 11 πληγέντα πλοία μέσα σε δύο ημέρες",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/stena-ormouz-ok.jpg",
+      "text": "Στενό του Ορμούζ: Χριστούγεννα υπό πολεμική απειλή  - Το Ιράν κάνει λόγο για 11 πληγέντα πλοία μέσα σε δύο ημέρες",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-25T08:08:20.718Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/steno-toy-ormoyz-christoygenna-ypo-polemiki-apeili-to-iran-kanei-logo-gia-11-pligenta-ploia-mesa-se-dyo-imeres"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -15,29 +46,6 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
-    },
-    {
-      "id": "20261225080820-news-steno-toy-ormoyz-christoygenna-ypo-polemiki-apeili-to-iran-kanei-logo-gia-11-pligenta-ploia-mesa-se-dyo-imeres",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/steno-toy-ormoyz-christoygenna-ypo-polemiki-apeili-to-iran-kanei-logo-gia-11-pligenta-ploia-mesa-se-dyo-imeres",
-      "title": "Στενό του Ορμούζ: Χριστούγεννα υπό πολεμική απειλή  - Το Ιράν κάνει λόγο για 11 πληγέντα πλοία μέσα σε δύο ημέρες",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/stena-ormouz-ok.jpg",
-      "text": "Στενό του Ορμούζ: Χριστούγεννα υπό πολεμική απειλή  - Το Ιράν κάνει λόγο για 11 πληγέντα πλοία μέσα σε δύο ημέρες",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-25T08:08:20.718Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/steno-toy-ormoyz-christoygenna-ypo-polemiki-apeili-to-iran-kanei-logo-gia-11-pligenta-ploia-mesa-se-dyo-imeres",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294564984156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294564984156174",
-          "at": "2026-12-25T08:08:42.416Z"
-        }
-      }
     },
     {
       "id": "20261225080200-news-aade-pano-apo-149-ekat-eyro-postothikan-se-1-23-ekat-dikaioychoys-epidomatos-thermansis",
@@ -4581,6 +4589,29 @@
           "id": "202690759587075_122293338410156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293338410156174",
           "at": "2026-12-15T18:11:15.339Z"
+        }
+      }
+    },
+    {
+      "id": "20261215180858-news-d-papastergioy-efialtis-oi-kyvernoepitheseis-thorakismeni-i-eklogiki-diadikasia",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/d-papastergioy-efialtis-oi-kyvernoepitheseis-thorakismeni-i-eklogiki-diadikasia",
+      "title": "Δ. Παπαστεργίου: Εφιάλτης οι κυβερνοεπιθέσεις, θωρακισμένη η εκλογική διαδικασία",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/papast.jpg",
+      "text": "Δ. Παπαστεργίου: Εφιάλτης οι κυβερνοεπιθέσεις, θωρακισμένη η εκλογική διαδικασία",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-15T18:08:58.141Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/d-papastergioy-efialtis-oi-kyvernoepitheseis-thorakismeni-i-eklogiki-diadikasia",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293338086156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293338086156174",
+          "at": "2026-12-15T18:09:18.771Z"
         }
       }
     }
