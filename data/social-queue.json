@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261225093730-news-mploko-tis-aade-se-konteiner-me-ekatontades-paidika-paichnidia-apo-tin-kina-choris-simansi-ce",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/mploko-tis-aade-se-konteiner-me-ekatontades-paidika-paichnidia-apo-tin-kina-choris-simansi-ce",
+      "title": "Μπλόκο της ΑΑΔΕ σε κοντέινερ με εκατοντάδες παιδικά παιχνίδια από την Κίνα χωρίς σήμανση Ce",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/maketa-astinomiko-3.jpg",
+      "text": "Μπλόκο της ΑΑΔΕ σε κοντέινερ με εκατοντάδες παιδικά παιχνίδια από την Κίνα χωρίς σήμανση Ce",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-25T09:37:30.050Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/mploko-tis-aade-se-konteiner-me-ekatontades-paidika-paichnidia-apo-tin-kina-choris-simansi-ce"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
