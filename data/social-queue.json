@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261225211059-news-poioi-tha-doyn-ayxiseis-eisodimaton-kai-meioseis-foron-to-2027",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/poioi-tha-doyn-ayxiseis-eisodimaton-kai-meioseis-foron-to-2027",
+      "title": "Ποιοι θα δουν αυξήσεις εισοδημάτων και μειώσεις φόρων το 2027",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/xrimata-xreos_252863_120713-scaled-1-1200x663.jpg",
+      "text": "Ποιοι θα δουν αυξήσεις εισοδημάτων και μειώσεις φόρων το 2027",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-25T21:10:59.972Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/poioi-tha-doyn-ayxiseis-eisodimaton-kai-meioseis-foron-to-2027"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
