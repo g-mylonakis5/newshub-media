@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261225183424-news-o-tramp-thelei-na-exakrivosei-ta-aitia-tis-katastrofis-sto-ergostasio-pyromachikon-sti-servia",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/o-tramp-thelei-na-exakrivosei-ta-aitia-tis-katastrofis-sto-ergostasio-pyromachikon-sti-servia",
+      "title": "Ο Τραμπ θέλει να εξακριβώσει τα αίτια της καταστροφής στο εργοστάσιο πυρομαχικών στη Σερβία",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/723327-1200x675.jpg",
+      "text": "Ο Τραμπ θέλει να εξακριβώσει τα αίτια της καταστροφής στο εργοστάσιο πυρομαχικών στη Σερβία",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-25T18:34:24.256Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/o-tramp-thelei-na-exakrivosei-ta-aitia-tis-katastrofis-sto-ergostasio-pyromachikon-sti-servia"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
