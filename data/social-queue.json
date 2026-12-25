@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261225193519-news-oykrania-anafores-gia-pligmata-tis-rosias-para-ti-christoygenniatiki-ekecheiria",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/oykrania-anafores-gia-pligmata-tis-rosias-para-ti-christoygenniatiki-ekecheiria",
+      "title": "Ουκρανία: Αναφορές για πλήγματα της Ρωσίας παρά τη χριστουγεννιάτικη εκεχειρία",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/oukrania-1188x800.jpg",
+      "text": "Ουκρανία: Αναφορές για πλήγματα της Ρωσίας παρά τη χριστουγεννιάτικη εκεχειρία",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-25T19:35:19.184Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/oykrania-anafores-gia-pligmata-tis-rosias-para-ti-christoygenniatiki-ekecheiria"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
