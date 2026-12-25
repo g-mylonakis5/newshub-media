@@ -1,5 +1,29 @@
 [
   {
+    "id": "maroysi-ich-sygkroystike-me-astiko-leoforeio-sti-leoforo-kifisias-sto-nosokomeio-o-odigos-toy-aytokinitoy",
+    "title": "Μαρούσι: ΙΧ συγκρούστηκε με αστικό λεωφορείο στη λεωφόρο Κηφισίας – Στο νοσοκομείο ο οδηγός του αυτοκινήτου",
+    "url": "https://www.newshub.gr/el/ellada/maroysi-ich-sygkroystike-me-astiko-leoforeio-sti-leoforo-kifisias-sto-nosokomeio-o-odigos-toy-aytokinitoy",
+    "date": "2026-12-25T09:51:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/gpheph.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/25-12/gpheph.jpg",
+    "summary": "Τροχαίο ατύχημα σημειώθηκε λίγο μετά τις 7:30 το πρωί στη λεωφόρο Κηφισίας, στο Μαρούσι, όταν ΙΧ αυτοκίνητο συγκρούστηκε με αστικό λεωφορείο.\r\n\r\nΑπό τη σφοδρ...",
+    "author": null,
+    "featured": false
+  },
+  {
+    "id": "o-tramp-thelei-na-exakrivosei-ta-aitia-tis-katastrofis-sto-ergostasio-pyromachikon-sti-servia",
+    "title": "Ο Τραμπ θέλει να εξακριβώσει τα αίτια της καταστροφής στο εργοστάσιο πυρομαχικών στη Σερβία",
+    "url": "https://www.newshub.gr/el/kosmos/o-tramp-thelei-na-exakrivosei-ta-aitia-tis-katastrofis-sto-ergostasio-pyromachikon-sti-servia",
+    "date": "2026-12-25T09:46:00.000Z",
+    "category": "Κόσμος",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/723327-1200x675.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/25-12/723327-1200x675.jpg",
+    "summary": "Ο Ντόναλντ Τραμπ διαβεβαίωσε χθες Πέμπτη πως θα ρίξει φως στα αίτια των εκρήξεων σε εργοστάσιο της αμυντικής βιομηχανίας της Σερβίας κοντά στην πρωτεύουσα, τ...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "the-guardian-o-kein-koryfaios-ston-kosmo-to-2026-i-lista-ton-100-choris-ellina-kai-super-league",
     "title": "The Guardian: Ο Κέιν κορυφαίος στον κόσμο το 2026 – Η λίστα των 100 χωρίς Έλληνα και Super League",
     "url": "https://www.newshub.gr/el/athlitika/the-guardian-o-kein-koryfaios-ston-kosmo-to-2026-i-lista-ton-100-choris-ellina-kai-super-league",
@@ -7196,30 +7220,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/metanastes-1.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/20-12/metanastes-1.jpg",
     "summary": "Αυξημένη κινητοποίηση των λιμενικών αρχών καταγράφεται το Σαββατοκύριακο 19 και 20 Δεκεμβρίου στη θαλάσσια περιοχή νοτίως της Κρήτης, όπου πραγματοποιήθηκαν ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "tsipras-i-machi-gia-tin-protia-stin-antipoliteysi-kai-to-65-poy-kathorizei-tin-proeklogiki-stratigiki-toy",
-    "title": "Τσίπρας: Η μάχη για την πρωτιά στην αντιπολίτευση και το 65% που καθορίζει την προεκλογική στρατηγική του",
-    "url": "https://www.newshub.gr/el/ellada/tsipras-i-machi-gia-tin-protia-stin-antipoliteysi-kai-to-65-poy-kathorizei-tin-proeklogiki-stratigiki-toy",
-    "date": "2026-12-20T08:50:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/tdi.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/20-12/tdi.jpg",
-    "summary": "Δύο αριθμοί από την τελευταία δημοσκόπηση της Pulse για τον ΣΚΑΪ παρουσιάζουν ενδεχομένως μεγαλύτερο πολιτικό ενδιαφέρον για τον Αλέξη Τσίπρα από το ίδιο το ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "mitsotakis-i-nea-chronia-fernei-ayxiseis-se-misthoys-kai-syntaxeis-meioseis-foron-kai-eisforon",
-    "title": "Μητσοτάκης: Η νέα χρονιά φέρνει αυξήσεις σε μισθούς και συντάξεις, μειώσεις φόρων και εισφορών",
-    "url": "https://www.newshub.gr/el/oikonomia/mitsotakis-i-nea-chronia-fernei-ayxiseis-se-misthoys-kai-syntaxeis-meioseis-foron-kai-eisforon",
-    "date": "2026-12-20T08:40:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/mitsotakis-grafeio-mak.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/20-12/mitsotakis-grafeio-mak.jpg",
-    "summary": "«Η νέα χρονιά θα φέρει αυξήσεις σε μισθούς και συντάξεις, μειώσεις φόρων και ασφαλιστικών εισφορών, αλλά και μια σημαντική αλλαγή που η αγορά ζητούσε ε...",
     "author": null,
     "featured": false
   },
