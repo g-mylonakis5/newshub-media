@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261225173200-news-mporei-na-yparxei-lysi-sto-entono-kykloforiako-provlima-sto-irakleio-ti-apanta-sto-newshub-gr-i-sygkoinoniologos-maria-siti",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/mporei-na-yparxei-lysi-sto-entono-kykloforiako-provlima-sto-irakleio-ti-apanta-sto-newshub-gr-i-sygkoinoniologos-maria-siti",
-      "title": "Μπορεί να υπαρξει λύση στο έντονο κυκλοφοριακό πρόβλημα στο Ηράκλειο - Τι απαντά στο Newshub.gr η συγκοινωνιολόγος Μαρία Σίτη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/kyklophoriako-autokineta.jpg",
-      "text": "Μπορεί να υπαρξει λύση στο έντονο κυκλοφοριακό πρόβλημα στο Ηράκλειο - Τι απαντά στο Newshub.gr η συγκοινωνιολόγος Μαρία Σίτη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-25T17:32:00.982Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/mporei-na-yparxei-lysi-sto-entono-kykloforiako-provlima-sto-irakleio-ti-apanta-sto-newshub-gr-i-sygkoinoniologos-maria-siti"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261225173200-news-mporei-na-yparxei-lysi-sto-entono-kykloforiako-provlima-sto-irakleio-ti-apanta-sto-newshub-gr-i-sygkoinoniologos-maria-siti",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/mporei-na-yparxei-lysi-sto-entono-kykloforiako-provlima-sto-irakleio-ti-apanta-sto-newshub-gr-i-sygkoinoniologos-maria-siti",
+      "title": "Μπορεί να υπαρξει λύση στο έντονο κυκλοφοριακό πρόβλημα στο Ηράκλειο - Τι απαντά στο Newshub.gr η συγκοινωνιολόγος Μαρία Σίτη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/kyklophoriako-autokineta.jpg",
+      "text": "Μπορεί να υπαρξει λύση στο έντονο κυκλοφοριακό πρόβλημα στο Ηράκλειο - Τι απαντά στο Newshub.gr η συγκοινωνιολόγος Μαρία Σίτη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-25T17:32:00.982Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/mporei-na-yparxei-lysi-sto-entono-kykloforiako-provlima-sto-irakleio-ti-apanta-sto-newshub-gr-i-sygkoinoniologos-maria-siti",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294622968156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294622968156174",
+          "at": "2026-12-25T17:32:42.213Z"
+        }
+      }
     },
     {
       "id": "20261225173107-news-o-antoni-chopkins-mageireyei-gia-ta-christoygenna-choreyontas-stin-koyzina-toy-vinteo",
@@ -4576,28 +4583,6 @@
           "id": "202690759587075_122293399334156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293399334156174",
           "at": "2026-12-16T06:53:30.094Z"
-        }
-      }
-    },
-    {
-      "id": "20261216061739-news-katargeitai-stadiaka-i-prokatavoli-foroy-pote-kai-pos-tha-midenistei-paradeigmata",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/katargeitai-stadiaka-i-prokatavoli-foroy-pote-kai-pos-tha-midenistei-paradeigmata",
-      "title": "Καταργείται σταδιακά η προκαταβολή φόρου: Πότε και πώς θα μηδενιστεί-Παραδείγματα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/15-12/ypologismoi.jpg",
-      "text": "Καταργείται σταδιακά η προκαταβολή φόρου: Πότε και πώς θα μηδενιστεί-Παραδείγματα",
-      "targets": [
-        "facebook"
-      ],
-      "status": "done",
-      "at": "2026-12-16T06:17:39.348Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/oikonomia/katargeitai-stadiaka-i-prokatavoli-foroy-pote-kai-pos-tha-midenistei-paradeigmata",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293397192156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293397192156174",
-          "at": "2026-12-16T06:17:56.574Z"
         }
       }
     }
