@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261225173621-news-koyveit-se-anachaitisi-echthrikon-mi-epandromenon-aeroskafon-prochorisan-oi-enoples-dynameis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/koyveit-se-anachaitisi-echthrikon-mi-epandromenon-aeroskafon-prochorisan-oi-enoples-dynameis",
+      "title": "Κουβέιτ: Σε αναχαίτιση “εχθρικών” μη επανδρωμένων αεροσκαφών προχώρησαν οι ένοπλες δυνάμεις",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/phngn.jpg",
+      "text": "Κουβέιτ: Σε αναχαίτιση “εχθρικών” μη επανδρωμένων αεροσκαφών προχώρησαν οι ένοπλες δυνάμεις",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-25T17:36:21.396Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/koyveit-se-anachaitisi-echthrikon-mi-epandromenon-aeroskafon-prochorisan-oi-enoples-dynameis"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
