@@ -1,5 +1,17 @@
 [
   {
+    "id": "to-sygkinitiko-eycharisto-tis-oikogeneias-toy-psarantoni",
+    "title": "Το συγκινητικό «ευχαριστώ» της οικογένειας του Ψαραντώνη...",
+    "url": "https://www.newshub.gr/el/kriti/to-sygkinitiko-eycharisto-tis-oikogeneias-toy-psarantoni",
+    "date": "2026-12-25T09:23:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/b6d5a961-90ae-4b99-9387-7c010a2b99eb.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/25-12/b6d5a961-90ae-4b99-9387-7c010a2b99eb.jpg",
+    "summary": "Με ένα μήνυμα βαθιάς ευγνωμοσύνης προς τους γιατρούς και το νοσηλευτικό προσωπικό που στάθηκαν στο πλευρό του σπουδαίου λυράρη στη μακρά διαδρομή της δοκιμασ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "iran-arneitai-tin-eythyni-gia-tis-kyvernoepitheseis-sta-gallika-soypermarket",
     "title": "Ιράν: Αρνείται την ευθύνη για τις κυβερνοεπιθέσεις στα γαλλικά σουπερμάρκετ",
     "url": "https://www.newshub.gr/el/geopolitiki/iran-arneitai-tin-eythyni-gia-tis-kyvernoepitheseis-sta-gallika-soypermarket",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/25-12/masoynt-pezeskian_252863_461792_type13262.jpg",
     "summary": "Ο Πρόεδρος του Ιράν, Μασούντ Πεζεσκιάν, αρνήθηκε κάθε εμπλοκή της χώρας του στις κυβερνοεπιθέσεις στη Γαλλία, κατά τη συνομιλία που είχε με τον Γάλλο ομ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "eortologio-poioi-giortazoyn-simera-paraskeyi-25-dekemvrioy-kala-christoygenna",
@@ -7208,18 +7220,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/5.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/20-12/5.jpg",
     "summary": "Ιδιαίτερη τιμή για την Ιατρική Σχολή αποτελεί η βράβευση της Αναπληρώτριας Καθηγήτριας Εντατικής Θεραπείας, κ. Ευαγγελίας Ακουμιανάκη, από την Ακαδ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "programma-episitistikis-voitheias-2-741-katastimata-sto-mitroo-parochon",
-    "title": "Πρόγραμμα Επισιτιστικής Βοήθειας: 2.741 καταστήματα στο Μητρώο Παρόχων",
-    "url": "https://www.newshub.gr/el/oikonomia/programma-episitistikis-voitheias-2-741-katastimata-sto-mitroo-parochon",
-    "date": "2026-12-20T08:20:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/thththth.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/20-12/thththth.jpg",
-    "summary": "Με ένα νέο μοντέλο επισιτιστικής βοήθειας, που φιλοδοξεί να φέρει την κρατική στήριξη πιο κοντά στην καθημερινότητα των καταναλωτών, επιχειρεί το υπουργείο Κ...",
     "author": null,
     "featured": false
   },
