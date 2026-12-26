@@ -1,5 +1,17 @@
 [
   {
+    "id": "to-pakistan-akyronei-tin-adeia-toy-tileoptikoy-stathmoy-al-jazeera",
+    "title": "Το Πακιστάν ακυρώνει την άδεια του τηλεοπτικού σταθμού Al Jazeera",
+    "url": "https://www.newshub.gr/el/kosmos/to-pakistan-akyronei-tin-adeia-toy-tileoptikoy-stathmoy-al-jazeera",
+    "date": "2026-12-26T14:00:00.000Z",
+    "category": "Κόσμος",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/drhhfh.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/26-12/drhhfh.jpg",
+    "summary": "Το Πακιστάν ακύρωσε την άδεια του τηλεοπτικού σταθμού Al Jazeera του Κατάρ, ανακοίνωσαν σήμερα οι πακιστανικές αρχές, με αφορμή τη δημοσιογραφική κάλυψη μιας...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "chalkidiki-ereyna-gia-ton-nekro-andra-poy-anasyrthike-apo-ti-thalassa-sti-nea-kallikrateia",
     "title": "Χαλκιδική: Έρευνα για τον νεκρό άνδρα που ανασύρθηκε από τη θάλασσα στη Νέα Καλλικράτεια",
     "url": "https://www.newshub.gr/el/ellada/chalkidiki-ereyna-gia-ton-nekro-andra-poy-anasyrthike-apo-ti-thalassa-sti-nea-kallikrateia",
@@ -10,6 +22,18 @@
     "summary": "Νεκροψία-νεκροτομή από την Ιατροδικαστική Υπηρεσία Θεσσαλονίκης και λήψη δακτυλικών αποτυπωμάτων από το Γραφείο Εγκληματικών Ερευνών Χαλκιδικής θα διενεργηθο...",
     "author": null,
     "featured": false
+  },
+  {
+    "id": "irakleio-sto-karnagio-700-metanastes-alloi-tha-metaferthoyn-sti-domi-ton-athanaton-alloi-tha-parameinoyn-sto-limani-foto-vinteo",
+    "title": "Ηράκλειο: Στο Καρνάγιο 700 μετανάστες - Άλλοι θα μεταφερθούν στη Δομή των Αθανάτων, άλλοι θα παραμείνουν στο λιμάνι (Φωτο +Βίντεο)",
+    "url": "https://www.newshub.gr/el/kriti/irakleio-sto-karnagio-700-metanastes-alloi-tha-metaferthoyn-sti-domi-ton-athanaton-alloi-tha-parameinoyn-sto-limani-foto-vinteo",
+    "date": "2026-12-26T13:42:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/960719449_1438162098134837_1624282777720784804_n.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/26-12/960719449_1438162098134837_1624282777720784804_n.jpg",
+    "summary": "Οι αυξημένες μεταναστευτικές ροές στην Κρήτη δοκιμάζουν καθημερινά τις Αρχές του νησιου και τις υποδομές του, όπως έχει γραψει το newshub.gr. \r\n\r\nΜόνο τ...",
+    "author": null,
+    "featured": true
   },
   {
     "id": "peter-pan-cup-i-pio-cool-kai-pagomeni-christoygenniatiki-paradosi-toy-londinoy",
@@ -117,7 +141,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/26-12/loudo.jpg",
     "summary": "Μια συγκινητική ιστορία για το Σαμίρ, τον πρόσφυγα από το Αφγανιστάν που έζησε ως ασυνόδευτο προσφυγόπουλο στα Ανώγεια και έγινε η ζωή του τραγούδι ανάρ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "oi-eidikoi-proeidopoioyn-ta-chatbots-allazoyn-tis-iatrikes-symvoyles-toys-otan-o-asthenis-diafonei",
@@ -7196,30 +7220,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/1c5f8b2e-5c52-4c42-b264-433eb694450d.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/21-12/1c5f8b2e-5c52-4c42-b264-433eb694450d.jpg",
     "summary": "Σε μια τεράστια, λαμπερή υπαίθρια μουσική σκηνή μετατράπηκε το απόγευμα και το βράδυ της Κυριακής 20 Δεκεμβρίου η Πλατεία 1866, στην κορυφαία μέχρι...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "teli-kykloforias-deka-meres-prothesmia-gia-tin-pliromi-toys-analytikes-odigies",
-    "title": "Τέλη κυκλοφορίας: Δέκα μέρες προθεσμία για την πληρωμή τους-Αναλυτικές οδηγίες",
-    "url": "https://www.newshub.gr/el/oikonomia/teli-kykloforias-deka-meres-prothesmia-gia-tin-pliromi-toys-analytikes-odigies",
-    "date": "2026-12-21T09:50:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/tele.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/21-12/tele.jpg",
-    "summary": "Δέκα μέρες απομένουν προκειμένου οι ιδιοκτήτες οχημάτων να εξοφλήσουν τα τέλη κυκλοφορίας για το 2027.\r\n\r\nΗ προθεσμία εκπνέει την Πέμπτη 31 Δεκεμβρίου 2026, ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "giortines-ekdiloseis-gia-mikroys-kai-megaloys-ston-dimo-platania",
-    "title": "Γιορτινές εκδηλώσεις για μικρούς και μεγάλους στον Δήμο Πλατανιά",
-    "url": "https://www.newshub.gr/el/exodos/giortines-ekdiloseis-gia-mikroys-kai-megaloys-ston-dimo-platania",
-    "date": "2026-12-21T09:47:00.000Z",
-    "category": "Έξοδος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/kaliik.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/21-12/kaliik.jpg",
-    "summary": "Ο Δήμος Πλατανιά, στο πνεύμα των εορταστικών ημερών, προσκαλεί μικρούς και μεγάλους σε δύο ξεχωριστές εκδηλώσεις, γεμάτες μουσική, φαντασία, δημιου...",
     "author": null,
     "featured": false
   },
