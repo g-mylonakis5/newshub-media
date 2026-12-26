@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261226213219-news-deutsche-welle-synagermos-se-ee-kai-nato-gia-ton-rosiko-pyraylo-sti-finlandia",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/deutsche-welle-synagermos-se-ee-kai-nato-gia-ton-rosiko-pyraylo-sti-finlandia",
+      "title": "Deutsche Welle: Συναγερμός σε ΕΕ και ΝΑΤΟ για τον ρωσικό πύραυλο στη Φινλανδία",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/80296045_302.jpg",
+      "text": "Deutsche Welle: Συναγερμός σε ΕΕ και ΝΑΤΟ για τον ρωσικό πύραυλο στη Φινλανδία",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-26T21:32:19.169Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/deutsche-welle-synagermos-se-ee-kai-nato-gia-ton-rosiko-pyraylo-sti-finlandia"
+    },
+    {
       "id": "20261226213158-news-ioannina-kyvernoepithesi-se-psifiaki-trapeza-ekthesi-dedomenon-gia-pano-apo-20-000-pelates",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/ellada/ioannina-kyvernoepithesi-se-psifiaki-trapeza-ekthesi-dedomenon-gia-pano-apo-20-000-pelates",
