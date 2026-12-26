@@ -1,54 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261226213219-news-deutsche-welle-synagermos-se-ee-kai-nato-gia-ton-rosiko-pyraylo-sti-finlandia",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/deutsche-welle-synagermos-se-ee-kai-nato-gia-ton-rosiko-pyraylo-sti-finlandia",
-      "title": "Deutsche Welle: Συναγερμός σε ΕΕ και ΝΑΤΟ για τον ρωσικό πύραυλο στη Φινλανδία",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/80296045_302.jpg",
-      "text": "Deutsche Welle: Συναγερμός σε ΕΕ και ΝΑΤΟ για τον ρωσικό πύραυλο στη Φινλανδία",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-26T21:32:19.169Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/deutsche-welle-synagermos-se-ee-kai-nato-gia-ton-rosiko-pyraylo-sti-finlandia"
-    },
-    {
-      "id": "20261226213158-news-ioannina-kyvernoepithesi-se-psifiaki-trapeza-ekthesi-dedomenon-gia-pano-apo-20-000-pelates",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/ioannina-kyvernoepithesi-se-psifiaki-trapeza-ekthesi-dedomenon-gia-pano-apo-20-000-pelates",
-      "title": "Ιωάννινα: Κυβερνοεπίθεση σε ψηφιακή τράπεζα - Έκθεση δεδομένων για πάνω από 20.000 πελάτες",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/e19c6300ce534b7b8103fddcb28f72b4.jpg",
-      "text": "Ιωάννινα: Κυβερνοεπίθεση σε ψηφιακή τράπεζα - Έκθεση δεδομένων για πάνω από 20.000 πελάτες",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-26T21:31:58.273Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/ioannina-kyvernoepithesi-se-psifiaki-trapeza-ekthesi-dedomenon-gia-pano-apo-20-000-pelates"
-    },
-    {
-      "id": "20261226213127-news-nexi-peripoy-42-000-synallages-epireastikan-apo-tin-kyvernoepithesi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/nexi-peripoy-42-000-synallages-epireastikan-apo-tin-kyvernoepithesi",
-      "title": "Nexi: Περίπου 42.000 συναλλαγές επηρεάστηκαν από την κυβερνοεπίθεση",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/shutterstock_euro_2-768x480.jpg",
-      "text": "Nexi: Περίπου 42.000 συναλλαγές επηρεάστηκαν από την κυβερνοεπίθεση",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-26T21:31:27.305Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/nexi-peripoy-42-000-synallages-epireastikan-apo-tin-kyvernoepithesi"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -63,6 +15,75 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261226213219-news-deutsche-welle-synagermos-se-ee-kai-nato-gia-ton-rosiko-pyraylo-sti-finlandia",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/deutsche-welle-synagermos-se-ee-kai-nato-gia-ton-rosiko-pyraylo-sti-finlandia",
+      "title": "Deutsche Welle: Συναγερμός σε ΕΕ και ΝΑΤΟ για τον ρωσικό πύραυλο στη Φινλανδία",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/80296045_302.jpg",
+      "text": "Deutsche Welle: Συναγερμός σε ΕΕ και ΝΑΤΟ για τον ρωσικό πύραυλο στη Φινλανδία",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-26T21:32:19.169Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/deutsche-welle-synagermos-se-ee-kai-nato-gia-ton-rosiko-pyraylo-sti-finlandia",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294779154156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294779154156174",
+          "at": "2026-12-26T21:32:46.647Z"
+        }
+      }
+    },
+    {
+      "id": "20261226213158-news-ioannina-kyvernoepithesi-se-psifiaki-trapeza-ekthesi-dedomenon-gia-pano-apo-20-000-pelates",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/ioannina-kyvernoepithesi-se-psifiaki-trapeza-ekthesi-dedomenon-gia-pano-apo-20-000-pelates",
+      "title": "Ιωάννινα: Κυβερνοεπίθεση σε ψηφιακή τράπεζα - Έκθεση δεδομένων για πάνω από 20.000 πελάτες",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/e19c6300ce534b7b8103fddcb28f72b4.jpg",
+      "text": "Ιωάννινα: Κυβερνοεπίθεση σε ψηφιακή τράπεζα - Έκθεση δεδομένων για πάνω από 20.000 πελάτες",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-26T21:31:58.273Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/ioannina-kyvernoepithesi-se-psifiaki-trapeza-ekthesi-dedomenon-gia-pano-apo-20-000-pelates",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294779172156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294779172156174",
+          "at": "2026-12-26T21:32:50.240Z"
+        }
+      }
+    },
+    {
+      "id": "20261226213127-news-nexi-peripoy-42-000-synallages-epireastikan-apo-tin-kyvernoepithesi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/nexi-peripoy-42-000-synallages-epireastikan-apo-tin-kyvernoepithesi",
+      "title": "Nexi: Περίπου 42.000 συναλλαγές επηρεάστηκαν από την κυβερνοεπίθεση",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/shutterstock_euro_2-768x480.jpg",
+      "text": "Nexi: Περίπου 42.000 συναλλαγές επηρεάστηκαν από την κυβερνοεπίθεση",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-26T21:31:27.305Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/nexi-peripoy-42-000-synallages-epireastikan-apo-tin-kyvernoepithesi",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294779202156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294779202156174",
+          "at": "2026-12-26T21:32:52.983Z"
+        }
+      }
     },
     {
       "id": "20261226212227-news-thrinos-sto-irakleio-kai-to-topiko-volei-gia-to-thanato-tis-16chronis-elenas-tin-kyriaki-i-kideia-tis",
@@ -4562,75 +4583,6 @@
           "id": "202690759587075_122293776650156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293776650156174",
           "at": "2026-12-19T06:37:21.303Z"
-        }
-      }
-    },
-    {
-      "id": "20261219063631-news-servia-stin-tetrada-ton-ypopsifion-gia-tin-prothypoyrgia-o-proin-dioikitis-tis-kentrikis-trapezas",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/servia-stin-tetrada-ton-ypopsifion-gia-tin-prothypoyrgia-o-proin-dioikitis-tis-kentrikis-trapezas",
-      "title": "Σερβία: Στην τετράδα των υποψηφίων για την πρωθυπουργία ο πρώην διοικητής της Κεντρικής Τράπεζας",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/w18-141050.jpg",
-      "text": "Σερβία: Στην τετράδα των υποψηφίων για την πρωθυπουργία ο πρώην διοικητής της Κεντρικής Τράπεζας",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-19T06:36:31.538Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/servia-stin-tetrada-ton-ypopsifion-gia-tin-prothypoyrgia-o-proin-dioikitis-tis-kentrikis-trapezas",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293776686156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293776686156174",
-          "at": "2026-12-19T06:37:24.725Z"
-        }
-      }
-    },
-    {
-      "id": "20261219063520-news-skertsos-eos-10-620-eyro-etisios-i-ayxisi-stis-kathares-apodoches-ergazomenon-sto-dimosio-apo-to-2019",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/skertsos-eos-10-620-eyro-etisios-i-ayxisi-stis-kathares-apodoches-ergazomenon-sto-dimosio-apo-to-2019",
-      "title": "Σκέρτσος: Έως 10.620 ευρώ ετησίως η αύξηση στις καθαρές αποδοχές εργαζομένων στο Δημόσιο από το 2019",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/akis_skertsos.jpg",
-      "text": "Σκέρτσος: Έως 10.620 ευρώ ετησίως η αύξηση στις καθαρές αποδοχές εργαζομένων στο Δημόσιο από το 2019",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-19T06:35:20.255Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/skertsos-eos-10-620-eyro-etisios-i-ayxisi-stis-kathares-apodoches-ergazomenon-sto-dimosio-apo-to-2019",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293776446156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293776446156174",
-          "at": "2026-12-19T06:35:37.841Z"
-        }
-      }
-    },
-    {
-      "id": "20261219063413-news-provlimatismos-sto-maximoy-gia-tis-dimoskopiseis-ypoklopes-spitakia-anakyklosis-kai-akriveia-rokanizoyn-ta-pososta-tis-nd",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/provlimatismos-sto-maximoy-gia-tis-dimoskopiseis-ypoklopes-spitakia-anakyklosis-kai-akriveia-rokanizoyn-ta-pososta-tis-nd",
-      "title": "Προβληματισμός στο Μαξίμου για τις δημοσκόπησεις: Υποκλοπές, Σπιτάκια Ανακύκλωσης και ακρίβεια «ροκανίζουν» τα ποσοστά της ΝΔ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/max.jpg",
-      "text": "Προβληματισμός στο Μαξίμου για τις δημοσκόπησεις: Υποκλοπές, Σπιτάκια Ανακύκλωσης και ακρίβεια «ροκανίζουν» τα ποσοστά της ΝΔ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-19T06:34:13.424Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/provlimatismos-sto-maximoy-gia-tis-dimoskopiseis-ypoklopes-spitakia-anakyklosis-kai-akriveia-rokanizoyn-ta-pososta-tis-nd",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293776254156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293776254156174",
-          "at": "2026-12-19T06:34:34.384Z"
         }
       }
     }
