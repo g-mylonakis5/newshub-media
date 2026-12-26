@@ -1,38 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261226095556-news-meta-apagoreyetai-i-polisi-ton-exypnon-gyalion-tis-stin-ollandia",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/meta-apagoreyetai-i-polisi-ton-exypnon-gyalion-tis-stin-ollandia",
-      "title": "Meta: Απαγορεύεται η πώληση των έξυπνων γυαλιών της στην Ολλανδία",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/soso.jpg",
-      "text": "Meta: Απαγορεύεται η πώληση των έξυπνων γυαλιών της στην Ολλανδία",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-26T09:55:56.503Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/meta-apagoreyetai-i-polisi-ton-exypnon-gyalion-tis-stin-ollandia"
-    },
-    {
-      "id": "20261226095536-news-oles-oi-argies-toy-2027-pote-peftoyn-triimera-kai-pascha",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/oles-oi-argies-toy-2027-pote-peftoyn-triimera-kai-pascha",
-      "title": "Όλες οι αργίες του 2027 – Πότε «πέφτουν» τριήμερα και Πάσχα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/imerologio_argies-805x800.jpg",
-      "text": "Όλες οι αργίες του 2027 – Πότε «πέφτουν» τριήμερα και Πάσχα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-26T09:55:36.403Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/oles-oi-argies-toy-2027-pote-peftoyn-triimera-kai-pascha"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -47,6 +15,52 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261226095556-news-meta-apagoreyetai-i-polisi-ton-exypnon-gyalion-tis-stin-ollandia",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/meta-apagoreyetai-i-polisi-ton-exypnon-gyalion-tis-stin-ollandia",
+      "title": "Meta: Απαγορεύεται η πώληση των έξυπνων γυαλιών της στην Ολλανδία",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/soso.jpg",
+      "text": "Meta: Απαγορεύεται η πώληση των έξυπνων γυαλιών της στην Ολλανδία",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-26T09:55:56.503Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/meta-apagoreyetai-i-polisi-ton-exypnon-gyalion-tis-stin-ollandia",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294710910156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294710910156174",
+          "at": "2026-12-26T09:56:23.284Z"
+        }
+      }
+    },
+    {
+      "id": "20261226095536-news-oles-oi-argies-toy-2027-pote-peftoyn-triimera-kai-pascha",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/oles-oi-argies-toy-2027-pote-peftoyn-triimera-kai-pascha",
+      "title": "Όλες οι αργίες του 2027 – Πότε «πέφτουν» τριήμερα και Πάσχα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/imerologio_argies-805x800.jpg",
+      "text": "Όλες οι αργίες του 2027 – Πότε «πέφτουν» τριήμερα και Πάσχα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-26T09:55:36.403Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/oles-oi-argies-toy-2027-pote-peftoyn-triimera-kai-pascha",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294710934156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294710934156174",
+          "at": "2026-12-26T09:56:26.461Z"
+        }
+      }
     },
     {
       "id": "20261226091301-news-oi-ellinikes-startup-rompotikis-proselkyoyn-to-endiaferon-ton-ependyton",
@@ -4568,52 +4582,6 @@
           "id": "202690759587075_122293516514156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293516514156174",
           "at": "2026-12-17T05:10:39.341Z"
-        }
-      }
-    },
-    {
-      "id": "20261217050858-news-eopyy-kykloma-apatis-na-plirosei-ti-feromeni-zimia-se-varos-toy-organismoy-protithetai-o-nikos-mpoyfidis-tis-bennett",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/eopyy-kykloma-apatis-na-plirosei-ti-feromeni-zimia-se-varos-toy-organismoy-protithetai-o-nikos-mpoyfidis-tis-bennett",
-      "title": "ΕΟΠΥΥ - Κύκλωμα απάτης: Να πληρώσει τη φερόμενη ζημιά σε βάρος του οργανισμού, προτίθεται ο Νίκος Μπουφίδης της Bennett",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/bennett2_mesa-782x440.jpg",
-      "text": "ΕΟΠΥΥ - Κύκλωμα απάτης: Να πληρώσει τη φερόμενη ζημιά σε βάρος του οργανισμού, προτίθεται ο Νίκος Μπουφίδης της Bennett",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-17T05:08:58.169Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/eopyy-kykloma-apatis-na-plirosei-ti-feromeni-zimia-se-varos-toy-organismoy-protithetai-o-nikos-mpoyfidis-tis-bennett",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293516394156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293516394156174",
-          "at": "2026-12-17T05:09:28.167Z"
-        }
-      }
-    },
-    {
-      "id": "20261217050814-news-koyva-apofylakizontai-politikoi-kratoymenoi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/koyva-apofylakizontai-politikoi-kratoymenoi",
-      "title": "Κούβα: Αποφυλακίζονται πολιτικοί κρατούμενοι",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/cuba-fylaki.jpg",
-      "text": "Κούβα: Αποφυλακίζονται πολιτικοί κρατούμενοι",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-17T05:08:14.036Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/koyva-apofylakizontai-politikoi-kratoymenoi",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293516238156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293516238156174",
-          "at": "2026-12-17T05:08:35.398Z"
         }
       }
     }
