@@ -1,5 +1,17 @@
 [
   {
+    "id": "kriti-dyskoles-epicheiriseis-diasosis-metanaston-poy-apovivazontai-se-apokrimna-simeia-kai-vrachia",
+    "title": "Κρήτη: Δύσκολες επιχειρήσεις διάσωσης μεταναστών που αποβιβάζονται σε απόκρημνα σημεία και βράχια",
+    "url": "https://www.newshub.gr/el/kriti/kriti-dyskoles-epicheiriseis-diasosis-metanaston-poy-apovivazontai-se-apokrimna-simeia-kai-vrachia",
+    "date": "2026-12-26T16:52:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/ntnn.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/27-12/ntnn.jpg",
+    "summary": "Σε έξαρση βρίσκονται τα τελευταία 24ωρα οι μεταναστευτικές ροές προς την Κρήτη με περισσότερες από 190 αφίξεις. Πρόκειται για περιστατικά τα οποία ενέχουν πο...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "antetokoynmpo-enas-kalos-tropos-gia-na-parameinoyme-tapeinoi-kai-na-doylepsoyme",
     "title": "Αντετοκούνμπο: «Ένας καλός τρόπος για να παραμείνουμε ταπεινοί και να δουλέψουμε»",
     "url": "https://www.newshub.gr/el/athlitika/antetokoynmpo-enas-kalos-tropos-gia-na-parameinoyme-tapeinoi-kai-na-doylepsoyme",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/26-12/gnfgnf.jpg",
     "summary": "Οι Μαϊάμι Χιτ δεν βρήκαν καμία απάντηση απέναντι στους Σέλτικς, γνωρίζοντας τη συντριβή με 131-85. Πρόκειται για την πρώτη ήττα του προπονητή Έρικ Σπόλστρα σ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "nea-tmimata-entaxis-idryontai-sta-scholeia-toy-nomoy-rethymnis",
@@ -7208,18 +7220,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/scholeio-3.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/21-12/scholeio-3.jpg",
     "summary": "Την απόφαση ένταξης στο Πρόγραμμα «Κρήτη» 2021-2027 για την ενεργειακή αναβάθμιση του Δημοτικού Σχολείου στα Λιβάδια Δήμου Μυλοποτάμου, υπέγραψε ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "panelladikes-2027-pote-teleionei-i-prothesmia-ypovolis-aitiseon-symmetochis-ti-ischyei-gia-eidikes-katigories",
-    "title": "Πανελλαδικές 2027: Πότε τελειώνει η προθεσμία υποβολής αιτήσεων συμμετοχής - Τι ισχύει για ειδικές κατηγορίες",
-    "url": "https://www.newshub.gr/el/ellada/panelladikes-2027-pote-teleionei-i-prothesmia-ypovolis-aitiseon-symmetochis-ti-ischyei-gia-eidikes-katigories",
-    "date": "2026-12-21T12:10:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/panellenies-baseis.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/21-12/panellenies-baseis.jpg",
-    "summary": "Η προθεσμία υποβολής Αίτησης-Δήλωσης συμμετοχής στις Πανελλαδικές εξετάσεις έτους 2027 για εισαγωγή στην Τριτοβάθμια Εκπαίδευση των υποψηφίων των Γενικών Λυκ...",
     "author": null,
     "featured": false
   },
