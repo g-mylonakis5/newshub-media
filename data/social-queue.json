@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261226091301-news-oi-ellinikes-startup-rompotikis-proselkyoyn-to-endiaferon-ton-ependyton",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/oi-ellinikes-startup-rompotikis-proselkyoyn-to-endiaferon-ton-ependyton",
-      "title": "Οι ελληνικές Startup ρομποτικής προσελκύουν το ενδιαφέρον των επενδυτών",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/xxxxxxxxxx.jpg",
-      "text": "Οι ελληνικές Startup ρομποτικής προσελκύουν το ενδιαφέρον των επενδυτών",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-26T09:13:01.383Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/oikonomia/oi-ellinikes-startup-rompotikis-proselkyoyn-to-endiaferon-ton-ependyton"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261226091301-news-oi-ellinikes-startup-rompotikis-proselkyoyn-to-endiaferon-ton-ependyton",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/oi-ellinikes-startup-rompotikis-proselkyoyn-to-endiaferon-ton-ependyton",
+      "title": "Οι ελληνικές Startup ρομποτικής προσελκύουν το ενδιαφέρον των επενδυτών",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/xxxxxxxxxx.jpg",
+      "text": "Οι ελληνικές Startup ρομποτικής προσελκύουν το ενδιαφέρον των επενδυτών",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-26T09:13:01.383Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/oikonomia/oi-ellinikes-startup-rompotikis-proselkyoyn-to-endiaferon-ton-ependyton",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294707634156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294707634156174",
+          "at": "2026-12-26T09:13:22.825Z"
+        }
+      }
     },
     {
       "id": "20261225211059-news-poioi-tha-doyn-ayxiseis-eisodimaton-kai-meioseis-foron-to-2027",
@@ -4575,29 +4582,6 @@
           "id": "202690759587075_122293516238156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293516238156174",
           "at": "2026-12-17T05:08:35.398Z"
-        }
-      }
-    },
-    {
-      "id": "20261217050702-news-eopyy-kykloma-apatis-140-atoma-chrisimopoiithikan-en-agnoia-toys-gia-na-syntagografithoyn-farmaka-apo-giatroys-toy-dimosioy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/eopyy-kykloma-apatis-140-atoma-chrisimopoiithikan-en-agnoia-toys-gia-na-syntagografithoyn-farmaka-apo-giatroys-toy-dimosioy",
-      "title": "ΕΟΠΥΥ- Κύκλωμα απάτης: 140 άτομα χρησιμοποιήθηκαν εν αγνοία τους για να συνταγογραφηθούν φάρμακα από γιατρούς του δημοσίου",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/ergazomenoi-synergasia-cheria.jpg",
-      "text": "ΕΟΠΥΥ- Κύκλωμα απάτης: 140 άτομα χρησιμοποιήθηκαν εν αγνοία τους για να συνταγογραφηθούν φάρμακα από γιατρούς του δημοσίου",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-17T05:07:02.937Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/eopyy-kykloma-apatis-140-atoma-chrisimopoiithikan-en-agnoia-toys-gia-na-syntagografithoyn-farmaka-apo-giatroys-toy-dimosioy",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293516046156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293516046156174",
-          "at": "2026-12-17T05:07:23.323Z"
         }
       }
     }
