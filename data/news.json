@@ -1,5 +1,17 @@
 [
   {
+    "id": "servia-stis-kalpes-ayrio-gia-proedro-dimokratias-me-kleidomeni-ti-niki-toy-ypopsifioy-ton-foititon",
+    "title": "Σερβία: Στις κάλπες αύριο για πρόεδρο Δημοκρατίας με «κλειδωμένη» τη νίκη του υποψηφίου των φοιτητών",
+    "url": "https://www.newshub.gr/el/kosmos/servia-stis-kalpes-ayrio-gia-proedro-dimokratias-me-kleidomeni-ti-niki-toy-ypopsifioy-ton-foititon",
+    "date": "2026-12-26T15:44:00.000Z",
+    "category": "Κόσμος",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/serbia-ekloges_252863_422369_type13262-1.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/26-12/serbia-ekloges_252863_422369_type13262-1.jpg",
+    "summary": "Πρόωρες προεδρικές εκλογές διεξάγονται αύριο, Κυριακή 27 Δεκεμβρίου, στη Σερβία, δύο μήνες μετά την εκλογική ανατροπή που έβαλε τέλος στη 14ετή κυριαρχία του...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "georgiadis-maska-kai-apofygi-sygchrotismoy-stoys-ano-ton-60-me-chronia-provlimata-ygeias-poy-einai-anemvoliastoi",
     "title": "Γεωργιάδης: Μάσκα και αποφυγή συγχρωτισμού στους άνω των 60 με χρόνια προβλήματα υγείας που είναι ανεμβολίαστοι",
     "url": "https://www.newshub.gr/el/ellada/georgiadis-maska-kai-apofygi-sygchrotismoy-stoys-ano-ton-60-me-chronia-provlimata-ygeias-poy-einai-anemvoliastoi",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/26-12/georgiadis-1-1.jpg",
     "summary": "Έμφαση σε όσους είναι πάνω από 60 ετών με χρόνια προβλήματα υγείας και ανεμβολίαστοι, δίνει ο υπουργός Υγείας Άδωνις Γεωργιάδης όσον αφορά τη φετινή γρίπη κα...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "menidi-se-krisimi-katastasi-sti-meth-odigos-meta-apo-trochaio-me-leoforeio",
@@ -7208,18 +7220,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/dikasterio-euelpidon.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/21-12/dikasterio-euelpidon.jpg",
     "summary": "Ο κύκλος των μαρτύρων ανοίγει πλέον στην δίκη των υποκλοπών, αφού το Τριμελές Πλημμελειοδικείο απέρριψε τις ενστάσεις αοριστίας του κατηγορητηρίου και μη μετ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "eortologio-poioi-giortazoyn-simera-deytera-21-dekemvrioy",
-    "title": "Εορτολόγιο: Ποιοι γιορτάζουν σήμερα, Δευτέρα 21 Δεκεμβρίου",
-    "url": "https://www.newshub.gr/el/sugar/eortologio-poioi-giortazoyn-simera-deytera-21-dekemvrioy",
-    "date": "2026-12-21T10:47:00.000Z",
-    "category": "Sugar",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/emerologio-pexels-okkk.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/21-12/emerologio-pexels-okkk.jpg",
-    "summary": "Σήμερα Δευτέρα, 21 Δεκεμβρίου, σύμφωνα με το εορτολόγιο τιμάται η μνήμη των Αγίου Θεμιστοκλέους, Αγίας Ιουλιανής μάρτυρος.\r\n\r\nΤα ονόματα που γιορτάζουν σήμερ...",
     "author": null,
     "featured": false
   },
