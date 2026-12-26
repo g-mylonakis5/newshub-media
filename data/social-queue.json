@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261226201743-news-ti-prosferei-i-nea-psifiaki-pyli-autism-gov-gr-stis-oikogeneies-paidion-sto-fasma-toy-aytismoy-1",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ygeia/ti-prosferei-i-nea-psifiaki-pyli-autism-gov-gr-stis-oikogeneies-paidion-sto-fasma-toy-aytismoy-1",
-      "title": "Τι προσφέρει η νέα ψηφιακή πύλη Autism.gov.gr στις οικογένειες παιδιών στο φάσμα του αυτισμού",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/paidi-nepiagogeio-nepio.jpg",
-      "text": "Τι προσφέρει η νέα ψηφιακή πύλη Autism.gov.gr στις οικογένειες παιδιών στο φάσμα του αυτισμού",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-26T20:17:43.509Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/ygeia/ti-prosferei-i-nea-psifiaki-pyli-autism-gov-gr-stis-oikogeneies-paidion-sto-fasma-toy-aytismoy-1"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261226201743-news-ti-prosferei-i-nea-psifiaki-pyli-autism-gov-gr-stis-oikogeneies-paidion-sto-fasma-toy-aytismoy-1",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ygeia/ti-prosferei-i-nea-psifiaki-pyli-autism-gov-gr-stis-oikogeneies-paidion-sto-fasma-toy-aytismoy-1",
+      "title": "Τι προσφέρει η νέα ψηφιακή πύλη Autism.gov.gr στις οικογένειες παιδιών στο φάσμα του αυτισμού",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/paidi-nepiagogeio-nepio.jpg",
+      "text": "Τι προσφέρει η νέα ψηφιακή πύλη Autism.gov.gr στις οικογένειες παιδιών στο φάσμα του αυτισμού",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-26T20:17:43.509Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ygeia/ti-prosferei-i-nea-psifiaki-pyli-autism-gov-gr-stis-oikogeneies-paidion-sto-fasma-toy-aytismoy-1",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294772794156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294772794156174",
+          "at": "2026-12-26T20:18:04.363Z"
+        }
+      }
     },
     {
       "id": "20261226200238-news-dyo-astronaytes-oloklirosan-diastimiki-exodo-diarkeias-ano-ton-exi-oron-exo-apo-ton-diethni-diastimiko-stathmo-iss",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122293773722156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293773722156174",
           "at": "2026-12-19T06:06:02.622Z"
-        }
-      }
-    },
-    {
-      "id": "20261218181511-news-kyvernoepitheseis-se-epicheiriseis-kai-dimosioys-organismoys-stin-ispania",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/kyvernoepitheseis-se-epicheiriseis-kai-dimosioys-organismoys-stin-ispania",
-      "title": "Κυβερνοεπιθέσεις σε επιχειρήσεις και δημόσιους οργανισμούς στην Ισπανία",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/chaker.jpg",
-      "text": "Κυβερνοεπιθέσεις σε επιχειρήσεις και δημόσιους οργανισμούς στην Ισπανία",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-18T18:15:11.402Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/kyvernoepitheseis-se-epicheiriseis-kai-dimosioys-organismoys-stin-ispania",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293717280156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293717280156174",
-          "at": "2026-12-18T18:15:35.471Z"
         }
       }
     }
