@@ -1,5 +1,17 @@
 [
   {
+    "id": "nea-tmimata-entaxis-idryontai-sta-scholeia-toy-nomoy-rethymnis",
+    "title": "Νέα τμήματα ένταξης ιδρύονται στα σχολεία του νομού Ρεθύμνης",
+    "url": "https://www.newshub.gr/el/kriti/nea-tmimata-entaxis-idryontai-sta-scholeia-toy-nomoy-rethymnis",
+    "date": "2026-12-26T16:38:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/scholeio-3.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/27-12/scholeio-3.jpg",
+    "summary": "Πέντε νέα τμήματα ένταξης ιδρύνονται στην Πρωτοβάθμια Εκπαίδευση Ρεθύμνου και δύο στη Δευτεροβάθμια Εκπαίδευση Ρεθύμνου σύμφωνα με την κοινή υπουργική απόφασ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "kina-proeidopoiei-gia-pagkosmio-chaos-apo-toys-periorismoys-sta-tsip",
     "title": "Κίνα: Προειδοποιεί για παγκόσμιο χάος από τους περιορισμούς στα τσιπ",
     "url": "https://www.newshub.gr/el/oikonomia/kina-proeidopoiei-gia-pagkosmio-chaos-apo-toys-periorismoys-sta-tsip",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/26-12/ephph.jpg",
     "summary": "Η Κίνα προειδοποίησε ότι οι νέοι αμερικανικοί περιορισμοί στις εξαγωγές ημιαγωγών θα προκαλέσουν «τεράστιες αναταράξεις και χάος στις διεθνείς εφοδιαστ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "dimos-agioy-nikolaoy-odigies-pros-toys-polites-gia-tin-kakokairia",
@@ -7208,18 +7220,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/psarantones-kontine-aspromaure.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/21-12/psarantones-kontine-aspromaure.jpg",
     "summary": "Με λόγια συγκίνησης αποχαιρετά τον Αντώνη Ξυλούρη, τον σπουδαίο Ψαραντώνη, ο αντιπεριφερειάρχης Χανίων Νίκος Καλογερής, αναδεικνύοντας τη σημαντική παρακαταθ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "diki-gia-ypoklopes-echemytheia-epikaleitai-me-eggrafo-o-kontoleon-poioi-kaloyntai-na-katathesoyn",
-    "title": "Δίκη για υποκλοπές: «Εχεμύθεια» επικαλείται με έγγραφο ο Κοντολέων  -Ποιοι καλούνται να καταθέσουν",
-    "url": "https://www.newshub.gr/el/ellada/diki-gia-ypoklopes-echemytheia-epikaleitai-me-eggrafo-o-kontoleon-poioi-kaloyntai-na-katathesoyn",
-    "date": "2026-12-21T11:46:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/dikasterio-aithousa.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/21-12/dikasterio-aithousa.jpg",
-    "summary": "Ο κ. Κοντολέων παρέδωσε έγγραφο της υπηρεσίας του, το οποίο ανέφερε πως «σας γνωρίζεται ότι λόγω της ιδιότητας σας ως πρώην διοικητή δεν μπορείτε να κα...",
     "author": null,
     "featured": false
   },
