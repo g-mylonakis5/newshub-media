@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261226201929-video-u4D5YhM7LmM",
-      "kind": "video",
-      "ref": "u4D5YhM7LmM",
-      "title": "Γιώργος Παπαπροδρόμου: Το αντίβαρο στην τεχνητή νοημοσύνη είναι η φυσική νοημοσύνη!",
-      "image": "https://i.ytimg.com/vi/u4D5YhM7LmM/maxresdefault.jpg",
-      "text": "Γιώργος Παπαπροδρόμου: Το αντίβαρο στην τεχνητή νοημοσύνη είναι η φυσική νοημοσύνη!",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-26T20:19:29.937Z",
-      "by": ""
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -30,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261226201929-video-u4D5YhM7LmM",
+      "kind": "video",
+      "ref": "u4D5YhM7LmM",
+      "title": "Γιώργος Παπαπροδρόμου: Το αντίβαρο στην τεχνητή νοημοσύνη είναι η φυσική νοημοσύνη!",
+      "image": "https://i.ytimg.com/vi/u4D5YhM7LmM/maxresdefault.jpg",
+      "text": "Γιώργος Παπαπροδρόμου: Το αντίβαρο στην τεχνητή νοημοσύνη είναι η φυσική νοημοσύνη!",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-26T20:19:29.937Z",
+      "by": "",
+      "link": "https://newshubmedia.gr/video/u4D5YhM7LmM-giorgos-papaprodromou-to-antivaro-stin-techniti",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294772902156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294772902156174",
+          "at": "2026-12-26T20:19:52.362Z"
+        }
+      }
     },
     {
       "id": "20261226201743-news-ti-prosferei-i-nea-psifiaki-pyli-autism-gov-gr-stis-oikogeneies-paidion-sto-fasma-toy-aytismoy-1",
@@ -4575,29 +4583,6 @@
           "id": "202690759587075_122293775816156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293775816156174",
           "at": "2026-12-19T06:31:19.838Z"
-        }
-      }
-    },
-    {
-      "id": "20261219060542-news-diplo-chtypima-tis-aade-kataschethikan-390-kila-kannavis-apo-ton-kanada-cheiropedes-se-oikogeneiaki-symmoria",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/diplo-chtypima-tis-aade-kataschethikan-390-kila-kannavis-apo-ton-kanada-cheiropedes-se-oikogeneiaki-symmoria",
-      "title": "Διπλό «χτύπημα» της ΑΑΔΕ: Κατασχέθηκαν 390 κιλά κάνναβης από τον Καναδά-Χειροπέδες σε «οικογενειακή» συμμορία",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/maketa-narkotika-1.jpg",
-      "text": "Διπλό «χτύπημα» της ΑΑΔΕ: Κατασχέθηκαν 390 κιλά κάνναβης από τον Καναδά-Χειροπέδες σε «οικογενειακή» συμμορία",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-19T06:05:42.575Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/diplo-chtypima-tis-aade-kataschethikan-390-kila-kannavis-apo-ton-kanada-cheiropedes-se-oikogeneiaki-symmoria",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293773722156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293773722156174",
-          "at": "2026-12-19T06:06:02.622Z"
         }
       }
     }
