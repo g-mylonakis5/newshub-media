@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261226201743-news-ti-prosferei-i-nea-psifiaki-pyli-autism-gov-gr-stis-oikogeneies-paidion-sto-fasma-toy-aytismoy-1",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ygeia/ti-prosferei-i-nea-psifiaki-pyli-autism-gov-gr-stis-oikogeneies-paidion-sto-fasma-toy-aytismoy-1",
+      "title": "Τι προσφέρει η νέα ψηφιακή πύλη Autism.gov.gr στις οικογένειες παιδιών στο φάσμα του αυτισμού",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/paidi-nepiagogeio-nepio.jpg",
+      "text": "Τι προσφέρει η νέα ψηφιακή πύλη Autism.gov.gr στις οικογένειες παιδιών στο φάσμα του αυτισμού",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-26T20:17:43.509Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ygeia/ti-prosferei-i-nea-psifiaki-pyli-autism-gov-gr-stis-oikogeneies-paidion-sto-fasma-toy-aytismoy-1"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
