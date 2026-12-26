@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261226095556-news-meta-apagoreyetai-i-polisi-ton-exypnon-gyalion-tis-stin-ollandia",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/meta-apagoreyetai-i-polisi-ton-exypnon-gyalion-tis-stin-ollandia",
+      "title": "Meta: Απαγορεύεται η πώληση των έξυπνων γυαλιών της στην Ολλανδία",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/soso.jpg",
+      "text": "Meta: Απαγορεύεται η πώληση των έξυπνων γυαλιών της στην Ολλανδία",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-26T09:55:56.503Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/meta-apagoreyetai-i-polisi-ton-exypnon-gyalion-tis-stin-ollandia"
+    },
+    {
       "id": "20261226095536-news-oles-oi-argies-toy-2027-pote-peftoyn-triimera-kai-pascha",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/ellada/oles-oi-argies-toy-2027-pote-peftoyn-triimera-kai-pascha",
