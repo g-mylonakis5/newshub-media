@@ -1,5 +1,29 @@
 [
   {
+    "id": "deka-chronia-apo-ton-thanato-toy-tzortz-maikl-oi-dorees-ekatommyrion-kai-oi-zoes-poy-allaxe",
+    "title": "Δέκα χρόνια από τον θάνατο του Τζορτζ Μάικλ: Οι δωρεές εκατομμυρίων και οι ζωές που άλλαξε",
+    "url": "https://www.newshub.gr/el/sugar/deka-chronia-apo-ton-thanato-toy-tzortz-maikl-oi-dorees-ekatommyrion-kai-oi-zoes-poy-allaxe",
+    "date": "2026-12-26T09:20:00.000Z",
+    "category": "Sugar",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/maketa-george-michael.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/26-12/maketa-george-michael.jpg",
+    "summary": "Μια γυναίκα που χρειαζόταν χρήματα για να υποβληθεί σε θεραπεία γονιμότητας, μια νεαρή σερβιτόρα που αγωνιζόταν να αποπληρώσει τα φοιτητικά της δάνεια, εκατο...",
+    "author": null,
+    "featured": false
+  },
+  {
+    "id": "to-ktimatologio-stin-teliki-eytheia-epetai-o-eniaios-komvos-akiniton-oi-ekkremotites",
+    "title": "Το κτηματολόγιο στην τελική ευθεία-Έπεται ο Ενιαίος Κόμβος Ακινήτων-Οι εκκρεμότητες",
+    "url": "https://www.newshub.gr/el/oikonomia/to-ktimatologio-stin-teliki-eytheia-epetai-o-eniaios-komvos-akiniton-oi-ekkremotites",
+    "date": "2026-12-26T09:10:00.000Z",
+    "category": "Οικονομία",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/ktemst.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/26-12/ktemst.jpg",
+    "summary": "Στην τελική ευθεία εισέρχεται το ελληνικό Κτηματολόγιο έπειτα από σχεδόν τρεις δεκαετίες, με την κτηματογράφηση της χώρας να αγγίζει το 99% και το επόμενο με...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "ipa-gia-f-35-stin-toyrkia-tha-tirithoyn-oi-diadikasies-poy-provlepei-i-nomothesia",
     "title": "ΗΠΑ για F-35 στην Τουρκία: Θα τηρηθούν οι διαδικασίες που προβλέπει η νομοθεσία",
     "url": "https://www.newshub.gr/el/geopolitiki/ipa-gia-f-35-stin-toyrkia-tha-tirithoyn-oi-diadikasies-poy-provlepei-i-nomothesia",
@@ -7213,18 +7237,6 @@
       "url": "https://www.newshub.gr/el/notis-marias",
       "photo": "https://static.newshub.gr/files/2020/arthrografoi/sdphert.jpg"
     },
-    "featured": false
-  },
-  {
-    "id": "h-ellada-stin-teleytaia-thesi-tis-eyropis-ti-ilikia-echoyn-ta-aytokinita-mas",
-    "title": "H Ελλάδα στην τελευταία θέση της Ευρώπης – Τι ηλικία έχουν τα αυτοκίνητά μας",
-    "url": "https://www.newshub.gr/el/oikonomia/h-ellada-stin-teleytaia-thesi-tis-eyropis-ti-ilikia-echoyn-ta-aytokinita-mas",
-    "date": "2026-12-21T05:51:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/athens_greece_cars_aytokinito_kinisi_dromos_street_shutterstock-768x480.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/21-12/athens_greece_cars_aytokinito_kinisi_dromos_street_shutterstock-768x480.jpg",
-    "summary": "Η Ευρωπαϊκή Ενωση Κατασκευαστών Αυτοκινήτων (ACEA), ανακοίνωσε μια σειρά άκρως ενδιαφερόντων στοιχείων σχετικά με τα οχήματα που κυκλοφορούν στους δρόμους τω...",
-    "author": null,
     "featured": false
   },
   {
