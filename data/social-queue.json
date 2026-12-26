@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261226134638-news-parelysan-oi-ipa-apo-tin-kakokairia-115-000-noikokyria-choris-reyma-akyroseis-ptiseon-kai-plimmyres",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/parelysan-oi-ipa-apo-tin-kakokairia-115-000-noikokyria-choris-reyma-akyroseis-ptiseon-kai-plimmyres",
+      "title": "Παρέλυσαν οι ΗΠΑ από την κακοκαιρία: 115.000 νοικοκυριά χωρίς ρεύμα-Ακυρώσεις πτήσεων και πλημμύρες",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/goph.jpg",
+      "text": "Παρέλυσαν οι ΗΠΑ από την κακοκαιρία: 115.000 νοικοκυριά χωρίς ρεύμα-Ακυρώσεις πτήσεων και πλημμύρες",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-26T13:46:38.644Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kosmos/parelysan-oi-ipa-apo-tin-kakokairia-115-000-noikokyria-choris-reyma-akyroseis-ptiseon-kai-plimmyres"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
