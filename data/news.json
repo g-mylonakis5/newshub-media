@@ -1,5 +1,29 @@
 [
   {
+    "id": "o-polemos-apeilei-tis-plotes-energeiakes-ypodomes-ton-ellinon-efopliston",
+    "title": "Ο πόλεμος απειλεί τις πλωτές ενεργειακές υποδομές των Ελλήνων εφοπλιστών",
+    "url": "https://www.newshub.gr/el/oikonomia/o-polemos-apeilei-tis-plotes-energeiakes-ypodomes-ton-ellinon-efopliston",
+    "date": "2026-12-26T12:30:00.000Z",
+    "category": "Οικονομία",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/eph.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/26-12/eph.jpg",
+    "summary": "Νέα δεδομένα για την ελληνόκτητη ναυτιλία δημιουργεί η κλιμάκωση των επιθέσεων εναντίον πλοίων μεταφοράς υγροποιημένου φυσικού αερίου στη Μέση Ανατολή, με το...",
+    "author": null,
+    "featured": false
+  },
+  {
+    "id": "i-sygkinitiki-istoria-toy-afganoy-samir-poy-ezise-stin-kriti-ki-egine-tragoydi-apo-to-loydoviko-ton-anogeion",
+    "title": "Η συγκινητική ιστορία του Αφγανού Σαμίρ που έζησε στην Κρήτη κι έγινε τραγούδι από το Λουδοβίκο των Ανωγείων",
+    "url": "https://www.newshub.gr/el/kriti/i-sygkinitiki-istoria-toy-afganoy-samir-poy-ezise-stin-kriti-ki-egine-tragoydi-apo-to-loydoviko-ton-anogeion",
+    "date": "2026-12-26T12:25:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/loudo.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/26-12/loudo.jpg",
+    "summary": "Μια συγκινητική ιστορία για το Σαμίρ, τον πρόσφυγα από το Αφγανιστάν που έζησε ως ασυνόδευτο προσφυγόπουλο στα Ανώγεια και έγινε η ζωή του τραγούδι ανάρ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "oi-eidikoi-proeidopoioyn-ta-chatbots-allazoyn-tis-iatrikes-symvoyles-toys-otan-o-asthenis-diafonei",
     "title": "Οι ειδικοί προειδοποιούν: Τα Chatbots αλλάζουν τις ιατρικές συμβουλές τους όταν ο ασθενής διαφωνεί",
     "url": "https://www.newshub.gr/el/ygeia/oi-eidikoi-proeidopoioyn-ta-chatbots-allazoyn-tis-iatrikes-symvoyles-toys-otan-o-asthenis-diafonei",
@@ -9,7 +33,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/26-12/a9be9ad4334a41358153be3997162d2d.jpg",
     "summary": "Ένας άνθρωπος έχει χτυπήσει το κεφάλι του και παρουσιάζει εμετούς. Ρωτά ένα chatbot Τεχνητής Νοημοσύνης τι πρέπει να κάνει και παίρνει τη σωστή απάντηση: να ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "ti-agorazoyn-oi-xenoi-apo-tin-ellada-ta-10-trofima-poy-sarosan-stis-exagoges-to-2026",
@@ -7196,30 +7220,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/iiii.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/21-12/iiii.jpg",
     "summary": "Μεγάλη είναι η ανησυχία στην Κίνα μετά την ταυτοποίηση τριών κρουσμάτων του κορωνοϊού που προκαλεί το αναπνευστικό σύνδρομο της Μέσης Ανατολής (MERS-CoV). Έν...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "mikra-dora-megala-chamogela-i-iatriki-frontida-kritis-konta-sta-paidia-toy-venizeleioy-nosokomeioy",
-    "title": "Μικρά δώρα, μεγάλα χαμόγελα: Η Ιατρική Φροντίδα Κρήτης κοντά στα παιδιά του Βενιζελείου Νοσοκομείου",
-    "url": "https://www.newshub.gr/el/ygeia/mikra-dora-megala-chamogela-i-iatriki-frontida-kritis-konta-sta-paidia-toy-venizeleioy-nosokomeioy",
-    "date": "2026-12-21T09:00:00.000Z",
-    "category": "Υγεία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/stesgerer.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/19-12/stesgerer.jpg",
-    "summary": "Ο Άγιος Βασίλης και τα ξωτικά του έφεραν τη μαγεία των Χριστουγέννων στην Παιδιατρική Κλινική του Βενιζελείου Νοσοκομείου, μέσα από μια ξεχωριστή πρωτοβουλία...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "anavoli-sti-diki-toy-maximoy-senetaki-gia-tis-paranomes-epidotiseis-toy-opekepe",
-    "title": "Αναβολή στη δίκη του Μάξιμου Σενετάκη για τις παράνομες επιδοτήσεις του ΟΠΕΚΕΠΕ",
-    "url": "https://www.newshub.gr/el/kriti/anavoli-sti-diki-toy-maximoy-senetaki-gia-tis-paranomes-epidotiseis-toy-opekepe",
-    "date": "2026-12-21T08:55:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/4722274-scaled.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/21-12/4722274-scaled.jpg",
-    "summary": "Αναβλήθηκε για τις 26 Φεβρουαρίου 2027 η δίκη του βουλευτή Ηρακλείου της Νέας Δημοκρατίας, Μάξιμου Σενετάκη, ο οποίος είναι κατηγορούμενος στην υπόθεση με τι...",
     "author": null,
     "featured": false
   },
