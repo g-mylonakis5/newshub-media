@@ -1,5 +1,17 @@
 [
   {
+    "id": "georgiadis-maska-kai-apofygi-sygchrotismoy-stoys-ano-ton-60-me-chronia-provlimata-ygeias-poy-einai-anemvoliastoi",
+    "title": "Γεωργιάδης: Μάσκα και αποφυγή συγχρωτισμού στους άνω των 60 με χρόνια προβλήματα υγείας που είναι ανεμβολίαστοι",
+    "url": "https://www.newshub.gr/el/ellada/georgiadis-maska-kai-apofygi-sygchrotismoy-stoys-ano-ton-60-me-chronia-provlimata-ygeias-poy-einai-anemvoliastoi",
+    "date": "2026-12-26T15:33:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/georgiadis-1-1.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/26-12/georgiadis-1-1.jpg",
+    "summary": "Έμφαση σε όσους είναι πάνω από 60 ετών με χρόνια προβλήματα υγείας και ανεμβολίαστοι, δίνει ο υπουργός Υγείας Άδωνις Γεωργιάδης όσον αφορά τη φετινή γρίπη κα...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "menidi-se-krisimi-katastasi-sti-meth-odigos-meta-apo-trochaio-me-leoforeio",
     "title": "Μενίδι: Σε κρίσιμη κατάσταση στη ΜΕΘ οδηγός μετά από τροχαίο με λεωφορείο",
     "url": "https://www.newshub.gr/el/ellada/menidi-se-krisimi-katastasi-sti-meth-odigos-meta-apo-trochaio-me-leoforeio",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/26-12/retrt.jpg",
     "summary": "Σε κρίσιμη κατάσταση στη Μονάδα Εντατικής Θεραπείας του νοσοκομείου «Ερυθρός Σταυρός» εξακολουθεί να νοσηλεύεται ο οδηγός, ο οποίος τραυματίστηκε...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "sto-1-dis-eyro-etisios-to-ofelos-me-ti-syndesi-tis-kritis-ton-dodekanison-kai-va-aigaioy",
@@ -7208,18 +7220,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/emerologio-pexels-okkk.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/21-12/emerologio-pexels-okkk.jpg",
     "summary": "Σήμερα Δευτέρα, 21 Δεκεμβρίου, σύμφωνα με το εορτολόγιο τιμάται η μνήμη των Αγίου Θεμιστοκλέους, Αγίας Ιουλιανής μάρτυρος.\r\n\r\nΤα ονόματα που γιορτάζουν σήμερ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "ayxanontai-ta-emfragmata-stis-ilikies-30-40-eton-giati-einai-ypsilo-to-fortio-ton-kardiaggeiakon-nosimaton-stin-ellada",
-    "title": "Αυξάνονται τα εμφράγματα στις ηλικίες 30-40 ετών – Γιατί είναι υψηλό το φορτίο των καρδιαγγειακών νοσημάτων στην Ελλάδα",
-    "url": "https://www.newshub.gr/el/ygeia/ayxanontai-ta-emfragmata-stis-ilikies-30-40-eton-giati-einai-ypsilo-to-fortio-ton-kardiaggeiakon-nosimaton-stin-ellada",
-    "date": "2026-12-21T10:35:00.000Z",
-    "category": "Υγεία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/kardia-pexels.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/21-12/kardia-pexels.jpg",
-    "summary": "Για τον τρόπο με τον οποίο μπορεί να αξιοποιηθεί ο τεράστιος όγκος δεδομένων υγείας που διαθέτει η Ευρώπη, με στόχο τον σχεδιασμό στοχευμένων πολιτικών υγεία...",
     "author": null,
     "featured": false
   },
