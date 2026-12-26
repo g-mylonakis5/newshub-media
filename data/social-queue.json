@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261226214021-news-antetokoynmpo-enas-kalos-tropos-gia-na-parameinoyme-tapeinoi-kai-na-doylepsoyme",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/athlitika/antetokoynmpo-enas-kalos-tropos-gia-na-parameinoyme-tapeinoi-kai-na-doylepsoyme",
+      "title": "Αντετοκούνμπο: «Ένας καλός τρόπος για να παραμείνουμε ταπεινοί και να δουλέψουμε»",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/gnfgnf.jpg",
+      "text": "Αντετοκούνμπο: «Ένας καλός τρόπος για να παραμείνουμε ταπεινοί και να δουλέψουμε»",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-26T21:40:21.236Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/athlitika/antetokoynmpo-enas-kalos-tropos-gia-na-parameinoyme-tapeinoi-kai-na-doylepsoyme"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
