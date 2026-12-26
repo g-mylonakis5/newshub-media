@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261226134721-news-vrazilia-christoygenna-me-kaysona-ekanan-oi-katoikoi-stis-poleis-chiliades-sta-nosokomeia-logo-zestis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/vrazilia-christoygenna-me-kaysona-ekanan-oi-katoikoi-stis-poleis-chiliades-sta-nosokomeia-logo-zestis",
+      "title": "Βραζιλία: Χριστούγεννα με καύσωνα έκαναν οι κάτοικοι στις πόλεις-Χιλιάδες στα νοσοκομεία λόγω ζέστης",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/brazil.jpg",
+      "text": "Βραζιλία: Χριστούγεννα με καύσωνα έκαναν οι κάτοικοι στις πόλεις-Χιλιάδες στα νοσοκομεία λόγω ζέστης",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-26T13:47:21.603Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kosmos/vrazilia-christoygenna-me-kaysona-ekanan-oi-katoikoi-stis-poleis-chiliades-sta-nosokomeia-logo-zestis"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
