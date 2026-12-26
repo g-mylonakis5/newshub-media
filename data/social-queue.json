@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261226100629-news-kriti-paratasi-exi-minon-stis-meletes-gia-tin-anatoliki-epektasi-toy-voak-pros-siteia",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/kriti-paratasi-exi-minon-stis-meletes-gia-tin-anatoliki-epektasi-toy-voak-pros-siteia",
-      "title": "Κρήτη: Παράταση έξι μηνών στις μελέτες για την ανατολική επέκταση του ΒΟΑΚ προς Σητεία",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/boak-erga-agios-nikolaos.jpg",
-      "text": "Κρήτη: Παράταση έξι μηνών στις μελέτες για την ανατολική επέκταση του ΒΟΑΚ προς Σητεία",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-26T10:06:29.901Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kriti/kriti-paratasi-exi-minon-stis-meletes-gia-tin-anatoliki-epektasi-toy-voak-pros-siteia"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261226100629-news-kriti-paratasi-exi-minon-stis-meletes-gia-tin-anatoliki-epektasi-toy-voak-pros-siteia",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/kriti-paratasi-exi-minon-stis-meletes-gia-tin-anatoliki-epektasi-toy-voak-pros-siteia",
+      "title": "Κρήτη: Παράταση έξι μηνών στις μελέτες για την ανατολική επέκταση του ΒΟΑΚ προς Σητεία",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/boak-erga-agios-nikolaos.jpg",
+      "text": "Κρήτη: Παράταση έξι μηνών στις μελέτες για την ανατολική επέκταση του ΒΟΑΚ προς Σητεία",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-26T10:06:29.901Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kriti/kriti-paratasi-exi-minon-stis-meletes-gia-tin-anatoliki-epektasi-toy-voak-pros-siteia",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294712242156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294712242156174",
+          "at": "2026-12-26T10:06:51.037Z"
+        }
+      }
     },
     {
       "id": "20261226091301-news-oi-ellinikes-startup-rompotikis-proselkyoyn-to-endiaferon-ton-ependyton",
@@ -4575,29 +4582,6 @@
           "id": "202690759587075_122293516394156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293516394156174",
           "at": "2026-12-17T05:09:28.167Z"
-        }
-      }
-    },
-    {
-      "id": "20261217050814-news-koyva-apofylakizontai-politikoi-kratoymenoi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/koyva-apofylakizontai-politikoi-kratoymenoi",
-      "title": "Κούβα: Αποφυλακίζονται πολιτικοί κρατούμενοι",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/cuba-fylaki.jpg",
-      "text": "Κούβα: Αποφυλακίζονται πολιτικοί κρατούμενοι",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-17T05:08:14.036Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/koyva-apofylakizontai-politikoi-kratoymenoi",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293516238156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293516238156174",
-          "at": "2026-12-17T05:08:35.398Z"
         }
       }
     }
