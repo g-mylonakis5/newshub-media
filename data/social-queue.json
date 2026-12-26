@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261226213127-news-nexi-peripoy-42-000-synallages-epireastikan-apo-tin-kyvernoepithesi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/nexi-peripoy-42-000-synallages-epireastikan-apo-tin-kyvernoepithesi",
+      "title": "Nexi: Περίπου 42.000 συναλλαγές επηρεάστηκαν από την κυβερνοεπίθεση",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/shutterstock_euro_2-768x480.jpg",
+      "text": "Nexi: Περίπου 42.000 συναλλαγές επηρεάστηκαν από την κυβερνοεπίθεση",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-26T21:31:27.305Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/nexi-peripoy-42-000-synallages-epireastikan-apo-tin-kyvernoepithesi"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
