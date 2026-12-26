@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261226095536-news-oles-oi-argies-toy-2027-pote-peftoyn-triimera-kai-pascha",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/oles-oi-argies-toy-2027-pote-peftoyn-triimera-kai-pascha",
+      "title": "Όλες οι αργίες του 2027 – Πότε «πέφτουν» τριήμερα και Πάσχα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/imerologio_argies-805x800.jpg",
+      "text": "Όλες οι αργίες του 2027 – Πότε «πέφτουν» τριήμερα και Πάσχα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-26T09:55:36.403Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/oles-oi-argies-toy-2027-pote-peftoyn-triimera-kai-pascha"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
