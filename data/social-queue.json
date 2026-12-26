@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261226194236-news-toyrkia-thriler-me-toys-s-400-i-indonisia-diapseydei-ti-metafora-toys-apo-tin-agkyra",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/toyrkia-thriler-me-toys-s-400-i-indonisia-diapseydei-ti-metafora-toys-apo-tin-agkyra",
-      "title": "Τουρκία: Θρίλερ με τους S-400 -  Η Ινδονησία διαψεύδει τη μεταφορά τους από την Άγκυρα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/s-400.jpg",
-      "text": "Τουρκία: Θρίλερ με τους S-400 -  Η Ινδονησία διαψεύδει τη μεταφορά τους από την Άγκυρα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-26T19:42:36.201Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/toyrkia-thriler-me-toys-s-400-i-indonisia-diapseydei-ti-metafora-toys-apo-tin-agkyra"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261226194236-news-toyrkia-thriler-me-toys-s-400-i-indonisia-diapseydei-ti-metafora-toys-apo-tin-agkyra",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/toyrkia-thriler-me-toys-s-400-i-indonisia-diapseydei-ti-metafora-toys-apo-tin-agkyra",
+      "title": "Τουρκία: Θρίλερ με τους S-400 -  Η Ινδονησία διαψεύδει τη μεταφορά τους από την Άγκυρα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/s-400.jpg",
+      "text": "Τουρκία: Θρίλερ με τους S-400 -  Η Ινδονησία διαψεύδει τη μεταφορά τους από την Άγκυρα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-26T19:42:36.201Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/toyrkia-thriler-me-toys-s-400-i-indonisia-diapseydei-ti-metafora-toys-apo-tin-agkyra",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294769482156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294769482156174",
+          "at": "2026-12-26T19:43:00.954Z"
+        }
+      }
     },
     {
       "id": "20261226193826-news-safari-elegchon-tis-aade-se-mpoyzoykia-mpar-kai-estiatoria",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122293717322156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293717322156174",
           "at": "2026-12-18T18:15:43.443Z"
-        }
-      }
-    },
-    {
-      "id": "20261218180242-news-o-meteorologos-toy-ethnikoy-asteroskopeioy-stayros-ntafis-exigei-sto-newshub-gr-ti-itan-to-periergo-fainomeno-poy-antikrisame-to-proi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/o-meteorologos-toy-ethnikoy-asteroskopeioy-stayros-ntafis-exigei-sto-newshub-gr-ti-itan-to-periergo-fainomeno-poy-antikrisame-to-proi",
-      "title": "Ο μετεωρολόγος του Εθνικού Αστεροσκοπείου Σταύρος Ντάφης εξηγεί στο Newshub.gr τι ήταν το περίεργο φαινόμενο που αντικρίσαμε το πρωί",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/mmmeeee.jpg",
-      "text": "Ο μετεωρολόγος του Εθνικού Αστεροσκοπείου Σταύρος Ντάφης εξηγεί στο Newshub.gr τι ήταν το περίεργο φαινόμενο που αντικρίσαμε το πρωί",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-18T18:02:42.137Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/o-meteorologos-toy-ethnikoy-asteroskopeioy-stayros-ntafis-exigei-sto-newshub-gr-ti-itan-to-periergo-fainomeno-poy-antikrisame-to-proi",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293717370156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293717370156174",
-          "at": "2026-12-18T18:15:47.715Z"
         }
       }
     }
