@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261226095654-news-ypertasi-giati-oi-fytikes-ines-meionoyn-tin-artiriaki-piesi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ygeia/ypertasi-giati-oi-fytikes-ines-meionoyn-tin-artiriaki-piesi",
+      "title": "Υπέρταση: Γιατί οι φυτικές ίνες μειώνουν την αρτηριακή πίεση",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/phageto-ygieine-diatrophe-pexels.jpg",
+      "text": "Υπέρταση: Γιατί οι φυτικές ίνες μειώνουν την αρτηριακή πίεση",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-26T09:56:54.370Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ygeia/ypertasi-giati-oi-fytikes-ines-meionoyn-tin-artiriaki-piesi"
+    },
+    {
       "id": "20261226095635-news-kriti-me-mantinades-diamartyrias-apochairetoyn-to-2026-oi-apofoitoi-tei-zitoyn-lysi-gia-tin-antistoichisi-ton-ptychion-toys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/kriti/kriti-me-mantinades-diamartyrias-apochairetoyn-to-2026-oi-apofoitoi-tei-zitoyn-lysi-gia-tin-antistoichisi-ton-ptychion-toys",
