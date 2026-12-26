@@ -1,5 +1,17 @@
 [
   {
+    "id": "thrinos-sto-irakleio-kai-to-topiko-volei-gia-to-thanato-tis-16chronis-elenas-tin-kyriaki-i-kideia-tis",
+    "title": "Θρήνος στο Ηράκλειο για το θάνατο της 16χρονης Έλενας-Οι συστάσεις του ΕΟΔΥ για τη λοιμώδη μονοπυρήνωση",
+    "url": "https://www.newshub.gr/el/kriti/thrinos-sto-irakleio-kai-to-topiko-volei-gia-to-thanato-tis-16chronis-elenas-tin-kyriaki-i-kideia-tis",
+    "date": "2026-12-26T11:00:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/alenkake-elene.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/26-12/alenkake-elene.jpg",
+    "summary": "Θρήνος στο ελληνικό βόλεϊ αλλά και στην κοινωνία του Ηρακλείου για την απώλεια της 16χρονης Έλενας Αλεγκάκη.\r\n\r\nΤο πένθος από το θάνατο της ειναι β...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "i-pagida-tis-koyvas-ti-perimenei-toys-amerikanoys-an-apofasisoyn-na-eisvaloyn-stin-avana",
     "title": "Η «παγίδα» της Κούβας: Τι περιμένει τους Αμερικανούς αν αποφασίσουν να εισβάλουν στην Αβάνα",
     "url": "https://www.newshub.gr/el/geopolitiki/i-pagida-tis-koyvas-ti-perimenei-toys-amerikanoys-an-apofasisoyn-na-eisvaloyn-stin-avana",
@@ -93,7 +105,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/26-12/chioni.jpg",
     "summary": "Μεγάλα ύψη βροχής (και χιονιού) αναμένονται στην Κρήτη από το βράδυ του Σαββάτου 26/12 μέχρι και την Κυριακή 27/12το βράδυ, σύμφωνα με το μετεωρολόγο Κώστα Λ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "dypa-aitiseis-mechri-11-ianoyarioy-gia-tis-proslipseis-5-000-anergon",
@@ -7208,18 +7220,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/dilian-mak2.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/21-12/dilian-mak2.jpg",
     "summary": "Με την αγόρευσή της εισαγγελέα επί των ενστάσεων που έχει υποβάλει η πλευρά της υπεράσπισης των κατηγορουμένων ξεκίνησε η δεύτερη ημέρα της δίκης για τις υπο...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "enopion-toy-eisaggelea-simera-o-43chronos-poy-dolofonise-54chrono-stis-dafnes",
-    "title": "Ενώπιον του εισαγγελέα σήμερα ο 43χρονος που δολοφόνησε τον 54χρονο στις Δαφνές",
-    "url": "https://www.newshub.gr/el/kriti/enopion-toy-eisaggelea-simera-o-43chronos-poy-dolofonise-54chrono-stis-dafnes",
-    "date": "2026-12-21T07:40:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/daphnes1.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/21-12/daphnes1.jpg",
-    "summary": "Ενώπιον του εισαγγελέα αναμένεται να οδηγηθεί σήμερα, Δευτέρα (21/12) ο 43χρονος που ομολόγησε την δολοφονία του 54χρονου στις Δαφνές.\r\n\r\nΥπενθυμίζεται ότι...",
     "author": null,
     "featured": false
   },
