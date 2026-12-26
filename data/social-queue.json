@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261226104347-news-o-aoratos-g-pagkosmios-polemos-sampotaz-kai-kyvernoepitheseis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/apopseis/o-aoratos-g-pagkosmios-polemos-sampotaz-kai-kyvernoepitheseis",
+      "title": "Ο αόρατος Γ’ Παγκόσμιος Πόλεμος – Σαμποτάζ και κυβερνοεπιθέσεις",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/doc.20170602.18061022.20170419_152307-825x645.jpg",
+      "text": "Ο αόρατος Γ’ Παγκόσμιος Πόλεμος – Σαμποτάζ και κυβερνοεπιθέσεις",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-26T10:43:47.669Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/apopseis/o-aoratos-g-pagkosmios-polemos-sampotaz-kai-kyvernoepitheseis"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
