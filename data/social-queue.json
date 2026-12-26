@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261226101343-news-to-ktimatologio-stin-teliki-eytheia-epetai-o-eniaios-komvos-akiniton-oi-ekkremotites",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/to-ktimatologio-stin-teliki-eytheia-epetai-o-eniaios-komvos-akiniton-oi-ekkremotites",
-      "title": "Το κτηματολόγιο στην τελική ευθεία-Έπεται ο Ενιαίος Κόμβος Ακινήτων-Οι εκκρεμότητες",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/ktemst.jpg",
-      "text": "Το κτηματολόγιο στην τελική ευθεία-Έπεται ο Ενιαίος Κόμβος Ακινήτων-Οι εκκρεμότητες",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-26T10:13:43.099Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/to-ktimatologio-stin-teliki-eytheia-epetai-o-eniaios-komvos-akiniton-oi-ekkremotites"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261226101343-news-to-ktimatologio-stin-teliki-eytheia-epetai-o-eniaios-komvos-akiniton-oi-ekkremotites",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/to-ktimatologio-stin-teliki-eytheia-epetai-o-eniaios-komvos-akiniton-oi-ekkremotites",
+      "title": "Το κτηματολόγιο στην τελική ευθεία-Έπεται ο Ενιαίος Κόμβος Ακινήτων-Οι εκκρεμότητες",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/ktemst.jpg",
+      "text": "Το κτηματολόγιο στην τελική ευθεία-Έπεται ο Ενιαίος Κόμβος Ακινήτων-Οι εκκρεμότητες",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-26T10:13:43.099Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/to-ktimatologio-stin-teliki-eytheia-epetai-o-eniaios-komvos-akiniton-oi-ekkremotites",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294712854156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294712854156174",
+          "at": "2026-12-26T10:14:04.275Z"
+        }
+      }
     },
     {
       "id": "20261226101243-news-triplasia-fetos-ta-kroysmata-gripis-ayximenes-eisagoges-sta-nosokomeia-logo-koronoioy-gonatizei-to-esy",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122293717586156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293717586156174",
           "at": "2026-12-18T18:16:14.138Z"
-        }
-      }
-    },
-    {
-      "id": "20261218175620-news-nea-zilandia-ellinas-archimandritis-paizei-piano-kai-tragoyda-to-let-it-be-ton-beatles",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/nea-zilandia-ellinas-archimandritis-paizei-piano-kai-tragoyda-to-let-it-be-ton-beatles",
-      "title": "Νέα Ζηλανδία: Έλληνας αρχιμανδρίτης παίζει πιάνο και τραγουδά το «let It Be» των Beatles",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/17-12/papas-piano.jpg",
-      "text": "Νέα Ζηλανδία: Έλληνας αρχιμανδρίτης παίζει πιάνο και τραγουδά το «let It Be» των Beatles",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-18T17:56:20.956Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/nea-zilandia-ellinas-archimandritis-paizei-piano-kai-tragoyda-to-let-it-be-ton-beatles",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293712756156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293712756156174",
-          "at": "2026-12-18T17:56:45.109Z"
         }
       }
     }
