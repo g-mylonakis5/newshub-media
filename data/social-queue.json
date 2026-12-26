@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261226103947-news-dypa-aitiseis-mechri-11-ianoyarioy-gia-tis-proslipseis-5-000-anergon",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/dypa-aitiseis-mechri-11-ianoyarioy-gia-tis-proslipseis-5-000-anergon",
+      "title": "ΔΥΠΑ: Αιτήσεις μέχρι 11 Ιανουαρίου για τις προσλήψεις 5.000 ανέργων",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/d-anergia-anergoi.jpg",
+      "text": "ΔΥΠΑ: Αιτήσεις μέχρι 11 Ιανουαρίου για τις προσλήψεις 5.000 ανέργων",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-26T10:39:47.022Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/dypa-aitiseis-mechri-11-ianoyarioy-gia-tis-proslipseis-5-000-anergon"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
