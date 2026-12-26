@@ -1,54 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261226095726-news-tramp-amfisvitei-to-kathestos-prostateyomenis-onomasias-proeleysis-pop-gia-tin-elliniki-feta-kai-alla-eyropaika-tyria",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/tramp-amfisvitei-to-kathestos-prostateyomenis-onomasias-proeleysis-pop-gia-tin-elliniki-feta-kai-alla-eyropaika-tyria",
-      "title": "Τραμπ: Αμφισβητεί το καθεστώς Προστατευόμενης Ονομασίας Προέλευσης (ΠΟΠ) για την ελληνική φέτα και άλλα ευρωπαϊκά τυριά",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/pheta_-_komision-768x480.jpg",
-      "text": "Τραμπ: Αμφισβητεί το καθεστώς Προστατευόμενης Ονομασίας Προέλευσης (ΠΟΠ) για την ελληνική φέτα και άλλα ευρωπαϊκά τυριά",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-26T09:57:26.204Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/tramp-amfisvitei-to-kathestos-prostateyomenis-onomasias-proeleysis-pop-gia-tin-elliniki-feta-kai-alla-eyropaika-tyria"
-    },
-    {
-      "id": "20261226095654-news-ypertasi-giati-oi-fytikes-ines-meionoyn-tin-artiriaki-piesi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ygeia/ypertasi-giati-oi-fytikes-ines-meionoyn-tin-artiriaki-piesi",
-      "title": "Υπέρταση: Γιατί οι φυτικές ίνες μειώνουν την αρτηριακή πίεση",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/phageto-ygieine-diatrophe-pexels.jpg",
-      "text": "Υπέρταση: Γιατί οι φυτικές ίνες μειώνουν την αρτηριακή πίεση",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-26T09:56:54.370Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ygeia/ypertasi-giati-oi-fytikes-ines-meionoyn-tin-artiriaki-piesi"
-    },
-    {
-      "id": "20261226095635-news-kriti-me-mantinades-diamartyrias-apochairetoyn-to-2026-oi-apofoitoi-tei-zitoyn-lysi-gia-tin-antistoichisi-ton-ptychion-toys",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/kriti-me-mantinades-diamartyrias-apochairetoyn-to-2026-oi-apofoitoi-tei-zitoyn-lysi-gia-tin-antistoichisi-ton-ptychion-toys",
-      "title": "Κρήτη: Με μαντινάδες διαμαρτυρίας αποχαιρετούν το 2026 οι απόφοιτοι ΤΕΙ – Ζητούν λύση για την αντιστοίχιση των πτυχίων τους",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/tei-kretes.jpg",
-      "text": "Κρήτη: Με μαντινάδες διαμαρτυρίας αποχαιρετούν το 2026 οι απόφοιτοι ΤΕΙ – Ζητούν λύση για την αντιστοίχιση των πτυχίων τους",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-26T09:56:35.301Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/kriti-me-mantinades-diamartyrias-apochairetoyn-to-2026-oi-apofoitoi-tei-zitoyn-lysi-gia-tin-antistoichisi-ton-ptychion-toys"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -63,6 +15,75 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261226095726-news-tramp-amfisvitei-to-kathestos-prostateyomenis-onomasias-proeleysis-pop-gia-tin-elliniki-feta-kai-alla-eyropaika-tyria",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/tramp-amfisvitei-to-kathestos-prostateyomenis-onomasias-proeleysis-pop-gia-tin-elliniki-feta-kai-alla-eyropaika-tyria",
+      "title": "Τραμπ: Αμφισβητεί το καθεστώς Προστατευόμενης Ονομασίας Προέλευσης (ΠΟΠ) για την ελληνική φέτα και άλλα ευρωπαϊκά τυριά",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/pheta_-_komision-768x480.jpg",
+      "text": "Τραμπ: Αμφισβητεί το καθεστώς Προστατευόμενης Ονομασίας Προέλευσης (ΠΟΠ) για την ελληνική φέτα και άλλα ευρωπαϊκά τυριά",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-26T09:57:26.204Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/tramp-amfisvitei-to-kathestos-prostateyomenis-onomasias-proeleysis-pop-gia-tin-elliniki-feta-kai-alla-eyropaika-tyria",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294711198156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294711198156174",
+          "at": "2026-12-26T09:57:46.773Z"
+        }
+      }
+    },
+    {
+      "id": "20261226095654-news-ypertasi-giati-oi-fytikes-ines-meionoyn-tin-artiriaki-piesi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ygeia/ypertasi-giati-oi-fytikes-ines-meionoyn-tin-artiriaki-piesi",
+      "title": "Υπέρταση: Γιατί οι φυτικές ίνες μειώνουν την αρτηριακή πίεση",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/phageto-ygieine-diatrophe-pexels.jpg",
+      "text": "Υπέρταση: Γιατί οι φυτικές ίνες μειώνουν την αρτηριακή πίεση",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-26T09:56:54.370Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ygeia/ypertasi-giati-oi-fytikes-ines-meionoyn-tin-artiriaki-piesi",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294711222156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294711222156174",
+          "at": "2026-12-26T09:57:50.138Z"
+        }
+      }
+    },
+    {
+      "id": "20261226095635-news-kriti-me-mantinades-diamartyrias-apochairetoyn-to-2026-oi-apofoitoi-tei-zitoyn-lysi-gia-tin-antistoichisi-ton-ptychion-toys",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/kriti-me-mantinades-diamartyrias-apochairetoyn-to-2026-oi-apofoitoi-tei-zitoyn-lysi-gia-tin-antistoichisi-ton-ptychion-toys",
+      "title": "Κρήτη: Με μαντινάδες διαμαρτυρίας αποχαιρετούν το 2026 οι απόφοιτοι ΤΕΙ – Ζητούν λύση για την αντιστοίχιση των πτυχίων τους",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/tei-kretes.jpg",
+      "text": "Κρήτη: Με μαντινάδες διαμαρτυρίας αποχαιρετούν το 2026 οι απόφοιτοι ΤΕΙ – Ζητούν λύση για την αντιστοίχιση των πτυχίων τους",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-26T09:56:35.301Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/kriti-me-mantinades-diamartyrias-apochairetoyn-to-2026-oi-apofoitoi-tei-zitoyn-lysi-gia-tin-antistoichisi-ton-ptychion-toys",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294711252156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294711252156174",
+          "at": "2026-12-26T09:57:53.606Z"
+        }
+      }
     },
     {
       "id": "20261226095556-news-meta-apagoreyetai-i-polisi-ton-exypnon-gyalion-tis-stin-ollandia",
@@ -4562,74 +4583,6 @@
           "id": "202690759587075_122293712498156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293712498156174",
           "at": "2026-12-18T17:53:07.139Z"
-        }
-      }
-    },
-    {
-      "id": "20261217051118-news-i-google-tha-katavalei-1-dis-dolaria-kai-tha-epitrepsei-sta-scholeia-na-exairethoyn-apo-ti-leitoyrgia-ai",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/tech-hub/i-google-tha-katavalei-1-dis-dolaria-kai-tha-epitrepsei-sta-scholeia-na-exairethoyn-apo-ti-leitoyrgia-ai",
-      "title": "Η Google θα καταβάλει 1 δισ. δολάρια και θα επιτρέψει στα σχολεία να εξαιρεθούν από τη λειτουργία ΑΙ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/nkounkl.jpg",
-      "text": "Η Google θα καταβάλει 1 δισ. δολάρια και θα επιτρέψει στα σχολεία να εξαιρεθούν από τη λειτουργία ΑΙ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-17T05:11:18.408Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/tech-hub/i-google-tha-katavalei-1-dis-dolaria-kai-tha-epitrepsei-sta-scholeia-na-exairethoyn-apo-ti-leitoyrgia-ai",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293516730156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293516730156174",
-          "at": "2026-12-17T05:11:40.219Z"
-        }
-      }
-    },
-    {
-      "id": "20261217051059-news-emporiki-symfonia-ee-indias-krasi-elaiolado-aytokinita-kai-farmaka-choris-dasmoys",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/emporiki-symfonia-ee-indias-krasi-elaiolado-aytokinita-kai-farmaka-choris-dasmoys",
-      "title": "Εμπορική συμφωνία ΕΕ-Ινδίας: Κρασί, ελαιόλαδο, αυτοκίνητα και φάρμακα χωρίς δασμούς",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/plkxe.jpg",
-      "text": "Εμπορική συμφωνία ΕΕ-Ινδίας: Κρασί, ελαιόλαδο, αυτοκίνητα και φάρμακα χωρίς δασμούς",
-      "targets": [
-        "facebook"
-      ],
-      "status": "done",
-      "at": "2026-12-17T05:10:59.252Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/emporiki-symfonia-ee-indias-krasi-elaiolado-aytokinita-kai-farmaka-choris-dasmoys",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293516778156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293516778156174",
-          "at": "2026-12-17T05:11:43.399Z"
-        }
-      }
-    },
-    {
-      "id": "20261217051024-news-christoforos-papakaliatis-klelia-andriolatoy-to-pathiasmeno-fili-mprosta-stis-kameres",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/sugar/christoforos-papakaliatis-klelia-andriolatoy-to-pathiasmeno-fili-mprosta-stis-kameres",
-      "title": "Χριστόφορος Παπακαλιάτης – Κλέλια Ανδριολάτου: Το παθιασμένο φιλί μπροστά στις κάμερες",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/16-12/papakaliates.jpg",
-      "text": "Χριστόφορος Παπακαλιάτης – Κλέλια Ανδριολάτου: Το παθιασμένο φιλί μπροστά στις κάμερες",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-17T05:10:24.785Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/sugar/christoforos-papakaliatis-klelia-andriolatoy-to-pathiasmeno-fili-mprosta-stis-kameres",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293516514156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293516514156174",
-          "at": "2026-12-17T05:10:39.341Z"
         }
       }
     }
