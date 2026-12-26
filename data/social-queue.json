@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261226091301-news-oi-ellinikes-startup-rompotikis-proselkyoyn-to-endiaferon-ton-ependyton",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/oi-ellinikes-startup-rompotikis-proselkyoyn-to-endiaferon-ton-ependyton",
+      "title": "Οι ελληνικές Startup ρομποτικής προσελκύουν το ενδιαφέρον των επενδυτών",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/xxxxxxxxxx.jpg",
+      "text": "Οι ελληνικές Startup ρομποτικής προσελκύουν το ενδιαφέρον των επενδυτών",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-26T09:13:01.383Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/oikonomia/oi-ellinikes-startup-rompotikis-proselkyoyn-to-endiaferon-ton-ependyton"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
