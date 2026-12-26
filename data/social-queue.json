@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261226134721-news-vrazilia-christoygenna-me-kaysona-ekanan-oi-katoikoi-stis-poleis-chiliades-sta-nosokomeia-logo-zestis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/vrazilia-christoygenna-me-kaysona-ekanan-oi-katoikoi-stis-poleis-chiliades-sta-nosokomeia-logo-zestis",
-      "title": "Βραζιλία: Χριστούγεννα με καύσωνα έκαναν οι κάτοικοι στις πόλεις-Χιλιάδες στα νοσοκομεία λόγω ζέστης",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/brazil.jpg",
-      "text": "Βραζιλία: Χριστούγεννα με καύσωνα έκαναν οι κάτοικοι στις πόλεις-Χιλιάδες στα νοσοκομεία λόγω ζέστης",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-26T13:47:21.603Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kosmos/vrazilia-christoygenna-me-kaysona-ekanan-oi-katoikoi-stis-poleis-chiliades-sta-nosokomeia-logo-zestis"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261226134721-news-vrazilia-christoygenna-me-kaysona-ekanan-oi-katoikoi-stis-poleis-chiliades-sta-nosokomeia-logo-zestis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/vrazilia-christoygenna-me-kaysona-ekanan-oi-katoikoi-stis-poleis-chiliades-sta-nosokomeia-logo-zestis",
+      "title": "Βραζιλία: Χριστούγεννα με καύσωνα έκαναν οι κάτοικοι στις πόλεις-Χιλιάδες στα νοσοκομεία λόγω ζέστης",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/brazil.jpg",
+      "text": "Βραζιλία: Χριστούγεννα με καύσωνα έκαναν οι κάτοικοι στις πόλεις-Χιλιάδες στα νοσοκομεία λόγω ζέστης",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-26T13:47:21.603Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kosmos/vrazilia-christoygenna-me-kaysona-ekanan-oi-katoikoi-stis-poleis-chiliades-sta-nosokomeia-logo-zestis",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294732012156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294732012156174",
+          "at": "2026-12-26T13:47:44.346Z"
+        }
+      }
     },
     {
       "id": "20261226134638-news-parelysan-oi-ipa-apo-tin-kakokairia-115-000-noikokyria-choris-reyma-akyroseis-ptiseon-kai-plimmyres",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122293717370156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293717370156174",
           "at": "2026-12-18T18:15:47.715Z"
-        }
-      }
-    },
-    {
-      "id": "20261218180219-news-kalodio-kritis-kyproy-to-martio-toy-2027-i-oloklirosi-ton-ereynon-vythoy-kai-tis-synallagis-me-ti-galliki-meridiam",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/kalodio-kritis-kyproy-to-martio-toy-2027-i-oloklirosi-ton-ereynon-vythoy-kai-tis-synallagis-me-ti-galliki-meridiam",
-      "title": "Καλώδιο Κρήτης-Κύπρου: Το Μάρτιο του 2027 η ολοκλήρωση των ερευνών βυθού και της συναλλαγής με τη γαλλική Meridiam",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/kalodio.jpg",
-      "text": "Καλώδιο Κρήτης-Κύπρου: Το Μάρτιο του 2027 η ολοκλήρωση των ερευνών βυθού και της συναλλαγής με τη γαλλική Meridiam",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-18T18:02:19.853Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/kalodio-kritis-kyproy-to-martio-toy-2027-i-oloklirosi-ton-ereynon-vythoy-kai-tis-synallagis-me-ti-galliki-meridiam",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293717406156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293717406156174",
-          "at": "2026-12-18T18:15:51.677Z"
         }
       }
     }
