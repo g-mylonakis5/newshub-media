@@ -1,5 +1,17 @@
 [
   {
+    "id": "asfalistikes-pano-apo-8-ekat-oi-apozimioseis-logo-kairikon-fainomenon-to-megalytero-meros-toys-dothike-se-kriti-kai-rodo",
+    "title": "Ασφαλιστικές: Πάνω από 8 εκατ. οι αποζημιώσεις λόγω καιρικών φαινομένων - Το μεγαλύτερο μέρος τους δόθηκε σε Κρήτη και Ρόδο",
+    "url": "https://www.newshub.gr/el/kriti/asfalistikes-pano-apo-8-ekat-oi-apozimioseis-logo-kairikon-fainomenon-to-megalytero-meros-toys-dothike-se-kriti-kai-rodo",
+    "date": "2026-12-26T05:00:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/plemmyra-2.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/24-12/plemmyra-2.jpg",
+    "summary": "Σε πάνω από 8 εκατ. ευρώ συνολικά εκτιμώνται οι αποζημιώσεις των ασφαλιστικών επιχειρήσεων για τις ζημιές των ασφαλίσεων περιουσίας και αυτοκινήτων από τα ακ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "chalkidiki-ptoma-andra-vrethike-na-epipleei-sti-thalassa-anoichta-tis-neas-kallikrateias",
     "title": "Χαλκιδική: Πτώμα άνδρα βρέθηκε να επιπλέει στη θάλασσα ανοιχτά της Νέας Καλλικράτειας",
     "url": "https://www.newshub.gr/el/ellada/chalkidiki-ptoma-andra-vrethike-na-epipleei-sti-thalassa-anoichta-tis-neas-kallikrateias",
@@ -57,7 +69,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/25-12/triantaphyllo-gynaika-pexels.jpg",
     "summary": "Την Κυριακή 27 Δεκεμβρίου θα πουν το τελευταίο αντίο στην 16χρονη Έλενα Αλεγκάκη συγγενείς, φίλοι, συμμαθητές και συναθλήτριές της, μετά τον αιφνίδιο θάνατό ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "nayplio-entoni-chalazoptosi-eplixe-perioches-provlimata-sto-odiko-diktyo-kai-pligmata-stis-kalliergeies",
@@ -7212,18 +7224,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/stigmiotypo-othonis-2026-12-20-192604.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/20-12/stigmiotypo-othonis-2026-12-20-192604.jpg",
     "summary": "Με το συναγερμό να παραμένει σε ισχύ στην Πορτογαλία και στη νοτιοδυτική Γαλλία, το πέρασμα της καταιγίδας Diane από την Ισπανία είχε ως αποτέλεσμα ένας άνθρ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "christoygenniatiki-ekdilosi-ston-agio-tito",
-    "title": "Χριστουγεννιάτικη εκδήλωση στον Άγιο Τίτο",
-    "url": "https://www.newshub.gr/el/exodos/christoygenniatiki-ekdilosi-ston-agio-tito",
-    "date": "2026-12-20T18:19:00.000Z",
-    "category": "Έξοδος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/agios-titos.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/20-12/agios-titos.jpg",
-    "summary": "Η Ενορία Ιερού Καθεδρικού Ναού Αγίου Τίτου μαζί με την Εταιρεία Ελληνικής Γλώσσας και Μουσικής Ηρακλείου οργανώνουν Χριστουγεννιάτικη Εκδήλωση με τίτλο: &laq...",
     "author": null,
     "featured": false
   },
