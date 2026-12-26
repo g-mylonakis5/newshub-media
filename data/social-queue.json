@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261226193826-news-safari-elegchon-tis-aade-se-mpoyzoykia-mpar-kai-estiatoria",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/safari-elegchon-tis-aade-se-mpoyzoykia-mpar-kai-estiatoria",
+      "title": "«Σαφάρι» ελέγχων της ΑΑΔΕ σε μπουζούκια, μπαρ και εστιατόρια",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/pota-pexels.jpg",
+      "text": "«Σαφάρι» ελέγχων της ΑΑΔΕ σε μπουζούκια, μπαρ και εστιατόρια",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-26T19:38:26.132Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/safari-elegchon-tis-aade-se-mpoyzoykia-mpar-kai-estiatoria"
+    },
+    {
       "id": "20261226193802-news-nyt-o-polemos-tis-rosias-me-tin-oykrania-dokimazei-tis-scheseis-tis-moschas-me-toys-symmachoys-tis",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/nyt-o-polemos-tis-rosias-me-tin-oykrania-dokimazei-tis-scheseis-tis-moschas-me-toys-symmachoys-tis",
