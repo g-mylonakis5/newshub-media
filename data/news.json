@@ -1,5 +1,17 @@
 [
   {
+    "id": "antetokoynmpo-enas-kalos-tropos-gia-na-parameinoyme-tapeinoi-kai-na-doylepsoyme",
+    "title": "Αντετοκούνμπο: «Ένας καλός τρόπος για να παραμείνουμε ταπεινοί και να δουλέψουμε»",
+    "url": "https://www.newshub.gr/el/athlitika/antetokoynmpo-enas-kalos-tropos-gia-na-parameinoyme-tapeinoi-kai-na-doylepsoyme",
+    "date": "2026-12-26T16:45:00.000Z",
+    "category": "Αθλητικά",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/gnfgnf.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/26-12/gnfgnf.jpg",
+    "summary": "Οι Μαϊάμι Χιτ δεν βρήκαν καμία απάντηση απέναντι στους Σέλτικς, γνωρίζοντας τη συντριβή με 131-85. Πρόκειται για την πρώτη ήττα του προπονητή Έρικ Σπόλστρα σ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "nea-tmimata-entaxis-idryontai-sta-scholeia-toy-nomoy-rethymnis",
     "title": "Νέα τμήματα ένταξης ιδρύονται στα σχολεία του νομού Ρεθύμνης",
     "url": "https://www.newshub.gr/el/kriti/nea-tmimata-entaxis-idryontai-sta-scholeia-toy-nomoy-rethymnis",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/27-12/scholeio-3.jpg",
     "summary": "Πέντε νέα τμήματα ένταξης ιδρύνονται στην Πρωτοβάθμια Εκπαίδευση Ρεθύμνου και δύο στη Δευτεροβάθμια Εκπαίδευση Ρεθύμνου σύμφωνα με την κοινή υπουργική απόφασ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "kina-proeidopoiei-gia-pagkosmio-chaos-apo-toys-periorismoys-sta-tsip",
@@ -7208,18 +7220,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/panellenies-baseis.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/21-12/panellenies-baseis.jpg",
     "summary": "Η προθεσμία υποβολής Αίτησης-Δήλωσης συμμετοχής στις Πανελλαδικές εξετάσεις έτους 2027 για εισαγωγή στην Τριτοβάθμια Εκπαίδευση των υποψηφίων των Γενικών Λυκ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "o-antiperifereiarchis-chanion-gia-ton-psarantoni-i-lyra-toy-tragoydoyse-tin-istoria-tis-kritis",
-    "title": "Ο αντιπεριφερειάρχης Χανίων για τον Ψαραντώνη: «Η λύρα του τραγουδούσε την ιστορία της Κρήτης»",
-    "url": "https://www.newshub.gr/el/ta-en-oiko/o-antiperifereiarchis-chanion-gia-ton-psarantoni-i-lyra-toy-tragoydoyse-tin-istoria-tis-kritis",
-    "date": "2026-12-21T11:58:00.000Z",
-    "category": "Τα εν οίκω",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/psarantones-kontine-aspromaure.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/21-12/psarantones-kontine-aspromaure.jpg",
-    "summary": "Με λόγια συγκίνησης αποχαιρετά τον Αντώνη Ξυλούρη, τον σπουδαίο Ψαραντώνη, ο αντιπεριφερειάρχης Χανίων Νίκος Καλογερής, αναδεικνύοντας τη σημαντική παρακαταθ...",
     "author": null,
     "featured": false
   },
