@@ -1,5 +1,17 @@
 [
   {
+    "id": "kriti-pano-apo-40-oi-nekroi-stin-asfalto-ligo-prin-tin-ekpnoi-toy-chronoy-sto-nisi",
+    "title": "Κρήτη: Πάνω από 40 οι νεκροί στην άσφαλτο λίγο πριν την εκπνοή του χρόνου στο νησί",
+    "url": "https://www.newshub.gr/el/kriti/kriti-pano-apo-40-oi-nekroi-stin-asfalto-ligo-prin-tin-ekpnoi-toy-chronoy-sto-nisi",
+    "date": "2026-12-26T19:02:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/trochaio-autokineto-mechanaki.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/27-12/trochaio-autokineto-mechanaki.jpg",
+    "summary": "Λίγο πριν την εκπνοή του χρόνου η Κρήτη μετρά τις πληγές της στην άσφαλτο, καταγράφοντας φέτος 42 συνολικά νεκρούς από τροχαία (σύμφωνα με τα τελευταία στοιχ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "saoydiki-aravia-dyo-nekroi-kai-24-traymaties-apo-thraysmata-pyrayloy-ton-choythi-poy-anachaitistike",
     "title": "Σαουδική Αραβία: Δύο νεκροί και 24 τραυματίες από θραύσματα πυραύλου των Χούθι που αναχαιτίστηκε",
     "url": "https://www.newshub.gr/el/geopolitiki/saoydiki-aravia-dyo-nekroi-kai-24-traymaties-apo-thraysmata-pyrayloy-ton-choythi-poy-anachaitistike",
@@ -21,7 +33,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/26-12/kakokairia-broxhhhhh.jpg",
     "summary": "Στο&hellip; επίκεντρο της νέας κακοκαιρίας αναμένεται να βρεθεί από τα ξημερώματα της Κυριακής η Κρήτη.\r\n\r\nΗ ΕΜΥ εξέδωσε έκτακτο δελτίο νωρίς το μεσημέρι του...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "prokatavoli-foroy-ta-ofeli-apo-ti-meiosi-10",
@@ -7208,18 +7220,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/maketa-adonis-bouli.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/21-12/maketa-adonis-bouli.jpg",
     "summary": "Να κληθεί άμεσα να καταθέσει στο δικαστήριο για την υπόθεση των υποκλοπών ζήτησε πριν από λίγο από το βήμα της Βουλής ο υπουργός Υγείας, Άδωνις Γεωργιάδης, ε...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "ypoklopes-ochi-sto-aytoforo-gia-ton-kontoleonta-epikaleitai-echemytheia-tin-tetarti-synechizetai-i-diki",
-    "title": "Υποκλοπές: «Όχι» στο αυτόφωρο για τον Κοντολέοντα, επικαλείται «εχεμύθεια» – Την Τετάρτη συνεχίζεται η δίκη",
-    "url": "https://www.newshub.gr/el/ellada/ypoklopes-ochi-sto-aytoforo-gia-ton-kontoleonta-epikaleitai-echemytheia-tin-tetarti-synechizetai-i-diki",
-    "date": "2026-12-21T15:03:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/kontoleon.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/21-12/kontoleon.jpg",
-    "summary": "Μια σειρά από έγγραφα κατέθεσε στο δικαστήριο η υπεράσπιση του Ταλ Ντίλιαν,  στη διάρκεια της κατάθεσης του πρώην διοικητή της ΕΥΠ, Παναγιώτη Κοντολέοντ...",
     "author": null,
     "featured": false
   },
