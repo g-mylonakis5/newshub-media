@@ -1,5 +1,17 @@
 [
   {
+    "id": "ypercheilisi-sto-fragma-aposelemi-mesa-se-molis-10-mines-to-ntokimanter-me-tis-entyposiakes-eikones",
+    "title": "Υπερχείλιση στο φράγμα Αποσελέμη μέσα σε μόλις 10 μήνες-Το ντοκιμαντέρ με τις εντυπωσιακές εικόνες",
+    "url": "https://www.newshub.gr/el/kriti/ypercheilisi-sto-fragma-aposelemi-mesa-se-molis-10-mines-to-ntokimanter-me-tis-entyposiakes-eikones",
+    "date": "2026-12-26T06:10:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/maketa-fragma.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/26-12/maketa-fragma.jpg",
+    "summary": "Εντυπωσιακή είναι η μεταβολή της εικόνας του φράγματος Αποσελέμη στην Κρήτη, καθώς μέσα σε μόλις δέκα μήνες η πληρότητά του που ήταν στο 5% έφτασε στην υπερχ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "pos-i-techniti-noimosyni-allazei-ta-epaggelmata-stin-ellada",
     "title": "Πώς η τεχνητή νοημοσύνη αλλάζει τα επαγγέλματα στην Ελλάδα",
     "url": "https://www.newshub.gr/el/oikonomia/pos-i-techniti-noimosyni-allazei-ta-epaggelmata-stin-ellada",
@@ -109,7 +121,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/24-12/plemmyra-2.jpg",
     "summary": "Σε πάνω από 8 εκατ. ευρώ συνολικά εκτιμώνται οι αποζημιώσεις των ασφαλιστικών επιχειρήσεων για τις ζημιές των ασφαλίσεων περιουσίας και αυτοκινήτων από τα ακ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "chalkidiki-ptoma-andra-vrethike-na-epipleei-sti-thalassa-anoichta-tis-neas-kallikrateias",
@@ -7216,18 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/5476371-1-1.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/20-12/5476371-1-1.jpg",
     "summary": "Ο προπονητής του ΟΦΗ μίλησε για τη νίκη επί της Καλαμάτας και το πόσο μεγάλη ανάγκη είχαν το αποτέλεσμα αυτό οι Κρητικοί, τονίζοντας ότι η ομάδα του κοιτάζει...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "irakleio-epese-sti-thalassa-ston-voreio-limenovrachiona-kata-ti-diarkeia-athlisis",
-    "title": "Ηράκλειο: Έπεσε στη θάλασσα στον βόρειο λιμενοβραχίονα κατά τη διάρκεια άθλησης",
-    "url": "https://www.newshub.gr/el/kriti/irakleio-epese-sti-thalassa-ston-voreio-limenovrachiona-kata-ti-diarkeia-athlisis",
-    "date": "2026-12-20T20:09:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/limani-hrakleioy.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/20-12/limani-hrakleioy.jpg",
-    "summary": "Έντονη αναστάτωση προκλήθηκε σήμερα στις αρχές εξαιτίας ενός άνδρα που έπεσε στη θάλασσα.\r\n\r\nΣύμφωνα με πληροφορίες του newshub.gr όλα συνέβησαν σήμερα το πρ...",
     "author": null,
     "featured": false
   },
