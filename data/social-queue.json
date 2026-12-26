@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261226101343-news-to-ktimatologio-stin-teliki-eytheia-epetai-o-eniaios-komvos-akiniton-oi-ekkremotites",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/to-ktimatologio-stin-teliki-eytheia-epetai-o-eniaios-komvos-akiniton-oi-ekkremotites",
+      "title": "Το κτηματολόγιο στην τελική ευθεία-Έπεται ο Ενιαίος Κόμβος Ακινήτων-Οι εκκρεμότητες",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/ktemst.jpg",
+      "text": "Το κτηματολόγιο στην τελική ευθεία-Έπεται ο Ενιαίος Κόμβος Ακινήτων-Οι εκκρεμότητες",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-26T10:13:43.099Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/to-ktimatologio-stin-teliki-eytheia-epetai-o-eniaios-komvos-akiniton-oi-ekkremotites"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
