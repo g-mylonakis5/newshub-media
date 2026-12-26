@@ -1,38 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261226213448-news-sto-1-dis-eyro-etisios-to-ofelos-me-ti-syndesi-tis-kritis-ton-dodekanison-kai-va-aigaioy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/sto-1-dis-eyro-etisios-to-ofelos-me-ti-syndesi-tis-kritis-ton-dodekanison-kai-va-aigaioy",
-      "title": "Στο 1 δισ. ευρώ ετησίως το όφελος με τη σύνδεση της Κρήτης, των Δωδεκανήσων και ΒΑ Αιγαίου",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/entntgnt.jpg",
-      "text": "Στο 1 δισ. ευρώ ετησίως το όφελος με τη σύνδεση της Κρήτης, των Δωδεκανήσων και ΒΑ Αιγαίου",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-26T21:34:48.723Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/sto-1-dis-eyro-etisios-to-ofelos-me-ti-syndesi-tis-kritis-ton-dodekanison-kai-va-aigaioy"
-    },
-    {
-      "id": "20261226213415-news-kina-proeidopoiei-gia-pagkosmio-chaos-apo-toys-periorismoys-sta-tsip",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/kina-proeidopoiei-gia-pagkosmio-chaos-apo-toys-periorismoys-sta-tsip",
-      "title": "Κίνα: Προειδοποιεί για παγκόσμιο χάος από τους περιορισμούς στα τσιπ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/ephph.jpg",
-      "text": "Κίνα: Προειδοποιεί για παγκόσμιο χάος από τους περιορισμούς στα τσιπ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-26T21:34:15.886Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/kina-proeidopoiei-gia-pagkosmio-chaos-apo-toys-periorismoys-sta-tsip"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -47,6 +15,52 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261226213448-news-sto-1-dis-eyro-etisios-to-ofelos-me-ti-syndesi-tis-kritis-ton-dodekanison-kai-va-aigaioy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/sto-1-dis-eyro-etisios-to-ofelos-me-ti-syndesi-tis-kritis-ton-dodekanison-kai-va-aigaioy",
+      "title": "Στο 1 δισ. ευρώ ετησίως το όφελος με τη σύνδεση της Κρήτης, των Δωδεκανήσων και ΒΑ Αιγαίου",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/entntgnt.jpg",
+      "text": "Στο 1 δισ. ευρώ ετησίως το όφελος με τη σύνδεση της Κρήτης, των Δωδεκανήσων και ΒΑ Αιγαίου",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-26T21:34:48.723Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/sto-1-dis-eyro-etisios-to-ofelos-me-ti-syndesi-tis-kritis-ton-dodekanison-kai-va-aigaioy",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294779706156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294779706156174",
+          "at": "2026-12-26T21:35:14.556Z"
+        }
+      }
+    },
+    {
+      "id": "20261226213415-news-kina-proeidopoiei-gia-pagkosmio-chaos-apo-toys-periorismoys-sta-tsip",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/kina-proeidopoiei-gia-pagkosmio-chaos-apo-toys-periorismoys-sta-tsip",
+      "title": "Κίνα: Προειδοποιεί για παγκόσμιο χάος από τους περιορισμούς στα τσιπ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/ephph.jpg",
+      "text": "Κίνα: Προειδοποιεί για παγκόσμιο χάος από τους περιορισμούς στα τσιπ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-26T21:34:15.886Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/kina-proeidopoiei-gia-pagkosmio-chaos-apo-toys-periorismoys-sta-tsip",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294779718156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294779718156174",
+          "at": "2026-12-26T21:35:18.095Z"
+        }
+      }
     },
     {
       "id": "20261226213219-news-deutsche-welle-synagermos-se-ee-kai-nato-gia-ton-rosiko-pyraylo-sti-finlandia",
@@ -4569,52 +4583,6 @@
           "id": "202690759587075_122293802438156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293802438156174",
           "at": "2026-12-19T12:23:59.577Z"
-        }
-      }
-    },
-    {
-      "id": "20261219080020-video-TKY2MbRvDRQ",
-      "kind": "video",
-      "ref": "TKY2MbRvDRQ",
-      "title": "Στέλιος Ιατρού: Πόλεμος με «τεχνητή κρίση», το ΝΑΤΟ & η στρατηγική του «ρωσικού εδάφους»! (Μέρος Β)",
-      "image": "https://i.ytimg.com/vi/TKY2MbRvDRQ/maxresdefault.jpg",
-      "text": "Στέλιος Ιατρού: Πόλεμος με «τεχνητή κρίση», το ΝΑΤΟ & η στρατηγική του «ρωσικού εδάφους»! (Μέρος Β)",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-19T08:00:20.549Z",
-      "by": "",
-      "link": "https://newshubmedia.gr/video/TKY2MbRvDRQ-stelios-iatrou-polemos-me-techniti-krisi-to-nato-i",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293783526156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293783526156174",
-          "at": "2026-12-19T08:00:53.883Z"
-        }
-      }
-    },
-    {
-      "id": "20261219063649-news-o-kostas-vardavas-ypopsifios-gia-to-ds-tis-eok-me-to-psifodeltio-toy-panagioti-fasoyla",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/athlitika/o-kostas-vardavas-ypopsifios-gia-to-ds-tis-eok-me-to-psifodeltio-toy-panagioti-fasoyla",
-      "title": "Ο Κώστας Βαρδαβάς υποψήφιος για το ΔΣ της ΕΟΚ , με το ψηφοδέλτιο του Παναγιώτη Φασούλα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/badeok.jpg",
-      "text": "Ο Κώστας Βαρδαβάς υποψήφιος για το ΔΣ της ΕΟΚ , με το ψηφοδέλτιο του Παναγιώτη Φασούλα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-19T06:36:49.288Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/athlitika/o-kostas-vardavas-ypopsifios-gia-to-ds-tis-eok-me-to-psifodeltio-toy-panagioti-fasoyla",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293776650156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293776650156174",
-          "at": "2026-12-19T06:37:21.303Z"
         }
       }
     }
