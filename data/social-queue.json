@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261226213448-news-sto-1-dis-eyro-etisios-to-ofelos-me-ti-syndesi-tis-kritis-ton-dodekanison-kai-va-aigaioy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/sto-1-dis-eyro-etisios-to-ofelos-me-ti-syndesi-tis-kritis-ton-dodekanison-kai-va-aigaioy",
+      "title": "Στο 1 δισ. ευρώ ετησίως το όφελος με τη σύνδεση της Κρήτης, των Δωδεκανήσων και ΒΑ Αιγαίου",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/entntgnt.jpg",
+      "text": "Στο 1 δισ. ευρώ ετησίως το όφελος με τη σύνδεση της Κρήτης, των Δωδεκανήσων και ΒΑ Αιγαίου",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-26T21:34:48.723Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/sto-1-dis-eyro-etisios-to-ofelos-me-ti-syndesi-tis-kritis-ton-dodekanison-kai-va-aigaioy"
+    },
+    {
       "id": "20261226213415-news-kina-proeidopoiei-gia-pagkosmio-chaos-apo-toys-periorismoys-sta-tsip",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/oikonomia/kina-proeidopoiei-gia-pagkosmio-chaos-apo-toys-periorismoys-sta-tsip",
