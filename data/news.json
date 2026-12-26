@@ -1,5 +1,17 @@
 [
   {
+    "id": "i-notia-korea-tha-xekinisei-tis-ergasies-gia-tin-kataskeyi-pyrinokinitoy-ypovrychioy",
+    "title": "Η Νότια Κορέα θα ξεκινήσει τις εργασίες για την κατασκευή πυρηνοκίνητου υποβρυχίου",
+    "url": "https://www.newshub.gr/el/geopolitiki/i-notia-korea-tha-xekinisei-tis-ergasies-gia-tin-kataskeyi-pyrinokinitoy-ypovrychioy",
+    "date": "2026-12-26T16:01:00.000Z",
+    "category": "Γεωπολιτική",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/w22-73638w12141438.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/27-12/w22-73638w12141438.jpg",
+    "summary": "Η Νότια Κορέα θα ξεκινήσει άμεσα τις εργασίες κατασκευής πυρηνοκίνητου υποβρυχίου ενώ η Σεούλ συνεχίζει τις συνομιλίες με την Ουάσινγκτον για να εξασφαλίσει ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "feran-tores-eytychismenos-sto-parisi-monadiki-proteraiotita-toy-i-pari-sz",
     "title": "Φεράν Τόρες: Ευτυχισμένος στο Παρίσι, μοναδική προτεραιότητά του η Παρί ΣΖ",
     "url": "https://www.newshub.gr/el/athlitika/feran-tores-eytychismenos-sto-parisi-monadiki-proteraiotita-toy-i-pari-sz",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/27-12/w26-11323213448436.jpg",
     "summary": "Ο Φεράν Τόρες ολοκλήρωσε την παρουσία του στην Μπαρτσελόνα, ως παγκόσμιος πρωταθλητής με την Ισπανία και αποφάσισε να ξεκινήσει μια νέα περιπέτεια μακριά από...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "servia-stis-kalpes-ayrio-gia-proedro-dimokratias-me-kleidomeni-ti-niki-toy-ypopsifioy-ton-foititon",
@@ -7208,18 +7220,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/psarantones.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/21-12/psarantones.jpg",
     "summary": "Τη βαθιά του θλίψη για την απώλεια του Αντώνη Ξυλούρη, του εμβληματικού Ψαραντώνη, εκφράζει ο Δήμαρχος Χερσονήσου, με συλλυπητήριο μήνυμα για τον θάνατο του ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "irakleio-katevasan-rola-simera-oi-farmakopoioi-zitontas-tin-aposyrsi-toy-arthroy-poy-tha-odigisei-se-loyketa-ta-farmakeia-foto",
-    "title": "Ηράκλειο: Κατέβασαν ρολά σημερα οι φαρμακοποιοί, ζητώντας την απόσυρση του άρθρου που θα οδηγήσει σε λουκέτα τα φαρμακεία (Φωτο)",
-    "url": "https://www.newshub.gr/el/kriti/irakleio-katevasan-rola-simera-oi-farmakopoioi-zitontas-tin-aposyrsi-toy-arthroy-poy-tha-odigisei-se-loyketa-ta-farmakeia-foto",
-    "date": "2026-12-21T11:10:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/958278631_3081764922157659_3722190426733110039_n.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/21-12/958278631_3081764922157659_3722190426733110039_n.jpg",
-    "summary": "Λουκέτο σήμερα στα φαρμακεία του Ηρακλείου και όλης της Κρήτης, καθώς οι φαρμακοποιοί του νησιού μετέχουν στην 24ωρη πανελλαδική απεργία του κλάδου.\r\n\r\nΟι φα...",
     "author": null,
     "featured": false
   },
