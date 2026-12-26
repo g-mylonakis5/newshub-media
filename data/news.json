@@ -1,5 +1,21 @@
 [
   {
+    "id": "o-aoratos-g-pagkosmios-polemos-sampotaz-kai-kyvernoepitheseis",
+    "title": "Ο αόρατος Γ’ Παγκόσμιος Πόλεμος – Σαμποτάζ και κυβερνοεπιθέσεις",
+    "url": "https://www.newshub.gr/el/apopseis/o-aoratos-g-pagkosmios-polemos-sampotaz-kai-kyvernoepitheseis",
+    "date": "2026-12-26T05:53:00.000Z",
+    "category": "Απόψεις",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/doc.20170602.18061022.20170419_152307-825x645.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/26-12/doc.20170602.18061022.20170419_152307-825x645.jpg",
+    "summary": "Καθώς η Ουάσιγκτον αποβιβάζει στρατιωτικό υλικό και ειδικούς στο Γκουαντάναμο και απειλεί να εισβάλει στην Κούβα, ένα στρατηγικό νησί του Δυτικού Ημισφαιρίου...",
+    "author": {
+      "name": "Μάκης Ανδρονόπουλος",
+      "url": "https://www.newshub.gr/el/makis-andronopoylos",
+      "photo": "https://static.newshub.gr/files/2020/arthrografoi/andronopoylos.jpg"
+    },
+    "featured": false
+  },
+  {
     "id": "kina-anisychia-gia-tin-katarreysi-ton-apodoseon-ton-omologon",
     "title": "Κίνα: Ανησυχία για την κατάρρευση των αποδόσεων των ομολόγων",
     "url": "https://www.newshub.gr/el/oikonomia/kina-anisychia-gia-tin-katarreysi-ton-apodoseon-ton-omologon",
@@ -7212,18 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/dag.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/20-12/dag.jpg",
     "summary": "Συνάντηση εργασίας με εκπροσώπους του ΤΟΕΒ Μεραμβέλλου είχε την Παρασκευή 18 Δεκεμβρίου 2026 ο Δήμαρχος Αγίου Νικολάου κ. Μανώλης Μενεγάκης, παρουσία του εντ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "venizeleio-kampanaki-gia-tin-ypostelechosi-zitoyn-ameses-proslipseis-kai-ochi-metakiniseis-prosopikoy",
-    "title": "Βενιζέλειο: «Καμπανάκι» για την υποστελέχωση – Ζητούν άμεσες προσλήψεις και όχι μετακινήσεις προσωπικού",
-    "url": "https://www.newshub.gr/el/kriti/venizeleio-kampanaki-gia-tin-ypostelechosi-zitoyn-ameses-proslipseis-kai-ochi-metakiniseis-prosopikoy",
-    "date": "2026-12-20T19:50:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/benizeleio.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/20-12/benizeleio.jpg",
-    "summary": "Αντιδράσεις για το ενδεχόμενο προσωρινής μετακίνησης εργαζομένων από τις δομές της Πρωτοβάθμιας Φροντίδας Υγείας θέτουν εκπροσωποι των εργαζομένων στην Υγεία...",
     "author": null,
     "featured": false
   },
