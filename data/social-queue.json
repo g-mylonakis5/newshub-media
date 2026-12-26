@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261226213415-news-kina-proeidopoiei-gia-pagkosmio-chaos-apo-toys-periorismoys-sta-tsip",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/kina-proeidopoiei-gia-pagkosmio-chaos-apo-toys-periorismoys-sta-tsip",
+      "title": "Κίνα: Προειδοποιεί για παγκόσμιο χάος από τους περιορισμούς στα τσιπ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/ephph.jpg",
+      "text": "Κίνα: Προειδοποιεί για παγκόσμιο χάος από τους περιορισμούς στα τσιπ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-26T21:34:15.886Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/kina-proeidopoiei-gia-pagkosmio-chaos-apo-toys-periorismoys-sta-tsip"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
