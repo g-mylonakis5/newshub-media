@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261227100927-news-prokatavoli-foroy-ta-ofeli-apo-ti-meiosi-10",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/prokatavoli-foroy-ta-ofeli-apo-ti-meiosi-10",
+      "title": "Προκαταβολή φόρου: Τα οφέλη από τη μείωση 10%",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/euro-agroteesss.jpg",
+      "text": "Προκαταβολή φόρου: Τα οφέλη από τη μείωση 10%",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-27T10:09:27.340Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/prokatavoli-foroy-ta-ofeli-apo-ti-meiosi-10"
+    },
+    {
       "id": "20261227100908-news-efyge-apo-ti-zoi-o-paylos-myridakis-mia-akomi-lyra-tis-kritis-sigise-vinteo",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/kriti/efyge-apo-ti-zoi-o-paylos-myridakis-mia-akomi-lyra-tis-kritis-sigise-vinteo",
