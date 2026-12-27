@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261227112634-news-finos-film-to-apolaystiko-vinteo-anaskopisi-toy-2026-kai-to-sygkinitiko-antio-se-osoys-efygan",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/sugar/finos-film-to-apolaystiko-vinteo-anaskopisi-toy-2026-kai-to-sygkinitiko-antio-se-osoys-efygan",
+      "title": "Φίνος Φιλμ: Το απολαυστικό βίντεο-ανασκόπηση του 2026 και το συγκινητικό «αντίο» σε όσους έφυγαν",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/finos-film-new.jpg",
+      "text": "Φίνος Φιλμ: Το απολαυστικό βίντεο-ανασκόπηση του 2026 και το συγκινητικό «αντίο» σε όσους έφυγαν",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-27T11:26:34.680Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/sugar/finos-film-to-apolaystiko-vinteo-anaskopisi-toy-2026-kai-to-sygkinitiko-antio-se-osoys-efygan"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
