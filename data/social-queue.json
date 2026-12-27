@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261227120232-news-washington-post-se-apothiki-pyromachikon-kateythynotan-o-rosikos-pyraylos-poy-katerripse-i-finlandia",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/washington-post-se-apothiki-pyromachikon-kateythynotan-o-rosikos-pyraylos-poy-katerripse-i-finlandia",
-      "title": "Washington Post: Σε αποθήκη πυρομαχικών κατευθυνόταν ο ρωσικός πύραυλος που κατέρριψε η Φινλανδία",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/screenshot-2026-12-25-172712-1.jpg",
-      "text": "Washington Post: Σε αποθήκη πυρομαχικών κατευθυνόταν ο ρωσικός πύραυλος που κατέρριψε η Φινλανδία",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-27T12:02:32.357Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/washington-post-se-apothiki-pyromachikon-kateythynotan-o-rosikos-pyraylos-poy-katerripse-i-finlandia"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261227120232-news-washington-post-se-apothiki-pyromachikon-kateythynotan-o-rosikos-pyraylos-poy-katerripse-i-finlandia",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/washington-post-se-apothiki-pyromachikon-kateythynotan-o-rosikos-pyraylos-poy-katerripse-i-finlandia",
+      "title": "Washington Post: Σε αποθήκη πυρομαχικών κατευθυνόταν ο ρωσικός πύραυλος που κατέρριψε η Φινλανδία",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/screenshot-2026-12-25-172712-1.jpg",
+      "text": "Washington Post: Σε αποθήκη πυρομαχικών κατευθυνόταν ο ρωσικός πύραυλος που κατέρριψε η Φινλανδία",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-27T12:02:32.357Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/washington-post-se-apothiki-pyromachikon-kateythynotan-o-rosikos-pyraylos-poy-katerripse-i-finlandia",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294905028156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294905028156174",
+          "at": "2026-12-27T12:02:51.560Z"
+        }
+      }
     },
     {
       "id": "20261227120023-news-cnn-turk-ypostirizei-oti-oloklirothike-i-proti-fasi-tis-metaforas-ton-toyrkikon-s-400-stin-indonisia",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122293907474156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293907474156174",
           "at": "2026-12-20T07:27:51.674Z"
-        }
-      }
-    },
-    {
-      "id": "20261220072642-news-o-okeanos-tis-kalifornia-vrazei-oi-epiptoseis-toy-el-ninio-sta-thalassia-oikosystimata",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/perivallon/o-okeanos-tis-kalifornia-vrazei-oi-epiptoseis-toy-el-ninio-sta-thalassia-oikosystimata",
-      "title": "Ο ωκεανός της Καλιφόρνια «βράζει»-Οι επιπτώσεις του Ελ Νίνιο στα θαλάσσια οικοσυστήματα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/71fd54bb-ap26287847769040.jpg",
-      "text": "Ο ωκεανός της Καλιφόρνια «βράζει»-Οι επιπτώσεις του Ελ Νίνιο στα θαλάσσια οικοσυστήματα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-20T07:26:42.158Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/perivallon/o-okeanos-tis-kalifornia-vrazei-oi-epiptoseis-toy-el-ninio-sta-thalassia-oikosystimata",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293907324156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293907324156174",
-          "at": "2026-12-20T07:27:02.860Z"
         }
       }
     }
