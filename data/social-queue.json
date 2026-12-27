@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261227113532-news-nea-tragodia-me-21-nekroys-sti-nigiria-podopatithikan-kata-ti-diarkeia-filanthropikis-ekdilosis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/nea-tragodia-me-21-nekroys-sti-nigiria-podopatithikan-kata-ti-diarkeia-filanthropikis-ekdilosis",
+      "title": "Νέα τραγωδία με 21 νεκρούς στη Νιγηρία: Ποδοπατήθηκαν κατά τη διάρκεια φιλανθρωπικής εκδήλωσης",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/nigiria1.jpg",
+      "text": "Νέα τραγωδία με 21 νεκρούς στη Νιγηρία: Ποδοπατήθηκαν κατά τη διάρκεια φιλανθρωπικής εκδήλωσης",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-27T11:35:32.360Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/nea-tragodia-me-21-nekroys-sti-nigiria-podopatithikan-kata-ti-diarkeia-filanthropikis-ekdilosis"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
