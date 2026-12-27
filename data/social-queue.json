@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261227113532-news-nea-tragodia-me-21-nekroys-sti-nigiria-podopatithikan-kata-ti-diarkeia-filanthropikis-ekdilosis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/nea-tragodia-me-21-nekroys-sti-nigiria-podopatithikan-kata-ti-diarkeia-filanthropikis-ekdilosis",
-      "title": "Νέα τραγωδία με 21 νεκρούς στη Νιγηρία: Ποδοπατήθηκαν κατά τη διάρκεια φιλανθρωπικής εκδήλωσης",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/nigiria1.jpg",
-      "text": "Νέα τραγωδία με 21 νεκρούς στη Νιγηρία: Ποδοπατήθηκαν κατά τη διάρκεια φιλανθρωπικής εκδήλωσης",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-27T11:35:32.360Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/nea-tragodia-me-21-nekroys-sti-nigiria-podopatithikan-kata-ti-diarkeia-filanthropikis-ekdilosis"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261227113532-news-nea-tragodia-me-21-nekroys-sti-nigiria-podopatithikan-kata-ti-diarkeia-filanthropikis-ekdilosis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/nea-tragodia-me-21-nekroys-sti-nigiria-podopatithikan-kata-ti-diarkeia-filanthropikis-ekdilosis",
+      "title": "Νέα τραγωδία με 21 νεκρούς στη Νιγηρία: Ποδοπατήθηκαν κατά τη διάρκεια φιλανθρωπικής εκδήλωσης",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/nigiria1.jpg",
+      "text": "Νέα τραγωδία με 21 νεκρούς στη Νιγηρία: Ποδοπατήθηκαν κατά τη διάρκεια φιλανθρωπικής εκδήλωσης",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-27T11:35:32.360Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/nea-tragodia-me-21-nekroys-sti-nigiria-podopatithikan-kata-ti-diarkeia-filanthropikis-ekdilosis",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294902976156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294902976156174",
+          "at": "2026-12-27T11:35:51.397Z"
+        }
+      }
     },
     {
       "id": "20261227113351-news-pyrgos-diarriktes-mpoykaran-apo-anoichti-mpalkonoporta-spitioy-kai-eklepsan-kosmimata-axias-10-000-eyro-dyo-syllipseis",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122293907354156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293907354156174",
           "at": "2026-12-20T07:27:06.267Z"
-        }
-      }
-    },
-    {
-      "id": "20261219213258-news-to-kalytero-apovlito-einai-ayto-poy-den-dimioyrgithike-pote",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/apopseis/to-kalytero-apovlito-einai-ayto-poy-den-dimioyrgithike-pote",
-      "title": "Το καλύτερο απόβλητο είναι αυτό που δεν δημιουργήθηκε ποτέ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/chania-pole-limani.jpg",
-      "text": "Το καλύτερο απόβλητο είναι αυτό που δεν δημιουργήθηκε ποτέ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-19T21:32:58.680Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/apopseis/to-kalytero-apovlito-einai-ayto-poy-den-dimioyrgithike-pote",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293860968156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293860968156174",
-          "at": "2026-12-19T21:33:20.122Z"
         }
       }
     }
