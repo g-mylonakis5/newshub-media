@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261227113351-news-pyrgos-diarriktes-mpoykaran-apo-anoichti-mpalkonoporta-spitioy-kai-eklepsan-kosmimata-axias-10-000-eyro-dyo-syllipseis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/pyrgos-diarriktes-mpoykaran-apo-anoichti-mpalkonoporta-spitioy-kai-eklepsan-kosmimata-axias-10-000-eyro-dyo-syllipseis",
-      "title": "Πύργος: Διαρρήκτες μπούκαραν από ανοιχτή μπαλκονόπορτα σπιτιού και έκλεψαν κοσμήματα αξίας 10.000 ευρώ – Δύο συλλήψεις",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/kosmimata.jpg",
-      "text": "Πύργος: Διαρρήκτες μπούκαραν από ανοιχτή μπαλκονόπορτα σπιτιού και έκλεψαν κοσμήματα αξίας 10.000 ευρώ – Δύο συλλήψεις",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-27T11:33:51.678Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/pyrgos-diarriktes-mpoykaran-apo-anoichti-mpalkonoporta-spitioy-kai-eklepsan-kosmimata-axias-10-000-eyro-dyo-syllipseis"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261227113351-news-pyrgos-diarriktes-mpoykaran-apo-anoichti-mpalkonoporta-spitioy-kai-eklepsan-kosmimata-axias-10-000-eyro-dyo-syllipseis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/pyrgos-diarriktes-mpoykaran-apo-anoichti-mpalkonoporta-spitioy-kai-eklepsan-kosmimata-axias-10-000-eyro-dyo-syllipseis",
+      "title": "Πύργος: Διαρρήκτες μπούκαραν από ανοιχτή μπαλκονόπορτα σπιτιού και έκλεψαν κοσμήματα αξίας 10.000 ευρώ – Δύο συλλήψεις",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/kosmimata.jpg",
+      "text": "Πύργος: Διαρρήκτες μπούκαραν από ανοιχτή μπαλκονόπορτα σπιτιού και έκλεψαν κοσμήματα αξίας 10.000 ευρώ – Δύο συλλήψεις",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-27T11:33:51.678Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/pyrgos-diarriktes-mpoykaran-apo-anoichti-mpalkonoporta-spitioy-kai-eklepsan-kosmimata-axias-10-000-eyro-dyo-syllipseis",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294902820156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294902820156174",
+          "at": "2026-12-27T11:34:15.356Z"
+        }
+      }
     },
     {
       "id": "20261227112634-news-finos-film-to-apolaystiko-vinteo-anaskopisi-toy-2026-kai-to-sygkinitiko-antio-se-osoys-efygan",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122293860968156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293860968156174",
           "at": "2026-12-19T21:33:20.122Z"
-        }
-      }
-    },
-    {
-      "id": "20261219213148-news-opeka-pote-plironetai-to-elachisto-eggyimeno-eisodima-gia-ton-dekemvrio-toy-2026",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/opeka-pote-plironetai-to-elachisto-eggyimeno-eisodima-gia-ton-dekemvrio-toy-2026",
-      "title": "ΟΠΕΚΑ: Πότε πληρώνεται το ελάχιστο εγγυημένο εισόδημα για τον Δεκέμβριο του 2026",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/epidomata2.jpg",
-      "text": "ΟΠΕΚΑ: Πότε πληρώνεται το ελάχιστο εγγυημένο εισόδημα για τον Δεκέμβριο του 2026",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-19T21:31:48.219Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/oikonomia/opeka-pote-plironetai-to-elachisto-eggyimeno-eisodima-gia-ton-dekemvrio-toy-2026",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293860914156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293860914156174",
-          "at": "2026-12-19T21:32:09.792Z"
         }
       }
     }
