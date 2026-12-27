@@ -1,5 +1,17 @@
 [
   {
+    "id": "eyvoia-katolisthiseis-kai-ptoseis-plimmyres-apo-tin-kakokairia",
+    "title": "Εύβοια: Κατολισθήσεις και πτώσεις πλημμύρες από την κακοκαιρία",
+    "url": "https://www.newshub.gr/el/ellada/eyvoia-katolisthiseis-kai-ptoseis-plimmyres-apo-tin-kakokairia",
+    "date": "2026-12-27T09:10:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/evoia4-1200x675.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/27-12/evoia4-1200x675.jpg",
+    "summary": "Ολονύχτια μάχη με τις συνέπειες της κακοκαιρίας έδωσαν τα συνεργεία στην Εύβοια, προκειμένου να διατηρήσουν ανοιχτούς τους δρόμους από τις συνεχείς κατολισθή...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "gripi-kai-koronoios-saronoyn-ti-chora-se-exarsi-gia-akoma-20-imeres-ayxanontai-oi-eisagoges-sta-nosokomeia",
     "title": "Γρίπη και κορωνοϊός «σαρώνουν» τη χώρα-Σε έξαρση για ακόμα 20 ημέρες, αυξάνονται οι εισαγωγές στα νοσοκομεία",
     "url": "https://www.newshub.gr/el/ygeia/gripi-kai-koronoios-saronoyn-ti-chora-se-exarsi-gia-akoma-20-imeres-ayxanontai-oi-eisagoges-sta-nosokomeia",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/27-12/nosokomeio-diadromos-genike-kale.jpg",
     "summary": "Σημαντική έξαρση της γρίπης, κυρίως τύπου Α, αλλά και του κορωνοϊού καταγράφεται αυτή την περίοδο σε ολόκληρη την χώρα ενώ οι επιστήμονες εκτιμούν πως η κατά...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "sto-nosokomeio-me-pneymonia-o-vyron-polydoras",
@@ -141,7 +153,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/27-12/agroau.jpg",
     "summary": "Ανοιχτά θα είναι σήμερα, Κυριακή 27 Δεκεμβρίου, τα εμπορικά καταστήματα, τα εμπορικά κέντρα και αρκετά σούπερ μάρκετ, καθώς η αγορά επιστρέφει σε εορταστικού...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "irakleio-aytokinito-tylichthike-stis-floges-en-kinisei",
@@ -7212,18 +7224,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/fb492016-df88-4b2d-824c-7401eb38a24e.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/21-12/fb492016-df88-4b2d-824c-7401eb38a24e.jpg",
     "summary": "Ολοκληρώθηκαν οι εργασίες τοποθέτησης δύο στεγάστρων περιμετρικά των κολυμβητικών δεξαμενών του Δημοτικού Κολυμβητηρίου Χανίων. Τα στέγαστρα, μήκους 15 μέτρω...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "gia-forodiafygi-elegchetai-i-mpartselona-sto-epikentro-o-aderfos-toy-mesi",
-    "title": "Για φοροδιαφυγή ελέγχεται η Μπαρτσελόνα – Στο επίκεντρο ο αδερφός του Μέσι",
-    "url": "https://www.newshub.gr/el/athlitika/gia-forodiafygi-elegchetai-i-mpartselona-sto-epikentro-o-aderfos-toy-mesi",
-    "date": "2026-12-21T21:24:00.000Z",
-    "category": "Αθλητικά",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/messi-2-692x461.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/21-12/messi-2-692x461.jpg",
-    "summary": "Νέα δικαστική υπόθεση καλείται να αντιμετωπίσει η Μπαρτσελόνα, καθώς η Εισαγγελία της Βαρκελώνης άσκησε δίωξη σε βάρος του συλλόγου, πρώην διοικητικών στελεχ...",
     "author": null,
     "featured": false
   },
