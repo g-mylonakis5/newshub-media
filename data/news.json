@@ -9,6 +9,18 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/27-12/ekab-bradyxe.jpg",
     "summary": "Στο νοσοκομείο Παίδων «Αγλαΐα Κυριακού» μεταφέρθηκε το βράδυ του Σαββάτου 26 Δεκεμβρίου μια 15χρονη, η οποία εντοπίστηκε λιπόθυμη στην οδό Βασιλί...",
     "author": null,
+    "featured": false
+  },
+  {
+    "id": "kriti-nea-tragodia-me-treis-nekroys-metanastes-se-lemvo-notia-tis-ierapetras",
+    "title": "Κρήτη: Νέα τραγωδία με τρείς νεκρούς μετανάστες σε λέμβο νότια της Ιεράπετρας",
+    "url": "https://www.newshub.gr/el/kriti/kriti-nea-tragodia-me-treis-nekroys-metanastes-se-lemvo-notia-tis-ierapetras",
+    "date": "2026-12-27T12:00:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/metanastes-ploio.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/27-12/metanastes-ploio.jpg",
+    "summary": "Μία ακόμη τραγωδία εκτυλίχθηκε στα νότια της Κρήτης, καθώς τρείς μετανάστες περισυνελέγησαν χωρίς τις αισθήσεις τους κατά τη διάρκεια επιχείρησης διάσωσης νό...",
+    "author": null,
     "featured": true
   },
   {
@@ -7208,18 +7220,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/sxoleio.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/22-12/sxoleio.jpg",
     "summary": "Λήγει η προθεσμία σήμερα (22.12.2026) για την υποβολή αιτήσεων &ndash; δηλώσεων συμμετοχής στις Πανελλήνιες για το 2027. Όσοι μαθητές των ΓΕΛ ή των ΕΠΑΛ επιθ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "m-karamalakis-ergazomenoi-me-anapiria-ston-dimo-kai-sti-depanal-kamia-ekkremotita-na-mi-chathei-sti-metavasi-ston-grypa",
-    "title": "Μ. Καραμαλάκης: Εργαζόμενοι με αναπηρία στον Δήμο και στη ΔΕΠΑΝΑΛ-Καμία εκκρεμότητα να μη χαθεί στη μετάβαση στον «Γρύπα»",
-    "url": "https://www.newshub.gr/el/kriti/m-karamalakis-ergazomenoi-me-anapiria-ston-dimo-kai-sti-depanal-kamia-ekkremotita-na-mi-chathei-sti-metavasi-ston-grypa",
-    "date": "2026-12-22T06:45:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/karamalakis.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/22-12/karamalakis.jpg",
-    "summary": "«Ο φορέας αλλάζει όνομα&middot; οι εκκρεμότητες δεν πρέπει να χαθούν στη διαδρομή.»\r\n\r\nΜε αυτή τη διαπίστωση, ο επικεφαλής της παράταξης «Η...",
     "author": null,
     "featured": false
   },
