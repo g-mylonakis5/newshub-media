@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261227124904-news-ipa-oi-epicheiriseis-synechizoyn-na-ayxanoyn-tis-times-kai-oi-katanalotes-plironoyn",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/ipa-oi-epicheiriseis-synechizoyn-na-ayxanoyn-tis-times-kai-oi-katanalotes-plironoyn",
+      "title": "ΗΠΑ: Οι επιχειρήσεις συνεχίζουν να αυξάνουν τις τιμές – Και οι καταναλωτές πληρώνουν",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/rtnntyn.jpg",
+      "text": "ΗΠΑ: Οι επιχειρήσεις συνεχίζουν να αυξάνουν τις τιμές – Και οι καταναλωτές πληρώνουν",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-27T12:49:04.586Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/ipa-oi-epicheiriseis-synechizoyn-na-ayxanoyn-tis-times-kai-oi-katanalotes-plironoyn"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
