@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261227120023-news-cnn-turk-ypostirizei-oti-oloklirothike-i-proti-fasi-tis-metaforas-ton-toyrkikon-s-400-stin-indonisia",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/cnn-turk-ypostirizei-oti-oloklirothike-i-proti-fasi-tis-metaforas-ton-toyrkikon-s-400-stin-indonisia",
+      "title": "Cnn Turk: Υποστηρίζει ότι ολοκληρώθηκε η πρώτη φάση της μεταφοράς των τουρκικών S-400 στην Ινδονησία",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/s400-new.jpg",
+      "text": "Cnn Turk: Υποστηρίζει ότι ολοκληρώθηκε η πρώτη φάση της μεταφοράς των τουρκικών S-400 στην Ινδονησία",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-27T12:00:23.044Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/cnn-turk-ypostirizei-oti-oloklirothike-i-proti-fasi-tis-metaforas-ton-toyrkikon-s-400-stin-indonisia"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
