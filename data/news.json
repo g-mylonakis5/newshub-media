@@ -1,5 +1,17 @@
 [
   {
+    "id": "kriti-54chroni-egine-mitera-gia-proti-fora-ta-ochto-chronia-prospatheias-kai-i-elpida-poy-egine-zoi",
+    "title": "Κρήτη: 54χρονη έγινε μητέρα για πρώτη φορά – Τα οχτώ χρόνια προσπάθειας και η ελπίδα που έγινε ζωή",
+    "url": "https://www.newshub.gr/el/kriti/kriti-54chroni-egine-mitera-gia-proti-fora-ta-ochto-chronia-prospatheias-kai-i-elpida-poy-egine-zoi",
+    "date": "2026-12-27T15:11:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/moro.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/27-12/moro.jpg",
+    "summary": "Πέντε προσπάθειες εξωσωματικής, οκτώ χρόνια αναμονής, πίστη και επιμονή. Η 54χρονη γναθοχειρουργός από το Ηράκλειο έγινε μητέρα για πρώτη φορά, αξιοποιώντας ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "trikala-ti-eklepsan-oi-enoploi-me-ta-kalasnikof-sta-ellinika-galaktokomeia-to-aproopto-poy-paraligo-na-toys-prodosei",
     "title": "Τρίκαλα: Τι έκλεψαν οι ένοπλοι με τα καλάσνικοφ στα Ελληνικά Γαλακτοκομεία – Το απρόοπτο που παραλίγο να τους προδώσει",
     "url": "https://www.newshub.gr/el/ellada/trikala-ti-eklepsan-oi-enoploi-me-ta-kalasnikof-sta-ellinika-galaktokomeia-to-aproopto-poy-paraligo-na-toys-prodosei",
@@ -57,7 +69,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/26-12/elaioparagogoi-ladi.jpg",
     "summary": "Στο επίκεντρο η εκτόξευση του κόστους καλλιέργειας, οι πιεσμένες τιμές του ελαιολάδου και η ανάγκη άμεσων μέτρων στήριξης. Στη συνεδρίαση έχουν προσκληθεί βο...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "farmakeio-aytokinitoy-ypochreotiko-to-neo-kit-apo-1i-ianoyarioy",
@@ -7208,18 +7220,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/pnigmos.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/22-12/pnigmos.jpg",
     "summary": "Ακέφαλη ήταν η σορός που εντοπίστηκε αργά το μεσημέρι της Δευτέρας στη θαλάσσια περιοχή κοντά στην προβλήτα του Κολυμβαρίου (ΔΕΙΤΕ ΕΔΩ).\r\n\r\nΌπως έχει γράψει ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "irakleio-nekros-skylos-entopistike-stis-ekvoles-toy-giofyroy",
-    "title": "Ηράκλειο: Νεκρός σκύλος εντοπίστηκε στις εκβολές του Γιοφύρου",
-    "url": "https://www.newshub.gr/el/kriti/irakleio-nekros-skylos-entopistike-stis-ekvoles-toy-giofyroy",
-    "date": "2026-12-22T08:30:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/limeniko-soma-ich.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/22-12/limeniko-soma-ich.jpg",
-    "summary": "Νεκρός σκύλος εντοπίστηκε το απόγευμα της Δευτέρας σε βραχώδες σημείο στις εκβολές του Γιόφυρου στο Ηράκλειο.\r\n\r\nΣύμφωνα με την ενημέρωση του Λιμενικού Σώματ...",
     "author": null,
     "featured": false
   },
