@@ -1,86 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261227100927-news-prokatavoli-foroy-ta-ofeli-apo-ti-meiosi-10",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/prokatavoli-foroy-ta-ofeli-apo-ti-meiosi-10",
-      "title": "Προκαταβολή φόρου: Τα οφέλη από τη μείωση 10%",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/euro-agroteesss.jpg",
-      "text": "Προκαταβολή φόρου: Τα οφέλη από τη μείωση 10%",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-27T10:09:27.340Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/prokatavoli-foroy-ta-ofeli-apo-ti-meiosi-10"
-    },
-    {
-      "id": "20261227100908-news-efyge-apo-ti-zoi-o-paylos-myridakis-mia-akomi-lyra-tis-kritis-sigise-vinteo",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/efyge-apo-ti-zoi-o-paylos-myridakis-mia-akomi-lyra-tis-kritis-sigise-vinteo",
-      "title": "«Έφυγε» από τη ζωή ο Παύλος Μυριδάκης - Μια ακόμη λύρα της Κρήτης σίγησε... (Βίντεο)",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/hqdefault.jpg",
-      "text": "«Έφυγε» από τη ζωή ο Παύλος Μυριδάκης - Μια ακόμη λύρα της Κρήτης σίγησε... (Βίντεο)",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-27T10:09:08.073Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/efyge-apo-ti-zoi-o-paylos-myridakis-mia-akomi-lyra-tis-kritis-sigise-vinteo"
-    },
-    {
-      "id": "20261227100847-news-to-black-out-ae-polles-geitonies-sto-irakleio-prokalese-tin-paremvasi-toy-m-karamalaki-ti-episimainei-pros-ti-dimotiki-archi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/to-black-out-ae-polles-geitonies-sto-irakleio-prokalese-tin-paremvasi-toy-m-karamalaki-ti-episimainei-pros-ti-dimotiki-archi",
-      "title": "Το Black Out αε πολλές γειτονιές στο Ηράκλειο προκάλεσε την παρέμβαση του Μ. Καραμαλάκη - Τι επισημαίνει προς τη Δημοτική Αρχή",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/img_5203-scaled.jpg",
-      "text": "Το Black Out αε πολλές γειτονιές στο Ηράκλειο προκάλεσε την παρέμβαση του Μ. Καραμαλάκη - Τι επισημαίνει προς τη Δημοτική Αρχή",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-27T10:08:47.091Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/to-black-out-ae-polles-geitonies-sto-irakleio-prokalese-tin-paremvasi-toy-m-karamalaki-ti-episimainei-pros-ti-dimotiki-archi"
-    },
-    {
-      "id": "20261227100820-news-sklavenitis-epese-to-e-shop-meta-apo-epithesi-chakers-dierreysan-stoicheia-pelaton-ti-leei-i-etaireia",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/sklavenitis-epese-to-e-shop-meta-apo-epithesi-chakers-dierreysan-stoicheia-pelaton-ti-leei-i-etaireia",
-      "title": "Σκλαβενίτης: «Έπεσε» το E-shop, μετά από επίθεση χάκερς, διέρρευσαν στοιχεία πελατών – Τι λέει η εταιρεία",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/sklavenitis-1166x800.jpg",
-      "text": "Σκλαβενίτης: «Έπεσε» το E-shop, μετά από επίθεση χάκερς, διέρρευσαν στοιχεία πελατών – Τι λέει η εταιρεία",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-27T10:08:20.924Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/sklavenitis-epese-to-e-shop-meta-apo-epithesi-chakers-dierreysan-stoicheia-pelaton-ti-leei-i-etaireia"
-    },
-    {
-      "id": "20261227100806-news-kriti-dyskoles-epicheiriseis-diasosis-metanaston-poy-apovivazontai-se-apokrimna-simeia-kai-vrachia",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/kriti-dyskoles-epicheiriseis-diasosis-metanaston-poy-apovivazontai-se-apokrimna-simeia-kai-vrachia",
-      "title": "Κρήτη: Δύσκολες επιχειρήσεις διάσωσης μεταναστών που αποβιβάζονται σε απόκρημνα σημεία και βράχια",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/ntnn.jpg",
-      "text": "Κρήτη: Δύσκολες επιχειρήσεις διάσωσης μεταναστών που αποβιβάζονται σε απόκρημνα σημεία και βράχια",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-27T10:08:06.959Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/kriti-dyskoles-epicheiriseis-diasosis-metanaston-poy-apovivazontai-se-apokrimna-simeia-kai-vrachia"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -95,6 +15,121 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261227100927-news-prokatavoli-foroy-ta-ofeli-apo-ti-meiosi-10",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/prokatavoli-foroy-ta-ofeli-apo-ti-meiosi-10",
+      "title": "Προκαταβολή φόρου: Τα οφέλη από τη μείωση 10%",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/euro-agroteesss.jpg",
+      "text": "Προκαταβολή φόρου: Τα οφέλη από τη μείωση 10%",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-27T10:09:27.340Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/prokatavoli-foroy-ta-ofeli-apo-ti-meiosi-10",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294895674156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294895674156174",
+          "at": "2026-12-27T10:10:06.979Z"
+        }
+      }
+    },
+    {
+      "id": "20261227100908-news-efyge-apo-ti-zoi-o-paylos-myridakis-mia-akomi-lyra-tis-kritis-sigise-vinteo",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/efyge-apo-ti-zoi-o-paylos-myridakis-mia-akomi-lyra-tis-kritis-sigise-vinteo",
+      "title": "«Έφυγε» από τη ζωή ο Παύλος Μυριδάκης - Μια ακόμη λύρα της Κρήτης σίγησε... (Βίντεο)",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/hqdefault.jpg",
+      "text": "«Έφυγε» από τη ζωή ο Παύλος Μυριδάκης - Μια ακόμη λύρα της Κρήτης σίγησε... (Βίντεο)",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-27T10:09:08.073Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/efyge-apo-ti-zoi-o-paylos-myridakis-mia-akomi-lyra-tis-kritis-sigise-vinteo",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294895692156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294895692156174",
+          "at": "2026-12-27T10:10:11.344Z"
+        }
+      }
+    },
+    {
+      "id": "20261227100847-news-to-black-out-ae-polles-geitonies-sto-irakleio-prokalese-tin-paremvasi-toy-m-karamalaki-ti-episimainei-pros-ti-dimotiki-archi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/to-black-out-ae-polles-geitonies-sto-irakleio-prokalese-tin-paremvasi-toy-m-karamalaki-ti-episimainei-pros-ti-dimotiki-archi",
+      "title": "Το Black Out αε πολλές γειτονιές στο Ηράκλειο προκάλεσε την παρέμβαση του Μ. Καραμαλάκη - Τι επισημαίνει προς τη Δημοτική Αρχή",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/img_5203-scaled.jpg",
+      "text": "Το Black Out αε πολλές γειτονιές στο Ηράκλειο προκάλεσε την παρέμβαση του Μ. Καραμαλάκη - Τι επισημαίνει προς τη Δημοτική Αρχή",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-27T10:08:47.091Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/to-black-out-ae-polles-geitonies-sto-irakleio-prokalese-tin-paremvasi-toy-m-karamalaki-ti-episimainei-pros-ti-dimotiki-archi",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294895704156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294895704156174",
+          "at": "2026-12-27T10:10:14.774Z"
+        }
+      }
+    },
+    {
+      "id": "20261227100820-news-sklavenitis-epese-to-e-shop-meta-apo-epithesi-chakers-dierreysan-stoicheia-pelaton-ti-leei-i-etaireia",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/sklavenitis-epese-to-e-shop-meta-apo-epithesi-chakers-dierreysan-stoicheia-pelaton-ti-leei-i-etaireia",
+      "title": "Σκλαβενίτης: «Έπεσε» το E-shop, μετά από επίθεση χάκερς, διέρρευσαν στοιχεία πελατών – Τι λέει η εταιρεία",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/sklavenitis-1166x800.jpg",
+      "text": "Σκλαβενίτης: «Έπεσε» το E-shop, μετά από επίθεση χάκερς, διέρρευσαν στοιχεία πελατών – Τι λέει η εταιρεία",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-27T10:08:20.924Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/sklavenitis-epese-to-e-shop-meta-apo-epithesi-chakers-dierreysan-stoicheia-pelaton-ti-leei-i-etaireia",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294895728156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294895728156174",
+          "at": "2026-12-27T10:10:18.191Z"
+        }
+      }
+    },
+    {
+      "id": "20261227100806-news-kriti-dyskoles-epicheiriseis-diasosis-metanaston-poy-apovivazontai-se-apokrimna-simeia-kai-vrachia",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/kriti-dyskoles-epicheiriseis-diasosis-metanaston-poy-apovivazontai-se-apokrimna-simeia-kai-vrachia",
+      "title": "Κρήτη: Δύσκολες επιχειρήσεις διάσωσης μεταναστών που αποβιβάζονται σε απόκρημνα σημεία και βράχια",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/ntnn.jpg",
+      "text": "Κρήτη: Δύσκολες επιχειρήσεις διάσωσης μεταναστών που αποβιβάζονται σε απόκρημνα σημεία και βράχια",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-27T10:08:06.959Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/kriti-dyskoles-epicheiriseis-diasosis-metanaston-poy-apovivazontai-se-apokrimna-simeia-kai-vrachia",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294895758156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294895758156174",
+          "at": "2026-12-27T10:10:21.597Z"
+        }
+      }
     },
     {
       "id": "20261226214021-news-antetokoynmpo-enas-kalos-tropos-gia-na-parameinoyme-tapeinoi-kai-na-doylepsoyme",
@@ -4548,121 +4583,6 @@
           "id": "202690759587075_122293835684156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293835684156174",
           "at": "2026-12-19T17:36:25.334Z"
-        }
-      }
-    },
-    {
-      "id": "20261219173439-news-irakleio-i-ypercheilisi-sto-fragma-aposelemi-odigei-se-ayxisi-tis-parochis-neroy-kai-se-kleisimo-geotriseon-1",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/irakleio-i-ypercheilisi-sto-fragma-aposelemi-odigei-se-ayxisi-tis-parochis-neroy-kai-se-kleisimo-geotriseon-1",
-      "title": "Ηράκλειο: Η υπερχείλιση στο Φράγμα Αποσελέμη, οδηγεί σε αύξηση της παροχής νερού και σε κλείσιμο γεωτρήσεων",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/aposelemes-nero.jpg",
-      "text": "Ηράκλειο: Η υπερχείλιση στο Φράγμα Αποσελέμη, οδηγεί σε αύξηση της παροχής νερού και σε κλείσιμο γεωτρήσεων",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-19T17:34:39.534Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/irakleio-i-ypercheilisi-sto-fragma-aposelemi-odigei-se-ayxisi-tis-parochis-neroy-kai-se-kleisimo-geotriseon-1",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293835504156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293835504156174",
-          "at": "2026-12-19T17:35:02.291Z"
-        }
-      }
-    },
-    {
-      "id": "20261219173423-news-alexis-tsipras-symparataxi-gia-ti-logodosia-apenanti-sto-foro-diafthoras-pente-desmeyseis-gia-ti-diafaneia",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/alexis-tsipras-symparataxi-gia-ti-logodosia-apenanti-sto-foro-diafthoras-pente-desmeyseis-gia-ti-diafaneia",
-      "title": "Αλέξης Τσίπρας: Συμπαράταξη για τη λογοδοσία απέναντι στο «φόρο διαφθοράς», πέντε δεσμεύσεις για τη διαφάνεια",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/maketa-tsipras.jpg",
-      "text": "Αλέξης Τσίπρας: Συμπαράταξη για τη λογοδοσία απέναντι στο «φόρο διαφθοράς», πέντε δεσμεύσεις για τη διαφάνεια",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-19T17:34:23.882Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/alexis-tsipras-symparataxi-gia-ti-logodosia-apenanti-sto-foro-diafthoras-pente-desmeyseis-gia-ti-diafaneia",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293835516156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293835516156174",
-          "at": "2026-12-19T17:35:05.828Z"
-        }
-      }
-    },
-    {
-      "id": "20261219154403-news-apokryptografisan-me-techniti-noimosyni-vavyloniako-epos-3-000-eton-kai-apokalypsan-to-katastrofiko-schedio-enos-theoy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/istoria-politismos/apokryptografisan-me-techniti-noimosyni-vavyloniako-epos-3-000-eton-kai-apokalypsan-to-katastrofiko-schedio-enos-theoy",
-      "title": "Αποκρυπτογράφησαν με Τεχνητή Νοημοσύνη βαβυλωνιακό έπος 3.000 ετών και αποκάλυψαν το καταστροφικό σχέδιο ενός θεού",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/babylona-epos1.jpg",
-      "text": "Αποκρυπτογράφησαν με Τεχνητή Νοημοσύνη βαβυλωνιακό έπος 3.000 ετών και αποκάλυψαν το καταστροφικό σχέδιο ενός θεού",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-19T15:44:03.453Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/istoria-politismos/apokryptografisan-me-techniti-noimosyni-vavyloniako-epos-3-000-eton-kai-apokalypsan-to-katastrofiko-schedio-enos-theoy",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293824338156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293824338156174",
-          "at": "2026-12-19T15:44:24.164Z"
-        }
-      }
-    },
-    {
-      "id": "20261219122802-news-pothen-esches-eos-tis-14-ianoyarioy-anoichti-i-platforma-meta-tis-kyvernoepitheseis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/pothen-esches-eos-tis-14-ianoyarioy-anoichti-i-platforma-meta-tis-kyvernoepitheseis",
-      "title": "Πόθεν έσχες: Έως τις 14 Ιανουαρίου ανοιχτή η πλατφόρμα μετά τις κυβερνοεπιθέσεις",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/ypologismoi-pothen-esches.jpg",
-      "text": "Πόθεν έσχες: Έως τις 14 Ιανουαρίου ανοιχτή η πλατφόρμα μετά τις κυβερνοεπιθέσεις",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-19T12:28:02.431Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/pothen-esches-eos-tis-14-ianoyarioy-anoichti-i-platforma-meta-tis-kyvernoepitheseis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293803338156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293803338156174",
-          "at": "2026-12-19T12:28:24.123Z"
-        }
-      }
-    },
-    {
-      "id": "20261219122540-news-tromos-se-synaylia-stin-kolomvia-drone-me-ekriktika-epese-pano-se-theates-traymatistikan-63-atoma",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/tromos-se-synaylia-stin-kolomvia-drone-me-ekriktika-epese-pano-se-theates-traymatistikan-63-atoma",
-      "title": "Τρόμος σε συναυλία στην Κολομβία: Drone με εκρηκτικά έπεσε πάνω σε θεατές, τραυματίστηκαν 63 άτομα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/kolo.jpg",
-      "text": "Τρόμος σε συναυλία στην Κολομβία: Drone με εκρηκτικά έπεσε πάνω σε θεατές, τραυματίστηκαν 63 άτομα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-19T12:25:40.210Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/tromos-se-synaylia-stin-kolomvia-drone-me-ekriktika-epese-pano-se-theates-traymatistikan-63-atoma",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293802996156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293802996156174",
-          "at": "2026-12-19T12:26:00.703Z"
         }
       }
     }
