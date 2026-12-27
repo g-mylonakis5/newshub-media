@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261227112535-news-krisimo-dekapenthimero-gia-tis-telikes-apofaseis-tramp-gia-tin-koyva-senaria-apo-stratiotiki-eos-oikonomiki-piesi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/krisimo-dekapenthimero-gia-tis-telikes-apofaseis-tramp-gia-tin-koyva-senaria-apo-stratiotiki-eos-oikonomiki-piesi",
+      "title": "Κρίσιμο δεκαπενθήμερο για τις τελικές αποφάσεις Τραμπ για την Κούβα – Σενάρια από στρατιωτική έως οικονομική πίεση",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/cuba-1-768x512-1-1.jpg",
+      "text": "Κρίσιμο δεκαπενθήμερο για τις τελικές αποφάσεις Τραμπ για την Κούβα – Σενάρια από στρατιωτική έως οικονομική πίεση",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-27T11:25:35.895Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/krisimo-dekapenthimero-gia-tis-telikes-apofaseis-tramp-gia-tin-koyva-senaria-apo-stratiotiki-eos-oikonomiki-piesi"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
