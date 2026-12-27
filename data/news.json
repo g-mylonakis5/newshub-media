@@ -1,5 +1,17 @@
 [
   {
+    "id": "kriti-se-etoimotita-kai-simera-i-politiki-prostasia-gia-ta-entona-kairika-fainomena",
+    "title": "Κρήτη; Σε ετοιμότητα και σήμερα η Πολιτική Προστασία για τα έντονα καιρικά φαινόμενα - Η πρόγνωση του καιρού",
+    "url": "https://www.newshub.gr/el/kriti/kriti-se-etoimotita-kai-simera-i-politiki-prostasia-gia-ta-entona-kairika-fainomena",
+    "date": "2026-12-27T05:00:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/kakokairia-intimenews-768x480.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/27-12/kakokairia-intimenews-768x480.jpg",
+    "summary": "Σε κατάσταση κινητοποίησης (Red Code) εχει τεθεί από χθες η Περιφέρεια Κρήτης, καθώς σύμφωνα με το Έκτακτο Δελτίο Επιδείνωσης Καιρού που εκδόθηκε από τη...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "cheimerines-ekptoseis-2027-pote-xekinoyn-poies-kyriakes-tha-einai-anoichta-ta-emporika-katastimata",
     "title": "Χειμερινές εκπτώσεις 2027: Πότε ξεκινούν, ποιες Κυριακές θα είναι ανοιχτά τα εμπορικά καταστήματα",
     "url": "https://www.newshub.gr/el/oikonomia/cheimerines-ekptoseis-2027-pote-xekinoyn-poies-kyriakes-tha-einai-anoichta-ta-emporika-katastimata",
@@ -177,7 +189,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/27-12/trochaio-autokineto-mechanaki.jpg",
     "summary": "Λίγο πριν την εκπνοή του χρόνου η Κρήτη μετρά τις πληγές της στην άσφαλτο, καταγράφοντας φέτος 42 συνολικά νεκρούς από τροχαία (σύμφωνα με τα τελευταία στοιχ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "saoydiki-aravia-dyo-nekroi-kai-24-traymaties-apo-thraysmata-pyrayloy-ton-choythi-poy-anachaitistike",
@@ -7208,18 +7220,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/ekab-pyrosbestikh.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/21-12/ekab-pyrosbestikh.jpg",
     "summary": "Έντονη ήταν η κινητοποίηση των αρχών εξαιτίας μιας σορού που εντοπίστηκε σε περιοχή της Κρήτης.\r\n\r\nΣύμφωνα με πληροφορίες του newshub.gr όλα συνέβησαν αργά τ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "p-marinakis-gia-diki-ypoklopon-ola-sto-fos-kamia-sygkalypsi-kamia-mystiki-ypiresia-den-dimosiopoiei-ta-mesa-poy-echei-gia-na-kanei-ti-doyleia-tis",
-    "title": "Π. Μαρινάκης για δίκη υποκλοπών: «Όλα στο φως, καμία συγκάλυψη, καμία μυστική υπηρεσία δεν δημοσιοποιεί τα μέσα που έχει για να κάνει τη δουλειά της»",
-    "url": "https://www.newshub.gr/el/ellada/p-marinakis-gia-diki-ypoklopon-ola-sto-fos-kamia-sygkalypsi-kamia-mystiki-ypiresia-den-dimosiopoiei-ta-mesa-poy-echei-gia-na-kanei-ti-doyleia-tis",
-    "date": "2026-12-21T17:22:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/maketa-marinakis-mega.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/21-12/maketa-marinakis-mega.jpg",
-    "summary": "Στη φράση «όλα στο φως, εμείς δεν λέμε να γίνει οποιαδήποτε συγκάλυψη»  συμπυκνώνεται η θέση της κυβέρνησης για τις εξελίξεις στην υπόθεση τ...",
     "author": null,
     "featured": false
   },
