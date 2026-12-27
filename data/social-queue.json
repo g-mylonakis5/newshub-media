@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261227112312-news-epidimia-empola-sti-ld-kongko-o-arithmos-ton-nekron-xeperna-toys-7-000",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/epidimia-empola-sti-ld-kongko-o-arithmos-ton-nekron-xeperna-toys-7-000",
+      "title": "Επιδημία Έμπολα στη ΛΔ Κονγκό: Ο αριθμός των νεκρών ξεπερνά τους 7.000",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/ebola1.jpg",
+      "text": "Επιδημία Έμπολα στη ΛΔ Κονγκό: Ο αριθμός των νεκρών ξεπερνά τους 7.000",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-27T11:23:12.928Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/epidimia-empola-sti-ld-kongko-o-arithmos-ton-nekron-xeperna-toys-7-000"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
