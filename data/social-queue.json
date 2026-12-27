@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261227100908-news-efyge-apo-ti-zoi-o-paylos-myridakis-mia-akomi-lyra-tis-kritis-sigise-vinteo",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/efyge-apo-ti-zoi-o-paylos-myridakis-mia-akomi-lyra-tis-kritis-sigise-vinteo",
+      "title": "«Έφυγε» από τη ζωή ο Παύλος Μυριδάκης - Μια ακόμη λύρα της Κρήτης σίγησε... (Βίντεο)",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/hqdefault.jpg",
+      "text": "«Έφυγε» από τη ζωή ο Παύλος Μυριδάκης - Μια ακόμη λύρα της Κρήτης σίγησε... (Βίντεο)",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-27T10:09:08.073Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/efyge-apo-ti-zoi-o-paylos-myridakis-mia-akomi-lyra-tis-kritis-sigise-vinteo"
+    },
+    {
       "id": "20261227100847-news-to-black-out-ae-polles-geitonies-sto-irakleio-prokalese-tin-paremvasi-toy-m-karamalaki-ti-episimainei-pros-ti-dimotiki-archi",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/kriti/to-black-out-ae-polles-geitonies-sto-irakleio-prokalese-tin-paremvasi-toy-m-karamalaki-ti-episimainei-pros-ti-dimotiki-archi",
