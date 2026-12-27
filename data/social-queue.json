@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261227120023-news-cnn-turk-ypostirizei-oti-oloklirothike-i-proti-fasi-tis-metaforas-ton-toyrkikon-s-400-stin-indonisia",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/cnn-turk-ypostirizei-oti-oloklirothike-i-proti-fasi-tis-metaforas-ton-toyrkikon-s-400-stin-indonisia",
-      "title": "Cnn Turk: Υποστηρίζει ότι ολοκληρώθηκε η πρώτη φάση της μεταφοράς των τουρκικών S-400 στην Ινδονησία",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/s400-new.jpg",
-      "text": "Cnn Turk: Υποστηρίζει ότι ολοκληρώθηκε η πρώτη φάση της μεταφοράς των τουρκικών S-400 στην Ινδονησία",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-27T12:00:23.044Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/cnn-turk-ypostirizei-oti-oloklirothike-i-proti-fasi-tis-metaforas-ton-toyrkikon-s-400-stin-indonisia"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261227120023-news-cnn-turk-ypostirizei-oti-oloklirothike-i-proti-fasi-tis-metaforas-ton-toyrkikon-s-400-stin-indonisia",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/cnn-turk-ypostirizei-oti-oloklirothike-i-proti-fasi-tis-metaforas-ton-toyrkikon-s-400-stin-indonisia",
+      "title": "Cnn Turk: Υποστηρίζει ότι ολοκληρώθηκε η πρώτη φάση της μεταφοράς των τουρκικών S-400 στην Ινδονησία",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/s400-new.jpg",
+      "text": "Cnn Turk: Υποστηρίζει ότι ολοκληρώθηκε η πρώτη φάση της μεταφοράς των τουρκικών S-400 στην Ινδονησία",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-27T12:00:23.044Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/cnn-turk-ypostirizei-oti-oloklirothike-i-proti-fasi-tis-metaforas-ton-toyrkikon-s-400-stin-indonisia",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294904734156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294904734156174",
+          "at": "2026-12-27T12:00:42.100Z"
+        }
+      }
     },
     {
       "id": "20261227113532-news-nea-tragodia-me-21-nekroys-sti-nigiria-podopatithikan-kata-ti-diarkeia-filanthropikis-ekdilosis",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122293907324156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293907324156174",
           "at": "2026-12-20T07:27:02.860Z"
-        }
-      }
-    },
-    {
-      "id": "20261220072611-video-9m58Im2CbVU",
-      "kind": "video",
-      "ref": "9m58Im2CbVU",
-      "title": "Γιώργος Αϋφαντής: Σκάνδαλα & συνταγματική εκτροπή ο βίος της κυβέρνησης που πλέον αμύνεται με ψέματα",
-      "image": "https://i.ytimg.com/vi/9m58Im2CbVU/maxresdefault.jpg",
-      "text": "Γιώργος Αϋφαντής: Σκάνδαλα & συνταγματική εκτροπή ο βίος της κυβέρνησης που πλέον αμύνεται με ψέματα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-20T07:26:11.842Z",
-      "by": "",
-      "link": "https://newshubmedia.gr/video/9m58Im2CbVU-giorgos-ayfantis-skandala-syntagmatiki-ektropi-o-vios",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293907354156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293907354156174",
-          "at": "2026-12-20T07:27:06.267Z"
         }
       }
     }
