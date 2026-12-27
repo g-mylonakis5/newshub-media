@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261227101140-news-poia-chrei-toy-efka-diagrafontai-apo-tin-1i-ianoyarioy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/poia-chrei-toy-efka-diagrafontai-apo-tin-1i-ianoyarioy",
-      "title": "Ποια χρέη του ΕΦΚΑ διαγράφονται από την 1η Ιανουαρίου",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/ephoria-phorlo.jpg",
-      "text": "Ποια χρέη του ΕΦΚΑ διαγράφονται από την 1η Ιανουαρίου",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-27T10:11:40.422Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/poia-chrei-toy-efka-diagrafontai-apo-tin-1i-ianoyarioy"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261227101140-news-poia-chrei-toy-efka-diagrafontai-apo-tin-1i-ianoyarioy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/poia-chrei-toy-efka-diagrafontai-apo-tin-1i-ianoyarioy",
+      "title": "Ποια χρέη του ΕΦΚΑ διαγράφονται από την 1η Ιανουαρίου",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/ephoria-phorlo.jpg",
+      "text": "Ποια χρέη του ΕΦΚΑ διαγράφονται από την 1η Ιανουαρίου",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-27T10:11:40.422Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/poia-chrei-toy-efka-diagrafontai-apo-tin-1i-ianoyarioy",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294896184156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294896184156174",
+          "at": "2026-12-27T10:12:06.538Z"
+        }
+      }
     },
     {
       "id": "20261227100927-news-prokatavoli-foroy-ta-ofeli-apo-ti-meiosi-10",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122293840334156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293840334156174",
           "at": "2026-12-19T18:11:31.379Z"
-        }
-      }
-    },
-    {
-      "id": "20261219173601-news-oykrania-xana-sto-stochastro-i-gefyra-toy-kerts-ekklisi-zelenski-gia-ekecheiria",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/oykrania-xana-sto-stochastro-i-gefyra-toy-kerts-ekklisi-zelenski-gia-ekecheiria",
-      "title": "Ουκρανία: Ξανά στο στόχαστρο η γέφυρα του Κερτς – Έκκληση Ζελένσκι για εκεχειρία",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/ap26351460123775-1024x683.jpg",
-      "text": "Ουκρανία: Ξανά στο στόχαστρο η γέφυρα του Κερτς – Έκκληση Ζελένσκι για εκεχειρία",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-19T17:36:01.403Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/oykrania-xana-sto-stochastro-i-gefyra-toy-kerts-ekklisi-zelenski-gia-ekecheiria",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293835684156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293835684156174",
-          "at": "2026-12-19T17:36:25.334Z"
         }
       }
     }
