@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261227100806-news-kriti-dyskoles-epicheiriseis-diasosis-metanaston-poy-apovivazontai-se-apokrimna-simeia-kai-vrachia",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/kriti-dyskoles-epicheiriseis-diasosis-metanaston-poy-apovivazontai-se-apokrimna-simeia-kai-vrachia",
+      "title": "Κρήτη: Δύσκολες επιχειρήσεις διάσωσης μεταναστών που αποβιβάζονται σε απόκρημνα σημεία και βράχια",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/ntnn.jpg",
+      "text": "Κρήτη: Δύσκολες επιχειρήσεις διάσωσης μεταναστών που αποβιβάζονται σε απόκρημνα σημεία και βράχια",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-27T10:08:06.959Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/kriti-dyskoles-epicheiriseis-diasosis-metanaston-poy-apovivazontai-se-apokrimna-simeia-kai-vrachia"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
