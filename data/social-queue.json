@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261227112634-news-finos-film-to-apolaystiko-vinteo-anaskopisi-toy-2026-kai-to-sygkinitiko-antio-se-osoys-efygan",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/sugar/finos-film-to-apolaystiko-vinteo-anaskopisi-toy-2026-kai-to-sygkinitiko-antio-se-osoys-efygan",
-      "title": "Φίνος Φιλμ: Το απολαυστικό βίντεο-ανασκόπηση του 2026 και το συγκινητικό «αντίο» σε όσους έφυγαν",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/finos-film-new.jpg",
-      "text": "Φίνος Φιλμ: Το απολαυστικό βίντεο-ανασκόπηση του 2026 και το συγκινητικό «αντίο» σε όσους έφυγαν",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-27T11:26:34.680Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/sugar/finos-film-to-apolaystiko-vinteo-anaskopisi-toy-2026-kai-to-sygkinitiko-antio-se-osoys-efygan"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261227112634-news-finos-film-to-apolaystiko-vinteo-anaskopisi-toy-2026-kai-to-sygkinitiko-antio-se-osoys-efygan",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/sugar/finos-film-to-apolaystiko-vinteo-anaskopisi-toy-2026-kai-to-sygkinitiko-antio-se-osoys-efygan",
+      "title": "Φίνος Φιλμ: Το απολαυστικό βίντεο-ανασκόπηση του 2026 και το συγκινητικό «αντίο» σε όσους έφυγαν",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/finos-film-new.jpg",
+      "text": "Φίνος Φιλμ: Το απολαυστικό βίντεο-ανασκόπηση του 2026 και το συγκινητικό «αντίο» σε όσους έφυγαν",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-27T11:26:34.680Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/sugar/finos-film-to-apolaystiko-vinteo-anaskopisi-toy-2026-kai-to-sygkinitiko-antio-se-osoys-efygan",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294902172156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294902172156174",
+          "at": "2026-12-27T11:26:55.372Z"
+        }
+      }
     },
     {
       "id": "20261227112535-news-krisimo-dekapenthimero-gia-tis-telikes-apofaseis-tramp-gia-tin-koyva-senaria-apo-stratiotiki-eos-oikonomiki-piesi",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122293860914156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293860914156174",
           "at": "2026-12-19T21:32:09.792Z"
-        }
-      }
-    },
-    {
-      "id": "20261219183316-news-katadikazei-tin-akrodexia-via-o-aizenkot-epikindyno-na-mpei-fotia-stoys-dromoys-toy-israil",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/katadikazei-tin-akrodexia-via-o-aizenkot-epikindyno-na-mpei-fotia-stoys-dromoys-toy-israil",
-      "title": "Καταδικάζει την ακροδεξιά βία ο Άιζενκοτ: «Επικίνδυνο να \"μπει φωτιά\" στους δρόμους του Ισραήλ»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/18-12/israel_protest.jpg",
-      "text": "Καταδικάζει την ακροδεξιά βία ο Άιζενκοτ: «Επικίνδυνο να \"μπει φωτιά\" στους δρόμους του Ισραήλ»",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-19T18:33:16.441Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/katadikazei-tin-akrodexia-via-o-aizenkot-epikindyno-na-mpei-fotia-stoys-dromoys-toy-israil",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293842614156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293842614156174",
-          "at": "2026-12-19T18:33:34.785Z"
         }
       }
     }
