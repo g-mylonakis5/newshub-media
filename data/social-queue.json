@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261228061332-news-iaponia-amyntikes-dapanes-rekor-78-5-dis-dolarion-to-2027",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/iaponia-amyntikes-dapanes-rekor-78-5-dis-dolarion-to-2027",
-      "title": "Ιαπωνία: Αμυντικές δαπάνες-ρεκόρ 78,5 δισ. δολαρίων το 2027",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/bullet_train_japan_shinkansen_-768x480.jpg",
-      "text": "Ιαπωνία: Αμυντικές δαπάνες-ρεκόρ 78,5 δισ. δολαρίων το 2027",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-28T06:13:32.228Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/iaponia-amyntikes-dapanes-rekor-78-5-dis-dolarion-to-2027"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261228061332-news-iaponia-amyntikes-dapanes-rekor-78-5-dis-dolarion-to-2027",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/iaponia-amyntikes-dapanes-rekor-78-5-dis-dolarion-to-2027",
+      "title": "Ιαπωνία: Αμυντικές δαπάνες-ρεκόρ 78,5 δισ. δολαρίων το 2027",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/bullet_train_japan_shinkansen_-768x480.jpg",
+      "text": "Ιαπωνία: Αμυντικές δαπάνες-ρεκόρ 78,5 δισ. δολαρίων το 2027",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-28T06:13:32.228Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/iaponia-amyntikes-dapanes-rekor-78-5-dis-dolarion-to-2027",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295001166156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295001166156174",
+          "at": "2026-12-28T06:13:50.042Z"
+        }
+      }
     },
     {
       "id": "20261227125013-news-den-tha-paradothoyme-diaminyei-o-proedros-tis-koyvas-eno-oi-ipa-ayxanoyn-tin-entasi",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122293908050156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293908050156174",
           "at": "2026-12-20T07:31:10.034Z"
-        }
-      }
-    },
-    {
-      "id": "20261220072914-news-epistrofi-enoikioy-dinetai-paratasi-os-31-dekemvrioy-gia-pano-apo-30-000-dikaioychoys-ti-tha-ginei-me-tis-pliromes",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/epistrofi-enoikioy-dinetai-paratasi-os-31-dekemvrioy-gia-pano-apo-30-000-dikaioychoys-ti-tha-ginei-me-tis-pliromes",
-      "title": "Επιστροφή ενοικίου: Δίνεται παράταση ως 31 Δεκεμβρίου για πάνω από 30.000 δικαιούχους – Τι θα γίνει με τις πληρωμές",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/enoikiazetai.jpg",
-      "text": "Επιστροφή ενοικίου: Δίνεται παράταση ως 31 Δεκεμβρίου για πάνω από 30.000 δικαιούχους – Τι θα γίνει με τις πληρωμές",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-20T07:29:14.066Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/oikonomia/epistrofi-enoikioy-dinetai-paratasi-os-31-dekemvrioy-gia-pano-apo-30-000-dikaioychoys-ti-tha-ginei-me-tis-pliromes",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293907804156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293907804156174",
-          "at": "2026-12-20T07:29:32.581Z"
         }
       }
     }
