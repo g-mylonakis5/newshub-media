@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261228202620-news-israil-paraitithike-o-dioikitis-tis-kentrikis-trapezas-amir-giaron",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/israil-paraitithike-o-dioikitis-tis-kentrikis-trapezas-amir-giaron",
-      "title": "Ισραήλ: Παραιτήθηκε ο διοικητής της Κεντρικής Τράπεζας Αμίρ Γιαρόν",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/amiryaron2-mkt.jpg",
-      "text": "Ισραήλ: Παραιτήθηκε ο διοικητής της Κεντρικής Τράπεζας Αμίρ Γιαρόν",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-28T20:26:20.771Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/israil-paraitithike-o-dioikitis-tis-kentrikis-trapezas-amir-giaron"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261228202620-news-israil-paraitithike-o-dioikitis-tis-kentrikis-trapezas-amir-giaron",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/israil-paraitithike-o-dioikitis-tis-kentrikis-trapezas-amir-giaron",
+      "title": "Ισραήλ: Παραιτήθηκε ο διοικητής της Κεντρικής Τράπεζας Αμίρ Γιαρόν",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/amiryaron2-mkt.jpg",
+      "text": "Ισραήλ: Παραιτήθηκε ο διοικητής της Κεντρικής Τράπεζας Αμίρ Γιαρόν",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-28T20:26:20.771Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/israil-paraitithike-o-dioikitis-tis-kentrikis-trapezas-amir-giaron",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295083996156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295083996156174",
+          "at": "2026-12-28T20:26:42.364Z"
+        }
+      }
     },
     {
       "id": "20261228191828-news-livanos-i-chezmpolach-proeidopoiei-gia-epikindynes-synepeies-meta-ton-thanato-toy-stratiotikoy-igeti-tis",
@@ -4578,29 +4585,6 @@
           "id": "202690759587075_122293996862156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293996862156174",
           "at": "2026-12-20T22:21:01.606Z"
-        }
-      }
-    },
-    {
-      "id": "20261220221911-news-gallia-i-agora-thorakizetai-gia-endechomenes-taraches-apo-diadiloseis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/gallia-i-agora-thorakizetai-gia-endechomenes-taraches-apo-diadiloseis",
-      "title": "Γαλλία: Η αγορά θωρακίζεται για ενδεχόμενες ταραχές από διαδηλώσεις",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/hrthrh.jpg",
-      "text": "Γαλλία: Η αγορά θωρακίζεται για ενδεχόμενες ταραχές από διαδηλώσεις",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-20T22:19:11.358Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/gallia-i-agora-thorakizetai-gia-endechomenes-taraches-apo-diadiloseis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293996886156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293996886156174",
-          "at": "2026-12-20T22:21:05.788Z"
         }
       }
     }
