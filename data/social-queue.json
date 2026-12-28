@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261228062255-news-poytin-gia-tramp-echoyme-chimeia-ton-empisteyomai-kai-elpizo-kai-ekeinos",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/poytin-gia-tramp-echoyme-chimeia-ton-empisteyomai-kai-elpizo-kai-ekeinos",
-      "title": "Πούτιν για Τραμπ: «Έχουμε χημεία-Τον εμπιστεύομαι και ελπίζω και εκείνος»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/okyegn.jpg",
-      "text": "Πούτιν για Τραμπ: «Έχουμε χημεία-Τον εμπιστεύομαι και ελπίζω και εκείνος»",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-28T06:22:55.809Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/poytin-gia-tramp-echoyme-chimeia-ton-empisteyomai-kai-elpizo-kai-ekeinos"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261228062255-news-poytin-gia-tramp-echoyme-chimeia-ton-empisteyomai-kai-elpizo-kai-ekeinos",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/poytin-gia-tramp-echoyme-chimeia-ton-empisteyomai-kai-elpizo-kai-ekeinos",
+      "title": "Πούτιν για Τραμπ: «Έχουμε χημεία-Τον εμπιστεύομαι και ελπίζω και εκείνος»",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/okyegn.jpg",
+      "text": "Πούτιν για Τραμπ: «Έχουμε χημεία-Τον εμπιστεύομαι και ελπίζω και εκείνος»",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-28T06:22:55.809Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/poytin-gia-tramp-echoyme-chimeia-ton-empisteyomai-kai-elpizo-kai-ekeinos",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295002276156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295002276156174",
+          "at": "2026-12-28T06:23:15.145Z"
+        }
+      }
     },
     {
       "id": "20261228062150-news-kriti-provlimata-se-diafores-perioches-apo-tin-kakokairia-katolisthisi-ypercheilisi-rematos-kai-ptoseis-kladion",
@@ -4577,29 +4584,6 @@
           "id": "202690759587075_122293913186156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293913186156174",
           "at": "2026-12-20T08:08:49.431Z"
-        }
-      }
-    },
-    {
-      "id": "20261220080433-news-efyge-se-ilikia-90-eton-o-psarantonis-thlipsi-prokalei-i-eidisi-toy-thanatoy-toy-spoydaioy-kallitechni",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/efyge-se-ilikia-90-eton-o-psarantonis-thlipsi-prokalei-i-eidisi-toy-thanatoy-toy-spoydaioy-kallitechni",
-      "title": "Έφυγε σε ηλικία 90 ετών ο Ψαραντώνης-Θλίψη προκαλεί η είδηση του θανάτου του σπουδαίου καλλιτέχνη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/_dsc2151.jpg",
-      "text": "Έφυγε σε ηλικία 90 ετών ο Ψαραντώνης-Θλίψη προκαλεί η είδηση του θανάτου του σπουδαίου καλλιτέχνη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-20T08:04:33.976Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/efyge-se-ilikia-90-eton-o-psarantonis-thlipsi-prokalei-i-eidisi-toy-thanatoy-toy-spoydaioy-kallitechni",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293912856156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293912856156174",
-          "at": "2026-12-20T08:04:56.228Z"
         }
       }
     }
