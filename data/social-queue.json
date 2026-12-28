@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261228061501-news-pos-allaxe-o-epicheirimatikos-chartis-tis-elladas-to-2026",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/pos-allaxe-o-epicheirimatikos-chartis-tis-elladas-to-2026",
+      "title": "Πώς άλλαξε ο επιχειρηματικός χάρτης της Ελλάδας το 2026",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/gegeegeg.jpg",
+      "text": "Πώς άλλαξε ο επιχειρηματικός χάρτης της Ελλάδας το 2026",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-28T06:15:01.429Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/pos-allaxe-o-epicheirimatikos-chartis-tis-elladas-to-2026"
+    },
+    {
       "id": "20261228061447-news-eastern-mediterranean-gateway-act-kai-o-rolos-tis-elladas",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/apopseis/eastern-mediterranean-gateway-act-kai-o-rolos-tis-elladas",
