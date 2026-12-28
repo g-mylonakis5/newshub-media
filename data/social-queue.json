@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261228105426-news-trikala-ti-eklepsan-oi-enoploi-me-ta-kalasnikof-sta-ellinika-galaktokomeia-to-aproopto-poy-paraligo-na-toys-prodosei",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/trikala-ti-eklepsan-oi-enoploi-me-ta-kalasnikof-sta-ellinika-galaktokomeia-to-aproopto-poy-paraligo-na-toys-prodosei",
+      "title": "Τρίκαλα: Τι έκλεψαν οι ένοπλοι με τα καλάσνικοφ στα Ελληνικά Γαλακτοκομεία – Το απρόοπτο που παραλίγο να τους προδώσει",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/trikala1.jpg",
+      "text": "Τρίκαλα: Τι έκλεψαν οι ένοπλοι με τα καλάσνικοφ στα Ελληνικά Γαλακτοκομεία – Το απρόοπτο που παραλίγο να τους προδώσει",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-28T10:54:26.388Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/trikala-ti-eklepsan-oi-enoploi-me-ta-kalasnikof-sta-ellinika-galaktokomeia-to-aproopto-poy-paraligo-na-toys-prodosei"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
