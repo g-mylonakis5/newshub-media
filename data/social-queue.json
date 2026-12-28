@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261228202822-news-anisychia-apo-tis-synecheis-seismikes-doniseis-metaxy-kritis-kai-kasoy-se-ayximeni-etoimotita-oi-arches",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/anisychia-apo-tis-synecheis-seismikes-doniseis-metaxy-kritis-kai-kasoy-se-ayximeni-etoimotita-oi-arches",
+      "title": "Ανησυχία από τις συνεχείς σεισμικές δονήσεις μεταξύ Κρήτης και Κάσου-Σε αυξημένη ετοιμότητα οι Αρχές",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/seis.jpg",
+      "text": "Ανησυχία από τις συνεχείς σεισμικές δονήσεις μεταξύ Κρήτης και Κάσου-Σε αυξημένη ετοιμότητα οι Αρχές",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-28T20:28:22.537Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/anisychia-apo-tis-synecheis-seismikes-doniseis-metaxy-kritis-kai-kasoy-se-ayximeni-etoimotita-oi-arches"
+    },
+    {
       "id": "20261228202802-news-den-mporoyme-na-ta-valoyme-me-tin-kina-aporriti-ekthesi-apokalyptei-ta-lathi-ton-ipa-sto-iran",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/den-mporoyme-na-ta-valoyme-me-tin-kina-aporriti-ekthesi-apokalyptei-ta-lathi-ton-ipa-sto-iran",
