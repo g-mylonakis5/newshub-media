@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261228105446-news-kriti-54chroni-egine-mitera-gia-proti-fora-ta-ochto-chronia-prospatheias-kai-i-elpida-poy-egine-zoi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/kriti-54chroni-egine-mitera-gia-proti-fora-ta-ochto-chronia-prospatheias-kai-i-elpida-poy-egine-zoi",
+      "title": "Κρήτη: 54χρονη έγινε μητέρα για πρώτη φορά – Τα οχτώ χρόνια προσπάθειας και η ελπίδα που έγινε ζωή",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/moro.jpg",
+      "text": "Κρήτη: 54χρονη έγινε μητέρα για πρώτη φορά – Τα οχτώ χρόνια προσπάθειας και η ελπίδα που έγινε ζωή",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-28T10:54:46.422Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/kriti-54chroni-egine-mitera-gia-proti-fora-ta-ochto-chronia-prospatheias-kai-i-elpida-poy-egine-zoi"
+    },
+    {
       "id": "20261228105426-news-trikala-ti-eklepsan-oi-enoploi-me-ta-kalasnikof-sta-ellinika-galaktokomeia-to-aproopto-poy-paraligo-na-toys-prodosei",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/ellada/trikala-ti-eklepsan-oi-enoploi-me-ta-kalasnikof-sta-ellinika-galaktokomeia-to-aproopto-poy-paraligo-na-toys-prodosei",
