@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261228223125-news-elaiolado-i-anakampsi-tis-paragogis-to-kostos-kai-oi-prokliseis-tis-epomenis-imeras",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/elaiolado-i-anakampsi-tis-paragogis-to-kostos-kai-oi-prokliseis-tis-epomenis-imeras",
+      "title": "Ελαιόλαδο: Η ανάκαμψη της παραγωγής, το κόστος και οι προκλήσεις της επόμενης ημέρας",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/ladi-apo-konta.jpg",
+      "text": "Ελαιόλαδο: Η ανάκαμψη της παραγωγής, το κόστος και οι προκλήσεις της επόμενης ημέρας",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-28T22:31:25.802Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/elaiolado-i-anakampsi-tis-paragogis-to-kostos-kai-oi-prokliseis-tis-epomenis-imeras"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
