@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261228062255-news-poytin-gia-tramp-echoyme-chimeia-ton-empisteyomai-kai-elpizo-kai-ekeinos",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/poytin-gia-tramp-echoyme-chimeia-ton-empisteyomai-kai-elpizo-kai-ekeinos",
+      "title": "Πούτιν για Τραμπ: «Έχουμε χημεία-Τον εμπιστεύομαι και ελπίζω και εκείνος»",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/okyegn.jpg",
+      "text": "Πούτιν για Τραμπ: «Έχουμε χημεία-Τον εμπιστεύομαι και ελπίζω και εκείνος»",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-28T06:22:55.809Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/poytin-gia-tramp-echoyme-chimeia-ton-empisteyomai-kai-elpizo-kai-ekeinos"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
