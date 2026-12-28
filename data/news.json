@@ -1,5 +1,21 @@
 [
   {
+    "id": "kali-chronia-lae-mi-skyveis-to-kefali",
+    "title": "Καλή Χρονιά Λαέ. Μη σκύβεις το κεφάλι!",
+    "url": "https://www.newshub.gr/el/apopseis/kali-chronia-lae-mi-skyveis-to-kefali",
+    "date": "2026-12-28T05:11:00.000Z",
+    "category": "Απόψεις",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/christougenna-ellada-synitheies-agores.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/28-12/christougenna-ellada-synitheies-agores.jpg",
+    "summary": "Η χρονιά κλείνει με το predator, την αγωγή κατά των δημοσιογράφων Γιώργου Σαχίνη και Στέλλας Τερζάκη για τις αποκαλύψεις τους στην υπόθεση του εγκλήματος των...",
+    "author": {
+      "name": "Χριστόφορος Παπαδάκης",
+      "url": "https://www.newshub.gr/el/christoforos-papadakis",
+      "photo": "https://static.newshub.gr/files/2020/arthrografoi/437541844_1861797820927193_3188064257127102048_n.jpg"
+    },
+    "featured": false
+  },
+  {
     "id": "elaiolado-i-anakampsi-tis-paragogis-to-kostos-kai-oi-prokliseis-tis-epomenis-imeras",
     "title": "Ελαιόλαδο: Η ανάκαμψη της παραγωγής, το κόστος και οι προκλήσεις της επόμενης ημέρας",
     "url": "https://www.newshub.gr/el/kriti/elaiolado-i-anakampsi-tis-paragogis-to-kostos-kai-oi-prokliseis-tis-epomenis-imeras",
@@ -7208,18 +7224,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/port.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/22-12/port.jpg",
     "summary": "Από την Διεύθυνση Αγροτικής Ανάπτυξης και Κτηνιατρικής Περιφερειακής Ενότητας Χανίων υπενθυμίζεται ότι η ενδοκοινοτική διακίνηση καρπών εσπεριδοειδών με φύλλ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "eyches-kai-dora-prolipsis-apo-tin-perifereia-kritis",
-    "title": "Ευχές και \"δώρα πρόληψης\" από την Περιφέρεια Κρήτης",
-    "url": "https://www.newshub.gr/el/kriti/eyches-kai-dora-prolipsis-apo-tin-perifereia-kritis",
-    "date": "2026-12-22T12:45:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/ddddd.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/22-12/ddddd.jpg",
-    "summary": "Με χαμόγελα, εκπλήξεις και δώρα, η Περιφέρεια Κρήτης σας προσκαλεί και φέτος στην εκδήλωση με τίτλο «Ευχές Πρόληψης». \r\n\r\nΗ καθιερ...",
     "author": null,
     "featured": false
   },
