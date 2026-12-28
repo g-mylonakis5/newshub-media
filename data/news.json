@@ -1,5 +1,17 @@
 [
   {
+    "id": "prasino-fos-gia-tin-katedafisi-ton-seismoplikton-scholikon-ktirion-sto-arkalochori",
+    "title": "«Πράσινο φως» για την κατεδάφιση των σεισμόπληκτων σχολικών κτιρίων στο Αρκαλοχώρι",
+    "url": "https://www.newshub.gr/el/kriti/prasino-fos-gia-tin-katedafisi-ton-seismoplikton-scholikon-ktirion-sto-arkalochori",
+    "date": "2026-12-28T12:53:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/scholeio-aithousa-arkalochori.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/28-12/scholeio-aithousa-arkalochori.jpg",
+    "summary": "Σε τροχιά υλοποίησης μπαίνει πλέον η κατεδάφιση σχολικών κτιρίων του Αρκαλοχωρίου, τα οποία κρίθηκαν ακατάλληλα λόγω των εκτεταμένων ζημιών που υπέστησαν από...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "rethymno-ypegrafi-i-symvasi-gia-tin-episkeyi-ton-kyvolithon-stin-odo-arkadioy-proypologismoy-250-000-eyro",
     "title": "Ρέθυμνο: Υπεγράφη η σύμβαση για την επισκευή των κυβόλιθων στην οδό Αρκαδίου, προϋπολογισμού 250.000 ευρώ",
     "url": "https://www.newshub.gr/el/kriti/rethymno-ypegrafi-i-symvasi-gia-tin-episkeyi-ton-kyvolithon-stin-odo-arkadioy-proypologismoy-250-000-eyro",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/28-12/dtph-.jpg",
     "summary": "Τη σύμβαση για την εκτέλεση του έργου «Επισκευή κυβόλιθων στην οδό Αρκαδίου», συνολικού προϋπολογισμού 250.000 ευρώ, υπέγραψε σήμερα ο Δήμα...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "karkinos-mastoy-peiramatiki-exetasi-aimatos-provlepei-ton-kindyno-epanemfanisis-tis-nosoy",
@@ -7212,18 +7224,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/tsiprasssss.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/22-12/tsiprasssss.jpg",
     "summary": "Ο Αλέξης Τσίπρας, με αφορμή τις εξελίξεις στην δίκη για τις υποκλοπές εξαπέλυσε επίθεση στον Κυριάκο Μητσοτάκη.\r\n\r\nΟ πρόεδρος της ΕΛΑΣ, μεταξύ άλλων, ζητά τη...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "o-tramp-adeiazei-ton-netaniachoy-prin-ti-synantisi-me-aizenkot-prospathei-na-sampotarei-ti-nea-kyvernisi-sto-israil",
-    "title": "Ο Τραμπ «αδειάζει» τον Νετανιάχου πριν τη συνάντηση με Άιζενκοτ: «Προσπαθεί να σαμποτάρει τη νέα κυβέρνηση στο Ισραήλ»",
-    "url": "https://www.newshub.gr/el/geopolitiki/o-tramp-adeiazei-ton-netaniachoy-prin-ti-synantisi-me-aizenkot-prospathei-na-sampotarei-ti-nea-kyvernisi-sto-israil",
-    "date": "2026-12-22T21:23:00.000Z",
-    "category": "Γεωπολιτική",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/trampppp.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/22-12/trampppp.jpg",
-    "summary": "«Βολές» εναντίον του Μπενιαμίν Νετανιάχου εκτόξευσε την Τρίτη, με δηλώσεις του στο Axios, ο Ντόναλντ Τραμπ.\r\n\r\nΟ Αμερικανός πρόεδρος, λίγη ώρα πρ...",
     "author": null,
     "featured": false
   },
