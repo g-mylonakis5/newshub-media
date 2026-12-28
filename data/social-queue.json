@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261228151626-news-axios-ekrixi-stis-agores-oplon-stis-ipa-meta-tis-endiameses-ekloges-kai-tis-kyvernoepitheseis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/axios-ekrixi-stis-agores-oplon-stis-ipa-meta-tis-endiameses-ekloges-kai-tis-kyvernoepitheseis",
+      "title": "Axios: Έκρηξη στις αγορές όπλων στις ΗΠΑ μετά τις ενδιάμεσες εκλογές και τις κυβερνοεπιθέσεις",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/oplokatoxi.jpg",
+      "text": "Axios: Έκρηξη στις αγορές όπλων στις ΗΠΑ μετά τις ενδιάμεσες εκλογές και τις κυβερνοεπιθέσεις",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-28T15:16:26.789Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/axios-ekrixi-stis-agores-oplon-stis-ipa-meta-tis-endiameses-ekloges-kai-tis-kyvernoepitheseis"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
