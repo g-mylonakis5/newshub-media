@@ -1,5 +1,17 @@
 [
   {
+    "id": "dimos-malevizioy-psifisma-toy-dimotikoy-symvoylioy-gia-tin-prostasia-kai-anadeixi-toy-archaiologikoy-choroy-tis-agias-pelagias",
+    "title": "Δήμος Μαλεβιζίου: Ψήφισμα του Δημοτικού Συμβουλίου για την προστασία και ανάδειξη  του αρχαιολογικού χώρου της Αγίας Πελαγίας",
+    "url": "https://www.newshub.gr/el/kriti/dimos-malevizioy-psifisma-toy-dimotikoy-symvoylioy-gia-tin-prostasia-kai-anadeixi-toy-archaiologikoy-choroy-tis-agias-pelagias",
+    "date": "2026-12-28T15:49:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/demos-malebiziou-1.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/28-12/demos-malebiziou-1.jpg",
+    "summary": "Το Δημοτικό Συμβούλιο Μαλεβιζίου κατά την συνεδρίαση της 28ης Δεκεμβρίου, με πρωτοβουλία του Δημάρχου Μενέλαου Μποκέα και του Προέδρου του Δημοτικού Συμβουλί...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "i-kriti-stoys-koryfaioys-eyropaikoys-proorismoys-gia-zestes-apodraseis-ton-cheimona",
     "title": "Η Κρήτη στους κορυφαίους ευρωπαϊκούς προορισμούς για ζεστές αποδράσεις τον χειμώνα",
     "url": "https://www.newshub.gr/el/kriti/i-kriti-stoys-koryfaioys-eyropaikoys-proorismoys-gia-zestes-apodraseis-ton-cheimona",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/28-12/chania-1ps.jpg",
     "summary": "Τους ιδανικούς προορισμούς για υψηλές θερμοκρασίες μέσα στο χειμώνα προτείνει στους Βρετανούς η Which ?.\r\n\r\nΑνάμεσα στις καλύτερες από πλευράς κλίματος τοποθ...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "ekdilosi-paroysiasis-toy-grammatosimoy-toy-dimoy-siteias-stis-30-dekemvrioy",
@@ -57,7 +69,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/28-12/trump-cuba2-1200x675.jpg",
     "summary": "Συνέντευξη Τύπου από το Μαρ-α-Λάγκο της Φλόριντα παραχωρεί ο Ντόναλντ Τραμπ, λίγες ώρες μετά τους αμερικανικούς βομβαρδισμούς στην Κούβα, παρουσιάζοντας τους...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "irakleio-i-nea-aristera-symmetechei-sti-sygkentrosi-allileggyis-gia-tin-koyva",
@@ -7200,18 +7212,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/pagne.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/23-12/pagne.jpg",
     "summary": "Οριακές συνθήκες λειτουργίας στα δημόσια νοσοκομεία, με ελλείψεις προσωπικού, αυξημένη πίεση στα Τμήματα Επειγόντων Περιστατικών και πολύωρες αναμονές για το...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "rethymno-epta-syllipseis-gia-paranoma-tychera-paichnidia-anamesa-toys-dyo-anilikoi",
-    "title": "Ρέθυμνο: Επτά συλλήψεις για παράνομα τυχερά παιχνίδια – Ανάμεσά τους δύο ανήλικοι",
-    "url": "https://www.newshub.gr/el/kriti/rethymno-epta-syllipseis-gia-paranoma-tychera-paichnidia-anamesa-toys-dyo-anilikoi",
-    "date": "2026-12-23T08:32:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/cheiropedes.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/23-12/cheiropedes.jpg",
-    "summary": "Επτά άτομα, μεταξύ των οποίων δύο ανήλικοι, συνελήφθησαν στο Ρέθυμνο για συμμετοχή και διοργάνωση παράνομου τυχερού παιχνιδιού, έπειτα από αστυνομικό έλεγχο ...",
     "author": null,
     "featured": false
   },
