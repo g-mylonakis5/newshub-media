@@ -1,6 +1,21 @@
 {
   "posts": [
     {
+      "id": "20261228223801-video--8w90U_q3OY",
+      "kind": "video",
+      "ref": "-8w90U_q3OY",
+      "title": "Μαρία Μπλάνα: Ο Ντίκενς, η κοινωνική αδικία και η «ανακάλυψη» των Χριστουγέννων!",
+      "image": "https://i.ytimg.com/vi/-8w90U_q3OY/maxresdefault.jpg",
+      "text": "Μαρία Μπλάνα: Ο Ντίκενς, η κοινωνική αδικία και η «ανακάλυψη» των Χριστουγέννων!",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-28T22:38:01.369Z",
+      "by": "ioannisram@hotmail.com"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
