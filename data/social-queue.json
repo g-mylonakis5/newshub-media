@@ -1,38 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261228061501-news-pos-allaxe-o-epicheirimatikos-chartis-tis-elladas-to-2026",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/pos-allaxe-o-epicheirimatikos-chartis-tis-elladas-to-2026",
-      "title": "Πώς άλλαξε ο επιχειρηματικός χάρτης της Ελλάδας το 2026",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/gegeegeg.jpg",
-      "text": "Πώς άλλαξε ο επιχειρηματικός χάρτης της Ελλάδας το 2026",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-28T06:15:01.429Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/pos-allaxe-o-epicheirimatikos-chartis-tis-elladas-to-2026"
-    },
-    {
-      "id": "20261228061447-news-eastern-mediterranean-gateway-act-kai-o-rolos-tis-elladas",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/apopseis/eastern-mediterranean-gateway-act-kai-o-rolos-tis-elladas",
-      "title": "Eastern Mediterranean Gateway Act  και ο ρόλος της Ελλάδας",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/4c76cbee00b3890dc148f907ede225d4_ap20212543517206-1.jpg",
-      "text": "Eastern Mediterranean Gateway Act  και ο ρόλος της Ελλάδας",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-28T06:14:47.048Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/apopseis/eastern-mediterranean-gateway-act-kai-o-rolos-tis-elladas"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -47,6 +15,52 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261228061501-news-pos-allaxe-o-epicheirimatikos-chartis-tis-elladas-to-2026",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/pos-allaxe-o-epicheirimatikos-chartis-tis-elladas-to-2026",
+      "title": "Πώς άλλαξε ο επιχειρηματικός χάρτης της Ελλάδας το 2026",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/gegeegeg.jpg",
+      "text": "Πώς άλλαξε ο επιχειρηματικός χάρτης της Ελλάδας το 2026",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-28T06:15:01.429Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/pos-allaxe-o-epicheirimatikos-chartis-tis-elladas-to-2026",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295001310156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295001310156174",
+          "at": "2026-12-28T06:15:23.057Z"
+        }
+      }
+    },
+    {
+      "id": "20261228061447-news-eastern-mediterranean-gateway-act-kai-o-rolos-tis-elladas",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/apopseis/eastern-mediterranean-gateway-act-kai-o-rolos-tis-elladas",
+      "title": "Eastern Mediterranean Gateway Act  και ο ρόλος της Ελλάδας",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/4c76cbee00b3890dc148f907ede225d4_ap20212543517206-1.jpg",
+      "text": "Eastern Mediterranean Gateway Act  και ο ρόλος της Ελλάδας",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-28T06:14:47.048Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/apopseis/eastern-mediterranean-gateway-act-kai-o-rolos-tis-elladas",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295001322156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295001322156174",
+          "at": "2026-12-28T06:15:26.050Z"
+        }
+      }
     },
     {
       "id": "20261228061332-news-iaponia-amyntikes-dapanes-rekor-78-5-dis-dolarion-to-2027",
@@ -4570,51 +4584,6 @@
           "id": "202690759587075_122293910906156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293910906156174",
           "at": "2026-12-20T07:56:15.732Z"
-        }
-      }
-    },
-    {
-      "id": "20261220073044-news-elmepa-simantiki-exelixi-nomothetiki-katochyrosi-ton-epaggelmatikon-dikaiomaton-ton-ptychioychon-moysikis-technologias-kai-akoystikis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/elmepa-simantiki-exelixi-nomothetiki-katochyrosi-ton-epaggelmatikon-dikaiomaton-ton-ptychioychon-moysikis-technologias-kai-akoystikis",
-      "title": "ΕΛΜΕΠΑ: Σημαντική εξέλιξη  - Νομοθετική κατοχύρωση των επαγγελματικών δικαιωμάτων των πτυχιούχων Μουσικής Τεχνολογίας και Ακουστικής",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/elmepa-alfavita.jpg",
-      "text": "ΕΛΜΕΠΑ: Σημαντική εξέλιξη  - Νομοθετική κατοχύρωση των επαγγελματικών δικαιωμάτων των πτυχιούχων Μουσικής Τεχνολογίας και Ακουστικής",
-      "targets": [
-        "facebook"
-      ],
-      "status": "done",
-      "at": "2026-12-20T07:30:44.592Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kriti/elmepa-simantiki-exelixi-nomothetiki-katochyrosi-ton-epaggelmatikon-dikaiomaton-ton-ptychioychon-moysikis-technologias-kai-akoystikis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293908038156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293908038156174",
-          "at": "2026-12-20T07:31:07.416Z"
-        }
-      }
-    },
-    {
-      "id": "20261220073009-news-tram-parakamptontas-to-kogkreso-enekrine-polisi-oplon-schedon-7-dis-dolarion-sto-israil",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/tram-parakamptontas-to-kogkreso-enekrine-polisi-oplon-schedon-7-dis-dolarion-sto-israil",
-      "title": "Τραμ: Παρακάμπτοντας το Κογκρέσο ενέκρινε πώληση όπλων σχεδόν 7 δισ. δολαρίων στο Ισραήλ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/tramp-ap.jpg",
-      "text": "Τραμ: Παρακάμπτοντας το Κογκρέσο ενέκρινε πώληση όπλων σχεδόν 7 δισ. δολαρίων στο Ισραήλ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-20T07:30:09.829Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/geopolitiki/tram-parakamptontas-to-kogkreso-enekrine-polisi-oplon-schedon-7-dis-dolarion-sto-israil",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293908050156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293908050156174",
-          "at": "2026-12-20T07:31:10.034Z"
         }
       }
     }
