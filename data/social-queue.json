@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261228141336-news-analysi-giati-i-nea-kyvernisi-aizenkot-diatirei-skliri-grammi-se-gaza-livano-kai-syria-poso-pithani-einai-i-symfiliosi-me-toyrkia",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/analysi-giati-i-nea-kyvernisi-aizenkot-diatirei-skliri-grammi-se-gaza-livano-kai-syria-poso-pithani-einai-i-symfiliosi-me-toyrkia",
-      "title": "Ανάλυση: Γιατί η νέα κυβέρνηση Άιζενκοτ διατηρεί σκληρή γραμμή σε Γάζα, Λίβανο και Συρία - Πόσο πιθανή είναι η «συμφιλίωση» με Τουρκία",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/arthrou-trump-erdogan-eisenkot.jpg",
-      "text": "Ανάλυση: Γιατί η νέα κυβέρνηση Άιζενκοτ διατηρεί σκληρή γραμμή σε Γάζα, Λίβανο και Συρία - Πόσο πιθανή είναι η «συμφιλίωση» με Τουρκία",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-28T14:13:36.381Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/analysi-giati-i-nea-kyvernisi-aizenkot-diatirei-skliri-grammi-se-gaza-livano-kai-syria-poso-pithani-einai-i-symfiliosi-me-toyrkia"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261228141336-news-analysi-giati-i-nea-kyvernisi-aizenkot-diatirei-skliri-grammi-se-gaza-livano-kai-syria-poso-pithani-einai-i-symfiliosi-me-toyrkia",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/analysi-giati-i-nea-kyvernisi-aizenkot-diatirei-skliri-grammi-se-gaza-livano-kai-syria-poso-pithani-einai-i-symfiliosi-me-toyrkia",
+      "title": "Ανάλυση: Γιατί η νέα κυβέρνηση Άιζενκοτ διατηρεί σκληρή γραμμή σε Γάζα, Λίβανο και Συρία - Πόσο πιθανή είναι η «συμφιλίωση» με Τουρκία",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/arthrou-trump-erdogan-eisenkot.jpg",
+      "text": "Ανάλυση: Γιατί η νέα κυβέρνηση Άιζενκοτ διατηρεί σκληρή γραμμή σε Γάζα, Λίβανο και Συρία - Πόσο πιθανή είναι η «συμφιλίωση» με Τουρκία",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-28T14:13:36.381Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/analysi-giati-i-nea-kyvernisi-aizenkot-diatirei-skliri-grammi-se-gaza-livano-kai-syria-poso-pithani-einai-i-symfiliosi-me-toyrkia",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295048182156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295048182156174",
+          "at": "2026-12-28T14:14:04.404Z"
+        }
+      }
     },
     {
       "id": "20261228141254-news-kardiakes-arrythmies-to-organomeno-programma-askisis-poy-allazei-ta-dedomena-ti-deichnei-norvigiki-kliniki-meleti",
@@ -4578,29 +4585,6 @@
           "id": "202690759587075_122293996412156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293996412156174",
           "at": "2026-12-20T22:16:20.243Z"
-        }
-      }
-    },
-    {
-      "id": "20261220195143-news-aade-51-700-forologikoi-elegchoi-to-2027-diastayroseis-mydata-kai-akinita-sto-mikroskopio",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/aade-51-700-forologikoi-elegchoi-to-2027-diastayroseis-mydata-kai-akinita-sto-mikroskopio",
-      "title": "ΑΑΔΕ: 51.700 φορολογικοί έλεγχοι το 2027 – Διασταυρώσεις, Mydata και ακίνητα στο μικροσκόπιο",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/aade.jpg",
-      "text": "ΑΑΔΕ: 51.700 φορολογικοί έλεγχοι το 2027 – Διασταυρώσεις, Mydata και ακίνητα στο μικροσκόπιο",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-20T19:51:43.938Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/aade-51-700-forologikoi-elegchoi-to-2027-diastayroseis-mydata-kai-akinita-sto-mikroskopio",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293986878156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293986878156174",
-          "at": "2026-12-20T19:52:06.778Z"
         }
       }
     }
