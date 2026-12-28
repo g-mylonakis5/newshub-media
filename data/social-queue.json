@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261228191615-news-airbnb-se-kloio-i-vrachychronia-misthosi-to-2027-oi-allages-kai-ta-prostima-poy-erchontai",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/airbnb-se-kloio-i-vrachychronia-misthosi-to-2027-oi-allages-kai-ta-prostima-poy-erchontai",
-      "title": "Airbnb: Σε κλοιό η βραχυχρόνια μίσθωση το 2027 – Οι αλλαγές και τα πρόστιμα που έρχονται",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/airbnb-3399753_1280-1200x680-1200x680.jpg",
-      "text": "Airbnb: Σε κλοιό η βραχυχρόνια μίσθωση το 2027 – Οι αλλαγές και τα πρόστιμα που έρχονται",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-28T19:16:15.582Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/airbnb-se-kloio-i-vrachychronia-misthosi-to-2027-oi-allages-kai-ta-prostima-poy-erchontai"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261228191615-news-airbnb-se-kloio-i-vrachychronia-misthosi-to-2027-oi-allages-kai-ta-prostima-poy-erchontai",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/airbnb-se-kloio-i-vrachychronia-misthosi-to-2027-oi-allages-kai-ta-prostima-poy-erchontai",
+      "title": "Airbnb: Σε κλοιό η βραχυχρόνια μίσθωση το 2027 – Οι αλλαγές και τα πρόστιμα που έρχονται",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/airbnb-3399753_1280-1200x680-1200x680.jpg",
+      "text": "Airbnb: Σε κλοιό η βραχυχρόνια μίσθωση το 2027 – Οι αλλαγές και τα πρόστιμα που έρχονται",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-28T19:16:15.582Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/airbnb-se-kloio-i-vrachychronia-misthosi-to-2027-oi-allages-kai-ta-prostima-poy-erchontai",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295078620156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295078620156174",
+          "at": "2026-12-28T19:16:37.838Z"
+        }
+      }
     },
     {
       "id": "20261228191017-news-kakokairia-stin-kriti-stin-dini-ton-kymaton-to-enetiko-limani-chanion-dromoi-potamia-zimies-se-ypodomes-foto-vinteo",
@@ -4578,29 +4585,6 @@
           "id": "202690759587075_122293996694156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293996694156174",
           "at": "2026-12-20T22:17:57.443Z"
-        }
-      }
-    },
-    {
-      "id": "20261220221646-news-agrotiko-kinima-n-irakleioy-evale-mprosta-tis-michanes-gia-tis-protes-ekloges-toy-oles-oi-exelixeis-gia-agrotes-kai-ktinotrofoys",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/agrotiko-kinima-n-irakleioy-evale-mprosta-tis-michanes-gia-tis-protes-ekloges-toy-oles-oi-exelixeis-gia-agrotes-kai-ktinotrofoys",
-      "title": "Αγροτικό Κίνημα Ν. Ηρακλείου: Έβαλε μπροστά τις «μηχανές» για τις πρώτες εκλογές του – Όλες οι εξελίξεις για αγρότες και κτηνοτρόφους",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/agrotes-boak-trakter.jpg",
-      "text": "Αγροτικό Κίνημα Ν. Ηρακλείου: Έβαλε μπροστά τις «μηχανές» για τις πρώτες εκλογές του – Όλες οι εξελίξεις για αγρότες και κτηνοτρόφους",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-20T22:16:46.926Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/agrotiko-kinima-n-irakleioy-evale-mprosta-tis-michanes-gia-tis-protes-ekloges-toy-oles-oi-exelixeis-gia-agrotes-kai-ktinotrofoys",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293996604156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293996604156174",
-          "at": "2026-12-20T22:17:13.374Z"
         }
       }
     }
