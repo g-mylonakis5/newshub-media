@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261228075122-news-konstantinoypoli-nearos-voytixe-sti-thalassa-kai-esose-vrefos-enos-etoys-vinteo",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/konstantinoypoli-nearos-voytixe-sti-thalassa-kai-esose-vrefos-enos-etoys-vinteo",
+      "title": "Κωνσταντινούπολη: Νεαρός βούτηξε στη θάλασσα και έσωσε βρέφος ενός έτους (Βίντεο)",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/maketa-diadwdi-mwrou.jpg",
+      "text": "Κωνσταντινούπολη: Νεαρός βούτηξε στη θάλασσα και έσωσε βρέφος ενός έτους (Βίντεο)",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-28T07:51:22.168Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kosmos/konstantinoypoli-nearos-voytixe-sti-thalassa-kai-esose-vrefos-enos-etoys-vinteo"
+    },
+    {
       "id": "20261228075054-news-telegraph-i-rosia-chakare-to-gps-2-000-vretanikon-ptiseon",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/kosmos/telegraph-i-rosia-chakare-to-gps-2-000-vretanikon-ptiseon",
