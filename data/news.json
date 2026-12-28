@@ -1,5 +1,17 @@
 [
   {
+    "id": "antistrofa-metra-o-chronos-gia-tin-exoflisi-ton-agrotikon-enischyseon-tha-einai-omos-sosti-i-pliromi",
+    "title": "Αντίστροφα μετρά ο χρόνος για την εξόφληση των αγροτικών ενισχύσεων-Θα είναι όμως σωστή η πληρωμή;",
+    "url": "https://www.newshub.gr/el/agronews/antistrofa-metra-o-chronos-gia-tin-exoflisi-ton-agrotikon-enischyseon-tha-einai-omos-sosti-i-pliromi",
+    "date": "2026-12-28T09:00:00.000Z",
+    "category": "Agronews",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/een.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/28-12/een.jpg",
+    "summary": "Μετά από τα \"στεγνά\" σε επίπεδο ρευστότητας Χριστούγεννα που πέρασαν αγρότες και κτηνοτρόφοι, καθώς ήταν η πρώτη φορά που εξόφληση των ενισχύσεων τ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "rantomir-saitsits-o-kathigitis-chimeias-poy-egine-proedros-tis-servias",
     "title": "Ράντομιρ Σάιτσιτς: Ο καθηγητής Χημείας που έγινε πρόεδρος της Σερβίας",
     "url": "https://www.newshub.gr/el/kosmos/rantomir-saitsits-o-kathigitis-chimeias-poy-egine-proedros-tis-servias",
@@ -177,7 +189,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/27-12/deuae-photographia.jpg",
     "summary": "Από το νέο έτος έρχονται νέα πρόστιμα στους πολίτες, που δεν έχουν αποπληρώσει τις οφειλές τους προς τις ΔΕΥΑ, προκαλώντας έναν ακόμη «πονοκέφαλο&raquo...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "apochorisi-exxonmobil-apo-kriti-anomali-prosgeiosi-sto-realismo-gia-toys-ydrogonanthrakes-kai-tin-ekmetalleysi-toys",
@@ -7212,18 +7224,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/tourismos-gia-olous.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/22-12/tourismos-gia-olous.jpg",
     "summary": "Περισσότεροι από 43.000 επιπλέον πολίτες έχουν τη δυνατότητα να αξιοποιήσουν την επιδότηση του αναβαθμισμένου προγράμματος «Τουρισμός για Όλους 2026-20...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "vryxelles-vandalisan-kai-apokefalisan-agalmata-tis-panagias-ena-peristatiko-kathe-mera",
-    "title": "Βρυξέλλες: Βανδάλισαν και αποκεφάλισαν αγάλματα της Παναγίας – Ένα περιστατικό κάθε μέρα",
-    "url": "https://www.newshub.gr/el/kosmos/vryxelles-vandalisan-kai-apokefalisan-agalmata-tis-panagias-ena-peristatiko-kathe-mera",
-    "date": "2026-12-22T15:58:00.000Z",
-    "category": "Κόσμος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/apokefalisa.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/22-12/apokefalisa.jpg",
-    "summary": "Αναστάτωση επικρατεί στο Βέλγιο έπειτα από μια σειρά επιθέσεων σε χριστιανικούς χώρους λατρείας λίγο πριν από τα Χριστούγεννα. Άγνωστοι προχώρησαν στον αποκε...",
     "author": null,
     "featured": false
   },
