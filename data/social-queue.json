@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261228191828-news-livanos-i-chezmpolach-proeidopoiei-gia-epikindynes-synepeies-meta-ton-thanato-toy-stratiotikoy-igeti-tis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/livanos-i-chezmpolach-proeidopoiei-gia-epikindynes-synepeies-meta-ton-thanato-toy-stratiotikoy-igeti-tis",
-      "title": "Λίβανος: Η Χεζμπολάχ προειδοποιεί για «επικίνδυνες» συνέπειες μετά τον θάνατο του στρατιωτικού ηγέτη της",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/afp-20261227-e3g47lr-v4-highres-lebanonisraelconflictpoliticsprotest-1024x683.jpg",
-      "text": "Λίβανος: Η Χεζμπολάχ προειδοποιεί για «επικίνδυνες» συνέπειες μετά τον θάνατο του στρατιωτικού ηγέτη της",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-28T19:18:28.698Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/livanos-i-chezmpolach-proeidopoiei-gia-epikindynes-synepeies-meta-ton-thanato-toy-stratiotikoy-igeti-tis"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261228191828-news-livanos-i-chezmpolach-proeidopoiei-gia-epikindynes-synepeies-meta-ton-thanato-toy-stratiotikoy-igeti-tis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/livanos-i-chezmpolach-proeidopoiei-gia-epikindynes-synepeies-meta-ton-thanato-toy-stratiotikoy-igeti-tis",
+      "title": "Λίβανος: Η Χεζμπολάχ προειδοποιεί για «επικίνδυνες» συνέπειες μετά τον θάνατο του στρατιωτικού ηγέτη της",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/afp-20261227-e3g47lr-v4-highres-lebanonisraelconflictpoliticsprotest-1024x683.jpg",
+      "text": "Λίβανος: Η Χεζμπολάχ προειδοποιεί για «επικίνδυνες» συνέπειες μετά τον θάνατο του στρατιωτικού ηγέτη της",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-28T19:18:28.698Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/livanos-i-chezmpolach-proeidopoiei-gia-epikindynes-synepeies-meta-ton-thanato-toy-stratiotikoy-igeti-tis",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295079556156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295079556156174",
+          "at": "2026-12-28T19:25:11.621Z"
+        }
+      }
     },
     {
       "id": "20261228191615-news-airbnb-se-kloio-i-vrachychronia-misthosi-to-2027-oi-allages-kai-ta-prostima-poy-erchontai",
@@ -4578,29 +4585,6 @@
           "id": "202690759587075_122293996886156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293996886156174",
           "at": "2026-12-20T22:21:05.788Z"
-        }
-      }
-    },
-    {
-      "id": "20261220221735-video-Vo79LVkfShg",
-      "kind": "video",
-      "ref": "Vo79LVkfShg",
-      "title": "Γιώργος Λιμαντζάκης: Η Κρήτη και οι Μεγάλες Δυνάμεις, από τις Επαναστάσεις στην Ένωση!",
-      "image": "https://i.ytimg.com/vi/Vo79LVkfShg/maxresdefault.jpg",
-      "text": "Γιώργος Λιμαντζάκης: Η Κρήτη και οι Μεγάλες Δυνάμεις, από τις Επαναστάσεις στην Ένωση!",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-20T22:17:35.942Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://newshubmedia.gr/video/Vo79LVkfShg-giorgos-limantzakis-i-kriti-kai-oi-megales-dynameis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293996694156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293996694156174",
-          "at": "2026-12-20T22:17:57.443Z"
         }
       }
     }
