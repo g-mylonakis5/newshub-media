@@ -1,6 +1,54 @@
 {
   "posts": [
     {
+      "id": "20261228202802-news-den-mporoyme-na-ta-valoyme-me-tin-kina-aporriti-ekthesi-apokalyptei-ta-lathi-ton-ipa-sto-iran",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/den-mporoyme-na-ta-valoyme-me-tin-kina-aporriti-ekthesi-apokalyptei-ta-lathi-ton-ipa-sto-iran",
+      "title": "«Δεν μπορούμε να τα βάλουμε με την Κίνα»: Απόρρητη έκθεση αποκαλύπτει τα λάθη των ΗΠΑ στο Ιράν",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/usaairforce23-mkt.jpg",
+      "text": "«Δεν μπορούμε να τα βάλουμε με την Κίνα»: Απόρρητη έκθεση αποκαλύπτει τα λάθη των ΗΠΑ στο Ιράν",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-28T20:28:02.920Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/den-mporoyme-na-ta-valoyme-me-tin-kina-aporriti-ekthesi-apokalyptei-ta-lathi-ton-ipa-sto-iran"
+    },
+    {
+      "id": "20261228202732-news-i-epomeni-metanasteytiki-krisi-tis-eyropis-endechetai-na-proelthei-apo-ta-anatolika-tis-synora-ti-symvainei",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/i-epomeni-metanasteytiki-krisi-tis-eyropis-endechetai-na-proelthei-apo-ta-anatolika-tis-synora-ti-symvainei",
+      "title": "Η επόμενη μεταναστευτική κρίση της Ευρώπης ενδέχεται να προέλθει από τα ανατολικά της σύνορα -Τι συμβαίνει",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/metanastes_0.jpg",
+      "text": "Η επόμενη μεταναστευτική κρίση της Ευρώπης ενδέχεται να προέλθει από τα ανατολικά της σύνορα -Τι συμβαίνει",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-28T20:27:32.720Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/i-epomeni-metanasteytiki-krisi-tis-eyropis-endechetai-na-proelthei-apo-ta-anatolika-tis-synora-ti-symvainei"
+    },
+    {
+      "id": "20261228202707-news-chari-poter-2-7-ekatommyria-theates-eidan-to-proto-epeisodio",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/sugar/chari-poter-2-7-ekatommyria-theates-eidan-to-proto-epeisodio",
+      "title": "Χάρι Πότερ: 2,7 εκατομμύρια θεατές είδαν το πρώτο επεισόδιο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/harry-potter.jpg",
+      "text": "Χάρι Πότερ: 2,7 εκατομμύρια θεατές είδαν το πρώτο επεισόδιο",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-28T20:27:07.137Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/sugar/chari-poter-2-7-ekatommyria-theates-eidan-to-proto-epeisodio"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -15,52 +63,6 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
-    },
-    {
-      "id": "20261228202732-news-i-epomeni-metanasteytiki-krisi-tis-eyropis-endechetai-na-proelthei-apo-ta-anatolika-tis-synora-ti-symvainei",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/i-epomeni-metanasteytiki-krisi-tis-eyropis-endechetai-na-proelthei-apo-ta-anatolika-tis-synora-ti-symvainei",
-      "title": "Η επόμενη μεταναστευτική κρίση της Ευρώπης ενδέχεται να προέλθει από τα ανατολικά της σύνορα -Τι συμβαίνει",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/metanastes_0.jpg",
-      "text": "Η επόμενη μεταναστευτική κρίση της Ευρώπης ενδέχεται να προέλθει από τα ανατολικά της σύνορα -Τι συμβαίνει",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-28T20:27:32.720Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/i-epomeni-metanasteytiki-krisi-tis-eyropis-endechetai-na-proelthei-apo-ta-anatolika-tis-synora-ti-symvainei",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122295084104156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122295084104156174",
-          "at": "2026-12-28T20:27:50.762Z"
-        }
-      }
-    },
-    {
-      "id": "20261228202707-news-chari-poter-2-7-ekatommyria-theates-eidan-to-proto-epeisodio",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/sugar/chari-poter-2-7-ekatommyria-theates-eidan-to-proto-epeisodio",
-      "title": "Χάρι Πότερ: 2,7 εκατομμύρια θεατές είδαν το πρώτο επεισόδιο",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/harry-potter.jpg",
-      "text": "Χάρι Πότερ: 2,7 εκατομμύρια θεατές είδαν το πρώτο επεισόδιο",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-28T20:27:07.137Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/sugar/chari-poter-2-7-ekatommyria-theates-eidan-to-proto-epeisodio",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122295084140156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122295084140156174",
-          "at": "2026-12-28T20:27:53.691Z"
-        }
-      }
     },
     {
       "id": "20261228202620-news-israil-paraitithike-o-dioikitis-tis-kentrikis-trapezas-amir-giaron",
@@ -4585,6 +4587,52 @@
           "id": "202690759587075_122293997354156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293997354156174",
           "at": "2026-12-20T22:26:40.181Z"
+        }
+      }
+    },
+    {
+      "id": "20261220222551-news-programma-episitistikis-voitheias-2-741-katastimata-sto-mitroo-parochon",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/programma-episitistikis-voitheias-2-741-katastimata-sto-mitroo-parochon",
+      "title": "Πρόγραμμα Επισιτιστικής Βοήθειας: 2.741 καταστήματα στο Μητρώο Παρόχων",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/thththth.jpg",
+      "text": "Πρόγραμμα Επισιτιστικής Βοήθειας: 2.741 καταστήματα στο Μητρώο Παρόχων",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-20T22:25:51.491Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/programma-episitistikis-voitheias-2-741-katastimata-sto-mitroo-parochon",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293997366156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293997366156174",
+          "at": "2026-12-20T22:26:44.716Z"
+        }
+      }
+    },
+    {
+      "id": "20261220222041-news-eortastiko-orario-anoichta-simera-ta-katastimata-ores-leitoyrgias",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/eortastiko-orario-anoichta-simera-ta-katastimata-ores-leitoyrgias",
+      "title": "Ανοιχτά σήμερα τα καταστήματα στο Ηράκλειο για τις γιορτινές αγορές-Δείτε το ωράριο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/sdgsdd.jpg",
+      "text": "Ανοιχτά σήμερα τα καταστήματα στο Ηράκλειο για τις γιορτινές αγορές-Δείτε το ωράριο",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-20T22:20:41.041Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/eortastiko-orario-anoichta-simera-ta-katastimata-ores-leitoyrgias",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122293996862156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122293996862156174",
+          "at": "2026-12-20T22:21:01.606Z"
         }
       }
     }
