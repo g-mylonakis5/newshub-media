@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261228223551-news-i-eyropi-apochaireta-to-rosiko-aerio-i-proklisi-gia-tin-ellada",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/i-eyropi-apochaireta-to-rosiko-aerio-i-proklisi-gia-tin-ellada",
+      "title": "Η Ευρώπη αποχαιρετά το ρωσικό αέριο – Η πρόκληση για την Ελλάδα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/ghmghmhg.jpg",
+      "text": "Η Ευρώπη αποχαιρετά το ρωσικό αέριο – Η πρόκληση για την Ελλάδα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-28T22:35:51.149Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/i-eyropi-apochaireta-to-rosiko-aerio-i-proklisi-gia-tin-ellada"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
