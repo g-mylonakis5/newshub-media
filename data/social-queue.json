@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261228191828-news-livanos-i-chezmpolach-proeidopoiei-gia-epikindynes-synepeies-meta-ton-thanato-toy-stratiotikoy-igeti-tis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/livanos-i-chezmpolach-proeidopoiei-gia-epikindynes-synepeies-meta-ton-thanato-toy-stratiotikoy-igeti-tis",
+      "title": "Λίβανος: Η Χεζμπολάχ προειδοποιεί για «επικίνδυνες» συνέπειες μετά τον θάνατο του στρατιωτικού ηγέτη της",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/afp-20261227-e3g47lr-v4-highres-lebanonisraelconflictpoliticsprotest-1024x683.jpg",
+      "text": "Λίβανος: Η Χεζμπολάχ προειδοποιεί για «επικίνδυνες» συνέπειες μετά τον θάνατο του στρατιωτικού ηγέτη της",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-28T19:18:28.698Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/livanos-i-chezmpolach-proeidopoiei-gia-epikindynes-synepeies-meta-ton-thanato-toy-stratiotikoy-igeti-tis"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
