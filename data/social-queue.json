@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261228202707-news-chari-poter-2-7-ekatommyria-theates-eidan-to-proto-epeisodio",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/sugar/chari-poter-2-7-ekatommyria-theates-eidan-to-proto-epeisodio",
-      "title": "Χάρι Πότερ: 2,7 εκατομμύρια θεατές είδαν το πρώτο επεισόδιο",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/harry-potter.jpg",
-      "text": "Χάρι Πότερ: 2,7 εκατομμύρια θεατές είδαν το πρώτο επεισόδιο",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-28T20:27:07.137Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/sugar/chari-poter-2-7-ekatommyria-theates-eidan-to-proto-epeisodio"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261228202707-news-chari-poter-2-7-ekatommyria-theates-eidan-to-proto-epeisodio",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/sugar/chari-poter-2-7-ekatommyria-theates-eidan-to-proto-epeisodio",
+      "title": "Χάρι Πότερ: 2,7 εκατομμύρια θεατές είδαν το πρώτο επεισόδιο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/harry-potter.jpg",
+      "text": "Χάρι Πότερ: 2,7 εκατομμύρια θεατές είδαν το πρώτο επεισόδιο",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-28T20:27:07.137Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/sugar/chari-poter-2-7-ekatommyria-theates-eidan-to-proto-epeisodio",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295084056156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295084056156174",
+          "at": "2026-12-28T20:27:28.656Z"
+        }
+      }
     },
     {
       "id": "20261228202620-news-israil-paraitithike-o-dioikitis-tis-kentrikis-trapezas-amir-giaron",
@@ -4578,29 +4585,6 @@
           "id": "202690759587075_122293997366156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293997366156174",
           "at": "2026-12-20T22:26:44.716Z"
-        }
-      }
-    },
-    {
-      "id": "20261220222041-news-eortastiko-orario-anoichta-simera-ta-katastimata-ores-leitoyrgias",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/eortastiko-orario-anoichta-simera-ta-katastimata-ores-leitoyrgias",
-      "title": "Ανοιχτά σήμερα τα καταστήματα στο Ηράκλειο για τις γιορτινές αγορές-Δείτε το ωράριο",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/sdgsdd.jpg",
-      "text": "Ανοιχτά σήμερα τα καταστήματα στο Ηράκλειο για τις γιορτινές αγορές-Δείτε το ωράριο",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-20T22:20:41.041Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/eortastiko-orario-anoichta-simera-ta-katastimata-ores-leitoyrgias",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293996862156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293996862156174",
-          "at": "2026-12-20T22:21:01.606Z"
         }
       }
     }
