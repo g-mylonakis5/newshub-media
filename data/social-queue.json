@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261228223125-news-elaiolado-i-anakampsi-tis-paragogis-to-kostos-kai-oi-prokliseis-tis-epomenis-imeras",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/elaiolado-i-anakampsi-tis-paragogis-to-kostos-kai-oi-prokliseis-tis-epomenis-imeras",
-      "title": "Ελαιόλαδο: Η ανάκαμψη της παραγωγής, το κόστος και οι προκλήσεις της επόμενης ημέρας",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/ladi-apo-konta.jpg",
-      "text": "Ελαιόλαδο: Η ανάκαμψη της παραγωγής, το κόστος και οι προκλήσεις της επόμενης ημέρας",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-28T22:31:25.802Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/elaiolado-i-anakampsi-tis-paragogis-to-kostos-kai-oi-prokliseis-tis-epomenis-imeras"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261228223125-news-elaiolado-i-anakampsi-tis-paragogis-to-kostos-kai-oi-prokliseis-tis-epomenis-imeras",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/elaiolado-i-anakampsi-tis-paragogis-to-kostos-kai-oi-prokliseis-tis-epomenis-imeras",
+      "title": "Ελαιόλαδο: Η ανάκαμψη της παραγωγής, το κόστος και οι προκλήσεις της επόμενης ημέρας",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/ladi-apo-konta.jpg",
+      "text": "Ελαιόλαδο: Η ανάκαμψη της παραγωγής, το κόστος και οι προκλήσεις της επόμενης ημέρας",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-28T22:31:25.802Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/elaiolado-i-anakampsi-tis-paragogis-to-kostos-kai-oi-prokliseis-tis-epomenis-imeras",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295093692156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295093692156174",
+          "at": "2026-12-28T22:31:50.521Z"
+        }
+      }
     },
     {
       "id": "20261228202822-news-anisychia-apo-tis-synecheis-seismikes-doniseis-metaxy-kritis-kai-kasoy-se-ayximeni-etoimotita-oi-arches",
@@ -4578,29 +4585,6 @@
           "id": "202690759587075_122294031926156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294031926156174",
           "at": "2026-12-21T05:16:45.011Z"
-        }
-      }
-    },
-    {
-      "id": "20261221051327-news-tsipras-i-machi-gia-tin-protia-stin-antipoliteysi-kai-to-65-poy-kathorizei-tin-proeklogiki-stratigiki-toy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/tsipras-i-machi-gia-tin-protia-stin-antipoliteysi-kai-to-65-poy-kathorizei-tin-proeklogiki-stratigiki-toy",
-      "title": "Τσίπρας: Η μάχη για την πρωτιά στην αντιπολίτευση και το 65% που καθορίζει την προεκλογική στρατηγική του",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/tdi.jpg",
-      "text": "Τσίπρας: Η μάχη για την πρωτιά στην αντιπολίτευση και το 65% που καθορίζει την προεκλογική στρατηγική του",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-21T05:13:27.348Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/tsipras-i-machi-gia-tin-protia-stin-antipoliteysi-kai-to-65-poy-kathorizei-tin-proeklogiki-stratigiki-toy",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294031110156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294031110156174",
-          "at": "2026-12-21T05:13:49.066Z"
         }
       }
     }
