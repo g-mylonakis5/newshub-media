@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261228105817-news-mida-se-leitoyrgia-to-proto-trimino-toy-2027-to-neo-mitroo-akiniton-ti-allazei-gia-toys-idioktites",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/mida-se-leitoyrgia-to-proto-trimino-toy-2027-to-neo-mitroo-akiniton-ti-allazei-gia-toys-idioktites",
-      "title": "ΜΙΔΑ: Σε λειτουργία το πρώτο τρίμηνο του 2027 το νέο μητρώο ακινήτων – Τι αλλάζει για τους ιδιοκτήτες",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/spitia-2-768x512-1.jpg",
-      "text": "ΜΙΔΑ: Σε λειτουργία το πρώτο τρίμηνο του 2027 το νέο μητρώο ακινήτων – Τι αλλάζει για τους ιδιοκτήτες",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-28T10:58:17.472Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/mida-se-leitoyrgia-to-proto-trimino-toy-2027-to-neo-mitroo-akiniton-ti-allazei-gia-toys-idioktites"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261228105817-news-mida-se-leitoyrgia-to-proto-trimino-toy-2027-to-neo-mitroo-akiniton-ti-allazei-gia-toys-idioktites",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/mida-se-leitoyrgia-to-proto-trimino-toy-2027-to-neo-mitroo-akiniton-ti-allazei-gia-toys-idioktites",
+      "title": "ΜΙΔΑ: Σε λειτουργία το πρώτο τρίμηνο του 2027 το νέο μητρώο ακινήτων – Τι αλλάζει για τους ιδιοκτήτες",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/spitia-2-768x512-1.jpg",
+      "text": "ΜΙΔΑ: Σε λειτουργία το πρώτο τρίμηνο του 2027 το νέο μητρώο ακινήτων – Τι αλλάζει για τους ιδιοκτήτες",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-28T10:58:17.472Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/mida-se-leitoyrgia-to-proto-trimino-toy-2027-to-neo-mitroo-akiniton-ti-allazei-gia-toys-idioktites",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295026858156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295026858156174",
+          "at": "2026-12-28T10:58:37.957Z"
+        }
+      }
     },
     {
       "id": "20261228105539-news-megales-posotites-neroy-katevazei-o-gonianos-potamos-sto-malevizi-synechizontai-ta-entona-kairika-fainomena-stin-kriti-vinteo",
@@ -4578,28 +4585,6 @@
           "id": "202690759587075_122293978256156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293978256156174",
           "at": "2026-12-20T18:17:55.256Z"
-        }
-      }
-    },
-    {
-      "id": "20261220181627-news-kykloma-apatis-ston-eopyy-apokalyptikoi-dialogoi-gia-tis-eikonikes-syntagografiseis-bennett-sto-kadro-i-kriti",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/kykloma-apatis-ston-eopyy-apokalyptikoi-dialogoi-gia-tis-eikonikes-syntagografiseis-bennett-sto-kadro-i-kriti",
-      "title": "Κύκλωμα απάτης στον ΕΟΠΥΥ: Αποκαλυπτικοί διάλογοι για τις εικονικές συνταγογραφήσεις «bennett» –  Στο «κάδρο» η Κρήτη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/pharmaka-kai-lephta.jpg",
-      "text": "Κύκλωμα απάτης στον ΕΟΠΥΥ: Αποκαλυπτικοί διάλογοι για τις εικονικές συνταγογραφήσεις «bennett» –  Στο «κάδρο» η Κρήτη",
-      "targets": [
-        "facebook"
-      ],
-      "status": "done",
-      "at": "2026-12-20T18:16:27.497Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/kykloma-apatis-ston-eopyy-apokalyptikoi-dialogoi-gia-tis-eikonikes-syntagografiseis-bennett-sto-kadro-i-kriti",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293978058156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293978058156174",
-          "at": "2026-12-20T18:17:08.800Z"
         }
       }
     }
