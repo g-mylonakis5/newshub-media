@@ -1,5 +1,17 @@
 [
   {
+    "id": "thema-newshub-gr-erchontai-varies-kampanes-stoys-polites-apo-to-neo-etos-gia-tis-ofeiles-pros-ti-deyai",
+    "title": "Θέμα Newshub.gr: Έρχονται «βαριές καμπάνες» στους πολίτες από το νέο έτος για τις οφειλές προς τη ΔΕΥΑΗ",
+    "url": "https://www.newshub.gr/el/kriti/thema-newshub-gr-erchontai-varies-kampanes-stoys-polites-apo-to-neo-etos-gia-tis-ofeiles-pros-ti-deyai",
+    "date": "2026-12-28T07:10:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/deuae-photographia.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/27-12/deuae-photographia.jpg",
+    "summary": "Από το νέο έτος έρχονται νέα πρόστιμα στους πολίτες, που δεν έχουν αποπληρώσει τις οφειλές τους προς τις ΔΕΥΑ, προκαλώντας έναν ακόμη «πονοκέφαλο&raquo...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "apochorisi-exxonmobil-apo-kriti-anomali-prosgeiosi-sto-realismo-gia-toys-ydrogonanthrakes-kai-tin-ekmetalleysi-toys",
     "title": "Αποχώρηση Exxonmobil από Κρήτη: \"Ανώμαλη προσγείωση\" στο ρεαλισμό για τους υδρογονάνθρακες και την εκμετάλλευση τους",
     "url": "https://www.newshub.gr/el/oikonomia/apochorisi-exxonmobil-apo-kriti-anomali-prosgeiosi-sto-realismo-gia-toys-ydrogonanthrakes-kai-tin-ekmetalleysi-toys",
@@ -193,7 +205,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/28-12/seis.jpg",
     "summary": "Αναστατωμένοι είναι οι κάτοικοι της Κρήτης και της Κάσου από τους συνεχόμενους σεισμούς που σημειώνονται στην περιοχή.\r\n\r\nΣυνεχίστηκε τις πρώτες πρωινές ώρες...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "ischyros-seismos-anamesa-stin-kriti-kai-tin-kaso-egine-idiaitera-aisthitos",
@@ -7212,18 +7224,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/symvolaia-.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/22-12/symvolaia-.jpg",
     "summary": "Με βαρύτατο κατηγορητήριο, που περιλαμβάνει 11 κακουργήματα και τέσσερα πλημμελήματα, βρίσκονται αντιμέτωποι οι έξι συλληφθέντες που φέρονται να εμπλέκονται ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "energeiaki-anavathmisi-gymnasioy-palaikastroy-dimoy-siteias-me-570-000-eyro",
-    "title": "Ενεργειακή αναβάθμιση γυμνασίου Παλαικάστρου δήμου Σητείας με 570.000 ευρώ",
-    "url": "https://www.newshub.gr/el/kriti/energeiaki-anavathmisi-gymnasioy-palaikastroy-dimoy-siteias-me-570-000-eyro",
-    "date": "2026-12-22T14:08:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/perrr.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/22-12/perrr.jpg",
-    "summary": "Υπογράφηκε από τον Περιφερειάρχη Κρήτης Σταύρο Αρναουτάκη  η απόφαση ένταξης για την Ενεργειακή αναβάθμιση του Γυμνασίου Παλαικάστρου του Δήμο...",
     "author": null,
     "featured": false
   },
