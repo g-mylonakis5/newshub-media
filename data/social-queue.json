@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261228062401-news-kriti-nea-tragodia-me-treis-nekroys-metanastes-se-lemvo-notia-tis-ierapetras",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/kriti-nea-tragodia-me-treis-nekroys-metanastes-se-lemvo-notia-tis-ierapetras",
-      "title": "Κρήτη: Νέα τραγωδία με τρείς νεκρούς μετανάστες σε λέμβο νότια της Ιεράπετρας",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/metanastes-ploio.jpg",
-      "text": "Κρήτη: Νέα τραγωδία με τρείς νεκρούς μετανάστες σε λέμβο νότια της Ιεράπετρας",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-28T06:24:01.464Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/kriti-nea-tragodia-me-treis-nekroys-metanastes-se-lemvo-notia-tis-ierapetras"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261228062401-news-kriti-nea-tragodia-me-treis-nekroys-metanastes-se-lemvo-notia-tis-ierapetras",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/kriti-nea-tragodia-me-treis-nekroys-metanastes-se-lemvo-notia-tis-ierapetras",
+      "title": "Κρήτη: Νέα τραγωδία με τρείς νεκρούς μετανάστες σε λέμβο νότια της Ιεράπετρας",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/metanastes-ploio.jpg",
+      "text": "Κρήτη: Νέα τραγωδία με τρείς νεκρούς μετανάστες σε λέμβο νότια της Ιεράπετρας",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-28T06:24:01.464Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/kriti-nea-tragodia-me-treis-nekroys-metanastes-se-lemvo-notia-tis-ierapetras",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295002366156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295002366156174",
+          "at": "2026-12-28T06:24:23.264Z"
+        }
+      }
     },
     {
       "id": "20261228062255-news-poytin-gia-tramp-echoyme-chimeia-ton-empisteyomai-kai-elpizo-kai-ekeinos",
@@ -4577,29 +4584,6 @@
           "id": "202690759587075_122293924454156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293924454156174",
           "at": "2026-12-20T09:53:43.190Z"
-        }
-      }
-    },
-    {
-      "id": "20261220080826-video-_wX7x73vZnI",
-      "kind": "video",
-      "ref": "_wX7x73vZnI",
-      "title": "Περικλής Μπούτος - Χρήστος Αναστασίου: Ο Γιάννης Μπούτος και η Ελλάδα του 20ού αιώνα",
-      "image": "https://i.ytimg.com/vi/_wX7x73vZnI/maxresdefault.jpg",
-      "text": "Περικλής Μπούτος - Χρήστος Αναστασίου: Ο Γιάννης Μπούτος και η Ελλάδα του 20ού αιώνα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-20T08:08:26.688Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://newshubmedia.gr/video/_wX7x73vZnI-periklis-mpoutos-christos-anastasiou-o-giannis-mpoutos",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293913186156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293913186156174",
-          "at": "2026-12-20T08:08:49.431Z"
         }
       }
     }
