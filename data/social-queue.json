@@ -1,6 +1,21 @@
 {
   "posts": [
     {
+      "id": "20261228102007-news-to-newshub-gr-steketai-dipla-stoys-synadelfoys-dimosiografoys-giorgo-sachini-kai-stella-terzaki-i-dimosiografiki-ereyna-den-ekfovizetai",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/to-newshub-gr-steketai-dipla-stoys-synadelfoys-dimosiografoys-giorgo-sachini-kai-stella-terzaki-i-dimosiografiki-ereyna-den-ekfovizetai",
+      "title": "Το Newshub.gr στέκεται δίπλα στους συναδέλφους δημοσιογράφους Γιώργο Σαχίνη και Στέλλα Τερζάκη! Η δημοσιογραφική έρευνα δεν εκφοβίζεται!",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/img_0479.jpg",
+      "text": "Το Newshub.gr στέκεται δίπλα στους συναδέλφους δημοσιογράφους Γιώργο Σαχίνη και Στέλλα Τερζάκη! Η δημοσιογραφική έρευνα δεν εκφοβίζεται!",
+      "targets": [
+        "facebook"
+      ],
+      "status": "pending",
+      "at": "2026-12-28T10:20:07.160Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/to-newshub-gr-steketai-dipla-stoys-synadelfoys-dimosiografoys-giorgo-sachini-kai-stella-terzaki-i-dimosiografiki-ereyna-den-ekfovizetai"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
