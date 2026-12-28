@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261228191017-news-kakokairia-stin-kriti-stin-dini-ton-kymaton-to-enetiko-limani-chanion-dromoi-potamia-zimies-se-ypodomes-foto-vinteo",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/kakokairia-stin-kriti-stin-dini-ton-kymaton-to-enetiko-limani-chanion-dromoi-potamia-zimies-se-ypodomes-foto-vinteo",
-      "title": "Κακοκαιρία στην Κρήτη: Στην… δίνη των κυμάτων το Ενετικό Λιμάνι Χανίων, δρόμοι «ποτάμια», ζημιές σε υποδομές (φωτό – βίντεο)",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/chania-kymata.jpg",
-      "text": "Κακοκαιρία στην Κρήτη: Στην… δίνη των κυμάτων το Ενετικό Λιμάνι Χανίων, δρόμοι «ποτάμια», ζημιές σε υποδομές (φωτό – βίντεο)",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-28T19:10:17.353Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/kakokairia-stin-kriti-stin-dini-ton-kymaton-to-enetiko-limani-chanion-dromoi-potamia-zimies-se-ypodomes-foto-vinteo"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261228191017-news-kakokairia-stin-kriti-stin-dini-ton-kymaton-to-enetiko-limani-chanion-dromoi-potamia-zimies-se-ypodomes-foto-vinteo",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/kakokairia-stin-kriti-stin-dini-ton-kymaton-to-enetiko-limani-chanion-dromoi-potamia-zimies-se-ypodomes-foto-vinteo",
+      "title": "Κακοκαιρία στην Κρήτη: Στην… δίνη των κυμάτων το Ενετικό Λιμάνι Χανίων, δρόμοι «ποτάμια», ζημιές σε υποδομές (φωτό – βίντεο)",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/chania-kymata.jpg",
+      "text": "Κακοκαιρία στην Κρήτη: Στην… δίνη των κυμάτων το Ενετικό Λιμάνι Χανίων, δρόμοι «ποτάμια», ζημιές σε υποδομές (φωτό – βίντεο)",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-28T19:10:17.353Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/kakokairia-stin-kriti-stin-dini-ton-kymaton-to-enetiko-limani-chanion-dromoi-potamia-zimies-se-ypodomes-foto-vinteo",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295077978156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295077978156174",
+          "at": "2026-12-28T19:10:41.322Z"
+        }
+      }
     },
     {
       "id": "20261228151626-news-axios-ekrixi-stis-agores-oplon-stis-ipa-meta-tis-endiameses-ekloges-kai-tis-kyvernoepitheseis",
@@ -4578,29 +4585,6 @@
           "id": "202690759587075_122293996604156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293996604156174",
           "at": "2026-12-20T22:17:13.374Z"
-        }
-      }
-    },
-    {
-      "id": "20261220221557-news-fintan-proeidopoiei-oti-i-politiki-tis-e-e-mporei-na-ferei-geostratigiki-rixi-me-tin-toyrkia",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/fintan-proeidopoiei-oti-i-politiki-tis-e-e-mporei-na-ferei-geostratigiki-rixi-me-tin-toyrkia",
-      "title": "Φιντάν: Προειδοποιεί ότι η πολιτική της Ε.Ε. μπορεί να φέρει γεωστρατηγική ρήξη με την Τουρκία",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/phintan.jpg",
-      "text": "Φιντάν: Προειδοποιεί ότι η πολιτική της Ε.Ε. μπορεί να φέρει γεωστρατηγική ρήξη με την Τουρκία",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-20T22:15:57.509Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/fintan-proeidopoiei-oti-i-politiki-tis-e-e-mporei-na-ferei-geostratigiki-rixi-me-tin-toyrkia",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293996394156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293996394156174",
-          "at": "2026-12-20T22:16:16.893Z"
         }
       }
     }
