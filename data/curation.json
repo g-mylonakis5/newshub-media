@@ -56,7 +56,7 @@
     "",
     "Ό,τι αφήσεις κενό ή σβήσεις, το αποφασίζει μόνο του το build."
   ],
-  "featured": "C_mMDluAoyE",
+  "featured": "-8w90U_q3OY",
   "featuredUntil": "2026-12-30",
   "secondary": [],
   "latest": [],
@@ -143,6 +143,10 @@
   },
   "featuredPrev": [
     {
+      "ref": "C_mMDluAoyE",
+      "hero": ""
+    },
+    {
       "ref": "RWCDEmbrxYM",
       "hero": ""
     },
@@ -156,10 +160,6 @@
     },
     {
       "ref": "hPaGrabpP0Y",
-      "hero": ""
-    },
-    {
-      "ref": "arthro/giannis-koytsomytis-i-toyrkia-pithanotata-tha-parei-ta-etoima-f-35-kai-vlepoyme.html",
       "hero": ""
     }
   ],
