@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261228223219-news-rekor-stis-aitiseis-syntaxiodotisis-ypo-ton-fovo-ayxisis-ton-orion-ilikias",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/rekor-stis-aitiseis-syntaxiodotisis-ypo-ton-fovo-ayxisis-ton-orion-ilikias",
+      "title": "Ρεκόρ στις αιτήσεις συνταξιοδότησης – Υπό τον φόβο αύξησης των ορίων ηλικίας",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/syntaxeis-x.jpg",
+      "text": "Ρεκόρ στις αιτήσεις συνταξιοδότησης – Υπό τον φόβο αύξησης των ορίων ηλικίας",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-28T22:32:19.532Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/rekor-stis-aitiseis-syntaxiodotisis-ypo-ton-fovo-ayxisis-ton-orion-ilikias"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
