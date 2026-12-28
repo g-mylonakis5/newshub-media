@@ -1,5 +1,17 @@
 [
   {
+    "id": "iaponia-ektelestikan-di-apagchonismoy-dyo-thanatopoinites",
+    "title": "Ιαπωνία: Εκτελέστηκαν δι’ απαγχονισμού δύο θανατοποινίτες",
+    "url": "https://www.newshub.gr/el/kosmos/iaponia-ektelestikan-di-apagchonismoy-dyo-thanatopoinites",
+    "date": "2026-12-28T15:28:00.000Z",
+    "category": "Κόσμος",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/w28-6531711.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/28-12/w28-6531711.jpg",
+    "summary": "Οι ιαπωνικές αρχές προχώρησαν σήμερα στις εκτελέσεις δι&rsquo; απαγχονισμού δυο ανδρών που είχαν καταδικαστεί σε θάνατο, συμπεριλαμβανομένου άνδρα που είχε κ...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "rethymno-synergasia-dimoy-kai-dimosias-vivliothikis-gia-nees-politistikes-draseis",
     "title": "Ρέθυμνο: Συνεργασία Δήμου και Δημόσιας Βιβλιοθήκης για νέες πολιτιστικές δράσεις",
     "url": "https://www.newshub.gr/el/kriti/rethymno-synergasia-dimoy-kai-dimosias-vivliothikis-gia-nees-politistikes-draseis",
@@ -21,7 +33,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/28-12/trump-cuba2-1200x675.jpg",
     "summary": "Συνέντευξη Τύπου από το Μαρ-α-Λάγκο της Φλόριντα παραχωρεί ο Ντόναλντ Τραμπ, λίγες ώρες μετά τους αμερικανικούς βομβαρδισμούς στην Κούβα, παρουσιάζοντας τους...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "irakleio-i-nea-aristera-symmetechei-sti-sygkentrosi-allileggyis-gia-tin-koyva",
@@ -261,7 +273,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/28-12/scholeio-aithousa-arkalochori.jpg",
     "summary": "Σε τροχιά υλοποίησης μπαίνει πλέον η κατεδάφιση σχολικών κτιρίων του Αρκαλοχωρίου, τα οποία κρίθηκαν ακατάλληλα λόγω των εκτεταμένων ζημιών που υπέστησαν από...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "rethymno-ypegrafi-i-symvasi-gia-tin-episkeyi-ton-kyvolithon-stin-odo-arkadioy-proypologismoy-250-000-eyro",
@@ -7200,18 +7212,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/parabolidakes.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/23-12/parabolidakes.jpg",
     "summary": "Ο Μανόλης Παραβολιδάκης, ο οποίος υπηρέτησε επί σειρά ετών στην Ελληνική Αστυνομία και συνέχισε να προσφέρει στον τόπο μέσα από τον τομέα της Πολιτικής Προστ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "epistrofi-enoikioy-diorthoseis-stis-diloseis-eos-tis-30-dekemvrioy-pote-tha-ginoyn-oi-pliromes",
-    "title": "Επιστροφή ενοικίου: Διορθώσεις στις δηλώσεις έως τις 30 Δεκεμβρίου – Πότε θα γίνουν οι πληρωμές",
-    "url": "https://www.newshub.gr/el/oikonomia/epistrofi-enoikioy-diorthoseis-stis-diloseis-eos-tis-30-dekemvrioy-pote-tha-ginoyn-oi-pliromes",
-    "date": "2026-12-23T07:59:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/akinita_syggrou_shutterstock-768x480-1-768x480.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/23-12/akinita_syggrou_shutterstock-768x480-1-768x480.jpg",
-    "summary": "Προθεσμία έως τις 30 Δεκεμβρίου 2026 έχουν οι δικαιούχοι της επιστροφής ενοικίου για να διορθώσουν τυχόν λάθη στις φορολογικές τους δηλώσεις και να λάβουν το...",
     "author": null,
     "featured": false
   },
