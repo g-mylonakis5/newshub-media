@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261228075009-news-e-efka-kai-dypa-oles-oi-pliromes-mechri-tis-31-dekemvrioy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/e-efka-kai-dypa-oles-oi-pliromes-mechri-tis-31-dekemvrioy",
+      "title": "E-ΕΦΚΑ και ΔΥΠΑ: Όλες οι πληρωμές μέχρι τις 31 Δεκεμβρίου",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/katagrchddddaphe.jpg",
+      "text": "E-ΕΦΚΑ και ΔΥΠΑ: Όλες οι πληρωμές μέχρι τις 31 Δεκεμβρίου",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-28T07:50:09.478Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/oikonomia/e-efka-kai-dypa-oles-oi-pliromes-mechri-tis-31-dekemvrioy"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
