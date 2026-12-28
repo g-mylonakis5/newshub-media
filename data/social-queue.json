@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261228223240-news-tzoni-otis-emvlimatiki-figoyra-toy-rithm-ent-mployz-kai-toy-rok-ent-rol",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/prosopografies/tzoni-otis-emvlimatiki-figoyra-toy-rithm-ent-mployz-kai-toy-rok-ent-rol",
+      "title": "Τζόνι Ότις: Εμβληματική φιγούρα του ριθμ εντ μπλουζ και του ροκ εντ ρολ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/johnny_otis.jpg",
+      "text": "Τζόνι Ότις: Εμβληματική φιγούρα του ριθμ εντ μπλουζ και του ροκ εντ ρολ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-28T22:32:40.115Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/prosopografies/tzoni-otis-emvlimatiki-figoyra-toy-rithm-ent-mployz-kai-toy-rok-ent-rol"
+    },
+    {
       "id": "20261228223219-news-rekor-stis-aitiseis-syntaxiodotisis-ypo-ton-fovo-ayxisis-ton-orion-ilikias",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/ellada/rekor-stis-aitiseis-syntaxiodotisis-ypo-ton-fovo-ayxisis-ton-orion-ilikias",
