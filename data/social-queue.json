@@ -1,38 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261228223615-news-treis-ischyres-ekrixeis-sti-viryto-i-chezmpolach-kanei-logo-gia-pyrkagia-se-ergostasio-to-israil-diapseydei-pligma",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/treis-ischyres-ekrixeis-sti-viryto-i-chezmpolach-kanei-logo-gia-pyrkagia-se-ergostasio-to-israil-diapseydei-pligma",
-      "title": "Τρεις ισχυρές εκρήξεις στη Βηρυτό: Η Χεζμπολάχ κάνει λόγο για πυρκαγιά σε εργοστάσιο, το Ισραήλ διαψεύδει πλήγμα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/lebanon_4maketa.jpg",
-      "text": "Τρεις ισχυρές εκρήξεις στη Βηρυτό: Η Χεζμπολάχ κάνει λόγο για πυρκαγιά σε εργοστάσιο, το Ισραήλ διαψεύδει πλήγμα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-28T22:36:15.615Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/treis-ischyres-ekrixeis-sti-viryto-i-chezmpolach-kanei-logo-gia-pyrkagia-se-ergostasio-to-israil-diapseydei-pligma"
-    },
-    {
-      "id": "20261228223551-news-i-eyropi-apochaireta-to-rosiko-aerio-i-proklisi-gia-tin-ellada",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/i-eyropi-apochaireta-to-rosiko-aerio-i-proklisi-gia-tin-ellada",
-      "title": "Η Ευρώπη αποχαιρετά το ρωσικό αέριο – Η πρόκληση για την Ελλάδα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/ghmghmhg.jpg",
-      "text": "Η Ευρώπη αποχαιρετά το ρωσικό αέριο – Η πρόκληση για την Ελλάδα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-28T22:35:51.149Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/i-eyropi-apochaireta-to-rosiko-aerio-i-proklisi-gia-tin-ellada"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -47,6 +15,52 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261228223615-news-treis-ischyres-ekrixeis-sti-viryto-i-chezmpolach-kanei-logo-gia-pyrkagia-se-ergostasio-to-israil-diapseydei-pligma",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/treis-ischyres-ekrixeis-sti-viryto-i-chezmpolach-kanei-logo-gia-pyrkagia-se-ergostasio-to-israil-diapseydei-pligma",
+      "title": "Τρεις ισχυρές εκρήξεις στη Βηρυτό: Η Χεζμπολάχ κάνει λόγο για πυρκαγιά σε εργοστάσιο, το Ισραήλ διαψεύδει πλήγμα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/lebanon_4maketa.jpg",
+      "text": "Τρεις ισχυρές εκρήξεις στη Βηρυτό: Η Χεζμπολάχ κάνει λόγο για πυρκαγιά σε εργοστάσιο, το Ισραήλ διαψεύδει πλήγμα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-28T22:36:15.615Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/treis-ischyres-ekrixeis-sti-viryto-i-chezmpolach-kanei-logo-gia-pyrkagia-se-ergostasio-to-israil-diapseydei-pligma",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295094472156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295094472156174",
+          "at": "2026-12-28T22:36:38.820Z"
+        }
+      }
+    },
+    {
+      "id": "20261228223551-news-i-eyropi-apochaireta-to-rosiko-aerio-i-proklisi-gia-tin-ellada",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/i-eyropi-apochaireta-to-rosiko-aerio-i-proklisi-gia-tin-ellada",
+      "title": "Η Ευρώπη αποχαιρετά το ρωσικό αέριο – Η πρόκληση για την Ελλάδα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/ghmghmhg.jpg",
+      "text": "Η Ευρώπη αποχαιρετά το ρωσικό αέριο – Η πρόκληση για την Ελλάδα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-28T22:35:51.149Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/i-eyropi-apochaireta-to-rosiko-aerio-i-proklisi-gia-tin-ellada",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295094484156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295094484156174",
+          "at": "2026-12-28T22:36:42.364Z"
+        }
+      }
     },
     {
       "id": "20261228223258-news-kina-i-enosi-chrimatistiriakon-etaireion-zita-syntonismeni-stirixi-tis-agoras",
@@ -4573,52 +4587,6 @@
           "id": "202690759587075_122294032400156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294032400156174",
           "at": "2026-12-21T05:18:38.110Z"
-        }
-      }
-    },
-    {
-      "id": "20261221051611-news-israil-minyma-aizenkot-kata-tis-politikis-vias-den-tha-yparxei-intifanta-toy-netaniachoy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/israil-minyma-aizenkot-kata-tis-politikis-vias-den-tha-yparxei-intifanta-toy-netaniachoy",
-      "title": "Ισραήλ: Μήνυμα Άιζενκοτ κατά της πολιτικής βίας: Δεν θα υπάρξει Ιντιφάντα του Νετανιάχου",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/59c8fd4384494ba0b457573fcf7c3b7c.jpg",
-      "text": "Ισραήλ: Μήνυμα Άιζενκοτ κατά της πολιτικής βίας: Δεν θα υπάρξει Ιντιφάντα του Νετανιάχου",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-21T05:16:11.264Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/israil-minyma-aizenkot-kata-tis-politikis-vias-den-tha-yparxei-intifanta-toy-netaniachoy",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294031788156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294031788156174",
-          "at": "2026-12-21T05:16:32.737Z"
-        }
-      }
-    },
-    {
-      "id": "20261221051518-video-fWWlathgpH8",
-      "kind": "video",
-      "ref": "fWWlathgpH8",
-      "title": "Οδ. Αβραμάκης: Ο 75χρονος μαραθωνοδρόμος δίνει μήνυμα ζωής: Στην εντατική πέθανα αλλά ξαναγεννήθηκα!",
-      "image": "https://i.ytimg.com/vi/fWWlathgpH8/maxresdefault.jpg",
-      "text": "Οδ. Αβραμάκης: Ο 75χρονος μαραθωνοδρόμος δίνει μήνυμα ζωής: Στην εντατική πέθανα αλλά ξαναγεννήθηκα!",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-21T05:15:18.765Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://newshubmedia.gr/video/fWWlathgpH8-od-avramakis-o-75chronos-marathonodromos-dinei-minyma",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294031812156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294031812156174",
-          "at": "2026-12-21T05:16:35.915Z"
         }
       }
     }
