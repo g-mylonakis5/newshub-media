@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261228223258-news-kina-i-enosi-chrimatistiriakon-etaireion-zita-syntonismeni-stirixi-tis-agoras",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/kina-i-enosi-chrimatistiriakon-etaireion-zita-syntonismeni-stirixi-tis-agoras",
+      "title": "Κίνα: Η Ένωση Χρηματιστηριακών Εταιρειών ζητά συντονισμένη στήριξη της αγοράς",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/erphnphg.jpg",
+      "text": "Κίνα: Η Ένωση Χρηματιστηριακών Εταιρειών ζητά συντονισμένη στήριξη της αγοράς",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-28T22:32:58.816Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/kina-i-enosi-chrimatistiriakon-etaireion-zita-syntonismeni-stirixi-tis-agoras"
+    },
+    {
       "id": "20261228223240-news-tzoni-otis-emvlimatiki-figoyra-toy-rithm-ent-mployz-kai-toy-rok-ent-rol",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/prosopografies/tzoni-otis-emvlimatiki-figoyra-toy-rithm-ent-mployz-kai-toy-rok-ent-rol",
