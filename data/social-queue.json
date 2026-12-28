@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261228105539-news-megales-posotites-neroy-katevazei-o-gonianos-potamos-sto-malevizi-synechizontai-ta-entona-kairika-fainomena-stin-kriti-vinteo",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/megales-posotites-neroy-katevazei-o-gonianos-potamos-sto-malevizi-synechizontai-ta-entona-kairika-fainomena-stin-kriti-vinteo",
-      "title": "Μεγάλες ποσότητες νερού κατεβάζει ο Γωνιανός Ποταμός στο Μαλεβίζι - Συνεχίζονται τα έντονα καιρικά φαινόμενα στην Κρήτη (Βίντεο)",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/ergerert.jpg",
-      "text": "Μεγάλες ποσότητες νερού κατεβάζει ο Γωνιανός Ποταμός στο Μαλεβίζι - Συνεχίζονται τα έντονα καιρικά φαινόμενα στην Κρήτη (Βίντεο)",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-28T10:55:39.156Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/megales-posotites-neroy-katevazei-o-gonianos-potamos-sto-malevizi-synechizontai-ta-entona-kairika-fainomena-stin-kriti-vinteo"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261228105539-news-megales-posotites-neroy-katevazei-o-gonianos-potamos-sto-malevizi-synechizontai-ta-entona-kairika-fainomena-stin-kriti-vinteo",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/megales-posotites-neroy-katevazei-o-gonianos-potamos-sto-malevizi-synechizontai-ta-entona-kairika-fainomena-stin-kriti-vinteo",
+      "title": "Μεγάλες ποσότητες νερού κατεβάζει ο Γωνιανός Ποταμός στο Μαλεβίζι - Συνεχίζονται τα έντονα καιρικά φαινόμενα στην Κρήτη (Βίντεο)",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/ergerert.jpg",
+      "text": "Μεγάλες ποσότητες νερού κατεβάζει ο Γωνιανός Ποταμός στο Μαλεβίζι - Συνεχίζονται τα έντονα καιρικά φαινόμενα στην Κρήτη (Βίντεο)",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-28T10:55:39.156Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/megales-posotites-neroy-katevazei-o-gonianos-potamos-sto-malevizi-synechizontai-ta-entona-kairika-fainomena-stin-kriti-vinteo",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295026696156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295026696156174",
+          "at": "2026-12-28T10:55:59.848Z"
+        }
+      }
     },
     {
       "id": "20261228105446-news-kriti-54chroni-egine-mitera-gia-proti-fora-ta-ochto-chronia-prospatheias-kai-i-elpida-poy-egine-zoi",
@@ -4577,29 +4584,6 @@
           "id": "202690759587075_122293978058156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293978058156174",
           "at": "2026-12-20T18:17:08.800Z"
-        }
-      }
-    },
-    {
-      "id": "20261220181552-news-diastimiki-medoysa-ston-oyrano-tis-anatolikis-mesogeioy-i-episimi-ekdochi-gia-to-entyposiako-fainomeno",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/diastimiki-medoysa-ston-oyrano-tis-anatolikis-mesogeioy-i-episimi-ekdochi-gia-to-entyposiako-fainomeno",
-      "title": "«Διαστημική μέδουσα» στον ουρανό της ανατολικής Μεσογείου: Η επίσημη εκδοχή για το εντυπωσιακό φαινόμενο",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/gtphrphphph.jpg",
-      "text": "«Διαστημική μέδουσα» στον ουρανό της ανατολικής Μεσογείου: Η επίσημη εκδοχή για το εντυπωσιακό φαινόμενο",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-20T18:15:52.997Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/diastimiki-medoysa-ston-oyrano-tis-anatolikis-mesogeioy-i-episimi-ekdochi-gia-to-entyposiako-fainomeno",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293977950156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293977950156174",
-          "at": "2026-12-20T18:16:16.402Z"
         }
       }
     }
