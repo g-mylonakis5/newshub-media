@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261228064113-news-katerina-liolioy-moirase-melomakarona-kai-eyches-ston-kosmo-exo-apo-to-nychterino-kentro-opoy-emfanizetai",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/sugar/katerina-liolioy-moirase-melomakarona-kai-eyches-ston-kosmo-exo-apo-to-nychterino-kentro-opoy-emfanizetai",
+      "title": "Κατερίνα Λιόλιου: Μοίρασε μελομακάρονα και ευχές στον κόσμο έξω από το νυχτερινό κέντρο όπου εμφανίζεται",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/maketa-katerina-lioliou.jpg",
+      "text": "Κατερίνα Λιόλιου: Μοίρασε μελομακάρονα και ευχές στον κόσμο έξω από το νυχτερινό κέντρο όπου εμφανίζεται",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-28T06:41:13.910Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/sugar/katerina-liolioy-moirase-melomakarona-kai-eyches-ston-kosmo-exo-apo-to-nychterino-kentro-opoy-emfanizetai"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
