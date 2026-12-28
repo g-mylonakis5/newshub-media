@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261228191615-news-airbnb-se-kloio-i-vrachychronia-misthosi-to-2027-oi-allages-kai-ta-prostima-poy-erchontai",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/airbnb-se-kloio-i-vrachychronia-misthosi-to-2027-oi-allages-kai-ta-prostima-poy-erchontai",
+      "title": "Airbnb: Σε κλοιό η βραχυχρόνια μίσθωση το 2027 – Οι αλλαγές και τα πρόστιμα που έρχονται",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/airbnb-3399753_1280-1200x680-1200x680.jpg",
+      "text": "Airbnb: Σε κλοιό η βραχυχρόνια μίσθωση το 2027 – Οι αλλαγές και τα πρόστιμα που έρχονται",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-28T19:16:15.582Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/airbnb-se-kloio-i-vrachychronia-misthosi-to-2027-oi-allages-kai-ta-prostima-poy-erchontai"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
