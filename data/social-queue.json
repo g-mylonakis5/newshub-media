@@ -1,38 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261228075122-news-konstantinoypoli-nearos-voytixe-sti-thalassa-kai-esose-vrefos-enos-etoys-vinteo",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/konstantinoypoli-nearos-voytixe-sti-thalassa-kai-esose-vrefos-enos-etoys-vinteo",
-      "title": "Κωνσταντινούπολη: Νεαρός βούτηξε στη θάλασσα και έσωσε βρέφος ενός έτους (Βίντεο)",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/maketa-diadwdi-mwrou.jpg",
-      "text": "Κωνσταντινούπολη: Νεαρός βούτηξε στη θάλασσα και έσωσε βρέφος ενός έτους (Βίντεο)",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-28T07:51:22.168Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kosmos/konstantinoypoli-nearos-voytixe-sti-thalassa-kai-esose-vrefos-enos-etoys-vinteo"
-    },
-    {
-      "id": "20261228075054-news-telegraph-i-rosia-chakare-to-gps-2-000-vretanikon-ptiseon",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/telegraph-i-rosia-chakare-to-gps-2-000-vretanikon-ptiseon",
-      "title": "Telegraph: Η Ρωσία χάκαρε το Gps 2.000 βρετανικών πτήσεων",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/british-airways-ftera.jpg",
-      "text": "Telegraph: Η Ρωσία χάκαρε το Gps 2.000 βρετανικών πτήσεων",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-28T07:50:54.566Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kosmos/telegraph-i-rosia-chakare-to-gps-2-000-vretanikon-ptiseon"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -47,6 +15,52 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261228075122-news-konstantinoypoli-nearos-voytixe-sti-thalassa-kai-esose-vrefos-enos-etoys-vinteo",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/konstantinoypoli-nearos-voytixe-sti-thalassa-kai-esose-vrefos-enos-etoys-vinteo",
+      "title": "Κωνσταντινούπολη: Νεαρός βούτηξε στη θάλασσα και έσωσε βρέφος ενός έτους (Βίντεο)",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/maketa-diadwdi-mwrou.jpg",
+      "text": "Κωνσταντινούπολη: Νεαρός βούτηξε στη θάλασσα και έσωσε βρέφος ενός έτους (Βίντεο)",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-28T07:51:22.168Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kosmos/konstantinoypoli-nearos-voytixe-sti-thalassa-kai-esose-vrefos-enos-etoys-vinteo",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295009686156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295009686156174",
+          "at": "2026-12-28T07:51:47.601Z"
+        }
+      }
+    },
+    {
+      "id": "20261228075054-news-telegraph-i-rosia-chakare-to-gps-2-000-vretanikon-ptiseon",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/telegraph-i-rosia-chakare-to-gps-2-000-vretanikon-ptiseon",
+      "title": "Telegraph: Η Ρωσία χάκαρε το Gps 2.000 βρετανικών πτήσεων",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/british-airways-ftera.jpg",
+      "text": "Telegraph: Η Ρωσία χάκαρε το Gps 2.000 βρετανικών πτήσεων",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-28T07:50:54.566Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kosmos/telegraph-i-rosia-chakare-to-gps-2-000-vretanikon-ptiseon",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295009698156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295009698156174",
+          "at": "2026-12-28T07:51:51.149Z"
+        }
+      }
     },
     {
       "id": "20261228075009-news-e-efka-kai-dypa-oles-oi-pliromes-mechri-tis-31-dekemvrioy",
@@ -4570,52 +4584,6 @@
           "id": "202690759587075_122293924850156174",
           "url": "https://www.facebook.com/202690759587075/posts/122293924850156174",
           "at": "2026-12-20T09:56:28.290Z"
-        }
-      }
-    },
-    {
-      "id": "20261220095518-news-irakleio-se-rythmoys-giorton-i-agora-analytika-to-eortastiko-orario-ti-epilegoyn-oi-katanalotes",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/irakleio-se-rythmoys-giorton-i-agora-analytika-to-eortastiko-orario-ti-epilegoyn-oi-katanalotes",
-      "title": "Ηράκλειο: Σε ρυθμούς γιορτών η αγορά, αναλυτικά το εορταστικό ωράριο  - Τι επιλέγουν οι καταναλωτές",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/agora-katastemata-christougenna-brady.jpg",
-      "text": "Ηράκλειο: Σε ρυθμούς γιορτών η αγορά, αναλυτικά το εορταστικό ωράριο  - Τι επιλέγουν οι καταναλωτές",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-20T09:55:18.115Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/irakleio-se-rythmoys-giorton-i-agora-analytika-to-eortastiko-orario-ti-epilegoyn-oi-katanalotes",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293924868156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293924868156174",
-          "at": "2026-12-20T09:56:32.101Z"
-        }
-      }
-    },
-    {
-      "id": "20261220095452-news-ola-etoima-gia-to-christoygenniatiko-pazari-ton-aggelon-sti-lotzia-ti-perimenei-toys-episkeptes",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/exodos/ola-etoima-gia-to-christoygenniatiko-pazari-ton-aggelon-sti-lotzia-ti-perimenei-toys-episkeptes",
-      "title": "Όλα έτοιμα για το «Χριστουγεννιάτικο Παζάρι των Αγγέλων» στη Λότζια - Τι \"περιμένει\" τους επισκέπτες",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/img_8322.jpg",
-      "text": "Όλα έτοιμα για το «Χριστουγεννιάτικο Παζάρι των Αγγέλων» στη Λότζια - Τι \"περιμένει\" τους επισκέπτες",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-20T09:54:52.682Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/exodos/ola-etoima-gia-to-christoygenniatiko-pazari-ton-aggelon-sti-lotzia-ti-perimenei-toys-episkeptes",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122293924892156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122293924892156174",
-          "at": "2026-12-20T09:56:35.975Z"
         }
       }
     }
