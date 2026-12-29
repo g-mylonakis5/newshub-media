@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261229053748-news-thema-newshub-gr-erchontai-varies-kampanes-stoys-polites-apo-to-neo-etos-gia-tis-ofeiles-pros-ti-deyai",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/thema-newshub-gr-erchontai-varies-kampanes-stoys-polites-apo-to-neo-etos-gia-tis-ofeiles-pros-ti-deyai",
+      "title": "Θέμα Newshub.gr: Έρχονται «βαριές καμπάνες» στους πολίτες από το νέο έτος για τις οφειλές προς τη ΔΕΥΑΗ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/deuae-photographia.jpg",
+      "text": "Θέμα Newshub.gr: Έρχονται «βαριές καμπάνες» στους πολίτες από το νέο έτος για τις οφειλές προς τη ΔΕΥΑΗ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-29T05:37:48.907Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/thema-newshub-gr-erchontai-varies-kampanes-stoys-polites-apo-to-neo-etos-gia-tis-ofeiles-pros-ti-deyai"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
