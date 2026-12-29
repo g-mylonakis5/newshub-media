@@ -1,5 +1,17 @@
 [
   {
+    "id": "kriti-krisimi-synantisi-me-monadiko-thema-tin-elaioparagogi-synedriazei-to-perifereiako-symvoylio",
+    "title": "Κρήτη: Κρίσιμη συνάντηση με μοναδικό θέμα την  ελαιοπαραγωγή – Συνεδριάζει το Περιφερειακό Συμβούλιο",
+    "url": "https://www.newshub.gr/el/kriti/kriti-krisimi-synantisi-me-monadiko-thema-tin-elaioparagogi-synedriazei-to-perifereiako-symvoylio",
+    "date": "2026-12-29T05:00:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/elaiotribeiooo.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/29-12/elaiotribeiooo.jpg",
+    "summary": "Στο επίκεντρο η εκτόξευση του κόστους καλλιέργειας, οι πιεσμένες τιμές του ελαιολάδου και η ανάγκη άμεσων μέτρων στήριξης. Στη συνεδρίαση έχουν προσκληθεί βο...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "zelenski-h-rosia-proetoimazetai-gia-neo-kyma-epitheseon-enantion-oykranikon-ypodomon-ti-anaferei-sto-minyma-toy",
     "title": "Ζελένσκι: H Ρωσία προετοιμάζεται για νέο κύμα επιθέσεων εναντίον ουκρανικών υποδομών – Τι αναφέρει στο μήνυμά του",
     "url": "https://www.newshub.gr/el/geopolitiki/zelenski-h-rosia-proetoimazetai-gia-neo-kyma-epitheseon-enantion-oykranikon-ypodomon-ti-anaferei-sto-minyma-toy",
@@ -81,7 +93,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/28-12/lotzia-hrakleio.jpg",
     "summary": "Εγκρίθηκε κατά πλειοψηφία ο προϋπολογισμός του δήμου Ηρακλείου για το 2027 που συζητήθηκε σήμερα στην ειδική συνεδρίασης του Δημοτικού Συμβουλίου (ΔΕΙΤΕ ΕΔΩ)...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "korinthia-archaiologiki-anaskafi-sto-chiliomodi-apokalypse-tmimata-archaikoy-naoy-sto-stefani",
@@ -7200,18 +7212,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/symphonike-orchestra-kyprou.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/23-12/symphonike-orchestra-kyprou.jpg",
     "summary": "Το ΠΣΚΗ υποδέχεται για πρώτη φορά στη σκηνή του τη Συμφωνική Ορχήστρα Κύπρου, σε μια εορταστική συναυλία για το καλωσόρισμα της νέας χρονιάς. Κυριακή 3 και Δ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "eyches-kai-kalanta-ston-perifereiarchi-kritis-gia-ta-christoygenna-3",
-    "title": "Ευχές και κάλαντα στον Περιφερειάρχη Κρήτης για τα Χριστούγεννα",
-    "url": "https://www.newshub.gr/el/kriti/eyches-kai-kalanta-ston-perifereiarchi-kritis-gia-ta-christoygenna-3",
-    "date": "2026-12-23T14:46:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/1-86.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/23-12/1-86.jpg",
-    "summary": "Σε εορταστικό κλίμα, τα παραδοσιακά Χριστουγεννιάτικα κάλαντα έψαλαν σήμερα, Τετάρτη, στον Περιφερειάρχη Κρήτης Σταύρο Αρναουτάκη τα παιδιά του Κέντρου Ειδικ...",
     "author": null,
     "featured": false
   },
