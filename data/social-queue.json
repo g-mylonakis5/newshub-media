@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261229225357-news-ti-fernei-to-2027-gia-tin-elliniki-oikonomia-anaptyxi-2-3-dimosies-ependyseis-11-dis-kai-ypsilotera-epitokia",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/ti-fernei-to-2027-gia-tin-elliniki-oikonomia-anaptyxi-2-3-dimosies-ependyseis-11-dis-kai-ypsilotera-epitokia",
+      "title": "Τι φέρνει το 2027 για την ελληνική οικονομία: Ανάπτυξη 2,3%, δημόσιες επενδύσεις 11 δισ. και υψηλότερα επιτόκια",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/eloi.jpg",
+      "text": "Τι φέρνει το 2027 για την ελληνική οικονομία: Ανάπτυξη 2,3%, δημόσιες επενδύσεις 11 δισ. και υψηλότερα επιτόκια",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-29T22:53:57.385Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/ti-fernei-to-2027-gia-tin-elliniki-oikonomia-anaptyxi-2-3-dimosies-ependyseis-11-dis-kai-ypsilotera-epitokia"
+    },
+    {
       "id": "20261229225334-news-chrysos-se-ptosi-i-timi-toy-meta-tin-amerikaniki-epithesi-kata-tis-koyvas",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/oikonomia/chrysos-se-ptosi-i-timi-toy-meta-tin-amerikaniki-epithesi-kata-tis-koyvas",
