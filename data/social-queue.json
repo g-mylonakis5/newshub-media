@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261229153853-news-ypochreotiki-i-chrisi-maskas-se-ola-ta-nosokomeia-tis-choras-logo-exarsis-koronoioy-kai-gripis-i-odigia-toy-ypoyrgeioy-ygeias",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ygeia/ypochreotiki-i-chrisi-maskas-se-ola-ta-nosokomeia-tis-choras-logo-exarsis-koronoioy-kai-gripis-i-odigia-toy-ypoyrgeioy-ygeias",
+      "title": "Υποχρεωτική η χρήση μάσκας σε όλα τα νοσοκομεία της χώρας λόγω έξαρσης κορωνοϊού και γρίπης – Η οδηγία του υπουργείου Υγείας",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/maketa-nosokomeio-maska2.jpg",
+      "text": "Υποχρεωτική η χρήση μάσκας σε όλα τα νοσοκομεία της χώρας λόγω έξαρσης κορωνοϊού και γρίπης – Η οδηγία του υπουργείου Υγείας",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-29T15:38:53.692Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ygeia/ypochreotiki-i-chrisi-maskas-se-ola-ta-nosokomeia-tis-choras-logo-exarsis-koronoioy-kai-gripis-i-odigia-toy-ypoyrgeioy-ygeias"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
