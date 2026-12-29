@@ -1,5 +1,29 @@
 [
   {
+    "id": "o-lex-anakoinose-synaylia-sto-oaka",
+    "title": "Ο ΛΕΞ ανακοίνωσε συναυλία στο ΟΑΚΑ",
+    "url": "https://www.newshub.gr/el/sugar/o-lex-anakoinose-synaylia-sto-oaka",
+    "date": "2026-12-29T20:10:00.000Z",
+    "category": "Sugar",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/lex.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/29-12/lex.jpg",
+    "summary": "Λίγο καιρό αφότου κυκλοφόρησε ο νέος του δίσκος «MPASTARD0S», ο ΛΕΞ αποχαιρετά το 2026 με μία μεγάλη ανακοίνωση για τη νέα χρονιά: τη συναυλιακή ...",
+    "author": null,
+    "featured": true
+  },
+  {
+    "id": "mitera-me-aniliko-paidi-echase-to-spiti-tis-gia-chreos-5-000-eyro",
+    "title": "Μητέρα με ανήλικο παιδί έχασε το σπίτι της για χρέος 5.000 ευρώ",
+    "url": "https://www.newshub.gr/el/ellada/mitera-me-aniliko-paidi-echase-to-spiti-tis-gia-chreos-5-000-eyro",
+    "date": "2026-12-29T20:02:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/plesteriasmos-spiti.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/29-12/plesteriasmos-spiti.jpg",
+    "summary": "Το σπίτι της σε πλειστηριασμό έχασε η μητέρα ενός ανήλικου παιδιού και μονογονεϊκή οικογένεια, για αρχική οφειλή μόλις 5.000 ευρώ.\r\n\r\nΌπως κατήγγειλε η ίδια ...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "thlipsi-sto-irakleio-gia-ton-41chrono-vasili-poy-efyge-apo-ti-zoi",
     "title": "Θλίψη στο Ηράκλειο για τον 41χρονο Βασίλη που έφυγε από τη ζωή",
     "url": "https://www.newshub.gr/el/ta-en-oiko/thlipsi-sto-irakleio-gia-ton-41chrono-vasili-poy-efyge-apo-ti-zoi",
@@ -9,7 +33,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/29-12/sdchsdchch.jpg",
     "summary": "Θλίψη έχει προκαλέσει στο Ηράκλειο ο θάνατος του 41χρονου Βασίλη Κακουλάκη, λίγες μέρες πριν από τη γιορτή του.\r\n\r\nΟικογένεια, φίλοι και γνωστοί θα πουν το τ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "i-aleka-papariga-me-mpastoyni-kai-skampo-pige-sti-sygkentrosi-gia-tin-koyva",
@@ -7196,30 +7220,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/raf-akrotiri-cyprus-mak2.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/24-12/raf-akrotiri-cyprus-mak2.jpg",
     "summary": "Συναγερμός σήμανε νωρίτερα σήμερα στην περιοχή της βρετανικής αεροπορικής βάσης Ακρωτηρίου, στη Κύπρο, όπου ήχησαν σειρήνες και εστάλη μήνυμα στους κατο...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "christoygenna-choris-chionia-stin-ellada-ta-entyposiaka-stoicheia-toy-copernicus",
-    "title": "Χριστούγεννα χωρίς χιόνια στην Ελλάδα: Τα εντυπωσιακά στοιχεία του Copernicus",
-    "url": "https://www.newshub.gr/el/ellada/christoygenna-choris-chionia-stin-ellada-ta-entyposiaka-stoicheia-toy-copernicus",
-    "date": "2026-12-24T15:20:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/chioni.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/24-12/chioni.jpg",
-    "summary": "Τα λευκά Χριστούγεννα φαίνεται πως αποτελούν πλέον μια ολοένα και πιο σπάνια εικόνα στην Ελλάδα, καθώς τα χιόνια μειώνονται σημαντικά τις τελευταίες δεκαετίε...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "politiki-prostasia-se-epifylaki-gia-tychon-plimmyrika-fainomena-sti-dytiki-kai-notia-kriti",
-    "title": "Πολιτική Προστασία: Σε επιφυλακή για τυχόν πλημμυρικά φαινόμενα στη δυτική και νότια Κρήτη",
-    "url": "https://www.newshub.gr/el/kriti/politiki-prostasia-se-epifylaki-gia-tychon-plimmyrika-fainomena-sti-dytiki-kai-notia-kriti",
-    "date": "2026-12-24T15:15:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/plemm.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/24-12/plemm.jpg",
-    "summary": "Η Πολιτική Προστασία Περιφέρειας Κρήτης ενημερώνει ότι όλες οι Υπηρεσίες του Μηχανισμού Πολιτικής Προστασίας έχουν τεθεί σε κατάσταση επιφυλακής,...",
     "author": null,
     "featured": false
   },
