@@ -1,5 +1,17 @@
 [
   {
+    "id": "epikindyni-exarsi-tis-gripis-kai-ipiotera-kroysmata-koronoioy-maskes-sta-nosokomeia-anachoma-sti-dipli-epidimia",
+    "title": "Επικίνδυνη έξαρση της γρίπης και ηπιότερα κρούσματα κορωνοϊού-Μάσκες στα νοσοκομεία ανάχωμα στη διπλή επιδημία",
+    "url": "https://www.newshub.gr/el/ellada/epikindyni-exarsi-tis-gripis-kai-ipiotera-kroysmata-koronoioy-maskes-sta-nosokomeia-anachoma-sti-dipli-epidimia",
+    "date": "2026-12-29T07:20:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/koron.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/29-12/koron.jpg",
+    "summary": "Σε κατάσταση αυξημένης επιφυλακής τίθενται από σήμερα (29.12.2026) όλα τα νοσοκομεία και οι δημόσιες μονάδες υγείας της χώρας λόγω της διπλής επιδημίας γρίπη...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "insete-ta-stoicheia-toy-2025-gia-ton-toyrismo-stis-13-perifereies-oi-eispraxeis-i-mesi-dapani-kai-oi-dianyktereyseis-stin-kriti",
     "title": "ΙΝΣΕΤΕ: Τα στοιχεία του 2025 για τον τουρισμό στις 13 περιφέρειες-Οι εισπράξεις, η μέση δαπάνη και οι διανυκτερεύσεις στην Κρήτη",
     "url": "https://www.newshub.gr/el/oikonomia/insete-ta-stoicheia-toy-2025-gia-ton-toyrismo-stis-13-perifereies-oi-eispraxeis-i-mesi-dapani-kai-oi-dianyktereyseis-stin-kriti",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/29-12/touristes-erakleio-.jpg",
     "summary": "Τις ετήσιες εκθέσεις με τα χαρακτηριστικά του τουρισμού ανά περιφέρεια δημοσίευσε το Ινστιτούτο του Συνδέσμου Τουριστικών Επιχειρήσεων (ΙΝΣΕΤΕ).\r\n\r\nΣύμφωνα μ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "o-syllogos-poiotitas-zois-irakleioy-zitise-apo-ton-eisaggelea-elegcho-nomimotitas-paidikon-charon-kai-scholikon-aylon-toy-dimoy",
@@ -7204,18 +7216,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/moro.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/23-12/moro.jpg",
     "summary": "Σε εξέλιξη είναι το θρίλερ με το νεκρό μωρό στο Αίγιο που γέννησε μία 38χρονη στο μπάνιο του σπιτιού της, το οποίο ξεψύχησε στα πρώτα δευτερόλεπτα της ζωής τ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "diki-gia-ypoklopes-sto-peitharchiko-mikroskopio-toy-dsa-i-katathesi-toy-dimitriadi",
-    "title": "Δίκη για υποκλοπές: Στο πειθαρχικό μικροσκόπιο του ΔΣΑ η κατάθεση του Δημητριάδη",
-    "url": "https://www.newshub.gr/el/ellada/diki-gia-ypoklopes-sto-peitharchiko-mikroskopio-toy-dsa-i-katathesi-toy-dimitriadi",
-    "date": "2026-12-23T16:42:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/maketa-dimitriadis2.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/23-12/maketa-dimitriadis2.jpg",
-    "summary": "Ο πρόεδρος των πειθαρχικών συμβουλίων του Δικηγορικού Συλλόγου Αθηνών Σωτήρης Φέλιος, απέστειλε έγγραφο στον πρόεδρο του Τριμελούς Πλημμελειοδικείου Αθηνών, ...",
     "author": null,
     "featured": false
   },
