@@ -1,38 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261229185114-news-tramp-to-koyvaniko-provlima-tha-eprepe-na-eiche-lythei-prin-chronia-kai-pikarei-ton-makron-poy-antitachthike-syntoma-tha-einai-proin-proedros",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/tramp-to-koyvaniko-provlima-tha-eprepe-na-eiche-lythei-prin-chronia-kai-pikarei-ton-makron-poy-antitachthike-syntoma-tha-einai-proin-proedros",
-      "title": "Τραμπ: Το «κουβανικό πρόβλημα» θα έπρεπε να είχε λυθεί πριν χρόνια και πικάρει τον Μακρόν που αντιτάχθηκε: «Σύντομα θα είναι πρώην πρόεδρος»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/trump-macron-mak.jpg",
-      "text": "Τραμπ: Το «κουβανικό πρόβλημα» θα έπρεπε να είχε λυθεί πριν χρόνια και πικάρει τον Μακρόν που αντιτάχθηκε: «Σύντομα θα είναι πρώην πρόεδρος»",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-29T18:51:14.828Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/tramp-to-koyvaniko-provlima-tha-eprepe-na-eiche-lythei-prin-chronia-kai-pikarei-ton-makron-poy-antitachthike-syntoma-tha-einai-proin-proedros"
-    },
-    {
-      "id": "20261229161850-news-m-androylakis-ti-apanta-stoys-epikrites-toy-gia-ti-dilosi-toy-oti-i-ypothesi-toy-predator-einai-asimanti-kai-i-diki-ton-ypoklopon-axiothriniti",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/m-androylakis-ti-apanta-stoys-epikrites-toy-gia-ti-dilosi-toy-oti-i-ypothesi-toy-predator-einai-asimanti-kai-i-diki-ton-ypoklopon-axiothriniti",
-      "title": "Μ. Ανδρουλάκης: Τι απαντά στους επικριτές του για τη δήλωσή του ότι η υπόθεση του Predator είναι ασήμαντη και η δίκη των υποκλοπών «αξιοθρήνητη»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/maketa-androulakis.jpg",
-      "text": "Μ. Ανδρουλάκης: Τι απαντά στους επικριτές του για τη δήλωσή του ότι η υπόθεση του Predator είναι ασήμαντη και η δίκη των υποκλοπών «αξιοθρήνητη»",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-29T16:18:50.502Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/m-androylakis-ti-apanta-stoys-epikrites-toy-gia-ti-dilosi-toy-oti-i-ypothesi-toy-predator-einai-asimanti-kai-i-diki-ton-ypoklopon-axiothriniti"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -47,6 +15,52 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261229185114-news-tramp-to-koyvaniko-provlima-tha-eprepe-na-eiche-lythei-prin-chronia-kai-pikarei-ton-makron-poy-antitachthike-syntoma-tha-einai-proin-proedros",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/tramp-to-koyvaniko-provlima-tha-eprepe-na-eiche-lythei-prin-chronia-kai-pikarei-ton-makron-poy-antitachthike-syntoma-tha-einai-proin-proedros",
+      "title": "Τραμπ: Το «κουβανικό πρόβλημα» θα έπρεπε να είχε λυθεί πριν χρόνια και πικάρει τον Μακρόν που αντιτάχθηκε: «Σύντομα θα είναι πρώην πρόεδρος»",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/trump-macron-mak.jpg",
+      "text": "Τραμπ: Το «κουβανικό πρόβλημα» θα έπρεπε να είχε λυθεί πριν χρόνια και πικάρει τον Μακρόν που αντιτάχθηκε: «Σύντομα θα είναι πρώην πρόεδρος»",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-29T18:51:14.828Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/tramp-to-koyvaniko-provlima-tha-eprepe-na-eiche-lythei-prin-chronia-kai-pikarei-ton-makron-poy-antitachthike-syntoma-tha-einai-proin-proedros",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295206258156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295206258156174",
+          "at": "2026-12-29T18:51:40.214Z"
+        }
+      }
+    },
+    {
+      "id": "20261229161850-news-m-androylakis-ti-apanta-stoys-epikrites-toy-gia-ti-dilosi-toy-oti-i-ypothesi-toy-predator-einai-asimanti-kai-i-diki-ton-ypoklopon-axiothriniti",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/m-androylakis-ti-apanta-stoys-epikrites-toy-gia-ti-dilosi-toy-oti-i-ypothesi-toy-predator-einai-asimanti-kai-i-diki-ton-ypoklopon-axiothriniti",
+      "title": "Μ. Ανδρουλάκης: Τι απαντά στους επικριτές του για τη δήλωσή του ότι η υπόθεση του Predator είναι ασήμαντη και η δίκη των υποκλοπών «αξιοθρήνητη»",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/maketa-androulakis.jpg",
+      "text": "Μ. Ανδρουλάκης: Τι απαντά στους επικριτές του για τη δήλωσή του ότι η υπόθεση του Predator είναι ασήμαντη και η δίκη των υποκλοπών «αξιοθρήνητη»",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-29T16:18:50.502Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/m-androylakis-ti-apanta-stoys-epikrites-toy-gia-ti-dilosi-toy-oti-i-ypothesi-toy-predator-einai-asimanti-kai-i-diki-ton-ypoklopon-axiothriniti",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295206270156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295206270156174",
+          "at": "2026-12-29T18:51:43.667Z"
+        }
+      }
     },
     {
       "id": "20261229155633-news-diastima-oi-simantikoteres-anakalypseis-toy-2026-mesa-apo-10-entyposiakes-fotografies",
@@ -4573,52 +4587,6 @@
           "id": "202690759587075_122294200574156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294200574156174",
           "at": "2026-12-22T13:25:50.771Z"
-        }
-      }
-    },
-    {
-      "id": "20261222132459-news-eklogikos-nomos-giati-piezoyn-ton-mitsotaki-gia-orio-eisodoy-5-kai-epistrofi-ston-nomo-paylopoyloy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/eklogikos-nomos-giati-piezoyn-ton-mitsotaki-gia-orio-eisodoy-5-kai-epistrofi-ston-nomo-paylopoyloy",
-      "title": "Εκλογικός νόμος: Γιατί πιέζουν τον Μητσοτάκη για όριο εισόδου 5% και επιστροφή στον νόμο Παυλόπουλου",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/mitsotakis-ypourgiko.jpg",
-      "text": "Εκλογικός νόμος: Γιατί πιέζουν τον Μητσοτάκη για όριο εισόδου 5% και επιστροφή στον νόμο Παυλόπουλου",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-22T13:24:59.510Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/eklogikos-nomos-giati-piezoyn-ton-mitsotaki-gia-orio-eisodoy-5-kai-epistrofi-ston-nomo-paylopoyloy",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294200586156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294200586156174",
-          "at": "2026-12-22T13:25:54.403Z"
-        }
-      }
-    },
-    {
-      "id": "20261222124440-news-apati-se-varos-toy-eopyy-apologeitai-o-idioktitis-tis-farmakeytikis-eleytheroi-oi-protoi-14-katigoroymenoi-anamesa-toys-o-kritikos-psychiatros",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/apati-se-varos-toy-eopyy-apologeitai-o-idioktitis-tis-farmakeytikis-eleytheroi-oi-protoi-14-katigoroymenoi-anamesa-toys-o-kritikos-psychiatros",
-      "title": "Απάτη σε βάρος του ΕΟΠΥΥ: Απολογείται ο ιδιοκτήτης της Φαρμακευτικής-Ελεύθεροι οι πρώτοι 14 κατηγορούμενοι, ανάμεσα τους ο Κρητικός Ψυχιάτρος",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/b1b02c96e4f0424ab67e518fc7d2ffb9.jpg",
-      "text": "Απάτη σε βάρος του ΕΟΠΥΥ: Απολογείται ο ιδιοκτήτης της Φαρμακευτικής-Ελεύθεροι οι πρώτοι 14 κατηγορούμενοι, ανάμεσα τους ο Κρητικός Ψυχιάτρος",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-22T12:44:40.290Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/apati-se-varos-toy-eopyy-apologeitai-o-idioktitis-tis-farmakeytikis-eleytheroi-oi-protoi-14-katigoroymenoi-anamesa-toys-o-kritikos-psychiatros",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294197010156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294197010156174",
-          "at": "2026-12-22T12:45:01.266Z"
         }
       }
     }
