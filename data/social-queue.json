@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261229083020-news-panagiotis-fasoylas-zitise-na-exetastei-kataggelia-gia-melos-toy-d-s-tis-eok",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/panagiotis-fasoylas-zitise-na-exetastei-kataggelia-gia-melos-toy-d-s-tis-eok",
-      "title": "Παναγιώτης Φασούλας: Ζήτησε να εξεταστεί καταγγελία για μέλος του δ.σ. της ΕΟΚ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/phas.jpg",
-      "text": "Παναγιώτης Φασούλας: Ζήτησε να εξεταστεί καταγγελία για μέλος του δ.σ. της ΕΟΚ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-29T08:30:20.736Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/panagiotis-fasoylas-zitise-na-exetastei-kataggelia-gia-melos-toy-d-s-tis-eok"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261229083020-news-panagiotis-fasoylas-zitise-na-exetastei-kataggelia-gia-melos-toy-d-s-tis-eok",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/panagiotis-fasoylas-zitise-na-exetastei-kataggelia-gia-melos-toy-d-s-tis-eok",
+      "title": "Παναγιώτης Φασούλας: Ζήτησε να εξεταστεί καταγγελία για μέλος του δ.σ. της ΕΟΚ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/phas.jpg",
+      "text": "Παναγιώτης Φασούλας: Ζήτησε να εξεταστεί καταγγελία για μέλος του δ.σ. της ΕΟΚ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-29T08:30:20.736Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/panagiotis-fasoylas-zitise-na-exetastei-kataggelia-gia-melos-toy-d-s-tis-eok",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295143582156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295143582156174",
+          "at": "2026-12-29T08:30:44.148Z"
+        }
+      }
     },
     {
       "id": "20261229082935-news-ti-fernei-to-2027-se-foroys-oi-allages-se-eisodima-enfia-fpa-kai-prokatavoli-foroy",
@@ -4580,29 +4587,6 @@
           "id": "202690759587075_122294124350156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294124350156174",
           "at": "2026-12-21T21:56:51.274Z"
-        }
-      }
-    },
-    {
-      "id": "20261221215537-news-ipa-egkrithike-to-diakommatiko-nomoschedio-gia-tin-anatoliki-mesogeio-terastia-i-simasia-gia-ellada-kai-kypro",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/ipa-egkrithike-to-diakommatiko-nomoschedio-gia-tin-anatoliki-mesogeio-terastia-i-simasia-gia-ellada-kai-kypro",
-      "title": "ΗΠΑ: Εγκρίθηκε το διακομματικό νομοσχέδιο για την Ανατολική Μεσόγειο – «Τεράστια» η σημασία για Ελλάδα και Κύπρο",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/gerousia-usa-1.jpg",
-      "text": "ΗΠΑ: Εγκρίθηκε το διακομματικό νομοσχέδιο για την Ανατολική Μεσόγειο – «Τεράστια» η σημασία για Ελλάδα και Κύπρο",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-21T21:55:37.614Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/ipa-egkrithike-to-diakommatiko-nomoschedio-gia-tin-anatoliki-mesogeio-terastia-i-simasia-gia-ellada-kai-kypro",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294124362156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294124362156174",
-          "at": "2026-12-21T21:56:54.594Z"
         }
       }
     }
