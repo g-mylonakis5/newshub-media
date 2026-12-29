@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261229070757-news-rantomir-saitsits-o-kathigitis-chimeias-poy-egine-proedros-tis-servias",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/rantomir-saitsits-o-kathigitis-chimeias-poy-egine-proedros-tis-servias",
+      "title": "Ράντομιρ Σάιτσιτς: Ο καθηγητής Χημείας που έγινε πρόεδρος της Σερβίας",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/2026-12-27t093712z_1993717515_rc27gpaephxr_rtrmadp_3_serbia-election-president-scaled-1.jpg",
+      "text": "Ράντομιρ Σάιτσιτς: Ο καθηγητής Χημείας που έγινε πρόεδρος της Σερβίας",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-29T07:07:57.366Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/rantomir-saitsits-o-kathigitis-chimeias-poy-egine-proedros-tis-servias"
+    },
+    {
       "id": "20261229070701-news-protogenes-pleonasma-7-252-dis-eyro-sto-11mino-esoda-69-1-dis-eyro-apo-foroys-me-ayxisi-473-ekat-eyro",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/oikonomia/protogenes-pleonasma-7-252-dis-eyro-sto-11mino-esoda-69-1-dis-eyro-apo-foroys-me-ayxisi-473-ekat-eyro",
