@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261229153853-news-ypochreotiki-i-chrisi-maskas-se-ola-ta-nosokomeia-tis-choras-logo-exarsis-koronoioy-kai-gripis-i-odigia-toy-ypoyrgeioy-ygeias",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ygeia/ypochreotiki-i-chrisi-maskas-se-ola-ta-nosokomeia-tis-choras-logo-exarsis-koronoioy-kai-gripis-i-odigia-toy-ypoyrgeioy-ygeias",
-      "title": "Υποχρεωτική η χρήση μάσκας σε όλα τα νοσοκομεία της χώρας λόγω έξαρσης κορωνοϊού και γρίπης – Η οδηγία του υπουργείου Υγείας",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/maketa-nosokomeio-maska2.jpg",
-      "text": "Υποχρεωτική η χρήση μάσκας σε όλα τα νοσοκομεία της χώρας λόγω έξαρσης κορωνοϊού και γρίπης – Η οδηγία του υπουργείου Υγείας",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-29T15:38:53.692Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ygeia/ypochreotiki-i-chrisi-maskas-se-ola-ta-nosokomeia-tis-choras-logo-exarsis-koronoioy-kai-gripis-i-odigia-toy-ypoyrgeioy-ygeias"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261229153853-news-ypochreotiki-i-chrisi-maskas-se-ola-ta-nosokomeia-tis-choras-logo-exarsis-koronoioy-kai-gripis-i-odigia-toy-ypoyrgeioy-ygeias",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ygeia/ypochreotiki-i-chrisi-maskas-se-ola-ta-nosokomeia-tis-choras-logo-exarsis-koronoioy-kai-gripis-i-odigia-toy-ypoyrgeioy-ygeias",
+      "title": "Υποχρεωτική η χρήση μάσκας σε όλα τα νοσοκομεία της χώρας λόγω έξαρσης κορωνοϊού και γρίπης – Η οδηγία του υπουργείου Υγείας",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/maketa-nosokomeio-maska2.jpg",
+      "text": "Υποχρεωτική η χρήση μάσκας σε όλα τα νοσοκομεία της χώρας λόγω έξαρσης κορωνοϊού και γρίπης – Η οδηγία του υπουργείου Υγείας",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-29T15:38:53.692Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ygeia/ypochreotiki-i-chrisi-maskas-se-ola-ta-nosokomeia-tis-choras-logo-exarsis-koronoioy-kai-gripis-i-odigia-toy-ypoyrgeioy-ygeias",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295185702156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295185702156174",
+          "at": "2026-12-29T15:39:13.476Z"
+        }
+      }
     },
     {
       "id": "20261229153806-news-kristiano-ronalnto-ta-1-000-gkol-tha-einai-megalytero-epiteygma-apo-to-proto-champions-league-kai-apo-tin-proti-chrysi-mpala",
@@ -4580,29 +4587,6 @@
           "id": "202690759587075_122294163872156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294163872156174",
           "at": "2026-12-22T06:15:36.226Z"
-        }
-      }
-    },
-    {
-      "id": "20261222061427-news-voles-sto-kentro-tis-deyteras-160",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ta-en-oiko/voles-sto-kentro-tis-deyteras-160",
-      "title": "Βολές στο κέντρο... της Δευτέρας",
-      "image": "https://static.newshub.gr/765x435/img_8831.jpg",
-      "text": "Βολές στο κέντρο... της Δευτέρας",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-22T06:14:27.032Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/ta-en-oiko/voles-sto-kentro-tis-deyteras-160",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294163806156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294163806156174",
-          "at": "2026-12-22T06:14:56.197Z"
         }
       }
     }
