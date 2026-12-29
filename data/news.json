@@ -1,5 +1,17 @@
 [
   {
+    "id": "eoasi-parastasi-diamartyrias-sto-simerino-perifereiako-symvoylio-kinitopoiiseis-ton-ianoyario",
+    "title": "ΕΟΑΣΗ: Παράσταση διαμαρτυρίας στο σημερινό Περιφερειακό Συμβούλιο-Κινητοποιήσεις τον Ιανουάριο",
+    "url": "https://www.newshub.gr/el/kriti/eoasi-parastasi-diamartyrias-sto-simerino-perifereiako-symvoylio-kinitopoiiseis-ton-ianoyario",
+    "date": "2026-12-29T07:30:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/eoash.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/29-12/eoash.jpg",
+    "summary": "Σε κινητοποιήσεις μέσα στον Ιανουάριο και σε παράσταση διαμαρτυρίας στη σημερινή συνεδρίαση του Περιφερειακού Συμβουλίου Κρήτης προχωρούν οι αγρότες μέλη της...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "epikindyni-exarsi-tis-gripis-kai-ipiotera-kroysmata-koronoioy-maskes-sta-nosokomeia-anachoma-sti-dipli-epidimia",
     "title": "Επικίνδυνη έξαρση της γρίπης και ηπιότερα κρούσματα κορωνοϊού-Μάσκες στα νοσοκομεία ανάχωμα στη διπλή επιδημία",
     "url": "https://www.newshub.gr/el/ellada/epikindyni-exarsi-tis-gripis-kai-ipiotera-kroysmata-koronoioy-maskes-sta-nosokomeia-anachoma-sti-dipli-epidimia",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/29-12/koron.jpg",
     "summary": "Σε κατάσταση αυξημένης επιφυλακής τίθενται από σήμερα (29.12.2026) όλα τα νοσοκομεία και οι δημόσιες μονάδες υγείας της χώρας λόγω της διπλής επιδημίας γρίπη...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "insete-ta-stoicheia-toy-2025-gia-ton-toyrismo-stis-13-perifereies-oi-eispraxeis-i-mesi-dapani-kai-oi-dianyktereyseis-stin-kriti",
@@ -7204,18 +7216,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/tramp.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/23-12/tramp.jpg",
     "summary": "Φόρο τιμής στον «φανταστικό» ηθοποιό και σκηνοθέτη Κλιντ Ίστγουντ, ο οποίος πέθανε χθες σε ηλικία 96 ετών, απέτισε ο Αμερικανός πρόεδρος Ντόναλντ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "thriler-sto-aigio-me-to-nekro-vrefos-xespa-o-petheros-tis-38chronis-kanoyn-mayri-mageia",
-    "title": "Θρίλερ στο Αίγιο με το νεκρό βρέφος: Ξεσπά ο πεθερός της 38χρονης-«Κάνουν μαύρη μαγεία»",
-    "url": "https://www.newshub.gr/el/ellada/thriler-sto-aigio-me-to-nekro-vrefos-xespa-o-petheros-tis-38chronis-kanoyn-mayri-mageia",
-    "date": "2026-12-23T16:50:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/moro.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/23-12/moro.jpg",
-    "summary": "Σε εξέλιξη είναι το θρίλερ με το νεκρό μωρό στο Αίγιο που γέννησε μία 38χρονη στο μπάνιο του σπιτιού της, το οποίο ξεψύχησε στα πρώτα δευτερόλεπτα της ζωής τ...",
     "author": null,
     "featured": false
   },
