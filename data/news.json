@@ -9,7 +9,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/29-12/dt-ph.jpg",
     "summary": "Τη σύμβαση για την υλοποίηση του έργου «Αναβάθμιση/Συμπλήρωση των Κτιριακών Εγκαταστάσεων Α΄/Βάθμιας και Β΄/Βάθμιας Εκπαίδευσης για την Ενίσχυση Φυσική...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "thessaloniki-synelifthi-48chronos-poy-eiche-katadikastei-gia-viasmo-ston-kanada",
@@ -237,7 +237,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/29-12/een.jpg",
     "summary": "Σήμερα 29 Δεκεμβρίου 2026, αν πάλι κάτι δεν στραβώσει, ξεκινά ο κύκλος των πληρωμών των κοινοτικών ενισχύσεων για το έτος 2026 με την εξόφληση της βασικής εν...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "i-rosia-sfyrokopa-tin-oykrania-entos-tis-evdomada-i-antallagi-1-400-aichmaloton-polemoy",
