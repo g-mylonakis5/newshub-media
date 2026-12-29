@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261229083020-news-panagiotis-fasoylas-zitise-na-exetastei-kataggelia-gia-melos-toy-d-s-tis-eok",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/panagiotis-fasoylas-zitise-na-exetastei-kataggelia-gia-melos-toy-d-s-tis-eok",
+      "title": "Παναγιώτης Φασούλας: Ζήτησε να εξεταστεί καταγγελία για μέλος του δ.σ. της ΕΟΚ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/phas.jpg",
+      "text": "Παναγιώτης Φασούλας: Ζήτησε να εξεταστεί καταγγελία για μέλος του δ.σ. της ΕΟΚ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-29T08:30:20.736Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/panagiotis-fasoylas-zitise-na-exetastei-kataggelia-gia-melos-toy-d-s-tis-eok"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
