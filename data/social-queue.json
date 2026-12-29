@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261229223738-news-lng-i-rosia-allazei-pelates-kai-oi-ipa-diekdikoyn-tin-eyropi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/lng-i-rosia-allazei-pelates-kai-oi-ipa-diekdikoyn-tin-eyropi",
+      "title": "Lng: Η Ρωσία αλλάζει πελάτες και οι ΗΠΑ διεκδικούν την Ευρώπη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/nnnnngph.jpg",
+      "text": "Lng: Η Ρωσία αλλάζει πελάτες και οι ΗΠΑ διεκδικούν την Ευρώπη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-29T22:37:38.373Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/lng-i-rosia-allazei-pelates-kai-oi-ipa-diekdikoyn-tin-eyropi"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
