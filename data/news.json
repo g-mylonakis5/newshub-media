@@ -1,5 +1,17 @@
 [
   {
+    "id": "rodos-33chroni-dagkose-astynomiko-mesa-sto-peripoliko-eiche-dagkosei-kai-to-syntrofo-tis",
+    "title": "Ρόδος: 33χρονη δάγκωσε αστυνομικό μέσα στο περιπολικό-Είχε δαγκώσει και το σύντροφο της",
+    "url": "https://www.newshub.gr/el/ellada/rodos-33chroni-dagkose-astynomiko-mesa-sto-peripoliko-eiche-dagkosei-kai-to-syntrofo-tis",
+    "date": "2026-12-29T08:30:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/dank.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/29-12/dank.jpg",
+    "summary": "Ένα απίστευτο περιστατικό σημειώθηκε στη Ρόδο, όταν μία 33χρονη από τη Ρουμανία, η οποία μεταφερόταν στο αστυνομικό τμήμα έπειτα από επεισόδιο ενδοοικογενεια...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "to-politico-diorthose-ta-dimoskopika-stoicheia-gia-tin-ellada-poy-edeichnan-to-pasok-deytero-stis-ekloges",
     "title": "Το Politico διόρθωσε τα δημοσκοπικά στοιχεία για την Ελλάδα που έδειχναν το ΠΑΣΟΚ δεύτερο στις εκλογές",
     "url": "https://www.newshub.gr/el/ellada/to-politico-diorthose-ta-dimoskopika-stoicheia-gia-tin-ellada-poy-edeichnan-to-pasok-deytero-stis-ekloges",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/29-12/poli.jpg",
     "summary": "Σε επίσημη διόρθωση των δημοσκοπικών στοιχείων για την Ελλάδα προχώρησε το Politico, καθώς, όπως ανακοίνωσε, τα ποσοστά που είχε ενσωματώσει στις 19 Δεκεμβρί...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "eortastiki-episkepsi-tis-enosis-astynomikon-ypallilon-stin-paidiatriki-kliniki-toy-venizeleioy",
@@ -7204,18 +7216,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/4d672d3e-eurovision.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/23-12/4d672d3e-eurovision.jpg",
     "summary": "Για δεύτερη συνεχόμενη χρονιά, η Ισπανία δεν θα συμμετάσχει στη διοργάνωση της Eurovision. Η δημόσια ραδιοτηλεόραση της χώρας, RTVE, επιβεβαίωσε ότι το διοικ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "kentro-aisthitikis-sti-thessaloniki-ekane-eneseis-botox-choris-vevaiosi-leitoyrgias-kai-syntagografisi",
-    "title": "Κέντρο αισθητικής στη Θεσσαλονίκη έκανε ενέσεις Botox χωρίς βεβαίωση λειτουργίας και συνταγογράφηση",
-    "url": "https://www.newshub.gr/el/ellada/kentro-aisthitikis-sti-thessaloniki-ekane-eneseis-botox-choris-vevaiosi-leitoyrgias-kai-syntagografisi",
-    "date": "2026-12-23T17:46:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/bot.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/23-12/bot.jpg",
-    "summary": "Σοβαρές παραβάσεις σε ιδιωτικό δερματολογικό ιατρείο που λειτουργούσε και ως κέντρο αισθητικής στη Θεσσαλονίκη αποκάλυψε έλεγχος της Εθνικής Αρχής Διαφάνειας...",
     "author": null,
     "featured": false
   },
