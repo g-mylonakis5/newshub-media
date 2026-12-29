@@ -1,53 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261229053710-news-apochorisi-exxonmobil-apo-kriti-anomali-prosgeiosi-sto-realismo-gia-toys-ydrogonanthrakes-kai-tin-ekmetalleysi-toys",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/apochorisi-exxonmobil-apo-kriti-anomali-prosgeiosi-sto-realismo-gia-toys-ydrogonanthrakes-kai-tin-ekmetalleysi-toys",
-      "title": "Αποχώρηση Exxonmobil από Κρήτη: \"Ανώμαλη προσγείωση\" στο ρεαλισμό για τους υδρογονάνθρακες και την εκμετάλλευση τους",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/chevron-1024x683.jpg",
-      "text": "Αποχώρηση Exxonmobil από Κρήτη: \"Ανώμαλη προσγείωση\" στο ρεαλισμό για τους υδρογονάνθρακες και την εκμετάλλευση τους",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-29T05:37:10.838Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/apochorisi-exxonmobil-apo-kriti-anomali-prosgeiosi-sto-realismo-gia-toys-ydrogonanthrakes-kai-tin-ekmetalleysi-toys"
-    },
-    {
-      "id": "20261228223836-news-gripi-kai-koronoios-sto-kokkino-kroysmata-kai-nosileies",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/gripi-kai-koronoios-sto-kokkino-kroysmata-kai-nosileies",
-      "title": "Γρίπη και κορωνοϊός: Στο «κόκκινο» κρούσματα και νοσηλείες",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/nosokomeio-covid-asthenis.jpg",
-      "text": "Γρίπη και κορωνοϊός: Στο «κόκκινο» κρούσματα και νοσηλείες",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-28T22:38:36.249Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/gripi-kai-koronoios-sto-kokkino-kroysmata-kai-nosileies"
-    },
-    {
-      "id": "20261228223801-video--8w90U_q3OY",
-      "kind": "video",
-      "ref": "-8w90U_q3OY",
-      "title": "Μαρία Μπλάνα: Ο Ντίκενς, η κοινωνική αδικία και η «ανακάλυψη» των Χριστουγέννων!",
-      "image": "https://i.ytimg.com/vi/-8w90U_q3OY/maxresdefault.jpg",
-      "text": "Μαρία Μπλάνα: Ο Ντίκενς, η κοινωνική αδικία και η «ανακάλυψη» των Χριστουγέννων!",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-28T22:38:01.369Z",
-      "by": "ioannisram@hotmail.com"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -62,6 +15,75 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261229053710-news-apochorisi-exxonmobil-apo-kriti-anomali-prosgeiosi-sto-realismo-gia-toys-ydrogonanthrakes-kai-tin-ekmetalleysi-toys",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/apochorisi-exxonmobil-apo-kriti-anomali-prosgeiosi-sto-realismo-gia-toys-ydrogonanthrakes-kai-tin-ekmetalleysi-toys",
+      "title": "Αποχώρηση Exxonmobil από Κρήτη: \"Ανώμαλη προσγείωση\" στο ρεαλισμό για τους υδρογονάνθρακες και την εκμετάλλευση τους",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/chevron-1024x683.jpg",
+      "text": "Αποχώρηση Exxonmobil από Κρήτη: \"Ανώμαλη προσγείωση\" στο ρεαλισμό για τους υδρογονάνθρακες και την εκμετάλλευση τους",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-29T05:37:10.838Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/apochorisi-exxonmobil-apo-kriti-anomali-prosgeiosi-sto-realismo-gia-toys-ydrogonanthrakes-kai-tin-ekmetalleysi-toys",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295126074156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295126074156174",
+          "at": "2026-12-29T05:37:31.911Z"
+        }
+      }
+    },
+    {
+      "id": "20261228223836-news-gripi-kai-koronoios-sto-kokkino-kroysmata-kai-nosileies",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/gripi-kai-koronoios-sto-kokkino-kroysmata-kai-nosileies",
+      "title": "Γρίπη και κορωνοϊός: Στο «κόκκινο» κρούσματα και νοσηλείες",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/nosokomeio-covid-asthenis.jpg",
+      "text": "Γρίπη και κορωνοϊός: Στο «κόκκινο» κρούσματα και νοσηλείες",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-28T22:38:36.249Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/gripi-kai-koronoios-sto-kokkino-kroysmata-kai-nosileies",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295126092156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295126092156174",
+          "at": "2026-12-29T05:37:35.205Z"
+        }
+      }
+    },
+    {
+      "id": "20261228223801-video--8w90U_q3OY",
+      "kind": "video",
+      "ref": "-8w90U_q3OY",
+      "title": "Μαρία Μπλάνα: Ο Ντίκενς, η κοινωνική αδικία και η «ανακάλυψη» των Χριστουγέννων!",
+      "image": "https://i.ytimg.com/vi/-8w90U_q3OY/maxresdefault.jpg",
+      "text": "Μαρία Μπλάνα: Ο Ντίκενς, η κοινωνική αδικία και η «ανακάλυψη» των Χριστουγέννων!",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-28T22:38:01.369Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://newshubmedia.gr/video/-8w90U_q3OY-maria-mplana-o-ntikens-i-koinoniki-adikia-kai-i",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295126122156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295126122156174",
+          "at": "2026-12-29T05:37:38.879Z"
+        }
+      }
     },
     {
       "id": "20261228223615-news-treis-ischyres-ekrixeis-sti-viryto-i-chezmpolach-kanei-logo-gia-pyrkagia-se-ergostasio-to-israil-diapseydei-pligma",
@@ -4565,75 +4587,6 @@
           "id": "202690759587075_122294057624156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294057624156174",
           "at": "2026-12-21T10:07:44.535Z"
-        }
-      }
-    },
-    {
-      "id": "20261221100539-news-pano-apo-70-i-proodos-ton-ergasion-sto-neo-aerodromio-kastellioy-pote-tha-leitoyrgisei-ta-technika-charaktiristika-toy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/pano-apo-70-i-proodos-ton-ergasion-sto-neo-aerodromio-kastellioy-pote-tha-leitoyrgisei-ta-technika-charaktiristika-toy",
-      "title": "Πάνω από 70% η πρόοδος των εργασιών στο νέο αεροδρόμιο Καστελλίου-Πότε θα λειτουργήσει-Τα τεχνικά χαρακτηριστικά του",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/kastelli-kriti-gek-terna-1.jpg",
-      "text": "Πάνω από 70% η πρόοδος των εργασιών στο νέο αεροδρόμιο Καστελλίου-Πότε θα λειτουργήσει-Τα τεχνικά χαρακτηριστικά του",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-21T10:05:39.766Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/pano-apo-70-i-proodos-ton-ergasion-sto-neo-aerodromio-kastellioy-pote-tha-leitoyrgisei-ta-technika-charaktiristika-toy",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294057390156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294057390156174",
-          "at": "2026-12-21T10:06:06.916Z"
-        }
-      }
-    },
-    {
-      "id": "20261221091454-news-mikra-dora-megala-chamogela-i-iatriki-frontida-kritis-konta-sta-paidia-toy-venizeleioy-nosokomeioy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ygeia/mikra-dora-megala-chamogela-i-iatriki-frontida-kritis-konta-sta-paidia-toy-venizeleioy-nosokomeioy",
-      "title": "Μικρά δώρα, μεγάλα χαμόγελα: Η Ιατρική Φροντίδα Κρήτης κοντά στα παιδιά του Βενιζελείου Νοσοκομείου",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/19-12/stesgerer.jpg",
-      "text": "Μικρά δώρα, μεγάλα χαμόγελα: Η Ιατρική Φροντίδα Κρήτης κοντά στα παιδιά του Βενιζελείου Νοσοκομείου",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-21T09:14:54.341Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ygeia/mikra-dora-megala-chamogela-i-iatriki-frontida-kritis-konta-sta-paidia-toy-venizeleioy-nosokomeioy",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294052956156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294052956156174",
-          "at": "2026-12-21T09:15:13.262Z"
-        }
-      }
-    },
-    {
-      "id": "20261221051819-news-tin-triti-sta-anogeia-to-teleytaio-antio-sto-spoydaio-psarantoni",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/tin-triti-sta-anogeia-to-teleytaio-antio-sto-spoydaio-psarantoni",
-      "title": "Την Τρίτη στα Ανώγεια το τελευταίο αντίο στο σπουδαίο Ψαραντώνη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/pspspspsaaaa.jpg",
-      "text": "Την Τρίτη στα Ανώγεια το τελευταίο αντίο στο σπουδαίο Ψαραντώνη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-21T05:18:19.599Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/tin-triti-sta-anogeia-to-teleytaio-antio-sto-spoydaio-psarantoni",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294032400156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294032400156174",
-          "at": "2026-12-21T05:18:38.110Z"
         }
       }
     }
