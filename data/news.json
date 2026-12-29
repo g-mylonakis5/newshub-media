@@ -1,5 +1,17 @@
 [
   {
+    "id": "pyrgos-arpaxan-300-000-eyro-se-metrita-kai-kosmimata-exapatontas-11chrono",
+    "title": "Πύργος: Άρπαξαν 300.000 ευρώ σε μετρητά και κοσμήματα εξαπατώντας 11χρονο",
+    "url": "https://www.newshub.gr/el/ellada/pyrgos-arpaxan-300-000-eyro-se-metrita-kai-kosmimata-exapatontas-11chrono",
+    "date": "2026-12-29T15:23:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/astynomiamxyth.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/29-12/astynomiamxyth.jpg",
+    "summary": "Μια υπόθεση απάτης, με λεία που εκτιμάται στις 300.000 ευρώ, εκτυλίχθηκε το πρωί της Δευτέρας στον Πύργο, με τους επιτήδειους να χειραγωγούν ένα παιδί μόλις ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "ypodochi-toy-ai-vasili-toy-neoy-chronoy-ston-agio-nikolao",
     "title": "Υποδοχή του Αϊ Βασίλη & του Νέου Χρόνου στον Άγιο Νικόλαο",
     "url": "https://www.newshub.gr/el/kriti/ypodochi-toy-ai-vasili-toy-neoy-chronoy-ston-agio-nikolao",
@@ -81,7 +93,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/29-12/agrotikes-epidotiseis.jpg",
     "summary": "Ξεκίνησε λίγο μετά τις 3 το μεσημέρι η πίστωση των λογαριασμών των αγροτοκτηνοτρόφων με τα  χρήματα που αντιστοιχούν στην εξόφληση της βασικής ενίσχυσης...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "ypothesi-nvidia-i-sigkapoyri-einai-i-proti-chora-poy-paei-tin-etaireia-megaspeed-sta-dikastiria-gia-tin-ypothesi-ton-tsip",
@@ -7204,18 +7216,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/nepiagogeio-demotiko-zographike-markadoroi-pexels.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/24-12/nepiagogeio-demotiko-zographike-markadoroi-pexels.jpg",
     "summary": "Οι γιορτές στα Χανιά έχουν φέτος τη μυρωδιά της κανέλας και του φρεσκοζυμωμένου γλυκού, τον ήχο από μικρά κουδουνάκια και τη χαρά των παιδιών που κρατο...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "rethymno-thlipsi-gia-ton-thanato-toy-17chronoy-rafail-papadaki",
-    "title": "Ρέθυμνο: Θλίψη για τον θάνατο του 17χρονου Ραφαήλ Παπαδάκη",
-    "url": "https://www.newshub.gr/el/kriti/rethymno-thlipsi-gia-ton-thanato-toy-17chronoy-rafail-papadaki",
-    "date": "2026-12-24T10:12:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/raphael-papadakes-17chronos-rethymno.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/24-12/raphael-papadakes-17chronos-rethymno.jpg",
-    "summary": "Βαρύ πένθος έχει προκαλέσει στην τοπική κοινωνία του Ρεθύμνου η είδηση του θανάτου του 17χρονου Ραφαήλ Αντ. Παπαδάκη.\r\n\r\nΗ εξόδιος ακολουθία θα τελεστεί την ...",
     "author": null,
     "featured": false
   },
