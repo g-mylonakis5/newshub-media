@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261229060349-news-travel-leisure-i-kriti-anamesa-se-exi-proorismoys-gia-oikogeneiakes-diakopes-me-emfasi-ston-politismo",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/travel-leisure-i-kriti-anamesa-se-exi-proorismoys-gia-oikogeneiakes-diakopes-me-emfasi-ston-politismo",
-      "title": "Travel + Leisure: Η Κρήτη ανάμεσα σε έξι προορισμούς για οικογενειακές διακοπές με έμφαση στον πολιτισμό",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/kr.jpg",
-      "text": "Travel + Leisure: Η Κρήτη ανάμεσα σε έξι προορισμούς για οικογενειακές διακοπές με έμφαση στον πολιτισμό",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-29T06:03:49.033Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kriti/travel-leisure-i-kriti-anamesa-se-exi-proorismoys-gia-oikogeneiakes-diakopes-me-emfasi-ston-politismo"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261229060349-news-travel-leisure-i-kriti-anamesa-se-exi-proorismoys-gia-oikogeneiakes-diakopes-me-emfasi-ston-politismo",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/travel-leisure-i-kriti-anamesa-se-exi-proorismoys-gia-oikogeneiakes-diakopes-me-emfasi-ston-politismo",
+      "title": "Travel + Leisure: Η Κρήτη ανάμεσα σε έξι προορισμούς για οικογενειακές διακοπές με έμφαση στον πολιτισμό",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/kr.jpg",
+      "text": "Travel + Leisure: Η Κρήτη ανάμεσα σε έξι προορισμούς για οικογενειακές διακοπές με έμφαση στον πολιτισμό",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-29T06:03:49.033Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kriti/travel-leisure-i-kriti-anamesa-se-exi-proorismoys-gia-oikogeneiakes-diakopes-me-emfasi-ston-politismo",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295128528156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295128528156174",
+          "at": "2026-12-29T06:04:23.366Z"
+        }
+      }
     },
     {
       "id": "20261229060243-news-me-monadiko-thema-ti-viosimotita-tis-elaiokalliergeias-i-synedriasi-toy-perifereiakoy-symvoylioy-kritis-tin-triti",
@@ -4580,29 +4587,6 @@
           "id": "202690759587075_122294059382156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294059382156174",
           "at": "2026-12-21T10:15:48.591Z"
-        }
-      }
-    },
-    {
-      "id": "20261221101458-news-sta-ichni-enos-mesaionikoy-thryloy-600-eton-sikosan-to-marmarino-patoma-tis-agias-sofias-kai-apo-kato-apokalyfthike-mia-alli-konstantinoypoli",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/istoria-politismos/sta-ichni-enos-mesaionikoy-thryloy-600-eton-sikosan-to-marmarino-patoma-tis-agias-sofias-kai-apo-kato-apokalyfthike-mia-alli-konstantinoypoli",
-      "title": "Στα ίχνη ενός μεσαιωνικού θρύλου 600 ετών: Σήκωσαν το μαρμάρινο πάτωμα της Αγίας Σοφίας και από κάτω αποκαλύφθηκε μια άλλη Κωνσταντινούπολη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/hagia-sophia-istanbul-tunnels-mak.jpg",
-      "text": "Στα ίχνη ενός μεσαιωνικού θρύλου 600 ετών: Σήκωσαν το μαρμάρινο πάτωμα της Αγίας Σοφίας και από κάτω αποκαλύφθηκε μια άλλη Κωνσταντινούπολη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-21T10:14:58.994Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/istoria-politismos/sta-ichni-enos-mesaionikoy-thryloy-600-eton-sikosan-to-marmarino-patoma-tis-agias-sofias-kai-apo-kato-apokalyfthike-mia-alli-konstantinoypoli",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294059412156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294059412156174",
-          "at": "2026-12-21T10:15:51.202Z"
         }
       }
     }
