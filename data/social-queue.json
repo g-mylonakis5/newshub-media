@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261229105647-news-karkinos-mastoy-peiramatiki-exetasi-aimatos-provlepei-ton-kindyno-epanemfanisis-tis-nosoy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ygeia/karkinos-mastoy-peiramatiki-exetasi-aimatos-provlepei-ton-kindyno-epanemfanisis-tis-nosoy",
-      "title": "Καρκίνος μαστού: Πειραματική εξέταση αίματος προβλέπει τον κίνδυνο επανεμφάνισης της νόσου",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/karkinos-mastou.jpg",
-      "text": "Καρκίνος μαστού: Πειραματική εξέταση αίματος προβλέπει τον κίνδυνο επανεμφάνισης της νόσου",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-29T10:56:47.500Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ygeia/karkinos-mastoy-peiramatiki-exetasi-aimatos-provlepei-ton-kindyno-epanemfanisis-tis-nosoy"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261229105647-news-karkinos-mastoy-peiramatiki-exetasi-aimatos-provlepei-ton-kindyno-epanemfanisis-tis-nosoy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ygeia/karkinos-mastoy-peiramatiki-exetasi-aimatos-provlepei-ton-kindyno-epanemfanisis-tis-nosoy",
+      "title": "Καρκίνος μαστού: Πειραματική εξέταση αίματος προβλέπει τον κίνδυνο επανεμφάνισης της νόσου",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/karkinos-mastou.jpg",
+      "text": "Καρκίνος μαστού: Πειραματική εξέταση αίματος προβλέπει τον κίνδυνο επανεμφάνισης της νόσου",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-29T10:56:47.500Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ygeia/karkinos-mastoy-peiramatiki-exetasi-aimatos-provlepei-ton-kindyno-epanemfanisis-tis-nosoy",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295158042156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295158042156174",
+          "at": "2026-12-29T10:57:07.776Z"
+        }
+      }
     },
     {
       "id": "20261229103735-news-to-sygkinitiko-ai-vinteo-me-ton-klint-istgoynt-na-synanta-thryloys-toy-choligoynt-stin-agria-dysi-toy-paradeisoy",
@@ -4580,29 +4587,6 @@
           "id": "202690759587075_122294163338156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294163338156174",
           "at": "2026-12-22T06:07:38.689Z"
-        }
-      }
-    },
-    {
-      "id": "20261221220349-news-reuters-me-to-energeiako-kostos-stin-eyropi-na-ektinassetai-i-siviria-tis-elladas-asfyktia-apo-tis-anatimiseis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/reuters-me-to-energeiako-kostos-stin-eyropi-na-ektinassetai-i-siviria-tis-elladas-asfyktia-apo-tis-anatimiseis",
-      "title": "Reuters: Με το ενεργειακό κόστος στην Ευρώπη να \"εκτινάσσεται\" η \"Σιβηρία της Ελλάδας\" ασφυκτιά από τις ανατιμήσεις",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/066a700be8504bdc9180a519025921e8.jpg",
-      "text": "Reuters: Με το ενεργειακό κόστος στην Ευρώπη να \"εκτινάσσεται\" η \"Σιβηρία της Ελλάδας\" ασφυκτιά από τις ανατιμήσεις",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-21T22:03:49.864Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/reuters-me-to-energeiako-kostos-stin-eyropi-na-ektinassetai-i-siviria-tis-elladas-asfyktia-apo-tis-anatimiseis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294125406156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294125406156174",
-          "at": "2026-12-21T22:04:11.402Z"
         }
       }
     }
