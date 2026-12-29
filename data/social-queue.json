@@ -1,38 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261229101344-news-chtypima-ipa-stin-koyva-oi-protes-fotografies-apo-tis-zimies-se-naypigeio-stin-avana-to-minyma-tis-oyasigkton",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/chtypima-ipa-stin-koyva-oi-protes-fotografies-apo-tis-zimies-se-naypigeio-stin-avana-to-minyma-tis-oyasigkton",
-      "title": "Χτύπημα ΗΠΑ στην Κούβα: Οι πρώτες φωτογραφίες από τις ζημιές σε ναυπηγείο στην Αβάνα - Το μήνυμα της Ουάσιγκτον",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/nnnnnng.jpg",
-      "text": "Χτύπημα ΗΠΑ στην Κούβα: Οι πρώτες φωτογραφίες από τις ζημιές σε ναυπηγείο στην Αβάνα - Το μήνυμα της Ουάσιγκτον",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-29T10:13:44.097Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/chtypima-ipa-stin-koyva-oi-protes-fotografies-apo-tis-zimies-se-naypigeio-stin-avana-to-minyma-tis-oyasigkton"
-    },
-    {
-      "id": "20261229101235-news-exodos-christoygennon-42-6-perissoteri-kinisi-sto-eleytherios-venizelos-pano-apo-305-000-ochimata-egkateleipsan-tin-attiki",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/exodos-christoygennon-42-6-perissoteri-kinisi-sto-eleytherios-venizelos-pano-apo-305-000-ochimata-egkateleipsan-tin-attiki",
-      "title": "Έξοδος Χριστουγέννων: 42,6% περισσότερη κίνηση στο «Ελευθέριος Βενιζέλος» – Πάνω από 305.000 οχήματα εγκατέλειψαν την Αττική",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/aerodromio.jpg",
-      "text": "Έξοδος Χριστουγέννων: 42,6% περισσότερη κίνηση στο «Ελευθέριος Βενιζέλος» – Πάνω από 305.000 οχήματα εγκατέλειψαν την Αττική",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-29T10:12:35.980Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/exodos-christoygennon-42-6-perissoteri-kinisi-sto-eleytherios-venizelos-pano-apo-305-000-ochimata-egkateleipsan-tin-attiki"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -47,6 +15,52 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261229101344-news-chtypima-ipa-stin-koyva-oi-protes-fotografies-apo-tis-zimies-se-naypigeio-stin-avana-to-minyma-tis-oyasigkton",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/chtypima-ipa-stin-koyva-oi-protes-fotografies-apo-tis-zimies-se-naypigeio-stin-avana-to-minyma-tis-oyasigkton",
+      "title": "Χτύπημα ΗΠΑ στην Κούβα: Οι πρώτες φωτογραφίες από τις ζημιές σε ναυπηγείο στην Αβάνα - Το μήνυμα της Ουάσιγκτον",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/nnnnnng.jpg",
+      "text": "Χτύπημα ΗΠΑ στην Κούβα: Οι πρώτες φωτογραφίες από τις ζημιές σε ναυπηγείο στην Αβάνα - Το μήνυμα της Ουάσιγκτον",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-29T10:13:44.097Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/chtypima-ipa-stin-koyva-oi-protes-fotografies-apo-tis-zimies-se-naypigeio-stin-avana-to-minyma-tis-oyasigkton",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295153530156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295153530156174",
+          "at": "2026-12-29T10:14:06.393Z"
+        }
+      }
+    },
+    {
+      "id": "20261229101235-news-exodos-christoygennon-42-6-perissoteri-kinisi-sto-eleytherios-venizelos-pano-apo-305-000-ochimata-egkateleipsan-tin-attiki",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/exodos-christoygennon-42-6-perissoteri-kinisi-sto-eleytherios-venizelos-pano-apo-305-000-ochimata-egkateleipsan-tin-attiki",
+      "title": "Έξοδος Χριστουγέννων: 42,6% περισσότερη κίνηση στο «Ελευθέριος Βενιζέλος» – Πάνω από 305.000 οχήματα εγκατέλειψαν την Αττική",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/aerodromio.jpg",
+      "text": "Έξοδος Χριστουγέννων: 42,6% περισσότερη κίνηση στο «Ελευθέριος Βενιζέλος» – Πάνω από 305.000 οχήματα εγκατέλειψαν την Αττική",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-29T10:12:35.980Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/exodos-christoygennon-42-6-perissoteri-kinisi-sto-eleytherios-venizelos-pano-apo-305-000-ochimata-egkateleipsan-tin-attiki",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295153548156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295153548156174",
+          "at": "2026-12-29T10:14:08.525Z"
+        }
+      }
     },
     {
       "id": "20261229095139-news-thlipsi-gia-ton-prooro-thanato-toy-ereyniti-giorgoy-dafermoy",
@@ -4573,52 +4587,6 @@
           "id": "202690759587075_122294125238156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294125238156174",
           "at": "2026-12-21T22:02:22.991Z"
-        }
-      }
-    },
-    {
-      "id": "20261221215913-video-RWCDEmbrxYM",
-      "kind": "video",
-      "ref": "RWCDEmbrxYM",
-      "title": "Γιώργος Βουλγαράκης: Αυτοδυναμία μόνο με αλλαγή εκλογικού νόμου! Σκάνδαλα και η εξίσωση των εκλογών!",
-      "image": "https://i.ytimg.com/vi/RWCDEmbrxYM/maxresdefault.jpg",
-      "text": "Γιώργος Βουλγαράκης: Αυτοδυναμία μόνο με αλλαγή εκλογικού νόμου! Σκάνδαλα και η εξίσωση των εκλογών!",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-21T21:59:13.697Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://newshubmedia.gr/video/RWCDEmbrxYM-giorgos-voulgarakis-avtodynamia-mono-me-allagi",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294125082156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294125082156174",
-          "at": "2026-12-21T21:59:40.350Z"
-        }
-      }
-    },
-    {
-      "id": "20261221215834-news-oi-protes-kiniseis-fasoyla-gia-tin-ethniki-elladas-epikefalis-o-panagiotis-giannakis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/oi-protes-kiniseis-fasoyla-gia-tin-ethniki-elladas-epikefalis-o-panagiotis-giannakis",
-      "title": "Οι πρώτες κινήσεις Φασούλα για την Εθνική Ελλάδας: Επικεφαλής ο Παναγιώτης Γιαννάκης",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/gian.jpg",
-      "text": "Οι πρώτες κινήσεις Φασούλα για την Εθνική Ελλάδας: Επικεφαλής ο Παναγιώτης Γιαννάκης",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-21T21:58:34.714Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/oi-protes-kiniseis-fasoyla-gia-tin-ethniki-elladas-epikefalis-o-panagiotis-giannakis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294124968156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294124968156174",
-          "at": "2026-12-21T21:58:54.765Z"
         }
       }
     }
