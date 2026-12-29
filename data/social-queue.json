@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261229082935-news-ti-fernei-to-2027-se-foroys-oi-allages-se-eisodima-enfia-fpa-kai-prokatavoli-foroy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/ti-fernei-to-2027-se-foroys-oi-allages-se-eisodima-enfia-fpa-kai-prokatavoli-foroy",
+      "title": "Τι φέρνει το 2027 σε φόρους: Oι αλλαγές σε εισόδημα, ΕΝΦΙΑ, ΦΠΑ και προκαταβολή φόρου",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/phoroi.jpg",
+      "text": "Τι φέρνει το 2027 σε φόρους: Oι αλλαγές σε εισόδημα, ΕΝΦΙΑ, ΦΠΑ και προκαταβολή φόρου",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-29T08:29:35.770Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/ti-fernei-to-2027-se-foroys-oi-allages-se-eisodima-enfia-fpa-kai-prokatavoli-foroy"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
