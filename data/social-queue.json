@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261229082857-news-protochronia-ta-ethima-poy-fernoyn-goyri-kai-ta-paratirimata-poy-fernoyn-kakotychia",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/protochronia-ta-ethima-poy-fernoyn-goyri-kai-ta-paratirimata-poy-fernoyn-kakotychia",
-      "title": "Πρωτοχρονιά: Τα έθιμα που φέρνουν γούρι και τα παρατηρήματα που φέρνουν κακοτυχία",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/tnps.jpg",
-      "text": "Πρωτοχρονιά: Τα έθιμα που φέρνουν γούρι και τα παρατηρήματα που φέρνουν κακοτυχία",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-29T08:28:57.703Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/protochronia-ta-ethima-poy-fernoyn-goyri-kai-ta-paratirimata-poy-fernoyn-kakotychia"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261229082857-news-protochronia-ta-ethima-poy-fernoyn-goyri-kai-ta-paratirimata-poy-fernoyn-kakotychia",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/protochronia-ta-ethima-poy-fernoyn-goyri-kai-ta-paratirimata-poy-fernoyn-kakotychia",
+      "title": "Πρωτοχρονιά: Τα έθιμα που φέρνουν γούρι και τα παρατηρήματα που φέρνουν κακοτυχία",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/tnps.jpg",
+      "text": "Πρωτοχρονιά: Τα έθιμα που φέρνουν γούρι και τα παρατηρήματα που φέρνουν κακοτυχία",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-29T08:28:57.703Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/protochronia-ta-ethima-poy-fernoyn-goyri-kai-ta-paratirimata-poy-fernoyn-kakotychia",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295143216156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295143216156174",
+          "at": "2026-12-29T08:29:21.347Z"
+        }
+      }
     },
     {
       "id": "20261229082752-news-petsas-eimai-anafandon-yper-tis-allagis-toy-eklogikoy-nomoy-akoma-kai-apo-tora",
@@ -4580,29 +4587,6 @@
           "id": "202690759587075_122294124386156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294124386156174",
           "at": "2026-12-21T21:56:57.815Z"
-        }
-      }
-    },
-    {
-      "id": "20261221215504-news-giannis-loverdos-apo-ta-prosfygika-toy-vyrona-sti-dimosiografia-tin-politiki-kai-to-xafniko-telos",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/giannis-loverdos-apo-ta-prosfygika-toy-vyrona-sti-dimosiografia-tin-politiki-kai-to-xafniko-telos",
-      "title": "Γιάννης Λοβέρδος: Από τα προσφυγικά του Βύρωνα, στη δημοσιογραφία, την πολιτική και το ξαφνικό τέλος",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/loverdosssssss.jpg",
-      "text": "Γιάννης Λοβέρδος: Από τα προσφυγικά του Βύρωνα, στη δημοσιογραφία, την πολιτική και το ξαφνικό τέλος",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-21T21:55:04.331Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/giannis-loverdos-apo-ta-prosfygika-toy-vyrona-sti-dimosiografia-tin-politiki-kai-to-xafniko-telos",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294124506156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294124506156174",
-          "at": "2026-12-21T21:57:01.061Z"
         }
       }
     }
