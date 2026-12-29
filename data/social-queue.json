@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261229095112-news-epithesi-ton-ipa-stin-koyva-tramp-rixame-32-vomves-den-tha-steiloyme-chersaies-dynameis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/epithesi-ton-ipa-stin-koyva-tramp-rixame-32-vomves-den-tha-steiloyme-chersaies-dynameis",
+      "title": "Επίθεση των ΗΠΑ στην Κούβα - Τραμπ: «Ρίξαμε 32 βόμβες, δεν θα στείλουμε χερσαίες δυνάμεις»",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/trampp.jpg",
+      "text": "Επίθεση των ΗΠΑ στην Κούβα - Τραμπ: «Ρίξαμε 32 βόμβες, δεν θα στείλουμε χερσαίες δυνάμεις»",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-29T09:51:12.511Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/epithesi-ton-ipa-stin-koyva-tramp-rixame-32-vomves-den-tha-steiloyme-chersaies-dynameis"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
