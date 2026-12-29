@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261229161850-news-m-androylakis-ti-apanta-stoys-epikrites-toy-gia-ti-dilosi-toy-oti-i-ypothesi-toy-predator-einai-asimanti-kai-i-diki-ton-ypoklopon-axiothriniti",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/m-androylakis-ti-apanta-stoys-epikrites-toy-gia-ti-dilosi-toy-oti-i-ypothesi-toy-predator-einai-asimanti-kai-i-diki-ton-ypoklopon-axiothriniti",
+      "title": "Μ. Ανδρουλάκης: Τι απαντά στους επικριτές του για τη δήλωσή του ότι η υπόθεση του Predator είναι ασήμαντη και η δίκη των υποκλοπών «αξιοθρήνητη»",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/maketa-androulakis.jpg",
+      "text": "Μ. Ανδρουλάκης: Τι απαντά στους επικριτές του για τη δήλωσή του ότι η υπόθεση του Predator είναι ασήμαντη και η δίκη των υποκλοπών «αξιοθρήνητη»",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-29T16:18:50.502Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/m-androylakis-ti-apanta-stoys-epikrites-toy-gia-ti-dilosi-toy-oti-i-ypothesi-toy-predator-einai-asimanti-kai-i-diki-ton-ypoklopon-axiothriniti"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
