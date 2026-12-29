@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261229071017-news-i-proti-antidrasi-tis-koyvas-sta-amerikanika-pligmata-patrida-i-thanatos-tha-nikisoyme-gia-nomo-tis-zoygklas-mila-to-iran",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/i-proti-antidrasi-tis-koyvas-sta-amerikanika-pligmata-patrida-i-thanatos-tha-nikisoyme-gia-nomo-tis-zoygklas-mila-to-iran",
-      "title": "Η πρώτη αντίδραση της Κούβας στα αμερικανικά πλήγματα-«Πατρίδα ή θάνατος, θα νικήσουμε!»-Για «νόμο της ζούγκλας» μιλά το Ιράν",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/havana.jpg",
-      "text": "Η πρώτη αντίδραση της Κούβας στα αμερικανικά πλήγματα-«Πατρίδα ή θάνατος, θα νικήσουμε!»-Για «νόμο της ζούγκλας» μιλά το Ιράν",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-29T07:10:17.082Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/i-proti-antidrasi-tis-koyvas-sta-amerikanika-pligmata-patrida-i-thanatos-tha-nikisoyme-gia-nomo-tis-zoygklas-mila-to-iran"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261229071017-news-i-proti-antidrasi-tis-koyvas-sta-amerikanika-pligmata-patrida-i-thanatos-tha-nikisoyme-gia-nomo-tis-zoygklas-mila-to-iran",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/i-proti-antidrasi-tis-koyvas-sta-amerikanika-pligmata-patrida-i-thanatos-tha-nikisoyme-gia-nomo-tis-zoygklas-mila-to-iran",
+      "title": "Η πρώτη αντίδραση της Κούβας στα αμερικανικά πλήγματα-«Πατρίδα ή θάνατος, θα νικήσουμε!»-Για «νόμο της ζούγκλας» μιλά το Ιράν",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/havana.jpg",
+      "text": "Η πρώτη αντίδραση της Κούβας στα αμερικανικά πλήγματα-«Πατρίδα ή θάνατος, θα νικήσουμε!»-Για «νόμο της ζούγκλας» μιλά το Ιράν",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-29T07:10:17.082Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/i-proti-antidrasi-tis-koyvas-sta-amerikanika-pligmata-patrida-i-thanatos-tha-nikisoyme-gia-nomo-tis-zoygklas-mila-to-iran",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295135944156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295135944156174",
+          "at": "2026-12-29T07:10:41.153Z"
+        }
+      }
     },
     {
       "id": "20261229070757-news-rantomir-saitsits-o-kathigitis-chimeias-poy-egine-proedros-tis-servias",
@@ -4580,29 +4587,6 @@
           "id": "202690759587075_122294118224156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294118224156174",
           "at": "2026-12-21T20:39:45.251Z"
-        }
-      }
-    },
-    {
-      "id": "20261221194819-news-apokalypsi-bloomberg-sti-lista-stochon-ton-roson-to-ergostasio-ekriktikon-sti-servia",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/apokalypsi-bloomberg-sti-lista-stochon-ton-roson-to-ergostasio-ekriktikon-sti-servia",
-      "title": "Αποκάλυψη Bloomberg: Στη λίστα στόχων των Ρώσων το εργοστάσιο εκρηκτικών στη Σερβία",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/serbia1.jpg",
-      "text": "Αποκάλυψη Bloomberg: Στη λίστα στόχων των Ρώσων το εργοστάσιο εκρηκτικών στη Σερβία",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-21T19:48:19.157Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/apokalypsi-bloomberg-sti-lista-stochon-ton-roson-to-ergostasio-ekriktikon-sti-servia",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294113916156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294113916156174",
-          "at": "2026-12-21T19:48:41.895Z"
         }
       }
     }
