@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261229155337-news-katarreysi-polykatoikias-sto-leverkoyzen-enas-nekros-4-traymaties-kai-11-agnooymenoi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/katarreysi-polykatoikias-sto-leverkoyzen-enas-nekros-4-traymaties-kai-11-agnooymenoi",
-      "title": "Κατάρρευση πολυκατοικίας στο Λεβερκούζεν: Ένας νεκρός, 4 τραυματίες και 11 αγνοούμενοι",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/screenshot-2026-12-28-144458.jpg",
-      "text": "Κατάρρευση πολυκατοικίας στο Λεβερκούζεν: Ένας νεκρός, 4 τραυματίες και 11 αγνοούμενοι",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-29T15:53:37.856Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/katarreysi-polykatoikias-sto-leverkoyzen-enas-nekros-4-traymaties-kai-11-agnooymenoi"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261229155337-news-katarreysi-polykatoikias-sto-leverkoyzen-enas-nekros-4-traymaties-kai-11-agnooymenoi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/katarreysi-polykatoikias-sto-leverkoyzen-enas-nekros-4-traymaties-kai-11-agnooymenoi",
+      "title": "Κατάρρευση πολυκατοικίας στο Λεβερκούζεν: Ένας νεκρός, 4 τραυματίες και 11 αγνοούμενοι",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/screenshot-2026-12-28-144458.jpg",
+      "text": "Κατάρρευση πολυκατοικίας στο Λεβερκούζεν: Ένας νεκρός, 4 τραυματίες και 11 αγνοούμενοι",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-29T15:53:37.856Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/katarreysi-polykatoikias-sto-leverkoyzen-enas-nekros-4-traymaties-kai-11-agnooymenoi",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295186950156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295186950156174",
+          "at": "2026-12-29T15:53:57.949Z"
+        }
+      }
     },
     {
       "id": "20261229153853-news-ypochreotiki-i-chrisi-maskas-se-ola-ta-nosokomeia-tis-choras-logo-exarsis-koronoioy-kai-gripis-i-odigia-toy-ypoyrgeioy-ygeias",
@@ -4580,29 +4587,6 @@
           "id": "202690759587075_122294164274156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294164274156174",
           "at": "2026-12-22T06:19:35.821Z"
-        }
-      }
-    },
-    {
-      "id": "20261222061514-news-alexis-tsipras-kleidonoyn-ta-psifodeltia-se-megales-eklogikes-perifereies-o-mitsotakis-anazita-diexodo-ston-eklogiko-nomo",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/alexis-tsipras-kleidonoyn-ta-psifodeltia-se-megales-eklogikes-perifereies-o-mitsotakis-anazita-diexodo-ston-eklogiko-nomo",
-      "title": "Αλέξης Τσίπρας: Κλειδώνουν τα ψηφοδέλτια σε μεγάλες εκλογικές περιφέρειες-«Ο Μητσοτάκης αναζητά διέξοδο στον εκλογικό νόμο»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/ts.jpg",
-      "text": "Αλέξης Τσίπρας: Κλειδώνουν τα ψηφοδέλτια σε μεγάλες εκλογικές περιφέρειες-«Ο Μητσοτάκης αναζητά διέξοδο στον εκλογικό νόμο»",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-22T06:15:14.482Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/ellada/alexis-tsipras-kleidonoyn-ta-psifodeltia-se-megales-eklogikes-perifereies-o-mitsotakis-anazita-diexodo-ston-eklogiko-nomo",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294163872156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294163872156174",
-          "at": "2026-12-22T06:15:36.226Z"
         }
       }
     }
