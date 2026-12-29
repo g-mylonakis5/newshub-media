@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261229053748-news-thema-newshub-gr-erchontai-varies-kampanes-stoys-polites-apo-to-neo-etos-gia-tis-ofeiles-pros-ti-deyai",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/thema-newshub-gr-erchontai-varies-kampanes-stoys-polites-apo-to-neo-etos-gia-tis-ofeiles-pros-ti-deyai",
-      "title": "Θέμα Newshub.gr: Έρχονται «βαριές καμπάνες» στους πολίτες από το νέο έτος για τις οφειλές προς τη ΔΕΥΑΗ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/deuae-photographia.jpg",
-      "text": "Θέμα Newshub.gr: Έρχονται «βαριές καμπάνες» στους πολίτες από το νέο έτος για τις οφειλές προς τη ΔΕΥΑΗ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-29T05:37:48.907Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/thema-newshub-gr-erchontai-varies-kampanes-stoys-polites-apo-to-neo-etos-gia-tis-ofeiles-pros-ti-deyai"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261229053748-news-thema-newshub-gr-erchontai-varies-kampanes-stoys-polites-apo-to-neo-etos-gia-tis-ofeiles-pros-ti-deyai",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/thema-newshub-gr-erchontai-varies-kampanes-stoys-polites-apo-to-neo-etos-gia-tis-ofeiles-pros-ti-deyai",
+      "title": "Θέμα Newshub.gr: Έρχονται «βαριές καμπάνες» στους πολίτες από το νέο έτος για τις οφειλές προς τη ΔΕΥΑΗ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/deuae-photographia.jpg",
+      "text": "Θέμα Newshub.gr: Έρχονται «βαριές καμπάνες» στους πολίτες από το νέο έτος για τις οφειλές προς τη ΔΕΥΑΗ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-29T05:37:48.907Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/thema-newshub-gr-erchontai-varies-kampanes-stoys-polites-apo-to-neo-etos-gia-tis-ofeiles-pros-ti-deyai",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295126254156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295126254156174",
+          "at": "2026-12-29T05:38:08.928Z"
+        }
+      }
     },
     {
       "id": "20261229053710-news-apochorisi-exxonmobil-apo-kriti-anomali-prosgeiosi-sto-realismo-gia-toys-ydrogonanthrakes-kai-tin-ekmetalleysi-toys",
@@ -4580,29 +4587,6 @@
           "id": "202690759587075_122294057768156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294057768156174",
           "at": "2026-12-21T10:08:50.544Z"
-        }
-      }
-    },
-    {
-      "id": "20261221100719-news-efka-pano-apo-1-38-ekatommyria-ofeiletes-antimetopoi-me-ton-kindyno-katascheseon",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/efka-pano-apo-1-38-ekatommyria-ofeiletes-antimetopoi-me-ton-kindyno-katascheseon",
-      "title": "ΕΦΚΑ: Πάνω από 1,38 εκατομμύρια οφειλέτες αντιμέτωποι με τον κίνδυνο κατασχέσεων",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/dphrsps.jpg",
-      "text": "ΕΦΚΑ: Πάνω από 1,38 εκατομμύρια οφειλέτες αντιμέτωποι με τον κίνδυνο κατασχέσεων",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-21T10:07:19.861Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/efka-pano-apo-1-38-ekatommyria-ofeiletes-antimetopoi-me-ton-kindyno-katascheseon",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294057624156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294057624156174",
-          "at": "2026-12-21T10:07:44.535Z"
         }
       }
     }
