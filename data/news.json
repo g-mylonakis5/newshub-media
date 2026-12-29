@@ -9,6 +9,18 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/29-12/drphgt.jpg",
     "summary": "Με την Κούβα, την Κίνα και την Ρωσία να ζητούν την σύγκληση έκτακτης συνεδρίασης μετά την επίθεση αμερικανικών μαχητικών σε στρατιωτική εγκατάσταση και ναυπη...",
     "author": null,
+    "featured": false
+  },
+  {
+    "id": "ammoydara-irakleioy-thalassia-rypansi-apo-katsigaro",
+    "title": "Αμμουδάρα Ηρακλείου: Θαλάσσια ρύπανση από κατσίγαρο",
+    "url": "https://www.newshub.gr/el/kriti/ammoydara-irakleioy-thalassia-rypansi-apo-katsigaro",
+    "date": "2026-12-29T20:34:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/gazanos.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/29-12/gazanos.jpg",
+    "summary": "Μετά την πιθανή ρύπανση του Γεροποτάμου στη Μεσαρά, από ενδεχόμενη απόρριψη αποβλήτων ελαιοτριβείων, γνωστών ως κατσίγαρος, όπως έγραψε νωρίτερα το newshub.g...",
+    "author": null,
     "featured": true
   },
   {
@@ -7208,18 +7220,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/1516fdecb7b44833a703840dc0031843.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/24-12/1516fdecb7b44833a703840dc0031843.jpg",
     "summary": "Σε τροχιά για το μεγαλύτερο σερί πτωτικών εβδομάδων εδώ και περισσότερα από τρία χρόνια βρίσκεται το ευρωπαϊκό φυσικό αέριο, καθώς οι βελτιωμένες κ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "gallia-anakrisi-se-19chrono-gia-paraviasi-157-000-logariasmon-dimosiografon",
-    "title": "Γαλλία: Ανάκριση σε 19χρονο για παραβίαση 157.000 λογαριασμών δημοσιογράφων",
-    "url": "https://www.newshub.gr/el/kosmos/gallia-anakrisi-se-19chrono-gia-paraviasi-157-000-logariasmon-dimosiografon",
-    "date": "2026-12-24T16:00:00.000Z",
-    "category": "Κόσμος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/phphphphphdedeeee.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/24-12/phphphphphdedeeee.jpg",
-    "summary": "Ένας 19χρονος, με τα αρχικά Βαλεντέν Μπ., ανακρίθηκε στην Τουρ, στην κεντρική Γαλλία μετά την κυβερνοεπίθεση που είχε σαν αποτέλεσμα  να παραβιαστούν οι...",
     "author": null,
     "featured": false
   },
