@@ -1,5 +1,17 @@
 [
   {
+    "id": "enischyontai-oi-times-sto-petrelaio-me-fonto-tis-nees-epitheseis-se-ploia-sta-stena-toy-ormoyz",
+    "title": "Ενισχύονται οι τιμές στο πετρέλαιο με φόντο τις νέες επιθέσεις σε πλοία στα Στενά του Ορμούζ",
+    "url": "https://www.newshub.gr/el/oikonomia/enischyontai-oi-times-sto-petrelaio-me-fonto-tis-nees-epitheseis-se-ploia-sta-stena-toy-ormoyz",
+    "date": "2026-12-29T08:10:00.000Z",
+    "category": "Οικονομία",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/e9e44115304d4ff3a007c8a963f96d87.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/29-12/e9e44115304d4ff3a007c8a963f96d87.jpg",
+    "summary": "Οι τιμές του πετρελαίου ενισχύονται την Τρίτη, καθώς οι νέες επιθέσεις κατά πλοίων στα Στενά του Ορμούζ και οι αναζωπυρωμένες γεωπολιτικές εντάσεις επαναφέρο...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "polytechneio-kritis-o-prytanis-kai-oi-apeytheias-anatheseis-sti-syzygo-toy-den-tithetai-ithiko-kai-nomiko-thema-apanta",
     "title": "Πολυτεχνείο Κρήτης: Ο Πρύτανης και οι απευθείας αναθέσεις στη σύζυγό του-Δεν τίθεται ηθικό και νομικό θέμα απαντά",
     "url": "https://www.newshub.gr/el/kriti/polytechneio-kritis-o-prytanis-kai-oi-apeytheias-anatheseis-sti-syzygo-toy-den-tithetai-ithiko-kai-nomiko-thema-apanta",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/29-12/ounng.jpg",
     "summary": "Έντονα ερωτήματα θεσμικής τάξης, διαφάνειας και δεοντολογίας προκαλεί η υπόθεση των 20 συμβάσεων, συνολικού ύψους 170.422 ευρώ, που υπέγραψε η σύζυγος του Πρ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "apochairetoyn-simera-to-mparmpa-gianni-epi-chronia-koinotarchi-nerokoyroy-kai-akoyrasto-ergati-tis-kritikis-paradosis",
@@ -7204,18 +7216,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/maketa-zwoklopes.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/23-12/maketa-zwoklopes.jpg",
     "summary": "Στην εξιχνίαση σειράς ζωοκλοπών στην περιοχή της Τροιζηνίας προχώρησαν οι αστυνομικοί, συλλαμβάνοντας έναν άνδρα, ο οποίος κατηγορείται ότι έκλεψε τουλάχιστο...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "thlipsi-gia-tin-apoleia-toy-istorikoy-panagioti-stathi",
-    "title": "Θλίψη για την απώλεια του ιστορικού Παναγιώτη Στάθη",
-    "url": "https://www.newshub.gr/el/kriti/thlipsi-gia-tin-apoleia-toy-istorikoy-panagioti-stathi",
-    "date": "2026-12-23T17:22:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/penthos.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/23-12/penthos.jpg",
-    "summary": "Τη βαθιά τους θλίψη για την απώλεια του ιστορικού Παναγιώτη Στάθη, εκφράζουν το Διοικητικό Συμβούλιο και τα μέλη του Σωματείου Επαγγελματιών Ξεναγών Κρήτης κ...",
     "author": null,
     "featured": false
   },
