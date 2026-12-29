@@ -1,6 +1,21 @@
 {
   "posts": [
     {
+      "id": "20261229185520-video--MNTyU1QGcY",
+      "kind": "video",
+      "ref": "-MNTyU1QGcY",
+      "title": "Μελέτης Μελετόπουλος: Κυβέρνηση σύρεται στα δικαστήρια, η χώρα παραπαίει, έχουμε διασυρθεί διεθνώς!",
+      "image": "https://i.ytimg.com/vi/-MNTyU1QGcY/maxresdefault.jpg",
+      "text": "Μελέτης Μελετόπουλος: Κυβέρνηση σύρεται στα δικαστήρια, η χώρα παραπαίει, έχουμε διασυρθεί διεθνώς!",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-29T18:55:20.894Z",
+      "by": "ioannisram@hotmail.com"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
