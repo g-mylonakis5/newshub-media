@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261229060349-news-travel-leisure-i-kriti-anamesa-se-exi-proorismoys-gia-oikogeneiakes-diakopes-me-emfasi-ston-politismo",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/travel-leisure-i-kriti-anamesa-se-exi-proorismoys-gia-oikogeneiakes-diakopes-me-emfasi-ston-politismo",
+      "title": "Travel + Leisure: Η Κρήτη ανάμεσα σε έξι προορισμούς για οικογενειακές διακοπές με έμφαση στον πολιτισμό",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/12-12/kr.jpg",
+      "text": "Travel + Leisure: Η Κρήτη ανάμεσα σε έξι προορισμούς για οικογενειακές διακοπές με έμφαση στον πολιτισμό",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-29T06:03:49.033Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kriti/travel-leisure-i-kriti-anamesa-se-exi-proorismoys-gia-oikogeneiakes-diakopes-me-emfasi-ston-politismo"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
