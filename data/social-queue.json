@@ -1,38 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261229095139-news-thlipsi-gia-ton-prooro-thanato-toy-ereyniti-giorgoy-dafermoy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/thlipsi-gia-ton-prooro-thanato-toy-ereyniti-giorgoy-dafermoy",
-      "title": "Θλίψη για τον πρόωρο θάνατο του ερευνητή Γιώργου Δαφέρμου",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/dafermos.jpg",
-      "text": "Θλίψη για τον πρόωρο θάνατο του ερευνητή Γιώργου Δαφέρμου",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-29T09:51:39.677Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/thlipsi-gia-ton-prooro-thanato-toy-ereyniti-giorgoy-dafermoy"
-    },
-    {
-      "id": "20261229095112-news-epithesi-ton-ipa-stin-koyva-tramp-rixame-32-vomves-den-tha-steiloyme-chersaies-dynameis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/epithesi-ton-ipa-stin-koyva-tramp-rixame-32-vomves-den-tha-steiloyme-chersaies-dynameis",
-      "title": "Επίθεση των ΗΠΑ στην Κούβα - Τραμπ: «Ρίξαμε 32 βόμβες, δεν θα στείλουμε χερσαίες δυνάμεις»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/trampp.jpg",
-      "text": "Επίθεση των ΗΠΑ στην Κούβα - Τραμπ: «Ρίξαμε 32 βόμβες, δεν θα στείλουμε χερσαίες δυνάμεις»",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-29T09:51:12.511Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/epithesi-ton-ipa-stin-koyva-tramp-rixame-32-vomves-den-tha-steiloyme-chersaies-dynameis"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -47,6 +15,52 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261229095139-news-thlipsi-gia-ton-prooro-thanato-toy-ereyniti-giorgoy-dafermoy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/thlipsi-gia-ton-prooro-thanato-toy-ereyniti-giorgoy-dafermoy",
+      "title": "Θλίψη για τον πρόωρο θάνατο του ερευνητή Γιώργου Δαφέρμου",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/dafermos.jpg",
+      "text": "Θλίψη για τον πρόωρο θάνατο του ερευνητή Γιώργου Δαφέρμου",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-29T09:51:39.677Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/thlipsi-gia-ton-prooro-thanato-toy-ereyniti-giorgoy-dafermoy",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295151274156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295151274156174",
+          "at": "2026-12-29T09:52:00.820Z"
+        }
+      }
+    },
+    {
+      "id": "20261229095112-news-epithesi-ton-ipa-stin-koyva-tramp-rixame-32-vomves-den-tha-steiloyme-chersaies-dynameis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/epithesi-ton-ipa-stin-koyva-tramp-rixame-32-vomves-den-tha-steiloyme-chersaies-dynameis",
+      "title": "Επίθεση των ΗΠΑ στην Κούβα - Τραμπ: «Ρίξαμε 32 βόμβες, δεν θα στείλουμε χερσαίες δυνάμεις»",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/trampp.jpg",
+      "text": "Επίθεση των ΗΠΑ στην Κούβα - Τραμπ: «Ρίξαμε 32 βόμβες, δεν θα στείλουμε χερσαίες δυνάμεις»",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-29T09:51:12.511Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/epithesi-ton-ipa-stin-koyva-tramp-rixame-32-vomves-den-tha-steiloyme-chersaies-dynameis",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295151286156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295151286156174",
+          "at": "2026-12-29T09:52:03.935Z"
+        }
+      }
     },
     {
       "id": "20261229083020-news-panagiotis-fasoylas-zitise-na-exetastei-kataggelia-gia-melos-toy-d-s-tis-eok",
@@ -4573,52 +4587,6 @@
           "id": "202690759587075_122294124968156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294124968156174",
           "at": "2026-12-21T21:58:54.765Z"
-        }
-      }
-    },
-    {
-      "id": "20261221215737-news-adianoiti-apofasi-toy-fdi-prasino-fos-gia-peiramata-me-eneseis-leykantikoy-chlorioy-se-karkinopatheis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ygeia/adianoiti-apofasi-toy-fdi-prasino-fos-gia-peiramata-me-eneseis-leykantikoy-chlorioy-se-karkinopatheis",
-      "title": "Αδιανόητη απόφαση του Fdi: Πράσινο φως για πειράματα με ενέσεις λευκαντικού χλωρίου σε καρκινοπαθείς",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/kark.jpg",
-      "text": "Αδιανόητη απόφαση του Fdi: Πράσινο φως για πειράματα με ενέσεις λευκαντικού χλωρίου σε καρκινοπαθείς",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-21T21:57:37.272Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ygeia/adianoiti-apofasi-toy-fdi-prasino-fos-gia-peiramata-me-eneseis-leykantikoy-chlorioy-se-karkinopatheis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294124830156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294124830156174",
-          "at": "2026-12-21T21:58:00.245Z"
-        }
-      }
-    },
-    {
-      "id": "20261221215631-news-skandalo-nvidia-mploko-tis-geroysias-ton-ipa-stis-exagoges-tsip-stin-kina-nea-kontra-me-ton-tramp",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/skandalo-nvidia-mploko-tis-geroysias-ton-ipa-stis-exagoges-tsip-stin-kina-nea-kontra-me-ton-tramp",
-      "title": "Σκάνδαλο Nvidia: «Μπλόκο» της Γερουσίας των ΗΠΑ στις εξαγωγές τσιπ στην Κίνα – Νέα κόντρα με τον Τραμπ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/hpa.jpg",
-      "text": "Σκάνδαλο Nvidia: «Μπλόκο» της Γερουσίας των ΗΠΑ στις εξαγωγές τσιπ στην Κίνα – Νέα κόντρα με τον Τραμπ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-21T21:56:31.865Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/skandalo-nvidia-mploko-tis-geroysias-ton-ipa-stis-exagoges-tsip-stin-kina-nea-kontra-me-ton-tramp",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294124350156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294124350156174",
-          "at": "2026-12-21T21:56:51.274Z"
         }
       }
     }
