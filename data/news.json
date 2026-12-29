@@ -1,5 +1,17 @@
 [
   {
+    "id": "thlipsi-sto-irakleio-gia-ton-41chrono-vasili-poy-efyge-apo-ti-zoi",
+    "title": "Θλίψη στο Ηράκλειο για τον 41χρονο Βασίλη που έφυγε από τη ζωή",
+    "url": "https://www.newshub.gr/el/ta-en-oiko/thlipsi-sto-irakleio-gia-ton-41chrono-vasili-poy-efyge-apo-ti-zoi",
+    "date": "2026-12-29T19:55:00.000Z",
+    "category": "Τα εν οίκω",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/sdchsdchch.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/29-12/sdchsdchch.jpg",
+    "summary": "Θλίψη έχει προκαλέσει στο Ηράκλειο ο θάνατος του 41χρονου Βασίλη Κακουλάκη, λίγες μέρες πριν από τη γιορτή του.\r\n\r\nΟικογένεια, φίλοι και γνωστοί θα πουν το τ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "i-aleka-papariga-me-mpastoyni-kai-skampo-pige-sti-sygkentrosi-gia-tin-koyva",
     "title": "Η Αλέκα Παπαρήγα με μπαστούνι και σκαμπό, πήγε στη συγκέντρωση για την Κούβα",
     "url": "https://www.newshub.gr/el/ellada/i-aleka-papariga-me-mpastoyni-kai-skampo-pige-sti-sygkentrosi-gia-tin-koyva",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/29-12/papariga_mk.jpg",
     "summary": "Μια φωτογραφία της Αλέκας Παπαρήγα από τη συγκέντρωση αλληλεγγύης προς την Κούβα δημοσίευσε ο στιχουργός Νίκος Μωραΐτης. Στα 81 της χρόνια, με τη βοήθεια ενό...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "kostoylas-protia-stin-premier-league-se-mia-statistiki-poy-apokalyptei-to-talento-toy",
@@ -7208,18 +7220,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/plemm.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/24-12/plemm.jpg",
     "summary": "Η Πολιτική Προστασία Περιφέρειας Κρήτης ενημερώνει ότι όλες οι Υπηρεσίες του Μηχανισμού Πολιτικής Προστασίας έχουν τεθεί σε κατάσταση επιφυλακής,...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "ekklisi-gia-termatismo-ton-polemon-sto-christoygenniatiko-minyma-toy-oikoymenikoy-patriarchi",
-    "title": "Έκκληση για τερματισμό των πολέμων στο χριστουγεννιάτικο μήνυμα του Οικουμενικού Πατριάρχη",
-    "url": "https://www.newshub.gr/el/kosmos/ekklisi-gia-termatismo-ton-polemon-sto-christoygenniatiko-minyma-toy-oikoymenikoy-patriarchi",
-    "date": "2026-12-24T15:10:00.000Z",
-    "category": "Κόσμος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/0381f4f4b5824c74a9878468940da282.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/24-12/0381f4f4b5824c74a9878468940da282.jpg",
-    "summary": "Έκκληση προς τους ηγέτες του κόσμου να θέσουν τέλος στους πολέμους και την αιματοχυσία, να προστατεύσουν τους αμάχους και να προσέλθουν με ειλικρίνεια στον δ...",
     "author": null,
     "featured": false
   },
