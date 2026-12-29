@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261229053856-news-m-karamalakis-p-e-38-katsampa-pagkritioy-dekaepta-chronia-anamonis-theloyn-psifoforia-me-ola-ta-chartia-sto-trapezi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/m-karamalakis-p-e-38-katsampa-pagkritioy-dekaepta-chronia-anamonis-theloyn-psifoforia-me-ola-ta-chartia-sto-trapezi",
-      "title": "Μ. Καραμαλάκης: Π.Ε. 38 Κατσαμπά-Παγκρητίου: «Δεκαεπτά χρόνια αναμονής θέλουν ψηφοφορία με όλα τα χαρτιά στο τραπέζι»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/ds.jpg",
-      "text": "Μ. Καραμαλάκης: Π.Ε. 38 Κατσαμπά-Παγκρητίου: «Δεκαεπτά χρόνια αναμονής θέλουν ψηφοφορία με όλα τα χαρτιά στο τραπέζι»",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-29T05:38:56.429Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/m-karamalakis-p-e-38-katsampa-pagkritioy-dekaepta-chronia-anamonis-theloyn-psifoforia-me-ola-ta-chartia-sto-trapezi"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261229053856-news-m-karamalakis-p-e-38-katsampa-pagkritioy-dekaepta-chronia-anamonis-theloyn-psifoforia-me-ola-ta-chartia-sto-trapezi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/m-karamalakis-p-e-38-katsampa-pagkritioy-dekaepta-chronia-anamonis-theloyn-psifoforia-me-ola-ta-chartia-sto-trapezi",
+      "title": "Μ. Καραμαλάκης: Π.Ε. 38 Κατσαμπά-Παγκρητίου: «Δεκαεπτά χρόνια αναμονής θέλουν ψηφοφορία με όλα τα χαρτιά στο τραπέζι»",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/ds.jpg",
+      "text": "Μ. Καραμαλάκης: Π.Ε. 38 Κατσαμπά-Παγκρητίου: «Δεκαεπτά χρόνια αναμονής θέλουν ψηφοφορία με όλα τα χαρτιά στο τραπέζι»",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-29T05:38:56.429Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/m-karamalakis-p-e-38-katsampa-pagkritioy-dekaepta-chronia-anamonis-theloyn-psifoforia-me-ola-ta-chartia-sto-trapezi",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295126566156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295126566156174",
+          "at": "2026-12-29T05:39:21.667Z"
+        }
+      }
     },
     {
       "id": "20261229053813-news-tramp-chtypisame-tin-koyva-katastrepsame-stratiotiki-egkatastasi-kai-naypigeio-kataskeyis-drones",
@@ -4580,29 +4587,6 @@
           "id": "202690759587075_122294058296156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294058296156174",
           "at": "2026-12-21T10:11:34.453Z"
-        }
-      }
-    },
-    {
-      "id": "20261221101044-news-ochi-apo-androylaki-se-senaria-allagis-toy-eklogikoy-nomoy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/ochi-apo-androylaki-se-senaria-allagis-toy-eklogikoy-nomoy",
-      "title": "“Όχι” από Ανδρουλάκη σε σενάρια αλλαγής του εκλογικού νόμου",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/anrd.jpg",
-      "text": "“Όχι” από Ανδρουλάκη σε σενάρια αλλαγής του εκλογικού νόμου",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-21T10:10:44.378Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/ochi-apo-androylaki-se-senaria-allagis-toy-eklogikoy-nomoy",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294058320156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294058320156174",
-          "at": "2026-12-21T10:11:37.957Z"
         }
       }
     }
