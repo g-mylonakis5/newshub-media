@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261229082935-news-ti-fernei-to-2027-se-foroys-oi-allages-se-eisodima-enfia-fpa-kai-prokatavoli-foroy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/ti-fernei-to-2027-se-foroys-oi-allages-se-eisodima-enfia-fpa-kai-prokatavoli-foroy",
-      "title": "Τι φέρνει το 2027 σε φόρους: Oι αλλαγές σε εισόδημα, ΕΝΦΙΑ, ΦΠΑ και προκαταβολή φόρου",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/phoroi.jpg",
-      "text": "Τι φέρνει το 2027 σε φόρους: Oι αλλαγές σε εισόδημα, ΕΝΦΙΑ, ΦΠΑ και προκαταβολή φόρου",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-29T08:29:35.770Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/ti-fernei-to-2027-se-foroys-oi-allages-se-eisodima-enfia-fpa-kai-prokatavoli-foroy"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261229082935-news-ti-fernei-to-2027-se-foroys-oi-allages-se-eisodima-enfia-fpa-kai-prokatavoli-foroy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/ti-fernei-to-2027-se-foroys-oi-allages-se-eisodima-enfia-fpa-kai-prokatavoli-foroy",
+      "title": "Τι φέρνει το 2027 σε φόρους: Oι αλλαγές σε εισόδημα, ΕΝΦΙΑ, ΦΠΑ και προκαταβολή φόρου",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/phoroi.jpg",
+      "text": "Τι φέρνει το 2027 σε φόρους: Oι αλλαγές σε εισόδημα, ΕΝΦΙΑ, ΦΠΑ και προκαταβολή φόρου",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-29T08:29:35.770Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/ti-fernei-to-2027-se-foroys-oi-allages-se-eisodima-enfia-fpa-kai-prokatavoli-foroy",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295143414156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295143414156174",
+          "at": "2026-12-29T08:29:58.342Z"
+        }
+      }
     },
     {
       "id": "20261229082857-news-protochronia-ta-ethima-poy-fernoyn-goyri-kai-ta-paratirimata-poy-fernoyn-kakotychia",
@@ -4580,29 +4587,6 @@
           "id": "202690759587075_122294124362156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294124362156174",
           "at": "2026-12-21T21:56:54.594Z"
-        }
-      }
-    },
-    {
-      "id": "20261221215520-news-christoygenna-plirotites-ano-toy-85-stis-ptiseis-poies-poleis-tis-kritis-vriskontai-psila-stis-protimiseis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/christoygenna-plirotites-ano-toy-85-stis-ptiseis-poies-poleis-tis-kritis-vriskontai-psila-stis-protimiseis",
-      "title": "Χριστούγεννα: Πληρότητες άνω του 85% στις πτήσεις – Ποιες πόλεις της Κρήτης βρίσκονται ψηλά στις προτιμήσεις",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/20-12/aeroplano1.jpg",
-      "text": "Χριστούγεννα: Πληρότητες άνω του 85% στις πτήσεις – Ποιες πόλεις της Κρήτης βρίσκονται ψηλά στις προτιμήσεις",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-21T21:55:20.784Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/christoygenna-plirotites-ano-toy-85-stis-ptiseis-poies-poleis-tis-kritis-vriskontai-psila-stis-protimiseis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294124386156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294124386156174",
-          "at": "2026-12-21T21:56:57.815Z"
         }
       }
     }
