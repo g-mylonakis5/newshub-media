@@ -12,6 +12,18 @@
     "featured": false
   },
   {
+    "id": "kriti-oi-protaseis-tis-perifereias-gia-ti-diasosi-tis-elaiokomias-tha-staloyn-sto-ypaat",
+    "title": "Κρήτη: Οι προτάσεις της Περιφέρειας για τη διάσωση της ελαιοκομίας - Θα σταλούν στο ΥΠΑΑΤ",
+    "url": "https://www.newshub.gr/el/kriti/kriti-oi-protaseis-tis-perifereias-gia-ti-diasosi-tis-elaiokomias-tha-staloyn-sto-ypaat",
+    "date": "2026-12-29T17:28:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/perifereiakos-3.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/29-12/perifereiakos-3.jpg",
+    "summary": "Το ζήτημα της βιωσιμότητας της ελαιοκομίας στην Κρήτη βρέθηκε στο επίκεντρο της σημερινής, μονοθεματικής συνεδρίασης του Περιφερειακού Συμβουλίου Κρήτης, με ...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "pella-sto-mikroskopio-kardiologos-gia-paranomes-syntagografiseis-exedide-parapemptika-me-ta-stoicheia-51chronoy-en-agnoia-toy",
     "title": "Πέλλα: Στο μικροσκόπιο καρδιολόγος για παράνομες συνταγογραφήσεις - Εξέδιδε παραπεμπτικά με τα στοιχεία 51χρονου εν αγνοία του",
     "url": "https://www.newshub.gr/el/ellada/pella-sto-mikroskopio-kardiologos-gia-paranomes-syntagografiseis-exedide-parapemptika-me-ta-stoicheia-51chronoy-en-agnoia-toy",
@@ -81,6 +93,18 @@
     "url": "https://www.newshub.gr/el/geopolitiki/ispania-o-vasilias-felipe-edose-entoli-schimatismoy-kyvernisis-ston-almperto-noynieth-feicho",
     "date": "2026-12-29T16:51:00.000Z",
     "category": "Γεωπολιτική",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/feixo.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/29-12/feixo.jpg",
+    "summary": "Ο βασιλιάς Φελίπε ανέθεσε επισήμως την εντολή σχηματισμού της νέας κυβέρνησης στον ηγέτη της ισπανικής δεξιάς Αλμπέρτο Νούνιεθ Φεϊχό.\r\n\r\nΟ βασιλιάς έλαβε την...",
+    "author": null,
+    "featured": false
+  },
+  {
+    "id": "ispania-o-vasilias-felipe-edose-entoli-schimatismoy-kyvernisis-ston-almperto-noynieth-feicho",
+    "title": "Ισπανία: Ο βασιλιάς Φελίπε έδωσε εντολή σχηματισμού κυβέρνησης στον Αλμπέρτο Νούνιεθ Φεϊχό",
+    "url": "https://www.newshub.gr/el/kosmos/ispania-o-vasilias-felipe-edose-entoli-schimatismoy-kyvernisis-ston-almperto-noynieth-feicho",
+    "date": "2026-12-29T16:51:00.000Z",
+    "category": "Κόσμος",
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/feixo.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/29-12/feixo.jpg",
     "summary": "Ο βασιλιάς Φελίπε ανέθεσε επισήμως την εντολή σχηματισμού της νέας κυβέρνησης στον ηγέτη της ισπανικής δεξιάς Αλμπέρτο Νούνιεθ Φεϊχό.\r\n\r\nΟ βασιλιάς έλαβε την...",
@@ -7196,30 +7220,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/gripe-ergasterio-eidikoi-ape.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/24-12/gripe-ergasterio-eidikoi-ape.jpg",
     "summary": "Συστηματική ανάλυση από την Ομάδα Επιδημιολογίας Λυμάτων του Αριστοτελείου Πανεπιστημίου του ιικού φορτίου γρίπης Α και Covid-19 των λυμάτων στη Θεσσαλονίκη ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "pleyris-gia-ypoklopes-na-prostateytei-to-aporrito-tis-eyp-vlepoyme-dikigoroys-na-kanoyn-live-streaming-ti-diki",
-    "title": "Πλεύρης για υποκλοπές: Να προστατευτεί το απόρρητο της ΕΥΠ, βλέπουμε δικηγόρους να κάνουν Live Streaming τη δίκη",
-    "url": "https://www.newshub.gr/el/politiki/pleyris-gia-ypoklopes-na-prostateytei-to-aporrito-tis-eyp-vlepoyme-dikigoroys-na-kanoyn-live-streaming-ti-diki",
-    "date": "2026-12-24T12:45:00.000Z",
-    "category": "Πολιτική",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/pleures.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/24-12/pleures.jpg",
-    "summary": "Αιχμές για πολιτική εκμετάλλευση της υπόθεσης των υποκλοπών, αλλά και για τη στάση δικηγόρων που συμμετέχουν στη δίκη, άφησε ο Θάνος Πλεύρης, στον απόηχο της...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "kriti-epicheirisi-apegklovismoy-41-metanaston-se-vrachodi-paralia-stoys-kaloys-limenes",
-    "title": "Κρήτη: Επιχείρηση απεγκλωβισμού 41 μεταναστών σε βραχώδη παραλία στους Καλούς Λιμένες",
-    "url": "https://www.newshub.gr/el/kriti/kriti-epicheirisi-apegklovismoy-41-metanaston-se-vrachodi-paralia-stoys-kaloys-limenes",
-    "date": "2026-12-24T12:41:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/limeniko-okk.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/24-12/limeniko-okk.jpg",
-    "summary": "Στην περιοχή των Καλών Λιμένων και συγκεκριμένα στη βραχώδη παραλία «Τραχήλι», κοντά στην Άκρα Λίθινο του Δήμου Φαιστού, εντοπίστηκαν 41 αλλοδαπο...",
     "author": null,
     "featured": false
   },
