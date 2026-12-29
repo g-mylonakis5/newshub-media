@@ -1,5 +1,17 @@
 [
   {
+    "id": "to-politico-diorthose-ta-dimoskopika-stoicheia-gia-tin-ellada-poy-edeichnan-to-pasok-deytero-stis-ekloges",
+    "title": "Το Politico διόρθωσε τα δημοσκοπικά στοιχεία για την Ελλάδα που έδειχναν το ΠΑΣΟΚ δεύτερο στις εκλογές",
+    "url": "https://www.newshub.gr/el/ellada/to-politico-diorthose-ta-dimoskopika-stoicheia-gia-tin-ellada-poy-edeichnan-to-pasok-deytero-stis-ekloges",
+    "date": "2026-12-29T08:20:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/poli.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/29-12/poli.jpg",
+    "summary": "Σε επίσημη διόρθωση των δημοσκοπικών στοιχείων για την Ελλάδα προχώρησε το Politico, καθώς, όπως ανακοίνωσε, τα ποσοστά που είχε ενσωματώσει στις 19 Δεκεμβρί...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "eortastiki-episkepsi-tis-enosis-astynomikon-ypallilon-stin-paidiatriki-kliniki-toy-venizeleioy",
     "title": "Εορταστική επίσκεψη της Ένωσης Αστυνομικών Υπαλλήλων στην Παιδιατρική Κλινική του Βενιζελείου",
     "url": "https://www.newshub.gr/el/kriti/eortastiki-episkepsi-tis-enosis-astynomikon-ypallilon-stin-paidiatriki-kliniki-toy-venizeleioy",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/29-12/304421.jpg",
     "summary": "Το Προεδρείο της Ένωσης Αστυνομικών Υπαλλήλων Νομού Ηρακλείου επισκέφθηκε τη Δευτέρα 28 Δεκεμβρίου 2026 την Παιδιατρική Κλινική του Βενιζελείου Νοσ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "enischyontai-oi-times-sto-petrelaio-me-fonto-tis-nees-epitheseis-se-ploia-sta-stena-toy-ormoyz",
@@ -7204,18 +7216,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/bot.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/23-12/bot.jpg",
     "summary": "Σοβαρές παραβάσεις σε ιδιωτικό δερματολογικό ιατρείο που λειτουργούσε και ως κέντρο αισθητικής στη Θεσσαλονίκη αποκάλυψε έλεγχος της Εθνικής Αρχής Διαφάνειας...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "vrazilia-exarthrothike-diktyo-poy-schediaze-epitheseis-enopsei-tis-orkomosias-loyla",
-    "title": "Βραζιλία: Εξαρθρώθηκε δίκτυο που σχεδίαζε επιθέσεις ενόψει της ορκωμοσίας Λούλα",
-    "url": "https://www.newshub.gr/el/kosmos/vrazilia-exarthrothike-diktyo-poy-schediaze-epitheseis-enopsei-tis-orkomosias-loyla",
-    "date": "2026-12-23T17:38:00.000Z",
-    "category": "Κόσμος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/lula-new.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/23-12/lula-new.jpg",
-    "summary": "Η αστυνομία της Βραζιλίας ξεκίνησε, σήμερα, μια μεγάλη επιχείρηση, σε πολλές πολιτείες της χώρας, με στόχο την εξάρθρωση ενός δικτύου το οποίο φέρεται ότι σχ...",
     "author": null,
     "featured": false
   },
