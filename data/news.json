@@ -1,5 +1,17 @@
 [
   {
+    "id": "polytechneio-kritis-o-prytanis-kai-oi-apeytheias-anatheseis-sti-syzygo-toy-den-tithetai-ithiko-kai-nomiko-thema-apanta",
+    "title": "Πολυτεχνείο Κρήτης: Ο Πρύτανης και οι απευθείας αναθέσεις στη σύζυγό του-Δεν τίθεται ηθικό και νομικό θέμα απαντά",
+    "url": "https://www.newshub.gr/el/kriti/polytechneio-kritis-o-prytanis-kai-oi-apeytheias-anatheseis-sti-syzygo-toy-den-tithetai-ithiko-kai-nomiko-thema-apanta",
+    "date": "2026-12-29T08:00:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/ounng.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/29-12/ounng.jpg",
+    "summary": "Έντονα ερωτήματα θεσμικής τάξης, διαφάνειας και δεοντολογίας προκαλεί η υπόθεση των 20 συμβάσεων, συνολικού ύψους 170.422 ευρώ, που υπέγραψε η σύζυγος του Πρ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "apochairetoyn-simera-to-mparmpa-gianni-epi-chronia-koinotarchi-nerokoyroy-kai-akoyrasto-ergati-tis-kritikis-paradosis",
     "title": "Αποχαιρετούν σήμερα το μπάρμπα Γιάννη-Επί χρόνια κοινοτάρχη Νεροκούρου και ακούραστο εργάτη της κρητικής παράδοσης",
     "url": "https://www.newshub.gr/el/kriti/apochairetoyn-simera-to-mparmpa-gianni-epi-chronia-koinotarchi-nerokoyroy-kai-akoyrasto-ergati-tis-kritikis-paradosis",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/29-12/phatseas.jpg",
     "summary": "Ένας ακούραστος εργάτης της κρητικής παράδοσης, ένας άνθρωπος της βιοπάλης και της προσφοράς στον τόπο του, ο Γιάννης Φατσέας, έφυγε από τη ζωή σε ηλικία 93 ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "d-vrysalis-i-anamenomeni-epochiki-ayxisi-ton-kroysmaton-gripis-kai-covid-gkremise-to-kyvernitiko-afigima-toy-kalyteroy-esy",
@@ -7204,18 +7216,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/penthos.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/23-12/penthos.jpg",
     "summary": "Τη βαθιά τους θλίψη για την απώλεια του ιστορικού Παναγιώτη Στάθη, εκφράζουν το Διοικητικό Συμβούλιο και τα μέλη του Σωματείου Επαγγελματιών Ξεναγών Κρήτης κ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "ektos-kypelloy-ellados-o-ofi-ittithike-0-3-sto-irakleio-apo-ton-astera-tripolis",
-    "title": "Εκτός Κυπέλλου Ελλάδος ο ΟΦΗ-Ηττήθηκε 0-3 στο Ηράκλειο από τον Αστέρα Τρίπολης",
-    "url": "https://www.newshub.gr/el/athlitika/ektos-kypelloy-ellados-o-ofi-ittithike-0-3-sto-irakleio-apo-ton-astera-tripolis",
-    "date": "2026-12-23T17:14:00.000Z",
-    "category": "Αθλητικά",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/7219624.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/23-12/7219624.jpg",
-    "summary": "Στους «8» του Superbet Κυπέλλου Ελλάδας προκρίθηκε ο Αστέρας Τρίπολης.  Η ομάδα της Τρίπολης επικράτησε 3-0 του ΟΦΗ στο Ηράκλειο και θα παίξ...",
     "author": null,
     "featured": false
   },
