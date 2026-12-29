@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261229155633-news-diastima-oi-simantikoteres-anakalypseis-toy-2026-mesa-apo-10-entyposiakes-fotografies",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/diastima-oi-simantikoteres-anakalypseis-toy-2026-mesa-apo-10-entyposiakes-fotografies",
-      "title": "Διάστημα: Οι σημαντικότερες ανακαλύψεις του 2026 μέσα από 10 εντυπωσιακές φωτογραφίες",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/yrf4kwef7lygybtmpzzipt-1024-80-1024x576.jpg",
-      "text": "Διάστημα: Οι σημαντικότερες ανακαλύψεις του 2026 μέσα από 10 εντυπωσιακές φωτογραφίες",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-29T15:56:33.056Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/diastima-oi-simantikoteres-anakalypseis-toy-2026-mesa-apo-10-entyposiakes-fotografies"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261229155633-news-diastima-oi-simantikoteres-anakalypseis-toy-2026-mesa-apo-10-entyposiakes-fotografies",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/diastima-oi-simantikoteres-anakalypseis-toy-2026-mesa-apo-10-entyposiakes-fotografies",
+      "title": "Διάστημα: Οι σημαντικότερες ανακαλύψεις του 2026 μέσα από 10 εντυπωσιακές φωτογραφίες",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/yrf4kwef7lygybtmpzzipt-1024-80-1024x576.jpg",
+      "text": "Διάστημα: Οι σημαντικότερες ανακαλύψεις του 2026 μέσα από 10 εντυπωσιακές φωτογραφίες",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-29T15:56:33.056Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/diastima-oi-simantikoteres-anakalypseis-toy-2026-mesa-apo-10-entyposiakes-fotografies",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295187310156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295187310156174",
+          "at": "2026-12-29T15:56:55.707Z"
+        }
+      }
     },
     {
       "id": "20261229155337-news-katarreysi-polykatoikias-sto-leverkoyzen-enas-nekros-4-traymaties-kai-11-agnooymenoi",
@@ -4580,29 +4587,6 @@
           "id": "202690759587075_122294197010156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294197010156174",
           "at": "2026-12-22T12:45:01.266Z"
-        }
-      }
-    },
-    {
-      "id": "20261222061915-news-paradothike-ena-simantikis-axias-cheirografo-toy-1884-stin-iera-moni-arkadioy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/paradothike-ena-simantikis-axias-cheirografo-toy-1884-stin-iera-moni-arkadioy",
-      "title": "Παραδόθηκε ένα σημαντικής αξίας χειρόγραφο του 1884 στην Ιερά Μονή Αρκαδίου",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/dt-5-1.jpg",
-      "text": "Παραδόθηκε ένα σημαντικής αξίας χειρόγραφο του 1884 στην Ιερά Μονή Αρκαδίου",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-22T06:19:15.434Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kriti/paradothike-ena-simantikis-axias-cheirografo-toy-1884-stin-iera-moni-arkadioy",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294164274156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294164274156174",
-          "at": "2026-12-22T06:19:35.821Z"
         }
       }
     }
