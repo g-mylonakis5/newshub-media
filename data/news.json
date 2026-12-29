@@ -1,5 +1,17 @@
 [
   {
+    "id": "pleyris-gia-metanasteytiko-stin-kriti-etoimoi-na-paroyme-metra-efoson-synechisoyn-na-einai-ayximenes-oi-roes",
+    "title": "Πλεύρης για μεταναστευτικό στην Κρήτη: «Έτοιμοι να πάρουμε μέτρα εφόσον συνεχίσουν να είναι αυξημένες οι ροές»",
+    "url": "https://www.newshub.gr/el/kriti/pleyris-gia-metanasteytiko-stin-kriti-etoimoi-na-paroyme-metra-efoson-synechisoyn-na-einai-ayximenes-oi-roes",
+    "date": "2026-12-29T13:42:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/6a8a0ad5-thanos-plevris-2.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/29-12/6a8a0ad5-thanos-plevris-2.jpg",
+    "summary": "Στην αυξημένη μεταναστευτική πίεση που δέχεται η Κρήτη, στις συνθήκες φιλοξενίας των μεταναστών, αλλά και στο ενδεχόμενο λήψης πρόσθετων μέτρων αναφέρθηκε ο ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "tainia-mikroy-mikoys-gia-to-mnimeio-tis-papoyras",
     "title": "Ταινία μικρού μήκους για το μνημείο της Παπούρας",
     "url": "https://www.newshub.gr/el/kriti/tainia-mikroy-mikoys-gia-to-mnimeio-tis-papoyras",
@@ -105,7 +117,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/29-12/aerodromio-erakleioouoou.jpg",
     "summary": "Νέο ρεκόρ επιβατικής κίνησης κατέγραψε το 2026 το αεροδρόμιο Ηρακλείου «Νίκος Καζαντζάκης». Μέχρι και τον Νοέμβριο, οι επιβάτες έφτασαν τους 10.2...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "argos-to-nosokomeio-den-tha-exetazei-anilikes-egkyoys-choris-kidemona-to-peristatiko-me-ti-12chroni-poy-odigise-stin-apofasi-ton-giatron",
@@ -7204,18 +7216,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/giatros-stethoskopio-exetase-pexels.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/24-12/giatros-stethoskopio-exetase-pexels.jpg",
     "summary": "Με χαμόγελα, εκπλήξεις και δώρα, η Περιφέρεια Κρήτης προχωράει και φέτος στην εκδήλωση με τίτλο «Ευχές Πρόληψης».\r\n\r\nΗ καθιερωμένη χριστουγεννιάτ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "volos-sto-nosokomeio-agoraki-16-minon-me-eisaggeliki-entoli-se-komatodi-katastasi-logo-alkool-i-mitera-toy",
-    "title": "Βόλος: Στο νοσοκομείο αγοράκι 16 μηνών με εισαγγελική εντολή – Σε κωματώδη κατάσταση λόγω αλκοόλ η μητέρα του",
-    "url": "https://www.newshub.gr/el/ellada/volos-sto-nosokomeio-agoraki-16-minon-me-eisaggeliki-entoli-se-komatodi-katastasi-logo-alkool-i-mitera-toy",
-    "date": "2026-12-24T07:48:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/nosokomeiooo.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/24-12/nosokomeiooo.jpg",
-    "summary": "Στην Παιδιατρική Κλινική του Νοσοκομείου Βόλου θα περάσει τα Χριστούγεννα ένα αγοράκι μόλις 16 μηνών, το οποίο απομακρύνθηκε από το οικογενειακό του περιβάλλ...",
     "author": null,
     "featured": false
   },
