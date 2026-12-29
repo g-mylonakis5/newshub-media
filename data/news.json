@@ -1,5 +1,17 @@
 [
   {
+    "id": "o-netaniachoy-anakainizei-to-spiti-toy-kai-paramenei-stin-prothypoyrgiki-katoikia-se-xenodocheio-menei-o-aizenkot",
+    "title": "Ο Νετανιάχου ανακαινίζει το σπίτι του και παραμένει στην πρωθυπουργική κατοικία- Σε ξενοδοχείο μένει ο Άιζενκοτ",
+    "url": "https://www.newshub.gr/el/kosmos/o-netaniachoy-anakainizei-to-spiti-toy-kai-paramenei-stin-prothypoyrgiki-katoikia-se-xenodocheio-menei-o-aizenkot",
+    "date": "2026-12-29T20:18:00.000Z",
+    "category": "Κόσμος",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/the_netanyahus_mk.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/29-12/the_netanyahus_mk.jpg",
+    "summary": "Ο πρώην πρωθυπουργός του Ισραήλ Μπένιαμιν Νετανιάχου παραμένει στην πρωθυπουργική κατοικία της οδού Μπάλφουρ, επικαλούμενος εκκρεμότητες με τα μέτρα ασφαλεία...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "o-lex-anakoinose-synaylia-sto-oaka",
     "title": "Ο ΛΕΞ ανακοίνωσε συναυλία στο ΟΑΚΑ",
     "url": "https://www.newshub.gr/el/sugar/o-lex-anakoinose-synaylia-sto-oaka",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/29-12/lex.jpg",
     "summary": "Λίγο καιρό αφότου κυκλοφόρησε ο νέος του δίσκος «MPASTARD0S», ο ΛΕΞ αποχαιρετά το 2026 με μία μεγάλη ανακοίνωση για τη νέα χρονιά: τη συναυλιακή ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "mitera-me-aniliko-paidi-echase-to-spiti-tis-gia-chreos-5-000-eyro",
@@ -7208,18 +7220,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/androulakis-kalanda-mkt.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/24-12/androulakis-kalanda-mkt.jpg",
     "summary": "Στη Θεσσαλονίκη άκουσε τα κάλαντα των Χριστουγέννων ο πρόεδρος του ΠΑΣΟΚ Νίκος Ανδρουλάκης.\r\n\r\nΣτις 11:00 το πρωί, η νεανική χορωδία «Φωνές» του ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "lixi-synagermoy-sto-akrotiri-tis-kyproy-ichisan-oi-seirines-gia-endechomeni-aeroporiki-epidromi",
-    "title": "Λήξη συναγερμού στο Ακρωτήρι της Κύπρου: Ήχησαν οι σειρήνες για ενδεχόμενη αεροπορική επιδρομή",
-    "url": "https://www.newshub.gr/el/geopolitiki/lixi-synagermoy-sto-akrotiri-tis-kyproy-ichisan-oi-seirines-gia-endechomeni-aeroporiki-epidromi",
-    "date": "2026-12-24T15:30:00.000Z",
-    "category": "Γεωπολιτική",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/raf-akrotiri-cyprus-mak2.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/24-12/raf-akrotiri-cyprus-mak2.jpg",
-    "summary": "Συναγερμός σήμανε νωρίτερα σήμερα στην περιοχή της βρετανικής αεροπορικής βάσης Ακρωτηρίου, στη Κύπρο, όπου ήχησαν σειρήνες και εστάλη μήνυμα στους κατο...",
     "author": null,
     "featured": false
   },
