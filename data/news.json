@@ -1,5 +1,17 @@
 [
   {
+    "id": "to-pasok-vlepei-tin-tasi-na-allazei-pros-ofelos-toy-anoigontas-dromo-gia-anatropi-stis-deyteres-kalpes",
+    "title": "Το ΠΑΣΟΚ βλέπει την τάση να αλλάζει προς όφελος του ανοίγοντας «δρόμο» για ανατροπή στις δεύτερες κάλπες",
+    "url": "https://www.newshub.gr/el/ellada/to-pasok-vlepei-tin-tasi-na-allazei-pros-ofelos-toy-anoigontas-dromo-gia-anatropi-stis-deyteres-kalpes",
+    "date": "2026-12-29T08:40:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/pas.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/29-12/pas.jpg",
+    "summary": "Πιο αισιόδοξοι από ποτέ είναι στο ΠΑΣΟΚ, ενόψει εκλογών. Διότι μπορεί ο εκλογικός τους στόχος για πρωτιά να παραμένει μακρινός, ήδη όμως διαπιστώνουν ολοένα ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "rodos-33chroni-dagkose-astynomiko-mesa-sto-peripoliko-eiche-dagkosei-kai-to-syntrofo-tis",
     "title": "Ρόδος: 33χρονη δάγκωσε αστυνομικό μέσα στο περιπολικό-Είχε δαγκώσει και το σύντροφο της",
     "url": "https://www.newshub.gr/el/ellada/rodos-33chroni-dagkose-astynomiko-mesa-sto-peripoliko-eiche-dagkosei-kai-to-syntrofo-tis",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/29-12/dank.jpg",
     "summary": "Ένα απίστευτο περιστατικό σημειώθηκε στη Ρόδο, όταν μία 33χρονη από τη Ρουμανία, η οποία μεταφερόταν στο αστυνομικό τμήμα έπειτα από επεισόδιο ενδοοικογενεια...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "to-politico-diorthose-ta-dimoskopika-stoicheia-gia-tin-ellada-poy-edeichnan-to-pasok-deytero-stis-ekloges",
@@ -7204,18 +7216,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/10e693ee-ap20216345420988.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/23-12/10e693ee-ap20216345420988.jpg",
     "summary": "Στην τελική ευθεία εισέρχεται ο σχηματισμός της νέας κυβέρνησης στη Σερβία, με τη «Φοιτητική Λίστα», νικήτρια των πρόωρων βουλευτικών εκλογών της...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "ektos-eurovision-gia-deyteri-chronia-i-ispania-logo-symmetochis-toy-israil",
-    "title": "Εκτός Eurovision για δεύτερη χρονιά η Ισπανία λόγω συμμετοχής του Ισραήλ",
-    "url": "https://www.newshub.gr/el/sugar/ektos-eurovision-gia-deyteri-chronia-i-ispania-logo-symmetochis-toy-israil",
-    "date": "2026-12-23T17:54:00.000Z",
-    "category": "Sugar",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/4d672d3e-eurovision.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/23-12/4d672d3e-eurovision.jpg",
-    "summary": "Για δεύτερη συνεχόμενη χρονιά, η Ισπανία δεν θα συμμετάσχει στη διοργάνωση της Eurovision. Η δημόσια ραδιοτηλεόραση της χώρας, RTVE, επιβεβαίωσε ότι το διοικ...",
     "author": null,
     "featured": false
   },
