@@ -1,5 +1,17 @@
 [
   {
+    "id": "raoyl-kastro-skotoste-me-an-eisvalloyn-oi-amerikanoi-stin-koyva",
+    "title": "Ραούλ Κάστρο: Σκοτώστε με αν εισβάλλουν οι Αμερικανοί στην Κούβα",
+    "url": "https://www.newshub.gr/el/kosmos/raoyl-kastro-skotoste-me-an-eisvalloyn-oi-amerikanoi-stin-koyva",
+    "date": "2026-12-29T08:50:00.000Z",
+    "category": "Κόσμος",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/kastro.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/29-12/kastro.jpg",
+    "summary": "Εντολή στους δικούς του ανθρώπους να τον σκοτώσουν αν τυχόν εισβάλλουν οι Αμερικανοί στην Κούβα και επιχειρήσουν να τον συλλάβουν έδωσε ο 95χρονος αδερφός το...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "apo-ton-mazonaki-kai-ti-marinella-mechri-ton-psarantoni-kai-ti-mairi-linta-oi-megales-apoleies-toy-ellinikoy-tragoydioy-to-2026",
     "title": "Από τον Μαζωνάκη και τη Μαρινέλλα μέχρι τον Ψαραντώνη και τη Μαίρη Λίντα: Οι μεγάλες απώλειες του ελληνικού τραγουδιού το 2026",
     "url": "https://www.newshub.gr/el/ellada/apo-ton-mazonaki-kai-ti-marinella-mechri-ton-psarantoni-kai-ti-mairi-linta-oi-megales-apoleies-toy-ellinikoy-tragoydioy-to-2026",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/29-12/maketa-tragoudistes-2026.jpg",
     "summary": "Μια από τις πιο δύσκολες χρονιές για το ελληνικό τραγούδι υπήρξε το 2026, με την απώλεια σπουδαίων καλλιτεχνών που σφράγισαν με τη φωνή, την προσωπικότητα κα...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "to-pasok-vlepei-tin-tasi-na-allazei-pros-ofelos-toy-anoigontas-dromo-gia-anatropi-stis-deyteres-kalpes",
@@ -7204,18 +7216,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/12900b92-astynomia-italia.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/23-12/12900b92-astynomia-italia.jpg",
     "summary": "Οργή προκαλούν στην Ιταλία δύο δολοφονίες γυναικών από τον ίδιο άνδρα αυτή την εβδομάδα.\r\n\r\nΣε κεντρικό δρόμο της περιοχής Τσιτά Σαντ΄Άνζτελο, έξω από την πό...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "yperpanselinos-ton-christoygennon-i-selini-tha-vrethei-stin-kontinoteri-apostasi-apo-ti-gi-apo-to-2018",
-    "title": "Yπερπανσέληνος των Χριστουγέννων - Η Σελήνη θα βρεθεί στην κοντινότερη απόσταση από τη Γη από το 2018",
-    "url": "https://www.newshub.gr/el/perivallon/yperpanselinos-ton-christoygennon-i-selini-tha-vrethei-stin-kontinoteri-apostasi-apo-ti-gi-apo-to-2018",
-    "date": "2026-12-23T18:13:00.000Z",
-    "category": "Περιβάλλον",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/phengari.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/23-12/phengari.jpg",
-    "summary": "Η πιο κοντινή στη Γη πανσέληνος από τον Ιανουάριο του 2018 θα στολίσει τον ουρανό λίγο πριν από τα Χριστούγεννα. Η τελευταία πανσέληνος του 2026, μια υπερπαν...",
     "author": null,
     "featured": false
   },
