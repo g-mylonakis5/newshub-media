@@ -1,5 +1,17 @@
 [
   {
+    "id": "eortastiki-episkepsi-tis-enosis-astynomikon-ypallilon-stin-paidiatriki-kliniki-toy-venizeleioy",
+    "title": "Εορταστική επίσκεψη της Ένωσης Αστυνομικών Υπαλλήλων στην Παιδιατρική Κλινική του Βενιζελείου",
+    "url": "https://www.newshub.gr/el/kriti/eortastiki-episkepsi-tis-enosis-astynomikon-ypallilon-stin-paidiatriki-kliniki-toy-venizeleioy",
+    "date": "2026-12-29T08:15:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/304421.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/29-12/304421.jpg",
+    "summary": "Το Προεδρείο της Ένωσης Αστυνομικών Υπαλλήλων Νομού Ηρακλείου επισκέφθηκε τη Δευτέρα 28 Δεκεμβρίου 2026 την Παιδιατρική Κλινική του Βενιζελείου Νοσ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "enischyontai-oi-times-sto-petrelaio-me-fonto-tis-nees-epitheseis-se-ploia-sta-stena-toy-ormoyz",
     "title": "Ενισχύονται οι τιμές στο πετρέλαιο με φόντο τις νέες επιθέσεις σε πλοία στα Στενά του Ορμούζ",
     "url": "https://www.newshub.gr/el/oikonomia/enischyontai-oi-times-sto-petrelaio-me-fonto-tis-nees-epitheseis-se-ploia-sta-stena-toy-ormoyz",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/29-12/e9e44115304d4ff3a007c8a963f96d87.jpg",
     "summary": "Οι τιμές του πετρελαίου ενισχύονται την Τρίτη, καθώς οι νέες επιθέσεις κατά πλοίων στα Στενά του Ορμούζ και οι αναζωπυρωμένες γεωπολιτικές εντάσεις επαναφέρο...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "polytechneio-kritis-o-prytanis-kai-oi-apeytheias-anatheseis-sti-syzygo-toy-den-tithetai-ithiko-kai-nomiko-thema-apanta",
@@ -7204,18 +7216,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/lula-new.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/23-12/lula-new.jpg",
     "summary": "Η αστυνομία της Βραζιλίας ξεκίνησε, σήμερα, μια μεγάλη επιχείρηση, σε πολλές πολιτείες της χώρας, με στόχο την εξάρθρωση ενός δικτύου το οποίο φέρεται ότι σχ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "troizinia-53chronos-arpaze-zoa-apo-stanes-kai-ekviaze-toys-ktinotrofoys-gia-na-aposyroyn-tis-kataggelies-1",
-    "title": "Τροιζηνία: 53χρονος άρπαζε ζώα από στάνες και εκβίαζε τους κτηνοτρόφους για να αποσύρουν τις καταγγελίες",
-    "url": "https://www.newshub.gr/el/ellada/troizinia-53chronos-arpaze-zoa-apo-stanes-kai-ekviaze-toys-ktinotrofoys-gia-na-aposyroyn-tis-kataggelies-1",
-    "date": "2026-12-23T17:30:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/maketa-zwoklopes.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/23-12/maketa-zwoklopes.jpg",
-    "summary": "Στην εξιχνίαση σειράς ζωοκλοπών στην περιοχή της Τροιζηνίας προχώρησαν οι αστυνομικοί, συλλαμβάνοντας έναν άνδρα, ο οποίος κατηγορείται ότι έκλεψε τουλάχιστο...",
     "author": null,
     "featured": false
   },
