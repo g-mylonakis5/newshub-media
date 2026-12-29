@@ -1,5 +1,17 @@
 [
   {
+    "id": "sto-epikentro-tis-dimotikis-epitropis-chersonisoy-i-organosi-ton-ypiresion-kai-oi-ypodomes-toy-dimoy",
+    "title": "Στο επίκεντρο της Δημοτικής Επιτροπής Χερσονήσου η οργάνωση των  υπηρεσιών και οι υποδομές του Δήμου",
+    "url": "https://www.newshub.gr/el/kriti/sto-epikentro-tis-dimotikis-epitropis-chersonisoy-i-organosi-ton-ypiresion-kai-oi-ypodomes-toy-dimoy",
+    "date": "2026-12-29T12:38:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/epitrope.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/29-12/epitrope.jpg",
+    "summary": "Η έγκριση του Σχεδίου Οργανισμού Εσωτερικής Υπηρεσίας (Ο.Ε.Υ.), ζητήματα που αφορούν τη Νομική και την Οικονομική Υπηρεσία του Δήμου, καθώς και θέματα υποδομ...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "neo-istoriko-rekor-gia-to-aerodromio-irakleioy-xeperase-tin-epivatiki-kinisi-olokliroy-toy-2025-prin-oloklirothei-to-2026",
     "title": "Νέο ιστορικό ρεκόρ για το αεροδρόμιο Ηρακλείου-Ξεπέρασε την επιβατική κίνηση ολόκληρου του 2025 πριν ολοκληρωθεί το 2026",
     "url": "https://www.newshub.gr/el/kriti/neo-istoriko-rekor-gia-to-aerodromio-irakleioy-xeperase-tin-epivatiki-kinisi-olokliroy-toy-2025-prin-oloklirothei-to-2026",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/29-12/aerodromio-erakleioouoou.jpg",
     "summary": "Νέο ρεκόρ επιβατικής κίνησης κατέγραψε το 2026 το αεροδρόμιο Ηρακλείου «Νίκος Καζαντζάκης». Μέχρι και τον Νοέμβριο, οι επιβάτες έφτασαν τους 10.2...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "argos-to-nosokomeio-den-tha-exetazei-anilikes-egkyoys-choris-kidemona-to-peristatiko-me-ti-12chroni-poy-odigise-stin-apofasi-ton-giatron",
@@ -129,7 +141,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/29-12/perifereiako1.jpg",
     "summary": "Σε εξέλιξη βρίσκεται η ειδική συνεδρίαση του Περιφερειακού Συμβουλίου Κρήτης, με μοναδικό θέμα τη διασφάλιση της βιωσιμότητας της κρητικής ελαιοκαλλιέργειας ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "paremvaseis-prosvasimotitas-se-tria-scholika-sygkrotimata-toy-dimoy-rethymnis",
@@ -7204,18 +7216,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/koronoios-nosokomeio-asthenes--shutterstock.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/24-12/koronoios-nosokomeio-asthenes--shutterstock.jpg",
     "summary": "Με τη διασπορά γρίπης και κορωνοϊού να είναι σε πλήρη εξέλιξη θα στηθούν τα τραπέζια και οι οικογενειακές συναθροίσεις, αυτή την εορταστική περίοδο.\r\n\r\nΗ ταυ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "toyrkia-ayxanetai-kata-30-o-katotatos-misthos-to-2027",
-    "title": "Τουρκία: Αυξάνεται κατά 30% ο κατώτατος μισθός το 2027",
-    "url": "https://www.newshub.gr/el/oikonomia/toyrkia-ayxanetai-kata-30-o-katotatos-misthos-to-2027",
-    "date": "2026-12-24T06:00:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/tynynyt.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/24-12/tynynyt.jpg",
-    "summary": "Αύξηση κατά 30% στον κατώτατο μισθό για το 2027 αποφάσισε η Τουρκία, σε μια περίοδο κατά την οποία οι προσπάθειες αποκλιμάκωσης του πληθωρισμού έχουν συναντή...",
     "author": null,
     "featured": false
   },
