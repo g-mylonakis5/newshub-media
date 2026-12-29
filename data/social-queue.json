@@ -1,38 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261229225357-news-ti-fernei-to-2027-gia-tin-elliniki-oikonomia-anaptyxi-2-3-dimosies-ependyseis-11-dis-kai-ypsilotera-epitokia",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/ti-fernei-to-2027-gia-tin-elliniki-oikonomia-anaptyxi-2-3-dimosies-ependyseis-11-dis-kai-ypsilotera-epitokia",
-      "title": "Τι φέρνει το 2027 για την ελληνική οικονομία: Ανάπτυξη 2,3%, δημόσιες επενδύσεις 11 δισ. και υψηλότερα επιτόκια",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/eloi.jpg",
-      "text": "Τι φέρνει το 2027 για την ελληνική οικονομία: Ανάπτυξη 2,3%, δημόσιες επενδύσεις 11 δισ. και υψηλότερα επιτόκια",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-29T22:53:57.385Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/ti-fernei-to-2027-gia-tin-elliniki-oikonomia-anaptyxi-2-3-dimosies-ependyseis-11-dis-kai-ypsilotera-epitokia"
-    },
-    {
-      "id": "20261229225334-news-chrysos-se-ptosi-i-timi-toy-meta-tin-amerikaniki-epithesi-kata-tis-koyvas",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/chrysos-se-ptosi-i-timi-toy-meta-tin-amerikaniki-epithesi-kata-tis-koyvas",
-      "title": "Χρυσός: Σε πτώση η τιμή του μετά την αμερικανική επίθεση κατά της Κούβας",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/ffffgh.jpg",
-      "text": "Χρυσός: Σε πτώση η τιμή του μετά την αμερικανική επίθεση κατά της Κούβας",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-29T22:53:34.320Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/chrysos-se-ptosi-i-timi-toy-meta-tin-amerikaniki-epithesi-kata-tis-koyvas"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -47,6 +15,52 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261229225357-news-ti-fernei-to-2027-gia-tin-elliniki-oikonomia-anaptyxi-2-3-dimosies-ependyseis-11-dis-kai-ypsilotera-epitokia",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/ti-fernei-to-2027-gia-tin-elliniki-oikonomia-anaptyxi-2-3-dimosies-ependyseis-11-dis-kai-ypsilotera-epitokia",
+      "title": "Τι φέρνει το 2027 για την ελληνική οικονομία: Ανάπτυξη 2,3%, δημόσιες επενδύσεις 11 δισ. και υψηλότερα επιτόκια",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/eloi.jpg",
+      "text": "Τι φέρνει το 2027 για την ελληνική οικονομία: Ανάπτυξη 2,3%, δημόσιες επενδύσεις 11 δισ. και υψηλότερα επιτόκια",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-29T22:53:57.385Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/ti-fernei-to-2027-gia-tin-elliniki-oikonomia-anaptyxi-2-3-dimosies-ependyseis-11-dis-kai-ypsilotera-epitokia",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295228488156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295228488156174",
+          "at": "2026-12-29T22:54:22.021Z"
+        }
+      }
+    },
+    {
+      "id": "20261229225334-news-chrysos-se-ptosi-i-timi-toy-meta-tin-amerikaniki-epithesi-kata-tis-koyvas",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/chrysos-se-ptosi-i-timi-toy-meta-tin-amerikaniki-epithesi-kata-tis-koyvas",
+      "title": "Χρυσός: Σε πτώση η τιμή του μετά την αμερικανική επίθεση κατά της Κούβας",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/ffffgh.jpg",
+      "text": "Χρυσός: Σε πτώση η τιμή του μετά την αμερικανική επίθεση κατά της Κούβας",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-29T22:53:34.320Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/chrysos-se-ptosi-i-timi-toy-meta-tin-amerikaniki-epithesi-kata-tis-koyvas",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295228500156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295228500156174",
+          "at": "2026-12-29T22:54:25.128Z"
+        }
+      }
     },
     {
       "id": "20261229223738-news-lng-i-rosia-allazei-pelates-kai-oi-ipa-diekdikoyn-tin-eyropi",
@@ -4573,52 +4587,6 @@
           "id": "202690759587075_122294235218156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294235218156174",
           "at": "2026-12-22T18:56:06.894Z"
-        }
-      }
-    },
-    {
-      "id": "20261222134526-news-berliner-morgenpost-i-ellada-didaskei-pleon-dimosionomika-se-alles-chores-apo-mayro-provato-tis-eyrozonis-paradeigma-gia-tin-eyropi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/berliner-morgenpost-i-ellada-didaskei-pleon-dimosionomika-se-alles-chores-apo-mayro-provato-tis-eyrozonis-paradeigma-gia-tin-eyropi",
-      "title": "Berliner Morgenpost: «Η Ελλάδα διδάσκει πλέον δημοσιονομικά σε άλλες χώρες» - Από «μαύρο πρόβατο» της Ευρωζώνης παράδειγμα για την Ευρώπη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/elliniki-oikonomia.jpg",
-      "text": "Berliner Morgenpost: «Η Ελλάδα διδάσκει πλέον δημοσιονομικά σε άλλες χώρες» - Από «μαύρο πρόβατο» της Ευρωζώνης παράδειγμα για την Ευρώπη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-22T13:45:26.673Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/berliner-morgenpost-i-ellada-didaskei-pleon-dimosionomika-se-alles-chores-apo-mayro-provato-tis-eyrozonis-paradeigma-gia-tin-eyropi",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294202524156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294202524156174",
-          "at": "2026-12-22T13:45:48.425Z"
-        }
-      }
-    },
-    {
-      "id": "20261222133854-news-pire-exitirio-apo-to-pagni-o-proin-kritis-k-eirinaios",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/pire-exitirio-apo-to-pagni-o-proin-kritis-k-eirinaios",
-      "title": "Πήρε εξιτήριο από το ΠΑΓΝΗ ο πρώην Κρήτης κ. Ειρηναίος",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/eirhnaios.jpg",
-      "text": "Πήρε εξιτήριο από το ΠΑΓΝΗ ο πρώην Κρήτης κ. Ειρηναίος",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-22T13:38:54.073Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/pire-exitirio-apo-to-pagni-o-proin-kritis-k-eirinaios",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294201648156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294201648156174",
-          "at": "2026-12-22T13:39:14.193Z"
         }
       }
     }
