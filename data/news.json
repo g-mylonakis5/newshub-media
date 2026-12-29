@@ -1,5 +1,17 @@
 [
   {
+    "id": "symvoylio-asfaleias-nea-katadiki-ton-amerikanikon-pligmaton-stin-koyva-apo-gkoyteres",
+    "title": "Συμβούλιο Ασφαλείας: Νέα καταδίκη των αμερικανικών πληγμάτων στην Κούβα από Γκουτέρες",
+    "url": "https://www.newshub.gr/el/geopolitiki/symvoylio-asfaleias-nea-katadiki-ton-amerikanikon-pligmaton-stin-koyva-apo-gkoyteres",
+    "date": "2026-12-29T20:40:00.000Z",
+    "category": "Γεωπολιτική",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/drphgt.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/29-12/drphgt.jpg",
+    "summary": "Με την Κούβα, την Κίνα και την Ρωσία να ζητούν την σύγκληση έκτακτης συνεδρίασης μετά την επίθεση αμερικανικών μαχητικών σε στρατιωτική εγκατάσταση και ναυπη...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "fenermpachtse-panathinaikos-76-72-den-oloklirosan-tin-anatropi-oi-prasinoi",
     "title": "Φενέρμπαχτσε – Παναθηναϊκός 76-72: Δεν ολοκλήρωσαν την ανατροπή οι «πράσινοι»",
     "url": "https://www.newshub.gr/el/athlitika/fenermpachtse-panathinaikos-76-72-den-oloklirosan-tin-anatropi-oi-prasinoi",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/29-12/plkmxxx.jpg",
     "summary": "Ο Παναθηναϊκός βρέθηκε να κυνηγά το σκορ από τα μέσα της δεύτερης περιόδου, χωρίς να καταφέρει να ολοκληρώσει την προσπάθεια ανατροπής απέναντι στη Φενέρμπαχ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "o-netaniachoy-anakainizei-to-spiti-toy-kai-paramenei-stin-prothypoyrgiki-katoikia-se-xenodocheio-menei-o-aizenkot",
@@ -7208,18 +7220,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/phphphphphdedeeee.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/24-12/phphphphphdedeeee.jpg",
     "summary": "Ένας 19χρονος, με τα αρχικά Βαλεντέν Μπ., ανακρίθηκε στην Τουρ, στην κεντρική Γαλλία μετά την κυβερνοεπίθεση που είχε σαν αποτέλεσμα  να παραβιαστούν οι...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "aade-nea-apotelesmata-elegchon-gia-tis-agrotikes-enischyseis-oi-diorthoseis-poy-epireazoyn-tin-pliromi-dekemvrioy",
-    "title": "ΑΑΔΕ: Νέα αποτελέσματα ελέγχων για τις αγροτικές ενισχύσεις-Οι διορθώσεις που επηρεάζουν την πληρωμή Δεκεμβρίου",
-    "url": "https://www.newshub.gr/el/agronews/aade-nea-apotelesmata-elegchon-gia-tis-agrotikes-enischyseis-oi-diorthoseis-poy-epireazoyn-tin-pliromi-dekemvrioy",
-    "date": "2026-12-24T15:50:00.000Z",
-    "category": "Agronews",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/rrrrr.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/24-12/rrrrr.jpg",
-    "summary": "Στην τρίτη ανάρτηση των αποτελεσμάτων των δορυφορικών ελέγχων για τις αγροτικές ενισχύσεις του 2026 προχώρησε η ΑΑΔΕ μέσω της εφαρμογής myAGRO, καλώντας τους...",
     "author": null,
     "featured": false
   },
