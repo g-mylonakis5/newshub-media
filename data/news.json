@@ -1,5 +1,29 @@
 [
   {
+    "id": "to-minyma-toy-dimarchoy-rethymnis-kai-proedroy-ped-kritis-giorgi-ch-marinaki-gia-ti-nea-chronia",
+    "title": "Το μήνυμα του Δημάρχου Ρεθύμνης και Προέδρου ΠΕΔ Κρήτης Γιώργη Χ. Μαρινάκη για τη νέα χρονιά",
+    "url": "https://www.newshub.gr/el/kriti/to-minyma-toy-dimarchoy-rethymnis-kai-proedroy-ped-kritis-giorgi-ch-marinaki-gia-ti-nea-chronia",
+    "date": "2026-12-30T07:35:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/30-12/giorges-marinakes-demarchos-rethymnes.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/30-12/giorges-marinakes-demarchos-rethymnes.jpg",
+    "summary": "Με αφορμή την έλευση του νέου έτους, ο Δήμαρχος Ρεθύμνης και Πρόεδρος της ΠΕΔ Κρήτης, Γιώργης Μαρινάκης, απευθύνει μήνυμα προς τους πολίτες το...",
+    "author": null,
+    "featured": false
+  },
+  {
+    "id": "vrazilia-agnoeitai-o-25chronos-termatofylakas-tis-santos-pethanan-i-mitera-toy-o-11-minon-gios-toy-kai-i-ntanta-toy-paidioy",
+    "title": "Βραζιλία: Αγνοείται ο 25χρονος τερματοφύλακας της Σάντος, πέθαναν η μητέρα του, ο 11 μηνών γιος του και η νταντά του παιδιού",
+    "url": "https://www.newshub.gr/el/kosmos/vrazilia-agnoeitai-o-25chronos-termatofylakas-tis-santos-pethanan-i-mitera-toy-o-11-minon-gios-toy-kai-i-ntanta-toy-paidioy",
+    "date": "2026-12-30T07:28:00.000Z",
+    "category": "Κόσμος",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/30-12/diogenes-vinicius-mak.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/30-12/diogenes-vinicius-mak.jpg",
+    "summary": "Σε κατάσταση σοκ βρίσκεται η Βραζιλία μετά από δυστύχημα με εμπλοκή δύο σκαφών καθώς αγνοείται ο 25χρονος τερματοφύλακας της Σάντος, Ντιόγκο Βινίσιους, ενώ έ...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "pyrgos-pige-na-mazepsei-elies-kai-exafanistike-agonia-gia-93chrono",
     "title": "Πύργος: Πήγε να μαζέψει ελιές και εξαφανίστηκε-Αγωνία για 93χρονο",
     "url": "https://www.newshub.gr/el/ellada/pyrgos-pige-na-mazepsei-elies-kai-exafanistike-agonia-gia-93chrono",
@@ -7204,30 +7228,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/kan.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/24-12/kan.jpg",
     "summary": "Την πρώτη δοκιμαστική πτήση του πρωτοτύπου P1 του υπό ανάπτυξη μαχητικού αεροσκάφους πέμπτης γενιάς KAAN της Τουρκίας πραγματοποίησε στην Άγκυρα η Τουρκική Α...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "nea-apotheosi-gkoyardiola-se-klop-perasa-ekatommyria-ores-gia-na-vro-pos-tha-se-kerdiso",
-    "title": "Νέα αποθέωση Γκουαρδιόλα σε Κλοπ: «Πέρασα εκατομμύρια ώρες για να βρω πως θα σε κερδίσω»",
-    "url": "https://www.newshub.gr/el/athlitika/nea-apotheosi-gkoyardiola-se-klop-perasa-ekatommyria-ores-gia-na-vro-pos-tha-se-kerdiso",
-    "date": "2026-12-24T20:10:00.000Z",
-    "category": "Αθλητικά",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/guardiola_klop.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/24-12/guardiola_klop.jpg",
-    "summary": "Με κάθε ευκαιρία ο Πεπ Γκουαρδιόλα μιλά με λόγια θαυμασμού για τον Γιούργκεν Κλοπ. \r\n\r\nΟι ποδοσφαιρικές τους κόντρες ανάμεσα στη Μάντσεστερ Σίτι και τη ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "nasa-entyposiako-christoygenniatiko-dentro-apo-sminos-asterion-ston-asterismo-toy-monokeroy",
-    "title": "Nasa: Εντυπωσιακό Χριστουγεννιάτικο Δέντρο από σμήνος αστεριών στον αστερισμό του Μονόκερου",
-    "url": "https://www.newshub.gr/el/kosmos/nasa-entyposiako-christoygenniatiko-dentro-apo-sminos-asterion-ston-asterismo-toy-monokeroy",
-    "date": "2026-12-24T20:00:00.000Z",
-    "category": "Κόσμος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/nasa.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/24-12/nasa.jpg",
-    "summary": "Η NASA δημοσίευσε την Πέμπτη (24.12.2026) εικόνα ενός αστρικού σμήνους που μοιάζει με «Χριστουγεννιάτικο Δέντρο». Βρίσκεται στον αστερισμό του Μο...",
     "author": null,
     "featured": false
   },
