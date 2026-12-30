@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261230170200-news-ypothesi-nvidia-i-sigkapoyri-einai-i-proti-chora-poy-paei-tin-etaireia-megaspeed-sta-dikastiria-gia-tin-ypothesi-ton-tsip",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/ypothesi-nvidia-i-sigkapoyri-einai-i-proti-chora-poy-paei-tin-etaireia-megaspeed-sta-dikastiria-gia-tin-ypothesi-ton-tsip",
-      "title": "Υπόθεση Nvidia: Η Σιγκαπούρη είναι η πρώτη χώρα που πάει την εταιρεία Megaspeed στα δικαστήρια για την υπόθεση των τσιπ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/ap26356328991203-768x512.jpg",
-      "text": "Υπόθεση Nvidia: Η Σιγκαπούρη είναι η πρώτη χώρα που πάει την εταιρεία Megaspeed στα δικαστήρια για την υπόθεση των τσιπ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-30T17:02:00.626Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kosmos/ypothesi-nvidia-i-sigkapoyri-einai-i-proti-chora-poy-paei-tin-etaireia-megaspeed-sta-dikastiria-gia-tin-ypothesi-ton-tsip"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261230170200-news-ypothesi-nvidia-i-sigkapoyri-einai-i-proti-chora-poy-paei-tin-etaireia-megaspeed-sta-dikastiria-gia-tin-ypothesi-ton-tsip",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/ypothesi-nvidia-i-sigkapoyri-einai-i-proti-chora-poy-paei-tin-etaireia-megaspeed-sta-dikastiria-gia-tin-ypothesi-ton-tsip",
+      "title": "Υπόθεση Nvidia: Η Σιγκαπούρη είναι η πρώτη χώρα που πάει την εταιρεία Megaspeed στα δικαστήρια για την υπόθεση των τσιπ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/ap26356328991203-768x512.jpg",
+      "text": "Υπόθεση Nvidia: Η Σιγκαπούρη είναι η πρώτη χώρα που πάει την εταιρεία Megaspeed στα δικαστήρια για την υπόθεση των τσιπ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-30T17:02:00.626Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kosmos/ypothesi-nvidia-i-sigkapoyri-einai-i-proti-chora-poy-paei-tin-etaireia-megaspeed-sta-dikastiria-gia-tin-ypothesi-ton-tsip",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295325178156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295325178156174",
+          "at": "2026-12-30T17:02:31.402Z"
+        }
+      }
     },
     {
       "id": "20261230165857-news-archi-gia-xeplyma-mayroy-chrimatos-vrethikan-10-ekatommyria-eyro-diaitites-toy-basketgate-anamesa-stoys-elegchomenoys",
@@ -4581,29 +4588,6 @@
           "id": "202690759587075_122294304836156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294304836156174",
           "at": "2026-12-23T08:22:30.285Z"
-        }
-      }
-    },
-    {
-      "id": "20261223063827-video-Ua1vt-5sbog",
-      "kind": "video",
-      "ref": "Ua1vt-5sbog",
-      "title": "Τζίνα Αποστολάκη: «Στρατιωτικό Σένγκεν», η αφετηρία αμυντικής ενοποίησης της Ευρώπης;",
-      "image": "https://i.ytimg.com/vi/Ua1vt-5sbog/maxresdefault.jpg",
-      "text": "Τζίνα Αποστολάκη: «Στρατιωτικό Σένγκεν», η αφετηρία αμυντικής ενοποίησης της Ευρώπης;",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-23T06:38:27.271Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://newshubmedia.gr/video/Ua1vt-5sbog-tzina-apostolaki-stratiotiko-sengken-i-afetiria",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294296046156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294296046156174",
-          "at": "2026-12-23T06:38:51.260Z"
         }
       }
     }
