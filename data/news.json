@@ -1,5 +1,21 @@
 [
   {
+    "id": "to-2027-mpainei-foyriozo-gia-tin-ekklisia-tis-kritis-kai-fernei-polles-allages",
+    "title": "Θέμα Newshub.gr: Το 2027 μπαίνει φουριόζο για την Εκκλησία της Κρήτης και φέρνει πολλές...αλλαγές",
+    "url": "https://www.newshub.gr/el/kriti/to-2027-mpainei-foyriozo-gia-tin-ekklisia-tis-kritis-kai-fernei-polles-allages",
+    "date": "2026-12-30T13:05:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/30-12/archiepiskope-kretes-2.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/30-12/archiepiskope-kretes-2.jpg",
+    "summary": "Το νέο έτος που θα ανατείλει σε λίγες ώρες έρχεται φουριόζο για την Εκκλησία της Κρήτης.\r\n\r\nΚι αν πολλοί φάνηκε να πέφτουν από τα σύννεφα με τις πληροφορίες ...",
+    "author": {
+      "name": "Ελένη Βασιλάκη",
+      "url": "https://www.newshub.gr/el/eleni-vasilaki",
+      "photo": "https://static.newshub.gr/files/2020/arthrografoi/basilake.jpg"
+    },
+    "featured": true
+  },
+  {
     "id": "tragodia-sti-vrazilia-entopistike-nekros-o-termatofylakas-tis-santos-ntiogenes-vinisioys",
     "title": "Τραγωδία στη Βραζιλία: Εντοπίστηκε νεκρός ο τερματοφύλακας της Σάντος Ντιόγενες Βινίσιους",
     "url": "https://www.newshub.gr/el/athlitika/tragodia-sti-vrazilia-entopistike-nekros-o-termatofylakas-tis-santos-ntiogenes-vinisioys",
@@ -229,7 +245,7 @@
       "url": "https://www.newshub.gr/el/andreas-kritsotakis",
       "photo": "https://static.newshub.gr/files/2020/arthrografoi/kritsotakis.jpg"
     },
-    "featured": true
+    "featured": false
   },
   {
     "id": "metavoli-k-mitsotaki-gia-allagi-toy-eklogikoy-nomoy-meta-tin-katakraygi-afonia-gia-tin-oysia-toy-skandaloy-ton-ypoklopon",
@@ -7224,18 +7240,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/beige-and-black-modern-podcast-youtube-thumbnail-750-x-750-px-binteo-2.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/25-12/beige-and-black-modern-podcast-youtube-thumbnail-750-x-750-px-binteo-2.jpg",
     "summary": "Διπλή έξαρση αναπνευστικών ιώσεων, αυξημένες νοσηλείες και πίεση στα νοσοκομεία &ndash; Τι συστήνει ο Καθηγητής ενόψει των οικογενειακών συγκεντρώσεων.\r\n\r\nΣε...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "anaptyxi-1-5-i-2-3-i-elliniki-oikonomia-to-2027-kai-oi-diafores-stis-provlepseis",
-    "title": "Ανάπτυξη 1,5% ή 2,3%; Η ελληνική οικονομία το 2027 και οι διαφορές στις προβλέψεις",
-    "url": "https://www.newshub.gr/el/oikonomia/anaptyxi-1-5-i-2-3-i-elliniki-oikonomia-to-2027-kai-oi-diafores-stis-provlepseis",
-    "date": "2026-12-25T10:46:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/reregr.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/25-12/reregr.jpg",
-    "summary": "Η τελευταία καλή χρονιά από πλευράς ανάπτυξης και επενδύσεων ενδέχεται να είναι το 2026, καθώς το τέλος του Ταμείου Ανάκαμψης και η εξέλιξη της ενεργειακής κ...",
     "author": null,
     "featured": false
   },
