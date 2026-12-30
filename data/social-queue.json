@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261230165511-news-mitsotakis-gia-tin-apagoreysi-ton-social-media-stoys-kato-ton-15-oi-platformes-xeroyn-oti-chanoyn-ti-machi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/mitsotakis-gia-tin-apagoreysi-ton-social-media-stoys-kato-ton-15-oi-platformes-xeroyn-oti-chanoyn-ti-machi",
+      "title": "Μητσοτάκης για την απαγόρευση των Social Media στους κάτω των 15: «Οι πλατφόρμες ξέρουν ότι χάνουν τη μάχη»",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/mitsotakis-koritsi-1200x675.jpg",
+      "text": "Μητσοτάκης για την απαγόρευση των Social Media στους κάτω των 15: «Οι πλατφόρμες ξέρουν ότι χάνουν τη μάχη»",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-30T16:55:11.786Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ellada/mitsotakis-gia-tin-apagoreysi-ton-social-media-stoys-kato-ton-15-oi-platformes-xeroyn-oti-chanoyn-ti-machi"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
