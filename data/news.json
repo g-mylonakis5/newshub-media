@@ -13,7 +13,7 @@
       "url": "https://www.newshub.gr/el/andreas-kritsotakis",
       "photo": "https://static.newshub.gr/files/2020/arthrografoi/kritsotakis.jpg"
     },
-    "featured": false
+    "featured": true
   },
   {
     "id": "metavoli-k-mitsotaki-gia-allagi-toy-eklogikoy-nomoy-meta-tin-katakraygi-afonia-gia-tin-oysia-toy-skandaloy-ton-ypoklopon",
@@ -197,7 +197,7 @@
       "url": "https://www.newshub.gr/el/christoforos-papadakis",
       "photo": "https://static.newshub.gr/files/2020/arthrografoi/437541844_1861797820927193_3188064257127102048_n.jpg"
     },
-    "featured": true
+    "featured": false
   },
   {
     "id": "rethymno-chrimatodotisi-1-ekat-eyro-gia-energeiaki-anavathmisi-dimotikoy-ktirioy-kai-promitheia-ochimaton-gia-tis-koinonikes-domes-kai-tis-domes-amea",
