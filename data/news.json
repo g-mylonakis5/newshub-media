@@ -1,5 +1,17 @@
 [
   {
+    "id": "paradosiaka-protochroniatika-kalanta-tis-mikras-asias-ston-perifereiarchi-kritis",
+    "title": "Παραδοσιακά πρωτοχρονιάτικα κάλαντα της Μικράς Ασίας  στον Περιφερειάρχη Κρήτης",
+    "url": "https://www.newshub.gr/el/kriti/paradosiaka-protochroniatika-kalanta-tis-mikras-asias-ston-perifereiarchi-kritis",
+    "date": "2026-12-30T10:00:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/30-12/cre02089.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/30-12/cre02089.jpg",
+    "summary": "Τα παραδοσιακά πρωτοχρονιάτικα κάλαντα της Μικράς Ασίας, τηρώντας την παράδοση, έψαλε σήμερα στον Περιφερειάρχη Κρήτης Σταύρο Αρναουτάκη η Χορωδία του Συλλόγ...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "michalis-mantalas-sto-stochastro-tis-vias-oi-christianoi-se-mesi-anatoli-kai-afriki-podcast",
     "title": "Μιχάλης Μαντάλας: Στο στόχαστρο της βίας οι Χριστιανοί σε Μέση Ανατολή και Αφρική! (podcast)",
     "url": "https://www.newshub.gr/el/geopolitiki/michalis-mantalas-sto-stochastro-tis-vias-oi-christianoi-se-mesi-anatoli-kai-afriki-podcast",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/30-12/analyseis-27.jpg",
     "summary": "Ο Μιχάλης Μαντάλας, διεθνολόγος με ειδίκευση στην ασφάλεια στην Ανατολική Μεσόγειο και αρθρογράφος (Huffington Post, Newsdesk) μίλησε με τον Γιάννη Χαραλαμπί...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "to-eycharisto-tis-dioikisis-toy-eaki-pros-toys-ergazomenoys",
@@ -34,6 +46,22 @@
     "summary": "Τρεις έκτακτες διακομιδές ασθενών από την Κέρκυρα προς την Ηγουμενίτσα πραγματοποιήθηκαν μέσα στην ίδια ημέρα, με τη συνδρομή του Λιμενικού Σώματος, προκειμέ...",
     "author": null,
     "featured": false
+  },
+  {
+    "id": "kriti-orgi-gia-tis-agrotikes-epidotiseis-anamenontai-exelixeis-alla-to-mpachalo-den-allazei",
+    "title": "Κρήτη: Οργή για τις αγροτικές επιδοτήσεις – Αναμένονται εξελίξεις, αλλά το «μπάχαλο» δεν αλλάζει!",
+    "url": "https://www.newshub.gr/el/kriti/kriti-orgi-gia-tis-agrotikes-epidotiseis-anamenontai-exelixeis-alla-to-mpachalo-den-allazei",
+    "date": "2026-12-30T09:44:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/30-12/epidoteseis-333.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/30-12/epidoteseis-333.jpg",
+    "summary": "Κρίσιμη θεωρείται η σημερινή μέρα για την εικόνα των πληρωμών της εξόφλησης της βασικής ενίσχυσης αλλά και άλλων πληρωμών σε προγράμματα αγροτών που θα έπρεπ...",
+    "author": {
+      "name": "Χριστόφορος Παπαδάκης",
+      "url": "https://www.newshub.gr/el/christoforos-papadakis",
+      "photo": "https://static.newshub.gr/files/2020/arthrografoi/437541844_1861797820927193_3188064257127102048_n.jpg"
+    },
+    "featured": true
   },
   {
     "id": "rethymno-chrimatodotisi-1-ekat-eyro-gia-energeiaki-anavathmisi-dimotikoy-ktirioy-kai-promitheia-ochimaton-gia-tis-koinonikes-domes-kai-tis-domes-amea",
@@ -7204,30 +7232,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/euro-atmm.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/25-12/euro-atmm.jpg",
     "summary": "Συνολικά 51.562.000 ευρώ θα καταβληθούν σε 35.005 δικαιούχους από τις 28 έως τις 31 Δεκεμβρίου, στο πλαίσιο των προγραμματισμένων πληρωμών του e-ΕΦΚΑ και της...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "paratasi-pliromis-forologikon-ofeilon-gia-toys-plimmyropatheis-oi-nees-prothesmies",
-    "title": "Παράταση πληρωμής φορολογικών οφειλών για τους πλημμυροπαθείς – Οι νέες προθεσμίες",
-    "url": "https://www.newshub.gr/el/oikonomia/paratasi-pliromis-forologikon-ofeilon-gia-toys-plimmyropatheis-oi-nees-prothesmies",
-    "date": "2026-12-25T05:52:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/4ertenty.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/25-12/4ertenty.jpg",
-    "summary": "Παράταση στην εξόφληση των βεβαιωμένων οφειλών τους προς την εφορία λαμβάνουν νοικοκυριά και επιχειρήσεις που επλήγησαν από τις πλημμύρες του Οκτωβρίου και τ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "kerdizei-edafos-kai-stin-ellada-i-agora-metapolisis-eidon-polyteleias",
-    "title": "Κερδίζει έδαφος και στην Ελλάδα η αγορά μεταπώλησης ειδών πολυτελείας",
-    "url": "https://www.newshub.gr/el/ellada/kerdizei-edafos-kai-stin-ellada-i-agora-metapolisis-eidon-polyteleias",
-    "date": "2026-12-25T05:43:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/hermes_birkkin_luxury_shutterstock-768x480.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/25-12/hermes_birkkin_luxury_shutterstock-768x480.jpg",
-    "summary": "Δικαίωμα στην&hellip; πολυτέλεια αποκτούν οι καταναλωτές μέσω της αγοράς μεταχειρισμένων προϊόντων πολυτελών σημάτων, τα οποία πλέον με τη βοήθεια της τεχνητ...",
     "author": null,
     "featured": false
   },
