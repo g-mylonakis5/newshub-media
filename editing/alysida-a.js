@@ -30,6 +30,7 @@ const vima2 = require('./2-siopes.js');
 const vima3 = require('./3-keimeno.js');
 const vima4 = require('./4-psalidi.js');
 const vima5 = require('./5-stathmi.js');
+const vima6 = require('./6-vinteo.js');
 
 function parametros(onoma, prokathorismeno) {
   const i = process.argv.indexOf(`--${onoma}`);
@@ -131,6 +132,20 @@ function main() {
   const telikoMetro = E.entasi(teliko);
   const telikiDiarkeia = E.diarkeia(teliko);
 
+  // 6 ----------------------------------------------------------------
+  // Το YouTube θέλει βίντεο. Χωρίς αυτό ανέβαινε εκεί το αμοντάριστο
+  // αρχείο, ενώ στο podcast πήγαινε το καθαρό — δύο εκδόσεις του ίδιου
+  // επεισοδίου. Παραλείπεται όταν η είσοδος ήταν σκέτος ήχος.
+  let vinteo = null;
+  E.vima(6, 'Το βίντεο');
+  if (vima6.echeiVinteo(eisodos)) {
+    vinteo = vima6.vgaleVinteo({ eisodos, ergasia, ichos: teliko });
+    console.log(`  ${path.basename(vinteo)}`
+      + ` (${(fs.statSync(vinteo).size / 1024 / 1024).toFixed(0)} MB)`);
+  } else {
+    console.log('  η είσοδος δεν έχει εικόνα — παραλείπεται');
+  }
+
   // Αναφορά ---------------------------------------------------------
   const lepta = ((Date.now() - arxi) / 60000).toFixed(0);
 
@@ -153,6 +168,7 @@ function main() {
     'Άκου με αυτή τη σειρά:',
     `  πριν : ${ichos}`,
     `  μετά : ${teliko}`,
+    ...(vinteo ? ['', 'Για το YouTube:', `  ${vinteo}`] : []),
   ].join('\n');
 
   fs.writeFileSync(path.join(ergasia, 'anafora.txt'), `${anafora}\n`);

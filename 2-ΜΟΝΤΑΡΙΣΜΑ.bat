@@ -81,9 +81,14 @@ echo  ════════════════════════�
 echo   ΕΤΟΙΜΟ
 echo  ══════════════════════════════════════════════════════
 echo.
-echo   Ο καθαρός ήχος:
+echo   Ο καθαρός ήχος, για το podcast:
 echo     %ERGASIA%\5-teliko.mp3
 echo.
+if exist "%ERGASIA%\6-teliko.mp4" (
+  echo   Το βίντεο, για το YouTube:
+  echo     %ERGASIA%\6-teliko.mp4
+  echo.
+)
 if defined ADEIO (
   echo   ΔΕΝ ΒΡΕΘΗΚΕ ΑΠΟΣΠΑΣΜΑ ΓΙΑ REEL.
   echo.
