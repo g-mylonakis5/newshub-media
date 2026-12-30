@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261230070815-news-forologikes-ypochreoseis-poy-ligoyn-i-lista-me-tis-ekkremotites-eos-31-dekemvrioy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/forologikes-ypochreoseis-poy-ligoyn-i-lista-me-tis-ekkremotites-eos-31-dekemvrioy",
-      "title": "Φορολογικές υποχρεώσεις που λήγουν-Η λίστα με τις εκκρεμότητες έως 31 Δεκεμβρίου",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/ephphphph.jpg",
-      "text": "Φορολογικές υποχρεώσεις που λήγουν-Η λίστα με τις εκκρεμότητες έως 31 Δεκεμβρίου",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-30T07:08:15.818Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/forologikes-ypochreoseis-poy-ligoyn-i-lista-me-tis-ekkremotites-eos-31-dekemvrioy"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261230070815-news-forologikes-ypochreoseis-poy-ligoyn-i-lista-me-tis-ekkremotites-eos-31-dekemvrioy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/forologikes-ypochreoseis-poy-ligoyn-i-lista-me-tis-ekkremotites-eos-31-dekemvrioy",
+      "title": "Φορολογικές υποχρεώσεις που λήγουν-Η λίστα με τις εκκρεμότητες έως 31 Δεκεμβρίου",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/ephphphph.jpg",
+      "text": "Φορολογικές υποχρεώσεις που λήγουν-Η λίστα με τις εκκρεμότητες έως 31 Δεκεμβρίου",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-30T07:08:15.818Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/forologikes-ypochreoseis-poy-ligoyn-i-lista-me-tis-ekkremotites-eos-31-dekemvrioy",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295269510156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295269510156174",
+          "at": "2026-12-30T07:08:33.450Z"
+        }
+      }
     },
     {
       "id": "20261230060351-news-thessaloniki-iereas-i-ntymenos-iereas-o-andras-poy-epiase-to-mikrofono-se-nychterino-magazi-kai-tragoydise-to-pa-ston-papa-amartisa-vinteo",
@@ -4580,29 +4587,6 @@
           "id": "202690759587075_122294251052156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294251052156174",
           "at": "2026-12-22T21:44:31.715Z"
-        }
-      }
-    },
-    {
-      "id": "20261222213105-news-erntogan-i-toyrkia-tha-prochorisei-se-antipoina-gia-to-made-in-europe",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/erntogan-i-toyrkia-tha-prochorisei-se-antipoina-gia-to-made-in-europe",
-      "title": "Ερντογάν: Η Τουρκία θα προχωρήσει σε αντίποινα για το «made In Europe»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/screenshot-2026-12-21-204456.jpg",
-      "text": "Ερντογάν: Η Τουρκία θα προχωρήσει σε αντίποινα για το «made In Europe»",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-22T21:31:05.581Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/erntogan-i-toyrkia-tha-prochorisei-se-antipoina-gia-to-made-in-europe",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294249978156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294249978156174",
-          "at": "2026-12-22T21:31:32.148Z"
         }
       }
     }
