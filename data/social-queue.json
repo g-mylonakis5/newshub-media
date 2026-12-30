@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261230080535-news-simera-i-exoflisi-tis-vasikis-enischysis-ti-anaferei-o-m-kampitakis-oi-kataggelies-tis-pogedy-gia-tin-techniki-lysi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/simera-i-exoflisi-tis-vasikis-enischysis-ti-anaferei-o-m-kampitakis-oi-kataggelies-tis-pogedy-gia-tin-techniki-lysi",
+      "title": "Σήμερα η εξόφληση της βασικής ενίσχυσης;-Τι αναφέρει ο Μ. Καμπιτάκης-Οι καταγγελίες της ΠΟΓΕΔΥ για την τεχνική λύση",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/een.jpg",
+      "text": "Σήμερα η εξόφληση της βασικής ενίσχυσης;-Τι αναφέρει ο Μ. Καμπιτάκης-Οι καταγγελίες της ΠΟΓΕΔΥ για την τεχνική λύση",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-30T08:05:35.976Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/simera-i-exoflisi-tis-vasikis-enischysis-ti-anaferei-o-m-kampitakis-oi-kataggelies-tis-pogedy-gia-tin-techniki-lysi"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
