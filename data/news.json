@@ -1,5 +1,17 @@
 [
   {
+    "id": "protathlitis-elladas-stin-istioploia-gia-27i-seri-chronia-o-aimilios-papathanasioy",
+    "title": "Πρωταθλητής Ελλάδας στην ιστιοπλοΐα για 27η σερί χρονιά ο Αιμίλιος Παπαθανασίου",
+    "url": "https://www.newshub.gr/el/athlitika/protathlitis-elladas-stin-istioploia-gia-27i-seri-chronia-o-aimilios-papathanasioy",
+    "date": "2026-12-30T17:12:00.000Z",
+    "category": "Αθλητικά",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/30-12/photo2.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/30-12/photo2.jpg",
+    "summary": "Πρωταθλητής Ελλάδος για 27η σερί χρονιά στην ιστιοπλοΐα αναδείχθηκε ο Αιμίλιος Παπαθανασίου. \r\n\r\nΟ Έλληνας Ολυμπιονίκης μαζί με τον Στέλιο Νούτσο έτρεξα...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "ypoyrgeio-politismoy-to-politistiko-etos-2027-afieronetai-ston-manoli-androniko",
     "title": "Υπουργείο Πολιτισμού: Το «Πολιτιστικό Έτος 2027» αφιερώνεται στον Μανόλη Ανδρόνικο",
     "url": "https://www.newshub.gr/el/istoria-politismos/ypoyrgeio-politismoy-to-politistiko-etos-2027-afieronetai-ston-manoli-androniko",
@@ -21,7 +33,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/30-12/leukos-oikos.jpg",
     "summary": "Με την υπογραφή του Αμερικανού προέδρου Ντόναλντ Τραμπ, το διακομματικό νομοσχέδιο «Eastern Mediterranean Gateway Act» για την Ανατολική Μεσόγειο...",
     "author": null,
-    "featured": false
+    "featured": true
   },
   {
     "id": "chania-seismos-4-2-richter-notia-tis-palaiochoras",
@@ -177,7 +189,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/30-12/oikos-anoches.jpg",
     "summary": "Στη σύλληψη μιας 65χρονης αλλοδαπής για υπόθεση μαστροπείας προχώρησαν το βράδυ της Τρίτης 29 Δεκεμβρίου αστυνομικοί της Υποδιεύθυνσης Αντιμετώπισης Οργανωμέ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "mitsotakis-gia-ypoklopes-den-tha-katathesoyn-ypoyrgoi-kai-yfypoyrgoi-sti-diki-o-nomos-poy-to-provlepei",
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/pota-pexels.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/25-12/pota-pexels.jpg",
     "summary": "Ο σχεδιασμός που γίνεται, είναι να εντοπιστεί αν υπάρχει μαύρο αδήλωτο χρήμα, ειδικά τώρα στις γιορτές να βγαίνει στην επιφάνεια και στην ΑΑΔΕ έχουν σχεδιάσε...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "irakleio-thlipsi-gia-ton-thanato-tis-16chronis-athlitrias-volei-to-sygkinitiko-antio-tis-omadas-tis",
-    "title": "Ηράκλειο: Θλίψη για τον θάνατο της 16χρονης αθλήτριας βόλεϊ – Το συγκινητικό αντίο της ομάδας της",
-    "url": "https://www.newshub.gr/el/kriti/irakleio-thlipsi-gia-ton-thanato-tis-16chronis-athlitrias-volei-to-sygkinitiko-antio-tis-omadas-tis",
-    "date": "2026-12-25T17:40:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/nosokomeiooo.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/25-12/nosokomeiooo.jpg",
-    "summary": "Βαρύ πένθος έχει προκαλέσει στο Ηράκλειο η είδηση του θανάτου της 16χρονης Έλενας Αλεγκάκη, η οποία έφυγε από τη ζωή τα ξημερώματα των Χριστουγέννων, βυθίζον...",
     "author": null,
     "featured": false
   },
