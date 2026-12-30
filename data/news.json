@@ -1,5 +1,33 @@
 [
   {
+    "id": "penthos-sti-vianno-efyge-apo-ti-zoi-o-proin-dimarchos-tis-periochis-manolis-anastasakis",
+    "title": "Πένθος στη Βιάννο - Έφυγε από τη ζωή ο πρώην δήμαρχος της περιοχής Μανώλης Αναστασάκης",
+    "url": "https://www.newshub.gr/el/kriti/penthos-sti-vianno-efyge-apo-ti-zoi-o-proin-dimarchos-tis-periochis-manolis-anastasakis",
+    "date": "2026-12-30T17:27:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/30-12/anastasakes.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/30-12/anastasakes.jpg",
+    "summary": "Έφυγε από τη ζωή ο πρώην Δήμαρχος Βιάννου, Μανώλης Αναστασάκης. Υπήρξε ο πρώτος Δήμαρχος Βιάννου της εποχής των Καποδιστριακών Δήμων την περίοδο 1998-2002.\r\n...",
+    "author": null,
+    "featured": false
+  },
+  {
+    "id": "paraitithike-apo-ti-thesi-toy-protosygkeloy-tis-ieras-archiepiskopis-kritis-o-archimandritis-vartholomaios-vogiatzogloy-1",
+    "title": "Παραιτήθηκε από τη θέση του Πρωτοσυγκέλου της Ιεράς Αρχιεπισκοπής Κρήτης ο Αρχιμανδρίτης Βαρθολομαίος Βογιατζόγλου",
+    "url": "https://www.newshub.gr/el/kriti/paraitithike-apo-ti-thesi-toy-protosygkeloy-tis-ieras-archiepiskopis-kritis-o-archimandritis-vartholomaios-vogiatzogloy-1",
+    "date": "2026-12-30T17:21:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/30-12/bartholomaios-bogiatzoglou3.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/30-12/bartholomaios-bogiatzoglou3.jpg",
+    "summary": "Την παραίτηση του από τη θέση του Πρωτοσυγκέλου της Ιεράς Αρχιεπισκοπής Κρήτης υπέβαλλε ο πανοσιολογιώτατος  Αρχιμανδρίτης Βαρθολομαίος Βογιατζόγλου.\r\n\r...",
+    "author": {
+      "name": "Ελένη Βασιλάκη",
+      "url": "https://www.newshub.gr/el/eleni-vasilaki",
+      "photo": "https://static.newshub.gr/files/2020/arthrografoi/basilake.jpg"
+    },
+    "featured": false
+  },
+  {
     "id": "agios-nikolaos-o-ai-vasilis-paramenei-sto-eirinodikeio-kai-ti-nea-chronia-gia-na-moirasei-dora",
     "title": "Άγιος Νικόλαος: Ο Αϊ-Βασίλης παραμένει στο «Ειρηνοδικείο» και τη νέα χρονιά για να μοιράσει δώρα",
     "url": "https://www.newshub.gr/el/exodos/agios-nikolaos-o-ai-vasilis-paramenei-sto-eirinodikeio-kai-ti-nea-chronia-gia-na-moirasei-dora",
@@ -7212,30 +7240,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/asthenophoro-ape-mpe.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/25-12/asthenophoro-ape-mpe.jpg",
     "summary": "Δεν αποκλείεται ο 73χρονος να προσπάθησε να αποφύγει κάποιο διερχόμενο ζώο, ή να υπέστη αιφνίδιο παθολογικό επεισόδιο που τον οδήγησε στο να χάσει ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "ileia-sto-nosokomeio-nearoi-meta-ti-christoygenniatiki-exodo-senaria-gia-katanalosi-notheymenon-poton",
-    "title": "Ηλεία: Στο νοσοκομείο νεαροί μετά τη χριστουγεννιάτικη έξοδο -Σενάρια για κατανάλωση νοθευμένων ποτών",
-    "url": "https://www.newshub.gr/el/ellada/ileia-sto-nosokomeio-nearoi-meta-ti-christoygenniatiki-exodo-senaria-gia-katanalosi-notheymenon-poton",
-    "date": "2026-12-25T18:20:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/nosokomeiooo.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/25-12/nosokomeiooo.jpg",
-    "summary": "Στο νοσοκομείο κατέληξε η χριστουγεννιάτικη έξοδος τουλάχιστον τεσσάρων νεαρών στην Ηλεία, με την ΕΛΑΣ να διερευνά τις συνθήκες των περιστατικών.\r\n\r\nΟι νεαρο...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "israil-rekor-asynithista-ypsilon-thermokrasion",
-    "title": "Ισραήλ: Ρεκόρ ασυνήθιστα υψηλών θερμοκρασιών",
-    "url": "https://www.newshub.gr/el/kosmos/israil-rekor-asynithista-ypsilon-thermokrasion",
-    "date": "2026-12-25T18:08:00.000Z",
-    "category": "Κόσμος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/elios-pexels-okk.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/25-12/elios-pexels-okk.jpg",
-    "summary": "Ρεκόρ ασυνήθιστα υψηλών θερμοκρασιών για την εποχή καταγράφηκαν αυτήν την εβδομάδα στο Τελ Αβίβ και στην Ιερουσαλήμ, με 30 και σχεδόν 25 βαθμούς Κελσίου αντί...",
     "author": null,
     "featured": false
   },
