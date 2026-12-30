@@ -48,6 +48,39 @@ const WINGET_FFMPEG = path.join(
   'ffmpeg-9.1-full_build', 'bin',
 );
 
+// ---------------------------------------------------------------------
+// macOS
+// ---------------------------------------------------------------------
+//
+// Το αφεντικό δουλεύει σε Mac (30 Δεκ 2026). Το Homebrew βάζει τα
+// εκτελέσιμα σε /opt/homebrew/bin στα Apple Silicon και /usr/local/bin
+// στα παλιά Intel — και το Finder ξεκινά τα .command με PATH που συχνά
+// δεν περιέχει ούτε το ένα ούτε το άλλο. Ίδιο πρόβλημα με το winget
+// στα Windows, άλλοι φάκελοι.
+
+const MAC_BIN = ['/opt/homebrew/bin', '/usr/local/bin'];
+
+function macUpopsifia(onoma) {
+  if (process.platform !== 'darwin') return [];
+
+  const vasika = MAC_BIN.map((d) => path.join(d, onoma));
+
+  // Το pip --user του macOS βάζει τα εκτελέσιμα εδώ, και αυτός ο
+  // φάκελος δεν είναι ΠΟΤΕ στο PATH χωρίς χειροκίνητη ρύθμιση.
+  const spiti = process.env.HOME || '';
+  const pyBin = path.join(spiti, 'Library', 'Python');
+  let tonPip = [];
+  try {
+    if (fs.existsSync(pyBin)) {
+      tonPip = fs.readdirSync(pyBin)
+        .map((v) => path.join(pyBin, v, 'bin', onoma))
+        .filter((p) => fs.existsSync(p));
+    }
+  } catch (err) { /* δεν πειράζει, μένουν τα βασικά */ }
+
+  return [...vasika, ...tonPip];
+}
+
 // Ο φάκελος όπου το pip των Windows βάζει τα εκτελέσιμα του χρήστη.
 function pipScripts() {
   const vasi = path.join(process.env.LOCALAPPDATA || '', 'Packages');
@@ -70,7 +103,8 @@ let _cache = {};
 function ffmpeg() {
   if (!_cache.ffmpeg) {
     _cache.ffmpeg = vresProgramma('ffmpeg',
-      ['ffmpeg', path.join(WINGET_FFMPEG, 'ffmpeg.exe')], 'FFMPEG', ['-version']);
+      ['ffmpeg', path.join(WINGET_FFMPEG, 'ffmpeg.exe'), ...macUpopsifia('ffmpeg')],
+      'FFMPEG', ['-version']);
   }
   return _cache.ffmpeg;
 }
@@ -78,7 +112,8 @@ function ffmpeg() {
 function ffprobe() {
   if (!_cache.ffprobe) {
     _cache.ffprobe = vresProgramma('ffprobe',
-      ['ffprobe', path.join(WINGET_FFMPEG, 'ffprobe.exe')], 'FFPROBE', ['-version']);
+      ['ffprobe', path.join(WINGET_FFMPEG, 'ffprobe.exe'), ...macUpopsifia('ffprobe')],
+      'FFPROBE', ['-version']);
   }
   return _cache.ffprobe;
 }
@@ -86,7 +121,9 @@ function ffprobe() {
 function autoEditor() {
   if (!_cache.autoEditor) {
     _cache.autoEditor = vresProgramma('auto-editor',
-      ['auto-editor', ...pipScripts().map((d) => path.join(d, 'auto-editor.exe'))],
+      ['auto-editor',
+        ...pipScripts().map((d) => path.join(d, 'auto-editor.exe')),
+        ...macUpopsifia('auto-editor')],
       'AUTO_EDITOR', ['--version']);
   }
   return _cache.autoEditor;
@@ -94,7 +131,12 @@ function autoEditor() {
 
 function python() {
   if (!_cache.python) {
-    _cache.python = vresProgramma('python', ['python', 'python3', 'py'],
+    // Στα macOS το σκέτο «python» είτε λείπει είτε είναι το παμπάλαιο
+    // 2.7 του συστήματος· το python3 προηγείται.
+    _cache.python = vresProgramma('python',
+      process.platform === 'darwin'
+        ? ['python3', ...macUpopsifia('python3'), 'python']
+        : ['python', 'python3', 'py'],
       'PYTHON', ['--version']);
   }
   return _cache.python;
