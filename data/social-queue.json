@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261230223851-news-ollandia-treis-trapezes-periorizoyn-tis-ypiresies-pros-toys-pelates-toys-en-meso-apeilon-kyvernoasfaleias",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/ollandia-treis-trapezes-periorizoyn-tis-ypiresies-pros-toys-pelates-toys-en-meso-apeilon-kyvernoasfaleias",
+      "title": "Ολλανδία: Τρεις τράπεζες περιορίζουν τις υπηρεσίες προς τους πελάτες τους εν μέσω απειλών κυβερνοασφάλειας",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/kinhto-thlefono.jpg",
+      "text": "Ολλανδία: Τρεις τράπεζες περιορίζουν τις υπηρεσίες προς τους πελάτες τους εν μέσω απειλών κυβερνοασφάλειας",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-30T22:38:51.826Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/ollandia-treis-trapezes-periorizoyn-tis-ypiresies-pros-toys-pelates-toys-en-meso-apeilon-kyvernoasfaleias"
+    },
+    {
       "id": "20261230223831-news-to-israil-perna-stin-epochi-toy-rompotikoy-polemoy-me-neo-klado-stis-enoples-dynameis-stratos-apo-ena-ekatommyrio-drones-eos-to-2028",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/to-israil-perna-stin-epochi-toy-rompotikoy-polemoy-me-neo-klado-stis-enoples-dynameis-stratos-apo-ena-ekatommyrio-drones-eos-to-2028",
