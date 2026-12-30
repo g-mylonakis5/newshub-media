@@ -340,6 +340,12 @@ function main() {
   const fakelos = path.dirname(eisodos);
   const selida = epilogi.grapse(fakelos, { ypopsifia, metrisi }, path.basename(fakelos));
   console.log(`Σελίδα επιλογής: ${selida}`);
+
+  // Κωδικός 2 όταν δεν βρέθηκε τίποτα: δεν είναι σφάλμα — η σελίδα
+  // γράφτηκε κανονικά και εξηγεί γιατί είναι άδεια. Το «2-ΜΟΝΤΑΡΙΣΜΑ»
+  // το διαβάζει για να μην πει στον άνθρωπο «τσέκαρε 2-3» όταν δεν
+  // υπάρχει τίποτα να τσεκάρει.
+  if (!ypopsifia.length) process.exitCode = 2;
 }
 
 if (require.main === module) main();

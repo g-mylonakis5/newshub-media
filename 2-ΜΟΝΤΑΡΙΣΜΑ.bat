@@ -66,8 +66,11 @@ if not exist "%ERGASIA%\3-lexeis.json" (
   goto :lathos
 )
 
+rem Ο κωδικός 2 σημαίνει «δεν βρέθηκε απόσπασμα» — όχι βλάβη. Η σειρά
+rem των ελέγχων μετράει: το batch διαβάζει το errorlevel ως «ή πάνω».
+set "ADEIO="
 node editing/b1-apospasmata.js "%ERGASIA%\3-lexeis.json"
-if errorlevel 1 goto :lathos
+if errorlevel 2 (set "ADEIO=1") else (if errorlevel 1 goto :lathos)
 
 rem Η διαδρομή μένει γραμμένη, ώστε το «3-REELS» να ξέρει πού να ψάξει
 rem χωρίς να τη ζητήσει από τον άνθρωπο.
@@ -81,15 +84,24 @@ echo.
 echo   Ο καθαρός ήχος:
 echo     %ERGASIA%\5-teliko.mp3
 echo.
-echo   Ανοίγω τη σελίδα επιλογής. Εκεί:
-echo     1. Διάβασε τα αποσπάσματα
-echo     2. Πάτα «Άκου» σε όποιο αμφιβάλλεις
-echo     3. Τσέκαρε 2 με 3 που αξίζουν
-echo     4. Θυμήσου τους αριθμούς τους
+if defined ADEIO (
+  echo   ΔΕΝ ΒΡΕΘΗΚΕ ΑΠΟΣΠΑΣΜΑ ΓΙΑ REEL.
+  echo.
+  echo   Δεν είναι βλάβη. Αν το αρχείο ήταν μικρό δοκιμαστικό, είναι
+  echo   αναμενόμενο: η μηχανή αφήνει έξω το πρώτο και το τελευταίο
+  echo   λεπτό, όπου είναι πάντα η εισαγωγή και το κλείσιμο.
+  echo.
+  echo   Δοκίμασε με ολόκληρο επεισόδιο. Η σελίδα το εξηγεί κι αυτή.
+) else (
+  echo   Ανοίγω τη σελίδα επιλογής. Εκεί:
+  echo     1. Διάβασε τα αποσπάσματα
+  echo     2. Πάτα «Άκου» σε όποιο αμφιβάλλεις
+  echo     3. Τσέκαρε 2 με 3 που αξίζουν
+  echo     4. Θυμήσου τους αριθμούς τους
+  echo.
+  echo   Μετά κάνε διπλό κλικ στο «3-REELS».
+)
 echo.
-echo   Μετά κάνε διπλό κλικ στο «3-REELS».
-echo.
-
 if exist "%ERGASIA%\b1-epilogi.html" start "" "%ERGASIA%\b1-epilogi.html"
 start "" "%ERGASIA%"
 

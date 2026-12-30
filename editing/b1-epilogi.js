@@ -92,6 +92,8 @@ function selida({ ypopsifia, metrisi, onoma, akroasi }) {
     color:var(--svismeno); font-size:.9rem;
   }
   .odigia b{color:var(--keimeno)}
+  /* Άδεια λίστα: ξεχωρίζει, ώστε να μη φανεί σαν σελίδα που δεν φόρτωσε. */
+  .odigia--adeio{ border-left:3px solid var(--kitrino); line-height:1.6 }
 
   .k{
     display:flex; gap:1rem; align-items:flex-start;
@@ -143,12 +145,25 @@ function selida({ ypopsifia, metrisi, onoma, akroasi }) {
   <p class="ypo">${esc(onoma)} · ${metrisi.protaseis} προτάσεις ·
     ${ypopsifia.length} προτάσεις της μηχανής από ${metrisi.paratyra} πιθανά</p>
 
-  <div class="odigia">
+  ${ypopsifia.length ? `<div class="odigia">
     <b>Διάβασε, τσέκαρε 2-3, αντίγραψε τη γραμμή από κάτω.</b><br>
     Η μηχανή δεν ξέρει τι είναι είδηση — ξέρει μόνο ποια κομμάτια στέκουν
     μόνα τους. Εσύ διαλέγεις ποια αξίζουν.
     ${akroasi ? 'Το «Άκου» παίζει μόνο το απόσπασμα.' : ''}
-  </div>
+  </div>` : `<div class="odigia odigia--adeio">
+    <b>Δεν βρέθηκε κανένα απόσπασμα.</b><br>
+    ${/* Χωρίς εξήγηση, ο υπάλληλος βλέπει άδεια σελίδα και νομίζει ότι
+         χάλασε κάτι. Στη δοκιμή της 30 Δεκ 2026 έγινε ακριβώς αυτό με
+         ένα δοκιμαστικό τριών λεπτών. */ ''}
+    ${metrisi?.diarkeia && metrisi.diarkeia < 240
+      ? 'Το επεισόδιο είναι πολύ μικρό. Η μηχανή αφήνει έξω το πρώτο και'
+        + ' το τελευταίο λεπτό — εκεί είναι πάντα η εισαγωγή και το'
+        + ' κλείσιμο — και σε τόσο σύντομο αρχείο δεν μένει τίποτα στη'
+        + ' μέση. Δοκίμασε με ολόκληρο επεισόδιο.'
+      : 'Δεν είναι βλάβη: η μηχανή δεν βρήκε κομμάτι που να στέκει μόνο'
+        + ' του. Δοκίμασε άλλο επεισόδιο, ή διάλεξε απόσπασμα με το χέρι'
+        + ' ακούγοντας τον καθαρό ήχο.'}
+  </div>` }
 
 ${ypopsifia.map(seira).join('\n')}
 
