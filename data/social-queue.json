@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261230080349-news-germania-schedon-enas-stoys-dyo-germanoys-pisteyei-oti-o-merts-tha-chasei-tin-kagkelaria-to-2027",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/germania-schedon-enas-stoys-dyo-germanoys-pisteyei-oti-o-merts-tha-chasei-tin-kagkelaria-to-2027",
-      "title": "Γερμανία: Σχεδόν ένας στους δύο Γερμανούς πιστεύει ότι ο Μερτς θα χάσει την καγκελαρία το 2027",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/merts.jpg",
-      "text": "Γερμανία: Σχεδόν ένας στους δύο Γερμανούς πιστεύει ότι ο Μερτς θα χάσει την καγκελαρία το 2027",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-30T08:03:49.444Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/germania-schedon-enas-stoys-dyo-germanoys-pisteyei-oti-o-merts-tha-chasei-tin-kagkelaria-to-2027"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261230080349-news-germania-schedon-enas-stoys-dyo-germanoys-pisteyei-oti-o-merts-tha-chasei-tin-kagkelaria-to-2027",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/germania-schedon-enas-stoys-dyo-germanoys-pisteyei-oti-o-merts-tha-chasei-tin-kagkelaria-to-2027",
+      "title": "Γερμανία: Σχεδόν ένας στους δύο Γερμανούς πιστεύει ότι ο Μερτς θα χάσει την καγκελαρία το 2027",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/merts.jpg",
+      "text": "Γερμανία: Σχεδόν ένας στους δύο Γερμανούς πιστεύει ότι ο Μερτς θα χάσει την καγκελαρία το 2027",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-30T08:03:49.444Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/germania-schedon-enas-stoys-dyo-germanoys-pisteyei-oti-o-merts-tha-chasei-tin-kagkelaria-to-2027",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295273542156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295273542156174",
+          "at": "2026-12-30T08:04:07.557Z"
+        }
+      }
     },
     {
       "id": "20261230072607-news-neo-aerodromio-kai-voak-ektoxeyoyn-tis-times-ton-akiniton-stin-kriti",
@@ -4580,29 +4587,6 @@
           "id": "202690759587075_122294254532156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294254532156174",
           "at": "2026-12-22T22:23:22.054Z"
-        }
-      }
-    },
-    {
-      "id": "20261222214403-news-tzenifer-lopez-stin-ellada-xekina-tin-triti-i-propolisi-ton-eisitirion",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/sugar/tzenifer-lopez-stin-ellada-xekina-tin-triti-i-propolisi-ton-eisitirion",
-      "title": "Τζένιφερ Λόπεζ στην Ελλάδα: Ξεκινά την Τρίτη η προπώληση των εισιτηρίων",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/tzei-lo.jpg",
-      "text": "Τζένιφερ Λόπεζ στην Ελλάδα: Ξεκινά την Τρίτη η προπώληση των εισιτηρίων",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-22T21:44:03.413Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/sugar/tzenifer-lopez-stin-ellada-xekina-tin-triti-i-propolisi-ton-eisitirion",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294251034156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294251034156174",
-          "at": "2026-12-22T21:44:28.299Z"
         }
       }
     }
