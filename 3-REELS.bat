@@ -42,8 +42,19 @@ echo  ════════════════════════�
 echo   REELS
 echo  ══════════════════════════════════════════════════════
 echo.
-echo   Επεισόδιο:
-echo     %ERGASIA%
+rem  Το όνομα του επεισοδίου, ΚΕΦΑΛΑΙΑ, για να μην προσπεραστεί.
+rem  Τα κεφαλαία τα βγάζει ο node — το cmd δεν ξέρει ελληνικά.
+for %%I in ("%ERGASIA%") do set "ONOMA=%%~nxI"
+set "ONOMA=!ONOMA:-ergasia=!"
+set "KEFALAIA="
+for /f "delims=" %%K in ('node -e "process.stdout.write(process.argv[1].toLocaleUpperCase('el-GR'))" "!ONOMA!" 2^>nul') do set "KEFALAIA=%%K"
+if not defined KEFALAIA set "KEFALAIA=!ONOMA!"
+echo   ΕΠΕΙΣΟΔΙΟ:  !KEFALAIA!
+echo.
+echo   Αν δεν είναι αυτό, κλείσε το παράθυρο και ξανατρέξε
+echo   πρώτα το «2-ΜΟΝΤΑΡΙΣΜΑ» στο σωστό επεισόδιο.
+echo.
+echo   φάκελος: %ERGASIA%
 echo.
 echo   Γράψε τους αριθμούς που τσέκαρες στη σελίδα επιλογής,
 echo   χωρισμένους με κόμμα. Παράδειγμα:  1,4,7
