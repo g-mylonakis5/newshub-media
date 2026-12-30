@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261230060351-news-thessaloniki-iereas-i-ntymenos-iereas-o-andras-poy-epiase-to-mikrofono-se-nychterino-magazi-kai-tragoydise-to-pa-ston-papa-amartisa-vinteo",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/thessaloniki-iereas-i-ntymenos-iereas-o-andras-poy-epiase-to-mikrofono-se-nychterino-magazi-kai-tragoydise-to-pa-ston-papa-amartisa-vinteo",
+      "title": "Θεσσαλονίκη: Ιερέας ή ντυμένος ιερέας; ο άνδρας που έπιασε το μικρόφωνο σε νυχτερινό μαγαζί και τραγούδησε «Το ‘πα στον παπά, αμάρτησα» (Βίντεο)",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/ierrr.jpg",
+      "text": "Θεσσαλονίκη: Ιερέας ή ντυμένος ιερέας; ο άνδρας που έπιασε το μικρόφωνο σε νυχτερινό μαγαζί και τραγούδησε «Το ‘πα στον παπά, αμάρτησα» (Βίντεο)",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-30T06:03:51.703Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/thessaloniki-iereas-i-ntymenos-iereas-o-andras-poy-epiase-to-mikrofono-se-nychterino-magazi-kai-tragoydise-to-pa-ston-papa-amartisa-vinteo"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
