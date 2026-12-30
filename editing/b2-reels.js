@@ -54,24 +54,34 @@ const KARE = 30;
 
 // Η παλέτα του site. Αν αλλάξει το styles.css, αλλάζει κι εδώ — είναι
 // τα ίδια χρώματα, γραμμένα όπως τα θέλει το ffmpeg.
-const FONTO = '0x0A1322';
 const KITRINO = '0xD9A441';
+
+// Το φόντο δεν είναι πια σκέτο χρώμα: είναι το ΙΔΙΟ εξώφυλλο, μεγεθυσμένο
+// να γεμίσει την οθόνη και θολωμένο. Έτσι το reel παίρνει τα χρώματα του
+// κάθε επεισοδίου μόνο του, χωρίς να τα ορίσει κανείς.
+const THOLO = 45;        // πόσο θόλωμα
+const SKOTEINIA = -0.18; // το σκουραίνουμε, αλλιώς τρώει τους υπότιτλους
 
 // Το κουτί της εικόνας. Η εικόνα μπαίνει ΜΕΣΑ του, κεντραρισμένη, όποια
 // κι αν είναι η αναλογία της: τετράγωνο εξώφυλλο του feed ή καρέ 16:9.
-const EIK_PANO = 260;
-const EIK_PLATOS = 1000;
-const EIK_YPSOS = 900;
+const EIK_PANO = 230;
+const EIK_PLATOS = 1040;
+const EIK_YPSOS = 1040;
 
 // Η κυματομορφή, ακριβώς από κάτω.
-const KYMA_PANO = 1230;
+const KYMA_PANO = 1330;
 const KYMA_PLATOS = 900;
 const KYMA_YPSOS = 150;
 
 // Τα χρώματα του ASS είναι &HAABBGGRR — ανάποδα από το HTML. Γραμμένα
 // εδώ μία φορά, για να μη χρειαστεί να τα ξαναϋπολογίσει κανείς.
-const ASS_KEIMENO = '&H00E8EDF0';   // #F0EDE8
-const ASS_PERIGRAMMA = '&H0022130A'; // #0A1322
+//
+// Κόκκινοι υπότιτλοι, το κόκκινο των ειδήσεων του site (#CF2233). Πάνω
+// σε θολό φόντο που αλλάζει σε κάθε επεισόδιο, το κόκκινο χάνεται
+// εύκολα: γι' αυτό το περίγραμμα είναι μαύρο και χοντρό, όχι στο χρώμα
+// του φόντου όπως πριν.
+const ASS_KEIMENO = '&H003322CF';    // #CF2233
+const ASS_PERIGRAMMA = '&H00000000'; // μαύρο
 
 // Το Commissioner υπάρχει μόνο σε .woff2, που το libass δεν διαβάζει.
 // Το Arial είναι σε κάθε μηχάνημα Windows και έχει ελληνικά.
@@ -178,7 +188,7 @@ function grapseAss(pin, exodos) {
     // Alignment 2 = κάτω στο κέντρο. MarginV 360 το σηκώνει πάνω από το
     // σημείο που το Instagram και το TikTok βάζουν τα δικά τους κουμπιά.
     `Style: Kyrio,${GRAMMATOSEIRA},${MEGETHOS},${ASS_KEIMENO},&H000000FF,`
-      + `${ASS_PERIGRAMMA},&H64000000,-1,0,0,0,100,100,0,0,1,5,2,2,90,90,360,1`,
+      + `${ASS_PERIGRAMMA},&H78000000,-1,0,0,0,100,100,0,0,1,7,3,2,90,90,360,1`,
     '',
     '[Events]',
     'Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text',
@@ -221,16 +231,24 @@ function exofylloApoVinteo(vinteo, exodos) {
 // αυτό το ffmpeg τρέχει ΜΕΣΑ στον φάκελο και δέχεται σκέτο όνομα.
 function ftiaxeVinteo({ eikona, ichos, ypotitloi, exodos }) {
   const filtro = [
-    `color=c=${FONTO}:s=${PLATOS}x${YPSOS}:r=${KARE}[bg]`,
+    // Η ίδια εικόνα δύο φορές: μία θολή από πίσω, μία καθαρή μπροστά.
+    '[0:v]split=2[gia_fonto][gia_karta]',
 
-    // ΧΩΡΑΕΙ ολόκληρη, δεν γεμίζει. Η πρώτη έκδοση έκοβε σε τετράγωνο
-    // και στη δοκιμή της 28 Δεκ 2026 το καρέ 16:9 έχασε τα πλάγια: ο
-    // τίτλος «ΑΝΑΛΥΣΕΙΣ» έγινε «ΥΣΕΙΣ», το όνομα του δημοσιογράφου και
-    // η ετικέτα του καλεσμένου κόπηκαν στη μέση. Σε κάρτα που ΟΛΗ της
-    // είναι κείμενο, το κόψιμο πετάει ακριβώς την πληροφορία.
-    `[0:v]scale=${EIK_PLATOS}:${EIK_YPSOS}:force_original_aspect_ratio=decrease,`
+    // ΤΟ ΦΟΝΤΟ: γεμίζει όλη την οθόνη, θολώνει, σκουραίνει. Παίρνει έτσι
+    // τα χρώματα του κάθε επεισοδίου χωρίς να τα ορίσει άνθρωπος.
+    `[gia_fonto]scale=${PLATOS}:${YPSOS}:force_original_aspect_ratio=increase,`
+      + `crop=${PLATOS}:${YPSOS},gblur=sigma=${THOLO},`
+      + `eq=brightness=${SKOTEINIA},setsar=1[fonto]`,
+
+    // Η ΚΑΡΤΑ: ΧΩΡΑΕΙ ολόκληρη, δεν γεμίζει. Η πρώτη έκδοση έκοβε σε
+    // τετράγωνο και στη δοκιμή της 28 Δεκ 2026 το καρέ 16:9 έχασε τα
+    // πλάγια: ο τίτλος «ΑΝΑΛΥΣΕΙΣ» έγινε «ΥΣΕΙΣ», το όνομα του
+    // δημοσιογράφου και η ετικέτα του καλεσμένου κόπηκαν στη μέση. Σε
+    // κάρτα που ΟΛΗ της είναι κείμενο, το κόψιμο πετάει ακριβώς την
+    // πληροφορία.
+    `[gia_karta]scale=${EIK_PLATOS}:${EIK_YPSOS}:force_original_aspect_ratio=decrease,`
       + 'setsar=1[kol]',
-    `[bg][kol]overlay=(W-w)/2:${EIK_PANO}+(${EIK_YPSOS}-h)/2[v1]`,
+    `[fonto][kol]overlay=(W-w)/2:${EIK_PANO}+(${EIK_YPSOS}-h)/2[v1]`,
 
     // Η κυματομορφή δεν είναι διακόσμηση: στο σιωπηλό autoplay δείχνει
     // ότι το βίντεο όντως παίζει και αξίζει να ανοίξει ο ήχος.
@@ -296,8 +314,9 @@ function main() {
     process.exit(1);
   }
 
-  elegxseMnimi();
-
+  // Ο έλεγχος μνήμης ΔΕΝ γίνεται εδώ αλλά λίγο πριν τρέξει το μοντέλο:
+  // όταν τα κείμενα υπάρχουν ήδη και αλλάζει μόνο η εμφάνιση, δεν
+  // χρειάζεται καθόλου μνήμη και δεν έχει νόημα να μπλοκάρουμε.
   const pigi = path.join(ergasia, '2-choris-siopes.wav');
   if (!fs.existsSync(pigi)) {
     console.error('Λείπει το 2-choris-siopes.wav — εκεί ανήκουν οι χρόνοι.');
@@ -349,11 +368,21 @@ function main() {
 
     // Το μοντέλο τρέχει πάνω σε σαράντα δευτερόλεπτα, όχι σε σαράντα
     // λεπτά — γι' αυτό αντέχουμε το ακριβό «large-v3».
+    //
+    // Αν όμως το κείμενο υπάρχει από προηγούμενο τρέξιμο, δεν το
+    // ξαναβγάζουμε: όταν αλλάζει μόνο η εμφάνιση (χρώματα, μέγεθος
+    // εξωφύλλου), δύο λεπτά ανά απόσπασμα είναι καθαρή σπατάλη.
+    // Σβήσε το αρχείο αν θες να ξαναγίνει.
     const lexeisArxeio = `${vasi}-lexeis.json`;
-    console.log('  υπότιτλοι   : large-v3, γύρω στα 2 λεπτά…');
-    E.trexe(E.python(), [
-      path.join(__dirname, 'whisper.py'), wav, lexeisArxeio, 'large-v3',
-    ], { siopi: true });
+    if (fs.existsSync(lexeisArxeio)) {
+      console.log('  υπότιτλοι   : έτοιμοι από πριν');
+    } else {
+      console.log('  υπότιτλοι   : large-v3, γύρω στα 2 λεπτά…');
+      elegxseMnimi();
+      E.trexe(E.python(), [
+        path.join(__dirname, 'whisper.py'), wav, lexeisArxeio, 'large-v3',
+      ], { siopi: true });
+    }
 
     const j = JSON.parse(fs.readFileSync(lexeisArxeio, 'utf8'));
     const lexeis = j.segments.flatMap((s) => s.words);
