@@ -1,5 +1,17 @@
 [
   {
+    "id": "oplo-prostasias-to-emvolio-se-kloio-ta-nosokomeia-stin-kriti-logo-gripis-kai-koronoioy",
+    "title": "Όπλο προστασίας το εμβόλιο: Σε κλοιό τα νοσοκομεία στην Κρήτη λόγω γρίπης και κορωνοϊού",
+    "url": "https://www.newshub.gr/el/kriti/oplo-prostasias-to-emvolio-se-kloio-ta-nosokomeia-stin-kriti-logo-gripis-kai-koronoioy",
+    "date": "2026-12-30T05:06:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/30-12/embolio-paid.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/30-12/embolio-paid.jpg",
+    "summary": "Μεγάλη προσέλευση παιδιών με συμπτώματα γρίπης και άλλων λοιμώξεων του αναπνευστικού καταγράφεται στα νοσοκομεία.\r\n\r\nΗ ΠΟΕΔΗΝ επισημαίνει ότι η μεγάλη πίεση ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "nikos-kokolakis-xenodochoi-epicheirisan-kai-fetos-na-arpaxoyn-to-doro-chritoygennon-apo-ergazomenoys",
     "title": "Νίκος Κοκολάκης: Ξενοδόχοι επιχείρησαν και φέτος να... αρπάξουν το Δώρο Χριτουγέννων από εργαζόμενους",
     "url": "https://www.newshub.gr/el/kriti/nikos-kokolakis-xenodochoi-epicheirisan-kai-fetos-na-arpaxoyn-to-doro-chritoygennon-apo-ergazomenoys",
@@ -157,7 +169,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/29-12/gazanos.jpg",
     "summary": "Μετά την πιθανή ρύπανση του Γεροποτάμου στη Μεσαρά, από ενδεχόμενη απόρριψη αποβλήτων ελαιοτριβείων, γνωστών ως κατσίγαρος, όπως έγραψε νωρίτερα το newshub.g...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "fenermpachtse-panathinaikos-76-72-den-oloklirosan-tin-anatropi-oi-prasinoi",
@@ -7212,18 +7224,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/tsou.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/24-12/tsou.jpg",
     "summary": "Την παραίτηση του Κυριάκου Μητσοτάκη για την υπόθεση των υποκλοπών ζήτησε ο εκπρόσωπος Τύπου του ΠΑΣΟΚ-Κινήματος Αλλαγής, Κώστας Τσουκαλάς, υποστηρίζοντας ότ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "sto-skotadi-vythistikan-meta-apo-xafniki-diakopi-reymatos-perioches-dytika-stin-poli-toy-irakleioy",
-    "title": "Στο σκοτάδι βυθίστηκαν μετά από ξαφνική διακοπή ρεύματος περιοχές δυτικά στην πόλη του Ηρακλείου",
-    "url": "https://www.newshub.gr/el/kriti/sto-skotadi-vythistikan-meta-apo-xafniki-diakopi-reymatos-perioches-dytika-stin-poli-toy-irakleioy",
-    "date": "2026-12-24T18:00:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/img_5203-scaled.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/24-12/img_5203-scaled.jpg",
-    "summary": "Στο σκοτάδι βυθίστηκαν οι περιοχές του Μασταμπά και της Θερίσου στο Ηράκλειο παραμονή Χριστουγέννων.\r\n\r\nΗ ηλεκτροδότηση διακόπηκε απότομα και απροειδοποίητα ...",
     "author": null,
     "featured": false
   },
