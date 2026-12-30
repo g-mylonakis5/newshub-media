@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261230170200-news-ypothesi-nvidia-i-sigkapoyri-einai-i-proti-chora-poy-paei-tin-etaireia-megaspeed-sta-dikastiria-gia-tin-ypothesi-ton-tsip",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/ypothesi-nvidia-i-sigkapoyri-einai-i-proti-chora-poy-paei-tin-etaireia-megaspeed-sta-dikastiria-gia-tin-ypothesi-ton-tsip",
+      "title": "Υπόθεση Nvidia: Η Σιγκαπούρη είναι η πρώτη χώρα που πάει την εταιρεία Megaspeed στα δικαστήρια για την υπόθεση των τσιπ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/ap26356328991203-768x512.jpg",
+      "text": "Υπόθεση Nvidia: Η Σιγκαπούρη είναι η πρώτη χώρα που πάει την εταιρεία Megaspeed στα δικαστήρια για την υπόθεση των τσιπ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-30T17:02:00.626Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kosmos/ypothesi-nvidia-i-sigkapoyri-einai-i-proti-chora-poy-paei-tin-etaireia-megaspeed-sta-dikastiria-gia-tin-ypothesi-ton-tsip"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
