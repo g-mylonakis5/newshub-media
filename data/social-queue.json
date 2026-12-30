@@ -1,6 +1,54 @@
 {
   "posts": [
     {
+      "id": "20261230060203-news-raoyl-kastro-skotoste-me-an-eisvalloyn-oi-amerikanoi-stin-koyva",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/raoyl-kastro-skotoste-me-an-eisvalloyn-oi-amerikanoi-stin-koyva",
+      "title": "Ραούλ Κάστρο: Σκοτώστε με αν εισβάλλουν οι Αμερικανοί στην Κούβα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/kastro.jpg",
+      "text": "Ραούλ Κάστρο: Σκοτώστε με αν εισβάλλουν οι Αμερικανοί στην Κούβα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-30T06:02:03.769Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/raoyl-kastro-skotoste-me-an-eisvalloyn-oi-amerikanoi-stin-koyva"
+    },
+    {
+      "id": "20261230060134-news-apo-ton-mazonaki-kai-ti-marinella-mechri-ton-psarantoni-kai-ti-mairi-linta-oi-megales-apoleies-toy-ellinikoy-tragoydioy-to-2026",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/apo-ton-mazonaki-kai-ti-marinella-mechri-ton-psarantoni-kai-ti-mairi-linta-oi-megales-apoleies-toy-ellinikoy-tragoydioy-to-2026",
+      "title": "Από τον Μαζωνάκη και τη Μαρινέλλα μέχρι τον Ψαραντώνη και τη Μαίρη Λίντα: Οι μεγάλες απώλειες του ελληνικού τραγουδιού το 2026",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/maketa-tragoudistes-2026.jpg",
+      "text": "Από τον Μαζωνάκη και τη Μαρινέλλα μέχρι τον Ψαραντώνη και τη Μαίρη Λίντα: Οι μεγάλες απώλειες του ελληνικού τραγουδιού το 2026",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-30T06:01:34.436Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/apo-ton-mazonaki-kai-ti-marinella-mechri-ton-psarantoni-kai-ti-mairi-linta-oi-megales-apoleies-toy-ellinikoy-tragoydioy-to-2026"
+    },
+    {
+      "id": "20261230060109-news-to-pasok-vlepei-tin-tasi-na-allazei-pros-ofelos-toy-anoigontas-dromo-gia-anatropi-stis-deyteres-kalpes",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/to-pasok-vlepei-tin-tasi-na-allazei-pros-ofelos-toy-anoigontas-dromo-gia-anatropi-stis-deyteres-kalpes",
+      "title": "Το ΠΑΣΟΚ βλέπει την τάση να αλλάζει προς όφελος του ανοίγοντας «δρόμο» για ανατροπή στις δεύτερες κάλπες",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/pas.jpg",
+      "text": "Το ΠΑΣΟΚ βλέπει την τάση να αλλάζει προς όφελος του ανοίγοντας «δρόμο» για ανατροπή στις δεύτερες κάλπες",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-30T06:01:09.155Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/to-pasok-vlepei-tin-tasi-na-allazei-pros-ofelos-toy-anoigontas-dromo-gia-anatropi-stis-deyteres-kalpes"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -15,52 +63,6 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
-    },
-    {
-      "id": "20261230060134-news-apo-ton-mazonaki-kai-ti-marinella-mechri-ton-psarantoni-kai-ti-mairi-linta-oi-megales-apoleies-toy-ellinikoy-tragoydioy-to-2026",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/apo-ton-mazonaki-kai-ti-marinella-mechri-ton-psarantoni-kai-ti-mairi-linta-oi-megales-apoleies-toy-ellinikoy-tragoydioy-to-2026",
-      "title": "Από τον Μαζωνάκη και τη Μαρινέλλα μέχρι τον Ψαραντώνη και τη Μαίρη Λίντα: Οι μεγάλες απώλειες του ελληνικού τραγουδιού το 2026",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/maketa-tragoudistes-2026.jpg",
-      "text": "Από τον Μαζωνάκη και τη Μαρινέλλα μέχρι τον Ψαραντώνη και τη Μαίρη Λίντα: Οι μεγάλες απώλειες του ελληνικού τραγουδιού το 2026",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-30T06:01:34.436Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/apo-ton-mazonaki-kai-ti-marinella-mechri-ton-psarantoni-kai-ti-mairi-linta-oi-megales-apoleies-toy-ellinikoy-tragoydioy-to-2026",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122295262244156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122295262244156174",
-          "at": "2026-12-30T06:01:55.300Z"
-        }
-      }
-    },
-    {
-      "id": "20261230060109-news-to-pasok-vlepei-tin-tasi-na-allazei-pros-ofelos-toy-anoigontas-dromo-gia-anatropi-stis-deyteres-kalpes",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/to-pasok-vlepei-tin-tasi-na-allazei-pros-ofelos-toy-anoigontas-dromo-gia-anatropi-stis-deyteres-kalpes",
-      "title": "Το ΠΑΣΟΚ βλέπει την τάση να αλλάζει προς όφελος του ανοίγοντας «δρόμο» για ανατροπή στις δεύτερες κάλπες",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/pas.jpg",
-      "text": "Το ΠΑΣΟΚ βλέπει την τάση να αλλάζει προς όφελος του ανοίγοντας «δρόμο» για ανατροπή στις δεύτερες κάλπες",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-30T06:01:09.155Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/to-pasok-vlepei-tin-tasi-na-allazei-pros-ofelos-toy-anoigontas-dromo-gia-anatropi-stis-deyteres-kalpes",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122295262256156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122295262256156174",
-          "at": "2026-12-30T06:01:57.801Z"
-        }
-      }
     },
     {
       "id": "20261230060012-news-epikindyni-exarsi-tis-gripis-kai-ipiotera-kroysmata-koronoioy-maskes-sta-nosokomeia-anachoma-sti-dipli-epidimia",
@@ -4587,6 +4589,52 @@
           "id": "202690759587075_122294249162156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294249162156174",
           "at": "2026-12-22T21:23:04.193Z"
+        }
+      }
+    },
+    {
+      "id": "20261222185747-news-p-marinakis-gia-diki-ypoklopon-ola-sto-fos-kamia-sygkalypsi-kamia-mystiki-ypiresia-den-dimosiopoiei-ta-mesa-poy-echei-gia-na-kanei-ti-doyleia-tis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/p-marinakis-gia-diki-ypoklopon-ola-sto-fos-kamia-sygkalypsi-kamia-mystiki-ypiresia-den-dimosiopoiei-ta-mesa-poy-echei-gia-na-kanei-ti-doyleia-tis",
+      "title": "Π. Μαρινάκης για δίκη υποκλοπών: «Όλα στο φως, καμία συγκάλυψη, καμία μυστική υπηρεσία δεν δημοσιοποιεί τα μέσα που έχει για να κάνει τη δουλειά της»",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/maketa-marinakis-mega.jpg",
+      "text": "Π. Μαρινάκης για δίκη υποκλοπών: «Όλα στο φως, καμία συγκάλυψη, καμία μυστική υπηρεσία δεν δημοσιοποιεί τα μέσα που έχει για να κάνει τη δουλειά της»",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-22T18:57:47.700Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ellada/p-marinakis-gia-diki-ypoklopon-ola-sto-fos-kamia-sygkalypsi-kamia-mystiki-ypiresia-den-dimosiopoiei-ta-mesa-poy-echei-gia-na-kanei-ti-doyleia-tis",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294235470156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294235470156174",
+          "at": "2026-12-22T18:58:11.194Z"
+        }
+      }
+    },
+    {
+      "id": "20261222185659-news-tin-tetarti-sto-peristeri-i-exodios-akoloythia-gia-ton-gianni-loverdo",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/tin-tetarti-sto-peristeri-i-exodios-akoloythia-gia-ton-gianni-loverdo",
+      "title": "Την Τετάρτη στο Περιστέρι η εξόδιος ακολουθία για τον Γιάννη Λοβέρδο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/loberdos.jpg",
+      "text": "Την Τετάρτη στο Περιστέρι η εξόδιος ακολουθία για τον Γιάννη Λοβέρδο",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-22T18:56:59.318Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ellada/tin-tetarti-sto-peristeri-i-exodios-akoloythia-gia-ton-gianni-loverdo",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294235392156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294235392156174",
+          "at": "2026-12-22T18:57:23.496Z"
         }
       }
     }
