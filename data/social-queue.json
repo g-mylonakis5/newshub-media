@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261230060351-news-thessaloniki-iereas-i-ntymenos-iereas-o-andras-poy-epiase-to-mikrofono-se-nychterino-magazi-kai-tragoydise-to-pa-ston-papa-amartisa-vinteo",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/thessaloniki-iereas-i-ntymenos-iereas-o-andras-poy-epiase-to-mikrofono-se-nychterino-magazi-kai-tragoydise-to-pa-ston-papa-amartisa-vinteo",
-      "title": "Θεσσαλονίκη: Ιερέας ή ντυμένος ιερέας; ο άνδρας που έπιασε το μικρόφωνο σε νυχτερινό μαγαζί και τραγούδησε «Το ‘πα στον παπά, αμάρτησα» (Βίντεο)",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/ierrr.jpg",
-      "text": "Θεσσαλονίκη: Ιερέας ή ντυμένος ιερέας; ο άνδρας που έπιασε το μικρόφωνο σε νυχτερινό μαγαζί και τραγούδησε «Το ‘πα στον παπά, αμάρτησα» (Βίντεο)",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-30T06:03:51.703Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/thessaloniki-iereas-i-ntymenos-iereas-o-andras-poy-epiase-to-mikrofono-se-nychterino-magazi-kai-tragoydise-to-pa-ston-papa-amartisa-vinteo"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261230060351-news-thessaloniki-iereas-i-ntymenos-iereas-o-andras-poy-epiase-to-mikrofono-se-nychterino-magazi-kai-tragoydise-to-pa-ston-papa-amartisa-vinteo",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/thessaloniki-iereas-i-ntymenos-iereas-o-andras-poy-epiase-to-mikrofono-se-nychterino-magazi-kai-tragoydise-to-pa-ston-papa-amartisa-vinteo",
+      "title": "Θεσσαλονίκη: Ιερέας ή ντυμένος ιερέας; ο άνδρας που έπιασε το μικρόφωνο σε νυχτερινό μαγαζί και τραγούδησε «Το ‘πα στον παπά, αμάρτησα» (Βίντεο)",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/ierrr.jpg",
+      "text": "Θεσσαλονίκη: Ιερέας ή ντυμένος ιερέας; ο άνδρας που έπιασε το μικρόφωνο σε νυχτερινό μαγαζί και τραγούδησε «Το ‘πα στον παπά, αμάρτησα» (Βίντεο)",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-30T06:03:51.703Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/thessaloniki-iereas-i-ntymenos-iereas-o-andras-poy-epiase-to-mikrofono-se-nychterino-magazi-kai-tragoydise-to-pa-ston-papa-amartisa-vinteo",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295262838156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295262838156174",
+          "at": "2026-12-30T06:04:15.177Z"
+        }
+      }
     },
     {
       "id": "20261230060203-news-raoyl-kastro-skotoste-me-an-eisvalloyn-oi-amerikanoi-stin-koyva",
@@ -4580,29 +4587,6 @@
           "id": "202690759587075_122294249978156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294249978156174",
           "at": "2026-12-22T21:31:32.148Z"
-        }
-      }
-    },
-    {
-      "id": "20261222212238-news-trochaio-sta-chania-fotografies-apo-to-dialymeno-ochima-me-toys-pente-anilikoys-itan-thetikoi-sto-alkotest",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/trochaio-sta-chania-fotografies-apo-to-dialymeno-ochima-me-toys-pente-anilikoys-itan-thetikoi-sto-alkotest",
-      "title": "Χανιά: Τροχαίο με πέντε ανήλικους τα ξημερώματα – Ήταν θετικοί σε αλκοτέστ (φωτο)",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/astynomia-brady.jpg",
-      "text": "Χανιά: Τροχαίο με πέντε ανήλικους τα ξημερώματα – Ήταν θετικοί σε αλκοτέστ (φωτο)",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-22T21:22:38.929Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/trochaio-sta-chania-fotografies-apo-to-dialymeno-ochima-me-toys-pente-anilikoys-itan-thetikoi-sto-alkotest",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294249150156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294249150156174",
-          "at": "2026-12-22T21:23:01.308Z"
         }
       }
     }
