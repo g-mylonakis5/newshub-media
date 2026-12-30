@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261230165616-news-ypoklopes-prokatarktiki-exetasi-apo-tin-eisaggelia-gia-tin-arnisi-toy-grigori-dimitriadi-na-apantisei-sto-dikastirio",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/ypoklopes-prokatarktiki-exetasi-apo-tin-eisaggelia-gia-tin-arnisi-toy-grigori-dimitriadi-na-apantisei-sto-dikastirio",
+      "title": "Υποκλοπές: Προκαταρκτική εξέταση από την Εισαγγελία για την άρνηση του Γρηγόρη Δημητριάδη να απαντήσει στο δικαστήριο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/maketa-dimitriadis2.jpg",
+      "text": "Υποκλοπές: Προκαταρκτική εξέταση από την Εισαγγελία για την άρνηση του Γρηγόρη Δημητριάδη να απαντήσει στο δικαστήριο",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-30T16:56:16.092Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ellada/ypoklopes-prokatarktiki-exetasi-apo-tin-eisaggelia-gia-tin-arnisi-toy-grigori-dimitriadi-na-apantisei-sto-dikastirio"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
