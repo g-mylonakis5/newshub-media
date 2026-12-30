@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261230223759-news-irakleio-kakoyrgimatiki-dioxi-ston-30chrono-poy-egine-tsakotos-me-kokaini-chasis-kai-spathi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/irakleio-kakoyrgimatiki-dioxi-ston-30chrono-poy-egine-tsakotos-me-kokaini-chasis-kai-spathi",
+      "title": "Ηράκλειο: Κακουργηματική δίωξη στον 30χρονο που έγινε «τσακωτός» με κοκαΐνη, χασίς και... σπαθί",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/dikasthrio-hrakleioy.jpg",
+      "text": "Ηράκλειο: Κακουργηματική δίωξη στον 30χρονο που έγινε «τσακωτός» με κοκαΐνη, χασίς και... σπαθί",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-30T22:37:59.878Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/irakleio-kakoyrgimatiki-dioxi-ston-30chrono-poy-egine-tsakotos-me-kokaini-chasis-kai-spathi"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -15,121 +31,6 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
-    },
-    {
-      "id": "20261230170200-news-ypothesi-nvidia-i-sigkapoyri-einai-i-proti-chora-poy-paei-tin-etaireia-megaspeed-sta-dikastiria-gia-tin-ypothesi-ton-tsip",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/ypothesi-nvidia-i-sigkapoyri-einai-i-proti-chora-poy-paei-tin-etaireia-megaspeed-sta-dikastiria-gia-tin-ypothesi-ton-tsip",
-      "title": "Υπόθεση Nvidia: Η Σιγκαπούρη είναι η πρώτη χώρα που πάει την εταιρεία Megaspeed στα δικαστήρια για την υπόθεση των τσιπ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/ap26356328991203-768x512.jpg",
-      "text": "Υπόθεση Nvidia: Η Σιγκαπούρη είναι η πρώτη χώρα που πάει την εταιρεία Megaspeed στα δικαστήρια για την υπόθεση των τσιπ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-30T17:02:00.626Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kosmos/ypothesi-nvidia-i-sigkapoyri-einai-i-proti-chora-poy-paei-tin-etaireia-megaspeed-sta-dikastiria-gia-tin-ypothesi-ton-tsip",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122295325178156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122295325178156174",
-          "at": "2026-12-30T17:02:31.402Z"
-        }
-      }
-    },
-    {
-      "id": "20261230165857-news-archi-gia-xeplyma-mayroy-chrimatos-vrethikan-10-ekatommyria-eyro-diaitites-toy-basketgate-anamesa-stoys-elegchomenoys",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/archi-gia-xeplyma-mayroy-chrimatos-vrethikan-10-ekatommyria-eyro-diaitites-toy-basketgate-anamesa-stoys-elegchomenoys",
-      "title": "Αρχή για Ξέπλυμα Μαύρου Χρήματος: Βρέθηκαν 10 εκατομμύρια ευρώ-Διαιτητές του Basketgate ανάμεσα στους ελεγχόμενους",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/odgod.jpg",
-      "text": "Αρχή για Ξέπλυμα Μαύρου Χρήματος: Βρέθηκαν 10 εκατομμύρια ευρώ-Διαιτητές του Basketgate ανάμεσα στους ελεγχόμενους",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-30T16:58:57.944Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/ellada/archi-gia-xeplyma-mayroy-chrimatos-vrethikan-10-ekatommyria-eyro-diaitites-toy-basketgate-anamesa-stoys-elegchomenoys",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122295324878156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122295324878156174",
-          "at": "2026-12-30T16:59:19.100Z"
-        }
-      }
-    },
-    {
-      "id": "20261230165616-news-ypoklopes-prokatarktiki-exetasi-apo-tin-eisaggelia-gia-tin-arnisi-toy-grigori-dimitriadi-na-apantisei-sto-dikastirio",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/ypoklopes-prokatarktiki-exetasi-apo-tin-eisaggelia-gia-tin-arnisi-toy-grigori-dimitriadi-na-apantisei-sto-dikastirio",
-      "title": "Υποκλοπές: Προκαταρκτική εξέταση από την Εισαγγελία για την άρνηση του Γρηγόρη Δημητριάδη να απαντήσει στο δικαστήριο",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/maketa-dimitriadis2.jpg",
-      "text": "Υποκλοπές: Προκαταρκτική εξέταση από την Εισαγγελία για την άρνηση του Γρηγόρη Δημητριάδη να απαντήσει στο δικαστήριο",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-30T16:56:16.092Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/ellada/ypoklopes-prokatarktiki-exetasi-apo-tin-eisaggelia-gia-tin-arnisi-toy-grigori-dimitriadi-na-apantisei-sto-dikastirio",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122295324566156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122295324566156174",
-          "at": "2026-12-30T16:56:35.431Z"
-        }
-      }
-    },
-    {
-      "id": "20261230165511-news-mitsotakis-gia-tin-apagoreysi-ton-social-media-stoys-kato-ton-15-oi-platformes-xeroyn-oti-chanoyn-ti-machi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/mitsotakis-gia-tin-apagoreysi-ton-social-media-stoys-kato-ton-15-oi-platformes-xeroyn-oti-chanoyn-ti-machi",
-      "title": "Μητσοτάκης για την απαγόρευση των Social Media στους κάτω των 15: «Οι πλατφόρμες ξέρουν ότι χάνουν τη μάχη»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/mitsotakis-koritsi-1200x675.jpg",
-      "text": "Μητσοτάκης για την απαγόρευση των Social Media στους κάτω των 15: «Οι πλατφόρμες ξέρουν ότι χάνουν τη μάχη»",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-30T16:55:11.786Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/ellada/mitsotakis-gia-tin-apagoreysi-ton-social-media-stoys-kato-ton-15-oi-platformes-xeroyn-oti-chanoyn-ti-machi",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122295324398156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122295324398156174",
-          "at": "2026-12-30T16:55:34.382Z"
-        }
-      }
-    },
-    {
-      "id": "20261230165247-news-neo-istoriko-rekor-gia-to-aerodromio-irakleioy-xeperase-tin-epivatiki-kinisi-olokliroy-toy-2025-prin-oloklirothei-to-2026",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/neo-istoriko-rekor-gia-to-aerodromio-irakleioy-xeperase-tin-epivatiki-kinisi-olokliroy-toy-2025-prin-oloklirothei-to-2026",
-      "title": "Νέο ιστορικό ρεκόρ για το αεροδρόμιο Ηρακλείου-Ξεπέρασε την επιβατική κίνηση ολόκληρου του 2025 πριν ολοκληρωθεί το 2026",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/aerodromio-erakleioouoou.jpg",
-      "text": "Νέο ιστορικό ρεκόρ για το αεροδρόμιο Ηρακλείου-Ξεπέρασε την επιβατική κίνηση ολόκληρου του 2025 πριν ολοκληρωθεί το 2026",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-30T16:52:47.719Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kriti/neo-istoriko-rekor-gia-to-aerodromio-irakleioy-xeperase-tin-epivatiki-kinisi-olokliroy-toy-2025-prin-oloklirothei-to-2026",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122295323792156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122295323792156174",
-          "at": "2026-12-30T16:53:08.684Z"
-        }
-      }
     },
     {
       "id": "20261230081238-video-iAx3cNecNz0",
@@ -4588,6 +4489,120 @@
           "id": "202690759587075_122294304836156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294304836156174",
           "at": "2026-12-23T08:22:30.285Z"
+        }
+      }
+    },
+    {
+      "id": "20261223063827-video-Ua1vt-5sbog",
+      "kind": "video",
+      "ref": "Ua1vt-5sbog",
+      "title": "Τζίνα Αποστολάκη: «Στρατιωτικό Σένγκεν», η αφετηρία αμυντικής ενοποίησης της Ευρώπης;",
+      "image": "https://i.ytimg.com/vi/Ua1vt-5sbog/maxresdefault.jpg",
+      "text": "Τζίνα Αποστολάκη: «Στρατιωτικό Σένγκεν», η αφετηρία αμυντικής ενοποίησης της Ευρώπης;",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-23T06:38:27.271Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://newshubmedia.gr/video/Ua1vt-5sbog-tzina-apostolaki-stratiotiko-sengken-i-afetiria",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294296046156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294296046156174",
+          "at": "2026-12-23T06:38:51.260Z"
+        }
+      }
+    },
+    {
+      "id": "20261223063753-news-rekor-oloklirosis-ependytikon-schedion-me-14-000-nees-theseis-ergasias-ylopoioyme-me-epimoni-to-schedio-mas-anaferei-o-t-theodorikakos",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/rekor-oloklirosis-ependytikon-schedion-me-14-000-nees-theseis-ergasias-ylopoioyme-me-epimoni-to-schedio-mas-anaferei-o-t-theodorikakos",
+      "title": "Ρεκόρ ολοκλήρωσης επενδυτικών σχεδίων με 14.000 νέες θέσεις εργασίας - «Υλοποιούμε με επιμονή το σχέδιο μας», αναφέρει ο Τ. Θεοδωρικάκος",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/theodorik.jpg",
+      "text": "Ρεκόρ ολοκλήρωσης επενδυτικών σχεδίων με 14.000 νέες θέσεις εργασίας - «Υλοποιούμε με επιμονή το σχέδιο μας», αναφέρει ο Τ. Θεοδωρικάκος",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-23T06:37:53.654Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/rekor-oloklirosis-ependytikon-schedion-me-14-000-nees-theseis-ergasias-ylopoioyme-me-epimoni-to-schedio-mas-anaferei-o-t-theodorikakos",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294296058156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294296058156174",
+          "at": "2026-12-23T06:38:53.953Z"
+        }
+      }
+    },
+    {
+      "id": "20261223060659-news-diki-predator-ta-apodeiktika-ntilian-i-siopi-kontoleonta-kai-i-metopiki-kyvernisis-antipoliteysis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/diki-predator-ta-apodeiktika-ntilian-i-siopi-kontoleonta-kai-i-metopiki-kyvernisis-antipoliteysis",
+      "title": "Δίκη Predator: Τα αποδεικτικά Ντίλιαν, η σιωπή Κοντολέοντα και η μετωπική κυβέρνησης-αντιπολίτευσης",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/5514691-768x513.jpg",
+      "text": "Δίκη Predator: Τα αποδεικτικά Ντίλιαν, η σιωπή Κοντολέοντα και η μετωπική κυβέρνησης-αντιπολίτευσης",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-23T06:06:59.588Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ellada/diki-predator-ta-apodeiktika-ntilian-i-siopi-kontoleonta-kai-i-metopiki-kyvernisis-antipoliteysis",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294292506156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294292506156174",
+          "at": "2026-12-23T06:07:19.341Z"
+        }
+      }
+    },
+    {
+      "id": "20261223055251-news-mprant-pit-apokathista-ti-schesi-me-ta-paidia-toy-vinteo",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/sugar/mprant-pit-apokathista-ti-schesi-me-ta-paidia-toy-vinteo",
+      "title": "Μπραντ Πιτ – Αποκαθιστά τη σχέση με τα παιδιά του (βίντεο)",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/screenshot-2026-12-21-193211.jpg",
+      "text": "Μπραντ Πιτ – Αποκαθιστά τη σχέση με τα παιδιά του (βίντεο)",
+      "targets": [
+        "facebook"
+      ],
+      "status": "done",
+      "at": "2026-12-23T05:52:51.925Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/sugar/mprant-pit-apokathista-ti-schesi-me-ta-paidia-toy-vinteo",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294289428156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294289428156174",
+          "at": "2026-12-23T05:53:14.462Z"
+        }
+      }
+    },
+    {
+      "id": "20261223055215-news-allo-ena-simantiko-alyto-mathimatiko-provlima-elyse-i-techniti-noimosyni",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/tech-hub/allo-ena-simantiko-alyto-mathimatiko-provlima-elyse-i-techniti-noimosyni",
+      "title": "Άλλο ένα σημαντικό άλυτο μαθηματικό πρόβλημα, έλυσε η Τεχνητή Νοημοσύνη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/ai-mathematika.jpg",
+      "text": "Άλλο ένα σημαντικό άλυτο μαθηματικό πρόβλημα, έλυσε η Τεχνητή Νοημοσύνη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-23T05:52:15.469Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/tech-hub/allo-ena-simantiko-alyto-mathimatiko-provlima-elyse-i-techniti-noimosyni",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294289374156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294289374156174",
+          "at": "2026-12-23T05:52:38.035Z"
         }
       }
     }
