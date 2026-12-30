@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261230060012-news-epikindyni-exarsi-tis-gripis-kai-ipiotera-kroysmata-koronoioy-maskes-sta-nosokomeia-anachoma-sti-dipli-epidimia",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/epikindyni-exarsi-tis-gripis-kai-ipiotera-kroysmata-koronoioy-maskes-sta-nosokomeia-anachoma-sti-dipli-epidimia",
-      "title": "Επικίνδυνη έξαρση της γρίπης και ηπιότερα κρούσματα κορωνοϊού-Μάσκες στα νοσοκομεία ανάχωμα στη διπλή επιδημία",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/koron.jpg",
-      "text": "Επικίνδυνη έξαρση της γρίπης και ηπιότερα κρούσματα κορωνοϊού-Μάσκες στα νοσοκομεία ανάχωμα στη διπλή επιδημία",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-30T06:00:12.523Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/epikindyni-exarsi-tis-gripis-kai-ipiotera-kroysmata-koronoioy-maskes-sta-nosokomeia-anachoma-sti-dipli-epidimia"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261230060012-news-epikindyni-exarsi-tis-gripis-kai-ipiotera-kroysmata-koronoioy-maskes-sta-nosokomeia-anachoma-sti-dipli-epidimia",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/epikindyni-exarsi-tis-gripis-kai-ipiotera-kroysmata-koronoioy-maskes-sta-nosokomeia-anachoma-sti-dipli-epidimia",
+      "title": "Επικίνδυνη έξαρση της γρίπης και ηπιότερα κρούσματα κορωνοϊού-Μάσκες στα νοσοκομεία ανάχωμα στη διπλή επιδημία",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/koron.jpg",
+      "text": "Επικίνδυνη έξαρση της γρίπης και ηπιότερα κρούσματα κορωνοϊού-Μάσκες στα νοσοκομεία ανάχωμα στη διπλή επιδημία",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-30T06:00:12.523Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/epikindyni-exarsi-tis-gripis-kai-ipiotera-kroysmata-koronoioy-maskes-sta-nosokomeia-anachoma-sti-dipli-epidimia",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295261890156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295261890156174",
+          "at": "2026-12-30T06:00:35.421Z"
+        }
+      }
     },
     {
       "id": "20261229225357-news-ti-fernei-to-2027-gia-tin-elliniki-oikonomia-anaptyxi-2-3-dimosies-ependyseis-11-dis-kai-ypsilotera-epitokia",
@@ -4580,29 +4587,6 @@
           "id": "202690759587075_122294235392156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294235392156174",
           "at": "2026-12-22T18:57:23.496Z"
-        }
-      }
-    },
-    {
-      "id": "20261222185540-news-ypoyrgeio-paideias-pilotiko-programma-200-000-eyro-gia-tin-prolipsi-kai-diacheirisi-kriseon-sta-scholeia-oi-tesseris-vasikoi-axones",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/ypoyrgeio-paideias-pilotiko-programma-200-000-eyro-gia-tin-prolipsi-kai-diacheirisi-kriseon-sta-scholeia-oi-tesseris-vasikoi-axones",
-      "title": "Υπουργείο Παιδείας: Πιλοτικό πρόγραμμα 200.000 ευρώ για την πρόληψη και διαχείριση κρίσεων στα σχολεία - Οι τέσσερις βασικοί άξονες",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/21-12/sxoleio-0-1024x495.jpg",
-      "text": "Υπουργείο Παιδείας: Πιλοτικό πρόγραμμα 200.000 ευρώ για την πρόληψη και διαχείριση κρίσεων στα σχολεία - Οι τέσσερις βασικοί άξονες",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-22T18:55:40.131Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/ellada/ypoyrgeio-paideias-pilotiko-programma-200-000-eyro-gia-tin-prolipsi-kai-diacheirisi-kriseon-sta-scholeia-oi-tesseris-vasikoi-axones",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294235218156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294235218156174",
-          "at": "2026-12-22T18:56:06.894Z"
         }
       }
     }
