@@ -1,5 +1,17 @@
 [
   {
+    "id": "kriti-ypothesi-mastropeias-apokalyfthike-apo-astynomiko-poy-paristane-ton-pelati-synelifthi-mia-65chroni-anaziteitai-i-idioktitria-oikoy-anochis",
+    "title": "Κρήτη: Υπόθεση μαστροπείας αποκαλύφθηκε από αστυνομικό που παρίστανε τον πελάτη - Συνελήφθη μια 65χρονη, αναζητείται η ιδιοκτήτρια οίκου ανοχής",
+    "url": "https://www.newshub.gr/el/kriti/kriti-ypothesi-mastropeias-apokalyfthike-apo-astynomiko-poy-paristane-ton-pelati-synelifthi-mia-65chroni-anaziteitai-i-idioktitria-oikoy-anochis",
+    "date": "2026-12-30T15:02:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/30-12/oikos-anoches.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/30-12/oikos-anoches.jpg",
+    "summary": "Στη σύλληψη μιας 65χρονης αλλοδαπής για υπόθεση μαστροπείας προχώρησαν το βράδυ της Τρίτης 29 Δεκεμβρίου αστυνομικοί της Υποδιεύθυνσης Αντιμετώπισης Οργανωμέ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "mitsotakis-gia-ypoklopes-den-tha-katathesoyn-ypoyrgoi-kai-yfypoyrgoi-sti-diki-o-nomos-poy-to-provlepei",
     "title": "Μητσοτάκης για υποκλοπές: Δεν θα καταθέσουν υπουργοί και υφυπουργοί στη δίκη – Ο νόμος που το προβλέπει",
     "url": "https://www.newshub.gr/el/ellada/mitsotakis-gia-ypoklopes-den-tha-katathesoyn-ypoyrgoi-kai-yfypoyrgoi-sti-diki-o-nomos-poy-to-provlepei",
@@ -229,7 +241,7 @@
       "url": "https://www.newshub.gr/el/eleni-vasilaki",
       "photo": "https://static.newshub.gr/files/2020/arthrografoi/basilake.jpg"
     },
-    "featured": true
+    "featured": false
   },
   {
     "id": "tragodia-sti-vrazilia-entopistike-nekros-o-termatofylakas-tis-santos-ntiogenes-vinisioys",
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/paidi-nepiagogeio-nepio.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/25-12/paidi-nepiagogeio-nepio.jpg",
     "summary": "Το παιδί μου διαγνώστηκε με αυτισμό. Ποια είναι τα επόμενα βήματα; Σε ποιους ειδικούς πρέπει να απευθυνθώ; Ποιες θεραπείες καλύπτει ο ΕΟΠΥΥ; Πώς θα εξασφαλίσ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "psarantonis-to-sygkinitiko-minyma-animera-ton-christoygennon-kai-to-eycharisto-tis-oikogeneias-toy",
-    "title": "Ψαραντώνης: Το συγκινητικό μήνυμα ανήμερα των Χριστουγέννων και το «ευχαριστώ» της οικογένειάς του",
-    "url": "https://www.newshub.gr/el/kriti/psarantonis-to-sygkinitiko-minyma-animera-ton-christoygennon-kai-to-eycharisto-tis-oikogeneias-toy",
-    "date": "2026-12-25T14:06:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/psarantones.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/25-12/psarantones.jpg",
-    "summary": "Με ένα συγκινητικό μήνυμα ανήμερα των Χριστουγέννων (25.12.2026), η οικογένεια του Ψαραντώνη εκφράζει την ευγνωμοσύνη της στους γιατρούς και τους νοσηλευτές ...",
     "author": null,
     "featured": false
   },
