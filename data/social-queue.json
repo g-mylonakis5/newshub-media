@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261230080349-news-germania-schedon-enas-stoys-dyo-germanoys-pisteyei-oti-o-merts-tha-chasei-tin-kagkelaria-to-2027",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/germania-schedon-enas-stoys-dyo-germanoys-pisteyei-oti-o-merts-tha-chasei-tin-kagkelaria-to-2027",
+      "title": "Γερμανία: Σχεδόν ένας στους δύο Γερμανούς πιστεύει ότι ο Μερτς θα χάσει την καγκελαρία το 2027",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/merts.jpg",
+      "text": "Γερμανία: Σχεδόν ένας στους δύο Γερμανούς πιστεύει ότι ο Μερτς θα χάσει την καγκελαρία το 2027",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-30T08:03:49.444Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/germania-schedon-enas-stoys-dyo-germanoys-pisteyei-oti-o-merts-tha-chasei-tin-kagkelaria-to-2027"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
