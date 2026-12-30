@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261230072607-news-neo-aerodromio-kai-voak-ektoxeyoyn-tis-times-ton-akiniton-stin-kriti",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/neo-aerodromio-kai-voak-ektoxeyoyn-tis-times-ton-akiniton-stin-kriti",
+      "title": "Νέο Αεροδρόμιο και ΒΟΑΚ εκτοξεύουν τις τιμές των ακινήτων στην Κρήτη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/1509440-boak-2026-930.jpg",
+      "text": "Νέο Αεροδρόμιο και ΒΟΑΚ εκτοξεύουν τις τιμές των ακινήτων στην Κρήτη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-30T07:26:07.584Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/neo-aerodromio-kai-voak-ektoxeyoyn-tis-times-ton-akiniton-stin-kriti"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
