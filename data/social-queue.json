@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261230060012-news-epikindyni-exarsi-tis-gripis-kai-ipiotera-kroysmata-koronoioy-maskes-sta-nosokomeia-anachoma-sti-dipli-epidimia",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/epikindyni-exarsi-tis-gripis-kai-ipiotera-kroysmata-koronoioy-maskes-sta-nosokomeia-anachoma-sti-dipli-epidimia",
+      "title": "Επικίνδυνη έξαρση της γρίπης και ηπιότερα κρούσματα κορωνοϊού-Μάσκες στα νοσοκομεία ανάχωμα στη διπλή επιδημία",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/koron.jpg",
+      "text": "Επικίνδυνη έξαρση της γρίπης και ηπιότερα κρούσματα κορωνοϊού-Μάσκες στα νοσοκομεία ανάχωμα στη διπλή επιδημία",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-30T06:00:12.523Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/epikindyni-exarsi-tis-gripis-kai-ipiotera-kroysmata-koronoioy-maskes-sta-nosokomeia-anachoma-sti-dipli-epidimia"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
