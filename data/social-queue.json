@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261231070956-news-to-paraskinio-tis-epithesis-stin-koyva-kai-ta-schedia-anatropis-toy-kathestotos-o-tramp-pire-mia-geysi-aimatos",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/to-paraskinio-tis-epithesis-stin-koyva-kai-ta-schedia-anatropis-toy-kathestotos-o-tramp-pire-mia-geysi-aimatos",
+      "title": "Το παρασκήνιο της επίθεσης στην Κούβα και τα σχέδια ανατροπής του καθεστώτος -«Ο Τραμπ πήρε μία γεύση αίματος»",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/koyba.jpg",
+      "text": "Το παρασκήνιο της επίθεσης στην Κούβα και τα σχέδια ανατροπής του καθεστώτος -«Ο Τραμπ πήρε μία γεύση αίματος»",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-31T07:09:56.157Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/geopolitiki/to-paraskinio-tis-epithesis-stin-koyva-kai-ta-schedia-anatropis-toy-kathestotos-o-tramp-pire-mia-geysi-aimatos"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
