@@ -1,5 +1,17 @@
 [
   {
+    "id": "ta-teleytaia-psonia-toy-2026-ti-ora-kleinoyn-simera-katastimata-kai-soyper-market-sto-irakleio",
+    "title": "Τα τελευταία ψώνια του 2026: Τι ώρα κλείνουν σήμερα καταστήματα και σούπερ μάρκετ στο Ηράκλειο",
+    "url": "https://www.newshub.gr/el/kriti/ta-teleytaia-psonia-toy-2026-ti-ora-kleinoyn-simera-katastimata-kai-soyper-market-sto-irakleio",
+    "date": "2026-12-31T07:00:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/31-12/agroaue.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/31-12/agroaue.jpg",
+    "summary": "Σε εορταστικούς ρυθμούς κινείται η αγορά σήμερα, παραμονή Πρωτοχρονιάς, με τους καταναλωτές να σπεύδουν για τις τελευταίες αγορές λίγο πριν την εκπνοή του 20...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "kriti-me-anoixiatikes-thermokrasies-kanei-podariko-to-2027-o-kairos-simera",
     "title": "Κρήτη: Με ανοιξιάτικες θερμοκρασίες κάνει ποδαρικό το 2027-Ο καιρός σήμερα",
     "url": "https://www.newshub.gr/el/kriti/kriti-me-anoixiatikes-thermokrasies-kanei-podariko-to-2027-o-kairos-simera",
@@ -153,7 +165,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/31-12/petrelaio.jpg",
     "summary": "Αυξημένο ενδιαφέρον για την προμήθεια πετρελαίου θέρμανσης καταγράφεται από τις αρχές του Δεκεμβρίου, με την αγορά να παρουσιάζει έντονη κινητικότητα λόγω τη...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "irakleio-anisychia-apo-tin-ptosi-toy-tziroy-kai-tis-kerdoforias-ti-episimainoyn-oi-emporoi",
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/papaprodromou.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/26-12/papaprodromou.jpg",
     "summary": "Η ανάπτυξη της τεχνητής νοημοσύνης δημιουργεί νέες δυνατότητες, αλλά ταυτόχρονα ενισχύει και τις απειλές στον κυβερνοχώρο, καθιστώντας ολοένα πιο επιτακτική ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "kostas-lagoyvardos-megala-ypsi-vrochis-kai-chionia-stin-kriti-apo-simera-to-vrady",
-    "title": "Κώστας Λαγουβάρδος: Μεγάλα ύψη βροχής και χιόνια στην Κρήτη από σήμερα το βράδυ",
-    "url": "https://www.newshub.gr/el/kriti/kostas-lagoyvardos-megala-ypsi-vrochis-kai-chionia-stin-kriti-apo-simera-to-vrady",
-    "date": "2026-12-26T09:50:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/chioni.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/26-12/chioni.jpg",
-    "summary": "Μεγάλα ύψη βροχής (και χιονιού) αναμένονται στην Κρήτη από το βράδυ του Σαββάτου 26/12 μέχρι και την Κυριακή 27/12το βράδυ, σύμφωνα με το μετεωρολόγο Κώστα Λ...",
     "author": null,
     "featured": false
   },
