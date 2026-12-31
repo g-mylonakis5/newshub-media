@@ -40,11 +40,22 @@
     "arthro:syllypitiria-kalogeri-gia-tin-apoleia-toy-gianni-fatsea": "2026-12-29T11:00:41.077Z",
     "arthro:agios-nikolaos-provoles-tainion-sta-kinimatotheatra-rex-kai-driros-1": "2026-12-29T11:00:41.077Z",
     "arthro:i-finlandia-tha-agorasei-systima-rantar-kata-ton-drones": "2026-12-29T11:00:41.077Z",
-    "arthro:eyvoia-40chronos-vrethike-nekros-mesa-stin-epicheirisi-toy": "2026-12-29T11:00:41.077Z"
+    "arthro:eyvoia-40chronos-vrethike-nekros-mesa-stin-epicheirisi-toy": "2026-12-29T11:00:41.077Z",
+    "arthro:rethymno-prosfygi-sto-ste-kata-tis-dimioyrgias-idiotikis-politeias-stin-triopetra": "2026-12-31T11:00:55.152Z",
+    "arthro:thesprotia-55chronos-vrethike-nekros-sto-spiti-toy": "2026-12-31T11:00:55.152Z",
+    "arthro:oi-diasyndeseis-toy-epstain-sti-rosia-to-diktyo-stratologisis-kai-to-kynigi-mias-synantisis-me-ton-poytin": "2026-12-31T11:00:55.152Z",
+    "arthro:alexandros-papoytsis-i-ellada-kai-o-kosmos-to-2026-politiki-anaskopisi-podcast": "2026-12-31T11:00:55.152Z"
   },
-  "imera": "2026-12-29",
-  "posaSimera": 5,
+  "imera": "2026-12-31",
+  "posaSimera": 6,
   "istoriko": [
+    {
+      "pote": "2026-12-31T11:00:55.152Z",
+      "eidos": "eidiseis",
+      "thema": "Newshub Media: Ρέθυμνο: Προσφυγή στο ΣτΕ κατά της δημιουργίας «ιδιωτικής…",
+      "kommatia": 4,
+      "paralipes": 6
+    },
     {
       "pote": "2026-12-29T11:00:41.077Z",
       "eidos": "eidiseis",
