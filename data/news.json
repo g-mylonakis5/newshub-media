@@ -1,5 +1,17 @@
 [
   {
+    "id": "pos-i-techniti-noimosyni-meionei-tis-anataraxeis-stis-ptiseis",
+    "title": "Πώς η τεχνητή νοημοσύνη μειώνει τις αναταράξεις στις πτήσεις",
+    "url": "https://www.newshub.gr/el/kosmos/pos-i-techniti-noimosyni-meionei-tis-anataraxeis-stis-ptiseis",
+    "date": "2026-12-31T06:00:00.000Z",
+    "category": "Κόσμος",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/31-12/aeroplanno.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/31-12/aeroplanno.jpg",
+    "summary": "Μία σημαντική ανακάλυψη από την τεχνητή νοημοσύνη το 2026, όσον αφορά την πλήρη κατανόηση της ροής του αέρα, σχετικά με το πρόβλημα Navier-Stokes, αποτελεί μ...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "dolario-h-kalyteri-chronia-apo-to-2024",
     "title": "Δολάριο: H καλύτερη χρονιά από το 2024",
     "url": "https://www.newshub.gr/el/oikonomia/dolario-h-kalyteri-chronia-apo-to-2024",
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/afc8f8d135f840f0890f42d2f87bf013.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/26-12/afc8f8d135f840f0890f42d2f87bf013.jpg",
     "summary": "Στη διαβεβαίωση ότι θα τηρηθούν οι διαδικασίες πιστοποίησης και κοινοποίησης που προβλέπει η αμερικανική νομοθεσία για την ενδεχόμενη μεταβίβαση μαχητικών F-...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "triplasia-fetos-ta-kroysmata-gripis-ayximenes-eisagoges-sta-nosokomeia-logo-koronoioy-gonatizei-to-esy",
-    "title": "Τριπλάσια φέτος τα κρούσματα γρίπης-Αυξημένες εισαγωγές στα νοσοκομεία λόγω κορωνοϊού-«Γονατίζει» το ΕΣΥ",
-    "url": "https://www.newshub.gr/el/ellada/triplasia-fetos-ta-kroysmata-gripis-ayximenes-eisagoges-sta-nosokomeia-logo-koronoioy-gonatizei-to-esy",
-    "date": "2026-12-26T08:50:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/grip.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/26-12/grip.jpg",
-    "summary": "Ακραία αύξηση στα κρούσματα κορωνοϊού και γρίπης καταγράφονται φέτος στην χώρα μας με τους επιστήμονες να προειδοποιούν για νέα έξαρση μετά τις γιορτές.\r\n\r\nΥ...",
     "author": null,
     "featured": false
   },
