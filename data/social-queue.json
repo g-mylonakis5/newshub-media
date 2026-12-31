@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261231140354-news-ioannina-7chronos-vrethike-thetikos-se-koronoio-gripi-a-kai-gripi-v-itan-4-meres-me-40-pyreto-leei-i-mitera-toy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/ioannina-7chronos-vrethike-thetikos-se-koronoio-gripi-a-kai-gripi-v-itan-4-meres-me-40-pyreto-leei-i-mitera-toy",
+      "title": "Ιωάννινα: 7χρονος βρέθηκε θετικός σε κορωνοϊό, γρίπη Α και γρίπη Β-«Ηταν 4 μέρες με 40 πυρετο» λέει η μητέρα του",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/30-12/220117152240_rapid_self_test_covid-1280x720.jpg",
+      "text": "Ιωάννινα: 7χρονος βρέθηκε θετικός σε κορωνοϊό, γρίπη Α και γρίπη Β-«Ηταν 4 μέρες με 40 πυρετο» λέει η μητέρα του",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-31T14:03:54.534Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ellada/ioannina-7chronos-vrethike-thetikos-se-koronoio-gripi-a-kai-gripi-v-itan-4-meres-me-40-pyreto-leei-i-mitera-toy"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
