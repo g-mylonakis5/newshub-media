@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261231152211-news-kyvernoepithesi-sti-gallia-ektos-leitoyrgias-oi-istoselides-tis-ethnosyneleysis-kai-ton-voyleytikon-eklogon",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/kyvernoepithesi-sti-gallia-ektos-leitoyrgias-oi-istoselides-tis-ethnosyneleysis-kai-ton-voyleytikon-eklogon",
+      "title": "Κυβερνοεπίθεση στη Γαλλία: Εκτός λειτουργίας οι ιστοσελίδες της Εθνοσυνέλευσης και των βουλευτικών εκλογών",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/30-12/eeee.jpg",
+      "text": "Κυβερνοεπίθεση στη Γαλλία: Εκτός λειτουργίας οι ιστοσελίδες της Εθνοσυνέλευσης και των βουλευτικών εκλογών",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-31T15:22:11.757Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/kyvernoepithesi-sti-gallia-ektos-leitoyrgias-oi-istoselides-tis-ethnosyneleysis-kai-ton-voyleytikon-eklogon"
+    },
+    {
       "id": "20261231152152-news-irakleio-anavionei-kai-fetos-to-ethimo-tis-varelas",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/kriti/irakleio-anavionei-kai-fetos-to-ethimo-tis-varelas",
