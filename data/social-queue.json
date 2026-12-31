@@ -1,6 +1,21 @@
 {
   "posts": [
     {
+      "id": "20261231071118-news-stochos-kyvernoepithesis-i-google-chaker-ypeklepse-kodika-dyo-montelon-technitis-noimosynis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/tech-hub/stochos-kyvernoepithesis-i-google-chaker-ypeklepse-kodika-dyo-montelon-technitis-noimosynis",
+      "title": "Στόχος κυβερνοεπίθεσης η Google: Χάκερ υπέκλεψε κώδικα δύο μοντέλων τεχνητής νοημοσύνης",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/nkounkl.jpg",
+      "text": "Στόχος κυβερνοεπίθεσης η Google: Χάκερ υπέκλεψε κώδικα δύο μοντέλων τεχνητής νοημοσύνης",
+      "targets": [
+        "facebook"
+      ],
+      "status": "pending",
+      "at": "2026-12-31T07:11:18.454Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/tech-hub/stochos-kyvernoepithesis-i-google-chaker-ypeklepse-kodika-dyo-montelon-technitis-noimosynis"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
