@@ -1,5 +1,21 @@
 [
   {
+    "id": "2026-vima-vima-oi-diethneis-exelixeis-mesa-apo-tis-analyseis-podcast",
+    "title": "2026: Βήμα-βήμα οι διεθνείς εξελίξεις μέσα από τις «Αναλύσεις» (podcast)",
+    "url": "https://www.newshub.gr/el/geopolitiki/2026-vima-vima-oi-diethneis-exelixeis-mesa-apo-tis-analyseis-podcast",
+    "date": "2026-12-31T17:47:00.000Z",
+    "category": "Γεωπολιτική",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/31-12/hajlhkza8aewp8z.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/31-12/hajlhkza8aewp8z.jpg",
+    "summary": "Μέσα από τα podcast του Newshub και τις «Αναλύσεις» επιλεγμένες ματιές στα πιο σημαντικά γεγονότα και τις πιο κρίσιμες εξελίξεις της χρονιάς που ...",
+    "author": {
+      "name": "Γιάννης Χαραλαμπίδης",
+      "url": "https://www.newshub.gr/el/giannis-charalampidis",
+      "photo": "https://static.newshub.gr/files/2020/arthrografoi/dedphnphgn.jpg"
+    },
+    "featured": false
+  },
+  {
     "id": "protochroniatiko-lacheio-2026-oi-lachnoi-poy-kerdizoyn-eos-5-ekat-eyro",
     "title": "Πρωτοχρονιάτικο λαχείο 2026: Οι λαχνοί που κερδίζουν έως 5 εκατ. ευρώ",
     "url": "https://www.newshub.gr/el/ellada/protochroniatiko-lacheio-2026-oi-lachnoi-poy-kerdizoyn-eos-5-ekat-eyro",
@@ -7224,18 +7240,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/petra.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/26-12/petra.jpg",
     "summary": "Η περίοδος των γιορτών των Χριστουγέννων και της Πρωτοχρονιάς ήταν γεμάτη έθιμα και παραδόσεις με έντονους συμβολισμούς στην Κρήτη του παρελθόντος.\r\n\r\nΟ αγρο...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "kriti-se-etoimotita-kai-simera-i-politiki-prostasia-gia-ta-entona-kairika-fainomena",
-    "title": "Κρήτη; Σε ετοιμότητα και σήμερα η Πολιτική Προστασία για τα έντονα καιρικά φαινόμενα - Η πρόγνωση του καιρού",
-    "url": "https://www.newshub.gr/el/kriti/kriti-se-etoimotita-kai-simera-i-politiki-prostasia-gia-ta-entona-kairika-fainomena",
-    "date": "2026-12-27T05:00:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/kakokairia-intimenews-768x480.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/27-12/kakokairia-intimenews-768x480.jpg",
-    "summary": "Σε κατάσταση κινητοποίησης (Red Code) εχει τεθεί από χθες η Περιφέρεια Κρήτης, καθώς σύμφωνα με το Έκτακτο Δελτίο Επιδείνωσης Καιρού που εκδόθηκε από τη...",
     "author": null,
     "featured": false
   },
