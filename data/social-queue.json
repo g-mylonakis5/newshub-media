@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261231142830-news-i-episimi-anakoinosi-tis-aade-gia-tin-pliromi-enischyseon-katavlithikan-371-6-ekat-eyro-se-426-234-agrotes-kai-ktinotrofoys",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/i-episimi-anakoinosi-tis-aade-gia-tin-pliromi-enischyseon-katavlithikan-371-6-ekat-eyro-se-426-234-agrotes-kai-ktinotrofoys",
-      "title": "Η επίσημη ανακοίνωση της ΑΑΔΕ για την πληρωμή ενισχύσεων: Καταβλήθηκαν 371,6 εκατ. ευρώ σε 426.234 αγρότες και κτηνοτρόφους",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/30-12/trakter-xwrafi-mak.jpg",
-      "text": "Η επίσημη ανακοίνωση της ΑΑΔΕ για την πληρωμή ενισχύσεων: Καταβλήθηκαν 371,6 εκατ. ευρώ σε 426.234 αγρότες και κτηνοτρόφους",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-31T14:28:30.985Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kriti/i-episimi-anakoinosi-tis-aade-gia-tin-pliromi-enischyseon-katavlithikan-371-6-ekat-eyro-se-426-234-agrotes-kai-ktinotrofoys"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261231142830-news-i-episimi-anakoinosi-tis-aade-gia-tin-pliromi-enischyseon-katavlithikan-371-6-ekat-eyro-se-426-234-agrotes-kai-ktinotrofoys",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/i-episimi-anakoinosi-tis-aade-gia-tin-pliromi-enischyseon-katavlithikan-371-6-ekat-eyro-se-426-234-agrotes-kai-ktinotrofoys",
+      "title": "Η επίσημη ανακοίνωση της ΑΑΔΕ για την πληρωμή ενισχύσεων: Καταβλήθηκαν 371,6 εκατ. ευρώ σε 426.234 αγρότες και κτηνοτρόφους",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/30-12/trakter-xwrafi-mak.jpg",
+      "text": "Η επίσημη ανακοίνωση της ΑΑΔΕ για την πληρωμή ενισχύσεων: Καταβλήθηκαν 371,6 εκατ. ευρώ σε 426.234 αγρότες και κτηνοτρόφους",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-31T14:28:30.985Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kriti/i-episimi-anakoinosi-tis-aade-gia-tin-pliromi-enischyseon-katavlithikan-371-6-ekat-eyro-se-426-234-agrotes-kai-ktinotrofoys",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295436490156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295436490156174",
+          "at": "2026-12-31T14:28:50.667Z"
+        }
+      }
     },
     {
       "id": "20261231140354-news-ioannina-7chronos-vrethike-thetikos-se-koronoio-gripi-a-kai-gripi-v-itan-4-meres-me-40-pyreto-leei-i-mitera-toy",
@@ -4580,29 +4587,6 @@
           "id": "202690759587075_122294305928156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294305928156174",
           "at": "2026-12-23T08:29:50.415Z"
-        }
-      }
-    },
-    {
-      "id": "20261223082819-news-kratiste-metrita-gia-72-ores-i-proeidopoiisi-tis-ekt-gia-tis-kyvernoepitheseis-stis-trapezes",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/kratiste-metrita-gia-72-ores-i-proeidopoiisi-tis-ekt-gia-tis-kyvernoepitheseis-stis-trapezes",
-      "title": "«Κρατήστε μετρητά για 72 ώρες»: Η προειδοποίηση της ΕΚΤ για τις κυβερνοεπιθέσεις στις τράπεζες",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/cash_euros.jpg",
-      "text": "«Κρατήστε μετρητά για 72 ώρες»: Η προειδοποίηση της ΕΚΤ για τις κυβερνοεπιθέσεις στις τράπεζες",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-23T08:28:19.308Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/kratiste-metrita-gia-72-ores-i-proeidopoiisi-tis-ekt-gia-tis-kyvernoepitheseis-stis-trapezes",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294305652156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294305652156174",
-          "at": "2026-12-23T08:28:40.177Z"
         }
       }
     }
