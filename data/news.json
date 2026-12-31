@@ -1,5 +1,17 @@
 [
   {
+    "id": "irakleio-plithos-kosmoy-stin-agora-gia-ta-teleytaia-psonia-tis-chronias-foto",
+    "title": "Ηράκλειο: Πλήθος κόσμου στην αγορά για τα τελευταία ψώνια της χρονιάς (Φωτο)",
+    "url": "https://www.newshub.gr/el/kriti/irakleio-plithos-kosmoy-stin-agora-gia-ta-teleytaia-psonia-tis-chronias-foto",
+    "date": "2026-12-31T11:54:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/31-12/agora.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/31-12/agora.jpg",
+    "summary": "Την τελευταία ευκαιρία για τις αγορές του πρωτοχρονιάτικου τραπεζιού αλλά και την προμήθεια δώρων για τα αγαπημένα τους πρόσωπα αξιοποιούν σήμερα οι καταναλω...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "protochroniatika-kalanta-stin-iera-archiepiskopi-kritis",
     "title": "Πρωτοχρονιάτικα κάλαντα στην Ιερά Αρχιεπισκοπή Κρήτης",
     "url": "https://www.newshub.gr/el/kriti/protochroniatika-kalanta-stin-iera-archiepiskopi-kritis",
@@ -93,7 +105,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/31-12/agnosti-paralia-kriti-triopetra.jpg",
     "summary": "Την προσφυγή τους στη Δικαιοσύνη ανακοινώνουν κάτοικοι, ιδιοκτήτες, περιβαλλοντικές συλλογικότητες και φορείς του Δήμου Αγίου Βασιλείου Ρεθύμνου, προχωρώντας...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "thesprotia-55chronos-vrethike-nekros-sto-spiti-toy",
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/retrt.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/26-12/retrt.jpg",
     "summary": "Σε κρίσιμη κατάσταση στη Μονάδα Εντατικής Θεραπείας του νοσοκομείου «Ερυθρός Σταυρός» εξακολουθεί να νοσηλεύεται ο οδηγός, ο οποίος τραυματίστηκε...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "sto-1-dis-eyro-etisios-to-ofelos-me-ti-syndesi-tis-kritis-ton-dodekanison-kai-va-aigaioy",
-    "title": "Στο 1 δισ. ευρώ ετησίως το όφελος με τη σύνδεση της Κρήτης, των Δωδεκανήσων και ΒΑ Αιγαίου",
-    "url": "https://www.newshub.gr/el/oikonomia/sto-1-dis-eyro-etisios-to-ofelos-me-ti-syndesi-tis-kritis-ton-dodekanison-kai-va-aigaioy",
-    "date": "2026-12-26T15:00:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/entntgnt.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/26-12/entntgnt.jpg",
-    "summary": "Ορατά στις τσέπες των καταναλωτών αρχίζουν να γίνονται τα οφέλη από τις ηλεκτρικές διασυνδέσεις των νησιών, τα οποία υπολογίζονται τώρα σε 550 εκατ. ευρώ τον...",
     "author": null,
     "featured": false
   },
