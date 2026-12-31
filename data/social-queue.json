@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261231142830-news-i-episimi-anakoinosi-tis-aade-gia-tin-pliromi-enischyseon-katavlithikan-371-6-ekat-eyro-se-426-234-agrotes-kai-ktinotrofoys",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/i-episimi-anakoinosi-tis-aade-gia-tin-pliromi-enischyseon-katavlithikan-371-6-ekat-eyro-se-426-234-agrotes-kai-ktinotrofoys",
+      "title": "Η επίσημη ανακοίνωση της ΑΑΔΕ για την πληρωμή ενισχύσεων: Καταβλήθηκαν 371,6 εκατ. ευρώ σε 426.234 αγρότες και κτηνοτρόφους",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/30-12/trakter-xwrafi-mak.jpg",
+      "text": "Η επίσημη ανακοίνωση της ΑΑΔΕ για την πληρωμή ενισχύσεων: Καταβλήθηκαν 371,6 εκατ. ευρώ σε 426.234 αγρότες και κτηνοτρόφους",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-31T14:28:30.985Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kriti/i-episimi-anakoinosi-tis-aade-gia-tin-pliromi-enischyseon-katavlithikan-371-6-ekat-eyro-se-426-234-agrotes-kai-ktinotrofoys"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
