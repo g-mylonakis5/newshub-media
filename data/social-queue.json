@@ -1,38 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261231071043-news-pethane-o-oikonomologos-pol-zorion-eiche-provlepsei-tin-pagkosmia-oikonomiki-krisi-toy-2008",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/pethane-o-oikonomologos-pol-zorion-eiche-provlepsei-tin-pagkosmia-oikonomiki-krisi-toy-2008",
-      "title": "Πέθανε ο οικονομολόγος Πολ Ζοριόν -Είχε προβλέψει την παγκόσμια οικονομική κρίση του 2008",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/maketa-paul-jorion.jpg",
-      "text": "Πέθανε ο οικονομολόγος Πολ Ζοριόν -Είχε προβλέψει την παγκόσμια οικονομική κρίση του 2008",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-31T07:10:43.258Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kosmos/pethane-o-oikonomologos-pol-zorion-eiche-provlepsei-tin-pagkosmia-oikonomiki-krisi-toy-2008"
-    },
-    {
-      "id": "20261231070956-news-to-paraskinio-tis-epithesis-stin-koyva-kai-ta-schedia-anatropis-toy-kathestotos-o-tramp-pire-mia-geysi-aimatos",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/to-paraskinio-tis-epithesis-stin-koyva-kai-ta-schedia-anatropis-toy-kathestotos-o-tramp-pire-mia-geysi-aimatos",
-      "title": "Το παρασκήνιο της επίθεσης στην Κούβα και τα σχέδια ανατροπής του καθεστώτος -«Ο Τραμπ πήρε μία γεύση αίματος»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/koyba.jpg",
-      "text": "Το παρασκήνιο της επίθεσης στην Κούβα και τα σχέδια ανατροπής του καθεστώτος -«Ο Τραμπ πήρε μία γεύση αίματος»",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2026-12-31T07:09:56.157Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/geopolitiki/to-paraskinio-tis-epithesis-stin-koyva-kai-ta-schedia-anatropis-toy-kathestotos-o-tramp-pire-mia-geysi-aimatos"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -47,6 +15,52 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261231071043-news-pethane-o-oikonomologos-pol-zorion-eiche-provlepsei-tin-pagkosmia-oikonomiki-krisi-toy-2008",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/pethane-o-oikonomologos-pol-zorion-eiche-provlepsei-tin-pagkosmia-oikonomiki-krisi-toy-2008",
+      "title": "Πέθανε ο οικονομολόγος Πολ Ζοριόν -Είχε προβλέψει την παγκόσμια οικονομική κρίση του 2008",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/maketa-paul-jorion.jpg",
+      "text": "Πέθανε ο οικονομολόγος Πολ Ζοριόν -Είχε προβλέψει την παγκόσμια οικονομική κρίση του 2008",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-31T07:10:43.258Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kosmos/pethane-o-oikonomologos-pol-zorion-eiche-provlepsei-tin-pagkosmia-oikonomiki-krisi-toy-2008",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295397112156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295397112156174",
+          "at": "2026-12-31T07:11:05.832Z"
+        }
+      }
+    },
+    {
+      "id": "20261231070956-news-to-paraskinio-tis-epithesis-stin-koyva-kai-ta-schedia-anatropis-toy-kathestotos-o-tramp-pire-mia-geysi-aimatos",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/to-paraskinio-tis-epithesis-stin-koyva-kai-ta-schedia-anatropis-toy-kathestotos-o-tramp-pire-mia-geysi-aimatos",
+      "title": "Το παρασκήνιο της επίθεσης στην Κούβα και τα σχέδια ανατροπής του καθεστώτος -«Ο Τραμπ πήρε μία γεύση αίματος»",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/koyba.jpg",
+      "text": "Το παρασκήνιο της επίθεσης στην Κούβα και τα σχέδια ανατροπής του καθεστώτος -«Ο Τραμπ πήρε μία γεύση αίματος»",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-31T07:09:56.157Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/geopolitiki/to-paraskinio-tis-epithesis-stin-koyva-kai-ta-schedia-anatropis-toy-kathestotos-o-tramp-pire-mia-geysi-aimatos",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295397130156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295397130156174",
+          "at": "2026-12-31T07:11:09.038Z"
+        }
+      }
     },
     {
       "id": "20261231070902-video-7loidu9cU7I",
@@ -4574,52 +4588,6 @@
           "id": "202690759587075_122294305706156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294305706156174",
           "at": "2026-12-23T08:28:48.275Z"
-        }
-      }
-    },
-    {
-      "id": "20261223082557-news-telesigrafo-ton-ipa-stin-eyropi-choris-symfonia-me-ton-poytin-den-tha-prostateysoyme-tin-oykrania",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/telesigrafo-ton-ipa-stin-eyropi-choris-symfonia-me-ton-poytin-den-tha-prostateysoyme-tin-oykrania",
-      "title": "Τελεσίγραφο των ΗΠΑ στην Ευρώπη: Χωρίς συμφωνία με τον Πούτιν, δεν θα προστατεύσουμε την Ουκρανία",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/d08d8fa5-ap26313600090835.jpg",
-      "text": "Τελεσίγραφο των ΗΠΑ στην Ευρώπη: Χωρίς συμφωνία με τον Πούτιν, δεν θα προστατεύσουμε την Ουκρανία",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-23T08:25:57.458Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/telesigrafo-ton-ipa-stin-eyropi-choris-symfonia-me-ton-poytin-den-tha-prostateysoyme-tin-oykrania",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294305190156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294305190156174",
-          "at": "2026-12-23T08:26:22.540Z"
-        }
-      }
-    },
-    {
-      "id": "20261223082208-news-thanatiforos-koronoios-xana-stin-kina-mystirio-gia-ton-poy-o-tropos-metadosis-toy-mers",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/thanatiforos-koronoios-xana-stin-kina-mystirio-gia-ton-poy-o-tropos-metadosis-toy-mers",
-      "title": "Θανατηφόρος κορωνοϊός ξανά στην Κίνα: Μυστήριο για τον ΠΟΥ ο τρόπος μετάδοσης του Mers",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/ios-tehniti-noimosini.jpg",
-      "text": "Θανατηφόρος κορωνοϊός ξανά στην Κίνα: Μυστήριο για τον ΠΟΥ ο τρόπος μετάδοσης του Mers",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-23T08:22:08.775Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/thanatiforos-koronoios-xana-stin-kina-mystirio-gia-ton-poy-o-tropos-metadosis-toy-mers",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294304836156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294304836156174",
-          "at": "2026-12-23T08:22:30.285Z"
         }
       }
     }
