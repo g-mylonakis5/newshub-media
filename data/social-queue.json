@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261231070834-news-o-netaniachoy-anakainizei-to-spiti-toy-kai-paramenei-stin-prothypoyrgiki-katoikia-se-xenodocheio-menei-o-aizenkot",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/o-netaniachoy-anakainizei-to-spiti-toy-kai-paramenei-stin-prothypoyrgiki-katoikia-se-xenodocheio-menei-o-aizenkot",
+      "title": "Ο Νετανιάχου ανακαινίζει το σπίτι του και παραμένει στην πρωθυπουργική κατοικία- Σε ξενοδοχείο μένει ο Άιζενκοτ",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/the_netanyahus_mk.jpg",
+      "text": "Ο Νετανιάχου ανακαινίζει το σπίτι του και παραμένει στην πρωθυπουργική κατοικία- Σε ξενοδοχείο μένει ο Άιζενκοτ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-31T07:08:34.799Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kosmos/o-netaniachoy-anakainizei-to-spiti-toy-kai-paramenei-stin-prothypoyrgiki-katoikia-se-xenodocheio-menei-o-aizenkot"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
