@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20261231152152-news-irakleio-anavionei-kai-fetos-to-ethimo-tis-varelas",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/irakleio-anavionei-kai-fetos-to-ethimo-tis-varelas",
+      "title": "Ηράκλειο: Αναβιώνει και φέτος το έθιμο της \"βαρέλας\"",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/30-12/barela.jpg",
+      "text": "Ηράκλειο: Αναβιώνει και φέτος το έθιμο της \"βαρέλας\"",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-31T15:21:52.674Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/irakleio-anavionei-kai-fetos-to-ethimo-tis-varelas"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
