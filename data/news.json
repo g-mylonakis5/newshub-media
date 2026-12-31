@@ -1,5 +1,17 @@
 [
   {
+    "id": "irakleio-ayximeni-i-zitisi-toy-petrelaioy-thermansis-pos-kineitai-i-agora",
+    "title": "Ηράκλειο: Αυξημένη η ζήτηση του πετρελαίου θέρμανσης - Πως κινείται η αγορά",
+    "url": "https://www.newshub.gr/el/kriti/irakleio-ayximeni-i-zitisi-toy-petrelaioy-thermansis-pos-kineitai-i-agora",
+    "date": "2026-12-31T05:06:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/31-12/petrelaio.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/31-12/petrelaio.jpg",
+    "summary": "Αυξημένο ενδιαφέρον για την προμήθεια πετρελαίου θέρμανσης καταγράφεται από τις αρχές του Δεκεμβρίου, με την αγορά να παρουσιάζει έντονη κινητικότητα λόγω τη...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "irakleio-anisychia-apo-tin-ptosi-toy-tziroy-kai-tis-kerdoforias-ti-episimainoyn-oi-emporoi",
     "title": "Ηράκλειο: Ανησυχία από την πτώση του τζίρου και της κερδοφορίας - Τι επισημαίνουν οι έμποροι",
     "url": "https://www.newshub.gr/el/kriti/irakleio-anisychia-apo-tin-ptosi-toy-tziroy-kai-tis-kerdoforias-ti-episimainoyn-oi-emporoi",
@@ -249,7 +261,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/30-12/doryforikes-eikones-ellada.jpg",
     "summary": "Μια ανασκόπηση στις κλιματικές συνθήκες που επικράτησαν καθόλη τη διάρκεια της χρονιάς παρουσιάζει το Meteo Gr και το Climatebook.\r\n\r\nΣτην αναδρομή παρουσιάζ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "vasilopita-115-metron-sto-peristeri-zygizei-11-5-tonoys-kai-moirazei-92-000-kommatia",
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/erakleio-christougenna.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/26-12/erakleio-christougenna.jpg",
     "summary": "Ανοικτά θα είναι αύριο Κυριακή 27 Δεκεμβρίου, τελευταία Κυριακή, του 2026, τα εμπορικά καταστήματα του Ηρακλείου.\r\n\r\nΣύμφωνα με το ωράριο που ανακοίνωσε ο Εμ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "ola-ta-senaria-kai-oi-plirofories-gia-ekloges-stis-7-martioy-kai-neo-eklogiko-nomo",
-    "title": "Όλα τα σενάρια και οι πληροφορίες για εκλογές στις 7 Μαρτίου και νέο εκλογικό νόμο",
-    "url": "https://www.newshub.gr/el/ellada/ola-ta-senaria-kai-oi-plirofories-gia-ekloges-stis-7-martioy-kai-neo-eklogiko-nomo",
-    "date": "2026-12-26T07:40:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/mets.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/26-12/mets.jpg",
-    "summary": "Η πληροφορία ότι ο κ. Μητσοτάκης θα κλείσει τη συζήτηση για άμεση προσφυγή στις κάλπες και θα επαναλάβει την πρόθεσή του να πραγματοποιηθούν οι εκλογές την ά...",
     "author": null,
     "featured": false
   },
