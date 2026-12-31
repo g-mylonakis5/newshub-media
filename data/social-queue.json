@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "20261231071118-news-stochos-kyvernoepithesis-i-google-chaker-ypeklepse-kodika-dyo-montelon-technitis-noimosynis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/tech-hub/stochos-kyvernoepithesis-i-google-chaker-ypeklepse-kodika-dyo-montelon-technitis-noimosynis",
-      "title": "Στόχος κυβερνοεπίθεσης η Google: Χάκερ υπέκλεψε κώδικα δύο μοντέλων τεχνητής νοημοσύνης",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/nkounkl.jpg",
-      "text": "Στόχος κυβερνοεπίθεσης η Google: Χάκερ υπέκλεψε κώδικα δύο μοντέλων τεχνητής νοημοσύνης",
-      "targets": [
-        "facebook"
-      ],
-      "status": "pending",
-      "at": "2026-12-31T07:11:18.454Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/tech-hub/stochos-kyvernoepithesis-i-google-chaker-ypeklepse-kodika-dyo-montelon-technitis-noimosynis"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -30,6 +15,28 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20261231071118-news-stochos-kyvernoepithesis-i-google-chaker-ypeklepse-kodika-dyo-montelon-technitis-noimosynis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/tech-hub/stochos-kyvernoepithesis-i-google-chaker-ypeklepse-kodika-dyo-montelon-technitis-noimosynis",
+      "title": "Στόχος κυβερνοεπίθεσης η Google: Χάκερ υπέκλεψε κώδικα δύο μοντέλων τεχνητής νοημοσύνης",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/nkounkl.jpg",
+      "text": "Στόχος κυβερνοεπίθεσης η Google: Χάκερ υπέκλεψε κώδικα δύο μοντέλων τεχνητής νοημοσύνης",
+      "targets": [
+        "facebook"
+      ],
+      "status": "done",
+      "at": "2026-12-31T07:11:18.454Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/tech-hub/stochos-kyvernoepithesis-i-google-chaker-ypeklepse-kodika-dyo-montelon-technitis-noimosynis",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295397232156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295397232156174",
+          "at": "2026-12-31T07:11:39.725Z"
+        }
+      }
     },
     {
       "id": "20261231071043-news-pethane-o-oikonomologos-pol-zorion-eiche-provlepsei-tin-pagkosmia-oikonomiki-krisi-toy-2008",
@@ -4580,29 +4587,6 @@
           "id": "202690759587075_122294305676156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294305676156174",
           "at": "2026-12-23T08:28:45.715Z"
-        }
-      }
-    },
-    {
-      "id": "20261223082659-news-h-crediabank-elave-tis-epoptikes-egkriseis-gia-tin-exagora-tis-hsbc-malta",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/h-crediabank-elave-tis-epoptikes-egkriseis-gia-tin-exagora-tis-hsbc-malta",
-      "title": "H Crediabank έλαβε τις εποπτικές εγκρίσεις για την εξαγορά της Hsbc Malta",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/crediabank.jpg",
-      "text": "H Crediabank έλαβε τις εποπτικές εγκρίσεις για την εξαγορά της Hsbc Malta",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-23T08:26:59.028Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/h-crediabank-elave-tis-epoptikes-egkriseis-gia-tin-exagora-tis-hsbc-malta",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294305706156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294305706156174",
-          "at": "2026-12-23T08:28:48.275Z"
         }
       }
     }
