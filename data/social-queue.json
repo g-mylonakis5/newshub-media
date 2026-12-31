@@ -1,6 +1,21 @@
 {
   "posts": [
     {
+      "id": "20261231070902-video-7loidu9cU7I",
+      "kind": "video",
+      "ref": "7loidu9cU7I",
+      "title": "Κωνσταντίνος Λουκόπουλος: «Δόγμα Μονρόε» από Τραμπ στη Λ. Αμερική! Κακά μαντάτα για F-35 και S400!",
+      "image": "https://i.ytimg.com/vi/7loidu9cU7I/maxresdefault.jpg",
+      "text": "Κωνσταντίνος Λουκόπουλος: «Δόγμα Μονρόε» από Τραμπ στη Λ. Αμερική! Κακά μαντάτα για F-35 και S400!",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2026-12-31T07:09:02.709Z",
+      "by": ""
+    },
+    {
       "id": "20261231070834-news-o-netaniachoy-anakainizei-to-spiti-toy-kai-paramenei-stin-prothypoyrgiki-katoikia-se-xenodocheio-menei-o-aizenkot",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/kosmos/o-netaniachoy-anakainizei-to-spiti-toy-kai-paramenei-stin-prothypoyrgiki-katoikia-se-xenodocheio-menei-o-aizenkot",
