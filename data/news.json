@@ -1,5 +1,17 @@
 [
   {
+    "id": "irakleio-mpikan-me-aytokinito-ston-pezodromo-tis-dikaiosynis-kai-synelifthisan-oi-astynomikoi-entopisan-kai-kannavi",
+    "title": "Ηράκλειο: Μπήκαν με αυτοκίνητο στον πεζόδρομο της Δικαιοσύνης και συνελήφθησαν-Οι αστυνομικοί εντόπισαν και κάνναβη",
+    "url": "https://www.newshub.gr/el/kriti/irakleio-mpikan-me-aytokinito-ston-pezodromo-tis-dikaiosynis-kai-synelifthisan-oi-astynomikoi-entopisan-kai-kannavi",
+    "date": "2026-12-31T09:32:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/31-12/astuynomia01-3ph.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/31-12/astuynomia01-3ph.jpg",
+    "summary": "Αναστάτωση προκλήθηκε το μεσημέρι της Τετάρτης στο κέντρο του Ηρακλείου, όταν αυτοκίνητο εισήλθε και κινούνταν στον πεζόδρομου της οδού Δικαιοσύνης.\r\n\r\nΤο πε...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "thessaloniki-21chronos-odigoyse-choris-diploma-me-165-chlm-stin-perifereiaki",
     "title": "Θεσσαλονίκη: 21χρονος οδηγούσε χωρίς δίπλωμα με 165 χλμ. στην περιφερειακή",
     "url": "https://www.newshub.gr/el/ellada/thessaloniki-21chronos-odigoyse-choris-diploma-me-165-chlm-stin-perifereiaki",
@@ -141,7 +153,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/31-12/astynomia-peripoliiibg.jpg",
     "summary": "Επιθέσεις σε δύο καταστήματα γνωστής αλυσίδας σούπερ μάρκετ σημειώθηκαν τα ξημερώματα στο Ηράκλειο.\r\n\r\nΣύμφωνα με πληροφορίες, άτομα με καλυμμένα τα χαρακτηρ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "lamia-arpaxan-15-000-eyro-apo-69chroni-paristanontas-toys-astynomikoys",
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/a9be9ad4334a41358153be3997162d2d.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/26-12/a9be9ad4334a41358153be3997162d2d.jpg",
     "summary": "Ένας άνθρωπος έχει χτυπήσει το κεφάλι του και παρουσιάζει εμετούς. Ρωτά ένα chatbot Τεχνητής Νοημοσύνης τι πρέπει να κάνει και παίρνει τη σωστή απάντηση: να ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "ti-agorazoyn-oi-xenoi-apo-tin-ellada-ta-10-trofima-poy-sarosan-stis-exagoges-to-2026",
-    "title": "Τι αγοράζουν οι ξένοι από την Ελλάδα-Τα 10 τρόφιμα που σάρωσαν στις εξαγωγές το 2026",
-    "url": "https://www.newshub.gr/el/oikonomia/ti-agorazoyn-oi-xenoi-apo-tin-ellada-ta-10-trofima-poy-sarosan-stis-exagoges-to-2026",
-    "date": "2026-12-26T12:10:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/26-12/7e913f59689947dd81418c098b38e103.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/26-12/7e913f59689947dd81418c098b38e103.jpg",
-    "summary": "Στο δεκάμηνο του 2025 η αξία των ελληνικών εξαγωγών ελαιόλαδου ήταν κατά 301 εκατ. ευρώ υψηλότερη από εκείνη του γιαουρτιού. Έναν χρόνο αργότερα ο συσχετισμό...",
     "author": null,
     "featured": false
   },
