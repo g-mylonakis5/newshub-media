@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20270101091947-news-antonis-samaras-i-katrakyla-toy-k-mitsotaki-den-echei-teleiomo",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/antonis-samaras-i-katrakyla-toy-k-mitsotaki-den-echei-teleiomo",
+      "title": "Αντώνης Σαμαράς: \"Η κατρακύλα του κ. Μητσοτάκη δεν έχει τελειωμό\"",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/30-12/4716534-1-scaled-1.jpg",
+      "text": "Αντώνης Σαμαράς: \"Η κατρακύλα του κ. Μητσοτάκη δεν έχει τελειωμό\"",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2027-01-01T09:19:47.912Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ellada/antonis-samaras-i-katrakyla-toy-k-mitsotaki-den-echei-teleiomo"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
