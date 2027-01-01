@@ -1,6 +1,38 @@
 {
   "posts": [
     {
+      "id": "20270101183153-news-protochroniatika-minymata-ton-politikon-mitsotakis-faros-antochis-kai-statherotitas-i-ellada-me-to-vlemma-stis-kalpes-i-antipoliteysi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/protochroniatika-minymata-ton-politikon-mitsotakis-faros-antochis-kai-statherotitas-i-ellada-me-to-vlemma-stis-kalpes-i-antipoliteysi",
+      "title": "Πρωτοχρονιάτικα μηνύματα των πολιτικών – Μητσοτάκης: Φάρος αντοχής και σταθερότητας η Ελλάδα – Με το βλέμμα στις κάλπες η αντιπολίτευση",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/31-12/protochroniatika_mynimata.jpg",
+      "text": "Πρωτοχρονιάτικα μηνύματα των πολιτικών – Μητσοτάκης: Φάρος αντοχής και σταθερότητας η Ελλάδα – Με το βλέμμα στις κάλπες η αντιπολίτευση",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2027-01-01T18:31:53.460Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/protochroniatika-minymata-ton-politikon-mitsotakis-faros-antochis-kai-statherotitas-i-ellada-me-to-vlemma-stis-kalpes-i-antipoliteysi"
+    },
+    {
+      "id": "20270101183129-news-syllogikes-symvaseis-ayxiseis-apodochon-gia-chiliades-ergazomenoys-to-2027",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/syllogikes-symvaseis-ayxiseis-apodochon-gia-chiliades-ergazomenoys-to-2027",
+      "title": "Συλλογικές συμβάσεις: Αυξήσεις αποδοχών για χιλιάδες εργαζομένους το 2027",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/31-12/syllogike-symbase.jpg",
+      "text": "Συλλογικές συμβάσεις: Αυξήσεις αποδοχών για χιλιάδες εργαζομένους το 2027",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2027-01-01T18:31:29.671Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/syllogikes-symvaseis-ayxiseis-apodochon-gia-chiliades-ergazomenoys-to-2027"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -15,29 +47,6 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
-    },
-    {
-      "id": "20270101183129-news-syllogikes-symvaseis-ayxiseis-apodochon-gia-chiliades-ergazomenoys-to-2027",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/syllogikes-symvaseis-ayxiseis-apodochon-gia-chiliades-ergazomenoys-to-2027",
-      "title": "Συλλογικές συμβάσεις: Αυξήσεις αποδοχών για χιλιάδες εργαζομένους το 2027",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/31-12/syllogike-symbase.jpg",
-      "text": "Συλλογικές συμβάσεις: Αυξήσεις αποδοχών για χιλιάδες εργαζομένους το 2027",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2027-01-01T18:31:29.671Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/syllogikes-symvaseis-ayxiseis-apodochon-gia-chiliades-ergazomenoys-to-2027",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122295601112156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122295601112156174",
-          "at": "2027-01-01T18:31:48.019Z"
-        }
-      }
     },
     {
       "id": "20270101182131-news-2026-vima-vima-oi-diethneis-exelixeis-mesa-apo-tis-analyseis-podcast",
@@ -4583,6 +4592,29 @@
           "id": "202690759587075_122294565194156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294565194156174",
           "at": "2026-12-25T08:09:40.982Z"
+        }
+      }
+    },
+    {
+      "id": "20261225080820-news-steno-toy-ormoyz-christoygenna-ypo-polemiki-apeili-to-iran-kanei-logo-gia-11-pligenta-ploia-mesa-se-dyo-imeres",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/steno-toy-ormoyz-christoygenna-ypo-polemiki-apeili-to-iran-kanei-logo-gia-11-pligenta-ploia-mesa-se-dyo-imeres",
+      "title": "Στενό του Ορμούζ: Χριστούγεννα υπό πολεμική απειλή  - Το Ιράν κάνει λόγο για 11 πληγέντα πλοία μέσα σε δύο ημέρες",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/stena-ormouz-ok.jpg",
+      "text": "Στενό του Ορμούζ: Χριστούγεννα υπό πολεμική απειλή  - Το Ιράν κάνει λόγο για 11 πληγέντα πλοία μέσα σε δύο ημέρες",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-25T08:08:20.718Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/steno-toy-ormoyz-christoygenna-ypo-polemiki-apeili-to-iran-kanei-logo-gia-11-pligenta-ploia-mesa-se-dyo-imeres",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294565218156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294565218156174",
+          "at": "2026-12-25T08:09:43.080Z"
         }
       }
     }
