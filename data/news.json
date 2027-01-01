@@ -1,5 +1,29 @@
 [
   {
+    "id": "gaza-toylachiston-18-nekroi-apo-israilines-epitheseis-tin-protochronia",
+    "title": "Γάζα: Τουλάχιστον 18 νεκροί από ισραηλινές επιθέσεις την Πρωτοχρονιά",
+    "url": "https://www.newshub.gr/el/geopolitiki/gaza-toylachiston-18-nekroi-apo-israilines-epitheseis-tin-protochronia",
+    "date": "2027-01-01T15:30:00.000Z",
+    "category": "Γεωπολιτική",
+    "image_large": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/gaza-1200x675.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/1-1/gaza-1200x675.jpg",
+    "summary": "Σε επιθέσεις που εξαπέλυσε το Ισραήλ στη Λωρίδα της Γάζας την Τετάρτη (01.01.2027), έχασαν τη ζωή τους τουλάχιστον 18 άνθρωποι. Πρόκειται για τον βαρύτερο ημ...",
+    "author": null,
+    "featured": false
+  },
+  {
+    "id": "panagiotis-koynadis-efyge-apo-ti-zoi-o-spoydaios-meletitis-kai-fylakas-tis-mnimis-toy-rempetikoy-tragoydioy",
+    "title": "Παναγιώτης Κουνάδης: Έφυγε από τη ζωή ο σπουδαίος μελετητής και «φύλακας της μνήμης» του ρεμπέτικου τραγουδιού",
+    "url": "https://www.newshub.gr/el/ellada/panagiotis-koynadis-efyge-apo-ti-zoi-o-spoydaios-meletitis-kai-fylakas-tis-mnimis-toy-rempetikoy-tragoydioy",
+    "date": "2027-01-01T15:20:00.000Z",
+    "category": "Ελλάδα",
+    "image_large": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/panagiotis12.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/1-1/panagiotis12.jpg",
+    "summary": "Έφυγε από τη ζωή σήμερα, ανήμερα την Πρωτοχρονιά του 2027, σε ηλικία 84 ετών, ο Παναγιώτης Κουνάδης, ένας από τους σημαντικότερους ερευνητές και μελετητές το...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "kriti-podariko-me-38-metanastes-notia-tis-gaydoy",
     "title": "Κρήτη: \"Ποδαρικό\" με 38 μετανάστες νότια της Γαύδου",
     "url": "https://www.newshub.gr/el/kriti/kriti-podariko-me-38-metanastes-notia-tis-gaydoy",
@@ -7216,30 +7240,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/bans.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/27-12/bans.jpg",
     "summary": "Μια νέα διπλωματική προσπάθεια για την αποκλιμάκωση της έντασης με το Ιράν φέρεται να επιχείρησε η κυβέρνηση του Ντόναλντ Τραμπ.\r\n\r\nΣύμφωνα με δημοσίευμα του...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "nea-seismiki-donisi-anamesa-stin-kriti-kai-tin-kaso-entasis-4-8-vathmon-tis-klimakas-richter",
-    "title": "Νέα σεισμική δόνηση ανάμεσα στην Κρήτη και την Κάσο- Έντασης 4,8 βαθμών της κλίμακας Ρίχτερ",
-    "url": "https://www.newshub.gr/el/ellada/nea-seismiki-donisi-anamesa-stin-kriti-kai-tin-kaso-entasis-4-8-vathmon-tis-klimakas-richter",
-    "date": "2026-12-27T21:23:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/seismos.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/27-12/seismos.jpg",
-    "summary": "Νέα σεισμική δόνηση σημειώθηκε σήμερα το βράδυ στη θαλάσσια περιοχή ανάμεσα στην Κρήτη και την Κάσο.\r\n\r\nΣύμφωνα με το Γεωδυναμικό Ινστιτούτο, ο σεισμός είχε ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "israil-o-proin-ekprosopos-toy-stratoy-ntaniel-chagkari-analamvanei-ekprosopos-typoy-tis-kyvernisis-aizenkot-oi-armodiotites-sti-nea-thesi",
-    "title": "Ισραήλ: Ο πρώην εκπρόσωπος του στρατού, Ντάνιελ Χαγκάρι, αναλαμβάνει εκπρόσωπος Τύπου της κυβέρνησης Άιζενκοτ - Οι αρμοδιότητες στη νέα θέση",
-    "url": "https://www.newshub.gr/el/geopolitiki/israil-o-proin-ekprosopos-toy-stratoy-ntaniel-chagkari-analamvanei-ekprosopos-typoy-tis-kyvernisis-aizenkot-oi-armodiotites-sti-nea-thesi",
-    "date": "2026-12-27T21:13:00.000Z",
-    "category": "Γεωπολιτική",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/hagari.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/27-12/hagari.jpg",
-    "summary": "Μία θέση στην ισραηλινή κυβέρνηση αναλαμβάνει ο Ντάνιελ Χαγκάρι, πρώην εκπρόσωπος του στρατού κατά τη διάρκεια του πολέμου στη Γάζα.\r\n\r\nΣύμφωνα με ανακοίνωση...",
     "author": null,
     "featured": false
   },
