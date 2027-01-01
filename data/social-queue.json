@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20270101122246-news-sempastian-lekorni-i-gallia-antimetopi-me-aney-proigoymenoy-kyvernoepitheseis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/sempastian-lekorni-i-gallia-antimetopi-me-aney-proigoymenoy-kyvernoepitheseis",
+      "title": "Σεμπαστιάν Λεκορνί: Η Γαλλία αντιμέτωπη με «άνευ προηγουμένου» κυβερνοεπιθέσεις",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/30-12/lekorni.jpg",
+      "text": "Σεμπαστιάν Λεκορνί: Η Γαλλία αντιμέτωπη με «άνευ προηγουμένου» κυβερνοεπιθέσεις",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2027-01-01T12:22:46.909Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/sempastian-lekorni-i-gallia-antimetopi-me-aney-proigoymenoy-kyvernoepitheseis"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
