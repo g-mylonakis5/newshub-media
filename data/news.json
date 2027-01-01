@@ -1,5 +1,29 @@
 [
   {
+    "id": "protochroniatika-ethima-alla-xechasmena-ki-alla-paramenoyn-zontana-stin-kriti",
+    "title": "Πρωτοχρονιάτικα έθιμα: Άλλα ξεχασμένα κι άλλα παραμένουν \"ζωντανά\" στην Κρήτη",
+    "url": "https://www.newshub.gr/el/kriti/protochroniatika-ethima-alla-xechasmena-ki-alla-paramenoyn-zontana-stin-kriti",
+    "date": "2027-01-01T06:30:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/mistikakipou_askeletoura-1.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/1-1/mistikakipou_askeletoura-1.jpg",
+    "summary": "Η Πρωτοχρονιά στην Κρήτη είναι γεμάτη παραδόσεις που φέρνουν τύχη, ευτυχία και οικογενειακή θαλπωρή.\r\n\r\nΤο έθιμο του κουβαλήματος του νερού και της πέτρας απ...",
+    "author": null,
+    "featured": false
+  },
+  {
+    "id": "to-podariko-se-ekav-kai-pyrosvestiki",
+    "title": "Το «ποδαρικό» σε ΕΚΑΒ και Πυροσβεστική",
+    "url": "https://www.newshub.gr/el/kriti/to-podariko-se-ekav-kai-pyrosvestiki",
+    "date": "2027-01-01T06:16:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/ekab-brady.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/1-1/ekab-brady.jpg",
+    "summary": "Διασώστες, πυροσβέστες, αστυνομικοί και το προσωπικό των υπηρεσιών έκτακτης ανάγκης έκαναν αλλαγή χρόνου στο&hellip; καθήκον για την ασφάλεια και την εξυπηρέ...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "giorgos-ayfantis-den-mporei-to-kratos-dikaioy-na-paraviazetai-apo-diafores-families-podcast",
     "title": "Γιώργος Αϋφαντής: «Δεν μπορεί το Κράτος Δικαίου να παραβιάζεται από διάφορες φαμίλιες! (podcast)",
     "url": "https://www.newshub.gr/el/geopolitiki/giorgos-ayfantis-den-mporei-to-kratos-dikaioy-na-paraviazetai-apo-diafores-families-podcast",
@@ -8,6 +32,18 @@
     "image_large": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/newshub.gr-binteo-3.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/1-1/newshub.gr-binteo-3.jpg",
     "summary": "Τεράστια διπλωματική ήττα της Ελλάδας με τα Τουρκικά F-35\r\n\r\nΔριμεία επίθεση στην κυβερνητική πολιτική &mdash;τόσο στο εσωτερικό μέτωπο των θεσμών όσο και στ...",
+    "author": null,
+    "featured": false
+  },
+  {
+    "id": "fotia-se-spiti-sto-arkalochori-allagi-chronias-sto-kathikon-ekanan-oi-pyrosvestes-toy-irakleioy",
+    "title": "Φωτιά σε σπίτι στο Αρκαλοχώρι –Αλλαγή χρονιάς στο καθήκον έκαναν οι πυροσβέστες του Ηρακλείου",
+    "url": "https://www.newshub.gr/el/kriti/fotia-se-spiti-sto-arkalochori-allagi-chronias-sto-kathikon-ekanan-oi-pyrosvestes-toy-irakleioy",
+    "date": "2027-01-01T06:13:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/pyrosbestikh-brady.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/1-1/pyrosbestikh-brady.jpg",
+    "summary": "Έντονη ήταν η κινητοποίηση της πυροσβεστικής λίγη ώρα πριν την έλευση του νέου έτους εξαιτίας φωτιάς που σημειώθηκε σε σπίτι.\r\n\r\nΣύμφωνα με πληροφορίες του n...",
     "author": null,
     "featured": true
   },
@@ -7204,42 +7240,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/sklavenitis-supermarket5-1-1200x675nt.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/27-12/sklavenitis-supermarket5-1-1200x675nt.jpg",
     "summary": "Σε λειτουργία βρίσκεται ξανά το ηλεκτρονικό κατάστημα του Σκλαβενίτη, μετά την κυβερνοεπίθεση που δέχθηκε στις 24 Δεκεμβρίου και είχε ως αποτέλεσμα να τεθεί ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "i-iera-mitropoli-arkalochorioy-kastelioy-kai-viannoy-vraveyse-dimosiografoys-me-katagogi-apo-tin-periochi-foto",
-    "title": "Η Ιερά Μητρόπολη Αρκαλοχωρίου, Καστελίου και Βιάννου βράβευσε δημοσιογράφους με καταγωγή από την περιοχή (Φωτο)",
-    "url": "https://www.newshub.gr/el/kriti/i-iera-mitropoli-arkalochorioy-kastelioy-kai-viannoy-vraveyse-dimosiografoys-me-katagogi-apo-tin-periochi-foto",
-    "date": "2026-12-27T11:30:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/958205225_1890916125578405_3081931683780871218_n.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/27-12/958205225_1890916125578405_3081931683780871218_n.jpg",
-    "summary": "Τους δημοσιογράφους με καταγωγή από την ευρύτερη περιοχή της εκκλησιαστικής της περιφέρειας τίμησε η Ιερά Μητρόπολη Αρκαλοχωρίου, Καστελίου και Βιάννου, σε ε...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "synechizontai-oi-eortastikes-ekdiloseis-tis-depanal-a-e-sto-parko-mas",
-    "title": "Συνεχίζονται οι εορταστικές εκδηλώσεις της ΔΕΠΑΝΑΛ Α.Ε. στο \"ΠΑΡΚΟ ΜΑΣ\"",
-    "url": "https://www.newshub.gr/el/kriti/synechizontai-oi-eortastikes-ekdiloseis-tis-depanal-a-e-sto-parko-mas",
-    "date": "2026-12-27T11:20:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/parko-giortino.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/27-12/parko-giortino.jpg",
-    "summary": "Συνεχίζονται οι εορταστικές εκδηλώσεις της ΔΕΠΑΝΑΛ Α.Ε. για μικρούς και μεγάλους στον χώρο του αναψυκτηρίου, στο Πάρκο Γεωργιάδη.\r\n\r\nΟι φετινές γιορτές στο &...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "tragodia-sto-kameroyn-toylachiston-ennea-nekroi-se-podopatima-prin-apo-synaylia",
-    "title": "Τραγωδία στο Καμερούν: Τουλάχιστον εννέα νεκροί σε ποδοπάτημα πριν από συναυλία",
-    "url": "https://www.newshub.gr/el/kosmos/tragodia-sto-kameroyn-toylachiston-ennea-nekroi-se-podopatima-prin-apo-synaylia",
-    "date": "2026-12-27T11:10:00.000Z",
-    "category": "Κόσμος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/stigmiotypo-othones-2026-12-27-082434.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/27-12/stigmiotypo-othones-2026-12-27-082434.jpg",
-    "summary": "Τουλάχιστον εννέα άνθρωποι ποδοπατήθηκαν μέχρι θανάτου έξω από γήπεδο στην πρωτεύουσα του Καμερούν, πριν από την έναρξη συναυλίας του γάλλου ράπερ Τιακολά (T...",
     "author": null,
     "featured": false
   },
