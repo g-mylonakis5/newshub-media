@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20270101092339-news-meteo-gr-climatebook-i-ellada-toy-2026-opos-tin-kategrapsan-oi-doryforoi-dodeka-sygklonistikes-eikones-oi-treis-apo-kriti",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/meteo-gr-climatebook-i-ellada-toy-2026-opos-tin-kategrapsan-oi-doryforoi-dodeka-sygklonistikes-eikones-oi-treis-apo-kriti",
-      "title": "Meteo.gr & Climatebook: Η Ελλάδα του 2026 όπως την κατέγραψαν οι δορυφόροι – Δώδεκα συγκλονιστικές εικόνες, οι τρεις από Κρήτη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/30-12/doryforikes-eikones-ellada.jpg",
-      "text": "Meteo.gr & Climatebook: Η Ελλάδα του 2026 όπως την κατέγραψαν οι δορυφόροι – Δώδεκα συγκλονιστικές εικόνες, οι τρεις από Κρήτη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2027-01-01T09:23:39.186Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kriti/meteo-gr-climatebook-i-ellada-toy-2026-opos-tin-kategrapsan-oi-doryforoi-dodeka-sygklonistikes-eikones-oi-treis-apo-kriti"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20270101092339-news-meteo-gr-climatebook-i-ellada-toy-2026-opos-tin-kategrapsan-oi-doryforoi-dodeka-sygklonistikes-eikones-oi-treis-apo-kriti",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/meteo-gr-climatebook-i-ellada-toy-2026-opos-tin-kategrapsan-oi-doryforoi-dodeka-sygklonistikes-eikones-oi-treis-apo-kriti",
+      "title": "Meteo.gr & Climatebook: Η Ελλάδα του 2026 όπως την κατέγραψαν οι δορυφόροι – Δώδεκα συγκλονιστικές εικόνες, οι τρεις από Κρήτη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/30-12/doryforikes-eikones-ellada.jpg",
+      "text": "Meteo.gr & Climatebook: Η Ελλάδα του 2026 όπως την κατέγραψαν οι δορυφόροι – Δώδεκα συγκλονιστικές εικόνες, οι τρεις από Κρήτη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2027-01-01T09:23:39.186Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kriti/meteo-gr-climatebook-i-ellada-toy-2026-opos-tin-kategrapsan-oi-doryforoi-dodeka-sygklonistikes-eikones-oi-treis-apo-kriti",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295547712156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295547712156174",
+          "at": "2027-01-01T09:23:55.075Z"
+        }
+      }
     },
     {
       "id": "20270101092248-news-kodikoi-taxisnet-ypochreotiki-allagi-gia-oloys-toys-forologoymenoys-pote-xekina-poia-i-diadikasia",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122294419292156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294419292156174",
           "at": "2026-12-24T05:12:13.329Z"
-        }
-      }
-    },
-    {
-      "id": "20261224051004-news-to-minyma-toy-archiepiskopoy-kritis-k-eygenioy-gia-ta-christoygenna",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/to-minyma-toy-archiepiskopoy-kritis-k-eygenioy-gia-ta-christoygenna",
-      "title": "Το μήνυμα του Αρχιεπισκόπου Κρήτης κ. Ευγενίου για τα Χριστούγεννα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/euge.jpg",
-      "text": "Το μήνυμα του Αρχιεπισκόπου Κρήτης κ. Ευγενίου για τα Χριστούγεννα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-24T05:10:04.255Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/to-minyma-toy-archiepiskopoy-kritis-k-eygenioy-gia-ta-christoygenna",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294419304156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294419304156174",
-          "at": "2026-12-24T05:12:16.159Z"
         }
       }
     }
