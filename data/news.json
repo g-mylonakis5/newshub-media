@@ -1,5 +1,17 @@
 [
   {
+    "id": "rodi-kremmydi-kai-vasilopita-ta-protochroniatika-ethima-poy-epimenoyn-ston-chrono",
+    "title": "Ρόδι, κρεμμύδι και βασιλόπιτα: Τα πρωτοχρονιάτικα έθιμα που επιμένουν στον χρόνο",
+    "url": "https://www.newshub.gr/el/istoria-politismos/rodi-kremmydi-kai-vasilopita-ta-protochroniatika-ethima-poy-epimenoyn-ston-chrono",
+    "date": "2027-01-01T05:27:00.000Z",
+    "category": "Ιστορία",
+    "image_large": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/phbbb.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/1-1/phbbb.jpg",
+    "summary": "Κάθε αλλαγή του χρόνου συνοδεύεται από ευχές, οικογενειακές συγκεντρώσεις και μικρές τελετουργίες που επαναλαμβάνονται σχεδόν μηχανικά από γενιά σε γενιά. Έν...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "se-istoriko-ypsilo-oi-times-katoikion",
     "title": "Σε ιστορικό υψηλό οι τιμές κατοικιών",
     "url": "https://www.newshub.gr/el/oikonomia/se-istoriko-ypsilo-oi-times-katoikion",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/1-1/akineta-dromos.jpg",
     "summary": "Νέα ιστορικά υψηλά καταγράφουν οι τιμές πώλησης κατοικιών στα δύο μεγάλα αστικά κέντρα, έχοντας προ πολλού ξεπεράσει το επίπεδο στο οποίο βρίσκονταν το 2010,...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "giati-peftei-i-timi-toy-ladioy-den-kalyptei-oyte-ta-exoda-ton-paragogon",
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/w08-132043w1163632tanker.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/27-12/w08-132043w1163632tanker.jpg",
     "summary": "Δεξαμενόπλοιο ανέφερε ότι χτυπήθηκε από άγνωστο βλήμα σε απόσταση 69 ναυτικών μιλίων βορειοανατολικά του Τζουμπάιλ της Σαουδικής Αραβίας, όπως ανακοίνωσε σήμ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "erymanthos-achaias-aisio-telos-gia-toys-pente-oreivates-entopistikan-se-katafygio",
-    "title": "Ερύμανθος Αχαΐας: Αίσιο τέλος για τους πέντε ορειβάτες-Εντοπίστηκαν σε καταφύγιο",
-    "url": "https://www.newshub.gr/el/ellada/erymanthos-achaias-aisio-telos-gia-toys-pente-oreivates-entopistikan-se-katafygio",
-    "date": "2026-12-27T10:00:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/pyrosvestikibor.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/27-12/pyrosvestikibor.jpg",
-    "summary": "Τέλος έλαβε τις πρώτες πρωινές ώρες η αγωνία για τους πέντε ορειβάτες που είχαν μεταβεί για πεζοπορία στον Ερύμανθο Αχαΐας και με τους οποίους είχε χαθεί η ε...",
     "author": null,
     "featured": false
   },
