@@ -1,5 +1,29 @@
 [
   {
+    "id": "kriti-kai-deyteri-epicheirisi-diasosis-metanaston-animera-tis-protochronias",
+    "title": "Κρήτη: Και δεύτερη επιχείρηση διάσωσης μεταναστών ανήμερα της Πρωτοχρονιάς",
+    "url": "https://www.newshub.gr/el/kriti/kriti-kai-deyteri-epicheirisi-diasosis-metanaston-animera-tis-protochronias",
+    "date": "2027-01-01T17:00:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/metanastes-1bgd.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/1-1/metanastes-1bgd.jpg",
+    "summary": "Με δύο επιχειρήσεις διάσωσης μεταναστών έκανε ποδαρικό ο 2027 στα νότια της Κρήτης, καθώς ανήμερα της Πρωτοχρονιάς καταγράφηκε και δεύτερο περιστατικό, με τη...",
+    "author": null,
+    "featured": true
+  },
+  {
+    "id": "fpa-se-poia-proionta-meionetai-apo-simera-apo-to-24-sto-13",
+    "title": "ΦΠΑ: Σε ποια προϊόντα μειώνεται από σήμερα από το 24% στο 13%",
+    "url": "https://www.newshub.gr/el/oikonomia/fpa-se-poia-proionta-meionetai-apo-simera-apo-to-24-sto-13",
+    "date": "2027-01-01T16:52:00.000Z",
+    "category": "Οικονομία",
+    "image_large": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/super_market_shutterstock-7-768x480.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/1-1/super_market_shutterstock-7-768x480.jpg",
+    "summary": "Έρχεται μείωση στον ΦΠΑ σε βασικά προϊόντα προσωπικής υγιεινής από σήμερα (1.1.2027) καθώς η φορολογική επιβάρυνση υποχωρεί από το 24% στο 13% για συγκεκριμέ...",
+    "author": null,
+    "featured": false
+  },
+  {
     "id": "neos-proponitis-tis-mpartselona-o-paolo-gkalmpiati",
     "title": "Νέος προπονητής της Μπαρτσελόνα ο Πάολο Γκαλμπιάτι",
     "url": "https://www.newshub.gr/el/athlitika/neos-proponitis-tis-mpartselona-o-paolo-gkalmpiati",
@@ -153,7 +177,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/1-1/voak.jpg",
     "summary": "Η υλοποίηση δύο έργων στο Δήμο Χερσονήσου, τα οποία συνδέονται άμεσα με την κατασκευή του νέου Βόρειου Οδικού Άξονα, όπως είναι λογικό απασχολούν όλη την τοπ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "to-iran-diapseydei-oti-pareiche-stratiotiki-voitheia-stin-koyva",
@@ -7212,30 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/lotzia-ds-piso.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/27-12/lotzia-ds-piso.jpg",
     "summary": "Διπλή συνεδρίαση του Δημοτικού Συμβουλίου Ηρακλείου θα πραγματοποιηθεί σημερα. Στις 15:00 θα ξεκινήσει η τακτική συνεδρίαση του Δημοτικού Συμβουλίου με&...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "kina-i-enosi-chrimatistiriakon-etaireion-zita-syntonismeni-stirixi-tis-agoras",
-    "title": "Κίνα: Η Ένωση Χρηματιστηριακών Εταιρειών ζητά συντονισμένη στήριξη της αγοράς",
-    "url": "https://www.newshub.gr/el/oikonomia/kina-i-enosi-chrimatistiriakon-etaireion-zita-syntonismeni-stirixi-tis-agoras",
-    "date": "2026-12-28T05:43:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/erphnphg.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/28-12/erphnphg.jpg",
-    "summary": "Έκθεση της Ένωσης Χρηματιστηριακών Εταιρειών της Κίνας προτείνει στενότερο συντονισμό μεταξύ των κρατικά υποστηριζόμενων ταμείων σταθεροποίησης και των μηχαν...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "ptiseis-gia-ligoteroys-to-2027-ayxiseis-eos-20-stoys-aeroporikoys-nayloys",
-    "title": "Πτήσεις για λιγότερους το 2027 – Αυξήσεις έως 20% στους αεροπορικούς ναύλους",
-    "url": "https://www.newshub.gr/el/oikonomia/ptiseis-gia-ligoteroys-to-2027-ayxiseis-eos-20-stoys-aeroporikoys-nayloys",
-    "date": "2026-12-28T05:34:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/aeroplanno.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/28-12/aeroplanno.jpg",
-    "summary": "Έπειτα από αρκετά χρόνια υψηλού πληθωρισμού, οι καταναλωτές έχουν συνηθίσει να βρίσκονται αντιμέτωποι με ανατιμήσεις. Το 2027, ωστόσο, ενδέχεται να φέρει πολ...",
     "author": null,
     "featured": false
   },
