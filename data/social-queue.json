@@ -1,38 +1,6 @@
 {
   "posts": [
     {
-      "id": "20270101184441-news-koritsaki-toy-proto-paidi-toy-2027-poy-gennithike-stin-kriti",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/koritsaki-toy-proto-paidi-toy-2027-poy-gennithike-stin-kriti",
-      "title": "Κοριτσάκι του πρώτο παιδί του 2027 που γεννήθηκε στην Κρήτη",
-      "image": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/virvoreanu-laurentiu-baby-2032302_1920.jpg",
-      "text": "Κοριτσάκι του πρώτο παιδί του 2027 που γεννήθηκε στην Κρήτη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2027-01-01T18:44:41.689Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/koritsaki-toy-proto-paidi-toy-2027-poy-gennithike-stin-kriti"
-    },
-    {
-      "id": "20270101184408-news-sfakia-efyge-apo-ti-zoi-o-papa-nikolas-papadosifos-syllypitiria-toy-dimarchoy-i-zervoy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/sfakia-efyge-apo-ti-zoi-o-papa-nikolas-papadosifos-syllypitiria-toy-dimarchoy-i-zervoy",
-      "title": "Σφακιά: «Έφυγε» από τη ζωή ο παπά Νικόλας Παπαδόσηφος – Συλλυπητήρια του δημάρχου Ι. Ζερβού",
-      "image": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/990207547_1618645180288125_7549221240462481834_n.jpg",
-      "text": "Σφακιά: «Έφυγε» από τη ζωή ο παπά Νικόλας Παπαδόσηφος – Συλλυπητήρια του δημάρχου Ι. Ζερβού",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2027-01-01T18:44:08.579Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/sfakia-efyge-apo-ti-zoi-o-papa-nikolas-papadosifos-syllypitiria-toy-dimarchoy-i-zervoy"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -47,6 +15,52 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20270101184441-news-koritsaki-toy-proto-paidi-toy-2027-poy-gennithike-stin-kriti",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/koritsaki-toy-proto-paidi-toy-2027-poy-gennithike-stin-kriti",
+      "title": "Κοριτσάκι του πρώτο παιδί του 2027 που γεννήθηκε στην Κρήτη",
+      "image": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/virvoreanu-laurentiu-baby-2032302_1920.jpg",
+      "text": "Κοριτσάκι του πρώτο παιδί του 2027 που γεννήθηκε στην Κρήτη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2027-01-01T18:44:41.689Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/koritsaki-toy-proto-paidi-toy-2027-poy-gennithike-stin-kriti",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295603548156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295603548156174",
+          "at": "2027-01-01T18:44:57.403Z"
+        }
+      }
+    },
+    {
+      "id": "20270101184408-news-sfakia-efyge-apo-ti-zoi-o-papa-nikolas-papadosifos-syllypitiria-toy-dimarchoy-i-zervoy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/sfakia-efyge-apo-ti-zoi-o-papa-nikolas-papadosifos-syllypitiria-toy-dimarchoy-i-zervoy",
+      "title": "Σφακιά: «Έφυγε» από τη ζωή ο παπά Νικόλας Παπαδόσηφος – Συλλυπητήρια του δημάρχου Ι. Ζερβού",
+      "image": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/990207547_1618645180288125_7549221240462481834_n.jpg",
+      "text": "Σφακιά: «Έφυγε» από τη ζωή ο παπά Νικόλας Παπαδόσηφος – Συλλυπητήρια του δημάρχου Ι. Ζερβού",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2027-01-01T18:44:08.579Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/sfakia-efyge-apo-ti-zoi-o-papa-nikolas-papadosifos-syllypitiria-toy-dimarchoy-i-zervoy",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295603572156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295603572156174",
+          "at": "2027-01-01T18:45:00.257Z"
+        }
+      }
     },
     {
       "id": "20270101184217-news-varies-kampanes-gia-agrotes-kai-epaggelmaties-mesa-sto-neo-etos-erchontai-tsoychtera-prostima-gia-to-psifiako-deltio-apostolis",
@@ -4569,52 +4583,6 @@
           "id": "202690759587075_122294572418156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294572418156174",
           "at": "2026-12-25T09:42:11.034Z"
-        }
-      }
-    },
-    {
-      "id": "20261225093730-news-mploko-tis-aade-se-konteiner-me-ekatontades-paidika-paichnidia-apo-tin-kina-choris-simansi-ce",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/mploko-tis-aade-se-konteiner-me-ekatontades-paidika-paichnidia-apo-tin-kina-choris-simansi-ce",
-      "title": "Μπλόκο της ΑΑΔΕ σε κοντέινερ με εκατοντάδες παιδικά παιχνίδια από την Κίνα χωρίς σήμανση Ce",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/maketa-astinomiko-3.jpg",
-      "text": "Μπλόκο της ΑΑΔΕ σε κοντέινερ με εκατοντάδες παιδικά παιχνίδια από την Κίνα χωρίς σήμανση Ce",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-25T09:37:30.050Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/mploko-tis-aade-se-konteiner-me-ekatontades-paidika-paichnidia-apo-tin-kina-choris-simansi-ce",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294572076156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294572076156174",
-          "at": "2026-12-25T09:37:52.258Z"
-        }
-      }
-    },
-    {
-      "id": "20261225093623-news-o-dimitriadis-i-oxeia-politiki-sygkroysi-kai-oi-stratigikes-poy-deichnoyn-kalpes",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/o-dimitriadis-i-oxeia-politiki-sygkroysi-kai-oi-stratigikes-poy-deichnoyn-kalpes",
-      "title": "Ο «Δημητριάδης», η οξεία πολιτική σύγκρουση και οι στρατηγικές που δείχνουν κάλπες",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/demm.jpg",
-      "text": "Ο «Δημητριάδης», η οξεία πολιτική σύγκρουση και οι στρατηγικές που δείχνουν κάλπες",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-25T09:36:23.482Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/o-dimitriadis-i-oxeia-politiki-sygkroysi-kai-oi-stratigikes-poy-deichnoyn-kalpes",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294571992156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294571992156174",
-          "at": "2026-12-25T09:36:45.470Z"
         }
       }
     }
