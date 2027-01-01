@@ -1,54 +1,6 @@
 {
   "posts": [
     {
-      "id": "20270101183211-news-to-israil-exetazei-xana-ton-diadromo-indias-mesis-anatolis-pros-tin-eyropi-sto-epikentro-kai-i-ilektriki-diasyndesi-elladas-kyproy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/to-israil-exetazei-xana-ton-diadromo-indias-mesis-anatolis-pros-tin-eyropi-sto-epikentro-kai-i-ilektriki-diasyndesi-elladas-kyproy",
-      "title": "Το Ισραήλ εξετάζει ξανά τον διάδρομο Ινδίας-Μέσης Ανατολής προς την Ευρώπη –Στο επίκεντρο και η ηλεκτρική διασύνδεση Ελλάδας, Κύπρου",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/31-12/screenshot-2026-12-31-210934.jpg",
-      "text": "Το Ισραήλ εξετάζει ξανά τον διάδρομο Ινδίας-Μέσης Ανατολής προς την Ευρώπη –Στο επίκεντρο και η ηλεκτρική διασύνδεση Ελλάδας, Κύπρου",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2027-01-01T18:32:11.093Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/to-israil-exetazei-xana-ton-diadromo-indias-mesis-anatolis-pros-tin-eyropi-sto-epikentro-kai-i-ilektriki-diasyndesi-elladas-kyproy"
-    },
-    {
-      "id": "20270101183153-news-protochroniatika-minymata-ton-politikon-mitsotakis-faros-antochis-kai-statherotitas-i-ellada-me-to-vlemma-stis-kalpes-i-antipoliteysi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/protochroniatika-minymata-ton-politikon-mitsotakis-faros-antochis-kai-statherotitas-i-ellada-me-to-vlemma-stis-kalpes-i-antipoliteysi",
-      "title": "Πρωτοχρονιάτικα μηνύματα των πολιτικών – Μητσοτάκης: Φάρος αντοχής και σταθερότητας η Ελλάδα – Με το βλέμμα στις κάλπες η αντιπολίτευση",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/31-12/protochroniatika_mynimata.jpg",
-      "text": "Πρωτοχρονιάτικα μηνύματα των πολιτικών – Μητσοτάκης: Φάρος αντοχής και σταθερότητας η Ελλάδα – Με το βλέμμα στις κάλπες η αντιπολίτευση",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2027-01-01T18:31:53.460Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/protochroniatika-minymata-ton-politikon-mitsotakis-faros-antochis-kai-statherotitas-i-ellada-me-to-vlemma-stis-kalpes-i-antipoliteysi"
-    },
-    {
-      "id": "20270101183129-news-syllogikes-symvaseis-ayxiseis-apodochon-gia-chiliades-ergazomenoys-to-2027",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/syllogikes-symvaseis-ayxiseis-apodochon-gia-chiliades-ergazomenoys-to-2027",
-      "title": "Συλλογικές συμβάσεις: Αυξήσεις αποδοχών για χιλιάδες εργαζομένους το 2027",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/31-12/syllogike-symbase.jpg",
-      "text": "Συλλογικές συμβάσεις: Αυξήσεις αποδοχών για χιλιάδες εργαζομένους το 2027",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2027-01-01T18:31:29.671Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/syllogikes-symvaseis-ayxiseis-apodochon-gia-chiliades-ergazomenoys-to-2027"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -63,6 +15,75 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20270101183211-news-to-israil-exetazei-xana-ton-diadromo-indias-mesis-anatolis-pros-tin-eyropi-sto-epikentro-kai-i-ilektriki-diasyndesi-elladas-kyproy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/to-israil-exetazei-xana-ton-diadromo-indias-mesis-anatolis-pros-tin-eyropi-sto-epikentro-kai-i-ilektriki-diasyndesi-elladas-kyproy",
+      "title": "Το Ισραήλ εξετάζει ξανά τον διάδρομο Ινδίας-Μέσης Ανατολής προς την Ευρώπη –Στο επίκεντρο και η ηλεκτρική διασύνδεση Ελλάδας, Κύπρου",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/31-12/screenshot-2026-12-31-210934.jpg",
+      "text": "Το Ισραήλ εξετάζει ξανά τον διάδρομο Ινδίας-Μέσης Ανατολής προς την Ευρώπη –Στο επίκεντρο και η ηλεκτρική διασύνδεση Ελλάδας, Κύπρου",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2027-01-01T18:32:11.093Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/to-israil-exetazei-xana-ton-diadromo-indias-mesis-anatolis-pros-tin-eyropi-sto-epikentro-kai-i-ilektriki-diasyndesi-elladas-kyproy",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295601304156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295601304156174",
+          "at": "2027-01-01T18:32:51.079Z"
+        }
+      }
+    },
+    {
+      "id": "20270101183153-news-protochroniatika-minymata-ton-politikon-mitsotakis-faros-antochis-kai-statherotitas-i-ellada-me-to-vlemma-stis-kalpes-i-antipoliteysi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/protochroniatika-minymata-ton-politikon-mitsotakis-faros-antochis-kai-statherotitas-i-ellada-me-to-vlemma-stis-kalpes-i-antipoliteysi",
+      "title": "Πρωτοχρονιάτικα μηνύματα των πολιτικών – Μητσοτάκης: Φάρος αντοχής και σταθερότητας η Ελλάδα – Με το βλέμμα στις κάλπες η αντιπολίτευση",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/31-12/protochroniatika_mynimata.jpg",
+      "text": "Πρωτοχρονιάτικα μηνύματα των πολιτικών – Μητσοτάκης: Φάρος αντοχής και σταθερότητας η Ελλάδα – Με το βλέμμα στις κάλπες η αντιπολίτευση",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2027-01-01T18:31:53.460Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/protochroniatika-minymata-ton-politikon-mitsotakis-faros-antochis-kai-statherotitas-i-ellada-me-to-vlemma-stis-kalpes-i-antipoliteysi",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295601322156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295601322156174",
+          "at": "2027-01-01T18:32:54.184Z"
+        }
+      }
+    },
+    {
+      "id": "20270101183129-news-syllogikes-symvaseis-ayxiseis-apodochon-gia-chiliades-ergazomenoys-to-2027",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/syllogikes-symvaseis-ayxiseis-apodochon-gia-chiliades-ergazomenoys-to-2027",
+      "title": "Συλλογικές συμβάσεις: Αυξήσεις αποδοχών για χιλιάδες εργαζομένους το 2027",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/31-12/syllogike-symbase.jpg",
+      "text": "Συλλογικές συμβάσεις: Αυξήσεις αποδοχών για χιλιάδες εργαζομένους το 2027",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2027-01-01T18:31:29.671Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/syllogikes-symvaseis-ayxiseis-apodochon-gia-chiliades-ergazomenoys-to-2027",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295601370156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295601370156174",
+          "at": "2027-01-01T18:32:57.926Z"
+        }
+      }
     },
     {
       "id": "20270101182131-news-2026-vima-vima-oi-diethneis-exelixeis-mesa-apo-tis-analyseis-podcast",
@@ -4562,75 +4583,6 @@
           "id": "202690759587075_122294571236156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294571236156174",
           "at": "2026-12-25T09:24:19.795Z"
-        }
-      }
-    },
-    {
-      "id": "20261225080917-news-epicheiriseis-apo-ti-fortosi-eos-tin-paralavi-kathe-vasiko-stadio-tis-metaforas-emporeymaton-perna-sto-mydata",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/epicheiriseis-apo-ti-fortosi-eos-tin-paralavi-kathe-vasiko-stadio-tis-metaforas-emporeymaton-perna-sto-mydata",
-      "title": "Επιχειρήσεις: Από τη φόρτωση έως την παραλαβή, κάθε βασικό στάδιο της μεταφοράς εμπορευμάτων περνά στο Mydata",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/kineto-cheria-istock.jpg",
-      "text": "Επιχειρήσεις: Από τη φόρτωση έως την παραλαβή, κάθε βασικό στάδιο της μεταφοράς εμπορευμάτων περνά στο Mydata",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-25T08:09:17.218Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/epicheiriseis-apo-ti-fortosi-eos-tin-paralavi-kathe-vasiko-stadio-tis-metaforas-emporeymaton-perna-sto-mydata",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294565170156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294565170156174",
-          "at": "2026-12-25T08:09:37.860Z"
-        }
-      }
-    },
-    {
-      "id": "20261225080847-video-Ok5Ln2cp4KU",
-      "kind": "video",
-      "ref": "Ok5Ln2cp4KU",
-      "title": "Χάρης Τσιλιώτης: Το καθήκον εχεμύθειας δεν είναι απόλυτο - Έπρεπε να συλληφθεί και ο Κοντολέων!",
-      "image": "https://i.ytimg.com/vi/Ok5Ln2cp4KU/maxresdefault.jpg",
-      "text": "Χάρης Τσιλιώτης: Το καθήκον εχεμύθειας δεν είναι απόλυτο - Έπρεπε να συλληφθεί και ο Κοντολέων!",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-25T08:08:47.252Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://newshubmedia.gr/video/Ok5Ln2cp4KU-charis-tsiliotis-to-kathikon-echemytheias-den-einai",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294565194156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294565194156174",
-          "at": "2026-12-25T08:09:40.982Z"
-        }
-      }
-    },
-    {
-      "id": "20261225080820-news-steno-toy-ormoyz-christoygenna-ypo-polemiki-apeili-to-iran-kanei-logo-gia-11-pligenta-ploia-mesa-se-dyo-imeres",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/steno-toy-ormoyz-christoygenna-ypo-polemiki-apeili-to-iran-kanei-logo-gia-11-pligenta-ploia-mesa-se-dyo-imeres",
-      "title": "Στενό του Ορμούζ: Χριστούγεννα υπό πολεμική απειλή  - Το Ιράν κάνει λόγο για 11 πληγέντα πλοία μέσα σε δύο ημέρες",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/stena-ormouz-ok.jpg",
-      "text": "Στενό του Ορμούζ: Χριστούγεννα υπό πολεμική απειλή  - Το Ιράν κάνει λόγο για 11 πληγέντα πλοία μέσα σε δύο ημέρες",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-25T08:08:20.718Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/steno-toy-ormoyz-christoygenna-ypo-polemiki-apeili-to-iran-kanei-logo-gia-11-pligenta-ploia-mesa-se-dyo-imeres",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294565218156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294565218156174",
-          "at": "2026-12-25T08:09:43.080Z"
         }
       }
     }
