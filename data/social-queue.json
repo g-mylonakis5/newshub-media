@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "20270101182131-news-2026-vima-vima-oi-diethneis-exelixeis-mesa-apo-tis-analyseis-podcast",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/2026-vima-vima-oi-diethneis-exelixeis-mesa-apo-tis-analyseis-podcast",
-      "title": "2026: Βήμα-βήμα οι διεθνείς εξελίξεις μέσα από τις «Αναλύσεις» (podcast)",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/31-12/hajlhkza8aewp8z.jpg",
-      "text": "2026: Βήμα-βήμα οι διεθνείς εξελίξεις μέσα από τις «Αναλύσεις» (podcast)",
-      "targets": [
-        "facebook"
-      ],
-      "status": "pending",
-      "at": "2027-01-01T18:21:31.558Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/2026-vima-vima-oi-diethneis-exelixeis-mesa-apo-tis-analyseis-podcast"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -30,6 +15,28 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20270101182131-news-2026-vima-vima-oi-diethneis-exelixeis-mesa-apo-tis-analyseis-podcast",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/2026-vima-vima-oi-diethneis-exelixeis-mesa-apo-tis-analyseis-podcast",
+      "title": "2026: Βήμα-βήμα οι διεθνείς εξελίξεις μέσα από τις «Αναλύσεις» (podcast)",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/31-12/hajlhkza8aewp8z.jpg",
+      "text": "2026: Βήμα-βήμα οι διεθνείς εξελίξεις μέσα από τις «Αναλύσεις» (podcast)",
+      "targets": [
+        "facebook"
+      ],
+      "status": "done",
+      "at": "2027-01-01T18:21:31.558Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/2026-vima-vima-oi-diethneis-exelixeis-mesa-apo-tis-analyseis-podcast",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295599924156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295599924156174",
+          "at": "2027-01-01T18:22:05.828Z"
+        }
+      }
     },
     {
       "id": "20270101182054-news-kalpazoyn-gripi-kai-koronoios-1-536-nees-eisagoges-kai-23-thanatoi-tin-evdomada-ton-christoygennon",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122294565218156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294565218156174",
           "at": "2026-12-25T08:09:43.080Z"
-        }
-      }
-    },
-    {
-      "id": "20261225080200-news-aade-pano-apo-149-ekat-eyro-postothikan-se-1-23-ekat-dikaioychoys-epidomatos-thermansis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/aade-pano-apo-149-ekat-eyro-postothikan-se-1-23-ekat-dikaioychoys-epidomatos-thermansis",
-      "title": "ΑΑΔΕ: Πάνω από 149 εκατ. ευρώ ποστώθηκαν σε 1,23 εκατ. δικαιούχους επιδόματος θέρμανσης",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/thermansi-shutterstock.jpg",
-      "text": "ΑΑΔΕ: Πάνω από 149 εκατ. ευρώ ποστώθηκαν σε 1,23 εκατ. δικαιούχους επιδόματος θέρμανσης",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-25T08:02:00.567Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/aade-pano-apo-149-ekat-eyro-postothikan-se-1-23-ekat-dikaioychoys-epidomatos-thermansis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294564510156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294564510156174",
-          "at": "2026-12-25T08:02:23.552Z"
         }
       }
     }
