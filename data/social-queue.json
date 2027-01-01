@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20270101184408-news-sfakia-efyge-apo-ti-zoi-o-papa-nikolas-papadosifos-syllypitiria-toy-dimarchoy-i-zervoy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/sfakia-efyge-apo-ti-zoi-o-papa-nikolas-papadosifos-syllypitiria-toy-dimarchoy-i-zervoy",
+      "title": "Σφακιά: «Έφυγε» από τη ζωή ο παπά Νικόλας Παπαδόσηφος – Συλλυπητήρια του δημάρχου Ι. Ζερβού",
+      "image": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/990207547_1618645180288125_7549221240462481834_n.jpg",
+      "text": "Σφακιά: «Έφυγε» από τη ζωή ο παπά Νικόλας Παπαδόσηφος – Συλλυπητήρια του δημάρχου Ι. Ζερβού",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2027-01-01T18:44:08.579Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/sfakia-efyge-apo-ti-zoi-o-papa-nikolas-papadosifos-syllypitiria-toy-dimarchoy-i-zervoy"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
