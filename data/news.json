@@ -1,5 +1,17 @@
 [
   {
+    "id": "se-istoriko-ypsilo-oi-times-katoikion",
+    "title": "Σε ιστορικό υψηλό οι τιμές κατοικιών",
+    "url": "https://www.newshub.gr/el/oikonomia/se-istoriko-ypsilo-oi-times-katoikion",
+    "date": "2027-01-01T05:20:00.000Z",
+    "category": "Οικονομία",
+    "image_large": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/akineta-dromos.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/1-1/akineta-dromos.jpg",
+    "summary": "Νέα ιστορικά υψηλά καταγράφουν οι τιμές πώλησης κατοικιών στα δύο μεγάλα αστικά κέντρα, έχοντας προ πολλού ξεπεράσει το επίπεδο στο οποίο βρίσκονταν το 2010,...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "giati-peftei-i-timi-toy-ladioy-den-kalyptei-oyte-ta-exoda-ton-paragogon",
     "title": "Γιατί πέφτει η τιμή του λαδιού – Δεν καλύπτει ούτε τα έξοδα των παραγωγών",
     "url": "https://www.newshub.gr/el/kriti/giati-peftei-i-timi-toy-ladioy-den-kalyptei-oyte-ta-exoda-ton-paragogon",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/1-1/ladi-biannos.jpg",
     "summary": "«Οποιος το πουλήσει τώρα, θα το σκοτώσει». Και όμως, παρά την αποτρεπτική συμβουλή μεγάλου παραγωγού ελαιολάδου προς τους συναδέλφους του στην πε...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "toyrismos-dyo-tachytiton-i-kriti-mesa-stis-perioches-opoy-afinoyn-ta-perissotera-chrimata-oi-episkeptes",
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/pyrosvestikibor.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/27-12/pyrosvestikibor.jpg",
     "summary": "Τέλος έλαβε τις πρώτες πρωινές ώρες η αγωνία για τους πέντε ορειβάτες που είχαν μεταβεί για πεζοπορία στον Ερύμανθο Αχαΐας και με τους οποίους είχε χαθεί η ε...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "kriti-provlimata-se-diafores-perioches-apo-tin-kakokairia-katolisthisi-ypercheilisi-rematos-kai-ptoseis-kladion",
-    "title": "Κρήτη: Προβλήματα σε διάφορες περιοχές από την κακοκαιρία-Κατολίσθηση, υπερχείλιση ρέματος και πτώσεις κλαδιών",
-    "url": "https://www.newshub.gr/el/kriti/kriti-provlimata-se-diafores-perioches-apo-tin-kakokairia-katolisthisi-ypercheilisi-rematos-kai-ptoseis-kladion",
-    "date": "2026-12-27T09:50:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/kakokairia-mechanema.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/27-12/kakokairia-mechanema.jpg",
-    "summary": "Σε κατάσταση αυξημένης επιφυλακής βρίσκεται η Κρήτη λόγω της κακοκαιρίας, με ισχυρές βροχές, καταιγίδες και θυελλώδεις ανέμους να πλήττουν το νησί. \r\n\r\n...",
     "author": null,
     "featured": false
   },
