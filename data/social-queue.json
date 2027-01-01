@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20270101133345-news-dolario-h-kalyteri-chronia-apo-to-2024",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/dolario-h-kalyteri-chronia-apo-to-2024",
-      "title": "Δολάριο: H καλύτερη χρονιά από το 2024",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/31-12/shutterstock_dolario_dollar-768x480.jpg",
-      "text": "Δολάριο: H καλύτερη χρονιά από το 2024",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2027-01-01T13:33:45.072Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/dolario-h-kalyteri-chronia-apo-to-2024"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20270101133345-news-dolario-h-kalyteri-chronia-apo-to-2024",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/dolario-h-kalyteri-chronia-apo-to-2024",
+      "title": "Δολάριο: H καλύτερη χρονιά από το 2024",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/31-12/shutterstock_dolario_dollar-768x480.jpg",
+      "text": "Δολάριο: H καλύτερη χρονιά από το 2024",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2027-01-01T13:33:45.072Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/dolario-h-kalyteri-chronia-apo-to-2024",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295569768156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295569768156174",
+          "at": "2027-01-01T13:33:59.616Z"
+        }
+      }
     },
     {
       "id": "20270101133259-video-DO_zjQYCUvA",
@@ -4577,29 +4584,6 @@
           "id": "202690759587075_122294516342156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294516342156174",
           "at": "2026-12-24T22:08:23.525Z"
-        }
-      }
-    },
-    {
-      "id": "20261224220633-news-papastayroy-oloklirothikan-oi-seismikes-ereynes-sto-mplok-a2-skytali-sti-notia-peloponniso",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/papastayroy-oloklirothikan-oi-seismikes-ereynes-sto-mplok-a2-skytali-sti-notia-peloponniso",
-      "title": "Παπασταύρου: Ολοκληρώθηκαν οι σεισμικές έρευνες στο «μπλοκ Α2» - Σκυτάλη στη νότια Πελοπόννησο",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/ydrogonanthrakes_xr.jpg",
-      "text": "Παπασταύρου: Ολοκληρώθηκαν οι σεισμικές έρευνες στο «μπλοκ Α2» - Σκυτάλη στη νότια Πελοπόννησο",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-24T22:06:33.002Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/papastayroy-oloklirothikan-oi-seismikes-ereynes-sto-mplok-a2-skytali-sti-notia-peloponniso",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294516120156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294516120156174",
-          "at": "2026-12-24T22:06:58.394Z"
         }
       }
     }
