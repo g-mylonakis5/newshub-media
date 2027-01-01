@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "20270101133259-video-DO_zjQYCUvA",
-      "kind": "video",
-      "ref": "DO_zjQYCUvA",
-      "title": "Γιώργος Καπόπουλος:\"Τσαλάκωμα\" Τραμπ σε Ιράν -Κούβα, & ο Ζελένσκι που \"τζογάρει\" με Γ’ Παγκ. Πόλεμο!",
-      "image": "https://i.ytimg.com/vi/DO_zjQYCUvA/maxresdefault.jpg",
-      "text": "Γιώργος Καπόπουλος:\"Τσαλάκωμα\" Τραμπ σε Ιράν -Κούβα, & ο Ζελένσκι που \"τζογάρει\" με Γ’ Παγκ. Πόλεμο!",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2027-01-01T13:32:59.856Z",
-      "by": "ioannisram@hotmail.com"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -30,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20270101133259-video-DO_zjQYCUvA",
+      "kind": "video",
+      "ref": "DO_zjQYCUvA",
+      "title": "Γιώργος Καπόπουλος:\"Τσαλάκωμα\" Τραμπ σε Ιράν -Κούβα, & ο Ζελένσκι που \"τζογάρει\" με Γ’ Παγκ. Πόλεμο!",
+      "image": "https://i.ytimg.com/vi/DO_zjQYCUvA/maxresdefault.jpg",
+      "text": "Γιώργος Καπόπουλος:\"Τσαλάκωμα\" Τραμπ σε Ιράν -Κούβα, & ο Ζελένσκι που \"τζογάρει\" με Γ’ Παγκ. Πόλεμο!",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2027-01-01T13:32:59.856Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://newshubmedia.gr/video/DO_zjQYCUvA-giorgos-kapopoulos-tsalakoma-tramp-se-iran-kouva-o",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295569672156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295569672156174",
+          "at": "2027-01-01T13:33:16.970Z"
+        }
+      }
     },
     {
       "id": "20270101122449-news-protochronia-ta-ethima-poy-fernoyn-goyri-kai-osa-oi-palioi-apefeygan-tin-allagi-toy-chronoy",
@@ -4576,29 +4584,6 @@
           "id": "202690759587075_122294516120156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294516120156174",
           "at": "2026-12-24T22:06:58.394Z"
-        }
-      }
-    },
-    {
-      "id": "20261224220518-news-klint-istgoynt-ta-sygkinitika-antio-toy-choligoynt",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/sugar/klint-istgoynt-ta-sygkinitika-antio-toy-choligoynt",
-      "title": "Κλιντ Ίστγουντ: Τα συγκινητικά «αντίο» του Χόλιγουντ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/klint.jpg",
-      "text": "Κλιντ Ίστγουντ: Τα συγκινητικά «αντίο» του Χόλιγουντ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-24T22:05:18.887Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/sugar/klint-istgoynt-ta-sygkinitika-antio-toy-choligoynt",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294516132156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294516132156174",
-          "at": "2026-12-24T22:07:02.211Z"
         }
       }
     }
