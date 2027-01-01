@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20270101091653-news-kriti-orgi-gia-tis-agrotikes-epidotiseis-anamenontai-exelixeis-alla-to-mpachalo-den-allazei",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/kriti-orgi-gia-tis-agrotikes-epidotiseis-anamenontai-exelixeis-alla-to-mpachalo-den-allazei",
-      "title": "Κρήτη: Οργή για τις αγροτικές επιδοτήσεις – Αναμένονται εξελίξεις, αλλά το «μπάχαλο» δεν αλλάζει!",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/30-12/epidoteseis-333.jpg",
-      "text": "Κρήτη: Οργή για τις αγροτικές επιδοτήσεις – Αναμένονται εξελίξεις, αλλά το «μπάχαλο» δεν αλλάζει!",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2027-01-01T09:16:53.283Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kriti/kriti-orgi-gia-tis-agrotikes-epidotiseis-anamenontai-exelixeis-alla-to-mpachalo-den-allazei"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20270101091653-news-kriti-orgi-gia-tis-agrotikes-epidotiseis-anamenontai-exelixeis-alla-to-mpachalo-den-allazei",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/kriti-orgi-gia-tis-agrotikes-epidotiseis-anamenontai-exelixeis-alla-to-mpachalo-den-allazei",
+      "title": "Κρήτη: Οργή για τις αγροτικές επιδοτήσεις – Αναμένονται εξελίξεις, αλλά το «μπάχαλο» δεν αλλάζει!",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/30-12/epidoteseis-333.jpg",
+      "text": "Κρήτη: Οργή για τις αγροτικές επιδοτήσεις – Αναμένονται εξελίξεις, αλλά το «μπάχαλο» δεν αλλάζει!",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2027-01-01T09:16:53.283Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kriti/kriti-orgi-gia-tis-agrotikes-epidotiseis-anamenontai-exelixeis-alla-to-mpachalo-den-allazei",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295546896156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295546896156174",
+          "at": "2027-01-01T09:17:08.989Z"
+        }
+      }
     },
     {
       "id": "20261231152309-video-vf1W1RiTTI4",
@@ -4580,29 +4587,6 @@
           "id": "202690759587075_122294342534156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294342534156174",
           "at": "2026-12-23T14:37:20.929Z"
-        }
-      }
-    },
-    {
-      "id": "20261223143419-news-tin-pempti-apo-ton-iero-nao-toy-agioy-titoy-sto-irakleio-to-teleytaio-antio-sto-manoli-paravolidaki",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/tin-pempti-apo-ton-iero-nao-toy-agioy-titoy-sto-irakleio-to-teleytaio-antio-sto-manoli-paravolidaki",
-      "title": "Την Πέμπτη από τον Ιερό ναό του Αγίου Τίτου στο Ηράκλειο το τελευταίο αντίο στο Μανώλη Παραβολιδάκη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/parabolidakes.jpg",
-      "text": "Την Πέμπτη από τον Ιερό ναό του Αγίου Τίτου στο Ηράκλειο το τελευταίο αντίο στο Μανώλη Παραβολιδάκη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-23T14:34:19.773Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/kriti/tin-pempti-apo-ton-iero-nao-toy-agioy-titoy-sto-irakleio-to-teleytaio-antio-sto-manoli-paravolidaki",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294342324156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294342324156174",
-          "at": "2026-12-23T14:34:44.489Z"
         }
       }
     }
