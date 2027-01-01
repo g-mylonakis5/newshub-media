@@ -1,5 +1,17 @@
 [
   {
+    "id": "xrysos-pros-ti-cheiroteri-chronia-apo-to-2013-varidia-o-polemos-kai-oi-ayxiseis-ton-epitokion",
+    "title": "Xρυσός: Προς τη χειρότερη χρονιά από το 2013 – Βαρίδια ο πόλεμος και οι αυξήσεις των επιτοκίων",
+    "url": "https://www.newshub.gr/el/oikonomia/xrysos-pros-ti-cheiroteri-chronia-apo-to-2013-varidia-o-polemos-kai-oi-ayxiseis-ton-epitokion",
+    "date": "2027-01-01T05:34:00.000Z",
+    "category": "Οικονομία",
+    "image_large": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/nnphnphd.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/1-1/nnphnphd.jpg",
+    "summary": "Ο χρυσός οδεύει προς τη μεγαλύτερη ετήσια απώλεια από το 2013, ολοκληρώνοντας μια ταραχώδη χρονιά κατά την οποία ο πόλεμος ΗΠΑ-Ιράν, η κατάρρευση των επενδύσ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "rodi-kremmydi-kai-vasilopita-ta-protochroniatika-ethima-poy-epimenoyn-ston-chrono",
     "title": "Ρόδι, κρεμμύδι και βασιλόπιτα: Τα πρωτοχρονιάτικα έθιμα που επιμένουν στον χρόνο",
     "url": "https://www.newshub.gr/el/istoria-politismos/rodi-kremmydi-kai-vasilopita-ta-protochroniatika-ethima-poy-epimenoyn-ston-chrono",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/1-1/phbbb.jpg",
     "summary": "Κάθε αλλαγή του χρόνου συνοδεύεται από ευχές, οικογενειακές συγκεντρώσεις και μικρές τελετουργίες που επαναλαμβάνονται σχεδόν μηχανικά από γενιά σε γενιά. Έν...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "se-istoriko-ypsilo-oi-times-katoikion",
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/img_9382.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/27-12/img_9382.jpg",
     "summary": "Οι δυσμενείς καιρικές συνθήκες που επικρατούν στο Ηράκλειο, οδήγησαν σε αλλαγές στο πρόγραμμα των εορταστικών εκδηλώσεων «Χριστούγεννα στην Πόλη 2026&r...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "dexamenoploio-chtypithike-apo-agnosto-vlima-sta-anoikta-tis-saoydikis-aravias",
-    "title": "Δεξαμενόπλοιο χτυπήθηκε από άγνωστο βλήμα στα ανοικτά της Σαουδικής Αραβίας",
-    "url": "https://www.newshub.gr/el/kosmos/dexamenoploio-chtypithike-apo-agnosto-vlima-sta-anoikta-tis-saoydikis-aravias",
-    "date": "2026-12-27T10:10:00.000Z",
-    "category": "Κόσμος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/w08-132043w1163632tanker.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/27-12/w08-132043w1163632tanker.jpg",
-    "summary": "Δεξαμενόπλοιο ανέφερε ότι χτυπήθηκε από άγνωστο βλήμα σε απόσταση 69 ναυτικών μιλίων βορειοανατολικά του Τζουμπάιλ της Σαουδικής Αραβίας, όπως ανακοίνωσε σήμ...",
     "author": null,
     "featured": false
   },
