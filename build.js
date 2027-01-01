@@ -1186,6 +1186,17 @@ ${/* Η ημερομηνία ΔΕΝ γράφεται πια καρφωτά. Τη
      ΔΕΝ είναι άδειο — αλλά δεν είναι και η σημερινή: είναι μόνιμο
      κείμενο, που δεν αλλάζει από χτίσιμο σε χτίσιμο. */ ''}
     <span class="mast-today" data-simera>Newshub Media</span>
+${/* ΓΙΑΤΙ ΕΔΩ ΚΑΙ ΟΧΙ ΜΟΝΟ ΣΤΟ player.js (2 Ιαν 2027): το αφεντικό
+     έβλεπε «Newshub Media» αντί για την ημερομηνία, κάποιες φορές
+     στο refresh. Δεν ήταν τυχαίο — ήταν ο χρόνος. Η ρουτίνα ζούσε
+     στην ΤΕΛΕΥΤΑΙΑ γραμμή ενός αρχείου 43 KB που φορτώνει με defer,
+     οπότε ως τότε φαινόταν η αφετηρία. Και αν έσκαγε οτιδήποτε πιο
+     πάνω στο ίδιο αρχείο, δεν γραφόταν ποτέ.
+
+     Εδώ τρέχει όσο διαβάζεται το HTML, πριν κατέβει τίποτα άλλο.
+     Η ρουτίνα στο player.js μένει ως δεύτερο δίχτυ — ξαναγράφει
+     το ίδιο κείμενο, δεν ενοχλεί. */ ''}
+    <script>!function(){try{var M=['Κυριακή','Δευτέρα','Τρίτη','Τετάρτη','Πέμπτη','Παρασκευή','Σάββατο'],N=['Ιανουαρίου','Φεβρουαρίου','Μαρτίου','Απριλίου','Μαΐου','Ιουνίου','Ιουλίου','Αυγούστου','Σεπτεμβρίου','Οκτωβρίου','Νοεμβρίου','Δεκεμβρίου'],p={},s=document.currentScript.previousElementSibling;new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Athens',weekday:'short',day:'numeric',month:'numeric',year:'numeric'}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});var d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday);if(d<0)return;s.textContent=M[d]+', '+Number(p.day)+' '+N[Number(p.month)-1]+' '+p.year}catch(e){}}()</script>
     <a class="wordmark" href="${up}index.html" aria-label="Newshub Media">
       <img src="${up}shows/logo-full-dark.png" alt="Newshub Media" width="1920" height="640" fetchpriority="high">
     </a>
