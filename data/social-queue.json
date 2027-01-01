@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "20270101122449-news-protochronia-ta-ethima-poy-fernoyn-goyri-kai-osa-oi-palioi-apefeygan-tin-allagi-toy-chronoy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/protochronia-ta-ethima-poy-fernoyn-goyri-kai-osa-oi-palioi-apefeygan-tin-allagi-toy-chronoy",
-      "title": "Πρωτοχρονιά: Τα έθιμα που φέρνουν γούρι και όσα οι παλιοί απέφευγαν την αλλαγή του χρόνου",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/31-12/nrtnt.jpg",
-      "text": "Πρωτοχρονιά: Τα έθιμα που φέρνουν γούρι και όσα οι παλιοί απέφευγαν την αλλαγή του χρόνου",
-      "targets": [
-        "facebook"
-      ],
-      "status": "pending",
-      "at": "2027-01-01T12:24:49.759Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/protochronia-ta-ethima-poy-fernoyn-goyri-kai-osa-oi-palioi-apefeygan-tin-allagi-toy-chronoy"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -30,6 +15,28 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20270101122449-news-protochronia-ta-ethima-poy-fernoyn-goyri-kai-osa-oi-palioi-apefeygan-tin-allagi-toy-chronoy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/protochronia-ta-ethima-poy-fernoyn-goyri-kai-osa-oi-palioi-apefeygan-tin-allagi-toy-chronoy",
+      "title": "Πρωτοχρονιά: Τα έθιμα που φέρνουν γούρι και όσα οι παλιοί απέφευγαν την αλλαγή του χρόνου",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/31-12/nrtnt.jpg",
+      "text": "Πρωτοχρονιά: Τα έθιμα που φέρνουν γούρι και όσα οι παλιοί απέφευγαν την αλλαγή του χρόνου",
+      "targets": [
+        "facebook"
+      ],
+      "status": "done",
+      "at": "2027-01-01T12:24:49.759Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/protochronia-ta-ethima-poy-fernoyn-goyri-kai-osa-oi-palioi-apefeygan-tin-allagi-toy-chronoy",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295563288156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295563288156174",
+          "at": "2027-01-01T12:25:06.391Z"
+        }
+      }
     },
     {
       "id": "20270101122414-news-o-paylos-marinakis-apanta-se-androylaki-kai-tsipra-arketa-me-ti-laspi-kai-tin-prospatheia-poinikopoiisis-tis-politikis-zois",
@@ -4577,29 +4584,6 @@
           "id": "202690759587075_122294516132156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294516132156174",
           "at": "2026-12-24T22:07:02.211Z"
-        }
-      }
-    },
-    {
-      "id": "20261224121538-news-klint-istgoynt-ta-prosopa-toy-anthropoy-choris-onoma-i-spoydaia-kariera-i-polytarachi-zoi-kai-ta-8-paidia-apo-exi-diaforetikes-gynaikes",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/sugar/klint-istgoynt-ta-prosopa-toy-anthropoy-choris-onoma-i-spoydaia-kariera-i-polytarachi-zoi-kai-ta-8-paidia-apo-exi-diaforetikes-gynaikes",
-      "title": "Κλιντ Ίστγουντ: Τα πρόσωπα του «Ανθρώπου χωρίς όνομα» - Η σπουδαία καριέρα, η πολυτάραχη ζωή και τα 8 παιδιά από έξι διαφορετικές γυναίκες",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/clint-eastwood-mak2.jpg",
-      "text": "Κλιντ Ίστγουντ: Τα πρόσωπα του «Ανθρώπου χωρίς όνομα» - Η σπουδαία καριέρα, η πολυτάραχη ζωή και τα 8 παιδιά από έξι διαφορετικές γυναίκες",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-24T12:15:38.789Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/sugar/klint-istgoynt-ta-prosopa-toy-anthropoy-choris-onoma-i-spoydaia-kariera-i-polytarachi-zoi-kai-ta-8-paidia-apo-exi-diaforetikes-gynaikes",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294459906156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294459906156174",
-          "at": "2026-12-24T12:16:02.140Z"
         }
       }
     }
