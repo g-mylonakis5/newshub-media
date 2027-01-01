@@ -1,5 +1,17 @@
 [
   {
+    "id": "me-ypsiles-thermokrasies-kylise-i-proti-imera-toy-chronoy-stin-kriti",
+    "title": "Με υψηλές θερμοκρασίες κύλησε η πρώτη ημέρα του χρόνου στην Κρήτη",
+    "url": "https://www.newshub.gr/el/kriti/me-ypsiles-thermokrasies-kylise-i-proti-imera-toy-chronoy-stin-kriti",
+    "date": "2027-01-01T18:04:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/kairoshtd.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/1-1/kairoshtd.jpg",
+    "summary": "Με ανοιξιάτικο σκηνικό και υψηλές θερμοκρασίες υποδέχθηκε η Κρήτη το νέο έτος. Η Πρωτοχρονιά κύλησε με τον υδράργυρο σε υψηλά για την εποχή επίπεδα, διαμορφώ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "fotia-se-diamerisma-stin-kallithea-apegklovistikan-6-atoma",
     "title": "Φωτιά σε διαμέρισμα στην Καλλιθέα: Απεγκλωβίστηκαν 6 άτομα",
     "url": "https://www.newshub.gr/el/ellada/fotia-se-diamerisma-stin-kallithea-apegklovistikan-6-atoma",
@@ -93,7 +105,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/1-1/metanastes-1bgd.jpg",
     "summary": "Με δύο επιχειρήσεις διάσωσης μεταναστών έκανε ποδαρικό ο 2027 στα νότια της Κρήτης, καθώς ανήμερα της Πρωτοχρονιάς καταγράφηκε και δεύτερο περιστατικό, με τη...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "fpa-se-poia-proionta-meionetai-apo-simera-apo-to-24-sto-13",
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/chevron-1024x683.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/28-12/chevron-1024x683.jpg",
     "summary": "\"Ανώμαλη προσγείωση\" στον ρεαλισμό για το εγχείρημα της έρευνας και αξιοποίησης των ελληνικών υδρογονανθράκων συνιστά η απόφαση της ExxonMobil να α...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "ti-ayxiseis-provlepontai-gia-tis-syntaxeis-os-to-2031",
-    "title": "Τι αυξήσεις προβλέπονται για τις συντάξεις ως το 2031",
-    "url": "https://www.newshub.gr/el/oikonomia/ti-ayxiseis-provlepontai-gia-tis-syntaxeis-os-to-2031",
-    "date": "2026-12-28T06:50:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/8ad4b493b20a4cfbb4dd4dba780b5936.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/28-12/8ad4b493b20a4cfbb4dd4dba780b5936.jpg",
-    "summary": "Αυξήσεις που θα κινούνται περίπου στα όρια του πληθωρισμού με ποσοστά 2,1% ως 2,55% κατ΄έτος προβλέπει ο πολυετής προϋπολογισμός της κυβέρνησης ως το 2030 πο...",
     "author": null,
     "featured": false
   },
