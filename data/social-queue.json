@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20270101092119-news-plironoyme-to-akrivotero-reyma-ton-teleytaion-4-eton-oi-kyvernitikes-eythynes",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/plironoyme-to-akrivotero-reyma-ton-teleytaion-4-eton-oi-kyvernitikes-eythynes",
+      "title": "Πληρώνουμε το ακριβότερο ρεύμα των τελευταίων 4 ετών-Οι κυβερνητικές ευθύνες",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/30-12/shutterstock_1493916902.jpg",
+      "text": "Πληρώνουμε το ακριβότερο ρεύμα των τελευταίων 4 ετών-Οι κυβερνητικές ευθύνες",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2027-01-01T09:21:19.333Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/oikonomia/plironoyme-to-akrivotero-reyma-ton-teleytaion-4-eton-oi-kyvernitikes-eythynes"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
