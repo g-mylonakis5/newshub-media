@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20270101091653-news-kriti-orgi-gia-tis-agrotikes-epidotiseis-anamenontai-exelixeis-alla-to-mpachalo-den-allazei",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/kriti-orgi-gia-tis-agrotikes-epidotiseis-anamenontai-exelixeis-alla-to-mpachalo-den-allazei",
+      "title": "Κρήτη: Οργή για τις αγροτικές επιδοτήσεις – Αναμένονται εξελίξεις, αλλά το «μπάχαλο» δεν αλλάζει!",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/30-12/epidoteseis-333.jpg",
+      "text": "Κρήτη: Οργή για τις αγροτικές επιδοτήσεις – Αναμένονται εξελίξεις, αλλά το «μπάχαλο» δεν αλλάζει!",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2027-01-01T09:16:53.283Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kriti/kriti-orgi-gia-tis-agrotikes-epidotiseis-anamenontai-exelixeis-alla-to-mpachalo-den-allazei"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
