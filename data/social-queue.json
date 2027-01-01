@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20270101183936-news-tramp-epivallei-dasmo-15-ston-chalko-apo-tin-1i-ianoyarioy-alma-eos-9-stis-diethneis-times-toy-metalloy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/tramp-epivallei-dasmo-15-ston-chalko-apo-tin-1i-ianoyarioy-alma-eos-9-stis-diethneis-times-toy-metalloy",
-      "title": "Τραμπ: Επιβάλλει δασμό 15% στον χαλκό από την 1η Ιανουαρίου-Άλμα έως 9% στις διεθνείς τιμές του μετάλλου",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/31-12/xalkos_copper.jpg",
-      "text": "Τραμπ: Επιβάλλει δασμό 15% στον χαλκό από την 1η Ιανουαρίου-Άλμα έως 9% στις διεθνείς τιμές του μετάλλου",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2027-01-01T18:39:36.056Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/tramp-epivallei-dasmo-15-ston-chalko-apo-tin-1i-ianoyarioy-alma-eos-9-stis-diethneis-times-toy-metalloy"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20270101183936-news-tramp-epivallei-dasmo-15-ston-chalko-apo-tin-1i-ianoyarioy-alma-eos-9-stis-diethneis-times-toy-metalloy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/tramp-epivallei-dasmo-15-ston-chalko-apo-tin-1i-ianoyarioy-alma-eos-9-stis-diethneis-times-toy-metalloy",
+      "title": "Τραμπ: Επιβάλλει δασμό 15% στον χαλκό από την 1η Ιανουαρίου-Άλμα έως 9% στις διεθνείς τιμές του μετάλλου",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/31-12/xalkos_copper.jpg",
+      "text": "Τραμπ: Επιβάλλει δασμό 15% στον χαλκό από την 1η Ιανουαρίου-Άλμα έως 9% στις διεθνείς τιμές του μετάλλου",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2027-01-01T18:39:36.056Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/tramp-epivallei-dasmo-15-ston-chalko-apo-tin-1i-ianoyarioy-alma-eos-9-stis-diethneis-times-toy-metalloy",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295602414156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295602414156174",
+          "at": "2027-01-01T18:39:49.876Z"
+        }
+      }
     },
     {
       "id": "20270101183211-news-to-israil-exetazei-xana-ton-diadromo-indias-mesis-anatolis-pros-tin-eyropi-sto-epikentro-kai-i-ilektriki-diasyndesi-elladas-kyproy",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122294571224156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294571224156174",
           "at": "2026-12-25T09:24:16.915Z"
-        }
-      }
-    },
-    {
-      "id": "20261225092329-news-ekklisi-gia-termatismo-ton-polemon-sto-christoygenniatiko-minyma-toy-oikoymenikoy-patriarchi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/ekklisi-gia-termatismo-ton-polemon-sto-christoygenniatiko-minyma-toy-oikoymenikoy-patriarchi",
-      "title": "Έκκληση για τερματισμό των πολέμων στο χριστουγεννιάτικο μήνυμα του Οικουμενικού Πατριάρχη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/0381f4f4b5824c74a9878468940da282.jpg",
-      "text": "Έκκληση για τερματισμό των πολέμων στο χριστουγεννιάτικο μήνυμα του Οικουμενικού Πατριάρχη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-25T09:23:29.588Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/ekklisi-gia-termatismo-ton-polemon-sto-christoygenniatiko-minyma-toy-oikoymenikoy-patriarchi",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294571236156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294571236156174",
-          "at": "2026-12-25T09:24:19.795Z"
         }
       }
     }
