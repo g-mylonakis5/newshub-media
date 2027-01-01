@@ -1,5 +1,17 @@
 [
   {
+    "id": "toyrismos-dyo-tachytiton-i-kriti-mesa-stis-perioches-opoy-afinoyn-ta-perissotera-chrimata-oi-episkeptes",
+    "title": "Τουρισμός δύο ταχυτήτων: Η Κρήτη μέσα στις περιοχές όπου αφήνουν τα περισσότερα χρήματα οι επισκέπτες",
+    "url": "https://www.newshub.gr/el/kriti/toyrismos-dyo-tachytiton-i-kriti-mesa-stis-perioches-opoy-afinoyn-ta-perissotera-chrimata-oi-episkeptes",
+    "date": "2027-01-01T05:06:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/tourismos-diakopes.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/29-12/tourismos-diakopes.jpg",
+    "summary": "Περισσότεροι τουρίστες δεν σημαίνουν απαραιτήτως και περισσότερα έσοδα για τους ελληνικούς προορισμούς. Παρά τα νέα ρεκόρ του ελληνικού τουρισμού το 2025, ση...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "varies-kampanes-gia-agrotes-kai-epaggelmaties-mesa-sto-neo-etos-erchontai-tsoychtera-prostima-gia-to-psifiako-deltio-apostolis",
     "title": "«Βαριές καμπάνες» για αγρότες και επαγγελματίες μέσα στο νέο έτος – Έρχονται τσουχτερά πρόστιμα για το ψηφιακό δελτίο αποστολής",
     "url": "https://www.newshub.gr/el/oikonomia/varies-kampanes-gia-agrotes-kai-epaggelmaties-mesa-sto-neo-etos-erchontai-tsoychtera-prostima-gia-to-psifiako-deltio-apostolis",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/1-1/ephoria-plerome.jpg",
     "summary": "«Βαριές καμπάνες» περιμένουν αγρότες και επαγγελματίες από το νέο έτος και συγκεκριμένα από την 1η Απριλίου, καθώς περνάμε στη δεύτερη φάση εφαρμ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "kali-chronia-me-tin-elpida-gia-enan-kosmo-gemato-anthropia-agapi-kai-aisiodoxia",
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/5f49e4b2-iiiiiiii.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/27-12/5f49e4b2-iiiiiiii.jpg",
     "summary": "Στη Μονάδα Εντατικής Θεραπείας του Νοσοκομείου Παίδων στην Αθήνα νοσηλεύεται ένας 15χρονος, ο οποίος τραυματίστηκε σοβαρά σε τροχαίο ατύχημα στην Αργολίδα, τ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "erchetai-i-exoflisi-tis-vasikis-enischysis-me-poso-360-ekat-eyro-oles-oi-pliromes-gia-agrotes-kai-ktinotrofoys",
-    "title": "Έρχεται η εξόφληση της βασικής ενίσχυσης με ποσό 360 εκατ. ευρώ - Όλες οι πληρωμές για αγρότες και κτηνοτρόφους",
-    "url": "https://www.newshub.gr/el/kriti/erchetai-i-exoflisi-tis-vasikis-enischysis-me-poso-360-ekat-eyro-oles-oi-pliromes-gia-agrotes-kai-ktinotrofoys",
-    "date": "2026-12-27T09:30:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/agrotes-lephtaa.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/27-12/agrotes-lephtaa.jpg",
-    "summary": "Χωρίς χρήματα στην τσέπη από τη βασική ενίσχυση περασε τα Χριστούγεννα μεγάλος αριθμός αγροτών και κτηνοτρόφων γεγονός που μεγαλώνει την οργή και την αγανάκτ...",
     "author": null,
     "featured": false
   },
