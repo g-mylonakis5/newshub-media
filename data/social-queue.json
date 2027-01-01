@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20270101184217-news-varies-kampanes-gia-agrotes-kai-epaggelmaties-mesa-sto-neo-etos-erchontai-tsoychtera-prostima-gia-to-psifiako-deltio-apostolis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/varies-kampanes-gia-agrotes-kai-epaggelmaties-mesa-sto-neo-etos-erchontai-tsoychtera-prostima-gia-to-psifiako-deltio-apostolis",
+      "title": "«Βαριές καμπάνες» για αγρότες και επαγγελματίες μέσα στο νέο έτος – Έρχονται τσουχτερά πρόστιμα για το ψηφιακό δελτίο αποστολής",
+      "image": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/ephoria-plerome.jpg",
+      "text": "«Βαριές καμπάνες» για αγρότες και επαγγελματίες μέσα στο νέο έτος – Έρχονται τσουχτερά πρόστιμα για το ψηφιακό δελτίο αποστολής",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2027-01-01T18:42:17.575Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/varies-kampanes-gia-agrotes-kai-epaggelmaties-mesa-sto-neo-etos-erchontai-tsoychtera-prostima-gia-to-psifiako-deltio-apostolis"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
