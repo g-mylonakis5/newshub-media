@@ -1,6 +1,38 @@
 {
   "posts": [
     {
+      "id": "20270101133538-news-koyva-oi-ipa-parotrynoyn-toys-ypikooys-toys-na-egkataleipsoyn-ti-chora",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/koyva-oi-ipa-parotrynoyn-toys-ypikooys-toys-na-egkataleipsoyn-ti-chora",
+      "title": "Κούβα: Οι ΗΠΑ παροτρύνουν τους υπηκόους τους να εγκαταλείψουν τη χώρα",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/31-12/71049e54-usa-embassy-havana.jpg",
+      "text": "Κούβα: Οι ΗΠΑ παροτρύνουν τους υπηκόους τους να εγκαταλείψουν τη χώρα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2027-01-01T13:35:38.606Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/koyva-oi-ipa-parotrynoyn-toys-ypikooys-toys-na-egkataleipsoyn-ti-chora"
+    },
+    {
+      "id": "20270101133507-news-palios-diasimos-ithopoios-to-agoraki-tis-fotografias-me-to-trigono-sto-cheri",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/sugar/palios-diasimos-ithopoios-to-agoraki-tis-fotografias-me-to-trigono-sto-cheri",
+      "title": "Παλιός διάσημος ηθοποιός το αγοράκι της φωτογραφίας με το τρίγωνο στο χέρι",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/31-12/screenshot-2026-12-31-142819.jpg",
+      "text": "Παλιός διάσημος ηθοποιός το αγοράκι της φωτογραφίας με το τρίγωνο στο χέρι",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2027-01-01T13:35:07.356Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/sugar/palios-diasimos-ithopoios-to-agoraki-tis-fotografias-me-to-trigono-sto-cheri"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -15,29 +47,6 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
-    },
-    {
-      "id": "20270101133507-news-palios-diasimos-ithopoios-to-agoraki-tis-fotografias-me-to-trigono-sto-cheri",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/sugar/palios-diasimos-ithopoios-to-agoraki-tis-fotografias-me-to-trigono-sto-cheri",
-      "title": "Παλιός διάσημος ηθοποιός το αγοράκι της φωτογραφίας με το τρίγωνο στο χέρι",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/31-12/screenshot-2026-12-31-142819.jpg",
-      "text": "Παλιός διάσημος ηθοποιός το αγοράκι της φωτογραφίας με το τρίγωνο στο χέρι",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2027-01-01T13:35:07.356Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/sugar/palios-diasimos-ithopoios-to-agoraki-tis-fotografias-me-to-trigono-sto-cheri",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122295569930156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122295569930156174",
-          "at": "2027-01-01T13:35:24.483Z"
-        }
-      }
     },
     {
       "id": "20270101133345-news-dolario-h-kalyteri-chronia-apo-to-2024",
@@ -4584,6 +4593,29 @@
           "id": "202690759587075_122294516546156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294516546156174",
           "at": "2026-12-24T22:11:20.429Z"
+        }
+      }
+    },
+    {
+      "id": "20261224220759-news-kriti-christoygenniatikes-eyches-apo-ton-perifereiarchi",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ta-en-oiko/kriti-christoygenniatikes-eyches-apo-ton-perifereiarchi",
+      "title": "Κρήτη: Χριστουγεννιάτικες ευχές από τον Περιφερειάρχη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/arnaoutakes-kale.jpg",
+      "text": "Κρήτη: Χριστουγεννιάτικες ευχές από τον Περιφερειάρχη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-24T22:07:59.786Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ta-en-oiko/kriti-christoygenniatikes-eyches-apo-ton-perifereiarchi",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294516342156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294516342156174",
+          "at": "2026-12-24T22:08:23.525Z"
         }
       }
     }
