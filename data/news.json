@@ -1,5 +1,21 @@
 [
   {
+    "id": "archaioastronomiki-analysi-toy-iliakoy-diskoy-tis-balkakra",
+    "title": "Αρχαιοαστρονομική ανάλυση του «Ηλιακού Δίσκου της BalkÅkra»",
+    "url": "https://www.newshub.gr/el/apopseis/archaioastronomiki-analysi-toy-iliakoy-diskoy-tis-balkakra",
+    "date": "2027-01-01T05:43:00.000Z",
+    "category": "Απόψεις",
+    "image_large": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/sphsdsdo.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/1-1/sphsdsdo.jpg",
+    "summary": "Ο περίφημος χάλκινος «Ηλιακός Δίσκος / Τύμπανο της Μπαλκάκρα- Balk&aring;kra» (Balk&aring;kra Drum, Σκάνια, Νότια Σουηδία,(1500&ndash;1300 π.Χ).,...",
+    "author": {
+      "name": "Μηνάς Τσικριτσής",
+      "url": "https://www.newshub.gr/el/minas-tsikritsis",
+      "photo": "https://static.newshub.gr/files/2020/arthrografoi/tsikritsis-minas.jpg"
+    },
+    "featured": true
+  },
+  {
     "id": "xrysos-pros-ti-cheiroteri-chronia-apo-to-2013-varidia-o-polemos-kai-oi-ayxiseis-ton-epitokion",
     "title": "Xρυσός: Προς τη χειρότερη χρονιά από το 2013 – Βαρίδια ο πόλεμος και οι αυξήσεις των επιτοκίων",
     "url": "https://www.newshub.gr/el/oikonomia/xrysos-pros-ti-cheiroteri-chronia-apo-to-2013-varidia-o-polemos-kai-oi-ayxiseis-ton-epitokion",
@@ -9,7 +25,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/1-1/nnphnphd.jpg",
     "summary": "Ο χρυσός οδεύει προς τη μεγαλύτερη ετήσια απώλεια από το 2013, ολοκληρώνοντας μια ταραχώδη χρονιά κατά την οποία ο πόλεμος ΗΠΑ-Ιράν, η κατάρρευση των επενδύσ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "rodi-kremmydi-kai-vasilopita-ta-protochroniatika-ethima-poy-epimenoyn-ston-chrono",
@@ -7224,18 +7240,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/metanastes-bargtargka3nng.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/27-12/metanastes-bargtargka3nng.jpg",
     "summary": "Στη σύλληψη ενός 16χρονου υπηκόου Νοτίου Σουδάν προχώρησαν οι Αρχές για την υπόθεση της μεταφοράς των 69 μεταναστών που εντοπίστηκαν και διασώθηκαν νοτιοανατ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "irakleio-stin-pyli-iisoy-metaferetai-i-synaylia-me-ton-kosti-avyssino-kai-tis-miktis-paradosiakis-chorodias-kastrodoyntes",
-    "title": "Ηράκλειο: Στην Πύλη Ιησού μεταφέρεται η συναυλία με τον Κωστή Αβυσσινό και της Μικτής Παραδοσιακής Χορωδίας «Καστρωδούντες»",
-    "url": "https://www.newshub.gr/el/exodos/irakleio-stin-pyli-iisoy-metaferetai-i-synaylia-me-ton-kosti-avyssino-kai-tis-miktis-paradosiakis-chorodias-kastrodoyntes",
-    "date": "2026-12-27T10:20:00.000Z",
-    "category": "Έξοδος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/img_9382.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/27-12/img_9382.jpg",
-    "summary": "Οι δυσμενείς καιρικές συνθήκες που επικρατούν στο Ηράκλειο, οδήγησαν σε αλλαγές στο πρόγραμμα των εορταστικών εκδηλώσεων «Χριστούγεννα στην Πόλη 2026&r...",
     "author": null,
     "featured": false
   },
