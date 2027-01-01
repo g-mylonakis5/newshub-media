@@ -1,6 +1,21 @@
 {
   "posts": [
     {
+      "id": "20270101092155-news-to-2027-mpainei-foyriozo-gia-tin-ekklisia-tis-kritis-kai-fernei-polles-allages",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/to-2027-mpainei-foyriozo-gia-tin-ekklisia-tis-kritis-kai-fernei-polles-allages",
+      "title": "Θέμα Newshub.gr: Το 2027 μπαίνει φουριόζο για την Εκκλησία της Κρήτης και φέρνει πολλές...αλλαγές",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/30-12/archiepiskope-kretes-2.jpg",
+      "text": "Θέμα Newshub.gr: Το 2027 μπαίνει φουριόζο για την Εκκλησία της Κρήτης και φέρνει πολλές...αλλαγές",
+      "targets": [
+        "facebook"
+      ],
+      "status": "pending",
+      "at": "2027-01-01T09:21:55.477Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kriti/to-2027-mpainei-foyriozo-gia-tin-ekklisia-tis-kritis-kai-fernei-polles-allages"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
