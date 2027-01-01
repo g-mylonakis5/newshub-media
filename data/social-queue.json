@@ -1,6 +1,53 @@
 {
   "posts": [
     {
+      "id": "20270101122414-news-o-paylos-marinakis-apanta-se-androylaki-kai-tsipra-arketa-me-ti-laspi-kai-tin-prospatheia-poinikopoiisis-tis-politikis-zois",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/o-paylos-marinakis-apanta-se-androylaki-kai-tsipra-arketa-me-ti-laspi-kai-tin-prospatheia-poinikopoiisis-tis-politikis-zois",
+      "title": "Ο Παύλος Μαρινάκης απαντά σε Ανδρουλάκη και Τσίπρα: Αρκετά με τη λάσπη και την προσπάθεια ποινικοποίησης της πολιτικής ζωής",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/30-12/marinakhs2-1024x576.jpg",
+      "text": "Ο Παύλος Μαρινάκης απαντά σε Ανδρουλάκη και Τσίπρα: Αρκετά με τη λάσπη και την προσπάθεια ποινικοποίησης της πολιτικής ζωής",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2027-01-01T12:24:14.442Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/o-paylos-marinakis-apanta-se-androylaki-kai-tsipra-arketa-me-ti-laspi-kai-tin-prospatheia-poinikopoiisis-tis-politikis-zois"
+    },
+    {
+      "id": "20270101122349-news-migkel-ntias-kanel-den-tha-gonatisoyme-stin-aytokratoria-ton-ipa-to-risko-tramp-kai-oi-liges-pithanotites-nikis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/geopolitiki/migkel-ntias-kanel-den-tha-gonatisoyme-stin-aytokratoria-ton-ipa-to-risko-tramp-kai-oi-liges-pithanotites-nikis",
+      "title": "Μιγκέλ Ντίας-Κανέλ: «Δεν θα γονατίσουμε στην αυτοκρατορία των ΗΠΑ» – Το ρίσκο Τραμπ και οι λίγες πιθανότητες νίκης",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/30-12/afp-20261228-e3jy76z-v4-highres-cubausconflictattackprotest-1024x655.jpg",
+      "text": "Μιγκέλ Ντίας-Κανέλ: «Δεν θα γονατίσουμε στην αυτοκρατορία των ΗΠΑ» – Το ρίσκο Τραμπ και οι λίγες πιθανότητες νίκης",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2027-01-01T12:23:49.275Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/geopolitiki/migkel-ntias-kanel-den-tha-gonatisoyme-stin-aytokratoria-ton-ipa-to-risko-tramp-kai-oi-liges-pithanotites-nikis"
+    },
+    {
+      "id": "20270101122322-news-ipa-to-snapchat-katavalei-apozimiosi-350-ekat-dolarion-periorizei-ton-chrono-poy-pernoyn-oi-efivoi-stis-othones",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/ipa-to-snapchat-katavalei-apozimiosi-350-ekat-dolarion-periorizei-ton-chrono-poy-pernoyn-oi-efivoi-stis-othones",
+      "title": "ΗΠΑ: Το Snapchat καταβάλει αποζημίωση 350 εκατ. δολαρίων - Περιορίzει τον χρόνο που περνούν οι έφηβοι στις οθόνες",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/30-12/ap24249692987297.jpg",
+      "text": "ΗΠΑ: Το Snapchat καταβάλει αποζημίωση 350 εκατ. δολαρίων - Περιορίzει τον χρόνο που περνούν οι έφηβοι στις οθόνες",
+      "targets": [
+        "facebook"
+      ],
+      "status": "pending",
+      "at": "2027-01-01T12:23:22.459Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/ipa-to-snapchat-katavalei-apozimiosi-350-ekat-dolarion-periorizei-ton-chrono-poy-pernoyn-oi-efivoi-stis-othones"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -15,51 +62,6 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
-    },
-    {
-      "id": "20270101122349-news-migkel-ntias-kanel-den-tha-gonatisoyme-stin-aytokratoria-ton-ipa-to-risko-tramp-kai-oi-liges-pithanotites-nikis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/migkel-ntias-kanel-den-tha-gonatisoyme-stin-aytokratoria-ton-ipa-to-risko-tramp-kai-oi-liges-pithanotites-nikis",
-      "title": "Μιγκέλ Ντίας-Κανέλ: «Δεν θα γονατίσουμε στην αυτοκρατορία των ΗΠΑ» – Το ρίσκο Τραμπ και οι λίγες πιθανότητες νίκης",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/30-12/afp-20261228-e3jy76z-v4-highres-cubausconflictattackprotest-1024x655.jpg",
-      "text": "Μιγκέλ Ντίας-Κανέλ: «Δεν θα γονατίσουμε στην αυτοκρατορία των ΗΠΑ» – Το ρίσκο Τραμπ και οι λίγες πιθανότητες νίκης",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2027-01-01T12:23:49.275Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/migkel-ntias-kanel-den-tha-gonatisoyme-stin-aytokratoria-ton-ipa-to-risko-tramp-kai-oi-liges-pithanotites-nikis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122295562988156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122295562988156174",
-          "at": "2027-01-01T12:24:05.727Z"
-        }
-      }
-    },
-    {
-      "id": "20270101122322-news-ipa-to-snapchat-katavalei-apozimiosi-350-ekat-dolarion-periorizei-ton-chrono-poy-pernoyn-oi-efivoi-stis-othones",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/ipa-to-snapchat-katavalei-apozimiosi-350-ekat-dolarion-periorizei-ton-chrono-poy-pernoyn-oi-efivoi-stis-othones",
-      "title": "ΗΠΑ: Το Snapchat καταβάλει αποζημίωση 350 εκατ. δολαρίων - Περιορίzει τον χρόνο που περνούν οι έφηβοι στις οθόνες",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/30-12/ap24249692987297.jpg",
-      "text": "ΗΠΑ: Το Snapchat καταβάλει αποζημίωση 350 εκατ. δολαρίων - Περιορίzει τον χρόνο που περνούν οι έφηβοι στις οθόνες",
-      "targets": [
-        "facebook"
-      ],
-      "status": "done",
-      "at": "2027-01-01T12:23:22.459Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/ipa-to-snapchat-katavalei-apozimiosi-350-ekat-dolarion-periorizei-ton-chrono-poy-pernoyn-oi-efivoi-stis-othones",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122295563024156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122295563024156174",
-          "at": "2027-01-01T12:24:09.318Z"
-        }
-      }
     },
     {
       "id": "20270101122246-news-sempastian-lekorni-i-gallia-antimetopi-me-aney-proigoymenoy-kyvernoepitheseis",
@@ -4585,6 +4587,52 @@
           "id": "202690759587075_122294456516156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294456516156174",
           "at": "2026-12-24T11:44:39.756Z"
+        }
+      }
+    },
+    {
+      "id": "20261224114337-news-xekinisan-oi-diavoyleyseis-gia-ton-schimatismo-kyvernisis-sti-servia-o-ntegian-soskits-ypopsifios-prothypoyrgos",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/xekinisan-oi-diavoyleyseis-gia-ton-schimatismo-kyvernisis-sti-servia-o-ntegian-soskits-ypopsifios-prothypoyrgos",
+      "title": "Ξεκίνησαν οι διαβουλεύσεις για τον σχηματισμό κυβέρνησης στη Σερβία-Ο Ντέγιαν Σόσκιτς υποψήφιος πρωθυπουργός",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/10e693ee-ap20216345420988.jpg",
+      "text": "Ξεκίνησαν οι διαβουλεύσεις για τον σχηματισμό κυβέρνησης στη Σερβία-Ο Ντέγιαν Σόσκιτς υποψήφιος πρωθυπουργός",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-24T11:43:37.137Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/xekinisan-oi-diavoyleyseis-gia-ton-schimatismo-kyvernisis-sti-servia-o-ntegian-soskits-ypopsifios-prothypoyrgos",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294456546156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294456546156174",
+          "at": "2026-12-24T11:44:42.535Z"
+        }
+      }
+    },
+    {
+      "id": "20261224114007-news-ependytikos-pyretos-stin-kriti-ti-deichnoyn-ta-stoicheia-oi-times-pinakes",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/ependytikos-pyretos-stin-kriti-ti-deichnoyn-ta-stoicheia-oi-times-pinakes",
+      "title": "Ακίνητα: Επενδυτικός πυρετός στην Κρήτη – Τι δείχνουν τα στοιχεία, οι τιμές [πίνακες]",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/hraklion.jpg",
+      "text": "Ακίνητα: Επενδυτικός πυρετός στην Κρήτη – Τι δείχνουν τα στοιχεία, οι τιμές [πίνακες]",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-24T11:40:07.770Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/ependytikos-pyretos-stin-kriti-ti-deichnoyn-ta-stoicheia-oi-times-pinakes",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294455616156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294455616156174",
+          "at": "2026-12-24T11:40:30.924Z"
         }
       }
     }
