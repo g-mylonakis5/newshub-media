@@ -380,6 +380,24 @@ body{
    already applies and thinks something changed. */
 .pick.is-on{ border-color: var(--news); background: var(--raise); }
 
+/* Μόλις ανέβηκε. Το πλαίσιο συρρικνώνεται όταν καθαρίζει το διαλεγμένο,
+   οπότε ο συντάκτης βρισκόταν ξαφνικά αλλού μέσα στον κατάλογο και
+   έψαχνε πού είχε μείνει. Τώρα γυρίζει στη γραμμή του — αλλά μια
+   γραμμή μέσα σε σαράντα ίδιες δεν ξεχωρίζει από μόνη της. */
+.pick.molis-anevike{
+  border-color: var(--ok, #3FB950);
+  animation: pick-flash 2.4s ease-out 1;
+}
+
+@keyframes pick-flash{
+  0%, 30% { background: var(--raise); }
+  100%    { background: transparent; }
+}
+
+@media (prefers-reduced-motion: reduce){
+  .pick.molis-anevike{ animation: none; background: var(--raise); }
+}
+
 .pick img{
   width: 110px;
   aspect-ratio: 16/9;

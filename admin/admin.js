@@ -3593,6 +3593,36 @@ function socClear(){
   socPlaceSave();
 }
 
+// Γυρίζει τον συντάκτη στη γραμμή που μόλις ανέβασε.
+//
+// ΓΙΑΤΙ (2 Ιαν 2027, αίτημα του αφεντικού): μετά το ανέβασμα το
+// «socClear» αδειάζει το πλαίσιο του διαλεγμένου. Το πλαίσιο είναι
+// ψηλό, οπότε η σελίδα κονταίνει απότομα και ο κατάλογος ανεβαίνει
+// κάτω από τα πόδια του — βρισκόταν ξαφνικά στην κορυφή και ξανάψαχνε
+// πού είχε μείνει. Ιδίως όταν ανεβάζει πέντε-έξι στη σειρά.
+//
+// Δεν αρκεί να μείνει το σκρολ εκεί που ήταν: η θέση ΤΟΥ ΑΡΘΡΟΥ άλλαξε.
+// Γι' αυτό ψάχνουμε τη γραμμή και πάμε σε αυτήν.
+function socGyrnaEkei(key){
+  if (!key) return;
+  // Σύγκριση με το dataset, όχι επιλογέας με το κλειδί μέσα: ένα
+  // εισαγωγικό σε τίτλο άρθρου θα έσπαγε τον επιλογέα.
+  var row = null;
+  $$('[data-soc-add]').forEach(function (b) {
+    if (!row && b.dataset.socAdd === key) row = b;
+  });
+  if (!row) return;            // έφυγε από το φίλτρο ή από τον κατάλογο
+
+  row.scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+  // Μια γραμμή ανάμεσα σε σαράντα ίδιες δεν ξεχωρίζει μόνη της.
+  row.classList.add('molis-anevike');
+  setTimeout(function () { row.classList.remove('molis-anevike'); }, 2600);
+
+  // Και η θέση ΑΥΤΗ είναι που πρέπει να θυμηθεί, όχι η παλιά.
+  setTimeout(socPlaceSave, 700);
+}
+
 // ---------------------------------------------------------------------
 // Πού είχε μείνει
 // ---------------------------------------------------------------------
@@ -3995,6 +4025,10 @@ function socSend(){
   // sooner or later produce a dead link.
   if (it.kind === 'news') entry.link = it.ref;
 
+  // Πού ήταν ο συντάκτης. Το κρατάμε ΠΡΙΝ καθαρίσει το διαλεγμένο, γιατί
+  // μετά το soc.pick είναι null.
+  var anevike = it.kind + ':' + it.id;
+
   soc.busy = true;
   drawSocChosen();
   say('Μπαίνει στην ουρά…');
@@ -4020,6 +4054,7 @@ function socSend(){
     soc.busy = false;
     socClear();
     drawSocLog();
+    socGyrnaEkei(anevike);
 
     // The workflow writes the result back into the same file. Half a
     // minute is about when the first answer lands.
