@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20270101091947-news-antonis-samaras-i-katrakyla-toy-k-mitsotaki-den-echei-teleiomo",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/antonis-samaras-i-katrakyla-toy-k-mitsotaki-den-echei-teleiomo",
-      "title": "Αντώνης Σαμαράς: \"Η κατρακύλα του κ. Μητσοτάκη δεν έχει τελειωμό\"",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/30-12/4716534-1-scaled-1.jpg",
-      "text": "Αντώνης Σαμαράς: \"Η κατρακύλα του κ. Μητσοτάκη δεν έχει τελειωμό\"",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2027-01-01T09:19:47.912Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/ellada/antonis-samaras-i-katrakyla-toy-k-mitsotaki-den-echei-teleiomo"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20270101091947-news-antonis-samaras-i-katrakyla-toy-k-mitsotaki-den-echei-teleiomo",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/antonis-samaras-i-katrakyla-toy-k-mitsotaki-den-echei-teleiomo",
+      "title": "Αντώνης Σαμαράς: \"Η κατρακύλα του κ. Μητσοτάκη δεν έχει τελειωμό\"",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/30-12/4716534-1-scaled-1.jpg",
+      "text": "Αντώνης Σαμαράς: \"Η κατρακύλα του κ. Μητσοτάκη δεν έχει τελειωμό\"",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2027-01-01T09:19:47.912Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ellada/antonis-samaras-i-katrakyla-toy-k-mitsotaki-den-echei-teleiomo",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295547262156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295547262156174",
+          "at": "2027-01-01T09:20:04.923Z"
+        }
+      }
     },
     {
       "id": "20270101091858-news-eyropaikes-trapezes-katevazoyn-ta-psifiaka-rola-ypo-ton-fovo-kyvernoepitheseon",
@@ -4580,29 +4587,6 @@
           "id": "202690759587075_122294387966156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294387966156174",
           "at": "2026-12-23T23:11:25.498Z"
-        }
-      }
-    },
-    {
-      "id": "20261223161404-news-kostas-vardavas-sto-newshub-gr-i-eklogi-toy-panagioti-fasoyla-simatodotei-ena-neo-xekinima-kai-gia-to-kritiko-mpasket",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/kostas-vardavas-sto-newshub-gr-i-eklogi-toy-panagioti-fasoyla-simatodotei-ena-neo-xekinima-kai-gia-to-kritiko-mpasket",
-      "title": "Κώστας Βαρδαβάς στο Newshub.gr: Η εκλογή του Παναγιώτη Φασούλα σηματοδοτεί ένα νέο ξεκίνημα και για το κρητικό μπάσκετ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/23-12/937649034_1712358934017778_2430642010189751845_n.jpg",
-      "text": "Κώστας Βαρδαβάς στο Newshub.gr: Η εκλογή του Παναγιώτη Φασούλα σηματοδοτεί ένα νέο ξεκίνημα και για το κρητικό μπάσκετ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-23T16:14:04.623Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/kostas-vardavas-sto-newshub-gr-i-eklogi-toy-panagioti-fasoyla-simatodotei-ena-neo-xekinima-kai-gia-to-kritiko-mpasket",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294352638156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294352638156174",
-          "at": "2026-12-23T16:14:30.793Z"
         }
       }
     }
