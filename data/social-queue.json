@@ -1,6 +1,21 @@
 {
   "posts": [
     {
+      "id": "20270101122449-news-protochronia-ta-ethima-poy-fernoyn-goyri-kai-osa-oi-palioi-apefeygan-tin-allagi-toy-chronoy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/protochronia-ta-ethima-poy-fernoyn-goyri-kai-osa-oi-palioi-apefeygan-tin-allagi-toy-chronoy",
+      "title": "Πρωτοχρονιά: Τα έθιμα που φέρνουν γούρι και όσα οι παλιοί απέφευγαν την αλλαγή του χρόνου",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/31-12/nrtnt.jpg",
+      "text": "Πρωτοχρονιά: Τα έθιμα που φέρνουν γούρι και όσα οι παλιοί απέφευγαν την αλλαγή του χρόνου",
+      "targets": [
+        "facebook"
+      ],
+      "status": "pending",
+      "at": "2027-01-01T12:24:49.759Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/protochronia-ta-ethima-poy-fernoyn-goyri-kai-osa-oi-palioi-apefeygan-tin-allagi-toy-chronoy"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
