@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20270101182054-news-kalpazoyn-gripi-kai-koronoios-1-536-nees-eisagoges-kai-23-thanatoi-tin-evdomada-ton-christoygennon",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ygeia/kalpazoyn-gripi-kai-koronoios-1-536-nees-eisagoges-kai-23-thanatoi-tin-evdomada-ton-christoygennon",
-      "title": "«Καλπάζουν» γρίπη και κορονοϊός: 1.536 νέες εισαγωγές και 23 θάνατοι την εβδομάδα των Χριστουγέννων",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/31-12/esi.jpg",
-      "text": "«Καλπάζουν» γρίπη και κορονοϊός: 1.536 νέες εισαγωγές και 23 θάνατοι την εβδομάδα των Χριστουγέννων",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2027-01-01T18:20:54.172Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ygeia/kalpazoyn-gripi-kai-koronoios-1-536-nees-eisagoges-kai-23-thanatoi-tin-evdomada-ton-christoygennon"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20270101182054-news-kalpazoyn-gripi-kai-koronoios-1-536-nees-eisagoges-kai-23-thanatoi-tin-evdomada-ton-christoygennon",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ygeia/kalpazoyn-gripi-kai-koronoios-1-536-nees-eisagoges-kai-23-thanatoi-tin-evdomada-ton-christoygennon",
+      "title": "«Καλπάζουν» γρίπη και κορονοϊός: 1.536 νέες εισαγωγές και 23 θάνατοι την εβδομάδα των Χριστουγέννων",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/31-12/esi.jpg",
+      "text": "«Καλπάζουν» γρίπη και κορονοϊός: 1.536 νέες εισαγωγές και 23 θάνατοι την εβδομάδα των Χριστουγέννων",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2027-01-01T18:20:54.172Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ygeia/kalpazoyn-gripi-kai-koronoios-1-536-nees-eisagoges-kai-23-thanatoi-tin-evdomada-ton-christoygennon",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295599816156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295599816156174",
+          "at": "2027-01-01T18:21:27.258Z"
+        }
+      }
     },
     {
       "id": "20270101134253-video-Tx7q5mO5kRA",
@@ -4577,29 +4584,6 @@
           "id": "202690759587075_122294564510156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294564510156174",
           "at": "2026-12-25T08:02:23.552Z"
-        }
-      }
-    },
-    {
-      "id": "20261224221224-news-kyvernoepithesi-sti-dias-me-chrisi-ergaleion-ai-dierreysan-prosopika-dedomena",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/kyvernoepithesi-sti-dias-me-chrisi-ergaleion-ai-dierreysan-prosopika-dedomena",
-      "title": "Κυβερνοεπίθεση στη ΔΙΑΣ με χρήση εργαλείων ΑΙ: Διέρρευσαν προσωπικά δεδομένα",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/1511636-1200x600.jpg",
-      "text": "Κυβερνοεπίθεση στη ΔΙΑΣ με χρήση εργαλείων ΑΙ: Διέρρευσαν προσωπικά δεδομένα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-24T22:12:24.920Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/kyvernoepithesi-sti-dias-me-chrisi-ergaleion-ai-dierreysan-prosopika-dedomena",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294516714156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294516714156174",
-          "at": "2026-12-24T22:12:48.072Z"
         }
       }
     }
