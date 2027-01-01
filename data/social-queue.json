@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20270101092119-news-plironoyme-to-akrivotero-reyma-ton-teleytaion-4-eton-oi-kyvernitikes-eythynes",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/plironoyme-to-akrivotero-reyma-ton-teleytaion-4-eton-oi-kyvernitikes-eythynes",
-      "title": "Πληρώνουμε το ακριβότερο ρεύμα των τελευταίων 4 ετών-Οι κυβερνητικές ευθύνες",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/30-12/shutterstock_1493916902.jpg",
-      "text": "Πληρώνουμε το ακριβότερο ρεύμα των τελευταίων 4 ετών-Οι κυβερνητικές ευθύνες",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2027-01-01T09:21:19.333Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/oikonomia/plironoyme-to-akrivotero-reyma-ton-teleytaion-4-eton-oi-kyvernitikes-eythynes"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20270101092119-news-plironoyme-to-akrivotero-reyma-ton-teleytaion-4-eton-oi-kyvernitikes-eythynes",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/plironoyme-to-akrivotero-reyma-ton-teleytaion-4-eton-oi-kyvernitikes-eythynes",
+      "title": "Πληρώνουμε το ακριβότερο ρεύμα των τελευταίων 4 ετών-Οι κυβερνητικές ευθύνες",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/30-12/shutterstock_1493916902.jpg",
+      "text": "Πληρώνουμε το ακριβότερο ρεύμα των τελευταίων 4 ετών-Οι κυβερνητικές ευθύνες",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2027-01-01T09:21:19.333Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/oikonomia/plironoyme-to-akrivotero-reyma-ton-teleytaion-4-eton-oi-kyvernitikes-eythynes",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295547478156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295547478156174",
+          "at": "2027-01-01T09:21:34.837Z"
+        }
+      }
     },
     {
       "id": "20270101091947-news-antonis-samaras-i-katrakyla-toy-k-mitsotaki-den-echei-teleiomo",
@@ -4580,29 +4587,6 @@
           "id": "202690759587075_122294418998156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294418998156174",
           "at": "2026-12-24T05:09:18.033Z"
-        }
-      }
-    },
-    {
-      "id": "20261223231055-news-charis-alexioy-itan-san-na-eicha-pethanei-eida-tin-kideia-moy-otan-anakoinose-oti-stamata-to-tragoydi",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/sugar/charis-alexioy-itan-san-na-eicha-pethanei-eida-tin-kideia-moy-otan-anakoinose-oti-stamata-to-tragoydi",
-      "title": "Χάρις Αλεξίου: «Ήταν σαν να είχα πεθάνει – Είδα την κηδεία μου», όταν ανακοίνωσε ότι σταματά το τραγούδι",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/charis-alexiou.jpg",
-      "text": "Χάρις Αλεξίου: «Ήταν σαν να είχα πεθάνει – Είδα την κηδεία μου», όταν ανακοίνωσε ότι σταματά το τραγούδι",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-23T23:10:55.533Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/sugar/charis-alexioy-itan-san-na-eicha-pethanei-eida-tin-kideia-moy-otan-anakoinose-oti-stamata-to-tragoydi",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294387966156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294387966156174",
-          "at": "2026-12-23T23:11:25.498Z"
         }
       }
     }
