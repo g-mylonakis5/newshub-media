@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "20270101134253-video-Tx7q5mO5kRA",
-      "kind": "video",
-      "ref": "Tx7q5mO5kRA",
-      "title": "Αλέξανδρος Παπουτσής: Η Ελλάδα και ο κόσμος το 2026 - Πολιτική ανασκόπηση!",
-      "image": "https://i.ytimg.com/vi/Tx7q5mO5kRA/maxresdefault.jpg",
-      "text": "Αλέξανδρος Παπουτσής: Η Ελλάδα και ο κόσμος το 2026 - Πολιτική ανασκόπηση!",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2027-01-01T13:42:53.371Z",
-      "by": "ioannisram@hotmail.com"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -30,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20270101134253-video-Tx7q5mO5kRA",
+      "kind": "video",
+      "ref": "Tx7q5mO5kRA",
+      "title": "Αλέξανδρος Παπουτσής: Η Ελλάδα και ο κόσμος το 2026 - Πολιτική ανασκόπηση!",
+      "image": "https://i.ytimg.com/vi/Tx7q5mO5kRA/maxresdefault.jpg",
+      "text": "Αλέξανδρος Παπουτσής: Η Ελλάδα και ο κόσμος το 2026 - Πολιτική ανασκόπηση!",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2027-01-01T13:42:53.371Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://newshubmedia.gr/video/Tx7q5mO5kRA-alexandros-papoutsis-i-ellada-kai-o-kosmos-to-2026",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295570974156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295570974156174",
+          "at": "2027-01-01T13:43:10.242Z"
+        }
+      }
     },
     {
       "id": "20270101133538-news-koyva-oi-ipa-parotrynoyn-toys-ypikooys-toys-na-egkataleipsoyn-ti-chora",
@@ -4576,29 +4584,6 @@
           "id": "202690759587075_122294516714156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294516714156174",
           "at": "2026-12-24T22:12:48.072Z"
-        }
-      }
-    },
-    {
-      "id": "20261224221143-news-irakleio-giortino-klima-stin-agora-paramoni-christoygennon-plimmyrisan-oi-emporikoi-dromoi-kai-kafeteries-fotografies-1",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/irakleio-giortino-klima-stin-agora-paramoni-christoygennon-plimmyrisan-oi-emporikoi-dromoi-kai-kafeteries-fotografies-1",
-      "title": "Ηράκλειο: Γιορτινό κλίμα στην αγορά, παραμονή Χριστουγέννων – Πλημμύρισαν οι εμπορικοί δρόμοι και καφετέριες (φωτογραφίες)",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/968649506_1198446852777705_1637590236136670948_n.jpg",
-      "text": "Ηράκλειο: Γιορτινό κλίμα στην αγορά, παραμονή Χριστουγέννων – Πλημμύρισαν οι εμπορικοί δρόμοι και καφετέριες (φωτογραφίες)",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-24T22:11:43.088Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/irakleio-giortino-klima-stin-agora-paramoni-christoygennon-plimmyrisan-oi-emporikoi-dromoi-kai-kafeteries-fotografies-1",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294516744156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294516744156174",
-          "at": "2026-12-24T22:12:51.974Z"
         }
       }
     }
