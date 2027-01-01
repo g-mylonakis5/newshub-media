@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20270101182054-news-kalpazoyn-gripi-kai-koronoios-1-536-nees-eisagoges-kai-23-thanatoi-tin-evdomada-ton-christoygennon",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ygeia/kalpazoyn-gripi-kai-koronoios-1-536-nees-eisagoges-kai-23-thanatoi-tin-evdomada-ton-christoygennon",
+      "title": "«Καλπάζουν» γρίπη και κορονοϊός: 1.536 νέες εισαγωγές και 23 θάνατοι την εβδομάδα των Χριστουγέννων",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/31-12/esi.jpg",
+      "text": "«Καλπάζουν» γρίπη και κορονοϊός: 1.536 νέες εισαγωγές και 23 θάνατοι την εβδομάδα των Χριστουγέννων",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2027-01-01T18:20:54.172Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ygeia/kalpazoyn-gripi-kai-koronoios-1-536-nees-eisagoges-kai-23-thanatoi-tin-evdomada-ton-christoygennon"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
