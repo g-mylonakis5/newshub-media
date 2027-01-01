@@ -1,5 +1,17 @@
 [
   {
+    "id": "apo-ta-3-5-sta-2-5-eyro-to-kilo-se-eleytheri-ptosi-i-timi-toy-ladioy-poy-kaiei-toys-agrotes-stin-kriti",
+    "title": "«Από τα 3.5 στα 2.5 ευρώ το κιλό: Σε ελεύθερη πτώση η τιμή του λαδιού που «καίει» τους αγρότες στην Κρήτη",
+    "url": "https://www.newshub.gr/el/kriti/apo-ta-3-5-sta-2-5-eyro-to-kilo-se-eleytheri-ptosi-i-timi-toy-ladioy-poy-kaiei-toys-agrotes-stin-kriti",
+    "date": "2027-01-01T11:13:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/elaio.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/1-1/elaio.jpg",
+    "summary": "Πριν από ενάμιση μήνα, η Πανελλήνια Ομοσπονδία Γεωτεχνικών Δημοσίων Υπαλλήλων (Π.Ο.ΓΕ.Δ.Υ.) έκρουσε εγκαίρως τον κώδωνα του κινδύνου, καταγγέλλοντας τις σοβα...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "koyva-enomenoi-tha-xeperasoyme-ola-ta-empodia-apanta-o-raoyl-kastro-ston-ntonalnt-tramp",
     "title": "Κούβα: «Ενωμένοι θα ξεπεράσουμε όλα τα εμπόδια» απαντά ο Ραούλ Κάστρο στον Ντόναλντ Τραμπ",
     "url": "https://www.newshub.gr/el/geopolitiki/koyva-enomenoi-tha-xeperasoyme-ola-ta-empodia-apanta-o-raoyl-kastro-ston-ntonalnt-tramp",
@@ -81,7 +93,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/1-1/astynomia-brady.jpg",
     "summary": "Αδυναμία σε&hellip; σωλήνες χαλκού και ηλεκτρολογικό εξοπλισμό φαίνεται ότι είχαν τρεις νεαροί που κρύβονται πίσω από κλοπές που σημειώθηκαν σε οικοδομές στο...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "ayxisi-255-6-stoys-dotes-organon-apo-to-2019-eimai-yperifanos-gia-ti-syllogiki-mas-epitychia-anaferei-se-anartisi-toy-o-georgiadis",
@@ -7228,18 +7240,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/dsh-2.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/27-12/dsh-2.jpg",
     "summary": "Διπλή συνεδρίαση του Δημοτικού Συμβουλίου Ηρακλείου θα πραγματοποιηθεί την Δευτέρα 28 Δεκεμβρίου 2026.\r\n\r\nΣτις 15:00 θα ξεκινήσει η τακτική συνεδρίαση του Δη...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "mida-se-leitoyrgia-to-proto-trimino-toy-2027-to-neo-mitroo-akiniton-ti-allazei-gia-toys-idioktites",
-    "title": "ΜΙΔΑ: Σε λειτουργία το πρώτο τρίμηνο του 2027 το νέο μητρώο ακινήτων – Τι αλλάζει για τους ιδιοκτήτες",
-    "url": "https://www.newshub.gr/el/oikonomia/mida-se-leitoyrgia-to-proto-trimino-toy-2027-to-neo-mitroo-akiniton-ti-allazei-gia-toys-idioktites",
-    "date": "2026-12-27T15:38:00.000Z",
-    "category": "Οικονομία",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/spitia-2-768x512-1.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/27-12/spitia-2-768x512-1.jpg",
-    "summary": "Στην τελική ευθεία εισέρχεται η διαδικασία ενεργοποίησης του Μητρώου Ιδιοκτησίας και Διαχείρισης Ακινήτων (ΜΙΔΑ), το οποίο αναμένεται να τεθεί σε λειτουργία ...",
     "author": null,
     "featured": false
   },
