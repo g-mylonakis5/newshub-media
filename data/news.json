@@ -1,5 +1,17 @@
 [
   {
+    "id": "chartis-pliromon-apo-tis-4-eos-tis-8-ianoyarioy-2027",
+    "title": "«Χάρτης πληρωμών» από τις 4 έως τις 8 Ιανουαρίου 2027",
+    "url": "https://www.newshub.gr/el/oikonomia/chartis-pliromon-apo-tis-4-eos-tis-8-ianoyarioy-2027",
+    "date": "2027-01-01T05:51:00.000Z",
+    "category": "Οικονομία",
+    "image_large": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/euro-50arika.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/1-1/euro-50arika.jpg",
+    "summary": "Κατά την περίοδο 4 έως 8 Ιανουαρίου 2027, προγραμματίζεται η καταβολή συνολικά 26.000.000 ευρώ σε περίπου 36.400 δικαιούχους, στο πλαίσιο των προγραμματισμέν...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "archaioastronomiki-analysi-toy-iliakoy-diskoy-tis-balkakra",
     "title": "Αρχαιοαστρονομική ανάλυση του «Ηλιακού Δίσκου της BalkÅkra»",
     "url": "https://www.newshub.gr/el/apopseis/archaioastronomiki-analysi-toy-iliakoy-diskoy-tis-balkakra",
@@ -13,7 +25,7 @@
       "url": "https://www.newshub.gr/el/minas-tsikritsis",
       "photo": "https://static.newshub.gr/files/2020/arthrografoi/tsikritsis-minas.jpg"
     },
-    "featured": true
+    "featured": false
   },
   {
     "id": "xrysos-pros-ti-cheiroteri-chronia-apo-to-2013-varidia-o-polemos-kai-oi-ayxiseis-ton-epitokion",
@@ -7228,18 +7240,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/sillipsi-1-1200x824-1-e1736951816458-768x480thk.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/27-12/sillipsi-1-1200x824-1-e1736951816458-768x480thk.jpg",
     "summary": "Στα πράσα πιάστηκε το απόγευμα του Σαββάτου στη Θεσσαλονίκη ένας 43χρονος, ο οποίος επιχείρησε να αφαιρέσει αντικείμενα από το πορτμπαγκάζ υπηρεσιακού οχήματ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "ierapetra-enas-16chronos-o-diakinitis-tis-karavias-me-toys-69-metanastes-kai-ton-ena-nekro",
-    "title": "Ιεράπετρα: Ένας 16χρονος ο διακινητής της «καραβιάς» με τους 69 μετανάστες και τον ένα νεκρό",
-    "url": "https://www.newshub.gr/el/kriti/ierapetra-enas-16chronos-o-diakinitis-tis-karavias-me-toys-69-metanastes-kai-ton-ena-nekro",
-    "date": "2026-12-27T10:30:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/metanastes-bargtargka3nng.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/27-12/metanastes-bargtargka3nng.jpg",
-    "summary": "Στη σύλληψη ενός 16χρονου υπηκόου Νοτίου Σουδάν προχώρησαν οι Αρχές για την υπόθεση της μεταφοράς των 69 μεταναστών που εντοπίστηκαν και διασώθηκαν νοτιοανατ...",
     "author": null,
     "featured": false
   },
