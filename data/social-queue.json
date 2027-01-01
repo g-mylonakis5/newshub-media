@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20270101183936-news-tramp-epivallei-dasmo-15-ston-chalko-apo-tin-1i-ianoyarioy-alma-eos-9-stis-diethneis-times-toy-metalloy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/tramp-epivallei-dasmo-15-ston-chalko-apo-tin-1i-ianoyarioy-alma-eos-9-stis-diethneis-times-toy-metalloy",
+      "title": "Τραμπ: Επιβάλλει δασμό 15% στον χαλκό από την 1η Ιανουαρίου-Άλμα έως 9% στις διεθνείς τιμές του μετάλλου",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/31-12/xalkos_copper.jpg",
+      "text": "Τραμπ: Επιβάλλει δασμό 15% στον χαλκό από την 1η Ιανουαρίου-Άλμα έως 9% στις διεθνείς τιμές του μετάλλου",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2027-01-01T18:39:36.056Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/tramp-epivallei-dasmo-15-ston-chalko-apo-tin-1i-ianoyarioy-alma-eos-9-stis-diethneis-times-toy-metalloy"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
