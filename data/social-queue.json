@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20270101091858-news-eyropaikes-trapezes-katevazoyn-ta-psifiaka-rola-ypo-ton-fovo-kyvernoepitheseon",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/eyropaikes-trapezes-katevazoyn-ta-psifiaka-rola-ypo-ton-fovo-kyvernoepitheseon",
+      "title": "Ευρωπαϊκές τράπεζες κατεβάζουν τα ψηφιακά ρολά υπό τον φόβο κυβερνοεπιθέσεων",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/30-12/3caf09c7b1e44840aaabe6e725bfeb75.jpg",
+      "text": "Ευρωπαϊκές τράπεζες κατεβάζουν τα ψηφιακά ρολά υπό τον φόβο κυβερνοεπιθέσεων",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2027-01-01T09:18:58.524Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/oikonomia/eyropaikes-trapezes-katevazoyn-ta-psifiaka-rola-ypo-ton-fovo-kyvernoepitheseon"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
