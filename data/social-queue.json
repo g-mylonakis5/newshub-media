@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20270101092339-news-meteo-gr-climatebook-i-ellada-toy-2026-opos-tin-kategrapsan-oi-doryforoi-dodeka-sygklonistikes-eikones-oi-treis-apo-kriti",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/meteo-gr-climatebook-i-ellada-toy-2026-opos-tin-kategrapsan-oi-doryforoi-dodeka-sygklonistikes-eikones-oi-treis-apo-kriti",
+      "title": "Meteo.gr & Climatebook: Η Ελλάδα του 2026 όπως την κατέγραψαν οι δορυφόροι – Δώδεκα συγκλονιστικές εικόνες, οι τρεις από Κρήτη",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/30-12/doryforikes-eikones-ellada.jpg",
+      "text": "Meteo.gr & Climatebook: Η Ελλάδα του 2026 όπως την κατέγραψαν οι δορυφόροι – Δώδεκα συγκλονιστικές εικόνες, οι τρεις από Κρήτη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2027-01-01T09:23:39.186Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/kriti/meteo-gr-climatebook-i-ellada-toy-2026-opos-tin-kategrapsan-oi-doryforoi-dodeka-sygklonistikes-eikones-oi-treis-apo-kriti"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
