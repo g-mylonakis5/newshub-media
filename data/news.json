@@ -1,5 +1,17 @@
 [
   {
+    "id": "varies-kampanes-gia-agrotes-kai-epaggelmaties-mesa-sto-neo-etos-erchontai-tsoychtera-prostima-gia-to-psifiako-deltio-apostolis",
+    "title": "«Βαριές καμπάνες» για αγρότες και επαγγελματίες μέσα στο νέο έτος – Έρχονται τσουχτερά πρόστιμα για το ψηφιακό δελτίο αποστολής",
+    "url": "https://www.newshub.gr/el/oikonomia/varies-kampanes-gia-agrotes-kai-epaggelmaties-mesa-sto-neo-etos-erchontai-tsoychtera-prostima-gia-to-psifiako-deltio-apostolis",
+    "date": "2027-01-01T05:00:00.000Z",
+    "category": "Οικονομία",
+    "image_large": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/ephoria-plerome.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/1-1/ephoria-plerome.jpg",
+    "summary": "«Βαριές καμπάνες» περιμένουν αγρότες και επαγγελματίες από το νέο έτος και συγκεκριμένα από την 1η Απριλίου, καθώς περνάμε στη δεύτερη φάση εφαρμ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "kali-chronia-me-tin-elpida-gia-enan-kosmo-gemato-anthropia-agapi-kai-aisiodoxia",
     "title": "Καλή Χρονιά – Με την ελπίδα για έναν κόσμο γεμάτο ανθρωπιά, αγάπη και αισιοδοξία",
     "url": "https://www.newshub.gr/el/ta-en-oiko/kali-chronia-me-tin-elpida-gia-enan-kosmo-gemato-anthropia-agapi-kai-aisiodoxia",
@@ -285,7 +297,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/1-1/nosokomeio-3.jpg",
     "summary": "Μεγάλη προσέλευση παιδιών με συμπτώματα γρίπης και άλλων λοιμώξεων του αναπνευστικού καταγράφεται στα νοσοκομεία. Η ΠΟΕΔΗΝ επισημαίνει ότι η μεγάλη πίεση στα...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "dei-ametavlites-oi-times-sta-prasino-kai-mple-timologia-ton-ianoyario",
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/agrotes-lephtaa.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/27-12/agrotes-lephtaa.jpg",
     "summary": "Χωρίς χρήματα στην τσέπη από τη βασική ενίσχυση περασε τα Χριστούγεννα μεγάλος αριθμός αγροτών και κτηνοτρόφων γεγονός που μεγαλώνει την οργή και την αγανάκτ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "ipa-astynomikos-pyrovolise-thanasima-26chroni-poy-taxideye-gia-ta-christoygenna",
-    "title": "ΗΠΑ: Αστυνομικός πυροβόλησε θανάσιμα 26χρονη που ταξίδευε για τα Χριστούγεννα",
-    "url": "https://www.newshub.gr/el/kosmos/ipa-astynomikos-pyrovolise-thanasima-26chroni-poy-taxideye-gia-ta-christoygenna",
-    "date": "2026-12-27T09:20:00.000Z",
-    "category": "Κόσμος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/katie.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/27-12/katie.jpg",
-    "summary": "Μυστήριο εξακολουθεί να καλύπτει τις συνθήκες θανάτου της 26χρονης Κάθριν «Κέιτι» Τίμερμαν, η οποία πυροβολήθηκε θανάσιμα από αστυνομικό στο Όρεγ...",
     "author": null,
     "featured": false
   },
