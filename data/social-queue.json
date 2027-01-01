@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20270101091858-news-eyropaikes-trapezes-katevazoyn-ta-psifiaka-rola-ypo-ton-fovo-kyvernoepitheseon",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/eyropaikes-trapezes-katevazoyn-ta-psifiaka-rola-ypo-ton-fovo-kyvernoepitheseon",
-      "title": "Ευρωπαϊκές τράπεζες κατεβάζουν τα ψηφιακά ρολά υπό τον φόβο κυβερνοεπιθέσεων",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/30-12/3caf09c7b1e44840aaabe6e725bfeb75.jpg",
-      "text": "Ευρωπαϊκές τράπεζες κατεβάζουν τα ψηφιακά ρολά υπό τον φόβο κυβερνοεπιθέσεων",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2027-01-01T09:18:58.524Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/oikonomia/eyropaikes-trapezes-katevazoyn-ta-psifiaka-rola-ypo-ton-fovo-kyvernoepitheseon"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20270101091858-news-eyropaikes-trapezes-katevazoyn-ta-psifiaka-rola-ypo-ton-fovo-kyvernoepitheseon",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/eyropaikes-trapezes-katevazoyn-ta-psifiaka-rola-ypo-ton-fovo-kyvernoepitheseon",
+      "title": "Ευρωπαϊκές τράπεζες κατεβάζουν τα ψηφιακά ρολά υπό τον φόβο κυβερνοεπιθέσεων",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/30-12/3caf09c7b1e44840aaabe6e725bfeb75.jpg",
+      "text": "Ευρωπαϊκές τράπεζες κατεβάζουν τα ψηφιακά ρολά υπό τον φόβο κυβερνοεπιθέσεων",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2027-01-01T09:18:58.524Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/oikonomia/eyropaikes-trapezes-katevazoyn-ta-psifiaka-rola-ypo-ton-fovo-kyvernoepitheseon",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295547226156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295547226156174",
+          "at": "2027-01-01T09:19:18.090Z"
+        }
+      }
     },
     {
       "id": "20270101091653-news-kriti-orgi-gia-tis-agrotikes-epidotiseis-anamenontai-exelixeis-alla-to-mpachalo-den-allazei",
@@ -4580,29 +4587,6 @@
           "id": "202690759587075_122294352638156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294352638156174",
           "at": "2026-12-23T16:14:30.793Z"
-        }
-      }
-    },
-    {
-      "id": "20261223143658-news-epta-apagoreyseis-poy-thetei-i-anthropic-stin-techniti-noimosyni",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/tech-hub/epta-apagoreyseis-poy-thetei-i-anthropic-stin-techniti-noimosyni",
-      "title": "Επτά απαγορεύσεις που θέτει η Anthropic στην τεχνητή νοημοσύνη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/ai2.jpg",
-      "text": "Επτά απαγορεύσεις που θέτει η Anthropic στην τεχνητή νοημοσύνη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-23T14:36:58.469Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/tech-hub/epta-apagoreyseis-poy-thetei-i-anthropic-stin-techniti-noimosyni",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294342534156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294342534156174",
-          "at": "2026-12-23T14:37:20.929Z"
         }
       }
     }
