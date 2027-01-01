@@ -1,5 +1,17 @@
 [
   {
+    "id": "voak-eylogi-anisychia-gia-toys-komvoys-anopolis-kai-episkopis-ti-eipothike-gia-tin-exelixi-ton-ergon",
+    "title": "ΒΟΑΚ: Εύλογη ανησυχία για τους κόμβους Ανώπολης και Επισκοπής – Τι ειπώθηκε για την εξέλιξη των έργων",
+    "url": "https://www.newshub.gr/el/kriti/voak-eylogi-anisychia-gia-toys-komvoys-anopolis-kai-episkopis-ti-eipothike-gia-tin-exelixi-ton-ergon",
+    "date": "2027-01-01T15:00:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/voak.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/1-1/voak.jpg",
+    "summary": "Η υλοποίηση δύο έργων στο Δήμο Χερσονήσου, τα οποία συνδέονται άμεσα με την κατασκευή του νέου Βόρειου Οδικού Άξονα, όπως είναι λογικό απασχολούν όλη την τοπ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "to-iran-diapseydei-oti-pareiche-stratiotiki-voitheia-stin-koyva",
     "title": "Το Ιράν διαψεύδει ότι παρείχε στρατιωτική βοήθεια στην Κούβα",
     "url": "https://www.newshub.gr/el/geopolitiki/to-iran-diapseydei-oti-pareiche-stratiotiki-voitheia-stin-koyva",
@@ -141,7 +153,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/1-1/limani-hrakleioy.jpg",
     "summary": "To Seven Seas Navigator έκανε «ποδαρικό» στο λιμάνι του Ηρακλείου, σηματοδοτώντας με την παρουσία του την έναρξη της νέας &ndash; και εξίσου ελπι...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "apati-misoy-ekat-eyro-me-ilektronikoys-pleistiriasmoys-exi-etaireies-se-ellada-kai-voylgaria-sto-mikroskopio-tis-archis-gia-to-xeplyma",
@@ -7228,18 +7240,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/broxh.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/27-12/broxh.jpg",
     "summary": "Έντονες βροχοπτώσεις σημειώθηκαν χθες και σήμερα σε διάφορες περιοχές της χώρας και στην Κρήτη.\r\n\r\nΣύμφωνα με το δίκτυο αυτόματων μετεωρολογικών σταθμών του ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "servia-thriamvos-gia-ton-rantomir-saitsits-tis-foititikis-listas-eklegetai-proedros-me-83-7",
-    "title": "Σερβία: Θρίαμβος για τον Ράντομιρ Σάιτσιτς της «Φοιτητικής Λίστας», εκλέγεται πρόεδρος με 83,7%",
-    "url": "https://www.newshub.gr/el/geopolitiki/servia-thriamvos-gia-ton-rantomir-saitsits-tis-foititikis-listas-eklegetai-proedros-me-83-7",
-    "date": "2026-12-27T21:02:00.000Z",
-    "category": "Γεωπολιτική",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/27-12/serbia.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/27-12/serbia.jpg",
-    "summary": "Νικητής στις πρόωρες προεδρικές εκλογές στη Σερβία αναδείχθηκε ο υποψήφιος της φοιτητικής λίστας, Ράντομιρ Σάιτσιτς.\r\n\r\nΗ Ράσα Νεδέλικοφ, διευθύντρια προγράμ...",
     "author": null,
     "featured": false
   },
