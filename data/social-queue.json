@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20270101133507-news-palios-diasimos-ithopoios-to-agoraki-tis-fotografias-me-to-trigono-sto-cheri",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/sugar/palios-diasimos-ithopoios-to-agoraki-tis-fotografias-me-to-trigono-sto-cheri",
+      "title": "Παλιός διάσημος ηθοποιός το αγοράκι της φωτογραφίας με το τρίγωνο στο χέρι",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/31-12/screenshot-2026-12-31-142819.jpg",
+      "text": "Παλιός διάσημος ηθοποιός το αγοράκι της φωτογραφίας με το τρίγωνο στο χέρι",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2027-01-01T13:35:07.356Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/sugar/palios-diasimos-ithopoios-to-agoraki-tis-fotografias-me-to-trigono-sto-cheri"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
