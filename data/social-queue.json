@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20270101092248-news-kodikoi-taxisnet-ypochreotiki-allagi-gia-oloys-toys-forologoymenoys-pote-xekina-poia-i-diadikasia",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/kodikoi-taxisnet-ypochreotiki-allagi-gia-oloys-toys-forologoymenoys-pote-xekina-poia-i-diadikasia",
+      "title": "Κωδικοί Taxisnet: Υποχρεωτική αλλαγή για όλους τους φορολογούμενους - Πότε ξεκινά, ποια η διαδικασία",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/30-12/allagh_kwdikwn_taxisnet1.jpg",
+      "text": "Κωδικοί Taxisnet: Υποχρεωτική αλλαγή για όλους τους φορολογούμενους - Πότε ξεκινά, ποια η διαδικασία",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2027-01-01T09:22:48.311Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/oikonomia/kodikoi-taxisnet-ypochreotiki-allagi-gia-oloys-toys-forologoymenoys-pote-xekina-poia-i-diadikasia"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
