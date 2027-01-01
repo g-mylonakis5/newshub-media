@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20270101092452-news-stayros-papastayroy-chronia-orosimo-to-2026-gia-ton-tomea-ton-ydrogonanthrakon-stin-ellada-oi-10-simantikoteres-exelixeis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/stayros-papastayroy-chronia-orosimo-to-2026-gia-ton-tomea-ton-ydrogonanthrakon-stin-ellada-oi-10-simantikoteres-exelixeis",
-      "title": "Σταύρος Παπασταύρου: Χρονιά ορόσημο το 2026 για τον τομέα των υδρογονανθράκων στην Ελλάδα -Οι 10 σημαντικότερες εξελίξεις",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/30-12/stavros-papastavrou1.jpg",
-      "text": "Σταύρος Παπασταύρου: Χρονιά ορόσημο το 2026 για τον τομέα των υδρογονανθράκων στην Ελλάδα -Οι 10 σημαντικότερες εξελίξεις",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2027-01-01T09:24:52.692Z",
-      "by": "",
-      "link": "https://www.newshub.gr/el/ellada/stayros-papastayroy-chronia-orosimo-to-2026-gia-ton-tomea-ton-ydrogonanthrakon-stin-ellada-oi-10-simantikoteres-exelixeis"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20270101092452-news-stayros-papastayroy-chronia-orosimo-to-2026-gia-ton-tomea-ton-ydrogonanthrakon-stin-ellada-oi-10-simantikoteres-exelixeis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/stayros-papastayroy-chronia-orosimo-to-2026-gia-ton-tomea-ton-ydrogonanthrakon-stin-ellada-oi-10-simantikoteres-exelixeis",
+      "title": "Σταύρος Παπασταύρου: Χρονιά ορόσημο το 2026 για τον τομέα των υδρογονανθράκων στην Ελλάδα -Οι 10 σημαντικότερες εξελίξεις",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/30-12/stavros-papastavrou1.jpg",
+      "text": "Σταύρος Παπασταύρου: Χρονιά ορόσημο το 2026 για τον τομέα των υδρογονανθράκων στην Ελλάδα -Οι 10 σημαντικότερες εξελίξεις",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2027-01-01T09:24:52.692Z",
+      "by": "",
+      "link": "https://www.newshub.gr/el/ellada/stayros-papastayroy-chronia-orosimo-to-2026-gia-ton-tomea-ton-ydrogonanthrakon-stin-ellada-oi-10-simantikoteres-exelixeis",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295547838156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295547838156174",
+          "at": "2027-01-01T09:25:13.741Z"
+        }
+      }
     },
     {
       "id": "20270101092339-news-meteo-gr-climatebook-i-ellada-toy-2026-opos-tin-kategrapsan-oi-doryforoi-dodeka-sygklonistikes-eikones-oi-treis-apo-kriti",
@@ -4579,29 +4586,6 @@
           "id": "202690759587075_122294419700156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294419700156174",
           "at": "2026-12-24T05:15:28.025Z"
-        }
-      }
-    },
-    {
-      "id": "20261224051153-news-tzenifer-lopez-mpen-aflek-ta-kryfa-rantevoy-meta-to-diazygio-vinteo",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/sugar/tzenifer-lopez-mpen-aflek-ta-kryfa-rantevoy-meta-to-diazygio-vinteo",
-      "title": "Τζένιφερ Λόπεζ - Μπεν Άφλεκ: Tα κρυφά ραντεβού μετά το διαζύγιο (βίντεο)",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/22-12/jennifer-lopez-ben-affleck.jpg",
-      "text": "Τζένιφερ Λόπεζ - Μπεν Άφλεκ: Tα κρυφά ραντεβού μετά το διαζύγιο (βίντεο)",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-24T05:11:53.121Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/sugar/tzenifer-lopez-mpen-aflek-ta-kryfa-rantevoy-meta-to-diazygio-vinteo",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294419292156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294419292156174",
-          "at": "2026-12-24T05:12:13.329Z"
         }
       }
     }
