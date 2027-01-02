@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20270102115244-news-irakleio-meiomenes-kata-10-15-oi-prokratiseis-toy-2027-provlimatismos-ston-xenodocheiako-klado",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/irakleio-meiomenes-kata-10-15-oi-prokratiseis-toy-2027-provlimatismos-ston-xenodocheiako-klado",
+      "title": "Ηράκλειο: Μειωμένες κατά 10-15% οι προκρατήσεις του 2027-Προβληματισμός στον ξενοδοχειακό κλάδο",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/30-12/koinwnikos_tourismos_aithseis_gia_xeimerino_tourismo.jpg",
+      "text": "Ηράκλειο: Μειωμένες κατά 10-15% οι προκρατήσεις του 2027-Προβληματισμός στον ξενοδοχειακό κλάδο",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2027-01-02T11:52:44.124Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/irakleio-meiomenes-kata-10-15-oi-prokratiseis-toy-2027-provlimatismos-ston-xenodocheiako-klado"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
