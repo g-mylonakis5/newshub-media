@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20270102181157-news-chiliades-karcharies-exafanizontai-apo-ta-nera-tis-notias-florinta-ton-cheimona-ti-apokalyptei-meleti",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/perivallon/chiliades-karcharies-exafanizontai-apo-ta-nera-tis-notias-florinta-ton-cheimona-ti-apokalyptei-meleti",
+      "title": "Χιλιάδες καρχαρίες εξαφανίζονται από τα νερά της νότιας Φλόριντα τον χειμώνα-Τι αποκαλύπτει μελέτη",
+      "image": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/2-1/karxaries-mak.jpg",
+      "text": "Χιλιάδες καρχαρίες εξαφανίζονται από τα νερά της νότιας Φλόριντα τον χειμώνα-Τι αποκαλύπτει μελέτη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2027-01-02T18:11:57.030Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/perivallon/chiliades-karcharies-exafanizontai-apo-ta-nera-tis-notias-florinta-ton-cheimona-ti-apokalyptei-meleti"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
