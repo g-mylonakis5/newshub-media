@@ -1,5 +1,17 @@
 [
   {
+    "id": "metanasteytiko-epistrofes-return-hubs-kai-fylaxi-synoron-stin-koryfi-tis-atzentas-pleyri-to-2027",
+    "title": "Μεταναστευτικό: Επιστροφές, Return Hubs και φύλαξη συνόρων στην κορυφή της ατζέντας Πλεύρη το 2027",
+    "url": "https://www.newshub.gr/el/kriti/metanasteytiko-epistrofes-return-hubs-kai-fylaxi-synoron-stin-koryfi-tis-atzentas-pleyri-to-2027",
+    "date": "2027-01-02T07:26:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/2-1/metanastes-peze.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/2-1/metanastes-peze.jpg",
+    "summary": "Η διαχείριση των μεταναστευτικών ροών, η ενίσχυση της φύλαξης των εξωτερικών συνόρων και η αύξηση των επιστροφών όσων δεν δικαιούνται διεθνή προστασία αναμέν...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "irakleio-kleista-savvato-kai-kyriaki-ta-emporika-katastimata",
     "title": "Ηράκλειο: Κλειστά Σάββατο και Κυριακή τα εμπορικά καταστήματα",
     "url": "https://www.newshub.gr/el/kriti/irakleio-kleista-savvato-kai-kyriaki-ta-emporika-katastimata",
@@ -237,7 +249,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/2-1/agrotes-kinetopoiese-erakleioo.gif",
     "summary": "Σε τροχιά κινητοποιήσεων μπαίνουν το επόμενο διάστημα οι αγρότες στην Κρήτη, καθώς αναμένεται να ενώσουν τις φωνες διαμαρτυρίας τους με τον αγροτικό κόσμο τη...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "tzim-karei-poylise-tin-polyteli-katoikia-toy-sto-maoyi-tis-chavais-gia-30-ekat-dolaria",
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/oikodomoi-erakleiou.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/28-12/oikodomoi-erakleiou.jpg",
     "summary": "Το Συνδικάτο Οικοδόμων Ν. Ηρακλείου εκφράζει την αμέριστη αλληλεγγύη του στην Κούβα και στον περήφανο λαό της. Καταδικάζει  κατηγορηματικά τη στρατιωτικ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "seismoi-metaxy-kasoy-kai-kritis-38-doniseis-eos-5-2-richter-mesa-se-ena-24oro-4-8r-i-teleytaia-donisi",
-    "title": "Σεισμοί μεταξύ Κάσου και Κρήτης: 38 δονήσεις έως 5,2 Ρίχτερ μέσα σε ένα 24ωρο, 4,8r η τελευταία δόνηση",
-    "url": "https://www.newshub.gr/el/kriti/seismoi-metaxy-kasoy-kai-kritis-38-doniseis-eos-5-2-richter-mesa-se-ena-24oro-4-8r-i-teleytaia-donisi",
-    "date": "2026-12-28T11:41:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/seismos-kasos.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/28-12/seismos-kasos.jpg",
-    "summary": "Συνεχίζεται η σεισμική δραστηριότητα στη θαλάσσια περιοχή μεταξύ Κάσου και Κρήτης, όπου το τελευταίο 24ωρο καταγράφηκαν συνολικά 38 σεισμικές δονήσεις, μεγέθ...",
     "author": null,
     "featured": false
   },
