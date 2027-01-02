@@ -9,6 +9,18 @@
     "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/2-1/maketa-aegean.jpg",
     "summary": "Αναταράξεις για μια ακόμη φορά στις αερομεταφορές φέρνουν οι εξελίξεις στη Μέση Ανατολή με ακυρώσεις πτήσεων τις τελευταίες ώρες σε προορισμούς που επηρεάζον...",
     "author": null,
+    "featured": false
+  },
+  {
+    "id": "kasteli-parea-paidion-egklovistike-se-laspes-kinitopoiisi-ton-archon",
+    "title": "Καστέλι: Παρέα παιδιών εγκλωβίστηκε σε λάσπες – Κινητοποίηση των αρχών",
+    "url": "https://www.newshub.gr/el/kriti/kasteli-parea-paidion-egklovistike-se-laspes-kinitopoiisi-ton-archon",
+    "date": "2027-01-02T16:00:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/2-1/pyrosbestikh-brady.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/2-1/pyrosbestikh-brady.jpg",
+    "summary": "Έντονη είναι η κινητοποίηση των αρχών για μια παρέα παιδιών που εγκλωβίστηκε σε λάσπες σε περιοχή του δήμου Χερσονήσου.\r\n\r\nΣύμφωνα με τις πρώτες πληροφορίες ...",
+    "author": null,
     "featured": true
   },
   {
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/lotzia1.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/28-12/lotzia1.jpg",
     "summary": "Στο επικεντρο του Δημοτικού Συμβουλίου Ηρακλείου τίθεται ο προυπολογισμός για το 2027.\r\n\r\nΠραγματοποιείται η ειδική συνεδρίαση του Δημοτικού Συμβουλίου, με μ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "exafanistike-42chronos-apo-to-peristeri-i-anakoinosi-toy-chamogeloy-toy-paidioy",
-    "title": "Εξαφανίστηκε 42χρονος από το Περιστέρι-Η ανακοίνωση του «Χαμόγελου του Παιδιού»",
-    "url": "https://www.newshub.gr/el/ellada/exafanistike-42chronos-apo-to-peristeri-i-anakoinosi-toy-chamogeloy-toy-paidioy",
-    "date": "2026-12-28T18:37:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/peripoliko-1068x6001de.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/28-12/peripoliko-1068x6001de.jpg",
-    "summary": "Σε εξέλιξη βρίσκονται οι αναζητήσεις για τον εντοπισμό του 42χρονου Χρήστου Σαμούρκα, ο οποίος εξαφανίστηκε τις πρωινές ώρες της 24ης Δεκεμβρίου από την περι...",
     "author": null,
     "featured": false
   },
