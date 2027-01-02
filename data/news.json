@@ -9,6 +9,18 @@
     "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/2-1/maccabitelaviv-hapoelbeersheva.jpg",
     "summary": "Αναστέλλεται η αγωνιστική δράση στο ισραηλινό μπάσκετ, καθώς το υπουργείο Αθλητισμού της χώρας αποφάσισε να αναβάλει όλους τους προγραμματισμένους αγώνες, εξ...",
     "author": null,
+    "featured": false
+  },
+  {
+    "id": "diaggelma-christodoylidi-stochos-tis-epithesis-stin-kypro-itan-oi-vretanikes-vaseis",
+    "title": "Διάγγελμα Χριστοδουλίδη: «Στόχος της επίθεσης στην Κύπρο ήταν οι βρετανικές βάσεις»",
+    "url": "https://www.newshub.gr/el/geopolitiki/diaggelma-christodoylidi-stochos-tis-epithesis-stin-kypro-itan-oi-vretanikes-vaseis",
+    "date": "2027-01-02T19:02:00.000Z",
+    "category": "Γεωπολιτική",
+    "image_large": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/2-1/ap26247307164055.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/2-1/ap26247307164055.jpg",
+    "summary": "Οι βρετανικές βάσεις στην Κύπρο ήταν ο στόχος της επίθεσης, σύμφωνα με τα στοιχεία που έχουν στη διάθεσή τους οι κυπριακές αρχές, όπως ανακοίνωσε ο Πρόεδρος ...",
+    "author": null,
     "featured": true
   },
   {
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/trump-macron-mak.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/28-12/trump-macron-mak.jpg",
     "summary": "Σφοδρή επίθεση κατά του Γάλλου προέδρου, Εμανουέλ Μακρόν, ο οποίος «ήταν αντίθετος με την επίθεση» και καταδίκασε τα αμερικανικά πλήγματα κατά τη...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "m-androylakis-ti-apanta-stoys-epikrites-toy-gia-ti-dilosi-toy-oti-i-ypothesi-toy-predator-einai-asimanti-kai-i-diki-ton-ypoklopon-axiothriniti",
-    "title": "Μ. Ανδρουλάκης: Τι απαντά στους επικριτές του για τη δήλωσή του ότι η υπόθεση του Predator είναι ασήμαντη και η δίκη των υποκλοπών «αξιοθρήνητη»",
-    "url": "https://www.newshub.gr/el/ellada/m-androylakis-ti-apanta-stoys-epikrites-toy-gia-ti-dilosi-toy-oti-i-ypothesi-toy-predator-einai-asimanti-kai-i-diki-ton-ypoklopon-axiothriniti",
-    "date": "2026-12-28T21:33:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/maketa-androulakis.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/28-12/maketa-androulakis.jpg",
-    "summary": "Τέλος στις διαδικτυακές αντιπαραθέσεις που πυροδότησαν οι πρόσφατες τηλεοπτικές τοποθετήσεις του για την υπόθεση των υποκλοπών επιχειρεί να βάλει ο Μίμης Ανδ...",
     "author": null,
     "featured": false
   },
