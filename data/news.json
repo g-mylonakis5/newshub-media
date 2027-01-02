@@ -1,5 +1,41 @@
 [
   {
+    "id": "stin-kypro-i-galliki-fregata-forbin-me-entoli-makron-enischyetai-i-aeramyna-toy-nisioy",
+    "title": "Στην Κύπρο η γαλλική φρεγάτα «forbin» με εντολή Μακρόν - Ενισχύεται η αεράμυνα του νησιού",
+    "url": "https://www.newshub.gr/el/geopolitiki/stin-kypro-i-galliki-fregata-forbin-me-entoli-makron-enischyetai-i-aeramyna-toy-nisioy",
+    "date": "2027-01-02T17:05:00.000Z",
+    "category": "Γεωπολιτική",
+    "image_large": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/2-1/maketa-french-frigate-forbin.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/2-1/maketa-french-frigate-forbin.jpg",
+    "summary": "Την αποστολή της γαλλικής φρεγάτας αεράμυνας «Forbin» προς την Κύπρο ανακοίνωσε ο πρόεδρος της Γαλλίας, Εμανουέλ Μακρόν, μετά από επικοινωνία που...",
+    "author": null,
+    "featured": false
+  },
+  {
+    "id": "diethneis-diakriseis-gia-tin-epistimoniki-koinotita-tis-kritis-sto-top-ton-epistimonon-pagkosmios-oi-n-papadakis-kai-g-atsalakis",
+    "title": "Διεθνείς διακρίσεις για την επιστημονική κοινότητα της Κρήτης – Στο Top των επιστημόνων παγκοσμίως οι Ν. Παπαδάκης και Γ. Ατσαλάκης",
+    "url": "https://www.newshub.gr/el/kriti/diethneis-diakriseis-gia-tin-epistimoniki-koinotita-tis-kritis-sto-top-ton-epistimonon-pagkosmios-oi-n-papadakis-kai-g-atsalakis",
+    "date": "2027-01-02T17:00:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/3-1/825336704_10164891460578288_6608836471132721636_n.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/3-1/825336704_10164891460578288_6608836471132721636_n.jpg",
+    "summary": "Διεθνής αναγνώριση για δύο πανεπιστημιακούς της Κρήτης από τη βιβλιομετρική πλατφόρμα ScholarlyIndex. Οι διακρίσεις τους αναδεικνύουν το ερευνητικό έργο του ...",
+    "author": null,
+    "featured": false
+  },
+  {
+    "id": "ta-kairika-rekor-stin-kriti-ti-kategrapse-to-ethniko-asteroskopeio-athinon",
+    "title": "Τα καιρικά ρεκόρ στην Κρήτη – Τι κατέγραψε το Εθνικό Αστεροσκοπείο Αθηνών",
+    "url": "https://www.newshub.gr/el/kriti/ta-kairika-rekor-stin-kriti-ti-kategrapse-to-ethniko-asteroskopeio-athinon",
+    "date": "2027-01-02T16:49:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/2-1/broxh.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/2-1/broxh.jpg",
+    "summary": "Θερμοκρασίες που ξεπέρασαν τους 41 βαθμούς Κελσίου, άνεμοι που άγγιξαν τα 140 χιλιόμετρα την ώρα και άλλα καιρικά φαινόμενα καταγράφηκαν στην Κρήτη το 2026.\r...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "korkidis-deka-oikonomikes-apeiles-apo-ton-neo-polemo-sto-iran-ta-senaria-gia-petrelaio-eos-130-dolaria",
     "title": "Κορκίδης: Δέκα οικονομικές απειλές από τον νέο πόλεμο στο Ιράν - Τα σενάρια για πετρέλαιο έως 130 δολάρια",
     "url": "https://www.newshub.gr/el/oikonomia/korkidis-deka-oikonomikes-apeiles-apo-ton-neo-polemo-sto-iran-ta-senaria-gia-petrelaio-eos-130-dolaria",
@@ -9,7 +45,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/2-1/iran_petreleo.jpg",
     "summary": "Αντιμέτωπη με τον κίνδυνο μιας νέας ενεργειακής κρίσης βρίσκεται η παγκόσμια οικονομία, μετά την αναζωπύρωση των πολεμικών επιχειρήσεων στη Μέση Ανατολή, με ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "diethnis-diakrisi-gia-ton-georgio-s-atsalaki-toy-polytechneioy-kritis",
@@ -7200,42 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/astynomiko2812-mkt.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/28-12/astynomiko2812-mkt.jpg",
     "summary": "Τέλος στη δράση εγκληματικής οργάνωσης που διέπραττε κλοπές κατοικιών και οχημάτων σε περιοχές της Βορειοανατολικής Αττικής έβαλε η ΕΛΑΣ, μετά από συντονισμέ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "livyi-o-santam-chaftar-neos-epikefalis-toy-ethnikoy-livykoy-stratoy-sti-thesi-toy-patera-toy",
-    "title": "Λιβύη: Ο Σαντάμ Χαφτάρ νέος επικεφαλής του Εθνικού Λιβυκού Στρατού στη θέση του πατέρα του",
-    "url": "https://www.newshub.gr/el/geopolitiki/livyi-o-santam-chaftar-neos-epikefalis-toy-ethnikoy-livykoy-stratoy-sti-thesi-toy-patera-toy",
-    "date": "2026-12-28T19:21:00.000Z",
-    "category": "Γεωπολιτική",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/maketa-saddam-haftar.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/28-12/maketa-saddam-haftar.jpg",
-    "summary": "Ο Σαντάμ Χαφτάρ ορκίστηκε σήμερα επικεφαλής του Εθνικού Λιβυκού Στρατού, ενώπιον του κοινοβουλίου που εδρεύει στην ανατολική Λιβύη, διαδεχόμενος τον πατέρα τ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "ydrogonanthrakes-ti-afinei-piso-tis-i-exxonmobil-stin-kriti",
-    "title": "Υδρογονάνθρακες: Τι αφήνει πίσω της η Exxonmobil στην Κρήτη",
-    "url": "https://www.newshub.gr/el/kriti/ydrogonanthrakes-ti-afinei-piso-tis-i-exxonmobil-stin-kriti",
-    "date": "2026-12-28T19:10:00.000Z",
-    "category": "Κρήτη",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/ydrogonanthrakese-kret.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/29-12/ydrogonanthrakese-kret.jpg",
-    "summary": "Δύο από τους τρεις πετρελαϊκούς ομίλους που ανέλαβαν το 2019 τις έρευνες για υδρογονάνθρακες νοτιοδυτικά της Κρήτης έχουν πλέον αποχωρήσει. Μετά τη γαλλική T...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "synedriazei-ayrio-to-symvoylio-asfaleias-toy-oie-gia-tin-koyva",
-    "title": "Συνεδριάζει αύριο το Συμβούλιο Ασφαλείας του ΟΗΕ για την Κούβα",
-    "url": "https://www.newshub.gr/el/geopolitiki/synedriazei-ayrio-to-symvoylio-asfaleias-toy-oie-gia-tin-koyva",
-    "date": "2026-12-28T18:59:00.000Z",
-    "category": "Γεωπολιτική",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/un_council.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/28-12/un_council.jpg",
-    "summary": "Το Συμβούλιο Ασφαλείας του ΟΗΕ αναμένεται - σύμφωνα με πληροφορίες- να συνεδριάσει την Τρίτη για την κατάσταση στην Κούβα, μετά τα στρατιωτικά πλήγματα που ε...",
     "author": null,
     "featured": false
   },
