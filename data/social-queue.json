@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20270102120415-news-kriti-kai-peloponnisos-sygkentronoyn-ependyseis-ano-ton-3-dis-eyro-i-eikona-stin-ypoloipi-ellada",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/kriti-kai-peloponnisos-sygkentronoyn-ependyseis-ano-ton-3-dis-eyro-i-eikona-stin-ypoloipi-ellada",
-      "title": "Κρήτη και Πελοπόννησος συγκεντρώνουν επενδύσεις άνω των 3 δισ. ευρώ – Η εικόνα στην υπόλοιπη Ελλάδα",
-      "image": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/elounda-hills.jpg",
-      "text": "Κρήτη και Πελοπόννησος συγκεντρώνουν επενδύσεις άνω των 3 δισ. ευρώ – Η εικόνα στην υπόλοιπη Ελλάδα",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2027-01-02T12:04:15.054Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/kriti-kai-peloponnisos-sygkentronoyn-ependyseis-ano-ton-3-dis-eyro-i-eikona-stin-ypoloipi-ellada"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20270102120415-news-kriti-kai-peloponnisos-sygkentronoyn-ependyseis-ano-ton-3-dis-eyro-i-eikona-stin-ypoloipi-ellada",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/kriti-kai-peloponnisos-sygkentronoyn-ependyseis-ano-ton-3-dis-eyro-i-eikona-stin-ypoloipi-ellada",
+      "title": "Κρήτη και Πελοπόννησος συγκεντρώνουν επενδύσεις άνω των 3 δισ. ευρώ – Η εικόνα στην υπόλοιπη Ελλάδα",
+      "image": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/elounda-hills.jpg",
+      "text": "Κρήτη και Πελοπόννησος συγκεντρώνουν επενδύσεις άνω των 3 δισ. ευρώ – Η εικόνα στην υπόλοιπη Ελλάδα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2027-01-02T12:04:15.054Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/kriti-kai-peloponnisos-sygkentronoyn-ependyseis-ano-ton-3-dis-eyro-i-eikona-stin-ypoloipi-ellada",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295692570156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295692570156174",
+          "at": "2027-01-02T12:04:33.764Z"
+        }
+      }
     },
     {
       "id": "20270102115754-news-irakleio-eiche-katanalosei-alkool-7-fores-pano-apo-to-orio-protochronia-sto-aytoforo-gia-dyo-odigoys-stin-kriti",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122294624264156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294624264156174",
           "at": "2026-12-25T17:45:08.193Z"
-        }
-      }
-    },
-    {
-      "id": "20261225173725-news-kindynos-gia-tin-agora-aytokiniton-simadia-epivradynsis-kai-mia-orati-apeili",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/kindynos-gia-tin-agora-aytokiniton-simadia-epivradynsis-kai-mia-orati-apeili",
-      "title": "Κίνδυνος για την αγορά αυτοκινήτων – Σημάδια επιβράδυνσης και μια ορατή απειλή",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/eeeeeeeeed.jpg",
-      "text": "Κίνδυνος για την αγορά αυτοκινήτων – Σημάδια επιβράδυνσης και μια ορατή απειλή",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-25T17:37:25.980Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/kindynos-gia-tin-agora-aytokiniton-simadia-epivradynsis-kai-mia-orati-apeili",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294623616156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294623616156174",
-          "at": "2026-12-25T17:37:50.218Z"
         }
       }
     }
