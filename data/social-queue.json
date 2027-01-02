@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20270102155843-news-anoia-to-polytimo-lipidio-se-ayga-kai-fasolia-poy-thorakizei-to-myalo-meta-ta-60",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ygeia/anoia-to-polytimo-lipidio-se-ayga-kai-fasolia-poy-thorakizei-to-myalo-meta-ta-60",
+      "title": "Άνοια: Το πολύτιμο λιπίδιο σε αυγά και φασόλια που θωρακίζει το μυαλό μετά τα 60",
+      "image": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/apategg.jpg",
+      "text": "Άνοια: Το πολύτιμο λιπίδιο σε αυγά και φασόλια που θωρακίζει το μυαλό μετά τα 60",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2027-01-02T15:58:43.642Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ygeia/anoia-to-polytimo-lipidio-se-ayga-kai-fasolia-poy-thorakizei-to-myalo-meta-ta-60"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
