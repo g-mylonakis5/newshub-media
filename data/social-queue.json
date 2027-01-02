@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20270102112022-news-kaysima-ti-allazei-stis-synallages-sta-pratiria-kaysimon-gia-epaggelmaties-mono-timologia-me-afm-pelati",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/kaysima-ti-allazei-stis-synallages-sta-pratiria-kaysimon-gia-epaggelmaties-mono-timologia-me-afm-pelati",
-      "title": "Καύσιμα: Τι αλλάζει στις συναλλαγές στα πρατήρια καυσίμων για επαγγελματίες – Μόνο τιμολόγια με ΑΦΜ πελάτη",
-      "image": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/5132768-768x512-1.jpg",
-      "text": "Καύσιμα: Τι αλλάζει στις συναλλαγές στα πρατήρια καυσίμων για επαγγελματίες – Μόνο τιμολόγια με ΑΦΜ πελάτη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2027-01-02T11:20:22.312Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/kaysima-ti-allazei-stis-synallages-sta-pratiria-kaysimon-gia-epaggelmaties-mono-timologia-me-afm-pelati"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20270102112022-news-kaysima-ti-allazei-stis-synallages-sta-pratiria-kaysimon-gia-epaggelmaties-mono-timologia-me-afm-pelati",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/kaysima-ti-allazei-stis-synallages-sta-pratiria-kaysimon-gia-epaggelmaties-mono-timologia-me-afm-pelati",
+      "title": "Καύσιμα: Τι αλλάζει στις συναλλαγές στα πρατήρια καυσίμων για επαγγελματίες – Μόνο τιμολόγια με ΑΦΜ πελάτη",
+      "image": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/5132768-768x512-1.jpg",
+      "text": "Καύσιμα: Τι αλλάζει στις συναλλαγές στα πρατήρια καυσίμων για επαγγελματίες – Μόνο τιμολόγια με ΑΦΜ πελάτη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2027-01-02T11:20:22.312Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/kaysima-ti-allazei-stis-synallages-sta-pratiria-kaysimon-gia-epaggelmaties-mono-timologia-me-afm-pelati",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295687950156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295687950156174",
+          "at": "2027-01-02T11:20:55.361Z"
+        }
+      }
     },
     {
       "id": "20270102055816-news-ypochreotiko-apo-simera-to-neo-farmakeio-aytokinitoy-ti-prepei-na-perilamvanei-prostimo-30-eyro-gia-toys-paravates",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122294621324156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294621324156174",
           "at": "2026-12-25T17:16:00.502Z"
-        }
-      }
-    },
-    {
-      "id": "20261225102807-news-paratasi-stin-pliromi-forologikon-ofeilon-gia-toys-plimmyropatheis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/paratasi-stin-pliromi-forologikon-ofeilon-gia-toys-plimmyropatheis",
-      "title": "Παράταση στην πληρωμή φορολογικών οφειλών για τους πλημμυροπαθείς",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/plem.jpg",
-      "text": "Παράταση στην πληρωμή φορολογικών οφειλών για τους πλημμυροπαθείς",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-25T10:28:07.487Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/paratasi-stin-pliromi-forologikon-ofeilon-gia-toys-plimmyropatheis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294580512156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294580512156174",
-          "at": "2026-12-25T10:28:28.636Z"
         }
       }
     }
