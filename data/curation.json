@@ -56,7 +56,7 @@
     "",
     "Ό,τι αφήσεις κενό ή σβήσεις, το αποφασίζει μόνο του το build."
   ],
-  "featured": "4nelmdt9qZA",
+  "featured": "Jo_9apKIU40",
   "featuredUntil": "2027-01-07",
   "secondary": [],
   "latest": [],
@@ -143,6 +143,10 @@
   },
   "featuredPrev": [
     {
+      "ref": "4nelmdt9qZA",
+      "hero": ""
+    },
+    {
       "ref": "1AkFzU_NPaM",
       "hero": ""
     },
@@ -156,10 +160,6 @@
     },
     {
       "ref": "-8w90U_q3OY",
-      "hero": ""
-    },
-    {
-      "ref": "C_mMDluAoyE",
       "hero": ""
     }
   ],
