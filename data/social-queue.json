@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20270102115754-news-irakleio-eiche-katanalosei-alkool-7-fores-pano-apo-to-orio-protochronia-sto-aytoforo-gia-dyo-odigoys-stin-kriti",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/irakleio-eiche-katanalosei-alkool-7-fores-pano-apo-to-orio-protochronia-sto-aytoforo-gia-dyo-odigoys-stin-kriti",
-      "title": "Ηράκλειο: Eίχε καταναλώσει αλκοόλ 7 φορές πάνω από το όριο-Πρωτοχρονιά στο αυτόφωρο για δύο οδηγούς στην Κρήτη",
-      "image": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/trochaia-astynomia-elenchoi-dromos.jpg",
-      "text": "Ηράκλειο: Eίχε καταναλώσει αλκοόλ 7 φορές πάνω από το όριο-Πρωτοχρονιά στο αυτόφωρο για δύο οδηγούς στην Κρήτη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2027-01-02T11:57:54.759Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/irakleio-eiche-katanalosei-alkool-7-fores-pano-apo-to-orio-protochronia-sto-aytoforo-gia-dyo-odigoys-stin-kriti"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20270102115754-news-irakleio-eiche-katanalosei-alkool-7-fores-pano-apo-to-orio-protochronia-sto-aytoforo-gia-dyo-odigoys-stin-kriti",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/irakleio-eiche-katanalosei-alkool-7-fores-pano-apo-to-orio-protochronia-sto-aytoforo-gia-dyo-odigoys-stin-kriti",
+      "title": "Ηράκλειο: Eίχε καταναλώσει αλκοόλ 7 φορές πάνω από το όριο-Πρωτοχρονιά στο αυτόφωρο για δύο οδηγούς στην Κρήτη",
+      "image": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/trochaia-astynomia-elenchoi-dromos.jpg",
+      "text": "Ηράκλειο: Eίχε καταναλώσει αλκοόλ 7 φορές πάνω από το όριο-Πρωτοχρονιά στο αυτόφωρο για δύο οδηγούς στην Κρήτη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2027-01-02T11:57:54.759Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/irakleio-eiche-katanalosei-alkool-7-fores-pano-apo-to-orio-protochronia-sto-aytoforo-gia-dyo-odigoys-stin-kriti",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295692018156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295692018156174",
+          "at": "2027-01-02T11:58:09.904Z"
+        }
+      }
     },
     {
       "id": "20270102115244-news-irakleio-meiomenes-kata-10-15-oi-prokratiseis-toy-2027-provlimatismos-ston-xenodocheiako-klado",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122294623616156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294623616156174",
           "at": "2026-12-25T17:37:50.218Z"
-        }
-      }
-    },
-    {
-      "id": "20261225173621-news-koyveit-se-anachaitisi-echthrikon-mi-epandromenon-aeroskafon-prochorisan-oi-enoples-dynameis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/koyveit-se-anachaitisi-echthrikon-mi-epandromenon-aeroskafon-prochorisan-oi-enoples-dynameis",
-      "title": "Κουβέιτ: Σε αναχαίτιση “εχθρικών” μη επανδρωμένων αεροσκαφών προχώρησαν οι ένοπλες δυνάμεις",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/phngn.jpg",
-      "text": "Κουβέιτ: Σε αναχαίτιση “εχθρικών” μη επανδρωμένων αεροσκαφών προχώρησαν οι ένοπλες δυνάμεις",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-25T17:36:21.396Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/koyveit-se-anachaitisi-echthrikon-mi-epandromenon-aeroskafon-prochorisan-oi-enoples-dynameis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294623628156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294623628156174",
-          "at": "2026-12-25T17:37:53.535Z"
         }
       }
     }
