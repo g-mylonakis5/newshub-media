@@ -1,5 +1,17 @@
 [
   {
+    "id": "posa-cheiroyrgeia-eginan-sto-esy-se-mia-chronia-stin-3i-thesi-to-pagni",
+    "title": "Πόσα χειρουργεία έγιναν στο ΕΣΥ σε μια χρονιά – Στην 3η θέση το ΠΑΓΝΗ",
+    "url": "https://www.newshub.gr/el/kriti/posa-cheiroyrgeia-eginan-sto-esy-se-mia-chronia-stin-3i-thesi-to-pagni",
+    "date": "2027-01-02T19:44:00.000Z",
+    "category": "Κρήτη",
+    "image_large": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/2-1/xeiroyrgio.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/2-1/xeiroyrgio.jpg",
+    "summary": "Στα δημόσια νοσοκομεία σπεύδουν για τα χειρουργεία οι ασθενείς τα τελευταία χρόνια. Παρότι το Εθνικό Σύστημα Υγείας εξακολουθεί να παρουσιάζει σοβαρά προβλήμ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "sovaros-traymatismos-48chronis-sto-chionodromiko-kentro-zireias-epese-me-to-kefali-se-vrachia",
     "title": "Σοβαρός τραυματισμός 48χρονης στο Χιονοδρομικό Κέντρο Ζήρειας - Έπεσε με το κεφάλι σε βράχια",
     "url": "https://www.newshub.gr/el/ellada/sovaros-traymatismos-48chronis-sto-chionodromiko-kentro-zireias-epese-me-to-kefali-se-vrachia",
@@ -33,7 +45,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/2-1/ap26247307164055.jpg",
     "summary": "Οι βρετανικές βάσεις στην Κύπρο ήταν ο στόχος της επίθεσης, σύμφωνα με τα στοιχεία που έχουν στη διάθεσή τους οι κυπριακές αρχές, όπως ανακοίνωσε ο Πρόεδρος ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "erchetai-kyma-anatimiseon-ti-nea-chronia-ligei-i-symfonia-kyrion",
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/29-12/elaiotribeiooo.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/29-12/elaiotribeiooo.jpg",
     "summary": "Στο επίκεντρο η εκτόξευση του κόστους καλλιέργειας, οι πιεσμένες τιμές του ελαιολάδου και η ανάγκη άμεσων μέτρων στήριξης. Στη συνεδρίαση έχουν προσκληθεί βο...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "zelenski-h-rosia-proetoimazetai-gia-neo-kyma-epitheseon-enantion-oykranikon-ypodomon-ti-anaferei-sto-minyma-toy",
-    "title": "Ζελένσκι: H Ρωσία προετοιμάζεται για νέο κύμα επιθέσεων εναντίον ουκρανικών υποδομών – Τι αναφέρει στο μήνυμά του",
-    "url": "https://www.newshub.gr/el/geopolitiki/zelenski-h-rosia-proetoimazetai-gia-neo-kyma-epitheseon-enantion-oykranikon-ypodomon-ti-anaferei-sto-minyma-toy",
-    "date": "2026-12-28T21:55:00.000Z",
-    "category": "Γεωπολιτική",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/maketa-zelensky.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/28-12/maketa-zelensky.jpg",
-    "summary": "Ο πρόεδρος της Ουκρανίας Βολοντίμιρ Ζελένσκι δήλωσε σήμερα ότι η Ρωσία προετοιμάζεται να εξαπολύσει νέο κύμα επιθέσεων με δεκάδες πυραύλους εναντίον ουκρανικ...",
     "author": null,
     "featured": false
   },
