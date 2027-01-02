@@ -126,7 +126,7 @@ async function postFacebook(post) {
   const url = `https://graph.facebook.com/${FB_VERSION}/${pageId}/feed`;
 
   const body = new URLSearchParams({
-    message: post.text || post.title || '',
+    message: plainText(post.text || post.title),
     link: await facebookLink(post),
     access_token: token,
   });
@@ -238,12 +238,37 @@ async function uploadToX(image) {
   throw new Error(`το ανέβασμα φωτογραφίας στο X απέτυχε: ${last}`);
 }
 
+// Το κείμενο που φεύγει προς τις πλατφόρμες.
+//
+// ΓΙΑΤΙ ΞΕΧΩΡΙΣΤΗ ΣΥΝΑΡΤΗΣΗ (2 Ιαν 2027): 90 από τα 1.169 επεισόδια
+// έχουν «&quot;» μέσα στον τίτλο — έτσι έρχονται από το feed. Στη σελίδα
+// δεν φαίνεται, γιατί εκεί είναι HTML και ο browser το δείχνει ως
+// εισαγωγικό. Το Facebook και το X όμως παίρνουν ΣΚΕΤΟ κείμενο, οπότε
+// θα τύπωναν «&quot;» αυτολεξεί.
+//
+// Δεν το κάνουμε στην πηγή: το episodes.json το διαβάζει και το
+// χτίσιμο, όπου το «&quot;» είναι σωστό.
+function plainText(s) {
+  return String(s || '')
+    .replace(/&quot;/g, '"')
+    .replace(/&#0?39;|&apos;/g, "'")
+    .replace(/&laquo;/g, '«')
+    .replace(/&raquo;/g, '»')
+    .replace(/&nbsp;/g, ' ')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    // Το &amp; ΤΕΛΕΥΤΑΙΟ: αλλιώς το «&amp;quot;» θα γινόταν «&quot;»
+    // στο πρώτο βήμα και μετά εισαγωγικό, δηλαδή λάθος κείμενο.
+    .replace(/&amp;/g, '&')
+    .trim();
+}
+
 // The text of the post, cut to fit. The link always survives — a post
 // without it is pointless.
 function xText(post) {
   const link = post.link;
   const room = X_LIMIT - X_LINK_COST - 2;   // 2 = the newline and a margin
-  let text = String(post.text || post.title || '').trim();
+  let text = plainText(post.text || post.title);
 
   if (text.length > room) text = text.slice(0, room - 1).trimEnd() + '…';
 
