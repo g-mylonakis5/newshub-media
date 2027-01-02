@@ -9,6 +9,18 @@
     "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/2-1/peftasteria.jpg",
     "summary": "Οι Τεταρτίδες, μία από τις εντυπωσιακότερες βροχές διαττόντων αστέρων με δυνατότητα εμφάνισης πολλών φωτεινών μετεώρων μέσα σε σύντομο χρονικό διάστημα θα κά...",
     "author": null,
+    "featured": false
+  },
+  {
+    "id": "kypros-ekrixeis-anoichta-toy-akrotirioy-ekkenonetai-i-periochi-gyro-apo-ti-vretaniki-vasi-se-exelixi-apeili-asfaleias-to-ektakto-minyma-stoys-polites",
+    "title": "Κύπρος: Εκρήξεις ανοιχτά του Ακρωτηρίου – Εκκενώνεται η περιοχή γύρω από τη βρετανική βάση, «σε εξέλιξη απειλή ασφαλείας» το έκτακτο μήνυμα στους πολίτες",
+    "url": "https://www.newshub.gr/el/geopolitiki/kypros-ekrixeis-anoichta-toy-akrotirioy-ekkenonetai-i-periochi-gyro-apo-ti-vretaniki-vasi-se-exelixi-apeili-asfaleias-to-ektakto-minyma-stoys-polites",
+    "date": "2027-01-02T13:09:00.000Z",
+    "category": "Γεωπολιτική",
+    "image_large": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/2-1/akrotiri2-kypros.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/2-1/akrotiri2-kypros.jpg",
+    "summary": "Εκρήξεις σημειώθηκαν ανοιχτά του Ακρωτηρίου στη Λεμεσό της Κύπρου, το μεσημέρι του Σαββάτου (2.1.27). Σύμφωνα με τις κυπριακές Αρχές, δεν υπάρχουν αναφορές γ...",
+    "author": null,
     "featured": true
   },
   {
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/4384c68d-ap26100784622230.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/28-12/4384c68d-ap26100784622230.jpg",
     "summary": "Τέσσερα stealth μαχητικά αεροσκάφη F-35A έριξαν τις βόμβες στην Κούβα οι αμερικανικές δυνάμεις, όπως έκανε γνωστό στη συνέντευξη Τύπου ο αρχηγός του Γενικού ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "exarcheia-eiche-metatrepsei-to-spiti-toy-se-soyper-market-narkotikon",
-    "title": "Εξάρχεια: Είχε μετατρέψει το σπίτι του σε «σούπερ μάρκετ ναρκωτικών»",
-    "url": "https://www.newshub.gr/el/ellada/exarcheia-eiche-metatrepsei-to-spiti-toy-se-soyper-market-narkotikon",
-    "date": "2026-12-28T16:44:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/narkwtika-exarxeia.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/28-12/narkwtika-exarxeia.jpg",
-    "summary": "Σε «πολυκατάστημα»  ναρκωτικών είχε μετατρέψει ένας 18χρονος αλλοδαπός διαμέρισμα στο οποίο διέμενε στα Εξάρχεια, όπου βρέθηκαν πάνω από 8 κ...",
     "author": null,
     "featured": false
   },
