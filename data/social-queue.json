@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20270102154638-news-voak-eylogi-anisychia-gia-toys-komvoys-anopolis-kai-episkopis-ti-eipothike-gia-tin-exelixi-ton-ergon",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/voak-eylogi-anisychia-gia-toys-komvoys-anopolis-kai-episkopis-ti-eipothike-gia-tin-exelixi-ton-ergon",
-      "title": "ΒΟΑΚ: Εύλογη ανησυχία για τους κόμβους Ανώπολης και Επισκοπής – Τι ειπώθηκε για την εξέλιξη των έργων",
-      "image": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/voak.jpg",
-      "text": "ΒΟΑΚ: Εύλογη ανησυχία για τους κόμβους Ανώπολης και Επισκοπής – Τι ειπώθηκε για την εξέλιξη των έργων",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2027-01-02T15:46:38.994Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/voak-eylogi-anisychia-gia-toys-komvoys-anopolis-kai-episkopis-ti-eipothike-gia-tin-exelixi-ton-ergon"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20270102154638-news-voak-eylogi-anisychia-gia-toys-komvoys-anopolis-kai-episkopis-ti-eipothike-gia-tin-exelixi-ton-ergon",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/voak-eylogi-anisychia-gia-toys-komvoys-anopolis-kai-episkopis-ti-eipothike-gia-tin-exelixi-ton-ergon",
+      "title": "ΒΟΑΚ: Εύλογη ανησυχία για τους κόμβους Ανώπολης και Επισκοπής – Τι ειπώθηκε για την εξέλιξη των έργων",
+      "image": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/voak.jpg",
+      "text": "ΒΟΑΚ: Εύλογη ανησυχία για τους κόμβους Ανώπολης και Επισκοπής – Τι ειπώθηκε για την εξέλιξη των έργων",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2027-01-02T15:46:38.994Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/voak-eylogi-anisychia-gia-toys-komvoys-anopolis-kai-episkopis-ti-eipothike-gia-tin-exelixi-ton-ergon",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295723176156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295723176156174",
+          "at": "2027-01-02T15:46:54.687Z"
+        }
+      }
     },
     {
       "id": "20270102154545-news-apo-ta-3-5-sta-2-5-eyro-to-kilo-se-eleytheri-ptosi-i-timi-toy-ladioy-poy-kaiei-toys-agrotes-stin-kriti",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122294627282156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294627282156174",
           "at": "2026-12-25T18:14:49.282Z"
-        }
-      }
-    },
-    {
-      "id": "20261225174441-news-vary-penthos-sta-sellia-gia-to-thanato-se-trochaio-toy-26chronoy-thoma-simera-to-teleytaio-antio",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/vary-penthos-sta-sellia-gia-to-thanato-se-trochaio-toy-26chronoy-thoma-simera-to-teleytaio-antio",
-      "title": "Βαρύ πένθος στα Σελλιά για το θάνατο σε τροχαίο του 26χρονου Θωμά: Σημερα το τελευταίο αντίο",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/thomas.jpg",
-      "text": "Βαρύ πένθος στα Σελλιά για το θάνατο σε τροχαίο του 26χρονου Θωμά: Σημερα το τελευταίο αντίο",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-25T17:44:41.998Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/vary-penthos-sta-sellia-gia-to-thanato-se-trochaio-toy-26chronoy-thoma-simera-to-teleytaio-antio",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294624246156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294624246156174",
-          "at": "2026-12-25T17:45:04.034Z"
         }
       }
     }
