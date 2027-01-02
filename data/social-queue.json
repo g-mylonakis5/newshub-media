@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20270102113235-news-ta-athlitika-rantevoy-toy-2027-i-drasi-se-podosfairo-mpasket-stivo-kai-alla-spor",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/athlitika/ta-athlitika-rantevoy-toy-2027-i-drasi-se-podosfairo-mpasket-stivo-kai-alla-spor",
-      "title": "Τα αθλητικά ραντεβού του 2027: Η δράση σε ποδόσφαιρο, μπάσκετ, στίβο και άλλα σπορ",
-      "image": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/kari-tenogloy.jpg",
-      "text": "Τα αθλητικά ραντεβού του 2027: Η δράση σε ποδόσφαιρο, μπάσκετ, στίβο και άλλα σπορ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2027-01-02T11:32:35.310Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/athlitika/ta-athlitika-rantevoy-toy-2027-i-drasi-se-podosfairo-mpasket-stivo-kai-alla-spor"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20270102113235-news-ta-athlitika-rantevoy-toy-2027-i-drasi-se-podosfairo-mpasket-stivo-kai-alla-spor",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/athlitika/ta-athlitika-rantevoy-toy-2027-i-drasi-se-podosfairo-mpasket-stivo-kai-alla-spor",
+      "title": "Τα αθλητικά ραντεβού του 2027: Η δράση σε ποδόσφαιρο, μπάσκετ, στίβο και άλλα σπορ",
+      "image": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/kari-tenogloy.jpg",
+      "text": "Τα αθλητικά ραντεβού του 2027: Η δράση σε ποδόσφαιρο, μπάσκετ, στίβο και άλλα σπορ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2027-01-02T11:32:35.310Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/athlitika/ta-athlitika-rantevoy-toy-2027-i-drasi-se-podosfairo-mpasket-stivo-kai-alla-spor",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295689054156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295689054156174",
+          "at": "2027-01-02T11:32:51.725Z"
+        }
+      }
     },
     {
       "id": "20270102112553-video-a8z_EKjRLXE",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122294621810156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294621810156174",
           "at": "2026-12-25T17:17:21.849Z"
-        }
-      }
-    },
-    {
-      "id": "20261225171624-news-helleniq-energy-apektise-to-70-tis-exxonmobil-stin-yperaktia-parachorisi-notiodytika-kritis",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/helleniq-energy-apektise-to-70-tis-exxonmobil-stin-yperaktia-parachorisi-notiodytika-kritis",
-      "title": "Helleniq Energy: Απέκτησε το 70% της Exxonmobil στην υπεράκτια παραχώρηση \"Νοτιοδυτικά Κρήτης\"",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/phphph.jpg",
-      "text": "Helleniq Energy: Απέκτησε το 70% της Exxonmobil στην υπεράκτια παραχώρηση \"Νοτιοδυτικά Κρήτης\"",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-25T17:16:24.716Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/helleniq-energy-apektise-to-70-tis-exxonmobil-stin-yperaktia-parachorisi-notiodytika-kritis",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294621822156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294621822156174",
-          "at": "2026-12-25T17:17:24.750Z"
         }
       }
     }
