@@ -1,38 +1,6 @@
 {
   "posts": [
     {
-      "id": "20270102112514-news-tragodia-sto-kasmir-fovoi-gia-toylachiston-65-nekroys-apo-chionostivada-synechizontai-oi-ereynes",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/tragodia-sto-kasmir-fovoi-gia-toylachiston-65-nekroys-apo-chionostivada-synechizontai-oi-ereynes",
-      "title": "Τραγωδία στο Κασμίρ: Φόβοι για τουλάχιστον 65 νεκρούς από χιονοστιβάδα – Συνεχίζονται οι έρευνες",
-      "image": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/2026-12-31t085815z-1-lop844731122026rp1-rtrmadp-baseimage-960x540-asia-weather-india.jpg",
-      "text": "Τραγωδία στο Κασμίρ: Φόβοι για τουλάχιστον 65 νεκρούς από χιονοστιβάδα – Συνεχίζονται οι έρευνες",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2027-01-02T11:25:14.708Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/tragodia-sto-kasmir-fovoi-gia-toylachiston-65-nekroys-apo-chionostivada-synechizontai-oi-ereynes"
-    },
-    {
-      "id": "20270102112426-news-toskani-diarrixi-535-000-dolarion-se-vila-toy-antrea-mpotseli-amerikanos-dikigoros-katathetei-agogi-kata-toy-tenoroy",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/toskani-diarrixi-535-000-dolarion-se-vila-toy-antrea-mpotseli-amerikanos-dikigoros-katathetei-agogi-kata-toy-tenoroy",
-      "title": "Τοσκάνη: Διάρρηξη 535.000 δολαρίων σε βίλα του Αντρέα Μποτσέλι- Αμερικανός δικηγόρος καταθέτει αγωγή κατά του τενόρου",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/31-12/screenshot-2026-12-31-212910.jpg",
-      "text": "Τοσκάνη: Διάρρηξη 535.000 δολαρίων σε βίλα του Αντρέα Μποτσέλι- Αμερικανός δικηγόρος καταθέτει αγωγή κατά του τενόρου",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2027-01-02T11:24:26.009Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/toskani-diarrixi-535-000-dolarion-se-vila-toy-antrea-mpotseli-amerikanos-dikigoros-katathetei-agogi-kata-toy-tenoroy"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -47,6 +15,52 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20270102112514-news-tragodia-sto-kasmir-fovoi-gia-toylachiston-65-nekroys-apo-chionostivada-synechizontai-oi-ereynes",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/tragodia-sto-kasmir-fovoi-gia-toylachiston-65-nekroys-apo-chionostivada-synechizontai-oi-ereynes",
+      "title": "Τραγωδία στο Κασμίρ: Φόβοι για τουλάχιστον 65 νεκρούς από χιονοστιβάδα – Συνεχίζονται οι έρευνες",
+      "image": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/2026-12-31t085815z-1-lop844731122026rp1-rtrmadp-baseimage-960x540-asia-weather-india.jpg",
+      "text": "Τραγωδία στο Κασμίρ: Φόβοι για τουλάχιστον 65 νεκρούς από χιονοστιβάδα – Συνεχίζονται οι έρευνες",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2027-01-02T11:25:14.708Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/tragodia-sto-kasmir-fovoi-gia-toylachiston-65-nekroys-apo-chionostivada-synechizontai-oi-ereynes",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295688262156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295688262156174",
+          "at": "2027-01-02T11:25:31.398Z"
+        }
+      }
+    },
+    {
+      "id": "20270102112426-news-toskani-diarrixi-535-000-dolarion-se-vila-toy-antrea-mpotseli-amerikanos-dikigoros-katathetei-agogi-kata-toy-tenoroy",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/toskani-diarrixi-535-000-dolarion-se-vila-toy-antrea-mpotseli-amerikanos-dikigoros-katathetei-agogi-kata-toy-tenoroy",
+      "title": "Τοσκάνη: Διάρρηξη 535.000 δολαρίων σε βίλα του Αντρέα Μποτσέλι- Αμερικανός δικηγόρος καταθέτει αγωγή κατά του τενόρου",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/31-12/screenshot-2026-12-31-212910.jpg",
+      "text": "Τοσκάνη: Διάρρηξη 535.000 δολαρίων σε βίλα του Αντρέα Μποτσέλι- Αμερικανός δικηγόρος καταθέτει αγωγή κατά του τενόρου",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2027-01-02T11:24:26.009Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/toskani-diarrixi-535-000-dolarion-se-vila-toy-antrea-mpotseli-amerikanos-dikigoros-katathetei-agogi-kata-toy-tenoroy",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295688274156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295688274156174",
+          "at": "2027-01-02T11:25:34.883Z"
+        }
+      }
     },
     {
       "id": "20270102112022-news-kaysima-ti-allazei-stis-synallages-sta-pratiria-kaysimon-gia-epaggelmaties-mono-timologia-me-afm-pelati",
@@ -4569,52 +4583,6 @@
           "id": "202690759587075_122294621246156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294621246156174",
           "at": "2026-12-25T17:15:54.762Z"
-        }
-      }
-    },
-    {
-      "id": "20261225171457-news-g-stoyrnaras-vlepei-freno-stis-ayxiseis-epitokion-tis-ekt-stochos-i-epistrofi-tis-elladas-stin-axiologisi-a",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/g-stoyrnaras-vlepei-freno-stis-ayxiseis-epitokion-tis-ekt-stochos-i-epistrofi-tis-elladas-stin-axiologisi-a",
-      "title": "Γ. Στουρνάρας: Βλέπει «φρένο» στις αυξήσεις επιτοκίων της ΕΚΤ-Στόχος η επιστροφή της Ελλάδας στην αξιολόγηση Α",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/st.jpg",
-      "text": "Γ. Στουρνάρας: Βλέπει «φρένο» στις αυξήσεις επιτοκίων της ΕΚΤ-Στόχος η επιστροφή της Ελλάδας στην αξιολόγηση Α",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-25T17:14:57.001Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/g-stoyrnaras-vlepei-freno-stis-ayxiseis-epitokion-tis-ekt-stochos-i-epistrofi-tis-elladas-stin-axiologisi-a",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294621288156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294621288156174",
-          "at": "2026-12-25T17:15:57.819Z"
-        }
-      }
-    },
-    {
-      "id": "20261225171440-news-ayxisi-6-stis-times-ton-oikodomikon-ylikon-ton-noemvrio",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/ayxisi-6-stis-times-ton-oikodomikon-ylikon-ton-noemvrio",
-      "title": "Αύξηση 6% στις τιμές των οικοδομικών υλικών τον Νοέμβριο",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/fae96a6e5d25416b846508955e509fa5.jpg",
-      "text": "Αύξηση 6% στις τιμές των οικοδομικών υλικών τον Νοέμβριο",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-25T17:14:40.466Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/ayxisi-6-stis-times-ton-oikodomikon-ylikon-ton-noemvrio",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294621324156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294621324156174",
-          "at": "2026-12-25T17:16:00.502Z"
         }
       }
     }
