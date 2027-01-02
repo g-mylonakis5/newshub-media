@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20270102120415-news-kriti-kai-peloponnisos-sygkentronoyn-ependyseis-ano-ton-3-dis-eyro-i-eikona-stin-ypoloipi-ellada",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/kriti-kai-peloponnisos-sygkentronoyn-ependyseis-ano-ton-3-dis-eyro-i-eikona-stin-ypoloipi-ellada",
+      "title": "Κρήτη και Πελοπόννησος συγκεντρώνουν επενδύσεις άνω των 3 δισ. ευρώ – Η εικόνα στην υπόλοιπη Ελλάδα",
+      "image": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/elounda-hills.jpg",
+      "text": "Κρήτη και Πελοπόννησος συγκεντρώνουν επενδύσεις άνω των 3 δισ. ευρώ – Η εικόνα στην υπόλοιπη Ελλάδα",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2027-01-02T12:04:15.054Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/kriti-kai-peloponnisos-sygkentronoyn-ependyseis-ano-ton-3-dis-eyro-i-eikona-stin-ypoloipi-ellada"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
