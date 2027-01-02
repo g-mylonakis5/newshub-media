@@ -1,5 +1,17 @@
 [
   {
+    "id": "i-meloni-zita-ektakti-synodo-koryfis-tis-ee-gia-iran-kai-koyva",
+    "title": "Η Μελόνι ζητά έκτακτη σύνοδο κορυφής της ΕΕ για Ιράν και Κούβα",
+    "url": "https://www.newshub.gr/el/geopolitiki/i-meloni-zita-ektakti-synodo-koryfis-tis-ee-gia-iran-kai-koyva",
+    "date": "2027-01-02T12:53:00.000Z",
+    "category": "Γεωπολιτική",
+    "image_large": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/2-1/meloni.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/2-1/meloni.jpg",
+    "summary": "Την έκτακτη σύγκληση των ηγετών της Ευρωπαϊκής Ένωσης μέσω τηλεδιάσκεψης, με αντικείμενο τις εξελίξεις στο Ιράν και την Κούβα, ζητά η πρωθυπουργός της Ιταλία...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "parateinontai-ta-proliptika-metra-gia-tin-eylogia-ton-aigoprovaton-stin-kriti-eos-tis-14-ianoyarioy",
     "title": "Παρατείνονται τα προληπτικά μέτρα για την ευλογιά των αιγοπροβάτων στην Κρήτη έως τις 14 Ιανουαρίου",
     "url": "https://www.newshub.gr/el/agronews/parateinontai-ta-proliptika-metra-gia-tin-eylogia-ton-aigoprovaton-stin-kriti-eos-tis-14-ianoyarioy",
@@ -93,7 +105,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/2-1/tomachok.jpg",
     "summary": "Νέα επικίνδυνη κλιμάκωση της σύγκρουσης στη Μέση Ανατολή, καθώς οι Ηνωμένες Πολιτείες και το Ισραήλ εξαπέλυσαν τα ξημερώματα του Σαββάτου νέες επιθέσεις κατά...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "united-cup-itta-gia-tsitsipa-sto-mikto-diplo-tha-krithei-i-niki-tis-elladas",
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/united-nations-security-council-mak.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/28-12/united-nations-security-council-mak.jpg",
     "summary": "Ο υπουργός Εξωτερικών της Κούβας Μπρούνο Ροδρίγκες ζήτησε σήμερα Δευτέρα την επείγουσα σύγκληση της Γενικής Συνέλευσης και του Συμβουλίου Ασφαλείας του ΟΗΕ μ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "xespa-i-38chroni-gia-to-nekro-vrefos-sto-aigio-psemata-ta-peri-mayris-mageias-tha-skotona-to-paidi-moy",
-    "title": "Ξεσπά η 38χρονη για το νεκρό βρέφος στο Αίγιο-«Ψέματα τα περί μαύρης μαγείας, θα σκότωνα το παιδί μου;»",
-    "url": "https://www.newshub.gr/el/ellada/xespa-i-38chroni-gia-to-nekro-vrefos-sto-aigio-psemata-ta-peri-mayris-mageias-tha-skotona-to-paidi-moy",
-    "date": "2026-12-28T16:12:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/moro-aigio-goneis-1-1200x675.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/28-12/moro-aigio-goneis-1-1200x675.jpg",
-    "summary": "Κλιμακώνεται η αντιπαράθεση των δύο οικογενειών της 38χρονης και του συντρόφου της, γονείς του βρέφους, που γέννησε η γυναίκα στο μπάνιο του σπιτιού της στο ...",
     "author": null,
     "featured": false
   },
