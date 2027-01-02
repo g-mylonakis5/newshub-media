@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20270102113433-news-o-iaponas-kathigitis-poy-leei-ta-pontiaka-kalanta-stoys-dromoys-toy-kioto-einai-gennimenos-pontios",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kosmos/o-iaponas-kathigitis-poy-leei-ta-pontiaka-kalanta-stoys-dromoys-toy-kioto-einai-gennimenos-pontios",
+      "title": "Ο Ιάπωνας καθηγητής που λέει τα ποντιακά κάλαντα στους δρόμους του Κιότο: «Είναι γεννημένος Πόντιος»",
+      "image": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/iaponaskalanta_arthrou.jpg",
+      "text": "Ο Ιάπωνας καθηγητής που λέει τα ποντιακά κάλαντα στους δρόμους του Κιότο: «Είναι γεννημένος Πόντιος»",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2027-01-02T11:34:33.710Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kosmos/o-iaponas-kathigitis-poy-leei-ta-pontiaka-kalanta-stoys-dromoys-toy-kioto-einai-gennimenos-pontios"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
