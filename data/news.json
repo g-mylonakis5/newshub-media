@@ -1,5 +1,17 @@
 [
   {
+    "id": "tetartides-orati-i-proti-vrochi-diattonton-asteron-toy-2027",
+    "title": "Τεταρτίδες: Ορατή η πρώτη βροχή διάττοντων αστέρων του 2027",
+    "url": "https://www.newshub.gr/el/perivallon/tetartides-orati-i-proti-vrochi-diattonton-asteron-toy-2027",
+    "date": "2027-01-02T13:10:00.000Z",
+    "category": "Περιβάλλον",
+    "image_large": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/2-1/peftasteria.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/2-1/peftasteria.jpg",
+    "summary": "Οι Τεταρτίδες, μία από τις εντυπωσιακότερες βροχές διαττόντων αστέρων με δυνατότητα εμφάνισης πολλών φωτεινών μετεώρων μέσα σε σύντομο χρονικό διάστημα θα κά...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "katadikazoyn-tis-epidromes-ipa-kai-israil-se-iran-pasok-syriza-kai-elas",
     "title": "Καταδικάζουν τις επιδρομές ΗΠΑ και Ισραήλ σε Ιράν, ΠΑΣΟΚ, ΣΥΡΙΖΑ και ΕΛΑΣ",
     "url": "https://www.newshub.gr/el/ellada/katadikazoyn-tis-epidromes-ipa-kai-israil-se-iran-pasok-syriza-kai-elas",
@@ -33,7 +45,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/2-1/kypros.jpg",
     "summary": "Συναγερμός σήμανε το μεσημέρι του Σαββάτου στο Ακρωτήρι της Κύπρου, όπου βρίσκεται η βρετανική αεροπορική βάση, έπειτα από ισχυρές εκρήξεις που σημειώθηκαν...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "parateinontai-ta-proliptika-metra-gia-tin-eylogia-ton-aigoprovaton-stin-kriti-eos-tis-14-ianoyarioy",
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/narkwtika-exarxeia.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/28-12/narkwtika-exarxeia.jpg",
     "summary": "Σε «πολυκατάστημα»  ναρκωτικών είχε μετατρέψει ένας 18χρονος αλλοδαπός διαμέρισμα στο οποίο διέμενε στα Εξάρχεια, όπου βρέθηκαν πάνω από 8 κ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "me-ti-kairo-tha-ypodechthoyme-to-2027",
-    "title": "Με τι καιρό θα υποδεχθούμε το 2027",
-    "url": "https://www.newshub.gr/el/ellada/me-ti-kairo-tha-ypodechthoyme-to-2027",
-    "date": "2026-12-28T16:36:00.000Z",
-    "category": "Ελλάδα",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/kairos-synnefia-1024x768.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/28-12/kairos-synnefia-1024x768.jpg",
-    "summary": "Με ηλιοφάνεια, άνοδο της θερμοκρασίας και χωρίς αξιόλογα καιρικά φαινόμενα στις περισσότερες περιοχές της χώρας θα αποχαιρετήσουμε το 2026 και θα υποδεχθούμε...",
     "author": null,
     "featured": false
   },
