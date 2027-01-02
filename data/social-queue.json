@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20270102174019-news-mesa-sti-siragga-toy-voak-sto-selinari-pos-kratas-ena-voyno-poy-kineitai",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/mesa-sti-siragga-toy-voak-sto-selinari-pos-kratas-ena-voyno-poy-kineitai",
-      "title": "Μέσα στη σήραγγα του ΒΟΑΚ στο Σεληνάρι: Πώς κρατάς ένα βουνό που κινείται (Βίντεο)",
-      "image": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/unnamed-1.jpg",
-      "text": "Μέσα στη σήραγγα του ΒΟΑΚ στο Σεληνάρι: Πώς κρατάς ένα βουνό που κινείται (Βίντεο)",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2027-01-02T17:40:19.718Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/mesa-sti-siragga-toy-voak-sto-selinari-pos-kratas-ena-voyno-poy-kineitai"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20270102174019-news-mesa-sti-siragga-toy-voak-sto-selinari-pos-kratas-ena-voyno-poy-kineitai",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/mesa-sti-siragga-toy-voak-sto-selinari-pos-kratas-ena-voyno-poy-kineitai",
+      "title": "Μέσα στη σήραγγα του ΒΟΑΚ στο Σεληνάρι: Πώς κρατάς ένα βουνό που κινείται (Βίντεο)",
+      "image": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/unnamed-1.jpg",
+      "text": "Μέσα στη σήραγγα του ΒΟΑΚ στο Σεληνάρι: Πώς κρατάς ένα βουνό που κινείται (Βίντεο)",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2027-01-02T17:40:19.718Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/mesa-sti-siragga-toy-voak-sto-selinari-pos-kratas-ena-voyno-poy-kineitai",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295739526156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295739526156174",
+          "at": "2027-01-02T17:40:35.881Z"
+        }
+      }
     },
     {
       "id": "20270102155843-news-anoia-to-polytimo-lipidio-se-ayga-kai-fasolia-poy-thorakizei-to-myalo-meta-ta-60",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122294627756156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294627756156174",
           "at": "2026-12-25T18:18:24.334Z"
-        }
-      }
-    },
-    {
-      "id": "20261225181703-news-iran-arneitai-tin-eythyni-gia-tis-kyvernoepitheseis-sta-gallika-soypermarket",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/iran-arneitai-tin-eythyni-gia-tis-kyvernoepitheseis-sta-gallika-soypermarket",
-      "title": "Ιράν: Αρνείται την ευθύνη για τις κυβερνοεπιθέσεις στα γαλλικά σουπερμάρκετ",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/masoynt-pezeskian_252863_461792_type13262.jpg",
-      "text": "Ιράν: Αρνείται την ευθύνη για τις κυβερνοεπιθέσεις στα γαλλικά σουπερμάρκετ",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-25T18:17:03.558Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/iran-arneitai-tin-eythyni-gia-tis-kyvernoepitheseis-sta-gallika-soypermarket",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294627600156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294627600156174",
-          "at": "2026-12-25T18:17:25.293Z"
         }
       }
     }
