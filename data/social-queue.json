@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20270102113235-news-ta-athlitika-rantevoy-toy-2027-i-drasi-se-podosfairo-mpasket-stivo-kai-alla-spor",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/athlitika/ta-athlitika-rantevoy-toy-2027-i-drasi-se-podosfairo-mpasket-stivo-kai-alla-spor",
+      "title": "Τα αθλητικά ραντεβού του 2027: Η δράση σε ποδόσφαιρο, μπάσκετ, στίβο και άλλα σπορ",
+      "image": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/kari-tenogloy.jpg",
+      "text": "Τα αθλητικά ραντεβού του 2027: Η δράση σε ποδόσφαιρο, μπάσκετ, στίβο και άλλα σπορ",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2027-01-02T11:32:35.310Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/athlitika/ta-athlitika-rantevoy-toy-2027-i-drasi-se-podosfairo-mpasket-stivo-kai-alla-spor"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
