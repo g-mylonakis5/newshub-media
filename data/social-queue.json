@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20270102174217-news-ai-petrelaio-chrei-kai-polemoi-oi-8-kindynoi-gia-tin-pagkosmia-oikonomia-to-2027",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/ai-petrelaio-chrei-kai-polemoi-oi-8-kindynoi-gia-tin-pagkosmia-oikonomia-to-2027",
-      "title": "ΑΙ, πετρέλαιο, χρέη και πόλεμοι: Οι 8 κίνδυνοι για την παγκόσμια οικονομία το 2027",
-      "image": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/893850651_4346066565687251_1972898671361552884_n.jpg",
-      "text": "ΑΙ, πετρέλαιο, χρέη και πόλεμοι: Οι 8 κίνδυνοι για την παγκόσμια οικονομία το 2027",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2027-01-02T17:42:17.168Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/ai-petrelaio-chrei-kai-polemoi-oi-8-kindynoi-gia-tin-pagkosmia-oikonomia-to-2027"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20270102174217-news-ai-petrelaio-chrei-kai-polemoi-oi-8-kindynoi-gia-tin-pagkosmia-oikonomia-to-2027",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/ai-petrelaio-chrei-kai-polemoi-oi-8-kindynoi-gia-tin-pagkosmia-oikonomia-to-2027",
+      "title": "ΑΙ, πετρέλαιο, χρέη και πόλεμοι: Οι 8 κίνδυνοι για την παγκόσμια οικονομία το 2027",
+      "image": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/893850651_4346066565687251_1972898671361552884_n.jpg",
+      "text": "ΑΙ, πετρέλαιο, χρέη και πόλεμοι: Οι 8 κίνδυνοι για την παγκόσμια οικονομία το 2027",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2027-01-02T17:42:17.168Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/ai-petrelaio-chrei-kai-polemoi-oi-8-kindynoi-gia-tin-pagkosmia-oikonomia-to-2027",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295739646156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295739646156174",
+          "at": "2027-01-02T17:42:32.589Z"
+        }
+      }
     },
     {
       "id": "20270102174019-news-mesa-sti-siragga-toy-voak-sto-selinari-pos-kratas-ena-voyno-poy-kineitai",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122294628086156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294628086156174",
           "at": "2026-12-25T18:21:28.243Z"
-        }
-      }
-    },
-    {
-      "id": "20261225181801-news-kerdizei-edafos-kai-stin-ellada-i-agora-metapolisis-eidon-polyteleias",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/kerdizei-edafos-kai-stin-ellada-i-agora-metapolisis-eidon-polyteleias",
-      "title": "Κερδίζει έδαφος και στην Ελλάδα η αγορά μεταπώλησης ειδών πολυτελείας",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/hermes_birkkin_luxury_shutterstock-768x480.jpg",
-      "text": "Κερδίζει έδαφος και στην Ελλάδα η αγορά μεταπώλησης ειδών πολυτελείας",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-25T18:18:01.826Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/kerdizei-edafos-kai-stin-ellada-i-agora-metapolisis-eidon-polyteleias",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294627756156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294627756156174",
-          "at": "2026-12-25T18:18:24.334Z"
         }
       }
     }
