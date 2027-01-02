@@ -12,6 +12,7 @@ const WRITABLE = new Set([
   'writers',         // the portraits of newshub.gr's columnists
   'ads',             // the partners' ads
   'social-queue',    // what is waiting to go up on Facebook and X
+  'social-rules',    // ποια από όλα μπαίνουν μόνα τους στην ουρά
 ]);
 
 // Files that are read but NOT written: the fetch-*.js scripts produce
@@ -264,6 +265,63 @@ function validate(name, data){
         return `Άγνωστη κατάσταση στη διαφήμιση ${who}.`;
       }
     }
+  }
+
+  // Οι κανόνες του αυτόματου ανεβάσματος. Ένα λάθος εδώ δεν χαλάει
+  // σελίδα — ανεβάζει πράγματα που δεν έπρεπε, δημόσια, και δεν
+  // παίρνονται πίσω. Γι' αυτό ο έλεγχος είναι σφιχτός, και κάθε όριο
+  // έχει ΚΑΙ πάνω φράγμα: το «max_imera: 9999» από λάθος πληκτρολόγιο
+  // θα ήταν 9.999 ποστ.
+  if (name === 'social-rules') {
+    if (Array.isArray(data)) return 'Οι κανόνες πρέπει να είναι αντικείμενο.';
+
+    if (typeof data.on !== 'boolean') return 'Ο διακόπτης «on» θέλει ναι ή όχι.';
+
+    const bool2 = (obj, keys, who) => {
+      if (obj === null || typeof obj !== 'object' || Array.isArray(obj)) {
+        return `Το «${who}» πρέπει να είναι αντικείμενο.`;
+      }
+      for (const k of Object.keys(obj)) {
+        if (!keys.includes(k)) return `Άγνωστο κλειδί «${k}» στο «${who}».`;
+        if (typeof obj[k] !== 'boolean') return `Το «${who}.${k}» θέλει ναι ή όχι.`;
+      }
+      return '';
+    };
+
+    let bad = bool2(data.targets, ['facebook', 'x'], 'targets');
+    if (bad) return bad;
+    bad = bool2(data.eidi, ['news', 'podcast', 'video', 'article'], 'eidi');
+    if (bad) return bad;
+
+    for (const field of ['katigories', 'apokleismos']) {
+      const v = data[field];
+      if (!Array.isArray(v)) return `Το «${field}» πρέπει να είναι λίστα.`;
+      if (v.length > 60) return `Το «${field}» ξεπέρασε τις 60 εγγραφές.`;
+      for (const s of v) {
+        if (typeof s !== 'string' || s.length > 80) {
+          return `Το «${field}» δέχεται μόνο κείμενα ως 80 χαρακτήρες.`;
+        }
+      }
+    }
+
+    const num = (v, lo, hi, who) => (
+      typeof v === 'number' && Number.isInteger(v) && v >= lo && v <= hi
+        ? '' : `Το «${who}» θέλει ακέραιο από ${lo} ως ${hi}.`);
+
+    bad = num(data.max_imera, 0, 50, 'max_imera');
+    if (bad) return bad;
+    bad = num(data.palaiotero_ores, 1, 168, 'palaiotero_ores');
+    if (bad) return bad;
+
+    const o = data.ores;
+    if (o === null || typeof o !== 'object' || Array.isArray(o)) {
+      return 'Το «ores» πρέπει να είναι αντικείμενο.';
+    }
+    bad = num(o.apo, 0, 23, 'ores.apo');
+    if (bad) return bad;
+    bad = num(o.os, 1, 24, 'ores.os');
+    if (bad) return bad;
+    if (o.apo >= o.os) return 'Οι ώρες τελειώνουν πριν αρχίσουν.';
   }
 
   if (name === 'social-queue') {

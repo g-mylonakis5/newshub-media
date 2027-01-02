@@ -1,0 +1,21 @@
+{
+  "on": false,
+  "targets": {
+    "facebook": true,
+    "x": true
+  },
+  "eidi": {
+    "news": true,
+    "podcast": true,
+    "video": true,
+    "article": true
+  },
+  "katigories": [],
+  "apokleismos": [],
+  "max_imera": 20,
+  "ores": {
+    "apo": 8,
+    "os": 23
+  },
+  "palaiotero_ores": 24
+}
