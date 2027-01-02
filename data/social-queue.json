@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20270102113328-news-prosorini-anastoli-psifiakon-ypiresion-tis-aade-eos-tis-10-ianoyarioy-poies-synallages-epireazontai",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/oikonomia/prosorini-anastoli-psifiakon-ypiresion-tis-aade-eos-tis-10-ianoyarioy-poies-synallages-epireazontai",
+      "title": "Προσωρινή αναστολή ψηφιακών υπηρεσιών της ΑΑΔΕ έως τις 10 Ιανουαρίου – Ποιες συναλλαγές επηρεάζονται",
+      "image": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/4435860-scaled-e1798798340682-1024x635.jpg",
+      "text": "Προσωρινή αναστολή ψηφιακών υπηρεσιών της ΑΑΔΕ έως τις 10 Ιανουαρίου – Ποιες συναλλαγές επηρεάζονται",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2027-01-02T11:33:28.011Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/oikonomia/prosorini-anastoli-psifiakon-ypiresion-tis-aade-eos-tis-10-ianoyarioy-poies-synallages-epireazontai"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
