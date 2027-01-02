@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20270102181157-news-chiliades-karcharies-exafanizontai-apo-ta-nera-tis-notias-florinta-ton-cheimona-ti-apokalyptei-meleti",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/perivallon/chiliades-karcharies-exafanizontai-apo-ta-nera-tis-notias-florinta-ton-cheimona-ti-apokalyptei-meleti",
-      "title": "Χιλιάδες καρχαρίες εξαφανίζονται από τα νερά της νότιας Φλόριντα τον χειμώνα-Τι αποκαλύπτει μελέτη",
-      "image": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/2-1/karxaries-mak.jpg",
-      "text": "Χιλιάδες καρχαρίες εξαφανίζονται από τα νερά της νότιας Φλόριντα τον χειμώνα-Τι αποκαλύπτει μελέτη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2027-01-02T18:11:57.030Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/perivallon/chiliades-karcharies-exafanizontai-apo-ta-nera-tis-notias-florinta-ton-cheimona-ti-apokalyptei-meleti"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20270102181157-news-chiliades-karcharies-exafanizontai-apo-ta-nera-tis-notias-florinta-ton-cheimona-ti-apokalyptei-meleti",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/perivallon/chiliades-karcharies-exafanizontai-apo-ta-nera-tis-notias-florinta-ton-cheimona-ti-apokalyptei-meleti",
+      "title": "Χιλιάδες καρχαρίες εξαφανίζονται από τα νερά της νότιας Φλόριντα τον χειμώνα-Τι αποκαλύπτει μελέτη",
+      "image": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/2-1/karxaries-mak.jpg",
+      "text": "Χιλιάδες καρχαρίες εξαφανίζονται από τα νερά της νότιας Φλόριντα τον χειμώνα-Τι αποκαλύπτει μελέτη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2027-01-02T18:11:57.030Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/perivallon/chiliades-karcharies-exafanizontai-apo-ta-nera-tis-notias-florinta-ton-cheimona-ti-apokalyptei-meleti",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295743126156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295743126156174",
+          "at": "2027-01-02T18:12:13.353Z"
+        }
+      }
     },
     {
       "id": "20270102174904-video-4nelmdt9qZA",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122294642654156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294642654156174",
           "at": "2026-12-25T21:04:15.915Z"
-        }
-      }
-    },
-    {
-      "id": "20261225193552-news-handelsblatt-to-forologiko-thayma-tis-elladas-kai-ti-mporei-na-mathei-i-germania-apo-ayto",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/handelsblatt-to-forologiko-thayma-tis-elladas-kai-ti-mporei-na-mathei-i-germania-apo-ayto",
-      "title": "«handelsblatt»: Το φορολογικό θαύμα της Ελλάδας και τι μπορεί να μάθει η Γερμανία από αυτό",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/ellada-euro-oikonomia.jpg",
-      "text": "«handelsblatt»: Το φορολογικό θαύμα της Ελλάδας και τι μπορεί να μάθει η Γερμανία από αυτό",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-25T19:35:52.601Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/handelsblatt-to-forologiko-thayma-tis-elladas-kai-ti-mporei-na-mathei-i-germania-apo-ayto",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294635454156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294635454156174",
-          "at": "2026-12-25T19:36:13.468Z"
         }
       }
     }
