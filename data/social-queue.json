@@ -1,6 +1,21 @@
 {
   "posts": [
     {
+      "id": "20270102112553-video-a8z_EKjRLXE",
+      "kind": "video",
+      "ref": "a8z_EKjRLXE",
+      "title": "Π. Ιωάννου για γρίπη και covid-19: Οι περισσότεροι που νοσούν είναι ανεμβολίαστοι!",
+      "image": "https://i.ytimg.com/vi/a8z_EKjRLXE/maxresdefault.jpg",
+      "text": "Π. Ιωάννου για γρίπη και covid-19: Οι περισσότεροι που νοσούν είναι ανεμβολίαστοι!",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2027-01-02T11:25:53.544Z",
+      "by": "ioannisram@hotmail.com"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
