@@ -1869,6 +1869,14 @@ function heroBanner(item){
       ? `<img class="hero-bloom" src="${item.hero}" alt="" aria-hidden="true">
     <img class="hero-image" src="${item.hero}" alt="" style="--nat: ${naturalWidth(item.hero)}px">`
       : '<div class="hero-image hero-image--empty"></div>'}
+${/* Η φωτογραφία κλικάρεται κι αυτή, όχι μόνο ο τίτλος (2 Ιαν 2027).
+     Διαφανής σύνδεσμος από πάνω, αντί να τυλίξουμε τη σκηνή: έτσι δεν
+     αλλάζει ούτε ένα pixel στη διάταξη.
+
+     aria-hidden και tabindex="-1" επίτηδες: ο τίτλος από κάτω πάει ήδη
+     στο ίδιο μέρος. Χωρίς αυτά, όποιος ακούει τη σελίδα ή γυρίζει με
+     Tab θα συναντούσε τον ίδιο προορισμό δύο φορές. */ ''}
+    <a class="hero-hit" href="${item.href}"${out} aria-hidden="true" tabindex="-1"></a>
     </div>
     <div class="hero-text">
       <div class="hero-block">

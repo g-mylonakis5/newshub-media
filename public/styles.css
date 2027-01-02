@@ -1016,6 +1016,16 @@ h1{
   justify-content: center;
 }
 
+/* Ολόκληρη η φωτογραφία του hero είναι σύνδεσμος. Πάνω από το bloom και
+   την εικόνα, κάτω από τίποτα άλλο — η σκηνή δεν έχει άλλο περιεχόμενο. */
+.hero-hit{
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: block;
+  cursor: pointer;
+}
+
 /* No gradient or shading over the image: 100% clean and bright */
 .hero-stage::after,
 .hero--art .hero-stage::after,
