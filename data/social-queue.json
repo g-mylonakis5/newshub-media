@@ -1,22 +1,6 @@
 {
   "posts": [
     {
-      "id": "20270102055816-news-ypochreotiko-apo-simera-to-neo-farmakeio-aytokinitoy-ti-prepei-na-perilamvanei-prostimo-30-eyro-gia-toys-paravates",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/ypochreotiko-apo-simera-to-neo-farmakeio-aytokinitoy-ti-prepei-na-perilamvanei-prostimo-30-eyro-gia-toys-paravates",
-      "title": "Υποχρεωτικό από σήμερα το νέο φαρμακείο αυτοκινήτου – Τι πρέπει να περιλαμβάνει, πρόστιμο 30 ευρώ για τους παραβάτες",
-      "image": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/farmakeio-aytokinhtoy.jpg",
-      "text": "Υποχρεωτικό από σήμερα το νέο φαρμακείο αυτοκινήτου – Τι πρέπει να περιλαμβάνει, πρόστιμο 30 ευρώ για τους παραβάτες",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2027-01-02T05:58:16.263Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/ypochreotiko-apo-simera-to-neo-farmakeio-aytokinitoy-ti-prepei-na-perilamvanei-prostimo-30-eyro-gia-toys-paravates"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -31,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20270102055816-news-ypochreotiko-apo-simera-to-neo-farmakeio-aytokinitoy-ti-prepei-na-perilamvanei-prostimo-30-eyro-gia-toys-paravates",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/ypochreotiko-apo-simera-to-neo-farmakeio-aytokinitoy-ti-prepei-na-perilamvanei-prostimo-30-eyro-gia-toys-paravates",
+      "title": "Υποχρεωτικό από σήμερα το νέο φαρμακείο αυτοκινήτου – Τι πρέπει να περιλαμβάνει, πρόστιμο 30 ευρώ για τους παραβάτες",
+      "image": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/farmakeio-aytokinhtoy.jpg",
+      "text": "Υποχρεωτικό από σήμερα το νέο φαρμακείο αυτοκινήτου – Τι πρέπει να περιλαμβάνει, πρόστιμο 30 ευρώ για τους παραβάτες",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2027-01-02T05:58:16.263Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/ypochreotiko-apo-simera-to-neo-farmakeio-aytokinitoy-ti-prepei-na-perilamvanei-prostimo-30-eyro-gia-toys-paravates",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295656630156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295656630156174",
+          "at": "2027-01-02T05:58:36.322Z"
+        }
+      }
     },
     {
       "id": "20270102055709-news-sygkinisi-sto-syntagma-drones-schimatisan-tin-eikona-toy-giorgoy-mazonaki-ston-oyrano-tis-athinas-otan-i-paola-tragoydise-to-ores-mikres-foto-vinteo",
@@ -4576,29 +4583,6 @@
           "id": "202690759587075_122294580512156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294580512156174",
           "at": "2026-12-25T10:28:28.636Z"
-        }
-      }
-    },
-    {
-      "id": "20261225102702-news-reuters-stin-indonisia-metaferontai-tis-epomenes-ores-oi-s-400-tis-toyrkias",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/geopolitiki/reuters-stin-indonisia-metaferontai-tis-epomenes-ores-oi-s-400-tis-toyrkias",
-      "title": "Reuters: Στην Ινδονησία μεταφέρονται τις επόμενες ώρες οι S-400 της Τουρκίας",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/s-400_mk.jpg",
-      "text": "Reuters: Στην Ινδονησία μεταφέρονται τις επόμενες ώρες οι S-400 της Τουρκίας",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-25T10:27:02.072Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/geopolitiki/reuters-stin-indonisia-metaferontai-tis-epomenes-ores-oi-s-400-tis-toyrkias",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294580284156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294580284156174",
-          "at": "2026-12-25T10:27:21.717Z"
         }
       }
     }
