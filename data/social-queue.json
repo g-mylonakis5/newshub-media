@@ -1,6 +1,38 @@
 {
   "posts": [
     {
+      "id": "20270102055738-news-telos-apo-simera-ta-social-media-gia-ta-paidia-kato-ton-15-poies-platformes-perilamvanontai-oi-gkrizes-zones-ti-prepei-na-gnorizoyn-oi-goneis",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/telos-apo-simera-ta-social-media-gia-ta-paidia-kato-ton-15-poies-platformes-perilamvanontai-oi-gkrizes-zones-ti-prepei-na-gnorizoyn-oi-goneis",
+      "title": "Τέλος από σήμερα τα Social Media για τα παιδιά κάτω των 15 – Ποιες πλατφόρμες περιλαμβάνονται, οι γκρίζες ζώνες, τι πρέπει να γνωρίζουν οι γονείς",
+      "image": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/f584a773-social-media-kids.jpg",
+      "text": "Τέλος από σήμερα τα Social Media για τα παιδιά κάτω των 15 – Ποιες πλατφόρμες περιλαμβάνονται, οι γκρίζες ζώνες, τι πρέπει να γνωρίζουν οι γονείς",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2027-01-02T05:57:38.898Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/telos-apo-simera-ta-social-media-gia-ta-paidia-kato-ton-15-poies-platformes-perilamvanontai-oi-gkrizes-zones-ti-prepei-na-gnorizoyn-oi-goneis"
+    },
+    {
+      "id": "20270102055709-news-sygkinisi-sto-syntagma-drones-schimatisan-tin-eikona-toy-giorgoy-mazonaki-ston-oyrano-tis-athinas-otan-i-paola-tragoydise-to-ores-mikres-foto-vinteo",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/ellada/sygkinisi-sto-syntagma-drones-schimatisan-tin-eikona-toy-giorgoy-mazonaki-ston-oyrano-tis-athinas-otan-i-paola-tragoydise-to-ores-mikres-foto-vinteo",
+      "title": "Συγκίνηση στο Σύνταγμα: Drones σχημάτισαν την εικόνα του Γιώργου Μαζωνάκη στον ουρανό της Αθήνας όταν η Πάολα τραγούδησε το «Ώρες μικρές» (Φωτό-Βίντεο)",
+      "image": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/mazo-drones1.jpg",
+      "text": "Συγκίνηση στο Σύνταγμα: Drones σχημάτισαν την εικόνα του Γιώργου Μαζωνάκη στον ουρανό της Αθήνας όταν η Πάολα τραγούδησε το «Ώρες μικρές» (Φωτό-Βίντεο)",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2027-01-02T05:57:09.661Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/ellada/sygkinisi-sto-syntagma-drones-schimatisan-tin-eikona-toy-giorgoy-mazonaki-ston-oyrano-tis-athinas-otan-i-paola-tragoydise-to-ores-mikres-foto-vinteo"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -15,29 +47,6 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
-    },
-    {
-      "id": "20270102055709-news-sygkinisi-sto-syntagma-drones-schimatisan-tin-eikona-toy-giorgoy-mazonaki-ston-oyrano-tis-athinas-otan-i-paola-tragoydise-to-ores-mikres-foto-vinteo",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ellada/sygkinisi-sto-syntagma-drones-schimatisan-tin-eikona-toy-giorgoy-mazonaki-ston-oyrano-tis-athinas-otan-i-paola-tragoydise-to-ores-mikres-foto-vinteo",
-      "title": "Συγκίνηση στο Σύνταγμα: Drones σχημάτισαν την εικόνα του Γιώργου Μαζωνάκη στον ουρανό της Αθήνας όταν η Πάολα τραγούδησε το «Ώρες μικρές» (Φωτό-Βίντεο)",
-      "image": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/mazo-drones1.jpg",
-      "text": "Συγκίνηση στο Σύνταγμα: Drones σχημάτισαν την εικόνα του Γιώργου Μαζωνάκη στον ουρανό της Αθήνας όταν η Πάολα τραγούδησε το «Ώρες μικρές» (Φωτό-Βίντεο)",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2027-01-02T05:57:09.661Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ellada/sygkinisi-sto-syntagma-drones-schimatisan-tin-eikona-toy-giorgoy-mazonaki-ston-oyrano-tis-athinas-otan-i-paola-tragoydise-to-ores-mikres-foto-vinteo",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122295656378156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122295656378156174",
-          "at": "2027-01-02T05:57:30.601Z"
-        }
-      }
     },
     {
       "id": "20270102055618-video-1AkFzU_NPaM",
@@ -4583,6 +4592,29 @@
           "id": "202690759587075_122294580284156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294580284156174",
           "at": "2026-12-25T10:27:21.717Z"
+        }
+      }
+    },
+    {
+      "id": "20261225102642-news-voak-kleidose-i-chrimatodotisi-gia-to-tmima-kissamos-chania-meso-pde-i-oloklirosi-sto-tmima-neapoli-agios-nikolaos",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/voak-kleidose-i-chrimatodotisi-gia-to-tmima-kissamos-chania-meso-pde-i-oloklirosi-sto-tmima-neapoli-agios-nikolaos",
+      "title": "ΒΟΑΚ: Κλείδωσε η χρηματοδότηση για το τμήμα Κίσσαμος-Χανιά-Μέσω ΠΔΕ η ολοκλήρωση στο τμήμα Νεάπολη-Άγιος Νικόλαος",
+      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/parakampse-chanion-.jpg",
+      "text": "ΒΟΑΚ: Κλείδωσε η χρηματοδότηση για το τμήμα Κίσσαμος-Χανιά-Μέσω ΠΔΕ η ολοκλήρωση στο τμήμα Νεάπολη-Άγιος Νικόλαος",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2026-12-25T10:26:42.856Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/voak-kleidose-i-chrimatodotisi-gia-to-tmima-kissamos-chania-meso-pde-i-oloklirosi-sto-tmima-neapoli-agios-nikolaos",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122294580302156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122294580302156174",
+          "at": "2026-12-25T10:27:24.267Z"
         }
       }
     }
