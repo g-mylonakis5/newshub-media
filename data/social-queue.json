@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "20270102055618-video-1AkFzU_NPaM",
-      "kind": "video",
-      "ref": "1AkFzU_NPaM",
-      "title": "Γιώργος Αϋφαντής: Δεν μπορεί το Κράτος Δικαίου να παραβιάζεται από διάφορες φαμίλιες!",
-      "image": "https://i.ytimg.com/vi/1AkFzU_NPaM/maxresdefault.jpg",
-      "text": "Γιώργος Αϋφαντής: Δεν μπορεί το Κράτος Δικαίου να παραβιάζεται από διάφορες φαμίλιες!",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2027-01-02T05:56:18.962Z",
-      "by": "ioannisram@hotmail.com"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -30,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20270102055618-video-1AkFzU_NPaM",
+      "kind": "video",
+      "ref": "1AkFzU_NPaM",
+      "title": "Γιώργος Αϋφαντής: Δεν μπορεί το Κράτος Δικαίου να παραβιάζεται από διάφορες φαμίλιες!",
+      "image": "https://i.ytimg.com/vi/1AkFzU_NPaM/maxresdefault.jpg",
+      "text": "Γιώργος Αϋφαντής: Δεν μπορεί το Κράτος Δικαίου να παραβιάζεται από διάφορες φαμίλιες!",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2027-01-02T05:56:18.962Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://newshubmedia.gr/video/1AkFzU_NPaM-giorgos-ayfantis-den-mporei-to-kratos-dikaiou-na",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295656318156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295656318156174",
+          "at": "2027-01-02T05:56:46.814Z"
+        }
+      }
     },
     {
       "id": "20270101184441-news-koritsaki-toy-proto-paidi-toy-2027-poy-gennithike-stin-kriti",
@@ -4575,29 +4583,6 @@
           "id": "202690759587075_122294580302156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294580302156174",
           "at": "2026-12-25T10:27:24.267Z"
-        }
-      }
-    },
-    {
-      "id": "20261225094150-news-i-omada-toy-newshub-gr-sas-eychetai-kala-christoygenna-kai-chronia-polla",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/ta-en-oiko/i-omada-toy-newshub-gr-sas-eychetai-kala-christoygenna-kai-chronia-polla",
-      "title": "Η ομάδα του Newshub.gr σας εύχεται Καλά Χριστούγεννα και Χρόνια Πολλά!",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/320023936_692871672391868_8145951854185428070_n.jpg",
-      "text": "Η ομάδα του Newshub.gr σας εύχεται Καλά Χριστούγεννα και Χρόνια Πολλά!",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-25T09:41:50.065Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/ta-en-oiko/i-omada-toy-newshub-gr-sas-eychetai-kala-christoygenna-kai-chronia-polla",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294572418156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294572418156174",
-          "at": "2026-12-25T09:42:11.034Z"
         }
       }
     }
