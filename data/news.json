@@ -1,5 +1,17 @@
 [
   {
+    "id": "mitsotakis-stin-kypro-i-fregata-nearchos-epeita-apo-epikoinonia-me-christodoylidi-ektakti-syskepsi-sto-maximoy",
+    "title": "Μητσοτάκης: Στην Κύπρο η φρεγάτα «Νέαρχος», έπειτα από επικοινωνία με Χριστοδουλίδη – Έκτακτη σύσκεψη στο Μαξίμου",
+    "url": "https://www.newshub.gr/el/geopolitiki/mitsotakis-stin-kypro-i-fregata-nearchos-epeita-apo-epikoinonia-me-christodoylidi-ektakti-syskepsi-sto-maximoy",
+    "date": "2027-01-02T08:28:00.000Z",
+    "category": "Γεωπολιτική",
+    "image_large": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/2-1/5473954-768x512.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/2-1/5473954-768x512.jpg",
+    "summary": "Την αποστολή της φρεγάτας «Νέαρχος» στην Κύπρο ανακοίνωσε ο πρωθυπουργός Κυριάκος Μητσοτάκης, μετά τη στρατιωτική κλιμάκωση στη Μέση Ανατολή κα...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "spasmenos-o-tafos-toy-payloy-fyssa-sto-nekrotafeio-schistoy",
     "title": "Σπασμένος ο τάφος του Παύλου Φύσσα στο νεκροταφείο Σχιστού",
     "url": "https://www.newshub.gr/el/ellada/spasmenos-o-tafos-toy-payloy-fyssa-sto-nekrotafeio-schistoy",
@@ -81,7 +93,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/2-1/metanastes-peze.jpg",
     "summary": "Η διαχείριση των μεταναστευτικών ροών, η ενίσχυση της φύλαξης των εξωτερικών συνόρων και η αύξηση των επιστροφών όσων δεν δικαιούνται διεθνή προστασία αναμέν...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "irakleio-kleista-savvato-kai-kyriaki-ta-emporika-katastimata",
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/epharmoge-ydaton-kolymbeses.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/28-12/epharmoge-ydaton-kolymbeses.jpg",
     "summary": "Σημαντική αναγνώριση του έργου της Αποκεντρωμένης Διοίκησης Κρήτης στους τομείς της ψηφιακής διακυβέρνησης και της αξιοποίησης των ανοιχτών δημόσιων δεδομένω...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "eyrovoyleytes-pasok-pros-komision-i-feta-den-einai-pros-diapragmateysi",
-    "title": "Ευρωβουλευτές ΠΑΣΟΚ προς Κομισιόν: Η φέτα δεν είναι προς διαπραγμάτευση",
-    "url": "https://www.newshub.gr/el/agronews/eyrovoyleytes-pasok-pros-komision-i-feta-den-einai-pros-diapragmateysi",
-    "date": "2026-12-28T12:21:00.000Z",
-    "category": "Agronews",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/eurobouleutes-pasok-1.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/28-12/eurobouleutes-pasok-1.jpg",
-    "summary": "Την έντονη ανησυχία τους για τις εξελίξεις που απειλούν την προστασία της Ελληνικής φέτας στις διεθνείς αγορές εκφράζουν οι ευρωβουλευτές του ΠΑΣΟΚ, Γιάννης ...",
     "author": null,
     "featured": false
   },
