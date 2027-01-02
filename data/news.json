@@ -9,6 +9,18 @@
     "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/2-1/meloni.jpg",
     "summary": "Την έκτακτη σύγκληση των ηγετών της Ευρωπαϊκής Ένωσης μέσω τηλεδιάσκεψης, με αντικείμενο τις εξελίξεις στο Ιράν και την Κούβα, ζητά η πρωθυπουργός της Ιταλία...",
     "author": null,
+    "featured": false
+  },
+  {
+    "id": "kypros-ischyres-ekrixeis-sto-akrotiri-vinteo",
+    "title": "Κύπρος: Ισχυρές εκρήξεις στο Ακρωτήρι (βίντεο)",
+    "url": "https://www.newshub.gr/el/geopolitiki/kypros-ischyres-ekrixeis-sto-akrotiri-vinteo",
+    "date": "2027-01-02T12:50:00.000Z",
+    "category": "Γεωπολιτική",
+    "image_large": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/2-1/kypros.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/2-1/kypros.jpg",
+    "summary": "Συναγερμός σήμανε το μεσημέρι του Σαββάτου στο Ακρωτήρι της Κύπρου, όπου βρίσκεται η βρετανική αεροπορική βάση, έπειτα από ισχυρές εκρήξεις που σημειώθηκαν...",
+    "author": null,
     "featured": true
   },
   {
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/w28-113104rosatom.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/28-12/w28-113104rosatom.jpg",
     "summary": "Η ρωσική κρατική εταιρεία πυρηνικής ενέργειας Rosatom ξεκίνησε τη φυσική εκκίνηση του πυρηνικού σταθμού του Ακούγιου στην Τουρκία, δήλωσε σήμερα ο επικεφαλής...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "i-koyva-zita-epeigoysa-synedriasi-tis-genikis-syneleysis-kai-toy-symvoylioy-asfaleias-toy-oie",
-    "title": "Η Κούβα ζητά επείγουσα συνεδρίαση της Γενικής Συνέλευσης και του Συμβουλίου Ασφαλείας του ΟΗΕ",
-    "url": "https://www.newshub.gr/el/kosmos/i-koyva-zita-epeigoysa-synedriasi-tis-genikis-syneleysis-kai-toy-symvoylioy-asfaleias-toy-oie",
-    "date": "2026-12-28T16:20:00.000Z",
-    "category": "Κόσμος",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/united-nations-security-council-mak.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/28-12/united-nations-security-council-mak.jpg",
-    "summary": "Ο υπουργός Εξωτερικών της Κούβας Μπρούνο Ροδρίγκες ζήτησε σήμερα Δευτέρα την επείγουσα σύγκληση της Γενικής Συνέλευσης και του Συμβουλίου Ασφαλείας του ΟΗΕ μ...",
     "author": null,
     "featured": false
   },
