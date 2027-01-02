@@ -1,38 +1,6 @@
 {
   "posts": [
     {
-      "id": "20270102181223-news-sta-3-25-dis-eyro-o-schediasmos-toy-ypoyrgeioy-agrotikis-anaptyxis-gia-fetos",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/agronews/sta-3-25-dis-eyro-o-schediasmos-toy-ypoyrgeioy-agrotikis-anaptyxis-gia-fetos",
-      "title": "Στα 3,25 δισ. ευρώ ο σχεδιασμός του υπουργείου Αγροτικής Ανάπτυξης για φέτος",
-      "image": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/2-1/agrotes-lephta.jpg",
-      "text": "Στα 3,25 δισ. ευρώ ο σχεδιασμός του υπουργείου Αγροτικής Ανάπτυξης για φέτος",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2027-01-02T18:12:23.469Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/agronews/sta-3-25-dis-eyro-o-schediasmos-toy-ypoyrgeioy-agrotikis-anaptyxis-gia-fetos"
-    },
-    {
-      "id": "20270102181157-news-chiliades-karcharies-exafanizontai-apo-ta-nera-tis-notias-florinta-ton-cheimona-ti-apokalyptei-meleti",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/perivallon/chiliades-karcharies-exafanizontai-apo-ta-nera-tis-notias-florinta-ton-cheimona-ti-apokalyptei-meleti",
-      "title": "Χιλιάδες καρχαρίες εξαφανίζονται από τα νερά της νότιας Φλόριντα τον χειμώνα-Τι αποκαλύπτει μελέτη",
-      "image": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/2-1/karxaries-mak.jpg",
-      "text": "Χιλιάδες καρχαρίες εξαφανίζονται από τα νερά της νότιας Φλόριντα τον χειμώνα-Τι αποκαλύπτει μελέτη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2027-01-02T18:11:57.030Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/perivallon/chiliades-karcharies-exafanizontai-apo-ta-nera-tis-notias-florinta-ton-cheimona-ti-apokalyptei-meleti"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -47,6 +15,52 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20270102181223-news-sta-3-25-dis-eyro-o-schediasmos-toy-ypoyrgeioy-agrotikis-anaptyxis-gia-fetos",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/agronews/sta-3-25-dis-eyro-o-schediasmos-toy-ypoyrgeioy-agrotikis-anaptyxis-gia-fetos",
+      "title": "Στα 3,25 δισ. ευρώ ο σχεδιασμός του υπουργείου Αγροτικής Ανάπτυξης για φέτος",
+      "image": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/2-1/agrotes-lephta.jpg",
+      "text": "Στα 3,25 δισ. ευρώ ο σχεδιασμός του υπουργείου Αγροτικής Ανάπτυξης για φέτος",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2027-01-02T18:12:23.469Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/agronews/sta-3-25-dis-eyro-o-schediasmos-toy-ypoyrgeioy-agrotikis-anaptyxis-gia-fetos",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295743270156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295743270156174",
+          "at": "2027-01-02T18:12:38.760Z"
+        }
+      }
+    },
+    {
+      "id": "20270102181157-news-chiliades-karcharies-exafanizontai-apo-ta-nera-tis-notias-florinta-ton-cheimona-ti-apokalyptei-meleti",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/perivallon/chiliades-karcharies-exafanizontai-apo-ta-nera-tis-notias-florinta-ton-cheimona-ti-apokalyptei-meleti",
+      "title": "Χιλιάδες καρχαρίες εξαφανίζονται από τα νερά της νότιας Φλόριντα τον χειμώνα-Τι αποκαλύπτει μελέτη",
+      "image": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/2-1/karxaries-mak.jpg",
+      "text": "Χιλιάδες καρχαρίες εξαφανίζονται από τα νερά της νότιας Φλόριντα τον χειμώνα-Τι αποκαλύπτει μελέτη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2027-01-02T18:11:57.030Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/perivallon/chiliades-karcharies-exafanizontai-apo-ta-nera-tis-notias-florinta-ton-cheimona-ti-apokalyptei-meleti",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295743288156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295743288156174",
+          "at": "2027-01-02T18:12:42.429Z"
+        }
+      }
     },
     {
       "id": "20270102174904-video-4nelmdt9qZA",
@@ -4569,52 +4583,6 @@
           "id": "202690759587075_122294642630156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294642630156174",
           "at": "2026-12-25T21:04:12.444Z"
-        }
-      }
-    },
-    {
-      "id": "20261225210255-news-exarsi-gripis-kai-koronoioy-sto-kokkino-ta-nosokomeia-anisychia-gia-tis-sylloimoxeis-i-provlepsi-gia-tin-kriti",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kriti/exarsi-gripis-kai-koronoioy-sto-kokkino-ta-nosokomeia-anisychia-gia-tis-sylloimoxeis-i-provlepsi-gia-tin-kriti",
-      "title": "Έξαρση γρίπης και κορωνοϊού: Στο «κόκκινο» τα νοσοκομεία – Ανησυχία για τις συλλοιμώξεις - Η πρόβλεψη για την Κρήτη",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/esi.jpg",
-      "text": "Έξαρση γρίπης και κορωνοϊού: Στο «κόκκινο» τα νοσοκομεία – Ανησυχία για τις συλλοιμώξεις - Η πρόβλεψη για την Κρήτη",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-25T21:02:55.508Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kriti/exarsi-gripis-kai-koronoioy-sto-kokkino-ta-nosokomeia-anisychia-gia-tis-sylloimoxeis-i-provlepsi-gia-tin-kriti",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294642654156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294642654156174",
-          "at": "2026-12-25T21:04:15.915Z"
-        }
-      }
-    },
-    {
-      "id": "20261225193552-news-handelsblatt-to-forologiko-thayma-tis-elladas-kai-ti-mporei-na-mathei-i-germania-apo-ayto",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/oikonomia/handelsblatt-to-forologiko-thayma-tis-elladas-kai-ti-mporei-na-mathei-i-germania-apo-ayto",
-      "title": "«handelsblatt»: Το φορολογικό θαύμα της Ελλάδας και τι μπορεί να μάθει η Γερμανία από αυτό",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/25-12/ellada-euro-oikonomia.jpg",
-      "text": "«handelsblatt»: Το φορολογικό θαύμα της Ελλάδας και τι μπορεί να μάθει η Γερμανία από αυτό",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-25T19:35:52.601Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/oikonomia/handelsblatt-to-forologiko-thayma-tis-elladas-kai-ti-mporei-na-mathei-i-germania-apo-ayto",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294635454156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294635454156174",
-          "at": "2026-12-25T19:36:13.468Z"
         }
       }
     }
