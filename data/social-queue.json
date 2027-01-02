@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "20270102154545-news-apo-ta-3-5-sta-2-5-eyro-to-kilo-se-eleytheri-ptosi-i-timi-toy-ladioy-poy-kaiei-toys-agrotes-stin-kriti",
+      "kind": "news",
+      "ref": "https://www.newshub.gr/el/kriti/apo-ta-3-5-sta-2-5-eyro-to-kilo-se-eleytheri-ptosi-i-timi-toy-ladioy-poy-kaiei-toys-agrotes-stin-kriti",
+      "title": "«Από τα 3.5 στα 2.5 ευρώ το κιλό: Σε ελεύθερη πτώση η τιμή του λαδιού που «καίει» τους αγρότες στην Κρήτη",
+      "image": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/1-1/elaio.jpg",
+      "text": "«Από τα 3.5 στα 2.5 ευρώ το κιλό: Σε ελεύθερη πτώση η τιμή του λαδιού που «καίει» τους αγρότες στην Κρήτη",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "pending",
+      "at": "2027-01-02T15:45:45.377Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://www.newshub.gr/el/kriti/apo-ta-3-5-sta-2-5-eyro-to-kilo-se-eleytheri-ptosi-i-timi-toy-ladioy-poy-kaiei-toys-agrotes-stin-kriti"
+    },
+    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
