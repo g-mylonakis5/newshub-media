@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "20270102112553-video-a8z_EKjRLXE",
-      "kind": "video",
-      "ref": "a8z_EKjRLXE",
-      "title": "Π. Ιωάννου για γρίπη και covid-19: Οι περισσότεροι που νοσούν είναι ανεμβολίαστοι!",
-      "image": "https://i.ytimg.com/vi/a8z_EKjRLXE/maxresdefault.jpg",
-      "text": "Π. Ιωάννου για γρίπη και covid-19: Οι περισσότεροι που νοσούν είναι ανεμβολίαστοι!",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "pending",
-      "at": "2027-01-02T11:25:53.544Z",
-      "by": "ioannisram@hotmail.com"
-    },
-    {
       "id": "20261118214256-news-vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "kind": "news",
       "ref": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
@@ -30,6 +15,29 @@
       "by": "ioannisram@hotmail.com",
       "link": "https://www.newshub.gr/el/geopolitiki/vretania-anazopyronetai-i-machi-gia-to-brexit-nea-ekstrateia-kata-tis-epistrofis-stin-ee-to-71-thelei-stenoteroys-desmoys",
       "note": "Το X ανεβαίνει πλέον με το χέρι. Άνοιξέ το από το διαχειριστικό."
+    },
+    {
+      "id": "20270102112553-video-a8z_EKjRLXE",
+      "kind": "video",
+      "ref": "a8z_EKjRLXE",
+      "title": "Π. Ιωάννου για γρίπη και covid-19: Οι περισσότεροι που νοσούν είναι ανεμβολίαστοι!",
+      "image": "https://i.ytimg.com/vi/a8z_EKjRLXE/maxresdefault.jpg",
+      "text": "Π. Ιωάννου για γρίπη και covid-19: Οι περισσότεροι που νοσούν είναι ανεμβολίαστοι!",
+      "targets": [
+        "facebook",
+        "x"
+      ],
+      "status": "done",
+      "at": "2027-01-02T11:25:53.544Z",
+      "by": "ioannisram@hotmail.com",
+      "link": "https://newshubmedia.gr/video/a8z_EKjRLXE-p-ioannou-gia-gripi-kai-covid-19-oi-perissoteroi-pou",
+      "results": {
+        "facebook": {
+          "id": "202690759587075_122295688382156174",
+          "url": "https://www.facebook.com/202690759587075/posts/122295688382156174",
+          "at": "2027-01-02T11:26:15.439Z"
+        }
+      }
     },
     {
       "id": "20270102112514-news-tragodia-sto-kasmir-fovoi-gia-toylachiston-65-nekroys-apo-chionostivada-synechizontai-oi-ereynes",
@@ -4575,29 +4583,6 @@
           "id": "202690759587075_122294621822156174",
           "url": "https://www.facebook.com/202690759587075/posts/122294621822156174",
           "at": "2026-12-25T17:17:24.750Z"
-        }
-      }
-    },
-    {
-      "id": "20261225171535-news-agrios-kavgas-sto-mar-a-lagko-me-ton-dieythynti-tis-cia-na-apeilei-axiomatoycho-tis-kyvernisis-tha-se-katastrepso",
-      "kind": "news",
-      "ref": "https://www.newshub.gr/el/kosmos/agrios-kavgas-sto-mar-a-lagko-me-ton-dieythynti-tis-cia-na-apeilei-axiomatoycho-tis-kyvernisis-tha-se-katastrepso",
-      "title": "Άγριος καβγάς στο Μαρ-α-Λάγκο, με τον διευθυντή της Cia να απειλεί αξιωματούχο της κυβέρνησης: «Θα σε καταστρέψω»",
-      "image": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/24-12/epa.jpg",
-      "text": "Άγριος καβγάς στο Μαρ-α-Λάγκο, με τον διευθυντή της Cia να απειλεί αξιωματούχο της κυβέρνησης: «Θα σε καταστρέψω»",
-      "targets": [
-        "facebook",
-        "x"
-      ],
-      "status": "done",
-      "at": "2026-12-25T17:15:35.915Z",
-      "by": "ioannisram@hotmail.com",
-      "link": "https://www.newshub.gr/el/kosmos/agrios-kavgas-sto-mar-a-lagko-me-ton-dieythynti-tis-cia-na-apeilei-axiomatoycho-tis-kyvernisis-tha-se-katastrepso",
-      "results": {
-        "facebook": {
-          "id": "202690759587075_122294621246156174",
-          "url": "https://www.facebook.com/202690759587075/posts/122294621246156174",
-          "at": "2026-12-25T17:15:54.762Z"
         }
       }
     }
