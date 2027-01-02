@@ -1,5 +1,17 @@
 [
   {
+    "id": "anastelletai-i-agonistiki-drasi-sto-israil-logo-polemoy-ti-anakoinose-to-ypoyrgeio-politismoy-kai-athlitismoy",
+    "title": "Αναστέλλεται η αγωνιστική δράση στο Ισραήλ λόγω πολέμου – Τι ανακοίνωσε το υπουργείο Πολιτισμού και Αθλητισμού",
+    "url": "https://www.newshub.gr/el/athlitika/anastelletai-i-agonistiki-drasi-sto-israil-logo-polemoy-ti-anakoinose-to-ypoyrgeio-politismoy-kai-athlitismoy",
+    "date": "2027-01-02T19:12:00.000Z",
+    "category": "Αθλητικά",
+    "image_large": "https://static.newshub.gr/765x435/2027-fotografies-gia-roh/ianouarios/2-1/maccabitelaviv-hapoelbeersheva.jpg",
+    "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/2-1/maccabitelaviv-hapoelbeersheva.jpg",
+    "summary": "Αναστέλλεται η αγωνιστική δράση στο ισραηλινό μπάσκετ, καθώς το υπουργείο Αθλητισμού της χώρας αποφάσισε να αναβάλει όλους τους προγραμματισμένους αγώνες, εξ...",
+    "author": null,
+    "featured": true
+  },
+  {
     "id": "erchetai-kyma-anatimiseon-ti-nea-chronia-ligei-i-symfonia-kyrion",
     "title": "Ερχεται κύμα ανατιμήσεων τη νέα χρονιά – Λήγει η «συμφωνία κυρίων»",
     "url": "https://www.newshub.gr/el/oikonomia/erchetai-kyma-anatimiseon-ti-nea-chronia-ligei-i-symfonia-kyrion",
@@ -9,7 +21,7 @@
     "image_thumb": "https://static.newshub.gr/400x227/2027-fotografies-gia-roh/ianouarios/3-1/shutterstock_super_markett__-768x480.jpg",
     "summary": "Μπορεί οι καταναλωτές να περιμένουν τον Αη Βασίλη, αλλά μάλλον αυτή τη φορά θα κυριαρχήσουν οι&hellip; καλικάντζαροι, φέρνοντας ανατιμήσεις σε σειρά βασικών ...",
     "author": null,
-    "featured": true
+    "featured": false
   },
   {
     "id": "iran-216-nekroi-pano-apo-1-000-traymaties-symfona-me-neotero-apologismo",
@@ -7224,18 +7236,6 @@
     "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/maketa-androulakis.jpg",
     "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/28-12/maketa-androulakis.jpg",
     "summary": "Τέλος στις διαδικτυακές αντιπαραθέσεις που πυροδότησαν οι πρόσφατες τηλεοπτικές τοποθετήσεις του για την υπόθεση των υποκλοπών επιχειρεί να βάλει ο Μίμης Ανδ...",
-    "author": null,
-    "featured": false
-  },
-  {
-    "id": "gaza-75-000-anthropoi-echoyn-skotothei-apo-tin-enarxi-toy-polemoy-symfona-me-anakoinosi-toy-ypoyrgeioy",
-    "title": "Γάζα: 75.000 άνθρωποι έχουν σκοτωθεί από την έναρξη του πολέμου, σύμφωνα με ανακοίνωση του υπουργείου",
-    "url": "https://www.newshub.gr/el/geopolitiki/gaza-75-000-anthropoi-echoyn-skotothei-apo-tin-enarxi-toy-polemoy-symfona-me-anakoinosi-toy-ypoyrgeioy",
-    "date": "2026-12-28T21:22:00.000Z",
-    "category": "Γεωπολιτική",
-    "image_large": "https://static.newshub.gr/765x435/2026-fotografies-gia-roh/dekembrios/28-12/doc-20261225-32786596-13472063-1024x683.jpg",
-    "image_thumb": "https://static.newshub.gr/400x227/2026-fotografies-gia-roh/dekembrios/28-12/doc-20261225-32786596-13472063-1024x683.jpg",
-    "summary": "Το ελεγχόμενο από τη Χαμάς υπουργείο Υγείας της Γάζας, ανακοίνωσε σήμερα ότι 75.000 άνθρωποι έχουν σκοτωθεί σε αυτόν τον παλαιστινιακό θύλακα από την έναρξη ...",
     "author": null,
     "featured": false
   },
