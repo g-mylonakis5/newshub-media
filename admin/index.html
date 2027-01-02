@@ -277,6 +277,80 @@
         </div>
       </header>
 
+      <!-- ΑΥΤΟΜΑΤΟ ΑΝΕΒΑΣΜΑ. Κλειστό από προεπιλογή: όποιος μπαίνει για
+           να ανεβάσει ένα πράγμα δεν έχει δουλειά εδώ μέσα. -->
+      <details class="auto-box" data-auto-box>
+        <summary>
+          <span>Αυτόματο ανέβασμα</span>
+          <span class="auto-state" data-auto-state>—</span>
+        </summary>
+
+        <p class="hint">Όταν είναι αναμμένο, η μηχανή διαλέγει μόνη της και
+          ανεβάζει. Τα φίλτρα από κάτω λένε τι περνάει. Ό,τι ανεβάζεις εσύ
+          με το χέρι δεν επηρεάζεται.</p>
+
+        <div class="auto-grid">
+          <label class="auto-main">
+            <input type="checkbox" data-auto="on">
+            <span><strong>Αναμμένο</strong></span>
+          </label>
+
+          <fieldset>
+            <legend>Πού</legend>
+            <label><input type="checkbox" data-auto="targets.facebook"> Facebook</label>
+            <label><input type="checkbox" data-auto="targets.x"> X</label>
+            <p class="hint" data-auto-x-note hidden>Το X ανεβαίνει σήμερα με
+              το χέρι, οπότε ο αυτόματος το προσπερνά. Η επιλογή μένει για
+              τη μέρα που θα ενεργοποιηθεί.</p>
+          </fieldset>
+
+          <fieldset>
+            <legend>Τι</legend>
+            <label><input type="checkbox" data-auto="eidi.news"> Ειδήσεις</label>
+            <label><input type="checkbox" data-auto="eidi.podcast"> Podcast</label>
+            <label><input type="checkbox" data-auto="eidi.video"> Βίντεο</label>
+            <label><input type="checkbox" data-auto="eidi.article"> Άρθρα</label>
+          </fieldset>
+
+          <fieldset>
+            <legend>Κατηγορίες ειδήσεων</legend>
+            <p class="hint">Τίποτα διαλεγμένο = όλες. Δεν αφορά podcast και
+              βίντεο, που δεν έχουν κατηγορία.</p>
+            <div class="chips" data-auto-cats></div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Όρια</legend>
+            <label class="auto-num">Το πολύ τη μέρα
+              <input type="number" min="0" max="50" step="1" data-auto="max_imera">
+            </label>
+            <label class="auto-num">Από ώρα
+              <input type="number" min="0" max="23" step="1" data-auto="ores.apo">
+            </label>
+            <label class="auto-num">Ως ώρα
+              <input type="number" min="1" max="24" step="1" data-auto="ores.os">
+            </label>
+            <label class="auto-num">Μόνο ό,τι βγήκε τις τελευταίες (ώρες)
+              <input type="number" min="1" max="168" step="1" data-auto="palaiotero_ores">
+            </label>
+            <p class="hint" data-auto-rythmos></p>
+          </fieldset>
+
+          <fieldset>
+            <legend>Ποτέ αν ο τίτλος έχει</legend>
+            <p class="hint">Μία λέξη ανά γραμμή. Δεν μετρούν τόνοι και
+              κεφαλαία.</p>
+            <textarea rows="4" data-auto="apokleismos"
+                      placeholder="π.χ.&#10;νεκρός&#10;τροχαίο"></textarea>
+          </fieldset>
+        </div>
+
+        <p class="auto-save">
+          <button type="button" class="btn" data-auto-save>Αποθήκευση κανόνων</button>
+          <span class="muted" data-auto-msg></span>
+        </p>
+      </details>
+
       <!-- WHAT WAS PICKED. Hidden until something is clicked below. -->
       <div class="soc-box" data-soc-chosen hidden></div>
 

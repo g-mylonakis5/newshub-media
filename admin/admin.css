@@ -380,6 +380,81 @@ body{
    already applies and thinks something changed. */
 .pick.is-on{ border-color: var(--news); background: var(--raise); }
 
+/* ── Αυτόματο ανέβασμα ────────────────────────────────────────────
+   Κλειστό από προεπιλογή. Όποιος μπαίνει για να ανεβάσει ένα πράγμα
+   δεν πρέπει να βλέπει δεκαπέντε διακόπτες πριν φτάσει στο κουμπί. */
+.auto-box{
+  border: 1px solid var(--line, #1D2D44);
+  border-radius: 10px;
+  margin: 0 0 20px;
+  background: var(--raise);
+}
+
+.auto-box > summary{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 18px;
+  cursor: pointer;
+  font-weight: 600;
+  list-style: none;
+}
+.auto-box > summary::-webkit-details-marker{ display: none; }
+.auto-box[open] > summary{ border-bottom: 1px solid var(--line, #1D2D44); }
+
+.auto-state{
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+/* Αναμμένο = ανεβαίνουν πράγματα χωρίς άνθρωπο. Πρέπει να φωνάζει. */
+.auto-state.is-on{ color: var(--news); }
+
+.auto-box > *:not(summary){ margin-left: 18px; margin-right: 18px; }
+
+.auto-grid{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+  margin: 14px 0;
+}
+
+.auto-grid fieldset{
+  border: 1px solid var(--line, #1D2D44);
+  border-radius: 8px;
+  padding: 12px 14px;
+  margin: 0;
+  min-width: 0;
+}
+.auto-grid legend{
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  padding: 0 6px;
+}
+.auto-grid label{ display: block; margin: 0 0 6px; }
+.auto-grid .hint{ margin: 2px 0 10px; }
+
+.auto-main{
+  grid-column: 1 / -1;
+  font-size: 1.05rem;
+  padding: 10px 14px;
+  border: 1px solid var(--line, #1D2D44);
+  border-radius: 8px;
+}
+
+.auto-num{ display: block; margin: 0 0 10px; font-size: 0.88rem; }
+.auto-num input{ display: block; width: 100%; margin-top: 4px; }
+
+.auto-grid textarea{ width: 100%; }
+
+.auto-save{ display: flex; align-items: center; gap: 12px; padding-bottom: 16px; }
+
 /* Μόλις ανέβηκε. Το πλαίσιο συρρικνώνεται όταν καθαρίζει το διαλεγμένο,
    οπότε ο συντάκτης βρισκόταν ξαφνικά αλλού μέσα στον κατάλογο και
    έψαχνε πού είχε μείνει. Τώρα γυρίζει στη γραμμή του — αλλά μια

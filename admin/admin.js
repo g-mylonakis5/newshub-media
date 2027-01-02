@@ -3723,6 +3723,199 @@ function socPlaceRestore(){
   if (location.hash === '#social' && d.y) window.scrollTo(0, d.y);
 }
 
+// ---------------------------------------------------------------------
+// Αυτόματο ανέβασμα — οι κανόνες
+// ---------------------------------------------------------------------
+//
+// Εδώ ΔΕΝ ανεβαίνει τίποτα. Γράφουμε μόνο το data/social-rules.json.
+// Το auto-social.js το διαβάζει κάθε 15 λεπτά στον GitHub και γεμίζει
+// την ίδια ουρά που γεμίζει και ο δημοσιογράφος από πάνω.
+//
+// Κάθε αριθμός έχει και πάνω φράγμα — τα ίδια που ελέγχει ξανά ο
+// admin-api.js. Δύο φορές, γιατί το λάθος εδώ βγαίνει δημόσια.
+var AUTO_DEFAULT = {
+  on: false,
+  targets: { facebook: true, x: true },
+  eidi: { news: true, podcast: true, video: true, article: true },
+  katigories: [],
+  apokleismos: [],
+  max_imera: 20,
+  ores: { apo: 8, os: 23 },
+  palaiotero_ores: 24,
+};
+
+var auto = { rules: null };
+
+function autoReady(file){
+  auto.rules = (file && typeof file === 'object' && !Array.isArray(file))
+    ? file
+    : JSON.parse(JSON.stringify(AUTO_DEFAULT));
+
+  // Ό,τι λείπει από παλιότερο αρχείο γεμίζει με την προεπιλογή, αλλιώς
+  // ένα «undefined» θα γινόταν κενό πεδίο και μετά σφάλμα στη σώση.
+  Object.keys(AUTO_DEFAULT).forEach(function (k) {
+    if (auto.rules[k] === undefined) {
+      auto.rules[k] = JSON.parse(JSON.stringify(AUTO_DEFAULT[k]));
+    }
+  });
+
+  autoCats();
+  drawAuto();
+  wireAuto();
+}
+
+// Οι κατηγορίες βγαίνουν από τα ίδια τα δεδομένα, όχι από λίστα που
+// γράψαμε κάποτε: το newshub.gr προσθέτει κατηγορίες χωρίς να μας πει.
+function autoCats(){
+  var box = $('[data-auto-cats]');
+  if (!box) return;
+
+  var seen = {};
+  state.items.forEach(function (it) {
+    if (it.kind === 'news' && it.category) seen[it.category] = (seen[it.category] || 0) + 1;
+  });
+
+  // Και όσες είναι ήδη διαλεγμένες αλλά δεν έχουν άρθρο σήμερα — αλλιώς
+  // θα έσβηναν σιωπηλά από τον κανόνα με το πρώτο άνοιγμα.
+  auto.rules.katigories.forEach(function (k) { if (!seen[k]) seen[k] = 0; });
+
+  var names = Object.keys(seen).sort(function (a, b) { return seen[b] - seen[a]; });
+
+  box.innerHTML = names.map(function (n) {
+    return '<button type="button" class="chip" data-auto-cat="' + esc(n) + '">'
+      + esc(n) + (seen[n] ? ' <span class="muted">' + seen[n] + '</span>' : '')
+      + '</button>';
+  }).join('') || '<p class="muted">Δεν βρέθηκαν κατηγορίες.</p>';
+}
+
+function autoField(pathStr){
+  var parts = pathStr.split('.');
+  var o = auto.rules;
+  for (var i = 0; i < parts.length - 1; i++) o = o[parts[i]];
+  return { box: o, key: parts[parts.length - 1] };
+}
+
+function drawAuto(){
+  var r = auto.rules;
+  if (!r) return;
+
+  $$('[data-auto]').forEach(function (el) {
+    var f = autoField(el.dataset.auto);
+    var v = f.box[f.key];
+
+    if (el.type === 'checkbox') el.checked = !!v;
+    else if (el.tagName === 'TEXTAREA') el.value = (v || []).join('\n');
+    else el.value = v;
+  });
+
+  $$('[data-auto-cat]').forEach(function (c) {
+    c.classList.toggle('is-on', r.katigories.indexOf(c.dataset.autoCat) !== -1);
+  });
+
+  var state_ = $('[data-auto-state]');
+  if (state_) {
+    state_.textContent = r.on ? 'αναμμένο' : 'σβηστό';
+    state_.classList.toggle('is-on', !!r.on);
+  }
+
+  // Κάθε πόσο βγαίνει ποστ. Ο ίδιος υπολογισμός με το auto-social.js:
+  // το παράθυρο της μέρας μοιρασμένο στο πλαφόν.
+  var hint = $('[data-auto-rythmos]');
+  if (hint) {
+    var lepta = Math.max(15, Math.floor(((r.ores.os - r.ores.apo) * 60)
+      / Math.max(1, r.max_imera)));
+    hint.textContent = r.max_imera
+      ? 'Βγαίνει ένα κάθε ' + lepta + ' λεπτά περίπου, ως τα '
+        + r.max_imera + ' της μέρας. Μετρούν και όσα ανεβάζετε με το χέρι.'
+      : 'Με πλαφόν μηδέν δεν ανεβαίνει τίποτα αυτόματα.';
+  }
+
+  var note = $('[data-auto-x-note]');
+  if (note) note.hidden = !socByHand('x');
+}
+
+function autoRead(){
+  $$('[data-auto]').forEach(function (el) {
+    var f = autoField(el.dataset.auto);
+
+    if (el.type === 'checkbox') {
+      f.box[f.key] = el.checked;
+    } else if (el.tagName === 'TEXTAREA') {
+      f.box[f.key] = el.value.split('\n')
+        .map(function (s) { return s.trim(); })
+        .filter(function (s) { return s; })
+        .slice(0, 60);
+    } else {
+      // Κενό πεδίο δεν γίνεται NaN: κρατάει ό,τι είχε.
+      var n = parseInt(el.value, 10);
+      if (!isNaN(n)) f.box[f.key] = n;
+    }
+  });
+}
+
+var autoWired = false;
+
+function wireAuto(){
+  if (autoWired) return;
+  autoWired = true;
+
+  var box = $('[data-auto-box]');
+  if (!box) return;
+
+  box.addEventListener('change', function (e) {
+    if (!e.target.closest('[data-auto]')) return;
+    autoRead();
+    drawAuto();
+  });
+
+  box.addEventListener('click', function (e) {
+    var chip = e.target.closest('[data-auto-cat]');
+    if (!chip) return;
+    var name = chip.dataset.autoCat;
+    var at = auto.rules.katigories.indexOf(name);
+    if (at === -1) auto.rules.katigories.push(name);
+    else auto.rules.katigories.splice(at, 1);
+    drawAuto();
+  });
+
+  var save = $('[data-auto-save]');
+  if (save) save.addEventListener('click', autoSave);
+}
+
+function autoSave(){
+  autoRead();
+
+  var msg = $('[data-auto-msg]');
+  var btn = $('[data-auto-save]');
+  var show = function (t, cls) {
+    if (!msg) return;
+    msg.textContent = t;
+    msg.className = cls || 'muted';
+  };
+
+  // Το πιο σοβαρό κουμπί της σελίδας: από εδώ και πέρα ανεβαίνουν
+  // πράγματα χωρίς να τα δει άνθρωπος. Ρωτάμε μία φορά.
+  if (auto.rules.on && !confirm('Από τώρα θα ανεβαίνουν ποστ χωρίς να τα'
+      + ' εγκρίνει κανείς, ως ' + auto.rules.max_imera + ' τη μέρα.'
+      + '\n\nΣίγουρα;')) {
+    return;
+  }
+
+  if (btn) btn.disabled = true;
+  show('Αποθηκεύεται…');
+
+  api('social-rules', 'PUT', auto.rules).then(function () {
+    show(auto.rules.on
+      ? 'Αποθηκεύτηκε. Ο αυτόματος ξεκινά μέσα σε ένα τέταρτο.'
+      : 'Αποθηκεύτηκε. Ο αυτόματος είναι σβηστός.', 'ok');
+    drawAuto();
+  }).catch(function (err) {
+    show('Δεν αποθηκεύτηκε: ' + err.message, 'bad');
+  }).then(function () {
+    if (btn) btn.disabled = false;
+  });
+}
+
 function drawSocLog(){
   var box = $('[data-soc-log]');
   var rows = soc.file.posts.slice(0, 20);
@@ -8250,6 +8443,9 @@ function boot(){
     api('social-queue').catch(function () { return null; }),
     // Ο κατάλογος των ετικετών και τι πρότεινε το site σε καθένα.
     loadAutoTags(),
+    // Οι κανόνες του αυτόματου ανεβάσματος. ΑΝΕΚΤΙΚΟ: αν λείπει το
+    // αρχείο ο αυτόματος είναι απλώς σβηστός, δεν είναι βλάβη.
+    api('social-rules').catch(function () { return null; }),
   ]).then(function (r) {
     // The file may not exist yet — then the API returns null.
     var photos = r[12] && typeof r[12] === 'object' ? r[12] : {};
@@ -8273,6 +8469,7 @@ function boot(){
     thReady(r[17]);
     socReady(r[18]);
     tagsReady(r[19]);
+    autoReady(r[20]);
 
     pp.file = ppReady(r[6]);
     var census = r[7] || {};
